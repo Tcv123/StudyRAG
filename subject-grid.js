@@ -84,6 +84,69 @@
     }));
   }
 
+  // ── Prose that names what is live ──────────────────────────────────────
+  // Sentences such as "GCSE is live for Maths, … and Spanish" and "A Level
+  // covers fifteen subjects" used to be typed by hand and went stale every
+  // time a subject launched (the roadmap still listed 8 of 14 GCSE subjects).
+  // Pages now mark them up and this fills them in from the same config:
+  //   <span data-subject-list="gcse">   live subjects, "A, B and C"
+  //   <span data-subject-count="alevel"> number of live subjects, in words
+  //   <span data-soon-note="alevel gcse" hidden> shown only while at least
+  //       one of those levels has a subject flagged coming soon
+  //   <p data-old-spec-note="alevel" hidden> shown only while a subject in
+  //       that level still lists an outgoing course such as "AQA 2027"
+  // scripts/build-subject-grids.js writes the same text into the HTML.
+  const PROSE_NAME = { 'Mathematics': 'Maths', 'Further Mathematics': 'Further Maths' };
+  const NUMBER_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight',
+    'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen',
+    'seventeen', 'eighteen', 'nineteen', 'twenty'];
+
+  function joinList(items) {
+    if (items.length < 2) return items.join('');
+    return items.slice(0, -1).join(', ') + ' and ' + items[items.length - 1];
+  }
+  function liveSubjects(config, level) {
+    return subjectsFor(config, level).filter(s => !s.soon);
+  }
+  function listText(config, level) {
+    return joinList(liveSubjects(config, level).map(s => PROSE_NAME[s.name] || s.name));
+  }
+  function countText(config, level) {
+    const n = liveSubjects(config, level).length;
+    return NUMBER_WORDS[n] || String(n);
+  }
+  function hasSoon(config, levels) {
+    return levels.some(l => subjectsFor(config, l).some(s => s.soon));
+  }
+  function hasOldSpec(config, levels) {
+    return levels.some(l => subjectsFor(config, l).some(s => /\b20\d\d\b/.test(s.boards)));
+  }
+  const levelsOf = (el, attr) => (el.getAttribute(attr) || '').split(/\s+/).filter(Boolean);
+
+  // Fills every prose marker in a document-like root. Returns how many it touched.
+  function fillProse(d, config) {
+    let n = 0;
+    d.querySelectorAll('[data-subject-list]').forEach(el => { el.textContent = listText(config, el.getAttribute('data-subject-list')); n++; });
+    d.querySelectorAll('[data-subject-count]').forEach(el => { el.textContent = countText(config, el.getAttribute('data-subject-count')); n++; });
+    d.querySelectorAll('[data-soon-note]').forEach(el => { el.hidden = !hasSoon(config, levelsOf(el, 'data-soon-note')); n++; });
+    d.querySelectorAll('[data-old-spec-note]').forEach(el => { el.hidden = !hasOldSpec(config, levelsOf(el, 'data-old-spec-note')); n++; });
+    return n;
+  }
+
+  // Node side of fillProse(): rewrites the same markers in raw page HTML, so
+  // the build script can bake the text in and the checker can confirm it.
+  function setHidden(tag, hide) {
+    const bare = tag.replace(/\s+hidden(?=[\s>])/, '');
+    return hide ? bare.replace(/>$/, ' hidden>') : bare;
+  }
+  function proseHtml(html, config) {
+    return html
+      .replace(/(<span data-subject-list="(\w+)">)[^<]*(<\/span>)/g, (m, open, level, close) => open + esc(listText(config, level)) + close)
+      .replace(/(<span data-subject-count="(\w+)">)[^<]*(<\/span>)/g, (m, open, level, close) => open + countText(config, level) + close)
+      .replace(/<(\w+)([^>]*?)\sdata-soon-note="([^"]+)"([^>]*)>/g, (m, t, pre, lv, post) => setHidden('<' + t + pre + ' data-soon-note="' + lv + '"' + post + '>', !hasSoon(config, lv.split(/\s+/))))
+      .replace(/<(\w+)([^>]*?)\sdata-old-spec-note="([^"]+)"([^>]*)>/g, (m, t, pre, lv, post) => setHidden('<' + t + pre + ' data-old-spec-note="' + lv + '"' + post + '>', !hasOldSpec(config, lv.split(/\s+/))));
+  }
+
   // The one template. Indented to sit inside <div class="grid-4"> in the page.
   function tilesHtml(config, level) {
     return subjectsFor(config, level).map(s =>
@@ -112,6 +175,9 @@
         if (window.console) console.warn('subject-grid: render failed', e);
       }
     });
+    try { n += fillProse(d, config); } catch (e) {
+      if (window.console) console.warn('subject-grid: prose fill failed', e);
+    }
     return n;
   }
 
@@ -123,5 +189,6 @@
     }
   }
 
-  return { DISPLAY_BY_LEVEL, ORDER_BY_LEVEL, ICON_HTML, subjectsFor, tilesHtml, render };
+  return { DISPLAY_BY_LEVEL, ORDER_BY_LEVEL, ICON_HTML, subjectsFor, tilesHtml, render,
+           listText, countText, hasSoon, hasOldSpec, proseHtml };
 });

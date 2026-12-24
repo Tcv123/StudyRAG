@@ -36,7 +36,7 @@ require(path.join(ROOT, 'subjects-config.js'));
 const GRID = require(path.join(ROOT, 'subject-grid.js'));
 const CONFIG = global.window.SUBJECTS_CONFIG;
 
-const PAGES = ['index.html', 'subjects.html'];
+const PAGES = ['index.html', 'subjects.html', 'features.html', 'support.html'];
 const LEVELS = ['alevel', 'gcse'];   // a page may carry either, both, or neither
 const openTag = (level) => `<div class="grid-4" data-subject-grid="${level}">`;
 const TILE_RE = /<div class="subject-tile( soon)?">\s*<div class="subject-icon"[^>]*>(.*?)<\/div>\s*<div class="subject-name">(.*?)<\/div>\s*<div class="subject-boards">(.*?)<\/div>/gs;
@@ -49,6 +49,12 @@ const squash = (x) => String(x).replace(/\s+/g, ' ').trim();
 
 for (const page of PAGES) {
   const html = fs.readFileSync(path.join(ROOT, page), 'utf8');
+
+  // Prose such as "GCSE is live for …" and "A Level covers fifteen subjects"
+  // must match the config too (it went stale by hand before).
+  if (GRID.proseHtml(html, CONFIG) !== html) {
+    fail(`${page}: live-subject wording differs from subjects-config.js — run: node scripts/build-subject-grids.js`);
+  }
 
   for (const level of LEVELS) {
     // Anchored on the data-subject-grid marker, so each grid is checked

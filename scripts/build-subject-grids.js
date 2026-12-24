@@ -28,7 +28,7 @@ require(path.join(ROOT, 'subjects-config.js'));
 const GRID = require(path.join(ROOT, 'subject-grid.js'));
 const CONFIG = global.window.SUBJECTS_CONFIG;
 
-const PAGES = ['index.html', 'subjects.html'];
+const PAGES = ['index.html', 'subjects.html', 'features.html', 'support.html'];
 const LEVELS = ['alevel', 'gcse'];   // a page may carry either, both, or neither
 const openTag = (level) => `<div class="grid-4" data-subject-grid="${level}">`;
 
@@ -52,6 +52,7 @@ for (const page of PAGES) {
     grids++;
   }
 
+  html = GRID.proseHtml(html, CONFIG);   // "GCSE is live for …", counts, Soon notes
   if (html !== before) { fs.writeFileSync(file, html); wrote++; console.log(`  ✓ ${page} updated`); }
   else { console.log(`  · ${page} already current`); }
 }

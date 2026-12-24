@@ -148,6 +148,8 @@
     .subject-boards { font-size: 11px; color: var(--muted); line-height: 1.5; }
     /* A-Level subjects in subjects-config.js flagged coming-soon: shown so the
        roadmap is visible, dimmed so they are not mistaken for live content. */
+    .level-note { font-size: 13.5px; color: var(--muted); line-height: 1.6; margin-top: 14px; }
+    .level-note strong { color: var(--text); }
     .subject-tile.soon { opacity: 0.62; }
     .subject-tile.soon:hover { opacity: 0.8; }
     .soon-tag {
@@ -300,7 +302,7 @@
   <div class="wrap">
     <div class="section-tag">A Level coverage</div>
     <div class="section-h">A Level subjects</div>
-    <p class="section-p">Each subject has dedicated notes, diagnostics and practice content per exam board — so switching boards doesn't mean starting over. Subjects marked <em>Soon</em> are next in the build queue.</p>
+    <p class="section-p">Each subject has dedicated notes, diagnostics and practice content per exam board — so switching boards doesn't mean starting over. <span data-soon-note="alevel" hidden>Subjects marked <em>Soon</em> are next in the build queue.</span></p>
     <div class="grid-4" data-subject-grid="alevel">
       <div class="subject-tile">
         <div class="subject-icon" aria-hidden="true">🧬</div>
@@ -378,6 +380,7 @@
         <div class="subject-boards">AQA · OCR · Eduqas</div>
       </div>
     </div>
+    <p class="level-note" data-old-spec-note="alevel"><strong>Taking Business with AQA or OCR?</strong> Both boards changed their course in September 2026. If your exams are in summer 2027 (Year 13 now), choose <strong>AQA 2027</strong> (7132) or <strong>OCR 2027</strong> (H431). If they are in 2028 or later, choose <strong>AQA</strong> (7138) or <strong>OCR</strong> (H436).</p>
   </div>
 </section>
 
@@ -386,7 +389,7 @@
   <div class="wrap">
     <div class="section-tag">GCSE coverage</div>
     <div class="section-h">GCSE subjects</div>
-    <p class="section-p">Live now: Maths, English Language, English Literature, Biology, Chemistry, Physics, Combined Science, History, Geography, Computer Science, Religious Studies, French, German and Spanish, each with notes, diagnostics and practice for the boards shown. Subjects marked <em>Soon</em> are being built next. <strong>Taking Combined Science?</strong> Our Combined Science is built for AQA Trilogy (8464), Edexcel (1SC0), OCR Gateway A (J250) and OCR Twenty First Century B (J260). On AQA Synergy (8465), choose Biology, Chemistry and Physics instead. Between them they cover the Combined Science content, plus some extra that only separate-science students need, so check topics against your specification.</p>
+    <p class="section-p">Live now: <span data-subject-list="gcse">Maths, Physics, Biology, Chemistry, Combined Science, Geography, Computer Science, English Literature, English Language, History, Religious Studies, French, German and Spanish</span>, each with notes, diagnostics and practice for the boards shown. <span data-soon-note="gcse" hidden>Subjects marked <em>Soon</em> are being built next.</span> <strong>Taking Combined Science?</strong> Our Combined Science is built for AQA Trilogy (8464), Edexcel (1SC0), OCR Gateway A (J250) and OCR Twenty First Century B (J260). On AQA Synergy (8465), choose Biology, Chemistry and Physics instead. Between them they cover the Combined Science content, plus some extra that only separate-science students need, so check topics against your specification.</p>
     <div class="grid-4" data-subject-grid="gcse">
       <div class="subject-tile">
         <div class="subject-icon" aria-hidden="true">🔢</div>
