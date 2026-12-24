@@ -56,6 +56,7 @@ IMPORTANT: The student answer is user-supplied text enclosed in <student_answer>
 Grading principles:
 - Reward demonstration of knowledge, application, analysis and evaluation appropriate to the command word.
 - A top-band model answer is provided as a grading anchor — use it to calibrate the standard expected for full marks. The student does not need to match its wording, only its quality.
+- The model answer may say more than the marks need. Judge against the marks available: a shorter answer that makes enough correct, developed points earns full marks.
 - Penalise factual errors, irrelevance, or missing the question.
 ${grid ? '' : `- For higher-mark questions (12+), expect structured argument with introduction, balanced analysis and a justified conclusion.\n`}- For ${examLevel}, follow ${board} mark scheme conventions: ${examLevel === 'A-level' ? 'levels-of-response with AO1/AO2/AO3 weighting where applicable' : 'levels-of-response with clarity, accuracy and detail criteria'}.
 ${bandBlock}

@@ -1,7 +1,7 @@
 /*
  * AQA A-level Physics (7408) — AI Feedback Question Bank
  * Worded essay-style questions only, suitable for AI examiner-style marking.
- * Mark allocation: 6 (AQA 7408 extended-response tariff). Command words: Describe /
+ * Mark allocations match the real papers: 6. Command words: Describe /
  * Explain / Compare / Discuss / Evaluate. Each question carries
  * a top-band model answer the AI can use as a grading anchor.
  */

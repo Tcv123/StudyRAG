@@ -1,8 +1,7 @@
 /*
  * OCR GCSE Geography B (J384) — AI Feedback Question Bank
  * Worded extended questions only, suitable for AI examiner-style marking.
- * Mark allocations: 4, 6, 9 (tariffs used in GCSE geography papers).
- * Model answers are generated on demand by the AI marker — they are not stored here.
+ * Mark allocations match the real papers: 4, 6, 8.
  */
 
 const GEOGRAPHY_OCR_GCSE_AI_FEEDBACK = {
@@ -80,10 +79,10 @@ const GEOGRAPHY_OCR_GCSE_AI_FEEDBACK = {
     { q: "Explain the formation of floodplains and levees.", marks: 4, command: "Explain" },
     { q: "Using a named example of a UK river valley, describe its major landforms of erosion and deposition.", marks: 6, command: "Describe" },
     { q: "Explain how physical and human factors affect the shape of a storm hydrograph.", marks: 6, command: "Explain" },
-    { q: "Evaluate the costs and benefits of hard and soft engineering strategies for river management.", marks: 9, command: "Evaluate" },
+    { q: "Evaluate the costs and benefits of hard and soft engineering strategies for river management.", marks: 8, command: "Evaluate" },
     { q: "Using a named example, explain why a flood management scheme in the UK was needed and how it works.", marks: 6, command: "Explain" },
-    { q: "Evaluate the social, economic and environmental issues of a named UK flood management scheme.", marks: 9, command: "Evaluate" },
-    { q: "\"Soft engineering is the most sustainable way to manage river flooding.\" Do you agree?", marks: 9, command: "Evaluate" },
+    { q: "Evaluate the social, economic and environmental issues of a named UK flood management scheme.", marks: 8, command: "Evaluate" },
+    { q: "\"Soft engineering is the most sustainable way to manage river flooding.\" Do you agree?", marks: 8, command: "Evaluate" },
     { q: "Explain how human activities can increase the risk of flooding.", marks: 4, command: "Explain" },
   ],
 
@@ -127,17 +126,17 @@ const GEOGRAPHY_OCR_GCSE_AI_FEEDBACK = {
     { q: "Using a named example, explain the causes of growth of a major city in an LIDC or EDC.", marks: 6, command: "Explain" },
     { q: "Using a named example, describe the social and economic opportunities created by urban growth in an LIDC or EDC city.", marks: 6, command: "Describe" },
     { q: "Using a named example, explain the challenges created by urban growth in an LIDC or EDC city.", marks: 6, command: "Explain" },
-    { q: "Evaluate the success of an urban planning scheme in improving the quality of life for the urban poor.", marks: 9, command: "Evaluate" },
-    { q: "\"Rapid urbanisation brings more opportunities than challenges.\" Do you agree?", marks: 9, command: "Evaluate" },
+    { q: "Evaluate the success of an urban planning scheme in improving the quality of life for the urban poor.", marks: 8, command: "Evaluate" },
+    { q: "\"Rapid urbanisation brings more opportunities than challenges.\" Do you agree?", marks: 8, command: "Evaluate" },
     { q: "Explain why squatter settlements develop in LIDC and EDC cities.", marks: 4, command: "Explain" },
     { q: "Assess the advantages and disadvantages of self-help and site-and-service schemes.", marks: 6, command: "Assess" },
     { q: "Explain the role of the informal economy in LIDC and EDC cities.", marks: 4, command: "Explain" },
     { q: "Discuss the environmental problems caused by rapid urban growth.", marks: 6, command: "Discuss" },
-    { q: "Using a named example, evaluate the success of an urban regeneration project in the UK.", marks: 9, command: "Evaluate" },
+    { q: "Using a named example, evaluate the success of an urban regeneration project in the UK.", marks: 8, command: "Evaluate" },
     { q: "Explain the features of sustainable urban living.", marks: 6, command: "Explain" },
-    { q: "Evaluate strategies used to reduce traffic congestion in UK cities.", marks: 9, command: "Evaluate" },
+    { q: "Evaluate strategies used to reduce traffic congestion in UK cities.", marks: 8, command: "Evaluate" },
     { q: "Discuss the advantages and disadvantages of building on greenfield and brownfield sites.", marks: 6, command: "Discuss" },
-    { q: "\"Urban regeneration benefits newcomers more than existing residents.\" Do you agree?", marks: 9, command: "Evaluate" },
+    { q: "\"Urban regeneration benefits newcomers more than existing residents.\" Do you agree?", marks: 8, command: "Evaluate" },
   ],
 
   /* ── 2.2 Dynamic Development */
