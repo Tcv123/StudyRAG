@@ -39231,6 +39231,11 @@ window.SUBJECTS = [
   {
     name: 'Business Studies', icon: '💼',
     boards: [
+      // ── Eduqas A-level Business A510. Paper links not collected yet, so the page sends students to Eduqas's own past papers list.
+      { board: 'Eduqas', specCode: 'A510', level: 'alevel',
+        officialPageUrl: 'https://www.eduqas.co.uk/qualifications/business-asa-level/#tab_pastpapers',
+        papers: [],
+      },
       // ── OCR A-level Business H436, first exams 2028. Each specimen file holds the paper and its mark scheme. Print-only: links to the board's own files, no transcribed questions.
       { board: 'OCR', specCode: 'H436', level: 'alevel',
         officialPageUrl: 'https://www.ocr.org.uk/qualifications/as-and-a-level/business-h436-from-2026/assessment/',
