@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -60,7 +64,61 @@
   <li>Friction always acts to <strong>oppose</strong> the motion or tendency of motion.</li>
 </ul>
 
-<h2>2. Particle on an Inclined Plane</h2>
+<h2>2. Friction in detail</h2>
+<div class="definition">
+For a body on a rough surface with coefficient of friction \(\mu\) and normal reaction \(R\):
+$$F \le \mu R$$
+Friction takes whatever value is needed to prevent motion, up to a maximum of \(\mu R\).
+</div>
+
+<p>When the body is on the point of sliding, the friction is at that maximum — <strong>limiting friction</strong>, \(F = \mu R\). The coefficient \(\mu\) has no units.</p>
+
+<div class="example">
+<strong>Worked example.</strong> With \(\mu = 0.4\) and \(R = 50\) N, the maximum possible frictional force is \(0.4\times50 = 20\) N. A horizontal push of 15 N produces a frictional force of 15 N and no motion; a push of 25 N exceeds the maximum, so the block slides.
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A 4 kg block on a rough horizontal surface has \(\mu = 0.25\), with \(g=9.8\). Find the force needed to start it sliding.
+$$R = 4(9.8) = 39.2 \text{ N}, \qquad F = 0.25 \times 39.2 = 9.8 \text{ N}$$
+</div>
+
+<div class="exam-tip">
+Use \(F = \mu R\) <strong>only</strong> when the body is moving or on the point of moving. For a stationary body not yet at that point, friction equals the applied force, whatever that happens to be — using \(\mu R\) there gives the wrong answer.
+</div>
+
+<h3>The angle of friction</h3>
+
+<p>The angle of friction \(\lambda\) satisfies \(\tan\lambda = \mu\).</p>
+
+<h3>Sliding on a slope</h3>
+
+<div class="example">
+<strong>Worked example.</strong> Show that a block on a rough plane inclined at \(\theta\) stays at rest provided \(\tan\theta \le \mu\).
+<p>Perpendicular to the plane: \(R = mg\cos\theta\).</p>
+<p>Parallel to the plane, the component tending to move the block is \(mg\sin\theta\). For equilibrium this cannot exceed limiting friction:</p>
+$$mg\sin\theta \le \mu R = \mu mg\cos\theta$$
+<p>Dividing by \(mg\cos\theta\), which is positive for \(0 &lt; \theta &lt; 90^\circ\):</p>
+$$\tan\theta \le \mu$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A block sits on a rough plane at \(20^\circ\) with \(\mu = 0.5\). Does it slide?
+<p>\(\tan20^\circ \approx 0.364 &lt; 0.5\), so it remains at rest.</p>
+</div>
+
+<p>Note that the result is independent of the mass — a heavier block is held by proportionally more friction.</p>
+
+<div class="exam-tip">
+Friction on a block in limiting equilibrium on a slope acts <strong>up</strong> the plane, opposing the tendency to slide down. Drawing it downwards is a common diagram error that reverses the whole solution.
+</div>
+
+<h3>Pulling at an angle</h3>
+
+<div class="exam-tip">
+Pulling a block with a force angled <em>above</em> the horizontal reduces the normal reaction, and therefore reduces the maximum friction — which is why pulling a heavy case is easier than pushing it, since pushing downwards at an angle increases \(R\) instead.
+</div>
+
+<h2>3. Particle on an Inclined Plane</h2>
 <p>For a particle of mass \(m\) on a slope inclined at angle \(\alpha\) to the horizontal:</p>
 <ul>
   <li>Resolve <strong>perpendicular to slope</strong>: \(R = mg\cos\alpha\)</li>
@@ -109,20 +167,20 @@
 <p style="font-size:0.88rem;color:#64748b;">Forces on a particle on an inclined plane: R (normal), mg (weight), F (friction). Weight components shown dashed.</p>
 </div>
 
-<h2>3. Particle Sliding Down a Slope</h2>
+<h2>4. Particle Sliding Down a Slope</h2>
 <p>If the particle slides <strong>down</strong> the slope, friction acts <strong>up</strong> the slope.</p>
 <div class="equation">$$\text{Along slope: } mg\sin\alpha - F = ma$$
 $$\text{Perp to slope: } R - mg\cos\alpha = 0 \implies R = mg\cos\alpha$$
 $$F = \mu R = \mu mg\cos\alpha$$
 $$\text{So: } a = g(\sin\alpha - \mu\cos\alpha)$$</div>
 
-<h2>4. Particle Moving Up a Slope</h2>
+<h2>5. Particle Moving Up a Slope</h2>
 <p>If the particle moves <strong>up</strong> the slope, friction acts <strong>down</strong> the slope (opposing motion).</p>
 <div class="equation">$$\text{Along slope (taking up as positive): } -mg\sin\alpha - F = ma$$
 $$a = -g(\sin\alpha + \mu\cos\alpha)$$</div>
 <p>The deceleration is greater when moving up than when sliding down — the friction adds to gravity on the way up and opposes it on the way down.</p>
 
-<h2>5. Equilibrium on a Slope</h2>
+<h2>6. Equilibrium on a Slope</h2>
 <p>For a particle in equilibrium on a slope:</p>
 <ul>
   <li>If the particle is on the verge of sliding <strong>down</strong>: \(mg\sin\alpha = \mu mg\cos\alpha \implies \tan\alpha = \mu\)</li>
@@ -133,18 +191,55 @@ $$a = -g(\sin\alpha + \mu\cos\alpha)$$</div>
   If the slope angle \(\alpha \leq \lambda\), the particle remains in equilibrium. If \(\alpha > \lambda\), the particle slides.
 </div>
 
-<h2>6. Particle on a Rough Horizontal Surface with a Force at an Angle</h2>
-<p>If a force \(P\) at angle \(\theta\) above horizontal is applied to a particle of mass \(m\) on a rough surface (\(\mu\)):</p>
+<h2>7. Worked examples: rough slopes</h2>
+<p>When a body sits on a slope tilted at angle \(\theta\) to the horizontal, it is more convenient to choose axes <em>parallel</em> and <em>perpendicular</em> to the slope rather than horizontal and vertical. Gravity, still vertical, is then decomposed:</p>
+
 <ul>
-  <li>Vertically: \(R + P\sin\theta = mg \implies R = mg - P\sin\theta\)</li>
-  <li>Horizontally: \(P\cos\theta - F = ma\)</li>
-  <li>At limiting equilibrium: \(F = \mu R = \mu(mg - P\sin\theta)\)</li>
+  <li>Component along slope (down the slope): \(mg\sin\theta\).</li>
+  <li>Component perpendicular to slope (into the surface): \(mg\cos\theta\).</li>
 </ul>
-<div class="exam-tip">
-  <strong>Key:</strong> When a force has an upward component, the normal reaction R decreases, which also decreases the maximum friction. Always recalculate R after resolving vertically.
+
+<svg viewBox="0 0 500 220" width="100%" style="max-width:520px;display:block;margin:10px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;">
+  <polygon points="60,180 440,180 440,80" fill="#e8eef6" stroke="#1e3a5f" stroke-width="1.5"/>
+  <rect x="260" y="110" width="50" height="30" fill="#93c5fd" stroke="#1e3a5f" transform="rotate(-15 285 125)"/>
+  <line x1="285" y1="125" x2="285" y2="185" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="285,185 280,178 290,178" fill="#dc2626"/>
+  <text x="295" y="175" font-size="11" fill="#dc2626">mg</text>
+  <line x1="285" y1="125" x2="330" y2="150" stroke="#16a34a" stroke-width="2" stroke-dasharray="3,3"/>
+  <text x="340" y="152" font-size="11" fill="#16a34a">mg sin θ</text>
+  <line x1="285" y1="125" x2="260" y2="165" stroke="#16a34a" stroke-width="2" stroke-dasharray="3,3"/>
+  <text x="200" y="165" font-size="11" fill="#16a34a">mg cos θ</text>
+  <path d="M 420 180 A 30 30 0 0 1 410 165" fill="none" stroke="#1e3a5f"/>
+  <text x="405" y="175" font-size="11" fill="#1e3a5f">θ</text>
+</svg>
+
+<p>Perpendicular equilibrium gives \(N = mg\cos\theta\). Along the slope, Newton's second law gives</p>
+
+<div class="equation">
+\( m a = mg\sin\theta - F_{\text{friction}} - (\text{other forces up the slope}). \)
 </div>
 
-<h2>7. Connected Particles on a Slope</h2>
+<p>On a <em>frictionless</em> slope the acceleration down the slope is simply \(a = g\sin\theta\), independent of mass — a fact first established by Galileo.</p>
+
+<div class="exam-tip">
+<strong>Exam tip — resolve in two perpendicular directions.</strong> Pick axes that make the problem easy: for an inclined plane, choose along and perpendicular to the slope. Equilibrium (or \(ma\)) must hold in each direction separately. This decouples the algebra and keeps signs transparent.
+</div>
+
+<h3>Slope with a pushing or pulling force</h3>
+
+<p>Many problems add an applied force along or parallel to the slope. The routine is unchanged: draw the free-body diagram, resolve along and perpendicular to the slope, and write Newton's second law along the slope and equilibrium (or \(ma\) if the body is free to lift) perpendicular.</p>
+
+<div class="example">
+<h3>Worked example: Block on a rough incline</h3>
+<p>A block of mass \(6\) kg rests on a slope at \(25°\) to the horizontal. The coefficient of friction between block and slope is \(\mu = 0.3\). Take \(g = 9.8\). Determine whether the block slides, and if so, find its acceleration.</p>
+<p>Perpendicular to slope: \(N = mg\cos 25° = 6(9.8)(0.9063) = 53.29\) N.</p>
+<p>Maximum friction: \(F_{\max} = \mu N = 0.3 \times 53.29 = 15.99\) N.</p>
+<p>Component of gravity along slope (down): \(mg\sin 25° = 6(9.8)(0.4226) = 24.85\) N.</p>
+<p>Since \(24.85 &gt; 15.99\), gravity overcomes limiting friction; the block slides. Taking down the slope as positive, Newton's second law gives</p>
+<p>\( ma = mg\sin\theta - \mu N = 24.85 - 15.99 = 8.86 \text{ N} \Rightarrow a = 8.86/6 \approx 1.48 \text{ m s}^{-2}. \)</p>
+</div>
+
+<h2>8. Connected Particles on a Slope</h2>
 <p>Two particles connected by a string over a pulley at the top of a slope:</p>
 <ul>
   <li>Particle A (mass \(m_1\)) on the slope at angle \(\alpha\), rough (\(\mu\)).</li>
@@ -158,7 +253,7 @@ $$a = -g(\sin\alpha + \mu\cos\alpha)$$</div>
   $$a = \frac{m_2 g - m_1 g(\sin\alpha + \mu\cos\alpha)}{m_1 + m_2}$$
 </div>
 
-<h2>8. Worked Example — Full Solution</h2>
+<h2>9. Worked Example — Full Solution</h2>
 <div class="example">
   <strong>A 5 kg particle rests on a rough plane inclined at 30° to the horizontal. The coefficient of friction between the particle and the plane is 0.4. A force P acts up the slope. Find the minimum P to keep the particle in equilibrium.</strong><br><br>
   Resolve perpendicular to slope: \(R = 5 \times 9.8 \times \cos30° = 49 \times \tfrac{\sqrt{3}}{2} = 42.43\ \text{N}\)<br>
@@ -168,7 +263,7 @@ $$a = -g(\sin\alpha + \mu\cos\alpha)$$</div>
   (If P were absent and friction insufficient: particle would slide down. The minimum P is when friction is at its maximum value acting up the slope.)
 </div>
 
-<h2>9. Key Formulae Summary</h2>
+<h2>10. Key Formulae Summary</h2>
 <table>
   <tr><th>Formula</th><th>Use</th></tr>
   <tr><td>\(F \leq \mu R\)</td><td>Friction law (always)</td></tr>

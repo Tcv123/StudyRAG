@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>S5: Hypothesis Testing — Binomial</h1>
 
 <h2>1. Purpose of Hypothesis Testing</h2>
-
 <p>A <strong>hypothesis test</strong> uses sample data to assess whether there is sufficient statistical evidence to challenge a claim about a population parameter — in this case, the proportion \(p\).</p>
 
 <div class="definition">
@@ -55,8 +58,24 @@
   <strong>Alternative hypothesis \(H_1\):</strong> What the researcher believes may be true; determines whether the test is one- or two-tailed.
 </div>
 
-<h2>2. One-Tailed vs Two-Tailed Tests</h2>
+<h2>2. The language</h2>
+<table>
+  <tr><th>Term</th><th>Meaning</th></tr>
+  <tr><td><strong>Null hypothesis \(H_0\)</strong></td><td>The default assumption being tested — always an equality.</td></tr>
+  <tr><td><strong>Alternative hypothesis \(H_1\)</strong></td><td>What is concluded if \(H_0\) is rejected.</td></tr>
+  <tr><td><strong>Test statistic</strong></td><td>The quantity calculated from the sample and compared against the critical value.</td></tr>
+  <tr><td><strong>Significance level</strong></td><td>The probability of incorrectly rejecting \(H_0\).</td></tr>
+  <tr><td><strong>Critical region</strong></td><td>The values of the test statistic that lead to rejection. Also called the rejection region.</td></tr>
+  <tr><td><strong>Acceptance region</strong></td><td>The values for which \(H_0\) is not rejected.</td></tr>
+  <tr><td><strong>Critical value</strong></td><td>The boundary of the critical region.</td></tr>
+  <tr><td><strong>p-value</strong></td><td>The probability of a result at least as extreme as the one observed, assuming \(H_0\) is true.</td></tr>
+</table>
 
+<div class="exam-tip">
+Hypotheses are always statements about a <strong>population parameter</strong> — \(p\) or \(\mu\) — never about the sample. Writing \(H_0: \bar{x} = 50\) is wrong; it must be \(H_0: \mu = 50\).
+</div>
+
+<h2>3. One-Tailed vs Two-Tailed Tests</h2>
 <table>
   <tr><th>Test type</th><th>Alternative hypothesis</th><th>Significance level used</th></tr>
   <tr><td>One-tailed (upper)</td><td>\(H_1: p > k\)</td><td>Full \(\alpha\) in upper tail</td></tr>
@@ -68,16 +87,31 @@
   <strong>Exam Tip:</strong> The wording of the question tells you which tail to use. "Increased", "more likely", "greater" → upper tail. "Decreased", "less likely", "fewer" → lower tail. "Changed", "different" → two-tailed (use \(\alpha/2\)).
 </div>
 
-<h2>3. Significance Level</h2>
-
+<h2>4. Significance Level</h2>
 <p>The <strong>significance level</strong> \(\alpha\) (typically 5% or 1%) is the maximum probability of incorrectly rejecting \(H_0\) when it is true (Type I error). We reject \(H_0\) if the p-value \(< \alpha\).</p>
 
-<h2>4. The Test Statistic</h2>
-
+<h2>5. The Test Statistic</h2>
 <p>Under \(H_0\), assume \(X \sim B(n, p_0)\) where \(p_0\) is the value stated in \(H_0\). The test statistic is the <strong>observed value</strong> of \(X\) from the sample.</p>
 
-<h2>5. Two Methods to Carry Out the Test</h2>
+<h2>6. The logic of the test</h2>
+<ol>
+  <li>State \(H_0\) and \(H_1\) in terms of a population parameter.</li>
+  <li>Assume \(H_0\) is true.</li>
+  <li>Calculate how likely the observed result — or something more extreme — would be under that assumption.</li>
+  <li>If that probability is below the significance level, the result is unlikely under \(H_0\), so <strong>reject</strong> \(H_0\).</li>
+  <li>If not, there is <strong>insufficient evidence</strong> to reject \(H_0\).</li>
+  <li>State the conclusion in the <strong>context</strong> of the original question.</li>
+</ol>
 
+<div class="exam-tip">
+Never write "accept \(H_0\)". Failing to reject is not proof of truth — it means the evidence was not strong enough. Similarly, rejecting \(H_0\) gives <strong>evidence</strong>, never proof. Both phrasings are penalised.
+</div>
+
+<div class="definition">
+The significance level is the probability of <strong>incorrectly rejecting</strong> a true null hypothesis. A 5% level means that, if \(H_0\) is true, there is at most a 5% chance of wrongly rejecting it.
+</div>
+
+<h2>7. Two Methods to Carry Out the Test</h2>
 <h3>Method 1: p-value Method</h3>
 <ol>
   <li>Find the probability of obtaining a result at least as extreme as the observed value, assuming \(H_0\) is true.</li>
@@ -98,8 +132,7 @@
   <strong>Exam Tip:</strong> The critical region is the largest set of values satisfying the probability condition. Because the binomial is discrete, the actual significance level (probability of the critical region under \(H_0\)) will usually be less than the nominal \(\alpha\).
 </div>
 
-<h2>6. Hypothesis Test Flowchart</h2>
-
+<h2>8. Hypothesis Test Flowchart</h2>
 <!-- SVG: Flowchart showing hypothesis test procedure -->
 <svg viewBox="0 0 500 520" width="100%" style="margin:20px 0;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;">
   <!-- Box 1: State H0 H1 -->
@@ -157,8 +190,7 @@
   <line x1="435" y1="485" x2="400" y2="485" stroke="#64748b" stroke-width="1" marker-end="url(#arrfc)"/>
 </svg>
 
-<h2>7. Full Worked Example</h2>
-
+<h2>9. Full Worked Example</h2>
 <div class="example">
   <strong>Question:</strong> A coin is suspected to be biased in favour of heads. In 20 flips, it lands on heads 15 times. Test at the 5% significance level whether there is evidence that \(p > 0.5\).<br><br>
 
@@ -178,8 +210,46 @@
   <strong>Conclusion:</strong> "There is sufficient evidence at the 5% significance level to reject \(H_0\) and conclude that the coin is biased towards heads (i.e., \(p > 0.5\))."
 </div>
 
-<h2>8. Critical Region Example</h2>
+<h2>10. Worked example: is a die biased?</h2>
+<div class="example">
+<h3>Worked example: Binomial test, full write-up</h3>
+<p>A six-sided die is suspected of being biased in favour of showing a six. The die is rolled 50 times, and a six is observed on 14 rolls. Test at the 5% significance level whether the die is biased towards sixes.</p>
+<pre>
+<span class="ln">1.</span>  STEP 1 — Define the parameter.
+<span class="ln">2.</span>     Let p = P(six on a single roll).
+<span class="ln">3.</span>
+<span class="ln">4.</span>  STEP 2 — State hypotheses.
+<span class="ln">5.</span>     H0:  p = 1/6   (die fair with respect to sixes).
+<span class="ln">6.</span>     H1:  p &gt; 1/6   (biased towards sixes — one-tailed test).
+<span class="ln">7.</span>
+<span class="ln">8.</span>  STEP 3 — State significance level and distribution.
+<span class="ln">9.</span>     α = 0.05.
+<span class="ln">10.</span>    Under H0, X = number of sixes in 50 rolls  ~  B(50, 1/6).
+<span class="ln">11.</span>    Observed x = 14.
+<span class="ln">12.</span>
+<span class="ln">13.</span> STEP 4 — Compute p-value.
+<span class="ln">14.</span>    Mean under H0:  np = 50·(1/6) ≈ 8.333.
+<span class="ln">15.</span>    P(X ≥ 14) = 1 − P(X ≤ 13).
+<span class="ln">16.</span>    Using a calculator (or binomcdf):
+<span class="ln">17.</span>        P(X ≤ 13) ≈ 0.9693.
+<span class="ln">18.</span>        P(X ≥ 14) ≈ 1 − 0.9693 = 0.0307.
+<span class="ln">19.</span>
+<span class="ln">20.</span> STEP 5 — Compare with α.
+<span class="ln">21.</span>    p-value 0.0307 &lt; 0.05 = α.
+<span class="ln">22.</span>    ⇒ Reject H0.
+<span class="ln">23.</span>
+<span class="ln">24.</span> STEP 6 — Conclusion in context.
+<span class="ln">25.</span>    There is evidence at the 5% significance level that the die is biased
+<span class="ln">26.</span>    in favour of sixes.  (Had α been 1%, we would NOT reject, since
+<span class="ln">27.</span>    0.0307 &gt; 0.01 — the strength of evidence is moderate.)
+</pre>
+</div>
 
+<div class="exam-tip">
+<strong>Exam tip — pick the correct tail carefully.</strong> "Biased towards sixes" means \(H_1: p > p_0\) (upper tail — compute \(P(X \ge \text{obs})\)). "Biased against sixes" means \(p < p_0\) (lower tail — \(P(X \le \text{obs})\)). "Biased" (no direction) is two-tailed — compute the smaller tail and double, and compare with \(\alpha\). Mis-reading the direction of \(H_1\) is the single most common marks-loser in binomial tests.
+</div>
+
+<h2>11. Critical Region Example</h2>
 <div class="example">
   <strong>Question:</strong> Using the same scenario (\(X \sim B(20, 0.5)\), upper-tail test at 5%), find the critical region.<br><br>
   We need the smallest \(c\) such that \(P(X \geq c) < 0.05\):<br>
@@ -190,35 +260,30 @@
   Since \(x_{\text{obs}} = 15\) is in the CR, we reject \(H_0\). Same conclusion as above.
 </div>
 
-<h2>9. Writing the Conclusion — Template</h2>
-
-<div class="definition">
-  <strong>Rejecting \(H_0\):</strong> "There is sufficient evidence at the [x]% significance level to reject \(H_0\) and to suggest that [interpret \(H_1\) in context]."<br><br>
-  <strong>Not rejecting \(H_0\):</strong> "There is insufficient evidence at the [x]% significance level to reject \(H_0\). There is no significant evidence that [interpret \(H_1\) in context]."
-</div>
-
-<div class="exam-tip">
-  <strong>Exam Tip:</strong> Never say "accept \(H_0\)" — always say "do not reject \(H_0\)" or "there is insufficient evidence to reject \(H_0\)". You cannot prove a null hypothesis true.
-</div>
-
-<h2>10. Type I and Type II Errors</h2>
-
-<table>
-  <tr><th>Error Type</th><th>Definition</th><th>Probability</th></tr>
-  <tr><td><strong>Type I Error</strong></td><td>Rejecting \(H_0\) when it is actually true (false positive)</td><td>= actual significance level \(= P(\text{CR} \mid H_0 \text{ true})\)</td></tr>
-  <tr><td><strong>Type II Error</strong></td><td>Failing to reject \(H_0\) when it is actually false (false negative)</td><td>Depends on true value of \(p\)</td></tr>
-</table>
+<h2>12. More binomial tests</h2>
+<p>Here \(H_0\) takes the form \(p = \text{a particular value}\), and the test statistic is the observed number of successes (H4–H6).</p>
 
 <div class="example">
-  <strong>Type I error example:</strong> From the worked example, if the coin is actually fair (\(p = 0.5\)) but we observe \(X = 15\), the probability of incorrectly rejecting \(H_0\) = 0.0207 (the actual significance level).
+<strong>Worked example.</strong> A coin is suspected of being biased towards heads. Set up the test.
+$$H_0: p = 0.5, \qquad H_1: p &gt; 0.5$$
+<p>One-tailed, since a direction is specified. Reject \(H_0\) if the probability of getting at least the observed number of heads is below the significance level.</p>
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A test at the 5% level gives a p-value of 0.032. State the conclusion.
+<p>Since \(0.032 &lt; 0.05\), reject \(H_0\). There is evidence at the 5% level to support the alternative hypothesis, stated in context.</p>
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> The same test gives a p-value of 0.08.
+<p>Since \(0.08 &gt; 0.05\), do not reject \(H_0\). There is insufficient evidence at the 5% level.</p>
 </div>
 
 <div class="exam-tip">
-  <strong>Exam Tip:</strong> The probability of a Type I error equals the actual significance level (probability that the observed value lies in the critical region given \(H_0\) is true). This is NOT always equal to the nominal \(\alpha\) for discrete distributions.
+Because the binomial distribution is <strong>discrete</strong>, the probability of landing in the rejection region is usually <em>less</em> than the intended significance level, and only rarely equal to it. This explains why critical regions look slightly "off".
 </div>
 
-<h2>11. Two-Tailed Test Example</h2>
-
+<h2>13. Two-Tailed Test Example</h2>
 <div class="example">
   <strong>Question:</strong> A manufacturer claims a machine produces 20% defective items. A sample of 25 items is taken and 9 are defective. Test at the 5% level whether there is evidence the proportion has changed.<br><br>
   \(H_0: p = 0.2\), \(H_1: p \neq 0.2\) (two-tailed). \(\alpha/2 = 0.025\) in each tail.<br>
@@ -226,6 +291,24 @@
   \(P(X \geq 9) = 1 - P(X \leq 8) = 1 - 0.9532 = 0.0468\)<br>
   Compare with \(\alpha/2 = 0.025\): \(0.0468 > 0.025\)<br>
   <strong>Do not reject \(H_0\).</strong> "There is insufficient evidence at the 5% significance level to suggest the proportion of defective items has changed."
+</div>
+
+<h2>14. Interpreting results honestly</h2>
+<ul>
+  <li>The significance level must be chosen <strong>before</strong> the data are examined.</li>
+  <li>Lowering the level from 5% to 1% demands stronger evidence and makes rejection harder.</li>
+  <li>A result significant at 5% but not at 1% has a p-value between 0.01 and 0.05.</li>
+  <li>Running many tests at the 5% level on data with no real effect will still produce false positives — about 1 in every 20.</li>
+</ul>
+
+<h2>15. Writing the Conclusion — Template</h2>
+<div class="definition">
+  <strong>Rejecting \(H_0\):</strong> "There is sufficient evidence at the [x]% significance level to reject \(H_0\) and to suggest that [interpret \(H_1\) in context]."<br><br>
+  <strong>Not rejecting \(H_0\):</strong> "There is insufficient evidence at the [x]% significance level to reject \(H_0\). There is no significant evidence that [interpret \(H_1\) in context]."
+</div>
+
+<div class="exam-tip">
+  <strong>Exam Tip:</strong> Never say "accept \(H_0\)" — always say "do not reject \(H_0\)" or "there is insufficient evidence to reject \(H_0\)". You cannot prove a null hypothesis true.
 </div>
 
 </div>

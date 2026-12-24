@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>S1: Statistical Sampling</h1>
 
 <h2>1. Population, Census and Sample</h2>
-
 <div class="definition">
   <strong>Population:</strong> The entire group of individuals or items being studied. A population can be finite (e.g. all students in a school) or infinite (e.g. all possible tosses of a coin).
 </div>
@@ -71,7 +74,6 @@
 </div>
 
 <h2>2. Sampling Frames and Key Terms</h2>
-
 <div class="definition">
   <strong>Sampling frame:</strong> A complete list of all members of the population from which a sample can be drawn (e.g. an electoral register, school roll).
 </div>
@@ -83,7 +85,6 @@
 </ul>
 
 <h2>3. Sampling Methods</h2>
-
 <h3>Simple Random Sampling</h3>
 <p>Every member of the population has an <strong>equally likely</strong> chance of being selected. Requires a complete sampling frame. Each member is given a number; numbers are generated randomly (random number table or calculator).</p>
 <ul>
@@ -161,19 +162,62 @@
   <li><strong>Disadvantage:</strong> Non-random selection within quotas introduces bias; not truly random.</li>
 </ul>
 
-<h2>4. Summary Table — Advantages and Disadvantages</h2>
+<h2>4. Sampling methods in detail</h2>
+<p>The very first decision any statistician faces is what to count. A <em>population</em> is the entire set of individuals (people, machines, measurements, events, …) about which we want to draw a conclusion; a <em>sample</em> is a subset of that population actually inspected. Because populations are usually too large, too expensive, or simply impossible to examine in full, nearly all real-world statistics is sample-based.</p>
+
+<div class="definition">
+<strong>Population and sample.</strong> A <em>population</em> is the complete collection of items of interest — every registered voter, every bolt manufactured on a shift, every egg laid by a flock. A <em>sample</em> is any subset of the population actually observed. A statistic computed from a sample (e.g. the sample mean \(\bar{x}\)) is an <em>estimate</em> of the corresponding population quantity (e.g. the population mean \(\mu\)).
+</div>
+
+<p>A sample is only useful if it is <em>representative</em>: the characteristics of the sample mirror those of the population. A sample that systematically over- or under-represents some group is called <em>biased</em>. Good sampling design minimises bias; poor design produces numbers that, no matter how carefully analysed, describe something other than the population of interest.</p>
+
+<div class="definition">
+<strong>Bias and sampling error.</strong> <em>Bias</em> is a systematic tendency for a sampling method to favour certain kinds of outcome, producing estimates that are wrong on average. <em>Sampling error</em> is the random variation between one sample and another drawn by the same method from the same population — even a perfect method will not give identical samples each time. Bias is structural and does not shrink with larger samples; sampling error does.
+</div>
+
+<h3>Simple random sampling</h3>
+
+<p>The gold standard: every member of the population is equally likely to be selected, and every sample of a given size is equally likely to arise. In practice one numbers the population 1 to \(N\), then uses a random-number generator (or table) to pick \(n\) distinct numbers without replacement.</p>
+
+<div class="definition">
+<strong>Simple random sample.</strong> A sample of size \(n\) from a population of size \(N\) such that every possible sample of size \(n\) has the same probability, \(1\big/\binom{N}{n}\), of being chosen. In particular, each individual has probability \(n/N\) of being in the sample, and selections are made without replacement.
+</div>
+
+<h3>Systematic sampling</h3>
+
+<p>Order the population 1 to \(N\) (e.g. by a list), choose a starting point at random in the first \(k\) items, then select every \(k\)th item thereafter. Typically \(k = \lfloor N/n \rfloor\).</p>
+
+<h3>Stratified sampling</h3>
+
+<p>Divide the population into non-overlapping <em>strata</em> (e.g. age bands, school year groups, male/female). Take a simple random sample from each stratum, sized in proportion to the stratum's share of the population: from a stratum of size \(N_i\) in a population of size \(N\), take \(n_i = n\cdot N_i/N\).</p>
+
+<div class="definition">
+<strong>Stratified sampling.</strong> The population is partitioned into mutually exclusive strata. Independent simple random samples are drawn from each stratum, with sample sizes proportional to stratum sizes. Stratified sampling reduces sampling error whenever the strata are internally homogeneous but differ between one another.
+</div>
+
+<h3>Cluster sampling</h3>
+
+<p>The population is split into <em>clusters</em> (e.g. schools, neighbourhoods); a random selection of clusters is taken, and every individual within the chosen clusters is surveyed (or a further sample is taken within each). Cheap in time and travel but usually gives a larger sampling error than a simple random sample of the same size.</p>
+
+<h3>Opportunity and quota sampling</h3>
+
+<p><em>Opportunity sampling</em> (also called convenience sampling) takes whoever is readily available — the first 30 people out of the school gate, say. <em>Quota sampling</em> sets targets for sub-groups (e.g. "20 men, 20 women") and fills each quota by convenience. Both are <em>non-random</em>, quick, and cheap, but notoriously prone to bias because the interviewer (consciously or not) selects the sample.</p>
 
 <table>
-  <tr><th>Method</th><th>Requires sampling frame?</th><th>Advantages</th><th>Disadvantages</th></tr>
-  <tr><td>Simple Random</td><td>Yes</td><td>Unbiased; each member has equal chance</td><td>Requires complete list; impractical for large populations</td></tr>
-  <tr><td>Systematic</td><td>Yes</td><td>Simple to carry out; spread across population</td><td>Periodic bias possible; requires ordered list</td></tr>
-  <tr><td>Stratified</td><td>Yes (per stratum)</td><td>Proportional representation of subgroups; more accurate for heterogeneous populations</td><td>More complex; need to know stratum sizes</td></tr>
-  <tr><td>Opportunity</td><td>No</td><td>Very quick and cheap; easy to implement</td><td>Highly biased; not representative</td></tr>
-  <tr><td>Quota</td><td>No</td><td>Ensures subgroup representation without sampling frame</td><td>Non-random within quotas; interviewer bias</td></tr>
+<tr><th>Method</th><th>How it works</th><th>Advantages</th><th>Disadvantages</th></tr>
+<tr><td>Simple random</td><td>Each unit equally likely, chosen by random numbers.</td><td>Unbiased; simple theory.</td><td>Requires full sampling frame; may miss small strata by chance.</td></tr>
+<tr><td>Systematic</td><td>Every \(k\)th unit after a random start.</td><td>Easy to implement; spreads sample across the list.</td><td>Periodicity in the list can bias results.</td></tr>
+<tr><td>Stratified</td><td>Proportional random samples from each stratum.</td><td>Guarantees coverage of subgroups; reduces sampling error.</td><td>Strata must be identified; more planning needed.</td></tr>
+<tr><td>Cluster</td><td>Random clusters chosen; all (or a sample) within.</td><td>Cheap when population is geographically spread.</td><td>Larger sampling error; clusters may be atypical.</td></tr>
+<tr><td>Opportunity</td><td>Take whoever is to hand.</td><td>Fast, cheap, minimal planning.</td><td>Highly biased; no valid inferences about the population.</td></tr>
+<tr><td>Quota</td><td>Fill targets by convenience within sub-groups.</td><td>Balanced sub-groups; quick.</td><td>Interviewer selects — non-random, biased.</td></tr>
 </table>
 
-<h2>5. Bias in Sampling</h2>
+<div class="exam-tip">
+<strong>Exam tip — justify the choice of sampling method.</strong> Questions often ask "state one advantage and one disadvantage" of a named method, or "explain why this sample may not be representative". Good answers identify the <em>mechanism</em> of bias: e.g. "asking shoppers at 10 am on a Tuesday over-represents retirees and stay-at-home parents". Do not simply write "it's biased" — say <em>how</em>.
+</div>
 
+<h2>5. Bias in Sampling</h2>
 <div class="definition">
   <strong>Bias:</strong> A systematic error that causes the sample to be unrepresentative of the population. A biased sample consistently over- or under-estimates the true value.
 </div>
@@ -189,8 +233,12 @@
   <strong>Exam Tip:</strong> In context questions, identify <em>why</em> a sampling method is biased. For example, "standing outside a gym to survey exercise habits" would over-represent frequent exercisers.
 </div>
 
-<h2>6. Choosing and Justifying a Sampling Method</h2>
+<h2>6. Sampling variability</h2>
+<p>Different samples from the same population give different results (p22). Two researchers taking independent random samples and obtaining different means have not made an error — that variation is inherent.</p>
 
+<p>Larger samples give more reliable estimates: the standard deviation of the sample mean is \(\dfrac{\sigma}{\sqrt{n}}\), so <strong>quadrupling</strong> the sample size halves it. Note that increasing the sample size reduces <em>variability</em> but does nothing about <em>bias</em> — a badly designed large sample is still badly designed.</p>
+
+<h2>7. Choosing and Justifying a Sampling Method</h2>
 <p>Exam questions often ask you to: (a) identify the sampling method used, or (b) suggest an appropriate method and give a reason.</p>
 
 <ul>
@@ -208,6 +256,34 @@
   Machine C: \(\frac{500}{2000} \times 40 = 10\)<br>
   Total: \(16 + 14 + 10 = 40\) ✓
 </div>
+
+<h2>8. The large data set</h2>
+<p>Pearson publishes a large data set of weather records from the Met Office. Exam questions can use extracts from it, and students who know the data have an advantage.</p>
+<table>
+  <tr><th>Feature</th><th>Detail</th></tr>
+  <tr><td>UK stations</td><td>Camborne, Heathrow, Hurn, Leeming and Leuchars</td></tr>
+  <tr><td>Overseas stations</td><td>Beijing, Jacksonville and Perth</td></tr>
+  <tr><td>Dates</td><td>May to October, in 1987 and in 2015</td></tr>
+  <tr><td>Variables</td><td>Daily mean temperature, total rainfall, total sunshine, wind speed and direction, maximum gust, humidity, cloud cover, visibility and pressure. The overseas stations have fewer variables</td></tr>
+</table>
+<ul>
+  <li>Rainfall is recorded in millimetres. "tr" means a <strong>trace</strong>, which is less than 0.05 mm. Treat it as 0 in calculations.</li>
+  <li>"n/a" means that there is no reading. You must clean the data before you use it.</li>
+  <li>Cloud cover is measured in oktas (eighths of the sky), from 0 to 8, so it is discrete.</li>
+  <li>Perth is in the southern hemisphere, so May to October is its autumn, winter and early spring.</li>
+  <li>The data only covers six months of two years. Do not use it to make claims about a whole year or about other places.</li>
+</ul>
+<div class="exam-tip">Work with the real spreadsheet at least once. Take a sample from it, find the mean and standard deviation, and look for missing values.</div>
+
+<h2>9. Summary Table — Advantages and Disadvantages</h2>
+<table>
+  <tr><th>Method</th><th>Requires sampling frame?</th><th>Advantages</th><th>Disadvantages</th></tr>
+  <tr><td>Simple Random</td><td>Yes</td><td>Unbiased; each member has equal chance</td><td>Requires complete list; impractical for large populations</td></tr>
+  <tr><td>Systematic</td><td>Yes</td><td>Simple to carry out; spread across population</td><td>Periodic bias possible; requires ordered list</td></tr>
+  <tr><td>Stratified</td><td>Yes (per stratum)</td><td>Proportional representation of subgroups; more accurate for heterogeneous populations</td><td>More complex; need to know stratum sizes</td></tr>
+  <tr><td>Opportunity</td><td>No</td><td>Very quick and cheap; easy to implement</td><td>Highly biased; not representative</td></tr>
+  <tr><td>Quota</td><td>No</td><td>Ensures subgroup representation without sampling frame</td><td>Non-random within quotas; interviewer bias</td></tr>
+</table>
 
 </div>
 <script>

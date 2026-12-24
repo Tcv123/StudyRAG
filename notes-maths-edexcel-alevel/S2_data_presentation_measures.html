@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>S2: Data Presentation and Measures</h1>
 
 <h2>1. Types of Data</h2>
-
 <table>
   <tr><th>Type</th><th>Description</th><th>Examples</th></tr>
   <tr><td>Qualitative (Categorical)</td><td>Non-numerical; describes categories</td><td>Colour, gender, blood type</td></tr>
@@ -56,7 +59,6 @@
 </table>
 
 <h2>2. Frequency Tables and Grouped Data</h2>
-
 <p>A <strong>frequency table</strong> lists each value (or class) and the number of times it occurs.</p>
 <p>For <strong>grouped continuous data</strong>, use class intervals. The <strong>midpoint</strong> of each class is used to estimate the mean:</p>
 <div class="equation">$$\bar{x} = \frac{\sum f x}{\sum f}$$</div>
@@ -75,7 +77,6 @@
 </div>
 
 <h2>3. Histograms</h2>
-
 <div class="definition">
   <strong>Histogram rule:</strong> In a histogram, the <strong>area</strong> of each bar is proportional to the frequency, NOT the height. The y-axis shows <strong>frequency density</strong>:
   $$\text{Frequency Density} = \frac{\text{Frequency}}{\text{Class Width}}$$
@@ -126,12 +127,11 @@
 </svg>
 
 <h2>4. Cumulative Frequency and Box Plots</h2>
-
 <p>A <strong>cumulative frequency graph</strong> (ogive) plots cumulative frequency against the <strong>upper class boundary</strong>. From it, read off:</p>
 <ul>
-  <li><strong>Median (Q2):</strong> at the \(\frac{n}{2}\)th value</li>
-  <li><strong>Lower quartile (Q1):</strong> at the \(\frac{n}{4}\)th value</li>
-  <li><strong>Upper quartile (Q3):</strong> at the \(\frac{3n}{4}\)th value</li>
+  <li><strong>Median:</strong> at the \(\frac{n}{2}\)th value</li>
+  <li><strong>Lower quartile:</strong> at the \(\frac{n}{4}\)th value</li>
+  <li><strong>Upper quartile:</strong> at the \(\frac{3n}{4}\)th value</li>
   <li><strong>IQR:</strong> \(Q_3 - Q_1\)</li>
 </ul>
 
@@ -167,8 +167,82 @@
   <text x="270" y="20" text-anchor="middle" font-size="13" fill="#1e3a5f" font-weight="600">Box Plot with Outlier</text>
 </svg>
 
-<h2>5. Measures of Central Tendency</h2>
+<h2>5. Draw and read statistical diagrams</h2>
+<p>Before choosing a statistical technique we must classify the data. The basic split is <em>qualitative</em> (categorical — colour, brand, response "yes/no/maybe") versus <em>quantitative</em> (numerical), with numerical data further split into <em>discrete</em> (counts; values in a separate list, e.g. number of siblings) and <em>continuous</em> (measurements; any real value in an interval, e.g. height in cm).</p>
 
+<table>
+<tr><th>Type</th><th>Examples</th><th>Typical display</th></tr>
+<tr><td>Qualitative (categorical)</td><td>Blood type, car colour, brand preference.</td><td>Bar chart; pie chart.</td></tr>
+<tr><td>Discrete numerical</td><td>Number of children; dice score; goals scored.</td><td>Bar chart; vertical line chart.</td></tr>
+<tr><td>Continuous numerical</td><td>Height, mass, reaction time, temperature.</td><td>Histogram; cumulative frequency curve; box plot.</td></tr>
+</table>
+
+<h3>Frequency tables</h3>
+
+<p>An <em>ungrouped</em> frequency table lists each distinct value against the number of times it occurs. A <em>grouped</em> frequency table bundles continuous values (or discrete values with a wide range) into class intervals such as \(10 \le x < 15\).</p>
+
+<h3>Histograms</h3>
+
+<p>For continuous grouped data, a <em>histogram</em> displays frequency so that <strong>area is proportional to frequency</strong>. When class widths differ, plotting raw frequency distorts the picture; instead plot <em>frequency density</em>:</p>
+
+<div class="definition">
+<strong>Frequency density.</strong> For a class of frequency \(f\) and width \(w\),
+$$ \text{frequency density} = \frac{f}{w}. $$
+The area of each bar (density \(\times\) width) equals the frequency of the class. Total area equals total frequency.
+</div>
+
+<svg viewBox="0 0 500 220" width="100%" style="max-width:520px;display:block;margin:10px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;">
+  <line x1="60" y1="180" x2="470" y2="180" stroke="#1e3a5f" stroke-width="1.5"/>
+  <line x1="60" y1="20"  x2="60"  y2="180" stroke="#1e3a5f" stroke-width="1.5"/>
+  <rect x="60"  y="130" width="60"  height="50"  fill="#93c5fd" stroke="#1e3a5f"/>
+  <rect x="120" y="70"  width="60"  height="110" fill="#60a5fa" stroke="#1e3a5f"/>
+  <rect x="180" y="40"  width="90"  height="140" fill="#3b82f6" stroke="#1e3a5f"/>
+  <rect x="270" y="100" width="120" height="80"  fill="#2563eb" stroke="#1e3a5f"/>
+  <rect x="390" y="150" width="60"  height="30"  fill="#1d4ed8" stroke="#1e3a5f"/>
+  <text x="220" y="205" font-size="11" fill="#1e3a5f" text-anchor="middle">class boundaries (unequal widths)</text>
+  <text x="30"  y="100" font-size="11" fill="#1e3a5f" transform="rotate(-90 30,100)">frequency density</text>
+</svg>
+
+<h3>Cumulative frequency curves</h3>
+
+<p>Plot the <em>upper</em> class boundary (horizontal) against <em>cumulative frequency</em> (vertical); join with a smooth curve. From the curve one reads off the median (at \(N/2\)), quartiles (at \(N/4\) and \(3N/4\)) and any percentile.</p>
+
+<h3>Box-and-whisker plots</h3>
+
+<p>A compact summary of a distribution in five numbers.</p>
+
+<div class="definition">
+<strong>Five-number summary.</strong> For a data set ordered from smallest to largest:
+<ul>
+  <li>Minimum \(x_{\min}\);</li>
+  <li>Lower quartile \(Q_1\) (25th percentile);</li>
+  <li>Median \(Q_2\) (50th percentile);</li>
+  <li>Upper quartile \(Q_3\) (75th percentile);</li>
+  <li>Maximum \(x_{\max}\).</li>
+</ul>
+A <em>box plot</em> draws a box from \(Q_1\) to \(Q_3\) with a line at the median and "whiskers" extending to the extreme non-outlier values; outliers are shown as isolated points.
+</div>
+
+<svg viewBox="0 0 500 120" width="100%" style="max-width:520px;display:block;margin:10px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;">
+  <line x1="40" y1="90" x2="460" y2="90" stroke="#1e3a5f" stroke-width="1.5"/>
+  <line x1="70"  y1="60" x2="70"  y2="80" stroke="#1e3a5f"/>
+  <line x1="70"  y1="70" x2="170" y2="70" stroke="#1e3a5f"/>
+  <rect x="170" y="45" width="180" height="50" fill="#93c5fd" stroke="#1e3a5f"/>
+  <line x1="250" y1="45" x2="250" y2="95" stroke="#dc2626" stroke-width="2"/>
+  <line x1="350" y1="70" x2="430" y2="70" stroke="#1e3a5f"/>
+  <line x1="430" y1="60" x2="430" y2="80" stroke="#1e3a5f"/>
+  <text x="70"  y="115" font-size="11" fill="#1e3a5f" text-anchor="middle">min</text>
+  <text x="170" y="115" font-size="11" fill="#1e3a5f" text-anchor="middle">Q1</text>
+  <text x="250" y="115" font-size="11" fill="#dc2626" text-anchor="middle">median</text>
+  <text x="350" y="115" font-size="11" fill="#1e3a5f" text-anchor="middle">Q3</text>
+  <text x="430" y="115" font-size="11" fill="#1e3a5f" text-anchor="middle">max</text>
+</svg>
+
+<h3>Scatter diagrams and bivariate data</h3>
+
+<p>Bivariate data records two variables \(x\) and \(y\) for each observation. A <em>scatter diagram</em> plots one point per observation; the overall pattern reveals <em>correlation</em> — the tendency for \(y\) to increase or decrease with \(x\).</p>
+
+<h2>6. Measures of Central Tendency</h2>
 <table>
   <tr><th>Measure</th><th>Definition</th><th>When to use</th></tr>
   <tr><td>Mean \(\bar{x}\)</td><td>Sum of all values ÷ number of values</td><td>Symmetric data; no extreme outliers</td></tr>
@@ -180,8 +254,51 @@
 <div class="equation">$$\bar{x} = \frac{\sum fx}{\sum f}$$</div>
 <p><strong>Mean from grouped data:</strong> use midpoints for \(x\) in the formula above.</p>
 
-<h2>6. Measures of Spread</h2>
+<h2>7. Worked example: grouped data</h2>
+<p>A <em>measure of location</em> (or measure of central tendency) summarises a distribution by a single typical value.</p>
 
+<div class="definition">
+<strong>Mean, median, mode.</strong>
+<ul>
+  <li><strong>Mean</strong> \(\bar{x} = \dfrac{1}{n}\sum x_i\). Uses every value; sensitive to outliers.</li>
+  <li><strong>Median</strong>: the middle value when data are ordered (for \(n\) odd) or the mean of the two middle values (for \(n\) even). Robust to outliers.</li>
+  <li><strong>Mode</strong>: the most frequent value (for grouped data, the <em>modal class</em>). A distribution may have no mode, one mode, or several.</li>
+</ul>
+</div>
+
+<p>For grouped frequency data with class midpoints \(x_i\) and frequencies \(f_i\), the mean is estimated by</p>
+
+<div class="equation">
+\( \bar{x} = \dfrac{\sum f_i x_i}{\sum f_i}. \)
+</div>
+
+<p>The median of grouped data is found from a cumulative frequency curve or by linear interpolation within the median class. The modal class is simply the class of highest frequency density (use density, not raw frequency, when class widths differ).</p>
+
+<div class="example">
+<h3>Worked example: Mean and median of grouped data</h3>
+<p>The table shows the mass (kg) of 60 parcels.</p>
+<table>
+<tr><th>Mass \(m\) (kg)</th><th>\(0 \le m < 2\)</th><th>\(2 \le m < 4\)</th><th>\(4 \le m < 6\)</th><th>\(6 \le m < 10\)</th></tr>
+<tr><td>Frequency</td><td>12</td><td>20</td><td>18</td><td>10</td></tr>
+</table>
+<p>Estimate the mean mass and the median mass.</p>
+<pre>
+<span class="ln">1.</span>  Midpoints x: 1, 3, 5, 8.    Frequencies f: 12, 20, 18, 10.
+<span class="ln">2.</span>  Σf  = 12 + 20 + 18 + 10 = 60.
+<span class="ln">3.</span>  Σfx = 12·1 + 20·3 + 18·5 + 10·8
+<span class="ln">4.</span>      = 12 + 60 + 90 + 80 = 242.
+<span class="ln">5.</span>  Mean  x̄ = Σfx / Σf = 242 / 60 ≈ 4.03 kg.
+<span class="ln">6.</span>
+<span class="ln">7.</span>  Median: N/2 = 30; cumulative frequencies are 12, 32, 50, 60.
+<span class="ln">8.</span>  The 30th value lies in the class 2 ≤ m &lt; 4  (where cum.freq jumps 12 → 32).
+<span class="ln">9.</span>  Linear interpolation in that class:
+<span class="ln">10.</span>   median ≈ 2 + ( (30 − 12)/20 )·(4 − 2)
+<span class="ln">11.</span>          = 2 + (18/20)·2
+<span class="ln">12.</span>          = 2 + 1.8 = 3.8 kg.
+</pre>
+</div>
+
+<h2>8. Measures of Spread</h2>
 <h3>Range and Interquartile Range</h3>
 <div class="equation">$$\text{Range} = x_{\max} - x_{\min} \qquad \text{IQR} = Q_3 - Q_1$$</div>
 
@@ -201,8 +318,47 @@
   \(\sigma = \sqrt{11} \approx 3.317\)
 </div>
 
-<h2>7. Coding</h2>
+<h2>9. Worked example: standard deviation</h2>
+<p>A measure of location is only half the story: two samples can share the same mean yet have very different variability. Measures of spread quantify how stretched-out a distribution is.</p>
 
+<div class="definition">
+<strong>Range, interquartile range, variance, standard deviation.</strong>
+<ul>
+  <li><strong>Range</strong> \(= x_{\max} - x_{\min}\). Very sensitive to outliers.</li>
+  <li><strong>Interquartile range</strong> \(\text{IQR} = Q_3 - Q_1\). Contains the middle 50%; robust.</li>
+  <li><strong>Variance</strong> \(\sigma^2 = \dfrac{1}{n}\sum (x_i - \mu)^2 = \dfrac{\sum x_i^2}{n} - \mu^2\). Average squared deviation.</li>
+  <li><strong>Standard deviation</strong> \(\sigma = \sqrt{\sigma^2}\). Same units as the data.</li>
+</ul>
+</div>
+
+<p>The identity \(\sum(x_i - \mu)^2 = \sum x_i^2 - n\mu^2\) underpins the calculator-friendly formulae</p>
+
+<div class="equation">
+\( \sigma^2 = \dfrac{\sum x_i^2}{n} - \bar{x}^2, \qquad \sigma^2_{\text{grouped}} = \dfrac{\sum f_i x_i^2}{\sum f_i} - \bar{x}^2. \)
+</div>
+
+<p>Modern A-level students rarely compute \(\sigma\) by hand: enter the data in a calculator's statistics mode and read \(\sigma_n\) (population standard deviation) or \(\sigma_{n-1} = s\) (sample standard deviation, divides by \(n-1\)). Read the question to see which one it needs. In your own working, be clear which you used.</p>
+
+<div class="example">
+<h3>Worked example: Standard deviation from raw data</h3>
+<p>Seven reaction times (seconds): 0.28, 0.31, 0.29, 0.35, 0.27, 0.33, 0.30. Find the mean and standard deviation.</p>
+<pre>
+<span class="ln">1.</span>  n = 7.
+<span class="ln">2.</span>  Σx  = 0.28 + 0.31 + 0.29 + 0.35 + 0.27 + 0.33 + 0.30 = 2.13.
+<span class="ln">3.</span>  x̄   = 2.13 / 7 = 0.30428... ≈ 0.3043 s.
+<span class="ln">4.</span>  Σx² = 0.0784 + 0.0961 + 0.0841 + 0.1225 + 0.0729 + 0.1089 + 0.0900
+<span class="ln">5.</span>      = 0.6529.
+<span class="ln">6.</span>  σ²  = Σx²/n − x̄²
+<span class="ln">7.</span>      = 0.6529/7 − (0.30428...)²
+<span class="ln">8.</span>      = 0.09327 − 0.09259
+<span class="ln">9.</span>      = 0.000679 (approx).
+<span class="ln">10.</span> σ  = √0.000679 ≈ 0.0261 s.
+<span class="ln">11.</span>
+<span class="ln">12.</span> Answer: mean ≈ 0.304 s, standard deviation ≈ 0.026 s.
+</pre>
+</div>
+
+<h2>10. Coding</h2>
 <p>Coding simplifies calculations by transforming the data. If \(y = \frac{x - a}{b}\) then:</p>
 <div class="equation">$$\bar{y} = \frac{\bar{x} - a}{b} \qquad \sigma_y = \frac{\sigma_x}{b}$$</div>
 <p>Note: subtracting a constant \(a\) shifts the mean but does NOT affect the standard deviation. Dividing by \(b\) scales both the mean and standard deviation.</p>
@@ -213,8 +369,7 @@
   \(\sigma_x = 10 \times 1.4 = 14\)
 </div>
 
-<h2>8. Outliers</h2>
-
+<h2>11. Outliers</h2>
 <div class="definition">
   A data point is an <strong>outlier</strong> if it lies more than \(1.5 \times \text{IQR}\) above \(Q_3\) or below \(Q_1\):
   $$\text{Outlier if } x > Q_3 + 1.5 \times \text{IQR} \quad \text{or} \quad x < Q_1 - 1.5 \times \text{IQR}$$
@@ -227,8 +382,48 @@
   Any value above 65 or below −7 is an outlier.
 </div>
 
-<h2>9. Skewness</h2>
+<h2>12. Worked example: outliers</h2>
+<div class="definition">
+<strong>Outlier (1.5 &times; IQR rule).</strong> A data value is flagged as an outlier if it lies more than \(1.5\) IQRs beyond the quartiles:
+$$ x < Q_1 - 1.5\cdot\text{IQR} \quad \text{or} \quad x > Q_3 + 1.5\cdot\text{IQR}. $$
+An alternative convention (sometimes used with approximately Normal data) is "more than 2 standard deviations from the mean", but the question will tell you which rule to use.
+</div>
 
+<div class="example">
+<h3>Worked example: Identifying outliers</h3>
+<p>A data set has \(Q_1 = 18\), \(Q_3 = 30\). Which of the values 5, 12, 40, 52 are outliers?</p>
+<pre>
+<span class="ln">1.</span>  IQR = 30 − 18 = 12.
+<span class="ln">2.</span>  1.5·IQR = 18.
+<span class="ln">3.</span>  Lower fence = Q1 − 18 = 18 − 18 = 0.
+<span class="ln">4.</span>  Upper fence = Q3 + 18 = 30 + 18 = 48.
+<span class="ln">5.</span>  Flag values outside [0, 48]:
+<span class="ln">6.</span>      5   — inside [0, 48], not an outlier.
+<span class="ln">7.</span>      12  — inside, not an outlier.
+<span class="ln">8.</span>      40  — inside, not an outlier.
+<span class="ln">9.</span>      52  — above 48, IS an outlier.
+<span class="ln">10.</span> Conclusion: 52 is the only outlier.
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — outliers are flagged, not deleted.</strong> Identifying a point as an outlier does not authorise you to discard it. Outliers may be genuine extreme observations (record floods, stellar athletes). Remove only when there is external evidence of an error (miscounting, faulty instrument); otherwise report the value and comment.
+</div>
+
+<h2>13. Cleaning data</h2>
+<p>Cleaning covers missing values, errors and outliers (D14).</p>
+
+<ul>
+  <li>An impossible value — an adult height recorded as 1750 cm — is a data-entry error and should be corrected or removed, with the reason stated.</li>
+  <li>A genuine extreme value should generally be <strong>kept</strong>: it is real information, and discarding it distorts the conclusions.</li>
+  <li>Missing data should be acknowledged, not silently ignored.</li>
+</ul>
+
+<div class="exam-tip">
+Removing an outlier requires <strong>justification</strong>. "It looked wrong" is not a reason; "it is physically impossible for an adult height" is.
+</div>
+
+<h2>14. Skewness</h2>
 <table>
   <tr><th>Skewness</th><th>Relationship</th><th>Distribution shape</th></tr>
   <tr><td>Positive (right) skew</td><td>Mean &gt; Median &gt; Mode</td><td>Tail extends to the right</td></tr>

@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>P3: Equations and Inequalities</h1>
 
 <h2>1. Simultaneous Equations</h2>
-
 <h3>Both Linear — Elimination Method</h3>
 <p>Multiply equations to make coefficients of one variable equal, then add or subtract to eliminate it.</p>
 
@@ -87,8 +90,44 @@
   <strong>Exam Tip:</strong> Always substitute from the <em>linear</em> equation into the <em>quadratic</em> — never the other way round, as this creates higher-degree equations. Give both \((x,y)\) pairs in your final answer.
 </div>
 
-<h2>2. Linear Inequalities</h2>
+<h2>2. Worked examples: simultaneous equations</h2>
+<p>Simultaneous equations have a solution set consisting of every pair (or \(n\)-tuple) that satisfies both (all) equations. Geometrically each equation is a curve; solutions are intersection points.</p>
 
+<h3>Linear / Linear Systems</h3>
+<p>Two methods: <strong>substitution</strong> (solve one equation for a variable, substitute into the other) and <strong>elimination</strong> (scale the equations and add/subtract to cancel a variable). Exactly one solution iff the two lines are not parallel.</p>
+
+<div class="example">
+<h3>Worked example: Linear/linear</h3>
+<p>Solve \(3x + 2y = 16\) and \(x - y = 2\).</p>
+<pre>
+<span class="ln">1.</span>  From (2):  x = y + 2.
+<span class="ln">2.</span>  Substitute:  3(y + 2) + 2y = 16
+<span class="ln">3.</span>              3y + 6 + 2y   = 16
+<span class="ln">4.</span>              5y             = 10
+<span class="ln">5.</span>              y              = 2,  x = 4.
+<span class="ln">6.</span>  Check:  3(4) + 2(2) = 16 ✓   and   4 − 2 = 2 ✓.
+</pre>
+<p>Geometrically, the lines \(3x+2y = 16\) and \(x-y=2\) intersect at \((4,2)\).</p>
+</div>
+
+<h3>Linear / Quadratic Systems</h3>
+<p>Substitute the linear equation into the quadratic to reduce to a single quadratic in one variable. Possibilities: two solutions (line is a secant — cuts the curve), one solution (line is tangent), no solutions (line misses the curve). The discriminant of the resulting quadratic tells you which case you are in.</p>
+
+<div class="example">
+<h3>Worked example: Linear/quadratic</h3>
+<p>Solve \(y = x^2 - 2x - 3\) and \(y = x - 3\). Interpret the result geometrically.</p>
+<pre>
+<span class="ln">1.</span>  x² − 2x − 3 = x − 3
+<span class="ln">2.</span>  x² − 3x     = 0
+<span class="ln">3.</span>  x(x − 3)    = 0
+<span class="ln">4.</span>  x = 0  or  x = 3.
+<span class="ln">5.</span>  Corresponding y:  y = 0 − 3 = −3;  y = 3 − 3 = 0.
+<span class="ln">6.</span>  ∴ intersection points: (0, −3) and (3, 0).
+</pre>
+<p>The line \(y = x-3\) crosses the parabola \(y = x^2 - 2x - 3\) at exactly these two points (two real solutions ⇒ line is a secant).</p>
+</div>
+
+<h2>3. Linear Inequalities</h2>
 <p>Solve like a linear equation, but <strong>reverse the inequality sign when multiplying or dividing by a negative number</strong>.</p>
 
 <div class="example">
@@ -127,8 +166,7 @@
   <li>Filled circle (\(\bullet\)) for \(\leq\) or \(\geq\)</li>
 </ul>
 
-<h2>3. Quadratic Inequalities</h2>
-
+<h2>4. Quadratic Inequalities</h2>
 <p>Solve by finding roots of the corresponding equation, then using the shape of the parabola to determine the solution set.</p>
 
 <div class="example">
@@ -151,8 +189,46 @@
   </ul>
 </div>
 
-<h2>4. Modulus (Absolute Value)</h2>
+<h2>5. Worked examples: inequalities</h2>
+<p>When manipulating inequalities, remember: multiplying or dividing both sides by a <em>negative</em> number <strong>reverses</strong> the inequality.</p>
 
+<h3>Linear Inequalities</h3>
+<p>Treat like a linear equation, but reverse the sign when multiplying/dividing by negatives.</p>
+<p>Example: \(3 - 2x &gt; 7\) ⇒ \(-2x &gt; 4\) ⇒ \(x &lt; -2\).</p>
+
+<h3>Quadratic Inequalities</h3>
+<p>Solve \(ax^2 + bx + c &gt; 0\) (or \(&lt;, \leq, \geq\)) in three steps:</p>
+<ol>
+  <li>Find the roots \(\alpha, \beta\) of \(ax^2 + bx + c = 0\).</li>
+  <li>Sketch the parabola (or draw a sign diagram) noting whether it opens up (\(a&gt;0\)) or down (\(a&lt;0\)).</li>
+  <li>Read off the \(x\)-values where the sketch lies above/below the \(x\)-axis as required.</li>
+</ol>
+
+<div class="example">
+<h3>Worked example: Quadratic inequality</h3>
+<p>Solve \(x^2 - x - 6 \leq 0\).</p>
+<pre>
+<span class="ln">1.</span>  Roots of x² − x − 6 = 0:  (x − 3)(x + 2) = 0  ⇒  x = −2, x = 3.
+<span class="ln">2.</span>  Parabola opens upwards (coefficient of x² is +1).
+<span class="ln">3.</span>  y ≤ 0 between the roots.
+<span class="ln">4.</span>  ∴ solution:  −2 ≤ x ≤ 3.
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — sign diagram for a quadratic inequality.</strong> Always sketch the parabola, even a rough one. A common error is to write \(x &lt; -2\) or \(x &gt; 3\) for \(x^2 - x - 6 \leq 0\) — that is the solution to the &gt; 0 version. The sketch prevents this inversion of the answer. Remember: <em>between the roots</em> for \(\leq 0\) (upward parabola), <em>outside the roots</em> for \(\geq 0\).
+</div>
+
+<h3>Modulus Inequalities</h3>
+<p>The modulus \(|x|\) means the non-negative value of \(x\). Useful equivalences:</p>
+<ul>
+  <li>\(|x| = a\) (\(a \geq 0\))  iff  \(x = a\) or \(x = -a\).</li>
+  <li>\(|x| \leq a\)  iff  \(-a \leq x \leq a\).</li>
+  <li>\(|x| \geq a\)  iff  \(x \leq -a\) or \(x \geq a\).</li>
+</ul>
+<p>Example: \(|2x - 1| &lt; 5\) ⇒ \(-5 &lt; 2x - 1 &lt; 5\) ⇒ \(-4 &lt; 2x &lt; 6\) ⇒ \(-2 &lt; x &lt; 3\).</p>
+
+<h2>6. Modulus (Absolute Value)</h2>
 <div class="definition">
   The <strong>modulus</strong> \(|x|\) gives the distance from \(x\) to zero:
   $$|x| = \begin{cases} x & \text{if } x \geq 0 \\ -x & \text{if } x < 0 \end{cases}$$
@@ -236,7 +312,7 @@
   <strong>Exam Tip:</strong> When solving modulus equations graphically, sketch \(y = |f(x)|\) and the horizontal line \(y = a\) to count intersections (i.e., how many solutions exist). For modulus of modulus — work inside out.
 </div>
 
-<h2>5. Common Mistakes to Avoid</h2>
+<h2>7. Common Mistakes to Avoid</h2>
 <table>
   <tr><th>Mistake</th><th>Correct approach</th></tr>
   <tr><td>Squaring both sides of a modulus equation without checking</td><td>Always verify solutions satisfy the original equation</td></tr>

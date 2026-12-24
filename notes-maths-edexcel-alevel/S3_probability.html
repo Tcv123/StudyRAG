@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>S3: Probability</h1>
 
 <h2>1. Basic Probability</h2>
-
 <div class="definition">
   $$P(A) = \frac{\text{number of favourable outcomes}}{\text{total number of equally likely outcomes}}$$
 </div>
@@ -63,7 +66,6 @@
 <p>where \(A'\) is the event "A does not happen".</p>
 
 <h2>2. Addition Rule</h2>
-
 <div class="definition">
   For any two events A and B:
   $$P(A \cup B) = P(A) + P(B) - P(A \cap B)$$
@@ -78,7 +80,6 @@
 </div>
 
 <h2>3. Independent Events</h2>
-
 <div class="definition">
   Events A and B are <strong>independent</strong> if knowing one occurred gives no information about the other:
   $$P(A \cap B) = P(A) \times P(B)$$
@@ -86,8 +87,24 @@
 
 <p>Equivalently, A and B are independent if and only if \(P(A|B) = P(A)\).</p>
 
-<h2>4. Conditional Probability</h2>
+<h2>4. Test for independence</h2>
+<div class="definition">
+Two events are <strong>independent</strong> if the occurrence of one does not affect the probability of the other:
+$$\mathrm{P}(A \cap B) = \mathrm{P}(A)\,\mathrm{P}(B)$$
+Equivalently, \(\mathrm{P}(A\mid B) = \mathrm{P}(A)\).
+</div>
 
+<div class="exam-tip">
+Mutually exclusive and independent are <strong>different, and generally incompatible</strong>. If \(A\) and \(B\) are mutually exclusive with non-zero probabilities, then knowing \(B\) happened tells you \(A\) definitely did not — so they cannot be independent. Assuming that "can't happen together" implies independence is a serious conceptual error.
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A machine has three independent components, each working with probability 0.9.
+$$\mathrm{P}(\text{all three work}) = 0.9^3 = 0.729$$
+$$\mathrm{P}(\text{at least one fails}) = 1 - 0.729 = 0.271$$
+</div>
+
+<h2>5. Conditional Probability</h2>
 <div class="definition">
   The probability of A given B has occurred:
   $$P(A|B) = \frac{P(A \cap B)}{P(B)} \qquad \text{where } P(B) > 0$$
@@ -99,8 +116,7 @@
   \(P(M|P) = \frac{8/30}{12/30} = \frac{8}{12} = \frac{2}{3}\)
 </div>
 
-<h2>5. Venn Diagrams</h2>
-
+<h2>6. Venn Diagrams</h2>
 <p>Venn diagrams represent events as overlapping circles within a rectangle (sample space).</p>
 
 <!-- SVG: Two-circle Venn diagram -->
@@ -133,8 +149,7 @@
   <li>\((A \cup B)'\): outside both circles (neither)</li>
 </ul>
 
-<h2>6. Tree Diagrams</h2>
-
+<h2>7. Tree Diagrams</h2>
 <p>Tree diagrams show all possible outcomes of sequential events. Multiply probabilities along branches; add probabilities for different paths to the same outcome.</p>
 
 <!-- SVG: Two-stage tree diagram -->
@@ -181,8 +196,78 @@
   \(P(R | L) = \frac{P(R \cap L)}{P(L)} = \frac{0.18}{0.25} = 0.72\)
 </div>
 
-<h2>7. Discrete Probability Distributions</h2>
+<h2>8. Worked examples: probability</h2>
+<p>A <em>random experiment</em> has an outcome that is not known in advance but is drawn from a known <em>sample space</em> \(S\). An <em>event</em> \(A\) is any subset of \(S\); its <em>probability</em> \(P(A)\) is a number satisfying Kolmogorov's axioms:</p>
 
+<div class="definition">
+<strong>Probability axioms.</strong>
+<ul>
+  <li>\(0 \le P(A) \le 1\) for every event \(A\).</li>
+  <li>\(P(S) = 1\) (something in the sample space is certain to happen).</li>
+  <li>For mutually exclusive events \(A, B\): \(P(A \cup B) = P(A) + P(B)\).</li>
+</ul>
+Consequences: \(P(\varnothing) = 0\); \(P(A') = 1 - P(A)\); for any \(A, B\), \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\).
+</div>
+
+<div class="definition">
+<strong>Independence and conditional probability.</strong> Events \(A\) and \(B\) are <em>independent</em> iff \(P(A \cap B) = P(A)\,P(B)\). The <em>conditional probability</em> of \(A\) given \(B\) (with \(P(B) > 0\)) is
+$$ P(A \mid B) = \dfrac{P(A \cap B)}{P(B)}. $$
+Independence is equivalent to \(P(A \mid B) = P(A)\): knowing \(B\) does not change the probability of \(A\).
+</div>
+
+<table>
+<tr><th>Relationship</th><th>Key identity</th></tr>
+<tr><td>Complement</td><td>\(P(A') = 1 - P(A)\)</td></tr>
+<tr><td>Union (general)</td><td>\(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)</td></tr>
+<tr><td>Union (mutually exclusive)</td><td>\(P(A \cup B) = P(A) + P(B)\)</td></tr>
+<tr><td>Intersection (independent)</td><td>\(P(A \cap B) = P(A)\,P(B)\)</td></tr>
+<tr><td>Conditional</td><td>\(P(A \mid B) = P(A \cap B)/P(B)\)</td></tr>
+<tr><td>Multiplicative</td><td>\(P(A \cap B) = P(B)\,P(A \mid B)\)</td></tr>
+</table>
+
+<p>Tree diagrams organise sequential experiments (e.g. two draws without replacement) and Venn diagrams organise set-theoretic combinations of events. Both are part of the A-level toolkit and often appear in the exam.</p>
+
+<div class="example">
+<h3>Worked example: Conditional probability from a table</h3>
+<p>A school has 100 students. 60 study Maths (M), 45 study Physics (P), 30 study both. A student is chosen at random.</p>
+<ol>
+  <li>Find \(P(M \cup P)\).</li>
+  <li>Find \(P(M \mid P)\).</li>
+  <li>Are \(M\) and \(P\) independent?</li>
+</ol>
+<pre>
+<span class="ln">1.</span>  P(M) = 60/100 = 0.60.
+<span class="ln">2.</span>  P(P) = 45/100 = 0.45.
+<span class="ln">3.</span>  P(M ∩ P) = 30/100 = 0.30.
+<span class="ln">4.</span>
+<span class="ln">5.</span>  (a)  P(M ∪ P) = P(M) + P(P) − P(M ∩ P)
+<span class="ln">6.</span>               = 0.60 + 0.45 − 0.30 = 0.75.
+<span class="ln">7.</span>  (b)  P(M | P) = P(M ∩ P)/P(P) = 0.30/0.45 = 2/3 ≈ 0.667.
+<span class="ln">8.</span>  (c)  If independent, P(M ∩ P) would equal P(M)·P(P) = 0.60·0.45 = 0.27.
+<span class="ln">9.</span>       Observed P(M ∩ P) = 0.30 ≠ 0.27.
+<span class="ln">10.</span>      So M and P are NOT independent; knowing a student studies Physics raises
+<span class="ln">11.</span>      the chance they also study Maths.
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: Tree diagram, drawing without replacement</h3>
+<p>A bag contains 5 red and 3 blue balls. Two balls are drawn at random without replacement. Find the probability that (a) both are red, (b) exactly one is red.</p>
+<pre>
+<span class="ln">1.</span>  First draw:  P(R) = 5/8,  P(B) = 3/8.
+<span class="ln">2.</span>  Second draw is conditional on first:
+<span class="ln">3.</span>     If first R:  P(R|R) = 4/7,  P(B|R) = 3/7.
+<span class="ln">4.</span>     If first B:  P(R|B) = 5/7,  P(B|B) = 2/7.
+<span class="ln">5.</span>
+<span class="ln">6.</span>  (a)  P(R, R) = (5/8)·(4/7) = 20/56 = 5/14.
+<span class="ln">7.</span>
+<span class="ln">8.</span>  (b)  P(exactly one R) = P(R, B) + P(B, R)
+<span class="ln">9.</span>                        = (5/8)(3/7) + (3/8)(5/7)
+<span class="ln">10.</span>                       = 15/56 + 15/56 = 30/56 = 15/28.
+</pre>
+</div>
+
+<h2>9. Discrete Probability Distributions</h2>
 <p>A <strong>probability distribution</strong> lists each value of a discrete random variable \(X\) with its probability \(P(X = x)\). All probabilities must sum to 1:</p>
 <div class="equation">$$\sum_{\text{all } x} P(X = x) = 1$$</div>
 
@@ -200,8 +285,7 @@
 
 <div class="exam-tip"><strong>Exam tip:</strong> You need to build and use probability distributions, but finding the mean and variance of a discrete random variable is not in the A-level Mathematics specification. It belongs to Further Mathematics.</div>
 
-<h2>8. Key Formulae Summary</h2>
-
+<h2>10. Key Formulae Summary</h2>
 <table>
   <tr><th>Formula</th><th>Meaning</th></tr>
   <tr><td>\(P(A') = 1 - P(A)\)</td><td>Complement rule</td></tr>

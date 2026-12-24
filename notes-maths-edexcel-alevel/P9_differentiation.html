@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>P9: Differentiation (Year 1)</h1>
 
 <h2>1. Differentiation from First Principles</h2>
-
 <div class="definition">
   <strong>Definition of the Derivative:</strong>
   $$f'(x) = \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}$$
@@ -113,8 +116,57 @@
   <strong>Exam Tip:</strong> First principles questions appear regularly. Always expand \(f(x+h)\), subtract \(f(x)\), divide by \(h\), cancel the \(h\) factor, then take the limit. Edexcel may ask this for \(x^2\), \(x^3\), \(\frac{1}{x}\), or \(\sqrt{x}\).
 </div>
 
-<h2>2. Standard Differentiation Rules</h2>
+<h2>2. Worked examples: first principles</h2>
+<div class="definition">
+<strong>Derivative (first principles).</strong> The <em>derivative</em> of \(f\) at \(x\), written \(f'(x)\) or \(\dfrac{dy}{dx}\), is the limit
+$$ f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}, $$
+provided this limit exists. If it does, \(f\) is said to be <em>differentiable</em> at \(x\). The function \(f'\) that sends each \(x\) to this value is the <em>derivative function</em>.
+</div>
 
+<p>Three equivalent notations are used interchangeably: \(f'(x)\) (Lagrange), \(\dfrac{dy}{dx}\) (Leibniz), and \(\dot y\) (Newton, usually reserved for derivatives with respect to time). Each has its place: Leibniz is best for the chain rule; Lagrange is concise; Newton is standard in mechanics.</p>
+
+<div class="example">
+<h3>Worked example: Derive d/dx(x²) = 2x from first principles</h3>
+<pre>
+<span class="ln">1.</span>  Let f(x) = x². Apply the definition:
+<span class="ln">2.</span>     f'(x) = lim_(h→0) [f(x + h) − f(x)] / h
+<span class="ln">3.</span>           = lim_(h→0) [(x + h)² − x²] / h.
+<span class="ln">4.</span>  Expand the numerator:
+<span class="ln">5.</span>     (x + h)² − x² = x² + 2xh + h² − x² = 2xh + h².
+<span class="ln">6.</span>  Divide by h (valid while h ≠ 0):
+<span class="ln">7.</span>     (2xh + h²) / h = 2x + h.
+<span class="ln">8.</span>  Take the limit h → 0:
+<span class="ln">9.</span>     lim_(h→0) (2x + h) = 2x.
+<span class="ln">10.</span> ∴ d/dx(x²) = 2x.
+
+<span class="cm">// The same procedure gives d/dx(x³) = 3x² and, by induction, d/dx(xⁿ) = n x^(n−1)</span>
+<span class="cm">// for every positive integer n. The binomial theorem generalises it to all real n.</span>
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: General power rule for small n</h3>
+<p>Show d/dx(x³) = 3x² from first principles.</p>
+<pre>
+<span class="ln">1.</span>  f(x) = x³, so f(x + h) = (x + h)³.
+<span class="ln">2.</span>  Expand by the binomial theorem:
+<span class="ln">3.</span>     (x + h)³ = x³ + 3x²h + 3xh² + h³.
+<span class="ln">4.</span>  Subtract f(x) and divide by h:
+<span class="ln">5.</span>     [f(x + h) − f(x)] / h = (3x²h + 3xh² + h³) / h
+<span class="ln">6.</span>                            = 3x² + 3xh + h².
+<span class="ln">7.</span>  Let h → 0:  every term with an h vanishes.
+<span class="ln">8.</span>     f'(x) = 3x².
+
+<span class="cm">// The general formula d/dx(xⁿ) = n x^(n−1) follows because in (x + h)ⁿ</span>
+<span class="cm">// the first two binomial terms are xⁿ + n x^(n−1) h; the rest all carry h².</span>
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — learn first principles.</strong> You can be asked to "differentiate from first principles", usually for a polynomial of degree \(\leq 3\). Always (i) write the limit definition explicitly, (ii) expand the numerator, (iii) cancel the \(h\) in the denominator <em>before</em> taking the limit, and (iv) state "as \(h \to 0\)" at the final step. Skipping the limit statement loses a mark even if the algebra is correct.
+</div>
+
+<h2>3. Standard Differentiation Rules</h2>
 <h3>Power Rule (the most important rule)</h3>
 
 <div class="definition">
@@ -153,8 +205,7 @@
   <strong>Exam Tip:</strong> Always simplify before differentiating — rewrite fractions and roots as powers of \(x\). Never differentiate a fraction like \(\frac{f(x)}{g(x)}\) without the quotient rule (Year 2), unless it simplifies.
 </div>
 
-<h2>3. Tangents and Normals</h2>
-
+<h2>4. Tangents and Normals</h2>
 <div style="text-align:center; margin: 20px 0;">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -2 514 302" width="480" height="300">
   <!-- Axes -->
@@ -198,8 +249,7 @@
   <strong>Normal:</strong> \(y - 4 = -\frac{1}{10}(x - 2) \Rightarrow 10y + x = 42\)
 </div>
 
-<h2>4. Second Derivative</h2>
-
+<h2>5. Second Derivative</h2>
 <div class="definition">
   <strong>Second Derivative</strong> \(f''(x)\) or \(\dfrac{d^2y}{dx^2}\) is the derivative of the derivative.<br><br>
   It measures the <strong>rate of change of the gradient</strong>:
@@ -209,8 +259,7 @@
   </ul>
 </div>
 
-<h2>5. Stationary Points</h2>
-
+<h2>6. Stationary Points</h2>
 <div class="definition">
   A <strong>stationary point</strong> occurs where \(f'(x) = 0\) (the tangent is horizontal).<br><br>
   To classify the stationary point at \(x = a\):
@@ -231,8 +280,33 @@
   Local max at \((1, 1)\), local min at \((2, 0)\).
 </div>
 
-<h2>6. Increasing and Decreasing Functions</h2>
+<h2>7. Worked example: stationary points</h2>
+<p>A point on the curve where the tangent is horizontal is called a <em>stationary point</em>. These are the candidates for local maxima, local minima, and certain kinds of inflection.</p>
 
+<div class="definition">
+<strong>Stationary point.</strong> A stationary point of \(f\) is a value \(x_0\) where \(f'(x_0) = 0\). The point on the graph is \((x_0, f(x_0))\). Stationary points fall into three categories:
+<ul>
+  <li><strong>Local maximum:</strong> \(f'\) changes from positive to negative at \(x_0\).</li>
+  <li><strong>Local minimum:</strong> \(f'\) changes from negative to positive at \(x_0\).</li>
+  <li><strong>Stationary point of inflection:</strong> \(f'\) does <em>not</em> change sign at \(x_0\) (e.g. \(y = x^3\) at origin).</li>
+</ul>
+</div>
+
+<h3>Classifying Stationary Points</h3>
+
+<p>Two tests are standard: the first-derivative (sign-change) test and the second-derivative test.</p>
+
+<table>
+<tr><th>Test</th><th>How it works</th><th>Conclusion</th></tr>
+<tr><td>First-derivative (sign change)</td><td>Examine sign of \(f'\) just before and just after \(x_0\).</td><td>\(+\) then \(-\): max. \(-\) then \(+\): min. Same sign either side: inflection.</td></tr>
+<tr><td>Second-derivative</td><td>Compute \(f''(x_0)\).</td><td>\(f''(x_0) > 0\): min. \(f''(x_0) < 0\): max. \(f''(x_0) = 0\): inconclusive.</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Exam tip — when \(f''(x_0) = 0\), the second-derivative test FAILS.</strong> It does not mean "inflection" — it means "try something else". For \(y = x^4\) at \(x = 0\): \(f'(0) = 0\) and \(f''(0) = 0\), but the origin is a minimum (the graph sits on the x-axis and rises on both sides). Switch to the first-derivative test: \(f'(x) = 4x^3\) is negative for \(x < 0\) and positive for \(x > 0\), confirming a minimum.
+</div>
+
+<h2>8. Increasing and Decreasing Functions</h2>
 <ul>
   <li>\(f'(x) > 0\) for all \(x\) in an interval \(\Rightarrow f\) is <strong>increasing</strong> on that interval</li>
   <li>\(f'(x) < 0\) for all \(x\) in an interval \(\Rightarrow f\) is <strong>decreasing</strong> on that interval</li>
@@ -245,8 +319,7 @@
   So \(f\) is increasing for \(x < 0\) and \(x > 2\).
 </div>
 
-<h2>7. Optimisation</h2>
-
+<h2>9. Optimisation</h2>
 <p>Real-world problems asking to maximise area, minimise cost, etc. Follow this method:</p>
 <ol>
   <li>Define a variable and express the quantity to optimise as a function of that variable</li>

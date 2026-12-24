@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -75,7 +79,30 @@ $$\sum M = 0 \qquad \text{(resultant moment = 0 about any point)}$$</div>
   <li>\(\sum M = 0\) means the body does not rotate.</li>
 </ul>
 
-<h2>4. Uniform Rod — Weight at Midpoint</h2>
+<h2>4. Choosing the pivot</h2>
+<div class="exam-tip">
+This is the single most useful technique in the topic. Take moments about a point through which an <strong>unknown force acts</strong> — that force then has zero moment and disappears from the equation, leaving one unknown instead of two.
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A uniform plank of weight 200 N and length 4 m rests on supports at each end, with a 100 N load at its midpoint. Find each reaction.
+<p>By symmetry the two reactions are equal. Resolving vertically:</p>
+$$R_1 + R_2 = 200 + 100 = 300 \Longrightarrow R_1 = R_2 = 150 \text{ N}$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A light rod is pivoted at its centre. A 30 N weight hangs 2 m from the pivot. At what distance must a 40 N weight hang on the other side to balance it?
+$$30 \times 2 = 40 \times d \Longrightarrow d = 1.5 \text{ m}$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A uniform rod of weight 60 N and length 4 m is hinged at \(A\) and held horizontal by a vertical string at \(B\). Find the tension and the vertical force at the hinge.
+<p>Taking moments about \(A\) eliminates the hinge force. The weight acts at the midpoint, 2 m from \(A\):</p>
+$$T \times 4 = 60 \times 2 \Longrightarrow T = 30 \text{ N}$$
+<p>Resolving vertically: the hinge force is \(60 - 30 = 30\) N upwards.</p>
+</div>
+
+<h2>5. Uniform Rod — Weight at Midpoint</h2>
 <div class="definition">
   A <strong>uniform rod</strong> of length \(L\) has its weight \(W = mg\) acting at its <strong>midpoint</strong> (centre of mass at \(L/2\) from either end).
 </div>
@@ -119,7 +146,7 @@ $$\sum M = 0 \qquad \text{(resultant moment = 0 about any point)}$$</div>
 <p style="font-size:0.88rem;color:#64748b;">Uniform beam on two supports: weight acts at midpoint, reactions \(R_1\) and \(R_2\) at supports A and B</p>
 </div>
 
-<h2>5. Solving Beam Problems</h2>
+<h2>6. Solving Beam Problems</h2>
 <ol>
   <li>Draw a diagram with all forces (weights, reactions, applied forces).</li>
   <li>Take moments about one support to find the reaction at the other (unknown eliminates itself).</li>
@@ -135,7 +162,7 @@ $$\sum M = 0 \qquad \text{(resultant moment = 0 about any point)}$$</div>
   \(R_A = 246 - 197.3 = 48.7\ \text{N}\)
 </div>
 
-<h2>6. Non-Uniform Rods — Finding Centre of Mass</h2>
+<h2>7. Non-Uniform Rods — Finding Centre of Mass</h2>
 <p>If a rod AB of mass \(m\) has its centre of mass at distance \(x\) from A (unknown), use two different experimental configurations (e.g., different pivot positions) and apply the principle of moments to find \(x\).</p>
 <div class="example">
   <strong>Setup:</strong> Non-uniform rod AB, length 5 m, mass 8 kg. Balanced on pivot 2 m from A. A 4 kg particle is placed at A to achieve balance. Find the distance of the centre of mass from A.<br><br>
@@ -146,7 +173,26 @@ $$\sum M = 0 \qquad \text{(resultant moment = 0 about any point)}$$</div>
   \(8 = 8(x-2) \Rightarrow x - 2 = 1 \Rightarrow x = 3\ \text{m from A}\)
 </div>
 
-<h2>7. Tilting</h2>
+<h2>8. Worked examples: non-uniform rods</h2>
+<p>When the rod is non-uniform, the position of the centre of mass becomes the unknown, and moments are used to locate it.</p>
+
+<div class="example">
+<strong>Worked example.</strong> A non-uniform rod \(AB\) of length 4 m and weight 50 N rests horizontally on supports at \(A\) and \(B\). The reaction at \(A\) is 20 N. Find the distance of the centre of mass from \(A\).
+<p>Resolving vertically: \(R_A + R_B = 50\), so \(R_B = 30\) N.</p>
+<p>Taking moments about \(A\), with the centre of mass at distance \(x\):</p>
+$$50x = 30 \times 4 = 120 \Longrightarrow x = 2.4 \text{ m}$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A non-uniform rod of weight 80 N and length 5 m rests on supports at its ends, with reactions 30 N and 50 N. Find the centre of mass from the 30 N end.
+$$80x = 50 \times 5 = 250 \Longrightarrow x = 3.125 \text{ m}$$
+</div>
+
+<div class="exam-tip">
+Notice the pattern: the centre of mass sits <strong>closer to the larger reaction</strong>. Use that as a sanity check — an answer placing it nearer the smaller reaction is wrong.
+</div>
+
+<h2>9. Tilting</h2>
 <div class="definition">
   A body is <strong>about to tilt</strong> about a support when the contact force (reaction) at the other support becomes zero. At this point, the body is on the verge of rotating about the tilting support.
 </div>
@@ -171,7 +217,20 @@ $$\sum M = 0 \qquad \text{(resultant moment = 0 about any point)}$$</div>
 </div>
 <p>To find the load required to cause tilting: set the reaction at the non-tilting support to zero and take moments about the tilting support.</p>
 
-<h2>8. Ladder Problems</h2>
+<h2>10. Tipping</h2>
+<div class="definition">
+A body resting on two supports is on the point of <strong>tipping</strong> about one of them when the reaction at the <em>other</em> support falls to <strong>zero</strong>.
+</div>
+
+<p>That condition converts a tipping question into an ordinary moments problem: set the far reaction to zero and take moments about the remaining support.</p>
+
+<div class="example">
+<strong>Worked example.</strong> A uniform plank of length 6 m and weight 300 N rests on supports 1 m from each end, so the supports are at 1 m and 5 m. A child of weight 200 N stands at one end. Find the reaction at the nearer support.
+<p>Taking moments about the far support at 5 m, with the child at 0 m and the weight at the centre, 3 m:</p>
+$$R \times 4 = 300 \times 2 + 200 \times 5 = 600 + 1000 = 1600 \Longrightarrow R = 400 \text{ N}$$
+</div>
+
+<h2>11. Ladder Problems</h2>
 <p>A uniform ladder of mass \(m\), length \(2L\), leans against a smooth vertical wall at angle \(\theta\) to the horizontal, with its base on rough ground.</p>
 <ul>
   <li>Forces: Weight \(mg\) at midpoint, Normal reaction from wall \(S\) (horizontal, smooth wall), Normal reaction from ground \(R\) (vertical), Friction from ground \(F\) (horizontal, towards wall).</li>
@@ -182,7 +241,97 @@ $$\sum M = 0 \qquad \text{(resultant moment = 0 about any point)}$$</div>
   <li>For ladder not to slip: \(F \leq \mu R\), so \(S \leq \mu mg\), giving \(\tan\theta \geq \dfrac{1}{2\mu}\)</li>
 </ul>
 
-<h2>9. Key Formulae Summary</h2>
+<h2>12. Worked examples: planks and ladders</h2>
+<p>Up to this point every body has been treated as a <em>particle</em> — a point with mass but no extent. Real extended bodies also rotate, and a force can cause rotation as well as translation. The tendency of a force to cause rotation about a point is the <em>moment</em> (or torque) of the force.</p>
+
+<div class="definition">
+<strong>Moment of a force.</strong> The moment of a force \(F\) about a point \(P\) is
+$$ M = F \times d, $$
+where \(d\) is the perpendicular distance from \(P\) to the line of action of the force. Units: N m. Moments have a sense (clockwise or anticlockwise); sum algebraically with one sign for each. For a force applied at distance \(r\) from \(P\) at angle \(\theta\) to the line \(rP\), \(M = Fr\sin\theta\).
+</div>
+
+<div class="definition">
+<strong>Equilibrium of a rigid body.</strong> A rigid body is in static equilibrium if and only if
+$$ \sum \mathbf{F} = \mathbf{0} \quad\text{AND}\quad \sum M_P = 0 $$
+for <em>any</em> chosen point \(P\). The first condition prevents translation; the second prevents rotation. In 2D this is three scalar equations: \(\sum F_x = 0\), \(\sum F_y = 0\), \(\sum M = 0\).
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — choose the moment point cleverly.</strong> Because \(\sum M = 0\) about any point, pick the point through which the most unknown forces act. Those forces then have zero moment and drop out of the equation, leaving an equation you can solve. A ladder problem typically takes moments about the foot of the ladder to eliminate the ground reaction and friction in one step.
+</div>
+
+<h3>Seesaw / plank problems</h3>
+
+<div class="example">
+<h3>Worked example: Plank balancing</h3>
+<p>A uniform plank of length \(4\) m and mass \(10\) kg rests on a single pivot \(1.5\) m from the left end. A child of mass \(25\) kg stands on the left end. How far from the pivot on the right must an adult of mass \(70\) kg stand for the plank to balance? Take \(g = 9.8\).</p>
+<p>The weight of the plank acts at its centre, \(2\) m from the left end, which is \(0.5\) m to the right of the pivot.</p>
+<p>Take moments about the pivot (so the reaction drops out), with anticlockwise positive.</p>
+<p>Child (left end, \(1.5\) m from pivot, clockwise when viewed from the right — treat as anticlockwise side): \(+25 g \times 1.5 = 37.5 g\).</p>
+<p>Plank weight (\(0.5\) m to the right of pivot, clockwise): \(-10 g \times 0.5 = -5 g\).</p>
+<p>Adult (\(x\) m to the right of pivot, clockwise): \(-70 g \times x\).</p>
+<p>Equilibrium: \(37.5 g - 5 g - 70 g x = 0 \Rightarrow 70 x = 32.5 \Rightarrow x = 0.464\) m.</p>
+</div>
+
+<h3>Ladder against a wall</h3>
+
+<svg viewBox="0 0 500 260" width="100%" style="max-width:520px;display:block;margin:10px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;">
+  <line x1="60" y1="240" x2="460" y2="240" stroke="#1e3a5f" stroke-width="2"/>
+  <line x1="120" y1="20" x2="120" y2="240" stroke="#1e3a5f" stroke-width="2"/>
+  <line x1="120" y1="60" x2="340" y2="240" stroke="#2563eb" stroke-width="3"/>
+  <line x1="120" y1="60" x2="155" y2="60" stroke="#16a34a" stroke-width="2"/>
+  <polygon points="155,60 148,56 148,64" fill="#16a34a"/>
+  <text x="160" y="55" font-size="11" fill="#16a34a">N_wall</text>
+  <line x1="340" y1="240" x2="340" y2="205" stroke="#16a34a" stroke-width="2"/>
+  <polygon points="340,205 336,212 344,212" fill="#16a34a"/>
+  <text x="345" y="215" font-size="11" fill="#16a34a">N_g</text>
+  <line x1="340" y1="240" x2="305" y2="240" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="305,240 312,236 312,244" fill="#dc2626"/>
+  <text x="275" y="255" font-size="11" fill="#dc2626">F (friction)</text>
+  <line x1="230" y1="150" x2="230" y2="195" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="230,195 225,188 235,188" fill="#dc2626"/>
+  <text x="238" y="180" font-size="11" fill="#dc2626">mg</text>
+  <path d="M 320 240 A 25 25 0 0 0 325 220" fill="none" stroke="#1e3a5f"/>
+  <text x="310" y="230" font-size="11" fill="#1e3a5f">θ</text>
+</svg>
+
+<div class="example">
+<h3>Worked example: Ladder against a smooth wall</h3>
+<p>A uniform ladder of length \(5\) m and mass \(20\) kg leans against a smooth vertical wall. The coefficient of friction between the foot of the ladder and the rough horizontal ground is \(\mu = 0.4\). Find the minimum angle \(\theta\) (between ladder and ground) for which the ladder rests in equilibrium. Take \(g = 9.8\).</p>
+<p>Forces on the ladder: weight \(mg = 20g\) at the midpoint; normal reaction \(N_w\) from the wall (horizontal, away from wall, since the wall is smooth there is no friction there); normal reaction \(N_g\) from the ground (vertical); friction \(F\) at the foot (along the ground, towards the wall, preventing the foot from slipping outward).</p>
+<p><em>Vertical equilibrium:</em> \(N_g = mg\).</p>
+<p><em>Horizontal equilibrium:</em> \(F = N_w\).</p>
+<p><em>Moments about the foot of the ladder</em> (eliminates \(N_g\) and \(F\)). Take anticlockwise positive. The wall reaction \(N_w\) acts at the top at perpendicular distance \(L\sin\theta\) above the foot; the weight acts at the midpoint at perpendicular horizontal distance \((L/2)\cos\theta\) from the foot.</p>
+<p>\( N_w \cdot L\sin\theta - mg\cdot (L/2)\cos\theta = 0 \Rightarrow N_w = \tfrac{1}{2} mg \cot\theta. \)</p>
+<p>At the minimum angle the ladder is on the point of slipping outward, so friction is limiting: \(F = \mu N_g = \mu mg\). But \(F = N_w = \tfrac{1}{2} mg \cot\theta\), so</p>
+<p>\( \mu mg = \tfrac{1}{2} mg \cot\theta \Rightarrow \cot\theta = 2\mu \Rightarrow \tan\theta = 1/(2\mu) = 1/0.8 = 1.25. \)</p>
+<p>\( \theta = \arctan 1.25 \approx 51.3°. \) Below this angle the required friction exceeds \(\mu N_g\) and the ladder slips.</p>
+</div>
+
+<h3>Resolving a force into components</h3>
+
+<div class="example">
+<h3>Worked example: Force resolution</h3>
+<p>A \(50\) N force acts at \(60°\) above the horizontal. Find its horizontal and vertical components.</p>
+<p>Horizontal: \(50 \cos 60° = 50 \times 0.5 = 25\) N.</p>
+<p>Vertical: \(50 \sin 60° = 50 \times (\sqrt 3 /2) \approx 43.30\) N.</p>
+<p>Check magnitudes: \(\sqrt{25^2 + 43.30^2} = \sqrt{625 + 1874.9} \approx \sqrt{2500} = 50\) N.</p>
+</div>
+
+<h3>Connected particles on a table and over the edge</h3>
+
+<p>A variant of the pulley problem: one mass sits on a horizontal (rough or smooth) table while the other hangs vertically over a smooth pulley at the edge. Treat each body separately with its own free-body diagram.</p>
+
+<div class="example">
+<h3>Worked example: Mass on table, mass hanging</h3>
+<p>A block of mass \(4\) kg sits on a rough horizontal table, coefficient of friction \(\mu = 0.25\), connected by a light inextensible string over a smooth pulley at the edge of the table to a hanging mass of \(3\) kg. The system is released from rest. Take \(g = 9.8\). Find the acceleration and the tension.</p>
+<p><em>Free body, \(3\) kg hanging (down positive):</em> \(3g - T = 3a\).</p>
+<p><em>Free body, \(4\) kg on table (towards pulley positive):</em> Normal \(N = 4g\); friction \(F = \mu N = 0.25\times 4g = g\); Newton's second law \(T - g = 4a\).</p>
+<p>Adding: \(3g - g = 7a \Rightarrow a = 2g/7 = 2.8\) m s\(^{-2}\).</p>
+<p>Tension: \(T = 3g - 3a = 3(9.8) - 3(2.8) = 21\) N.</p>
+</div>
+
+<h2>13. Key Formulae Summary</h2>
 <table>
   <tr><th>Formula</th><th>Use</th></tr>
   <tr><td>\(M = F \times d\)</td><td>Moment of force about a point</td></tr>

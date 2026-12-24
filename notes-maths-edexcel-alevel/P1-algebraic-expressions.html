@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>P1: Algebraic Expressions</h1>
 
 <h2>1. Index Laws</h2>
-
 <div class="definition">
   <strong>Index Laws</strong> — rules that govern how powers (indices/exponents) combine when multiplying, dividing, or raising to a power.
 </div>
@@ -82,7 +85,6 @@
 </div>
 
 <h2>2. Expanding Brackets</h2>
-
 <h3>Single Brackets</h3>
 <p>Multiply each term inside by the factor outside:</p>
 <div class="equation">$$a(b + c) = ab + ac$$</div>
@@ -124,7 +126,6 @@
 </div>
 
 <h2>3. Factorising</h2>
-
 <h3>Common Factor</h3>
 <p>Identify the highest common factor (HCF) of all terms and take it outside:</p>
 
@@ -158,7 +159,6 @@
 </div>
 
 <h2>4. Surds</h2>
-
 <div class="definition">
   A <strong>surd</strong> is an irrational number expressed as a root that cannot be simplified to a rational number. For example, \(\sqrt{2}\), \(\sqrt{3}\), \(\sqrt[3]{5}\).
 </div>
@@ -248,7 +248,73 @@
   </ul>
 </div>
 
-<h2>5. Summary of Key Techniques</h2>
+<h2>5. Worked examples: indices and surds</h2>
+<p>The rules of indices (exponents) underpin nearly every algebraic manipulation in the A-Level course. They hold for any real base \(a > 0\) and any real exponents \(m, n\); for integer exponents they hold for any non-zero base.</p>
+
+<h3>Laws of Indices</h3>
+
+<table>
+<tr><th>Law</th><th>Statement</th><th>Example</th></tr>
+<tr><td>Product</td><td>\(a^m \cdot a^n = a^{m+n}\)</td><td>\(x^3 \cdot x^5 = x^8\)</td></tr>
+<tr><td>Quotient</td><td>\(a^m / a^n = a^{m-n}\)</td><td>\(x^7 / x^2 = x^5\)</td></tr>
+<tr><td>Power of a power</td><td>\((a^m)^n = a^{mn}\)</td><td>\((x^4)^3 = x^{12}\)</td></tr>
+<tr><td>Power of a product</td><td>\((ab)^n = a^n b^n\)</td><td>\((2x)^3 = 8x^3\)</td></tr>
+<tr><td>Power of a quotient</td><td>\((a/b)^n = a^n / b^n\)</td><td>\((x/3)^2 = x^2/9\)</td></tr>
+<tr><td>Zero index</td><td>\(a^0 = 1\) (for \(a \neq 0\))</td><td>\(7^0 = 1\)</td></tr>
+<tr><td>Negative index</td><td>\(a^{-n} = 1 / a^n\)</td><td>\(x^{-3} = 1/x^3\)</td></tr>
+<tr><td>Fractional index</td><td>\(a^{1/n} = \sqrt[n]{a}\), \(a^{m/n} = \sqrt[n]{a^m}\)</td><td>\(8^{2/3} = (\sqrt[3]{8})^2 = 4\)</td></tr>
+</table>
+
+<div class="definition">
+<strong>Surd.</strong> An irrational number expressed in the form \(\sqrt[n]{a}\) where \(a\) is a positive integer and the \(n\)-th root is not itself a rational number. Common surds at A-level are \(\sqrt{2}, \sqrt{3}, \sqrt{5}, \sqrt{6}, \sqrt{7}, \sqrt{10}\).
+</div>
+
+<h3>Simplifying Surds</h3>
+<p>Key rules: \(\sqrt{ab} = \sqrt{a}\sqrt{b}\) and \(\sqrt{a/b} = \sqrt{a}/\sqrt{b}\), valid for \(a, b \geq 0\). To simplify \(\sqrt{N}\), factor out the largest perfect-square divisor of \(N\).</p>
+
+<div class="example">
+<h3>Worked example: Simplifying surds</h3>
+<p>Simplify (a) \(\sqrt{50}\), (b) \(\sqrt{72} - \sqrt{18}\), (c) \(\sqrt{12} \cdot \sqrt{27}\).</p>
+<pre>
+<span class="cm">// (a) factor out the largest square</span>
+<span class="ln">1.</span>  √50 = √(25 · 2) = √25 · √2 = 5√2.
+
+<span class="cm">// (b) simplify each surd then combine</span>
+<span class="ln">2.</span>  √72 = √(36 · 2) = 6√2
+<span class="ln">3.</span>  √18 = √(9 · 2)  = 3√2
+<span class="ln">4.</span>  √72 − √18 = 6√2 − 3√2 = 3√2.
+
+<span class="cm">// (c) combine under one radical</span>
+<span class="ln">5.</span>  √12 · √27 = √(12 · 27) = √324 = 18.
+</pre>
+</div>
+
+<h3>Rationalising the Denominator</h3>
+<p>A denominator containing a surd is "rationalised" by multiplying numerator and denominator by a convenient surd expression to remove the irrational part.</p>
+<ul>
+  <li>\(\dfrac{1}{\sqrt{a}} = \dfrac{\sqrt{a}}{a}\) — multiply top and bottom by \(\sqrt{a}\).</li>
+  <li>\(\dfrac{1}{a + \sqrt{b}} = \dfrac{a - \sqrt{b}}{a^2 - b}\) — multiply by the <em>conjugate</em> \(a - \sqrt{b}\).</li>
+  <li>\(\dfrac{1}{\sqrt{a} + \sqrt{b}} = \dfrac{\sqrt{a} - \sqrt{b}}{a - b}\).</li>
+</ul>
+
+<div class="example">
+<h3>Worked example: Rationalising</h3>
+<p>Express \(\dfrac{5}{3 - \sqrt{2}}\) in the form \(p + q\sqrt{2}\).</p>
+<pre>
+<span class="ln">1.</span> Multiply by conjugate (3 + √2)/(3 + √2):
+<span class="ln">2.</span>   5/(3 − √2) · (3 + √2)/(3 + √2)
+<span class="ln">3.</span> = 5(3 + √2) / (3² − (√2)²)
+<span class="ln">4.</span> = (15 + 5√2) / (9 − 2)
+<span class="ln">5.</span> = (15 + 5√2) / 7
+<span class="ln">6.</span> = 15/7 + (5/7)√2.    <span class="cm">// so p = 15/7, q = 5/7</span>
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip.</strong> You can lose a mark if you leave a surd in the denominator. Always rationalise as the final step unless the question explicitly leaves an alternative form. If the denominator is \(a \pm \sqrt{b}\), multiply by \(a \mp \sqrt{b}\) — the difference of two squares does the work for you.
+</div>
+
+<h2>6. Summary of Key Techniques</h2>
 <table>
   <tr><th>Topic</th><th>Key Skill</th><th>Watch Out For</th></tr>
   <tr><td>Index laws</td><td>Add/subtract powers when multiplying/dividing</td><td>Negative and fractional indices</td></tr>

@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -101,7 +105,46 @@
   \(\dfrac{dy}{dx} = \dfrac{2x}{x^2+4}\)
 </div>
 
-<h2>3. Product Rule</h2>
+<h2>3. Worked examples: the chain rule</h2>
+<p>Most functions met in practice are composites: \(\sin(3x)\), \(e^{x^2}\), \((2x+1)^5\), \(\ln(x^2 + 1)\). To differentiate a composite \(y = f(g(x))\) you need the chain rule.</p>
+
+<div class="definition">
+<strong>Chain rule.</strong> If \(y = f(u)\) and \(u = g(x)\), both differentiable, then
+$$ \frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}, \qquad\text{equivalently}\qquad \big(f(g(x))\big)' = f'(g(x)) \cdot g'(x). $$
+Intuition: differentiate the <em>outer</em> function (treating the inside as a single blob), then multiply by the derivative of the inside.
+</div>
+
+<p>In Leibniz notation the rule looks like cancellation of \(du\): \(\frac{dy}{dx} = \frac{dy}{du}\cdot\frac{du}{dx}\). This is a deliberate feature of Leibniz's notation — it behaves like a fraction for this purpose, even though \(\frac{dy}{dx}\) is not literally a ratio.</p>
+
+<div class="example">
+<h3>Worked example: Four chain-rule calculations</h3>
+<pre>
+<span class="ln">1.</span>  d/dx (sin 3x):  outer = sin, inner = 3x.
+<span class="ln">2.</span>     Derivative = cos(3x) · 3 = 3 cos 3x.
+<span class="ln">3.</span>
+<span class="ln">4.</span>  d/dx (e^(x²)):  outer = eᵘ, inner = x².
+<span class="ln">5.</span>     Derivative = e^(x²) · 2x = 2x e^(x²).
+<span class="ln">6.</span>
+<span class="ln">7.</span>  d/dx ((2x + 1)⁵):  outer = u⁵, inner = 2x + 1.
+<span class="ln">8.</span>     Derivative = 5(2x + 1)⁴ · 2 = 10(2x + 1)⁴.
+<span class="ln">9.</span>
+<span class="ln">10.</span> d/dx (ln(x² + 1)):  outer = ln u, inner = x² + 1.
+<span class="ln">11.</span>    Derivative = [1/(x² + 1)] · 2x = 2x / (x² + 1).
+
+<span class="cm">// Pattern: "derivative of outer at the inside, times derivative of inside".</span>
+<span class="cm">// When the inner is linear (ax + b), the chain rule adds only a factor of a.</span>
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — the chain-rule multiplier is easy to miss.</strong> Students who see \(y = \sin(3x)\) often write \(dy/dx = \cos(3x)\) and lose the factor of 3. A quick check: when the inner function is a linear term \(ax + b\), the chain rule contributes the factor \(a\). So \((e^{5x})' = 5 e^{5x}\); \((\cos(2x - 1))' = -2\sin(2x - 1)\); \((\ln(4x))' = 4/(4x) = 1/x\) — the factor sometimes cancels, but you still had to include it.
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — chain rule sign traps.</strong> The derivative of \(\cos(\text{stuff})\) is \(-\sin(\text{stuff}) \cdot (\text{stuff})'\) — the minus sign comes from differentiating the outer cosine, not from the inner function. Even when the inner function is \(-x\), the minus signs multiply: \((\cos(-x))' = -\sin(-x) \cdot (-1) = \sin(-x) \cdot 1 = -\sin x\) (using \(\sin(-x) = -\sin x\)). Work systematically with brackets when signs get confusing.
+</div>
+
+<h2>4. Product Rule</h2>
 <div class="definition">
   If \(y = uv\) where \(u\) and \(v\) are functions of \(x\):
   $$\frac{d}{dx}(uv) = u\frac{dv}{dx} + v\frac{du}{dx}$$
@@ -126,7 +169,59 @@
   \(\dfrac{dy}{dx} = x \cdot \dfrac{1}{x} + \ln x \cdot 1 = 1 + \ln x\)
 </div>
 
-<h2>4. Quotient Rule</h2>
+<h2>5. Worked examples: the product rule</h2>
+<p>When \(y\) is the product of two functions of \(x\), its derivative is <em>not</em> the product of the individual derivatives. Instead:</p>
+
+<div class="definition">
+<strong>Product rule.</strong> If \(u, v\) are differentiable functions of \(x\), then
+$$ \frac{d}{dx}(u v) = u' v + u v' \quad\text{or, in Leibniz form,}\quad \frac{d}{dx}(uv) = v\frac{du}{dx} + u\frac{dv}{dx}. $$
+Mnemonic: "derivative of the first times the second, plus the first times the derivative of the second".
+</div>
+
+<p>The rule extends by induction to products of three or more factors: \((uvw)' = u'vw + uv'w + uvw'\) — each term differentiates one factor while leaving the others alone.</p>
+
+<div class="example">
+<h3>Worked example: d/dx(x · sin x)</h3>
+<pre>
+<span class="ln">1.</span>  Identify u = x, v = sin x.
+<span class="ln">2.</span>  Compute the pieces:
+<span class="ln">3.</span>     u' = 1        v' = cos x.
+<span class="ln">4.</span>  Apply the product rule:
+<span class="ln">5.</span>     (uv)' = u'v + uv'
+<span class="ln">6.</span>           = (1)(sin x) + (x)(cos x)
+<span class="ln">7.</span>           = sin x + x cos x.
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: d/dx(e^x · cos x)</h3>
+<pre>
+<span class="ln">1.</span>  u = eˣ, v = cos x.
+<span class="ln">2.</span>  u' = eˣ;  v' = −sin x.
+<span class="ln">3.</span>  (uv)' = eˣ · cos x + eˣ · (−sin x)
+<span class="ln">4.</span>        = eˣ (cos x − sin x).
+
+<span class="cm">// Factoring out eˣ gives a clean, simplified answer — examiners prefer this.</span>
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: d/dx((x² + 1)(x³ − 2))</h3>
+<pre>
+<span class="ln">1.</span>  u = x² + 1,  v = x³ − 2.
+<span class="ln">2.</span>  u' = 2x,       v' = 3x².
+<span class="ln">3.</span>  (uv)' = (2x)(x³ − 2) + (x² + 1)(3x²)
+<span class="ln">4.</span>        = 2x⁴ − 4x + 3x⁴ + 3x²
+<span class="ln">5.</span>        = 5x⁴ + 3x² − 4x.
+<span class="ln">6.</span>  Check by expanding first:  (x² + 1)(x³ − 2) = x⁵ − 2x² + x³ − 2.
+<span class="ln">7.</span>         Differentiate: 5x⁴ − 4x + 3x² ✓  (same answer.)
+
+<span class="cm">// For polynomial products, expanding first is often quicker; the product rule</span>
+<span class="cm">// is essential only when expansion is impossible (e.g. x · sin x).</span>
+</pre>
+</div>
+
+<h2>6. Quotient Rule</h2>
 <div class="definition">
   If \(y = \dfrac{u}{v}\):
   $$\frac{d}{dx}\!\left(\frac{u}{v}\right) = \frac{v\dfrac{du}{dx} - u\dfrac{dv}{dx}}{v^2}$$
@@ -147,7 +242,46 @@
   <strong>Quotient vs product:</strong> It is often easier to write \(\dfrac{u}{v} = u \cdot v^{-1}\) and use the product rule with chain rule, avoiding the quotient rule formula entirely.
 </div>
 
-<h2>5. Implicit Differentiation</h2>
+<h2>7. Worked examples: the quotient rule</h2>
+<div class="definition">
+<strong>Quotient rule.</strong> If \(u, v\) are differentiable and \(v \neq 0\), then
+$$ \frac{d}{dx}\!\left(\frac{u}{v}\right) = \frac{u' v - u v'}{v^2}. $$
+Mnemonic: "bottom times derivative-of-top, minus top times derivative-of-bottom, all over bottom squared." The order \(u'v - uv'\) matters — swapping the subtraction sign gives the wrong answer.
+</div>
+
+<p>The quotient rule can always be derived from the product rule by writing \(u/v = u \cdot v^{-1}\) and applying the product and chain rules — but memorising it directly is faster in exams.</p>
+
+<div class="example">
+<h3>Worked example: d/dx(sin x / x)</h3>
+<pre>
+<span class="ln">1.</span>  u = sin x,  v = x.
+<span class="ln">2.</span>  u' = cos x,  v' = 1.
+<span class="ln">3.</span>  (u/v)' = (u'v − uv') / v²
+<span class="ln">4.</span>         = (cos x · x − sin x · 1) / x²
+<span class="ln">5.</span>         = (x cos x − sin x) / x².
+
+<span class="cm">// This derivative appears in the analysis of the "sinc" function used in signal</span>
+<span class="cm">// processing. As x → 0, (sin x)/x → 1, but its derivative at 0 is zero.</span>
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: d/dx((x² + 1)/(x − 1))</h3>
+<pre>
+<span class="ln">1.</span>  u = x² + 1,  v = x − 1.
+<span class="ln">2.</span>  u' = 2x,       v' = 1.
+<span class="ln">3.</span>  (u/v)' = [2x(x − 1) − (x² + 1)(1)] / (x − 1)²
+<span class="ln">4.</span>         = [2x² − 2x − x² − 1] / (x − 1)²
+<span class="ln">5.</span>         = (x² − 2x − 1) / (x − 1)².
+<span class="ln">6.</span>  Domain: x ≠ 1 (where the original quotient is undefined).
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — don't mix up product and quotient order.</strong> Both rules contain "\(u'v\)" and "\(uv'\)", but the product rule adds, while the quotient rule subtracts — and the quotient rule's order is \(u'v - uv'\), not \(uv' - u'v\). A useful check: on the quotient rule, the term with the derivative of the <em>numerator</em> comes first (positive); the term with the derivative of the <em>denominator</em> carries the minus sign.
+</div>
+
+<h2>8. Implicit Differentiation</h2>
 <p>When \(y\) is not expressed explicitly as a function of \(x\), differentiate both sides with respect to \(x\) and use the chain rule for terms involving \(y\):</p>
 <div class="definition">
   $$\frac{d}{dx}[f(y)] = f'(y) \cdot \frac{dy}{dx}$$
@@ -182,14 +316,63 @@
 <h3>Second derivative implicitly</h3>
 <p>To find \(\dfrac{d^2y}{dx^2}\) implicitly, differentiate \(\dfrac{dy}{dx}\) again with respect to \(x\), substituting back for \(\dfrac{dy}{dx}\) as needed.</p>
 
-<h2>6. Parametric Differentiation</h2>
+<h2>9. Worked examples: implicit differentiation</h2>
+<p>Sometimes \(y\) is defined implicitly by an equation in \(x\) and \(y\), without an explicit formula \(y = f(x)\). Examples include the circle \(x^2 + y^2 = 25\) and the folium \(x^3 + y^3 = 3xy\). To find \(dy/dx\), differentiate both sides with respect to \(x\), treating \(y\) as an unknown function of \(x\) and applying the chain rule to every \(y\)-term.</p>
+
+<div class="definition">
+<strong>Implicit differentiation.</strong> Given a relation \(F(x, y) = 0\), differentiate each term with respect to \(x\); wherever a \(y\) appears, multiply by \(\dfrac{dy}{dx}\) (chain rule). Then solve algebraically for \(\dfrac{dy}{dx}\). Key building blocks:
+$$ \frac{d}{dx}(y^n) = n y^{n-1} \frac{dy}{dx}, \qquad \frac{d}{dx}(xy) = y + x\frac{dy}{dx}, \qquad \frac{d}{dx}(\sin y) = \cos y \cdot \frac{dy}{dx}. $$
+</div>
+
+<div class="example">
+<h3>Worked example: Circle x² + y² = 25</h3>
+<pre>
+<span class="ln">1.</span>  Differentiate each term w.r.t. x:
+<span class="ln">2.</span>     d/dx(x²) + d/dx(y²) = d/dx(25)
+<span class="ln">3.</span>     2x + 2y · dy/dx = 0.
+<span class="ln">4.</span>  Solve for dy/dx:
+<span class="ln">5.</span>     2y · dy/dx = −2x
+<span class="ln">6.</span>     dy/dx = −x/y      (provided y ≠ 0).
+<span class="ln">7.</span>  Check at (3, 4):  dy/dx = −3/4.
+<span class="ln">8.</span>  Geometric check: radius OP has gradient 4/3; tangent ⟂ radius, so tangent
+<span class="ln">9.</span>  gradient = −3/4 ✓.
+
+<span class="cm">// The tangent to a circle is perpendicular to the radius — this implicit result</span>
+<span class="cm">// confirms it without any Pythagorean manipulation.</span>
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: Implicit with a product term</h3>
+<p>Given \(x^2 y + x y^2 = 6\), find \(\dfrac{dy}{dx}\).</p>
+<pre>
+<span class="ln">1.</span>  Differentiate each term w.r.t. x, using the product rule on xⁿyᵐ terms.
+<span class="ln">2.</span>  Term 1: d/dx(x²y) = 2x · y + x² · dy/dx.
+<span class="ln">3.</span>  Term 2: d/dx(xy²) = y² + x · 2y · dy/dx = y² + 2xy · dy/dx.
+<span class="ln">4.</span>  RHS:    d/dx(6) = 0.
+<span class="ln">5.</span>  Combine:
+<span class="ln">6.</span>     2xy + x² dy/dx + y² + 2xy · dy/dx = 0.
+<span class="ln">7.</span>  Collect dy/dx terms:
+<span class="ln">8.</span>     (x² + 2xy) dy/dx = −(2xy + y²)
+<span class="ln">9.</span>     dy/dx = −(2xy + y²) / (x² + 2xy)
+<span class="ln">10.</span>          = −y(2x + y) / [x(x + 2y)].
+
+<span class="cm">// Final answer simplified by factoring numerator and denominator.</span>
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — never forget the dy/dx factor.</strong> Every time you differentiate a term containing \(y\), the chain rule contributes a factor of \(dy/dx\). A missed \(dy/dx\) is the single commonest error in implicit-differentiation questions. After differentiating, every term that originally contained \(y\) should now contain either \(dy/dx\) or an explicit \(y\) — if neither appears, you have made an algebra slip.
+</div>
+
+<h2>10. Parametric Differentiation</h2>
 <div class="definition">
   For \(x = f(t),\; y = g(t)\):
   $$\frac{dy}{dx} = \frac{dy/dt}{dx/dt} \qquad \frac{d^2y}{dx^2} = \frac{\dfrac{d}{dt}\!\left(\dfrac{dy}{dx}\right)}{\dfrac{dx}{dt}}$$
 </div>
 <p>See also Topic P17 for full treatment of parametric equations.</p>
 
-<h2>7. Connected Rates of Change</h2>
+<h2>11. Connected Rates of Change</h2>
 <p>The chain rule links rates of change in real-world problems:</p>
 <div class="definition">
   $$\frac{dA}{dt} = \frac{dA}{dr} \cdot \frac{dr}{dt} \qquad \text{(general form: chain rule in context)}$$
@@ -215,7 +398,7 @@
   <strong>Exam tip:</strong> Write out the chain rule equation first, identify which rates are known and which is unknown, then solve. Never mix up \(\dfrac{dV}{dt}\) with \(\dfrac{dt}{dV}\).
 </div>
 
-<h2>8. Second Derivatives and Nature of Stationary Points</h2>
+<h2>12. Second Derivatives and Nature of Stationary Points</h2>
 <p>For a stationary point where \(f'(x) = 0\):</p>
 <ul>
   <li>If \(f''(x) > 0\): local <strong>minimum</strong></li>
@@ -224,7 +407,19 @@
 </ul>
 <p>A <strong>point of inflection</strong> occurs where \(f''(x) = 0\) and \(f''\) changes sign. Note: \(f''(x)=0\) is necessary but not sufficient.</p>
 
-<h2>9. Summary: Which Rule to Use?</h2>
+<h2>13. Points of Inflection</h2>
+<p>A <em>point of inflection</em> is where the concavity of the graph changes — i.e. where the second derivative changes sign. It need not be a stationary point (e.g. \(y = x^3 + x\) has an inflection at \(x = 0\) but \(y'(0) = 1 \neq 0\)).</p>
+
+<div class="definition">
+<strong>Point of inflection.</strong> A point \((x_0, f(x_0))\) is a point of inflection if \(f''(x_0) = 0\) <em>and</em> \(f''\) changes sign at \(x_0\). Additional cases:
+<ul>
+  <li><strong>Stationary point of inflection:</strong> \(f'(x_0) = 0\) <em>and</em> \(f''(x_0) = 0\) <em>and</em> \(f''\) changes sign. Example: \(y = x^3\) at origin.</li>
+  <li><strong>Non-stationary point of inflection:</strong> \(f''(x_0) = 0\) with \(f''\) changing sign, but \(f'(x_0) \neq 0\).</li>
+</ul>
+The condition "\(f''\) changes sign" is essential: \(y = x^4\) has \(f''(0) = 0\) but no inflection there.
+</div>
+
+<h2>14. Summary: Which Rule to Use?</h2>
 <table>
   <tr><th>Situation</th><th>Rule</th></tr>
   <tr><td>Function of a function, e.g. \(\sin(x^2)\)</td><td>Chain rule</td></tr>

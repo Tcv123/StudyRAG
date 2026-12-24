@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>P13: Functions and Graphs</h1>
 
 <h2>1. Function Notation, Domain and Range</h2>
-
 <div class="definition">
   <strong>Function:</strong> A mapping where every element of the domain maps to exactly one element of the range.<br><br>
   <strong>Domain:</strong> The set of allowable input values (the \(x\)-values).<br>
@@ -62,7 +65,6 @@
 </div>
 
 <h2>2. Composite Functions</h2>
-
 <div class="definition">
   <strong>Composite function</strong> \(fg(x)\) means "apply \(g\) first, then apply \(f\) to the result":<br>
   $$fg(x) = f(g(x))$$
@@ -77,7 +79,6 @@
 </div>
 
 <h2>3. Inverse Functions</h2>
-
 <div class="definition">
   The <strong>inverse function</strong> \(f^{-1}(x)\) reverses the effect of \(f\):<br>
   $$f^{-1}(f(x)) = x \quad \text{and} \quad f(f^{-1}(x)) = x$$
@@ -115,8 +116,61 @@
 </svg>
 <p style="text-align:center;font-size:0.9rem;color:#64748b;">Graph of \(f\) and its inverse, reflected in \(y=x\)</p>
 
-<h2>4. The Modulus Function</h2>
+<h2>4. Worked examples: functions</h2>
+<div class="definition">
+<strong>Function.</strong> A rule \(f: A \to B\) that assigns to each element \(x\) of a set \(A\) (the <em>domain</em>) exactly one element \(f(x)\) of \(B\). The set of actual output values \(\{f(x) : x \in A\}\) is the <em>range</em> (a subset of \(B\), the codomain).
+</div>
 
+<h3>Key Terminology</h3>
+<ul>
+  <li><strong>One-to-one (injective).</strong> Different inputs give different outputs: \(f(x_1) = f(x_2) \Rightarrow x_1 = x_2\). Graph passes the <em>horizontal line test</em> — every horizontal line meets the graph in at most one point.</li>
+  <li><strong>Many-to-one.</strong> Two or more inputs map to the same output. E.g. \(f(x) = x^2\) on \(\mathbb{R}\) is many-to-one since \(f(2) = f(-2) = 4\).</li>
+  <li><strong>Onto (surjective).</strong> Every element of the codomain is hit: range = codomain.</li>
+  <li><strong>Bijective.</strong> Both injective and surjective — there is a perfect pairing between domain and codomain. A function is invertible if and only if it is bijective (or, by restricting the codomain to the range, merely injective).</li>
+</ul>
+
+<div class="definition">
+<strong>Inverse function.</strong> If \(f: A \to B\) is one-to-one, its inverse \(f^{-1}: \text{Range}(f) \to A\) is defined by \(f^{-1}(y) = x\) iff \(f(x) = y\). The graph of \(y = f^{-1}(x)\) is the reflection of \(y = f(x)\) in the line \(y = x\). Domain of \(f^{-1}\) = Range of \(f\); Range of \(f^{-1}\) = Domain of \(f\).
+</div>
+
+<h3>Finding an Inverse Algebraically</h3>
+<ol>
+  <li>Write \(y = f(x)\).</li>
+  <li>Swap \(x\) and \(y\) (or rearrange to make \(x\) the subject, then relabel).</li>
+  <li>Solve for the new \(y\); this gives \(f^{-1}(x)\).</li>
+  <li>State the domain of \(f^{-1}\) — it is the range of \(f\).</li>
+</ol>
+
+<div class="example">
+<h3>Worked example: Inverse of a rational function</h3>
+<p>Let \(f(x) = \dfrac{2x + 3}{x - 1}\), defined for \(x \in \mathbb{R}\) with \(x \neq 1\). Find \(f^{-1}(x)\) and state its domain.</p>
+<pre>
+<span class="ln"> 1.</span>  Let y = (2x + 3)/(x − 1).
+<span class="ln"> 2.</span>  Multiply up:        y(x − 1) = 2x + 3
+<span class="ln"> 3.</span>                       yx − y   = 2x + 3
+<span class="ln"> 4.</span>                       yx − 2x  = y + 3
+<span class="ln"> 5.</span>                       x(y − 2) = y + 3
+<span class="ln"> 6.</span>                       x        = (y + 3)/(y − 2).
+<span class="ln"> 7.</span>  Swap variables:     f⁻¹(x)   = (x + 3)/(x − 2).
+<span class="ln"> 8.</span>  Domain of f⁻¹ = Range of f.
+<span class="ln"> 9.</span>    Since f(x) = 2 + 5/(x − 1), f takes every real value except 2.
+<span class="ln">10.</span>  ∴ Domain of f⁻¹ is  { x ∈ ℝ : x ≠ 2 }.
+</pre>
+<p>Note the domain of \(f^{-1}\) is <em>not</em> simply "all reals" — the value \(x = 2\) makes the denominator zero. Stating the domain is expected on every inverse-function question.</p>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — always state the domain.</strong> Questions often ask for the domain of \(f^{-1}\). The domain of \(f^{-1}\) is the range of \(f\); find it by (i) sketching \(y = f(x)\), (ii) completing the square, or (iii) finding values \(f\) cannot attain. Forgetting this costs a mark almost every time.
+</div>
+
+<h3>Composition of Functions</h3>
+<p>The composition \((f \circ g)(x) = f(g(x))\) means: apply \(g\) first, then apply \(f\) to the result. In general \(f \circ g \neq g \circ f\). The domain of \(f \circ g\) is \(\{x \in \text{Domain}(g) : g(x) \in \text{Domain}(f)\}\).</p>
+
+<p>Example: if \(f(x) = x + 2\) and \(g(x) = x^2\), then \((f \circ g)(x) = x^2 + 2\) whereas \((g \circ f)(x) = (x + 2)^2 = x^2 + 4x + 4\).</p>
+
+<p><strong>Self-inverse property:</strong> \(f \circ f^{-1} (x) = x\) and \(f^{-1} \circ f(x) = x\) on the appropriate domains. This is often used as a verification step.</p>
+
+<h2>5. The Modulus Function</h2>
 <div class="definition">
   $$|x| = \begin{cases} x & \text{if } x \geq 0 \\ -x & \text{if } x < 0 \end{cases}$$
   The graph of \(y = |f(x)|\) reflects all parts of \(y = f(x)\) that lie below the \(x\)-axis up above it.
@@ -157,8 +211,52 @@
   <strong>Exam Tip:</strong> When solving modulus equations, always draw a sketch first. This helps identify how many solutions exist and avoids missing cases.
 </div>
 
-<h2>5. Transformations of Functions</h2>
+<h2>6. Sketch and solve with the modulus function</h2>
+<div class="definition">
+<strong>Modulus (absolute value).</strong> \(|x| = x\) if \(x \geq 0\), and \(|x| = -x\) if \(x &lt; 0\). Equivalently \(|x| = \sqrt{x^2}\). Geometrically, \(|x|\) is the distance from \(x\) to 0 on the number line; \(|x - a|\) is the distance from \(x\) to \(a\).
+</div>
 
+<h3>Graph of \(y = |f(x)|\)</h3>
+<p>Sketch \(y = f(x)\), then reflect any part below the \(x\)-axis in the \(x\)-axis.</p>
+
+<!-- SVG: y = |x - 1| -->
+<svg viewBox="0 0 420 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:420px;display:block;margin:20px auto;">
+  <line x1="10" y1="170" x2="410" y2="170" stroke="#64748b" stroke-width="1"/>
+  <line x1="120" y1="10" x2="120" y2="210" stroke="#64748b" stroke-width="1"/>
+  <text x="400" y="185" fill="#64748b" font-size="12">x</text>
+  <text x="128" y="20" fill="#64748b" font-size="12">y</text>
+  <line x1="40" y1="30" x2="200" y2="170" stroke="#2563eb" stroke-width="2"/>
+  <line x1="200" y1="170" x2="400" y2="30" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="200" cy="170" r="3" fill="#dc2626"/>
+  <text x="205" y="185" fill="#dc2626" font-size="12">(1, 0)</text>
+  <text x="300" y="100" fill="#2563eb" font-size="13">y = |x − 1|</text>
+</svg>
+
+<h3>Solving Modulus Equations</h3>
+<p>Two standard approaches to \(|f(x)| = g(x)\):</p>
+<ul>
+  <li><strong>Case method.</strong> \(|f(x)| = g(x)\) ⇔ \(f(x) = g(x)\) <em>or</em> \(f(x) = -g(x)\), with a final check that \(g(x) \geq 0\) at each candidate.</li>
+  <li><strong>Graphical method.</strong> Sketch both curves; intersection points are the solutions.</li>
+</ul>
+
+<div class="example">
+<h3>Worked example: Modulus equation</h3>
+<p>Solve \(|2x - 3| = x + 4\).</p>
+<pre>
+<span class="cm">// Case 1: 2x − 3 ≥ 0, i.e. x ≥ 3/2</span>
+<span class="ln">1.</span>   2x − 3 = x + 4  ⇒  x = 7.  Check x ≥ 3/2 ✓ and RHS = 11 > 0 ✓.
+
+<span class="cm">// Case 2: 2x − 3 < 0, i.e. x < 3/2</span>
+<span class="ln">2.</span>   −(2x − 3) = x + 4  ⇒  −2x + 3 = x + 4  ⇒  −3x = 1  ⇒  x = −1/3.
+<span class="ln">3.</span>   Check: x < 3/2 ✓, and RHS = −1/3 + 4 = 11/3 > 0 ✓.
+
+<span class="ln">4.</span>   ∴ solutions:  x = −1/3  or  x = 7.
+</pre>
+</div>
+
+<p>For inequalities \(|f(x)| \leq g(x)\) equivalent to \(-g(x) \leq f(x) \leq g(x)\) (when \(g(x) \geq 0\)). For \(|f(x)| \geq g(x)\), the solution is \(f(x) \leq -g(x)\) or \(f(x) \geq g(x)\).</p>
+
+<h2>7. Transformations of Functions</h2>
 <table>
   <tr><th>Transformation</th><th>Mapping</th><th>Effect on graph</th></tr>
   <tr><td>Translation by \(\begin{pmatrix}a\\0\end{pmatrix}\)</td><td>\(y = f(x-a)\)</td><td>Shift right by \(a\)</td></tr>
@@ -182,10 +280,32 @@
   <strong>Exam Tip:</strong> Inside brackets — horizontal effects, but reversed in direction. Outside brackets — vertical effects, as expected.
 </div>
 
-<h2>6. Piecewise Functions</h2>
+<h2>8. Piecewise Functions</h2>
 <p>A piecewise function is defined by different rules on different intervals:</p>
 <div class="equation">$$f(x) = \begin{cases} x^2 & x < 0 \\ 2x + 1 & 0 \leq x \leq 3 \\ 7 & x > 3 \end{cases}$$</div>
 <p>When sketching, plot each piece on its interval. Use open circles \(\circ\) for excluded endpoints and closed circles \(\bullet\) for included endpoints.</p>
+
+<h2>9. Rational Functions and Asymptotes</h2>
+<p>A rational function is a quotient of two polynomials, \(y = P(x)/Q(x)\). The standard A-level example is \(y = 1/x\).</p>
+
+<ul>
+  <li><strong>Vertical asymptote</strong>: \(x = a\) where \(Q(a) = 0\) but \(P(a) \neq 0\). The function tends to \(\pm\infty\) as \(x \to a\).</li>
+  <li><strong>Horizontal asymptote</strong>: behaviour as \(x \to \pm\infty\). If \(\deg P &lt; \deg Q\), the horizontal asymptote is \(y = 0\); if \(\deg P = \deg Q\), it is \(y\) = ratio of leading coefficients.</li>
+</ul>
+
+<!-- SVG: y = 1/x -->
+<svg viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:420px;display:block;margin:20px auto;">
+  <line x1="10" y1="130" x2="410" y2="130" stroke="#64748b" stroke-width="1"/>
+  <line x1="210" y1="10" x2="210" y2="250" stroke="#64748b" stroke-width="1"/>
+  <text x="400" y="145" fill="#64748b" font-size="12">x</text>
+  <text x="218" y="20" fill="#64748b" font-size="12">y</text>
+  <path d="M 220 20 Q 222 120 310 128 Q 400 130 405 130" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <path d="M 200 240 Q 198 140 110 132 Q 20 130 15 130" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="300" y="60" fill="#2563eb" font-size="13">y = 1/x</text>
+  <text x="130" y="210" fill="#64748b" font-size="11">asymptotes: x = 0 (vertical), y = 0 (horizontal)</text>
+</svg>
+
+<p>Translations apply as usual: \(y = 1/(x - 1)\) shifts the graph of \(y = 1/x\) right by 1, giving a vertical asymptote at \(x = 1\). \(y = 1/x + 2\) shifts it up by 2, giving a horizontal asymptote at \(y = 2\).</p>
 
 </div>
 <script>

@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>P2: Quadratics</h1>
 
 <h2>1. Solving Quadratic Equations</h2>
-
 <div class="definition">
   A <strong>quadratic equation</strong> has the form \(ax^2 + bx + c = 0\) where \(a \neq 0\). It has at most two solutions (roots).
 </div>
@@ -98,7 +101,6 @@
 </div>
 
 <h2>2. The Discriminant</h2>
-
 <div class="definition">
   The <strong>discriminant</strong> \(\Delta = b^2 - 4ac\) determines how many real roots the quadratic has.
 </div>
@@ -121,7 +123,6 @@
 </div>
 
 <h2>3. Quadratic Graphs</h2>
-
 <svg viewBox="0 0 460 280" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:16px auto;max-width:460px;">
   <!-- Axes -->
   <line x1="40" y1="240" x2="420" y2="240" stroke="#1a1a2e" stroke-width="1.5"/>
@@ -188,8 +189,105 @@
   <li>Parabola opens <strong>upward</strong> if \(a > 0\), <strong>downward</strong> if \(a < 0\)</li>
 </ul>
 
-<h2>4. Quadratic Inequalities</h2>
+<h2>4. Worked examples: quadratics</h2>
+<p>A quadratic has the form \(ax^2 + bx + c\) with \(a \neq 0\). Three standard techniques solve \(ax^2 + bx + c = 0\): factorising, completing the square, and the quadratic formula.</p>
 
+<div class="definition">
+<strong>Quadratic formula.</strong> The solutions of \(ax^2 + bx + c = 0\) (with \(a \neq 0\)) are
+\(x = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}\).
+</div>
+
+<div class="definition">
+<strong>Discriminant.</strong> The quantity \(\Delta = b^2 - 4ac\). Its sign determines the number and type of real roots and the way the parabola meets the \(x\)-axis.
+</div>
+
+<h3>Discriminant Cases</h3>
+
+<table>
+<tr><th>Sign of \(\Delta\)</th><th>Roots</th><th>Graph behaviour</th></tr>
+<tr><td>\(\Delta &gt; 0\)</td><td>Two distinct real roots</td><td>Parabola crosses \(x\)-axis at two points</td></tr>
+<tr><td>\(\Delta = 0\)</td><td>One repeated real root</td><td>Parabola touches \(x\)-axis (tangent) at vertex</td></tr>
+<tr><td>\(\Delta &lt; 0\)</td><td>No real roots (complex conjugate pair)</td><td>Parabola does not meet \(x\)-axis</td></tr>
+<tr><td>\(\Delta\) is a perfect square</td><td>Rational roots — factorises over \(\mathbb{Q}\)</td><td>Easiest case to factor by inspection</td></tr>
+</table>
+
+<h3>Completing the Square</h3>
+<p>Any quadratic \(ax^2 + bx + c\) can be written in <em>vertex form</em>:
+\(a(x - h)^2 + k\), where \(h = -\dfrac{b}{2a}\) and \(k = c - \dfrac{b^2}{4a}\).
+The vertex of \(y = ax^2 + bx + c\) sits at \((h, k)\); the minimum (if \(a&gt;0\)) or maximum (if \(a&lt;0\)) value is \(k\).</p>
+
+<div class="example">
+<h3>Worked example: Solve \(2x^2 - 5x + 3 = 0\) three ways</h3>
+<pre>
+<span class="cm">// Method A — factorising</span>
+<span class="ln"> 1.</span>  2x² − 5x + 3 = 0
+<span class="ln"> 2.</span>  Find two numbers that multiply to 2·3 = 6 and sum to −5:   −2 and −3.
+<span class="ln"> 3.</span>  Split middle term:   2x² − 2x − 3x + 3 = 0
+<span class="ln"> 4.</span>                        2x(x − 1) − 3(x − 1) = 0
+<span class="ln"> 5.</span>                        (2x − 3)(x − 1)     = 0
+<span class="ln"> 6.</span>  ⇒ x = 3/2  or  x = 1.
+
+<span class="cm">// Method B — quadratic formula</span>
+<span class="ln"> 7.</span>  a = 2, b = −5, c = 3, Δ = 25 − 24 = 1.
+<span class="ln"> 8.</span>  x = (5 ± √1) / 4  =  (5 ± 1)/4.
+<span class="ln"> 9.</span>  ⇒ x = 6/4 = 3/2,  or  x = 4/4 = 1.
+
+<span class="cm">// Method C — completing the square</span>
+<span class="ln">10.</span>  2x² − 5x + 3 = 2(x² − 5x/2) + 3
+<span class="ln">11.</span>              = 2[(x − 5/4)² − 25/16] + 3
+<span class="ln">12.</span>              = 2(x − 5/4)² − 25/8 + 3
+<span class="ln">13.</span>              = 2(x − 5/4)² − 1/8.
+<span class="ln">14.</span>  Set to 0:    2(x − 5/4)² = 1/8
+<span class="ln">15.</span>               (x − 5/4)²  = 1/16
+<span class="ln">16.</span>                x − 5/4    = ±1/4
+<span class="ln">17.</span>  ⇒ x = 5/4 + 1/4 = 3/2,  or  x = 5/4 − 1/4 = 1.
+</pre>
+<p>The vertex form also tells us the minimum value of the quadratic is \(-1/8\), attained at \(x = 5/4\).</p>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — when to use which method.</strong> Try factorising first: it is fastest when \(\Delta\) is a small perfect square. If factorising is not obvious in ~15 seconds, switch to the formula. Use completing the square when the question asks for the vertex, the minimum/maximum value, the range, or to prove that the quadratic is always positive/negative.
+</div>
+
+<h3>Sketching Quadratics</h3>
+<p>To sketch \(y = ax^2 + bx + c\): (i) direction of opening — up if \(a&gt;0\), down if \(a&lt;0\); (ii) \(y\)-intercept \((0,c)\); (iii) \(x\)-intercepts from the roots (if real); (iv) vertex from completing the square.</p>
+
+<!-- SVG: three discriminant cases -->
+<svg viewBox="0 0 700 244" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;display:block;margin:20px auto;">
+  <g transform="translate(30,20)">
+    <line x1="0" y1="140" x2="180" y2="140" stroke="#64748b" stroke-width="1"/>
+    <line x1="90" y1="10" x2="90" y2="180" stroke="#64748b" stroke-width="1"/>
+    <path d="M 10 30 Q 90 220 170 30" fill="none" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="40" cy="140" r="3" fill="#dc2626"/>
+    <circle cx="140" cy="140" r="3" fill="#dc2626"/>
+    <text x="90" y="200" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">Δ &gt; 0</text>
+    <text x="90" y="215" text-anchor="middle" fill="#64748b" font-size="11">two real roots</text>
+  </g>
+  <g transform="translate(260,20)">
+    <line x1="0" y1="140" x2="180" y2="140" stroke="#64748b" stroke-width="1"/>
+    <line x1="90" y1="10" x2="90" y2="180" stroke="#64748b" stroke-width="1"/>
+    <path d="M 10 30 Q 90 250 170 30" fill="none" stroke="#2563eb" stroke-width="2"/>
+    <circle cx="90" cy="140" r="3" fill="#dc2626"/>
+    <text x="90" y="200" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">Δ = 0</text>
+    <text x="90" y="215" text-anchor="middle" fill="#64748b" font-size="11">repeated root (tangent)</text>
+  </g>
+  <g transform="translate(490,20)">
+    <line x1="0" y1="140" x2="180" y2="140" stroke="#64748b" stroke-width="1"/>
+    <line x1="90" y1="10" x2="90" y2="180" stroke="#64748b" stroke-width="1"/>
+    <path d="M 10 30 Q 90 150 170 30" fill="none" stroke="#2563eb" stroke-width="2"/>
+    <text x="90" y="200" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">Δ &lt; 0</text>
+    <text x="90" y="215" text-anchor="middle" fill="#64748b" font-size="11">no real roots</text>
+  </g>
+</svg>
+
+<div class="example">
+<h3>Worked example: Quadratic word problem</h3>
+<p>A rectangular field is 5&nbsp;m longer than it is wide and has area 84 m². Find its dimensions.</p>
+<p>Let width = \(x\). Then length = \(x + 5\) and \(x(x+5) = 84\), i.e. \(x^2 + 5x - 84 = 0\).</p>
+<p>Discriminant \(= 25 + 336 = 361 = 19^2\). Roots: \(x = (-5 \pm 19)/2\), giving \(x = 7\) or \(x = -12\). Width must be positive, so \(x = 7\) m, length = 12 m.</p>
+</div>
+
+<h2>5. Quadratic Inequalities</h2>
 <p>To solve a quadratic inequality, always sketch the parabola first and identify where it is above/below the x-axis.</p>
 
 <div class="example">
@@ -216,8 +314,7 @@
   <strong>Exam Tip:</strong> "Between the roots" for \(< 0\) when \(a > 0\). "Outside the roots" for \(> 0\) when \(a > 0\). A quick sketch prevents sign errors.
 </div>
 
-<h2>5. Disguised Quadratics</h2>
-
+<h2>6. Disguised Quadratics</h2>
 <p>Some equations look non-quadratic but become quadratic after a substitution.</p>
 
 <div class="example">
@@ -242,7 +339,7 @@
   <strong>Exam Tip:</strong> Common substitutions: \(u = x^2\), \(u = e^x\), \(u = \sin x\), \(u = \sqrt{x}\). Always state your substitution clearly and back-substitute at the end.
 </div>
 
-<h2>6. Summary</h2>
+<h2>7. Summary</h2>
 <table>
   <tr><th>Technique</th><th>When to use</th><th>Key result</th></tr>
   <tr><td>Factorising</td><td>Simple integer roots</td><td>Factors directly give roots</td></tr>

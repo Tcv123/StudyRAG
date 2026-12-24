@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -99,7 +103,44 @@
   <tr><td>Unit vector</td><td>\(\hat{\mathbf{a}} = \dfrac{\mathbf{a}}{|\mathbf{a}|}\)</td></tr>
 </table>
 
-<h2>3. Position Vectors and Distance</h2>
+<h2>3. Magnitude and unit vectors</h2>
+<p>The <em>magnitude</em> (or <em>modulus</em>, or <em>length</em>) of a vector is the length of the directed segment that represents it. In components it is given directly by Pythagoras:</p>
+
+<div class="definition">
+<strong>Magnitude of a vector.</strong> For \(\mathbf{a} = x\mathbf{i} + y\mathbf{j}\) in 2D,
+$$ |\mathbf{a}| = \sqrt{x^2 + y^2}. $$
+For \(\mathbf{a} = x\mathbf{i} + y\mathbf{j} + z\mathbf{k}\) in 3D,
+$$ |\mathbf{a}| = \sqrt{x^2 + y^2 + z^2}. $$
+The magnitude is a non-negative scalar; \(|\mathbf{a}| = 0\) if and only if \(\mathbf{a}\) is the zero vector \(\mathbf{0}\).
+</div>
+
+<div class="definition">
+<strong>Unit vector.</strong> A <em>unit vector</em> is any vector of magnitude 1. For a non-zero vector \(\mathbf{a}\), the unit vector in the same direction as \(\mathbf{a}\) is
+$$ \hat{\mathbf{a}} = \frac{\mathbf{a}}{|\mathbf{a}|}. $$
+Every non-zero vector can be written as \(\mathbf{a} = |\mathbf{a}|\,\hat{\mathbf{a}}\) — the product of its magnitude and a pure direction. The three base vectors \(\mathbf{i}, \mathbf{j}, \mathbf{k}\) are unit vectors along the coordinate axes, with \(|\mathbf{i}| = |\mathbf{j}| = |\mathbf{k}| = 1\).
+</div>
+
+<div class="example">
+<h3>Worked example: Magnitude and unit vector</h3>
+<p>Find the magnitude of \(\mathbf{a} = 2\mathbf{i} + 3\mathbf{j} - \mathbf{k}\) and the unit vector in the same direction.</p>
+<pre>
+<span class="ln">1.</span>  Components: (x, y, z) = (2, 3, −1).
+<span class="ln">2.</span>  |a| = √(2² + 3² + (−1)²) = √(4 + 9 + 1) = √14.
+<span class="ln">3.</span>  â = a / |a| = (1/√14)(2i + 3j − k)
+<span class="ln">4.</span>      = (2/√14) i + (3/√14) j − (1/√14) k.
+<span class="ln">5.</span>  Check: |â|² = (4 + 9 + 1)/14 = 14/14 = 1  ✓
+<span class="ln">6.</span>
+<span class="ln">7.</span>  Numerically: |a| ≈ 3.742, so â ≈ 0.535 i + 0.802 j − 0.267 k.
+
+<span class="cm">// Rationalising the denominator is optional — examiners accept (2/√14) i etc.</span>
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — leave magnitudes in surd form.</strong> Unless the question specifically asks for a decimal, leave \(|\mathbf{a}| = \sqrt{14}\) rather than \(3.742\ldots\). Surd form is exact, shorter to write, and is what the mark scheme usually shows. Rounding early compounds error.
+</div>
+
+<h2>4. Position Vectors and Distance</h2>
 <p>The position vector of point \(P(x,y,z)\) is \(\overrightarrow{OP} = \begin{pmatrix}x\\y\\z\end{pmatrix}\).</p>
 
 <div class="definition">
@@ -114,7 +155,40 @@
   \(\overrightarrow{AB} = \begin{pmatrix}3\\-2\\4\end{pmatrix}\), \(|AB| = \sqrt{9+4+16} = \sqrt{29}\)
 </div>
 
-<h2>4. Finding an Angle with the Cosine Rule</h2>
+<h2>5. The vector between two points</h2>
+<p>Once every point has a position vector, the directed segment between any two points is just the difference:</p>
+
+<div class="definition">
+<strong>Vector between two points.</strong> Let \(A\) and \(B\) have position vectors \(\mathbf{a}\) and \(\mathbf{b}\) respectively. Then the displacement from \(A\) to \(B\) is
+$$ \overrightarrow{AB} = \mathbf{b} - \mathbf{a}. $$
+(Think "finish minus start", or "head minus tail".) In particular \(\overrightarrow{BA} = \mathbf{a} - \mathbf{b} = -\overrightarrow{AB}\).
+</div>
+
+<p>This single identity is the backbone of almost every A-level vector problem. From it follow:</p>
+
+<ul>
+  <li><strong>Distance between points:</strong> \(AB = |\overrightarrow{AB}| = |\mathbf{b} - \mathbf{a}|\).</li>
+  <li><strong>Midpoint.</strong> The midpoint \(M\) of \(AB\) has position vector
+    \(\displaystyle \mathbf{m} = \tfrac{1}{2}(\mathbf{a} + \mathbf{b}).\)</li>
+  <li><strong>Point dividing \(AB\) in ratio \(\lambda : \mu\):</strong> position vector \(\dfrac{\mu \mathbf{a} + \lambda \mathbf{b}}{\lambda + \mu}.\)</li>
+</ul>
+
+<div class="example">
+<h3>Worked example: Distance, midpoint and displacement</h3>
+<p>Points \(A(1, -2, 4)\) and \(B(4, 2, 0)\). Find \(\overrightarrow{AB}\), the distance \(AB\) and the midpoint of \(AB\).</p>
+<pre>
+<span class="ln">1.</span>  a = i − 2j + 4k,   b = 4i + 2j + 0k.
+<span class="ln">2.</span>  AB = b − a = (4 − 1)i + (2 − (−2))j + (0 − 4)k
+<span class="ln">3.</span>             = 3 i + 4 j − 4 k.
+<span class="ln">4.</span>  |AB| = √(3² + 4² + (−4)²) = √(9 + 16 + 16) = √41  ≈ 6.403.
+<span class="ln">5.</span>  Midpoint m = (a + b)/2
+<span class="ln">6.</span>             = ( (1+4)/2 ) i + ( (−2+2)/2 ) j + ( (4+0)/2 ) k
+<span class="ln">7.</span>             = 2.5 i + 0 j + 2 k.
+<span class="ln">8.</span>  So M = (2.5, 0, 2).
+</pre>
+</div>
+
+<h2>6. Finding an Angle with the Cosine Rule</h2>
 <p>To find an angle in a triangle whose vertices are given as coordinates or position vectors, find the three side lengths and use the cosine rule. This works in two and three dimensions.</p>
 <ol>
   <li>Find the vectors along the three sides.</li>
@@ -137,7 +211,7 @@
 <div class="equation">$$\cos\theta_x=\frac{x}{|\mathbf{a}|},\qquad \cos\theta_y=\frac{y}{|\mathbf{a}|},\qquad \cos\theta_z=\frac{z}{|\mathbf{a}|}$$</div>
 <p>For example, \(2\mathbf{i}+3\mathbf{j}+6\mathbf{k}\) has magnitude 7, so it makes an angle of \(\cos^{-1}\frac{6}{7}=31.0°\) with the positive \(z\)-axis.</p>
 
-<h2>5. Geometric Problems</h2>
+<h2>7. Geometric Problems</h2>
 <p>These are the facts that most questions are built from:</p>
 <ul>
   <li><strong>Parallel:</strong> one vector is a multiple of the other, \(\mathbf{b}=k\mathbf{a}\).</li>
@@ -159,7 +233,7 @@
 <p>Compare coefficients. \(\mathbf{a}\): \(\lambda=1-\mu\). \(\mathbf{c}\): \(\frac12\lambda=\mu\). So \(\lambda=\frac23\), and \(OX:XM=2:1\).</p>
 </div>
 
-<h2>6. Vectors in Context</h2>
+<h2>8. Vectors in Context</h2>
 <p>Displacements, velocities, accelerations and forces are all vectors, so the same methods apply to them. A particle that starts at position \(\mathbf{r}_0\) and moves with constant velocity \(\mathbf{v}\) is at \(\mathbf{r}_0+t\mathbf{v}\) after time \(t\). Forces in equilibrium add to the zero vector.</p>
 <div class="example">
 <h3>Worked Example: Closest approach</h3>
@@ -171,7 +245,7 @@
 
 <div class="exam-tip"><strong>What is not needed:</strong> the scalar (dot) product, the vector product and the vector equation of a line are part of A-level Further Mathematics. They are not in the A-level Mathematics specification, so every vectors question can be done with the methods on this page.</div>
 
-<h2>7. Key Formulae</h2>
+<h2>9. Key Formulae</h2>
 <table>
   <tr><th>Topic</th><th>Formula</th></tr>
   <tr><td>Magnitude</td><td>\(|\mathbf{a}|=\sqrt{x^2+y^2+z^2}\)</td></tr>
@@ -181,6 +255,7 @@
   <tr><td>Distance between two points</td><td>\(\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}\)</td></tr>
   <tr><td>Angle in a triangle</td><td>\(\cos A=\dfrac{b^2+c^2-a^2}{2bc}\)</td></tr>
 </table>
+
 </div>
 <script>
   document.addEventListener('DOMContentLoaded', () => {

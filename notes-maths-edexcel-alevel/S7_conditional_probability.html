@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>S7: Conditional Probability</h1>
 
 <h2>1. Set Notation</h2>
-
 <table>
   <tr><th>Notation</th><th>Meaning</th><th>Read as</th></tr>
   <tr><td>\(A \cup B\)</td><td>Union — elements in A or B (or both)</td><td>"A or B"</td></tr>
@@ -61,7 +64,6 @@
 <p><strong>Key identity:</strong> \(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)</p>
 
 <h2>2. Conditional Probability</h2>
-
 <div class="definition">
   <strong>Conditional probability</strong> \(P(A|B)\) is the probability that event A occurs <em>given that</em> event B has already occurred.
   $$P(A|B) = \frac{P(A \cap B)}{P(B)}, \quad \text{provided } P(B) \neq 0$$
@@ -78,8 +80,54 @@
   \(P(\text{Physics} | \text{Maths}) = \dfrac{P(\text{Physics} \cap \text{Maths})}{P(\text{Maths})} = \dfrac{0.42}{0.7} = 0.6\)
 </div>
 
-<h2>3. Independence</h2>
+<h2>3. Conditional probability in tables and diagrams</h2>
+$$\mathrm{P}(A \mid B) = \frac{\mathrm{P}(A \cap B)}{\mathrm{P}(B)}$$
 
+<p>Rearranged, this gives the multiplication rule \(\mathrm{P}(A \cap B) = \mathrm{P}(B)\,\mathrm{P}(A \mid B)\), which is exactly what a tree diagram encodes: multiply along the branches.</p>
+
+<div class="example">
+<strong>Worked example.</strong> \(\mathrm{P}(A)=0.5\), \(\mathrm{P}(B)=0.4\), \(\mathrm{P}(A\cup B)=0.7\). Find \(\mathrm{P}(A\mid B)\).
+<p>First \(\mathrm{P}(A\cap B) = 0.5+0.4-0.7 = 0.2\), so</p>
+$$\mathrm{P}(A\mid B) = \frac{0.2}{0.4} = 0.5$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A bag holds 5 red and 3 blue balls. Two are drawn without replacement. Find \(\mathrm{P}(\text{exactly one red})\).
+<p>Two orders are possible:</p>
+$$\mathrm{P}(RB) = \frac58 \times \frac37 = \frac{15}{56}, \qquad \mathrm{P}(BR) = \frac38 \times \frac57 = \frac{15}{56}$$
+$$\mathrm{P}(\text{exactly one red}) = \frac{30}{56} = \frac{15}{28}$$
+</div>
+
+<div class="exam-tip">
+"Without replacement" changes the denominator at the second draw, and often the numerator too — the events are <strong>not</strong> independent. "With replacement" leaves both unchanged.
+</div>
+
+<h3>Reverse conditional probability</h3>
+
+<p>Given \(\mathrm{P}(B \mid A)\) and asked for \(\mathrm{P}(A \mid B)\), work from the definition (u6). Building a tree diagram and totalling the relevant branches is usually the cleanest route.</p>
+
+<div class="example">
+<strong>Worked example.</strong> A screening test is 95% accurate in both directions, and 1% of the population has the condition. A person tests positive — what is the probability they have it?
+<p>Two ways to test positive:</p>
+$$\mathrm{P}(\text{condition and positive}) = 0.01 \times 0.95 = 0.0095$$
+$$\mathrm{P}(\text{no condition and positive}) = 0.99 \times 0.05 = 0.0495$$
+$$\mathrm{P}(\text{positive}) = 0.0095 + 0.0495 = 0.059$$
+$$\mathrm{P}(\text{condition} \mid \text{positive}) = \frac{0.0095}{0.059} \approx 0.161$$
+</div>
+
+<div class="exam-tip">
+That result is worth pausing on: despite a 95% accurate test, roughly <strong>84% of positives are false</strong>. Because the condition is rare, the many small false-positive rates among the healthy majority outweigh the true positives. This is the classic reason a conditional probability cannot be reversed by intuition.
+</div>
+
+<h3>Conditional probability from a restricted sample space</h3>
+
+<div class="example">
+<strong>Worked example.</strong> Three fair coins are tossed. Given that at least one head appears, find \(\mathrm{P}(\text{all three heads})\).
+<p>\(\mathrm{P}(\text{all heads}) = \tfrac18\) and \(\mathrm{P}(\text{at least one head}) = 1-\tfrac18 = \tfrac78\), so</p>
+$$\mathrm{P}(\text{all three} \mid \text{at least one}) = \frac{1/8}{7/8} = \frac17$$
+</div>
+
+<h2>4. Independence</h2>
 <div class="definition">
   Events A and B are <strong>independent</strong> if the occurrence of one does not affect the probability of the other:
   $$P(A|B) = P(A) \quad \Leftrightarrow \quad P(A \cap B) = P(A) \times P(B)$$
@@ -89,8 +137,7 @@
   <strong>Exam tip:</strong> To test independence, check whether \(P(A \cap B) = P(A) \times P(B)\). If it equals, the events are independent. Do not just look at a Venn diagram visually — always check the numbers.
 </div>
 
-<h2>4. Law of Total Probability</h2>
-
+<h2>5. Law of Total Probability</h2>
 <p>If B and B' are complementary events (partition the sample space):</p>
 
 <div class="equation">
@@ -99,8 +146,7 @@
 
 <p>This is useful when A can occur via two mutually exclusive routes.</p>
 
-<h2>5. Bayes' Theorem</h2>
-
+<h2>6. Bayes' Theorem</h2>
 <div class="definition">
   <strong>Bayes' theorem</strong> allows you to reverse the conditioning — find \(P(B|A)\) when you know \(P(A|B)\):
   $$P(B|A) = \frac{P(A|B) \cdot P(B)}{P(A)}$$
@@ -118,8 +164,7 @@
   Despite a positive test, there is only an 8.76% chance of having the disease — due to the low base rate.
 </div>
 
-<h2>6. Venn Diagrams with Three Events</h2>
-
+<h2>7. Venn Diagrams with Three Events</h2>
 <p>A triple Venn diagram has 8 regions (7 named regions inside the rectangle, plus the "none" region outside all circles):</p>
 
 <!-- SVG 3-circle Venn diagram -->
@@ -151,20 +196,18 @@
   <strong>Exam tip:</strong> Fill in a Venn diagram from the inside out — start with the central region \(A \cap B \cap C\), then the two-way intersections, then the individual regions. Always check that all regions sum to 1 (or the total count).
 </div>
 
-<h2>7. Tree Diagrams</h2>
-
+<h2>8. Tree Diagrams</h2>
 <p>Tree diagrams show sequences of events with conditional probabilities on the branches. Multiply along branches for joint probabilities; add for mutually exclusive outcomes.</p>
 
 <div class="example">
-  <strong>Quality Control Example:</strong> A factory has two machines, M1 and M2. M1 produces 60% of items; M2 produces 40%. The defect rates are 3% (M1) and 5% (M2). Find the probability a randomly selected item is defective.<br><br>
+  <strong>Quality Control Example:</strong> A factory has two machines, M1 and M2. M1 produces 60% of items; M2 produces 40%. The defect rates are 3% and 5%. Find the probability a randomly selected item is defective.<br><br>
   \(P(\text{defective}) = P(D|M_1)P(M_1) + P(D|M_2)P(M_2)\)<br>
   \(= 0.03 \times 0.6 + 0.05 \times 0.4 = 0.018 + 0.020 = 0.038\)<br><br>
   Given a defective item, find \(P(M_1|\text{defective})\):<br>
   \(P(M_1|D) = \dfrac{0.03 \times 0.6}{0.038} = \dfrac{0.018}{0.038} \approx 0.474\)
 </div>
 
-<h2>8. Key Formulae Summary</h2>
-
+<h2>9. Key Formulae Summary</h2>
 <table>
   <tr><th>Formula</th><th>Name/Use</th></tr>
   <tr><td>\(P(A|B) = \dfrac{P(A \cap B)}{P(B)}\)</td><td>Definition of conditional probability</td></tr>

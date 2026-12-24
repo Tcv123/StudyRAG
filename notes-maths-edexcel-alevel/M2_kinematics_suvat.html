@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>M2: Constant Acceleration — Kinematics (SUVAT)</h1>
 
 <h2>1. SUVAT Variables</h2>
-
 <div class="definition">
   The five SUVAT variables describe motion under <strong>constant acceleration</strong>:
   <ul>
@@ -64,7 +67,6 @@
 </div>
 
 <h2>2. The SUVAT Equations</h2>
-
 <p>There are five SUVAT equations — each one omits one variable. Identify the unknown and the known quantities, then select the equation that does not involve the unwanted variable.</p>
 
 <table>
@@ -84,8 +86,61 @@
   Check with \(v^2 = u^2 + 2as\): \(16^2 = 0 + 2 \times 2 \times 64 = 256\). ✓
 </div>
 
-<h2>3. Vertical Motion Under Gravity</h2>
+<h2>3. Derive and use the equations</h2>
+<p>With \(u\) initial velocity, \(v\) final velocity, \(a\) acceleration, \(s\) displacement and \(t\) time:</p>
 
+$$v = u + at$$
+$$s = ut + \tfrac12 at^2$$
+$$s = vt - \tfrac12 at^2$$
+$$s = \tfrac12(u+v)t$$
+$$v^2 = u^2 + 2as$$
+
+<p>Each omits one variable, so choose the one that avoids the quantity you neither know nor want. The fifth omits \(t\); the first omits \(s\).</p>
+
+<div class="exam-tip">
+These apply <strong>only</strong> when the acceleration is constant. If acceleration is given as a function of time, they are invalid and calculus is required.
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A particle starts from rest and accelerates at 2 m s\(^{-2}\) for 5 s.
+$$v = 0 + 2(5) = 10 \text{ m s}^{-1}, \qquad s = 0 + \tfrac12(2)(25) = 25 \text{ m}$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A car travelling at 20 m s\(^{-1}\) decelerates uniformly at 4 m s\(^{-2}\) to rest.
+$$0 = 20 - 4t \Longrightarrow t = 5 \text{ s}, \qquad s = \tfrac12(20+0)(5) = 50 \text{ m}$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A body has \(u = 5\) m s\(^{-1}\) and accelerates at 3 m s\(^{-2}\) over 10 m.
+$$v^2 = 25 + 2(3)(10) = 85 \Longrightarrow v = 9.22 \text{ m s}^{-1} \text{ (3 s.f.)}$$
+</div>
+
+<h3>Vertical motion under gravity</h3>
+
+<p>Taking \(g = 9.8\) and being consistent about the positive direction:</p>
+
+<div class="example">
+<strong>Worked example.</strong> A stone is dropped from rest. After 2 s,
+$$v = 9.8(2) = 19.6 \text{ m s}^{-1}, \qquad s = \tfrac12(9.8)(4) = 19.6 \text{ m}$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A stone falls from rest through 45 m. Find the time.
+$$45 = \tfrac12(9.8)t^2 \Longrightarrow t^2 = 9.184 \Longrightarrow t = 3.03 \text{ s (3 s.f.)}$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A ball is thrown vertically upwards at 14.7 m s\(^{-1}\). Find the maximum height.
+<p>At the highest point \(v = 0\):</p>
+$$0 = 14.7^2 - 2(9.8)s \Longrightarrow s = \frac{216.09}{19.6} = 11.025 \text{ m}$$
+</div>
+
+<div class="exam-tip">
+Fix the positive direction at the start and keep it. If upwards is positive, then \(a = -9.8\) throughout — including on the way up, at the top, and on the way down. The acceleration never changes; only the velocity does.
+</div>
+
+<h2>4. Vertical Motion Under Gravity</h2>
 <p>When an object moves vertically, the only force is gravity (ignoring air resistance), giving a constant downward acceleration of \(g = 9.8 \text{ m s}^{-2}\).</p>
 
 <div class="definition">
@@ -142,8 +197,25 @@
   <strong>Total flight time:</strong> By symmetry, \(T = 2 \times 1.53 \approx 3.06 \text{ s}\)
 </div>
 
-<h2>4. Displacement-Time and Velocity-Time Graphs</h2>
+<h2>5. Worked example: a ball thrown upwards</h2>
+<p>Near the Earth's surface, a freely falling body (air resistance neglected) accelerates downward at the gravitational acceleration \(g\), independent of mass. Use \(g = 9.8\) m s\(^{-2}\) unless the question gives another value; always state which value you are using. The motion is rectilinear and constant-acceleration, so SUVAT applies with \(a = g\) (downward).</p>
 
+<p>This famous "universality" of free fall — that a feather and a hammer fall at the same rate in a vacuum — was first argued convincingly by Galileo and dramatically demonstrated on the Moon by Apollo 15 astronaut David Scott in 1971. For a body of mass \(m\), gravity exerts a force \(mg\) downward, so Newton's second law gives \(ma = mg\) and the \(m\) cancels: \(a = g\), independent of mass.</p>
+
+<div class="exam-tip">
+<strong>Exam tip — sign convention for vertical motion.</strong> Choose up OR down as positive at the start of a question, and stick with it. If up is positive then \(a = -g\), an upward launch gives \(u &gt; 0\), and the ball returns to its start when \(s = 0\). If down is positive, \(a = +g\) and all downward displacements are positive. Mixing conventions halfway through is a reliable source of sign errors.
+</div>
+
+<div class="example">
+<h3>Worked example: Ball thrown vertically upwards</h3>
+<p>A ball is thrown vertically upwards from the ground with speed \(20\) m s\(^{-1}\). Take \(g = 9.8\) m s\(^{-2}\) and upward as positive. Find (a) the time to maximum height, (b) the maximum height, (c) the time to return to the point of projection.</p>
+<p>Here \(u = 20\), \(a = -9.8\).</p>
+<p>(a) At max height \(v = 0\). Use \(v = u + at\): \(0 = 20 - 9.8 t \Rightarrow t = 20/9.8 \approx 2.04\) s.</p>
+<p>(b) Use \(v^2 = u^2 + 2as\): \(0 = 400 - 19.6 s \Rightarrow s = 400/19.6 \approx 20.4\) m.</p>
+<p>(c) By symmetry the total time is \(2\times 2.04 \approx 4.08\) s. (Check by \(s = ut + \tfrac{1}{2}at^2 = 0\): \(t(20 - 4.9 t)=0\), \(t = 0\) or \(t = 20/4.9 \approx 4.08\) s.)</p>
+</div>
+
+<h2>6. Displacement-Time and Velocity-Time Graphs</h2>
 <!-- SVG: s-t and v-t graphs side by side -->
 <svg width="100%" viewBox="0 0 520 250" style="margin:20px 0;background:#f8fafc;border-radius:8px;border:1px solid #cbd5e1;">
   <!-- LEFT: Displacement-time graph -->
@@ -193,8 +265,51 @@
   <strong>Exam tip:</strong> For a v-t graph, area <em>below</em> the t-axis represents negative displacement (motion in the opposite direction). Always distinguish between total distance travelled and displacement.
 </div>
 
-<h2>5. Multi-Stage Problems</h2>
+<h2>7. Read motion graphs</h2>
+<p>Graphs of motion turn calculus into geometry. Three graphs are fundamental: displacement-time, velocity-time, and acceleration-time.</p>
 
+<ul>
+  <li><strong>Displacement-time (\(s\)-\(t\)):</strong> the gradient at any point equals the velocity \(\mathrm{d}s/\mathrm{d}t\). A horizontal line means the body is at rest; a straight slope means constant velocity.</li>
+  <li><strong>Velocity-time (\(v\)-\(t\)):</strong> the gradient equals the acceleration. The area between the curve and the time-axis equals the displacement, since \(s = \int v\,\mathrm{d}t\). Area below the axis counts as negative displacement.</li>
+  <li><strong>Acceleration-time (\(a\)-\(t\)):</strong> the area under the curve equals the change in velocity.</li>
+</ul>
+
+<svg viewBox="0 0 500 220" width="100%" style="max-width:520px;display:block;margin:10px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;">
+  <line x1="50" y1="180" x2="470" y2="180" stroke="#1e3a5f" stroke-width="1.5"/>
+  <line x1="50" y1="20"  x2="50"  y2="180" stroke="#1e3a5f" stroke-width="1.5"/>
+  <polyline points="50,180 150,80 300,80 400,180" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="50,180 150,80 300,80 400,180" fill="#93c5fd" fill-opacity="0.4"/>
+  <text x="100" y="140" font-size="11" fill="#1e3a5f">accel.</text>
+  <text x="220" y="70"  font-size="11" fill="#1e3a5f">cruise (a=0)</text>
+  <text x="350" y="140" font-size="11" fill="#1e3a5f">decel.</text>
+  <text x="260" y="205" font-size="11" fill="#1e3a5f" text-anchor="middle">time t (s)</text>
+  <text x="20"  y="100" font-size="11" fill="#1e3a5f" transform="rotate(-90 20,100)">velocity v</text>
+  <text x="250" y="130" font-size="10" fill="#1e3a5f" text-anchor="middle">area = displacement</text>
+</svg>
+
+<div class="example">
+<h3>Worked example: Trapezium velocity-time graph</h3>
+<p>An object starts from rest, accelerates uniformly for \(5\) s at \(2\) m s\(^{-2}\), cruises at constant velocity for \(10\) s, then decelerates uniformly to rest in \(5\) s. Sketch the \(v\)-\(t\) graph and find the total distance.</p>
+<p>After the acceleration phase, \(v = 0 + 2\times 5 = 10\) m s\(^{-1}\). The graph is a trapezium with parallel sides of length \(10\) s (top, cruise) and \(20\) s (bottom, total), and height \(10\) m s\(^{-1}\).</p>
+<p>Total distance = area of trapezium = \(\tfrac{1}{2}(10 + 20)\times 10 = 150\) m.</p>
+<p>Alternatively, phase by phase: accel \(\tfrac{1}{2}\cdot 5\cdot 10 = 25\); cruise \(10\cdot 10 = 100\); decel \(\tfrac{1}{2}\cdot 5\cdot 10 = 25\); total \(150\) m.</p>
+</div>
+
+<h3>Reading features from a graph</h3>
+
+<p>A great deal of information can be extracted from a velocity-time graph without ever writing a SUVAT equation. The table summarises the dictionary between motion-features and graph-features.</p>
+
+<table>
+<tr><th>Motion feature</th><th>On \(s\)-\(t\) graph</th><th>On \(v\)-\(t\) graph</th></tr>
+<tr><td>At rest (momentarily)</td><td>Horizontal tangent</td><td>Curve crosses time-axis</td></tr>
+<tr><td>Constant velocity</td><td>Straight non-horizontal segment</td><td>Horizontal segment</td></tr>
+<tr><td>Constant acceleration</td><td>Parabolic arc</td><td>Straight non-horizontal segment</td></tr>
+<tr><td>Reversing direction</td><td>Local max or min</td><td>Curve crosses the axis and changes sign</td></tr>
+<tr><td>Distance travelled</td><td>Sum of \(|\Delta s|\)</td><td>Total area between curve and axis (counting below as positive)</td></tr>
+<tr><td>Displacement</td><td>Final minus initial \(s\)</td><td>Signed area (below-axis subtracts)</td></tr>
+</table>
+
+<h2>8. Multi-Stage Problems</h2>
 <p>Many problems involve two or more stages with different constant accelerations. Apply SUVAT separately to each stage. The final velocity of one stage is the initial velocity of the next.</p>
 
 <div class="example">
@@ -209,8 +324,7 @@
   <strong>Total:</strong> \(s = 900 + 5400 + 450 = 6750 \text{ m}\)
 </div>
 
-<h2>6. Connected Particles</h2>
-
+<h2>9. Connected Particles</h2>
 <p>When two particles are connected by a light inextensible string over a smooth light pulley:</p>
 <ul>
   <li>Both particles have the <strong>same magnitude of acceleration</strong>.</li>
@@ -226,8 +340,7 @@
   From (2): \(T = 29.4 + 3 \times 2.45 = 29.4 + 7.35 = 36.75 \text{ N} \approx 36.8 \text{ N}\)
 </div>
 
-<h2>7. Summary of SUVAT Equations</h2>
-
+<h2>10. Summary of SUVAT Equations</h2>
 <table>
   <tr><th>Equation</th><th>Variables used</th><th>Omits</th></tr>
   <tr><td>\(v = u + at\)</td><td>v, u, a, t</td><td>s</td></tr>

@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -74,7 +78,6 @@
 </div>
 
 <h2>2. Factor Theorem and Remainder Theorem</h2>
-
 <div class="definition">
   <strong>Factor Theorem:</strong> If \(f(a) = 0\) then \((x - a)\) is a factor of \(f(x)\).<br>
   Conversely, if \((x - a)\) is a factor, then \(f(a) = 0\).
@@ -110,7 +113,76 @@
   Factorise: \(f(x) = (x-1)(x-2)(x+2)\)
 </div>
 
-<h2>4. Partial Fractions</h2>
+<h2>4. Worked examples: polynomials</h2>
+<div class="definition">
+<strong>Polynomial.</strong> An expression of the form \(a_n x^n + a_{n-1} x^{n-1} + \cdots + a_1 x + a_0\), where \(a_0, a_1, \ldots, a_n\) are real constants with \(a_n \neq 0\). The <em>degree</em> is \(n\) and the <em>leading coefficient</em> is \(a_n\).
+</div>
+
+<h3>Polynomial Division</h3>
+<p>To divide polynomial \(f(x)\) by \(g(x)\) (\(\deg g \leq \deg f\)), use long division:</p>
+<ul>
+  <li>Divide leading term of \(f\) by leading term of \(g\) — this is the next term of the quotient.</li>
+  <li>Multiply \(g(x)\) by that term, subtract from \(f(x)\).</li>
+  <li>Repeat on the remainder until the remainder has degree \(&lt; \deg g\).</li>
+</ul>
+
+<div class="example">
+<h3>Worked example: Polynomial long division</h3>
+<p>Divide \(2x^3 - 3x^2 - 8x + 12\) by \(x - 2\).</p>
+<pre>
+                2x²  +  x  − 6           <span class="cm">// quotient</span>
+          ___________________________________
+  x − 2 )  2x³ − 3x² − 8x + 12
+           2x³ − 4x²                      <span class="cm">// subtract:  2x²·(x−2)</span>
+          ───────────
+                  x² − 8x
+                  x² − 2x                 <span class="cm">// subtract:  x·(x−2)</span>
+                ─────────
+                      −6x + 12
+                      −6x + 12            <span class="cm">// subtract:  −6·(x−2)</span>
+                    ─────────
+                            0             <span class="cm">// remainder</span>
+</pre>
+<p>So \(2x^3 - 3x^2 - 8x + 12 = (x - 2)(2x^2 + x - 6)\), with remainder 0.</p>
+</div>
+
+<h3>Factor and Remainder Theorems</h3>
+
+<div class="definition">
+<strong>Factor theorem.</strong> For a polynomial \(f(x)\) and a constant \(a\): \((x - a)\) is a factor of \(f(x)\) if and only if \(f(a) = 0\).
+</div>
+
+<p><strong>Remainder theorem.</strong> When \(f(x)\) is divided by \((x - a)\), the remainder equals \(f(a)\). (The factor theorem is the special case where this remainder is 0.)</p>
+
+<div class="example">
+<h3>Worked example: Factor theorem applied</h3>
+<p>Factorise \(x^3 + 2x^2 - 5x - 6\) completely.</p>
+<pre>
+<span class="ln">1.</span>  Try small integers dividing the constant term −6:  ±1, ±2, ±3, ±6.
+<span class="ln">2.</span>  f(−1) = −1 + 2 + 5 − 6 = 0.                    <span class="cm">// so (x + 1) is a factor</span>
+<span class="ln">3.</span>  Divide x³ + 2x² − 5x − 6  by  (x + 1):
+<span class="ln">   </span>    quotient  =  x² + x − 6.
+<span class="ln">4.</span>  Factor the quadratic:  x² + x − 6 = (x + 3)(x − 2).
+<span class="ln">5.</span>  ∴ x³ + 2x² − 5x − 6 = (x + 1)(x + 3)(x − 2).
+<span class="ln">6.</span>  Roots:  x = −3, −1, 2.
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — searching for roots.</strong> For a polynomial with integer coefficients and leading coefficient 1, any rational root must be an integer dividing the constant term. For leading coefficient \(a_n\), any rational root \(p/q\) satisfies \(p \mid a_0\) and \(q \mid a_n\). Start with \(\pm 1\), then \(\pm 2\), before trying larger divisors.
+</div>
+
+<h3>Sketching Cubics and Quartics</h3>
+<p>Given a cubic in factorised form \(y = a(x - r_1)(x - r_2)(x - r_3)\):</p>
+<ul>
+  <li>Three distinct real roots — the curve crosses the \(x\)-axis three times.</li>
+  <li>A repeated root \((x-r)^2\) — the curve <em>touches</em> (is tangent to) the \(x\)-axis at \(x = r\).</li>
+  <li>A triple root \((x-r)^3\) — the curve has a point of inflection on the \(x\)-axis at \(x = r\).</li>
+  <li>As \(x \to +\infty\): \(y \to +\infty\) if \(a &gt; 0\); \(y \to -\infty\) if \(a &lt; 0\). Reverse for \(x \to -\infty\).</li>
+</ul>
+<p>Analogous rules apply to quartics: leading coefficient positive gives "up then up" end behaviour; leading coefficient negative gives "down then down".</p>
+
+<h2>5. Partial Fractions</h2>
 <p>Partial fractions decompose a rational expression into simpler fractions. Three main cases:</p>
 
 <h3>Case 1: Distinct Linear Factors</h3>
@@ -145,8 +217,210 @@
   <strong>Exam Tip:</strong> Always check: if the numerator degree ≥ denominator degree, the fraction is <em>improper</em>. Divide first. A common error is forgetting this step.
 </div>
 
-<h2>5. Proof by Contradiction</h2>
+<h2>6. Worked examples: partial fractions</h2>
+<div class="definition">
+<strong>Partial fractions.</strong> A technique that decomposes a proper rational expression \(P(x)/Q(x)\) (with \(\deg P &lt; \deg Q\)) into a sum of simpler fractions whose denominators are the factors of \(Q(x)\).
+</div>
 
+<p>If \(\deg P \geq \deg Q\), first perform polynomial division to obtain a polynomial plus a proper rational remainder, then decompose the remainder.</p>
+
+<h3>Setup by Denominator Type</h3>
+
+<table>
+<tr><th>Factor in \(Q(x)\)</th><th>Corresponding partial fraction(s)</th></tr>
+<tr><td>Distinct linear \((x - a)\)</td><td>\(\dfrac{A}{x - a}\)</td></tr>
+<tr><td>Repeated linear \((x - a)^2\)</td><td>\(\dfrac{A}{x - a} + \dfrac{B}{(x - a)^2}\)</td></tr>
+<tr><td>Repeated linear \((x - a)^3\)</td><td>\(\dfrac{A}{x - a} + \dfrac{B}{(x - a)^2} + \dfrac{C}{(x - a)^3}\)</td></tr>
+<tr><td>Irreducible quadratic \((x^2 + bx + c)\), \(\Delta &lt; 0\)</td><td>\(\dfrac{Ax + B}{x^2 + bx + c}\)</td></tr>
+</table>
+
+<div class="example">
+<h3>Worked example: Distinct linear factors</h3>
+<p>Express \(\dfrac{3x}{(x - 1)(x + 2)}\) in partial fractions.</p>
+<pre>
+<span class="ln">1.</span>  Set up:   3x / [(x − 1)(x + 2)]  =  A/(x − 1) + B/(x + 2).
+<span class="ln">2.</span>  Multiply through by (x − 1)(x + 2):
+<span class="ln">3.</span>               3x = A(x + 2) + B(x − 1).
+<span class="ln">4.</span>  Substitute x = 1:   3(1)  = A(3) + B(0)   ⇒   A = 1.
+<span class="ln">5.</span>  Substitute x = −2:  3(−2) = A(0) + B(−3)  ⇒   B = 2.
+<span class="ln">6.</span>  ∴  3x / [(x − 1)(x + 2)]  =  1/(x − 1) + 2/(x + 2).
+<span class="ln">7.</span>  Check:  1/(x−1) + 2/(x+2) = [(x+2) + 2(x−1)] / [(x−1)(x+2)] = 3x / [(x−1)(x+2)] ✓
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: Repeated linear factor</h3>
+<p>Express \(\dfrac{2x + 1}{(x - 1)(x + 2)^2}\) in partial fractions.</p>
+<pre>
+<span class="ln">1.</span>  Set up:  (2x + 1) / [(x − 1)(x + 2)²]
+<span class="ln">   </span>         = A/(x − 1) + B/(x + 2) + C/(x + 2)².
+<span class="ln">2.</span>  Multiply up:   2x + 1 = A(x + 2)² + B(x − 1)(x + 2) + C(x − 1).
+<span class="ln">3.</span>  x = 1:    3   = A(9) + 0 + 0            ⇒   A = 1/3.
+<span class="ln">4.</span>  x = −2:  −3   = 0 + 0 + C(−3)          ⇒   C = 1.
+<span class="ln">5.</span>  Compare x² coefficients: 0 = A + B       ⇒   B = −1/3.
+<span class="ln">6.</span>  ∴ (2x+1)/[(x−1)(x+2)²]
+<span class="ln">   </span>     = 1/[3(x − 1)] − 1/[3(x + 2)] + 1/(x + 2)².
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — setting up partial fractions.</strong> The most common error is forgetting the repeated-factor rule. \((x - a)^2\) contributes <em>two</em> terms: \(A/(x-a)\) and \(B/(x-a)^2\). Missing the first of these produces a system with no solution — if you find your simultaneous equations are inconsistent, check the setup before hunting for arithmetic slips.
+</div>
+
+<h2>7. Proof by Deduction (Direct Proof)</h2>
+<div class="definition">
+<strong>Proof by deduction.</strong> Starting from accepted premises (definitions, axioms, and already-proved theorems), a chain of logical implications leads to the required conclusion. Each step must be a valid inference from the previous one.
+</div>
+
+<h3>Useful Algebraic Representations</h3>
+<ul>
+  <li>Even number: \(2n\) where \(n \in \mathbb{Z}\).</li>
+  <li>Odd number: \(2n+1\) where \(n \in \mathbb{Z}\).</li>
+  <li>Consecutive integers: \(n, n+1, n+2, \ldots\).</li>
+  <li>Consecutive odd numbers: \(2n+1, 2n+3, 2n+5, \ldots\).</li>
+  <li>Multiple of 3: \(3n\) where \(n \in \mathbb{Z}\).</li>
+  <li>Rational number: \(\dfrac{p}{q}\) where \(p \in \mathbb{Z}\), \(q \in \mathbb{Z} \setminus \{0\}\).</li>
+</ul>
+
+<div class="example">
+<h3>Worked example: Sum of two consecutive odd numbers</h3>
+<p><strong>Claim.</strong> For every integer \(n\), the sum of two consecutive odd numbers is divisible by 4.</p>
+
+<pre>
+<span class="ln">1.</span> Let the two consecutive odd numbers be  2n+1  and  2n+3,      <span class="cm">// n ∈ ℤ</span>
+<span class="ln">2.</span> Sum  =  (2n+1) + (2n+3)
+<span class="ln">3.</span>       =  4n + 4                                                <span class="cm">// collect like terms</span>
+<span class="ln">4.</span>       =  4(n+1).                                               <span class="cm">// factor out 4</span>
+<span class="ln">5.</span> Since n ∈ ℤ,  n+1 ∈ ℤ, so 4(n+1) is an integer multiple of 4.
+<span class="ln">6.</span> ∴ the sum is divisible by 4.                                  <span class="cm">// □</span>
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: \(n^2 + n\) is always even</h3>
+<p><strong>Claim.</strong> For every \(n \in \mathbb{Z}\), \(n^2 + n\) is even.</p>
+<p><em>Proof.</em> \(n^2 + n = n(n+1)\). This is the product of two consecutive integers, exactly one of which must be even, so the product is even. \(\square\)</p>
+</div>
+
+<div class="example">
+<h3>Worked example: Product of two odd numbers is odd</h3>
+<p>Let the odd numbers be \(2a+1\) and \(2b+1\) with \(a,b \in \mathbb{Z}\).</p>
+<p>\((2a+1)(2b+1) = 4ab + 2a + 2b + 1 = 2(2ab + a + b) + 1\).</p>
+<p>Since \(2ab+a+b \in \mathbb{Z}\), this is of the form \(2k+1\) and hence odd. \(\square\)</p>
+</div>
+
+<!-- SVG: Deduction structure -->
+<svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;display:block;margin:20px auto;">
+  <rect x="10" y="20" width="120" height="45" rx="8" fill="#e8f0fe" stroke="#2563eb" stroke-width="2"/>
+  <text x="70" y="48" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">Premises</text>
+  <line x1="130" y1="42" x2="190" y2="42" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow2)"/>
+  <rect x="190" y="20" width="120" height="45" rx="8" fill="#e8f0fe" stroke="#2563eb" stroke-width="2"/>
+  <text x="250" y="48" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">Step 1</text>
+  <line x1="310" y1="42" x2="370" y2="42" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow2)"/>
+  <rect x="370" y="20" width="120" height="45" rx="8" fill="#e8f0fe" stroke="#2563eb" stroke-width="2"/>
+  <text x="430" y="48" text-anchor="middle" fill="#1e3a5f" font-size="13" font-weight="600">Step 2</text>
+  <line x1="430" y1="65" x2="430" y2="100" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow2)"/>
+  <text x="440" y="90" fill="#64748b" font-size="11">...</text>
+  <rect x="340" y="110" width="180" height="50" rx="8" fill="#2563eb" stroke="#1e3a5f" stroke-width="2"/>
+  <text x="430" y="135" text-anchor="middle" fill="#fff" font-size="14" font-weight="600">Conclusion (QED)</text>
+  <text x="430" y="152" text-anchor="middle" fill="#bfdbfe" font-size="11">Statement proven</text>
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+</svg>
+
+<h2>8. Proof by Exhaustion</h2>
+<div class="definition">
+<strong>Proof by exhaustion.</strong> Divide the problem into a <em>finite</em> list of cases that together cover every possibility, then verify the statement holds in each case separately.
+</div>
+
+<p>Exhaustion only works when the number of cases is finite (or finite after a sensible reduction using modular arithmetic). It is powerful when combined with the observation that every integer \(n\) leaves one of a finite set of remainders on division by some fixed modulus.</p>
+
+<div class="example">
+<h3>Worked example: \(n^2 + 2\) is never divisible by 4</h3>
+<p><strong>Claim.</strong> For every \(n \in \mathbb{Z}\), \(n^2 + 2\) is not divisible by 4.</p>
+<p><em>Proof.</em> Every integer satisfies exactly one of \(n \equiv 0, 1, 2, 3 \pmod{4}\). We check each case.</p>
+
+<pre>
+<span class="cm">// Case analysis on n mod 4</span>
+<span class="ln">1.</span> If n ≡ 0 (mod 4):  n = 4k            ⇒  n² + 2 = 16k² + 2        = 4(4k²) + 2.   <span class="cm">// remainder 2</span>
+<span class="ln">2.</span> If n ≡ 1 (mod 4):  n = 4k+1          ⇒  n² + 2 = 16k² + 8k + 3  = 4(4k²+2k) + 3. <span class="cm">// remainder 3</span>
+<span class="ln">3.</span> If n ≡ 2 (mod 4):  n = 4k+2          ⇒  n² + 2 = 16k² + 16k + 6 = 4(4k²+4k+1) + 2.<span class="cm">// remainder 2</span>
+<span class="ln">4.</span> If n ≡ 3 (mod 4):  n = 4k+3          ⇒  n² + 2 = 16k² + 24k + 11= 4(4k²+6k+2) + 3.<span class="cm">// remainder 3</span>
+<span class="ln">5.</span> Every case leaves remainder 2 or 3 when divided by 4, never 0.
+<span class="ln">6.</span> ∴ n² + 2 is never divisible by 4.                                          <span class="cm">// □</span>
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: The last digit of an integer cube can be any digit</h3>
+<p><strong>Claim.</strong> For \(n \in \{0,1,2,3,4,5,6,7,8,9\}\), \(n^3\) ends in one of \(0,1,8,7,4,5,6,3,2,9\).</p>
+<table>
+<tr><th>\(n\)</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr>
+<tr><td>\(n^3\)</td><td>0</td><td>1</td><td>8</td><td>27</td><td>64</td><td>125</td><td>216</td><td>343</td><td>512</td><td>729</td></tr>
+<tr><td>last digit</td><td>0</td><td>1</td><td>8</td><td>7</td><td>4</td><td>5</td><td>6</td><td>3</td><td>2</td><td>9</td></tr>
+</table>
+<p>All ten cases checked. \(\square\)</p>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip.</strong> State the cases <em>before</em> you start checking them. Examiners reward a clear structural sentence such as "Every integer satisfies exactly one of \(n \equiv 0, 1, 2, 3 \pmod 4\); we consider each case." If you simply compute without declaring the case split, you can lose a structural mark even when the algebra is correct.
+</div>
+
+<h2>9. Proof by Counter-Example</h2>
+<div class="definition">
+<strong>Counter-example.</strong> A single specific instance in which a universal claim fails. One counter-example is sufficient to disprove a statement of the form "for every \(x\), \(P(x)\) is true".
+</div>
+
+<div class="example">
+<h3>Worked example: Disproving "\(2^n - 1\) is prime for all \(n \geq 2\)"</h3>
+<p><strong>Claim (false).</strong> For every integer \(n \geq 2\), \(2^n - 1\) is prime.</p>
+<p><em>Disproof.</em> Take \(n = 4\). Then \(2^4 - 1 = 15 = 3 \times 5\), which is composite. Hence the claim fails. \(\square\)</p>
+<p><em>(Remark: \(2^n-1\) is called a Mersenne number; it is known that \(2^n - 1\) can only be prime if \(n\) is itself prime, but even primality of \(n\) is not sufficient — e.g. \(2^{11}-1 = 2047 = 23 \times 89\).)</em></p>
+</div>
+
+<div class="example">
+<h3>Worked example: Disproving "sum of two irrationals is irrational"</h3>
+<p>Take \(a = \sqrt{2}\) and \(b = -\sqrt{2}\). Both are irrational, but \(a + b = 0 \in \mathbb{Q}\). \(\square\)</p>
+</div>
+
+<div class="example">
+<h3>Worked example: Disproving "\(n^2 > n\) for every \(n \in \mathbb{Z}\)"</h3>
+<p>Take \(n = 0\). Then \(n^2 = 0 \not> 0\). \(\square\)</p>
+</div>
+
+<!-- SVG: Counter-example visual -->
+<svg viewBox="0 0 600 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;display:block;margin:20px auto;">
+  <rect x="30" y="30" width="540" height="120" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="300" y="60" text-anchor="middle" fill="#dc2626" font-size="16" font-weight="700">Claim: "P(x) is true for every x"</text>
+  <circle cx="100" cy="110" r="22" fill="#d1fae5" stroke="#16a34a" stroke-width="2"/>
+  <text x="100" y="115" text-anchor="middle" fill="#16a34a" font-size="11" font-weight="600">True</text>
+  <circle cx="180" cy="110" r="22" fill="#d1fae5" stroke="#16a34a" stroke-width="2"/>
+  <text x="180" y="115" text-anchor="middle" fill="#16a34a" font-size="11" font-weight="600">True</text>
+  <circle cx="260" cy="110" r="22" fill="#d1fae5" stroke="#16a34a" stroke-width="2"/>
+  <text x="260" y="115" text-anchor="middle" fill="#16a34a" font-size="11" font-weight="600">True</text>
+  <text x="330" y="115" text-anchor="middle" fill="#64748b" font-size="18">...</text>
+  <circle cx="400" cy="110" r="22" fill="#d1fae5" stroke="#16a34a" stroke-width="2"/>
+  <text x="400" y="115" text-anchor="middle" fill="#16a34a" font-size="11" font-weight="600">True</text>
+  <circle cx="490" cy="110" r="26" fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+  <text x="490" y="108" text-anchor="middle" fill="#dc2626" font-size="11" font-weight="700">FALSE</text>
+  <text x="490" y="122" text-anchor="middle" fill="#dc2626" font-size="9">One is enough</text>
+  <line x1="490" y1="60" x2="490" y2="80" stroke="#dc2626" stroke-width="2" marker-end="url(#redarrow)"/>
+  <text x="490" y="55" text-anchor="middle" fill="#dc2626" font-size="12" font-weight="600">Counter-example</text>
+  <defs>
+    <marker id="redarrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+</svg>
+
+<div class="exam-tip">
+<strong>Exam tip.</strong> When a question says "disprove", "show that the statement is false" or "show by counter-example", a single specific numerical counter-example with a short justification gets the marks. Don't waste time on a general argument — pick the simplest value that works. Try \(n = 0, 1, -1, 2\) first.
+</div>
+
+<h2>10. Proof by Contradiction</h2>
 <div class="definition">
   <strong>Proof by Contradiction:</strong> Assume the negation of what you want to prove. Show this assumption leads to a logical contradiction. Therefore the original statement must be true.
 </div>
@@ -180,6 +454,90 @@
 
 <div class="exam-tip">
   <strong>Exam Tip:</strong> You must explicitly state the assumption, reach a clear contradiction, and conclude. Simply finding something "odd" is not sufficient — name the contradiction precisely.
+</div>
+
+<h2>11. Worked examples: proof by contradiction</h2>
+<div class="definition">
+<strong>Proof by contradiction (reductio ad absurdum).</strong> To prove a statement \(S\), assume \(\neg S\) is true. Show that \(\neg S\), combined with known facts, leads to a contradiction (a statement that is self-contradictory or contradicts an established result). Since a contradiction cannot hold, the assumption \(\neg S\) must be false, so \(S\) is true.
+</div>
+
+<h3>Structure of a Proof by Contradiction</h3>
+<ol>
+  <li><strong>Assumption.</strong> Write "Assume for contradiction that …" and state the negation of the claim.</li>
+  <li><strong>Deduction.</strong> Apply valid logical steps from this assumption.</li>
+  <li><strong>Contradiction.</strong> Identify the impossibility explicitly — e.g. "but this contradicts our assumption that \(\tfrac{a}{b}\) was in lowest terms".</li>
+  <li><strong>Conclusion.</strong> "Hence the assumption was false, and the original statement is true." Write \(\square\).</li>
+</ol>
+
+<div class="example">
+<h3>Landmark Example — \(\sqrt{2}\) is irrational</h3>
+<p><strong>Claim.</strong> There is no rational number whose square is 2.</p>
+
+<pre>
+<span class="cm">// Proof by contradiction that √2 ∉ ℚ.</span>
+<span class="ln"> 1.</span> Assume, for contradiction, that √2 ∈ ℚ.
+<span class="ln"> 2.</span> Then √2 = a/b with a, b ∈ ℤ, b ≠ 0,
+<span class="ln">   </span>   and a/b is written in lowest terms (gcd(a,b) = 1).           <span class="cm">// WLOG we can cancel factors</span>
+<span class="ln"> 3.</span> Squaring:           2   =   a²/b²
+<span class="ln"> 4.</span>                     a²  =   2 b².                                   <span class="cm">// (*)</span>
+<span class="ln"> 5.</span> So a² is even  ⇒   a is even        <span class="cm">// since the square of an odd number is odd</span>
+<span class="ln"> 6.</span> Write a = 2k,  k ∈ ℤ.
+<span class="ln"> 7.</span> Substitute into (*):   (2k)² = 2 b²
+<span class="ln"> 8.</span>                         4 k² = 2 b²
+<span class="ln"> 9.</span>                         b²   = 2 k².                              <span class="cm">// so b² is even</span>
+<span class="ln">10.</span> So b² is even  ⇒   b is even.
+<span class="ln">11.</span> But then 2 divides both a and b, so gcd(a,b) ≥ 2.
+<span class="ln">12.</span> This CONTRADICTS step 2, where gcd(a,b) = 1.
+<span class="ln">13.</span> ∴ the assumption in step 1 is false, so √2 is irrational.       <span class="cm">// □</span>
+</pre>
+
+<p><em>Why step 5 is valid:</em> if \(a\) were odd, say \(a = 2m+1\), then \(a^2 = 4m^2+4m+1 = 2(2m^2+2m)+1\), which is odd. So \(a^2\) even forces \(a\) even. (This is itself a small proof by contrapositive — see §6.)</p>
+</div>
+
+<div class="example">
+<h3>Landmark Example — Euclid's proof that there are infinitely many primes</h3>
+<p><strong>Claim.</strong> There are infinitely many prime numbers.</p>
+
+<pre>
+<span class="cm">// Euclid, c. 300 BC. Proof by contradiction.</span>
+<span class="ln"> 1.</span> Assume, for contradiction, that there are only finitely many primes.
+<span class="ln"> 2.</span> List them all:   p₁, p₂, …, p_n.
+<span class="ln"> 3.</span> Consider N = p₁ · p₂ · … · p_n + 1.
+<span class="ln"> 4.</span> N > 1, so N has at least one prime factor — call it q.
+<span class="ln"> 5.</span> q is on the list, so q = p_i for some i ≤ n.
+<span class="ln"> 6.</span> Then q divides (p₁ · … · p_n),                     <span class="cm">// q is one of the factors</span>
+<span class="ln">   </span>   and q divides N (by choice of q).
+<span class="ln"> 7.</span> ⇒  q divides  N − p₁·…·p_n  =  1.                 <span class="cm">// contradiction</span>
+<span class="ln"> 8.</span> But no prime divides 1.  CONTRADICTION.
+<span class="ln"> 9.</span> ∴ the list of primes cannot be finite: there are infinitely many.  <span class="cm">// □</span>
+</pre>
+</div>
+
+<!-- SVG: Contradiction structure diagram -->
+<svg viewBox="0 0 620 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:620px;display:block;margin:20px auto;">
+  <rect x="190" y="10" width="240" height="45" rx="8" fill="#fefce8" stroke="#f59e0b" stroke-width="2"/>
+  <text x="310" y="38" text-anchor="middle" fill="#b45309" font-size="14" font-weight="600">Assume ¬S (negation)</text>
+  <line x1="310" y1="55" x2="310" y2="85" stroke="#334155" stroke-width="2" marker-end="url(#arrow3)"/>
+  <rect x="190" y="85" width="240" height="45" rx="8" fill="#e8f0fe" stroke="#2563eb" stroke-width="2"/>
+  <text x="310" y="113" text-anchor="middle" fill="#1e3a5f" font-size="14" font-weight="600">Follow logical reasoning…</text>
+  <line x1="310" y1="130" x2="310" y2="160" stroke="#334155" stroke-width="2" marker-end="url(#arrow3)"/>
+  <rect x="180" y="160" width="260" height="45" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="310" y="180" text-anchor="middle" fill="#dc2626" font-size="15" font-weight="700">CONTRADICTION</text>
+  <text x="310" y="196" text-anchor="middle" fill="#dc2626" font-size="11">Something impossible follows</text>
+  <line x1="310" y1="205" x2="310" y2="225" stroke="#16a34a" stroke-width="2" marker-end="url(#greenarrow)"/>
+  <text x="310" y="250" text-anchor="middle" fill="#16a34a" font-size="14" font-weight="700">Therefore S is true</text>
+  <defs>
+    <marker id="arrow3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+    <marker id="greenarrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+</svg>
+
+<div class="exam-tip">
+<strong>Exam tip — proof by contradiction.</strong> Markers look for four explicit features: (i) the word "assume" (or "suppose") introducing the negation; (ii) the correct negation of the claim; (iii) a visible contradiction (usually underlined or signposted with "but this contradicts…"); (iv) the closing sentence "Hence the assumption is false, and \(S\) is true". Omitting the closing sentence routinely costs one mark.
 </div>
 
 </div>

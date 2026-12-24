@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>P11: Vectors (Year 1)</h1>
 
 <h2>1. Vector Notation and Basics</h2>
-
 <div class="definition">
   <strong>Vector vs Scalar:</strong><br>
   A <strong>scalar</strong> has magnitude only (e.g., speed, temperature).<br>
@@ -64,7 +67,6 @@
 <p>Two vectors are <strong>equal</strong> if they have the same magnitude and direction — position does not matter (free vectors).</p>
 
 <h2>2. Vector Operations</h2>
-
 <h3>Addition and Subtraction</h3>
 <div class="equation">$$\dbinom{a_1}{a_2} + \dbinom{b_1}{b_2} = \dbinom{a_1+b_1}{a_2+b_2} \qquad \dbinom{a_1}{a_2} - \dbinom{b_1}{b_2} = \dbinom{a_1-b_1}{a_2-b_2}$$</div>
 
@@ -147,8 +149,73 @@ Multiplying by a negative scalar: scales and <strong>reverses</strong> direction
   (c) \(3\mathbf{a} - 2\mathbf{b} = (9+2)\mathbf{i} + (6-8)\mathbf{j} = 11\mathbf{i} - 2\mathbf{j}\)
 </div>
 
-<h2>3. Magnitude and Unit Vectors</h2>
+<h2>3. Adding and subtracting vectors on a diagram</h2>
+<p>Vectors behave algebraically much like ordinary numbers — except that we always work <em>component-wise</em>.</p>
 
+<div class="equation">
+\( \begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix} + \begin{pmatrix} b_1 \\ b_2 \\ b_3 \end{pmatrix} = \begin{pmatrix} a_1 + b_1 \\ a_2 + b_2 \\ a_3 + b_3 \end{pmatrix}, \qquad \lambda \begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix} = \begin{pmatrix} \lambda a_1 \\ \lambda a_2 \\ \lambda a_3 \end{pmatrix}. \)
+</div>
+
+<p>Geometrically these operations are visualised by the classic diagrams:</p>
+
+<ul>
+  <li><strong>Triangle law of addition.</strong> To add \(\mathbf{a} + \mathbf{b}\), place the tail of \(\mathbf{b}\) at the head of \(\mathbf{a}\); the sum is the vector from the start of \(\mathbf{a}\) to the end of \(\mathbf{b}\).</li>
+  <li><strong>Parallelogram law.</strong> Placing \(\mathbf{a}\) and \(\mathbf{b}\) tail-to-tail, \(\mathbf{a} + \mathbf{b}\) is the diagonal of the parallelogram with sides \(\mathbf{a}\) and \(\mathbf{b}\). The other diagonal represents \(\mathbf{b} - \mathbf{a}\).</li>
+  <li><strong>Scalar multiplication.</strong> \(\lambda \mathbf{a}\) has magnitude \(|\lambda|\cdot|\mathbf{a}|\). If \(\lambda > 0\) it points the same way as \(\mathbf{a}\); if \(\lambda < 0\) it points in the opposite direction; if \(\lambda = 0\) it is the zero vector.</li>
+</ul>
+
+<svg viewBox="0 0 500 220" width="100%" style="max-width:520px;display:block;margin:10px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;">
+  <line x1="60" y1="180" x2="460" y2="180" stroke="#cbd5e1" stroke-width="1"/>
+  <line x1="80" y1="20"  x2="80" y2="200"  stroke="#cbd5e1" stroke-width="1"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <!-- triangle law -->
+  <line x1="100" y1="160" x2="220" y2="100" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="140" y="120" font-size="13" fill="#2563eb">a</text>
+  <line x1="220" y1="100" x2="300" y2="60"  stroke="#16a34a" stroke-width="2" marker-end="url(#arrowG)"/>
+  <text x="260" y="75"  font-size="13" fill="#16a34a">b</text>
+  <line x1="100" y1="160" x2="300" y2="60"  stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrowR)"/>
+  <text x="185" y="95"  font-size="13" fill="#dc2626">a + b</text>
+  <text x="140" y="195" font-size="11" fill="#1e3a5f">Triangle law</text>
+  <!-- parallelogram law -->
+  <line x1="330" y1="170" x2="410" y2="110" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="360" y="155" font-size="13" fill="#2563eb">a</text>
+  <line x1="330" y1="170" x2="400" y2="150" stroke="#16a34a" stroke-width="2" marker-end="url(#arrowG)"/>
+  <text x="360" y="170" font-size="13" fill="#16a34a">b</text>
+  <line x1="410" y1="110" x2="480" y2="90"  stroke="#16a34a" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <line x1="400" y1="150" x2="480" y2="90"  stroke="#2563eb" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <line x1="330" y1="170" x2="480" y2="90"  stroke="#dc2626" stroke-width="2" marker-end="url(#arrowR)"/>
+  <text x="395" y="125" font-size="13" fill="#dc2626">a + b</text>
+  <text x="365" y="195" font-size="11" fill="#1e3a5f">Parallelogram law</text>
+</svg>
+
+<div class="example">
+<h3>Worked example: Adding and scaling vectors</h3>
+<p>Given \(\mathbf{a} = 2\mathbf{i} + 3\mathbf{j} - \mathbf{k}\) and \(\mathbf{b} = \mathbf{i} - \mathbf{j} + 4\mathbf{k}\), find \(\mathbf{a} + \mathbf{b}\), \(\mathbf{a} - \mathbf{b}\), \(3\mathbf{a} - 2\mathbf{b}\) and \(|\mathbf{a} + \mathbf{b}|\).</p>
+<pre>
+<span class="ln">1.</span>  a + b = (2 + 1)i + (3 + (−1))j + (−1 + 4)k
+<span class="ln">2.</span>        = 3 i + 2 j + 3 k.
+<span class="ln">3.</span>  a − b = (2 − 1)i + (3 − (−1))j + (−1 − 4)k
+<span class="ln">4.</span>        = i + 4 j − 5 k.
+<span class="ln">5.</span>  3a    = 6 i + 9 j − 3 k.
+<span class="ln">6.</span>  2b    = 2 i − 2 j + 8 k.
+<span class="ln">7.</span>  3a − 2b = (6 − 2)i + (9 − (−2))j + (−3 − 8)k
+<span class="ln">8.</span>          = 4 i + 11 j − 11 k.
+<span class="ln">9.</span>
+<span class="ln">10.</span> |a + b| = √(3² + 2² + 3²) = √(9 + 4 + 9) = √22  ≈ 4.690.
+</pre>
+</div>
+
+<h2>4. Magnitude and Unit Vectors</h2>
 <div class="definition">
   <strong>Magnitude (length) of a vector:</strong>
   $$|\mathbf{a}| = \left|\dbinom{a_1}{a_2}\right| = \sqrt{a_1^2 + a_2^2}$$
@@ -168,8 +235,7 @@ Multiplying by a negative scalar: scales and <strong>reverses</strong> direction
   <strong>Exam Tip:</strong> \(\mathbf{i}\) and \(\mathbf{j}\) are unit vectors. Note: \(|\mathbf{i}| = |\mathbf{j}| = 1\), and they are perpendicular to each other.
 </div>
 
-<h2>4. Position Vectors and \(\vec{AB}\)</h2>
-
+<h2>5. Position Vectors and \(\vec{AB}\)</h2>
 <div style="text-align:center; margin: 20px 0;">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280">
   <!-- Axes -->
@@ -216,8 +282,7 @@ Multiplying by a negative scalar: scales and <strong>reverses</strong> direction
   Midpoint M of AB has position vector: \(\dfrac{\mathbf{a}+\mathbf{b}}{2} = \dfrac{1}{2}\dbinom{8}{6} = \dbinom{4}{3}\)
 </div>
 
-<h2>5. Midpoints and Dividing a Line in a Ratio</h2>
-
+<h2>6. Midpoints and Dividing a Line in a Ratio</h2>
 <div class="definition">
   <strong>Midpoint:</strong> The midpoint M of AB has position vector \(\dfrac{\mathbf{a}+\mathbf{b}}{2}\).<br><br>
   <strong>Dividing in ratio \(m:n\):</strong> Point P dividing AB in ratio \(m:n\) has position vector:
@@ -229,8 +294,39 @@ Multiplying by a negative scalar: scales and <strong>reverses</strong> direction
   \(\vec{OP} = \dfrac{3\mathbf{a} + 2\mathbf{b}}{5} = \dfrac{3(\mathbf{i}+4\mathbf{j}) + 2(6\mathbf{i}-\mathbf{j})}{5} = \dfrac{(3+12)\mathbf{i} + (12-2)\mathbf{j}}{5} = \dfrac{15\mathbf{i}+10\mathbf{j}}{5} = 3\mathbf{i}+2\mathbf{j}\)
 </div>
 
-<h2>6. Proving Geometric Results with Vectors</h2>
+<h2>7. Parallel, Equal and Collinear</h2>
+<div class="definition">
+<strong>Parallel vectors.</strong> Two non-zero vectors \(\mathbf{a}\) and \(\mathbf{b}\) are <em>parallel</em> if and only if there exists a scalar \(k \neq 0\) with
+$$ \mathbf{b} = k\,\mathbf{a}. $$
+If \(k > 0\) they point the same way; if \(k < 0\) they point in opposite directions — <em>anti-parallel</em>. The zero vector \(\mathbf{0}\) is conventionally considered parallel to every vector.
+</div>
 
+<p>To test whether \(\mathbf{a}\) and \(\mathbf{b}\) are parallel in practice, check whether the component ratios are equal: in 3D, \(a_1/b_1 = a_2/b_2 = a_3/b_3\) (with the usual care if any \(b_i = 0\)).</p>
+
+<p>This test extends to collinearity of three points. \(A\), \(B\), \(C\) are <em>collinear</em> (they lie on one straight line) exactly when \(\overrightarrow{AB}\) and \(\overrightarrow{AC}\) are parallel:</p>
+
+<div class="equation">
+\( \overrightarrow{AC} = k\,\overrightarrow{AB} \quad\text{for some scalar } k. \)
+</div>
+
+<div class="example">
+<h3>Worked example: Showing three points are collinear</h3>
+<p>Show that \(A(1, 2, 3)\), \(B(3, 5, 7)\) and \(C(7, 11, 15)\) are collinear.</p>
+<pre>
+<span class="ln">1.</span>  AB = b − a = (3−1, 5−2, 7−3)  = (2, 3, 4).
+<span class="ln">2.</span>  AC = c − a = (7−1, 11−2, 15−3) = (6, 9, 12).
+<span class="ln">3.</span>  Notice AC = 3·(2, 3, 4) = 3·AB.
+<span class="ln">4.</span>  So AC is a (positive) scalar multiple of AB — the two vectors are parallel,
+<span class="ln">5.</span>  and they share the point A. Hence A, B, C lie on one straight line.   ∎
+<span class="ln">6.</span>  (Since k = 3 &gt; 1, C lies beyond B on the ray from A through B.)
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — reduce direction vectors to simplest form.</strong> A vector \((4, 6, 8)\) and \((2, 3, 4)\) describe the same direction — one is exactly twice the other. When writing a line or comparing directions, factor out any common integer factor. Cleaner numbers make the comparison "are these parallel?" obvious and make arithmetic less error-prone.
+</div>
+
+<h2>8. Proving Geometric Results with Vectors</h2>
 <h3>Parallel Vectors</h3>
 <div class="definition">
   Two vectors \(\mathbf{p}\) and \(\mathbf{q}\) are <strong>parallel</strong> if \(\mathbf{p} = k\mathbf{q}\) for some scalar \(k\).<br>
@@ -257,8 +353,19 @@ Multiplying by a negative scalar: scales and <strong>reverses</strong> direction
   \(\vec{MN} = \vec{ON} - \vec{OM} = \frac{1}{2}\mathbf{c} - \frac{1}{2}\mathbf{a} = \frac{1}{2}(\mathbf{c} - \mathbf{a})\). Since \(\vec{AC} = \mathbf{c} - \mathbf{a}\), \(\vec{MN} = \frac{1}{2}\vec{AC}\), so MN is parallel to AC.
 </div>
 
-<h2>7. Summary Table</h2>
+<h2>9. Vectors in Context</h2>
+<p>Displacements, velocities, accelerations and forces are all vectors, so the same methods apply to them. A particle that starts at position \(\mathbf{r}_0\) and moves with constant velocity \(\mathbf{v}\) is at \(\mathbf{r}_0+t\mathbf{v}\) after time \(t\). Forces in equilibrium add to the zero vector.</p>
+<div class="example">
+<h3>Worked Example: Closest approach</h3>
+<p>A drone starts at \((2,-1,5)\) and flies with constant velocity \((-1,2,-2)\) metres per second. Find its smallest distance from the origin.</p>
+<p>Position at time \(t\): \((2-t,\,-1+2t,\,5-2t)\).</p>
+<p>\(d^2=(2-t)^2+(2t-1)^2+(5-2t)^2=9t^2-28t+30\).</p>
+<p>This is least when \(18t-28=0\), so \(t=\frac{14}{9}\) and \(d^2=30-\frac{196}{9}=\frac{74}{9}\). The smallest distance is \(\frac{\sqrt{74}}{3}\approx2.87\) metres.</p>
+</div>
 
+<div class="exam-tip"><strong>What is not needed:</strong> the scalar (dot) product, the vector product and the vector equation of a line are part of A-level Further Mathematics. They are not in the A-level Mathematics specification, so every vectors question can be done with the methods on this page.</div>
+
+<h2>10. Summary Table</h2>
 <table>
   <thead>
     <tr><th>Concept</th><th>Formula</th></tr>

@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -114,8 +118,21 @@
 </table>
 <p>(Taking the launch point as the origin, upward positive.)</p>
 
-<h2>4. Key Results</h2>
+<h2>4. The modelling assumptions</h2>
+<p>The specification states these explicitly:</p>
 
+<ul>
+  <li>There is <strong>no air resistance</strong>.</li>
+  <li>The projectile is a <strong>particle</strong>.</li>
+  <li>The horizontal distance travelled is small enough that gravity always acts in the <strong>same direction</strong>.</li>
+  <li>The vertical distance travelled is small enough that gravity is <strong>constant</strong> in magnitude.</li>
+</ul>
+
+<div class="exam-tip">
+Calculations involving air resistance are <strong>excluded</strong> from this specification. You may be asked to comment on the effect of introducing it — generally reducing both range and maximum height, and destroying the symmetry of the path — but not to compute with it.
+</div>
+
+<h2>5. Key Results</h2>
 <h3>Time of Flight</h3>
 <p>Set \(y = 0\) (return to launch height) and solve for \(t\):</p>
 <div class="equation">$$u\sin\theta \cdot t - \tfrac{1}{2}gt^2 = 0 \implies t(u\sin\theta - \tfrac{1}{2}gt) = 0$$
@@ -135,12 +152,123 @@ $$T = \frac{2u\sin\theta}{g}$$</div>
   <strong>Symmetry:</strong> The same range \(R\) is achieved by two complementary angles, \(\theta\) and \((90° - \theta)\). For example, 30° and 60° give the same range.
 </div>
 
-<h2>5. Trajectory Equation (Eliminating t)</h2>
+<h2>6. Trajectory Equation (Eliminating t)</h2>
 <p>From horizontal: \(t = \dfrac{x}{u\cos\theta}\). Substitute into the vertical equation:</p>
 <div class="equation">$$y = x\tan\theta - \frac{gx^2}{2u^2\cos^2\theta}$$</div>
 <p>This is the <strong>equation of the parabolic path</strong>. It is useful for questions giving a point on the trajectory (e.g., a specific \((x,y)\) coordinate) and asking you to find \(u\), \(\theta\), or whether the projectile clears an obstacle.</p>
 
-<h2>6. Projectile from a Height</h2>
+<h2>7. Worked examples: projectiles</h2>
+<p>A projectile is a particle launched into the air and thereafter subject only to gravity (air resistance ignored). Its motion is two-dimensional, but the horizontal and vertical components <em>decouple</em>: horizontally there is no force, so horizontal velocity is constant; vertically, the acceleration is \(-g\). Treating the two components separately, with a shared time \(t\), is the master technique.</p>
+
+<p>Let the initial speed be \(u\) at angle \(\alpha\) above the horizontal, measured from the launch point (taken as origin). Then:</p>
+
+<div class="equation">
+\( v_x = u\cos\alpha, \quad x(t) = (u\cos\alpha)\,t \)
+</div>
+
+<div class="equation">
+\( v_y = u\sin\alpha - gt, \quad y(t) = (u\sin\alpha)\,t - \tfrac{1}{2}g t^2 \)
+</div>
+
+<svg viewBox="0 0 500 200" width="100%" style="max-width:520px;display:block;margin:10px auto;background:#f8fafc;border:1px solid #cbd5e1;border-radius:6px;">
+  <line x1="40" y1="170" x2="470" y2="170" stroke="#1e3a5f" stroke-width="1.5"/>
+  <line x1="40" y1="20"  x2="40"  y2="170" stroke="#1e3a5f" stroke-width="1.5"/>
+  <path d="M 40 170 Q 240 -20 440 170" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <line x1="40" y1="170" x2="95" y2="125" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="95,125 85,130 90,120" fill="#dc2626"/>
+  <text x="75"  y="120" font-size="11" fill="#dc2626">u</text>
+  <text x="105" y="162" font-size="11" fill="#dc2626">α</text>
+  <text x="240" y="60"  font-size="11" fill="#1e3a5f" text-anchor="middle">max height H</text>
+  <line x1="240" y1="70" x2="240" y2="170" stroke="#64748b" stroke-dasharray="3,3"/>
+  <text x="440" y="185" font-size="11" fill="#1e3a5f" text-anchor="middle">range R</text>
+  <text x="460" y="165" font-size="11" fill="#1e3a5f">x</text>
+  <text x="30"  y="30"  font-size="11" fill="#1e3a5f">y</text>
+</svg>
+
+<h3>Key projectile quantities</h3>
+
+<p>On level ground (projectile lands at the same height as launch), setting \(y = 0\) gives \(t(u\sin\alpha - \tfrac{1}{2}gt) = 0\), so the time of flight is</p>
+
+<div class="equation">
+\( T = \dfrac{2u\sin\alpha}{g}. \)
+</div>
+
+<p>Substituting into \(x = (u\cos\alpha)T\) and using \(2\sin\alpha\cos\alpha = \sin 2\alpha\) gives the horizontal range</p>
+
+<div class="equation">
+\( R = \dfrac{u^2 \sin 2\alpha}{g}. \)
+</div>
+
+<p>Maximum range on level ground occurs when \(\sin 2\alpha = 1\), i.e. \(\alpha = 45°\), giving \(R_{\max} = u^2/g\). The maximum height, where \(v_y = 0\), is</p>
+
+<div class="equation">
+\( H = \dfrac{u^2 \sin^2\alpha}{2g}. \)
+</div>
+
+<p>Eliminating \(t\) between \(x = (u\cos\alpha)t\) and \(y = (u\sin\alpha)t - \tfrac{1}{2}gt^2\) gives the trajectory as a function of \(x\) alone, a parabola:</p>
+
+<div class="equation">
+\( y = x\tan\alpha - \dfrac{g x^2}{2u^2 \cos^2\alpha}. \)
+</div>
+
+<table>
+<tr><th>Quantity</th><th>Formula (level ground)</th><th>Derivation summary</th></tr>
+<tr><td>Time of flight \(T\)</td><td>\(2u\sin\alpha/g\)</td><td>Set \(y=0\), solve for \(t\).</td></tr>
+<tr><td>Range \(R\)</td><td>\(u^2 \sin 2\alpha / g\)</td><td>\(R = (u\cos\alpha)T\).</td></tr>
+<tr><td>Max height \(H\)</td><td>\(u^2 \sin^2\alpha /(2g)\)</td><td>Set \(v_y = 0\), substitute back.</td></tr>
+<tr><td>Time to max height</td><td>\(u\sin\alpha / g\)</td><td>\(v_y = u\sin\alpha - gt = 0\).</td></tr>
+<tr><td>Trajectory \(y(x)\)</td><td>\(x\tan\alpha - \dfrac{g x^2}{2u^2 \cos^2\alpha}\)</td><td>Eliminate \(t\) between \(x(t)\) and \(y(t)\).</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Exam tip — keep the two components separate.</strong> Write two parallel columns on your page, "horizontal" and "vertical", and fill in \(u, v, a, s, t\) for each. Gravity only affects the vertical column; time \(t\) is the link. Merging components in a single equation is where most projectile errors arise.
+</div>
+
+<div class="example">
+<h3>Worked example: Projectile at 30° (short)</h3>
+<p>A ball is launched from ground level at \(20\) m s\(^{-1}\) at \(30°\) above the horizontal. Take \(g = 9.8\) m s\(^{-2}\). Find the range and maximum height.</p>
+<p>\(u\sin\alpha = 20\times 0.5 = 10\); \(u\cos\alpha = 20\times (\sqrt{3}/2) \approx 17.32\).</p>
+<p>\(T = 2\times 10/9.8 \approx 2.041\) s. \(R = 17.32 \times 2.041 \approx 35.3\) m (or use \(u^2 \sin 60°/g = 400\times 0.866/9.8 \approx 35.3\) m).</p>
+<p>\(H = u^2 \sin^2\alpha /(2g) = 400\times 0.25 /19.6 \approx 5.10\) m.</p>
+</div>
+
+<div class="example">
+<h3>Worked example: Projectile at 40°</h3>
+<p>A stone is projected from a flat field at \(30\) m s\(^{-1}\) at \(40°\) to the horizontal. Take \(g = 9.8\). Find the range and maximum height.</p>
+<p>\(R = u^2 \sin 2\alpha /g = 900 \sin 80° / 9.8 = 900\times 0.9848 / 9.8 \approx 90.4\) m.</p>
+<p>\(H = u^2 \sin^2\alpha /(2g) = 900 \sin^2 40° /19.6 = 900\times 0.4132 /19.6 \approx 19.0\) m.</p>
+<p>\(T = 2u\sin\alpha/g = 60\sin 40°/9.8 \approx 3.93\) s.</p>
+</div>
+
+<h3>Projectile symmetry and the velocity at landing</h3>
+
+<p>On level ground (projectile lands at the same height as it was launched), the motion is symmetric about the highest point. The speed at landing equals the launch speed \(u\), the angle below horizontal at landing equals \(\alpha\) above horizontal at launch, and the time to rise equals the time to fall. This symmetry is often the quickest way to tackle a "find the speed when it lands" question.</p>
+
+<p>When the launch and landing heights differ — a projectile shot from a cliff, say, or into a raised net — the symmetry breaks and you must return to the two-column method. Set up vertical displacement with a clear sign convention (usually "up positive", launch at \(y=0\), landing point at \(y = -h\) if the ground is below, or \(y = +h\) if above), and solve the resulting quadratic in \(t\).</p>
+
+<div class="example">
+<h3>Worked example: Projectile from a cliff</h3>
+<p>A stone is thrown horizontally (i.e. \(\alpha = 0\)) from the top of a \(45\) m cliff at \(15\) m s\(^{-1}\). Take \(g = 9.8\). Find (a) the time to reach the sea below, (b) the horizontal distance from the foot of the cliff, (c) the speed and angle of impact.</p>
+<p>Take up as positive, origin at the launch point.</p>
+<p>(a) Vertical: \(y = -\tfrac{1}{2}gt^2 = -45 \Rightarrow t^2 = 90/9.8 \Rightarrow t \approx 3.03\) s.</p>
+<p>(b) Horizontal: \(x = 15 \times 3.03 \approx 45.5\) m.</p>
+<p>(c) At impact \(v_x = 15\), \(v_y = -gt = -29.7\) m s\(^{-1}\). Speed \(= \sqrt{15^2 + 29.7^2} \approx 33.3\) m s\(^{-1}\). Angle below horizontal \(= \arctan(29.7/15) \approx 63.2°\).</p>
+</div>
+
+<h2>8. Horizontal projection</h2>
+<p>A body projected horizontally has \(u\sin\theta = 0\), so its initial vertical velocity is zero and it falls exactly as if dropped.</p>
+
+<div class="example">
+<strong>Worked example.</strong> A ball is thrown horizontally at 15 m s\(^{-1}\) from a height of 20 m.
+<p>Vertically, \(20 = \tfrac12(9.8)t^2\), so \(t^2 = 4.082\) and \(t = 2.02\) s.</p>
+<p>Horizontally, \(x = 15 \times 2.02 = 30.3\) m.</p>
+</div>
+
+<div class="exam-tip">
+A ball thrown horizontally and one simply dropped from the same height hit the ground at the <strong>same time</strong>. Horizontal motion has no effect on the vertical fall — a favourite examiner point.
+</div>
+
+<h2>9. Projectile from a Height</h2>
 <p>When launched from a height \(h\) above the ground (e.g., from a cliff):</p>
 <ul>
   <li>Set origin at launch point. Ground is at \(y = -h\).</li>
@@ -159,14 +287,22 @@ $$T = \frac{2u\sin\theta}{g}$$</div>
   Range: \(x = 17.32 \times 4.22 = 73.1\ \text{m}\)
 </div>
 
-<h2>7. Speed and Direction at Any Point</h2>
+<h2>10. Speed and Direction at Any Point</h2>
 <p>At time \(t\):</p>
 <ul>
   <li>Speed: \(v = \sqrt{v_x^2 + v_y^2} = \sqrt{(u\cos\theta)^2 + (u\sin\theta - gt)^2}\)</li>
   <li>Direction (angle to horizontal): \(\phi = \arctan\!\left(\dfrac{v_y}{v_x}\right)\) — negative means below horizontal</li>
 </ul>
 
-<h2>8. Key Formulae Summary</h2>
+<h2>11. Finding the initial velocity</h2>
+<p>Given enough information — typically the range and angle, or two points on the path — the launch speed can be recovered (y3).</p>
+
+<div class="example">
+<strong>Worked example.</strong> A projectile launched at \(30^\circ\) has range 50 m on level ground, with \(g = 9.8\).
+$$50 = \frac{u^2\sin 60^\circ}{9.8} \Longrightarrow u^2 = \frac{50 \times 9.8}{0.866} \Longrightarrow u = 23.8 \text{ m s}^{-1} \text{ (3 s.f.)}$$
+</div>
+
+<h2>12. Key Formulae Summary</h2>
 <table>
   <tr><th>Quantity</th><th>Formula</th></tr>
   <tr><td>Horizontal displacement</td><td>\(x = u\cos\theta \cdot t\)</td></tr>

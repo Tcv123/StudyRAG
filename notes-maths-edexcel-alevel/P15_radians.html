@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>P15: Radians</h1>
 
 <h2>1. Definition of a Radian</h2>
-
 <div class="definition">
   <strong>1 radian</strong> is the angle subtended at the centre of a circle when the arc length equals the radius.
   $$\pi \text{ radians} = 180°$$
@@ -77,7 +80,6 @@
 <p style="text-align:center;font-size:0.9rem;color:#64748b;">When arc length = radius, the angle at centre = 1 radian</p>
 
 <h2>2. Converting Between Degrees and Radians</h2>
-
 <div class="equation">$$\text{Degrees} \to \text{Radians}: \times \frac{\pi}{180}$$</div>
 <div class="equation">$$\text{Radians} \to \text{Degrees}: \times \frac{180}{\pi}$$</div>
 
@@ -93,7 +95,6 @@
 </table>
 
 <h2>3. Arc Length and Sector Area</h2>
-
 <!-- Sector SVG -->
 <svg width="320" height="220" viewBox="0 0 320 220" style="display:block;margin:15px auto;">
   <!-- Sector shading -->
@@ -141,8 +142,110 @@
   <strong>Exam Tip:</strong> All arc length and area formulas require \(\theta\) to be in <strong>radians</strong>. If the angle is given in degrees, convert first.
 </div>
 
-<h2>4. Small Angle Approximations</h2>
+<h2>4. Worked examples: arcs, sectors and segments</h2>
+<p>An angle can be measured in two principal units. Degrees split a full turn into \(360\) equal parts — convenient for everyday use but mathematically arbitrary. Radians, by contrast, measure an angle by the arc length it subtends on a unit circle, and are the natural unit for calculus: the derivative of \(\sin x\) is \(\cos x\) only when \(x\) is in radians.</p>
 
+<div class="definition">
+<strong>Radian.</strong> One radian is the angle subtended at the centre of a circle by an arc equal in length to the radius. Consequently a full turn (circumference \(2\pi r\)) subtends \(2\pi\) radians, so
+$$ 180^\circ = \pi \text{ rad}, \qquad 1 \text{ rad} = \frac{180^\circ}{\pi} \approx 57.2958^\circ. $$
+</div>
+
+<h3>Converting Between Units</h3>
+
+<p>To convert from degrees to radians multiply by \(\pi/180\); to convert from radians to degrees multiply by \(180/\pi\).</p>
+
+<table>
+<tr><th>Degrees</th><th>0°</th><th>30°</th><th>45°</th><th>60°</th><th>90°</th><th>120°</th><th>135°</th><th>150°</th><th>180°</th><th>270°</th><th>360°</th></tr>
+<tr><td>Radians</td><td>0</td><td>\(\pi/6\)</td><td>\(\pi/4\)</td><td>\(\pi/3\)</td><td>\(\pi/2\)</td><td>\(2\pi/3\)</td><td>\(3\pi/4\)</td><td>\(5\pi/6\)</td><td>\(\pi\)</td><td>\(3\pi/2\)</td><td>\(2\pi\)</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Exam tip — set your calculator to the correct mode.</strong> If the question uses \(\pi\), the angle is in radians; if it uses the \(^\circ\) symbol, the angle is in degrees. A calculator in the wrong mode is the single most common cause of marks lost in trigonometry questions. Always check the small DEG or RAD indicator before evaluating \(\sin 30\).
+</div>
+
+<h3>Arc Length and Sector Area</h3>
+
+<p>When \(\theta\) is measured in <em>radians</em>, two elegant formulae follow directly from the definition:</p>
+
+<div class="definition">
+<strong>Arc length.</strong> An arc of a circle of radius \(r\), subtending an angle \(\theta\) radians at the centre, has length
+$$ s = r\theta. $$
+</div>
+
+<div class="definition">
+<strong>Sector area.</strong> The area of a circular sector of radius \(r\) and angle \(\theta\) radians is
+$$ A = \tfrac{1}{2} r^2 \theta. $$
+The area of the corresponding triangular <em>segment</em> (bounded by the chord and two radii) is \(\tfrac{1}{2}r^2 \sin\theta\), so the crescent-shaped minor segment has area \(\tfrac{1}{2}r^2(\theta - \sin\theta)\).
+</div>
+
+<p>Both formulae fail in degrees: if \(\theta\) is in degrees you must first convert or use \(s = \pi r \theta/180\) and \(A = \pi r^2 \theta/360\).</p>
+
+<div class="example">
+<h3>Worked example: Arc, sector, segment</h3>
+<p>A sector of a circle has radius \(r = 10\) cm and subtends \(\theta = 1.2\) rad at the centre. Find the arc length, sector area, chord length and minor segment area.</p>
+<pre>
+<span class="ln">1.</span>  Arc length:   s = rθ = 10 · 1.2 = 12 cm.
+<span class="ln">2.</span>  Sector area:  A = ½ r² θ = ½ · 100 · 1.2 = 60 cm².
+<span class="ln">3.</span>  Chord length (isosceles triangle, two sides 10, included angle 1.2 rad):
+<span class="ln">4.</span>     c² = 10² + 10² − 2·10·10·cos 1.2   (cosine rule)
+<span class="ln">5.</span>        = 200 − 200·0.36236
+<span class="ln">6.</span>        = 200 − 72.47 = 127.53
+<span class="ln">7.</span>     c  ≈ 11.29 cm.
+<span class="ln">8.</span>  Triangle area:  ½·10·10·sin 1.2 = 50·0.9320 ≈ 46.60 cm².
+<span class="ln">9.</span>  Segment area:   A − triangle = 60 − 46.60 = 13.40 cm².
+
+<span class="cm">// The segment is the thin crescent between chord and arc.</span>
+</pre>
+</div>
+
+<h3>Small-Angle Approximations</h3>
+
+<p>When an angle \(x\) is small and measured in <em>radians</em>, the trig functions simplify dramatically. These approximations are the starting point of calculus with trig functions.</p>
+
+<div class="definition">
+<strong>Small-angle approximations.</strong> For \(x\) small and in radians,
+$$ \sin x \approx x, \qquad \cos x \approx 1 - \tfrac{x^2}{2}, \qquad \tan x \approx x. $$
+The errors are of order \(x^3\), \(x^4\) and \(x^3\) respectively, so for \(|x| < 0.05\) all three give four-decimal accuracy.
+</div>
+
+<p>These come from the Taylor (power) series of the trig functions. Intuitively, for a small arc on the unit circle, the arc length \(x\) and the vertical drop \(\sin x\) are nearly equal, and the horizontal coordinate \(\cos x\) drops from \(1\) by approximately half \(x^2\).</p>
+
+<div class="exam-tip">
+<strong>Exam tip — the approximations only work in radians.</strong> \(\sin x \approx x\) is false in degrees: \(\sin 5^\circ = 0.0872\), not \(5\). If a question uses small-angle approximations, the angles must be converted to radians first. Writing \(\sin 5 \approx 5\) in a script will lose every mark in the part.
+</div>
+
+<div class="example">
+<h3>Worked example: Small-angle limit</h3>
+<p>Use small-angle approximations to estimate \(\displaystyle\lim_{x \to 0} \dfrac{\sin 3x}{x}\) and \(\displaystyle\lim_{x \to 0} \dfrac{1 - \cos 2x}{x^2}\).</p>
+<pre>
+<span class="ln">1.</span>  For x → 0, use sin(3x) ≈ 3x:
+<span class="ln">2.</span>     sin(3x)/x ≈ 3x/x = 3.
+<span class="ln">3.</span>  For cos(2x) near 0 use cos(2x) ≈ 1 − (2x)²/2 = 1 − 2x²:
+<span class="ln">4.</span>     1 − cos(2x) ≈ 1 − (1 − 2x²) = 2x².
+<span class="ln">5.</span>     (1 − cos 2x)/x² ≈ 2x²/x² = 2.
+
+<span class="cm">// Both limits are rigorous — the approximation error vanishes as x → 0.</span>
+</pre>
+</div>
+
+<h2>5. Arcs and sectors in exam questions</h2>
+<div class="definition">
+One <strong>radian</strong> is the angle subtended at the centre by an arc equal in length to the radius. \(\pi\) radians \(= 180^\circ\).
+</div>
+
+<p>For a sector of radius \(r\) subtending angle \(\theta\) <strong>in radians</strong>:</p>
+$$\text{arc length } s = r\theta, \qquad \text{sector area } A = \tfrac12 r^2\theta$$
+
+<div class="example">
+<strong>Worked example.</strong> Find the arc length and sector area for \(r=6\), \(\theta = \tfrac{\pi}{3}\).
+$$s = 6 \times \tfrac{\pi}{3} = 2\pi, \qquad A = \tfrac12 (36)\left(\tfrac{\pi}{3}\right) = 6\pi$$
+</div>
+
+<div class="exam-tip">
+These two formulae require <strong>radians</strong>. Substituting degrees gives an answer wrong by a factor of about 57. If a question is set in radians, keep your calculator in radian mode throughout.
+</div>
+
+<h2>6. Small Angle Approximations</h2>
 <div class="definition">
   For small \(\theta\) (in radians):
   $$\sin\theta \approx \theta \qquad \cos\theta \approx 1 - \frac{\theta^2}{2} \qquad \tan\theta \approx \theta$$

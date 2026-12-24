@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -46,8 +50,39 @@
 
 <h1>P14: Sequences and Series</h1>
 
-<h2>1. Arithmetic Sequences</h2>
+<h2>1. Sequences and notation</h2>
+<p>A <strong>sequence</strong> is an ordered list of terms; a <strong>series</strong> is what you get when you add them. The \(n\)th term is written \(u_n\).</p>
 
+<h3>Sigma notation</h3>
+$$\sum_{k=1}^{n} u_k = u_1 + u_2 + \dots + u_n$$
+
+<p>The letter below is the starting index, the number above is the last. Two standard results:</p>
+$$\sum_{k=1}^{n} k = \frac{n(n+1)}{2}, \qquad \sum_{k=1}^{n} (2k-1) = n^2$$
+
+<div class="example">
+<strong>Worked example.</strong> Write \(3+6+9+\dots+30\) in sigma notation.
+$$\sum_{k=1}^{10} 3k$$
+</div>
+
+<h3>Recurrence relations</h3>
+
+<div class="definition">
+A <strong>recurrence relation</strong> defines each term from the previous one, together with a starting value — for example \(u_{n+1} = u_n + 3\) with \(u_1 = 2\).
+</div>
+
+<p>If the sequence converges to a limit \(L\), then replacing both \(u_{n+1}\) and \(u_n\) by \(L\) gives an equation for \(L\).</p>
+
+<div class="example">
+<strong>Worked example.</strong> Find the limit of \(u_{n+1} = \sqrt{2+u_n}\).
+$$L = \sqrt{2+L} \Longrightarrow L^2 = 2 + L \Longrightarrow L^2 - L - 2 = 0 \Longrightarrow (L-2)(L+1)=0$$
+<p>The terms are positive, so \(L=2\) (rejecting \(L=-1\)).</p>
+</div>
+
+<div class="exam-tip">
+Always check the rejected root against the context. A limit of a sequence of square roots cannot be negative, and saying so explicitly is worth a mark.
+</div>
+
+<h2>2. Arithmetic Sequences</h2>
 <div class="definition">
   An <strong>arithmetic sequence</strong> has a constant common difference \(d\) between consecutive terms.<br>
   First term: \(a\), common difference: \(d\).
@@ -67,8 +102,66 @@
   <strong>Exam Tip:</strong> For problems involving the sum, remember \(S_n - S_{n-1} = u_n\). This is useful for finding terms from given sums.
 </div>
 
-<h2>2. Geometric Sequences</h2>
+<h2>3. Worked examples: arithmetic sequences</h2>
+<p>An arithmetic progression (AP) is a sequence in which each term is obtained from the previous one by adding a fixed constant, called the <em>common difference</em>.</p>
 
+<div class="definition">
+<strong>Arithmetic progression.</strong> A sequence \(a_1, a_2, a_3, \dots\) such that \(a_{n+1} - a_n = d\) for all \(n\), where \(d\) is a fixed real constant (the <em>common difference</em>). Equivalently, the \(n\)th term is
+$$ a_n = a + (n-1)d, $$
+where \(a = a_1\) is the first term.
+</div>
+
+<h3>Sum of an AP</h3>
+
+<p>Let \(S_n = a_1 + a_2 + \dots + a_n\) denote the sum of the first \(n\) terms. Writing the sum forwards and backwards and adding term-by-term gives Gauss's formula:</p>
+
+<div class="equation">
+\( S_n = \dfrac{n}{2}\bigl[2a + (n-1)d\bigr] = \dfrac{n}{2}(a + l), \)
+</div>
+
+<p>where \(l = a_n = a + (n-1)d\) is the last (or \(n\)th) term. The second form is especially useful when both endpoints of the sum are known.</p>
+
+<div class="exam-tip">
+<strong>Exam tip — which AP sum formula to use.</strong> Use \(S_n = \tfrac{n}{2}(a + l)\) when you already know the first <em>and</em> last term of the sum (e.g. "sum all integers from 1 to 100"). Use \(S_n = \tfrac{n}{2}[2a + (n-1)d]\) when you know the first term and the common difference but not the last term. Both give the same answer — pick whichever avoids extra arithmetic.
+</div>
+
+<div class="example">
+<h3>Worked example: Sum of the first 100 positive integers</h3>
+<p>Compute \(1 + 2 + 3 + \dots + 100\).</p>
+<pre>
+<span class="ln">1.</span>  This is an AP:  a = 1,  d = 1,  n = 100,  l = 100.
+<span class="ln">2.</span>  Using S_n = n/2 · (a + l):
+<span class="ln">3.</span>     S₁₀₀ = 100/2 · (1 + 100) = 50 · 101 = 5050.
+<span class="ln">4.</span>  Check via other formula:
+<span class="ln">5.</span>     S₁₀₀ = 100/2 · [2·1 + 99·1] = 50 · 101 = 5050 ✓.
+
+<span class="cm">// Gauss famously produced this answer as a schoolboy by pairing</span>
+<span class="cm">// 1+100, 2+99, ..., 50+51 — fifty pairs each summing to 101.</span>
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: AP with known first and last terms</h3>
+<p>An AP has 20 terms, first term \(5\) and last term \(100\). Find the common difference and the sum.</p>
+<pre>
+<span class="ln">1.</span>  Last term:  a_n = a + (n − 1)d.
+<span class="ln">2.</span>     100 = 5 + 19d   ⇒   19d = 95   ⇒   d = 5.
+<span class="ln">3.</span>  Sum:  S_n = n/2 · (a + l)
+<span class="ln">4.</span>     S₂₀ = 20/2 · (5 + 100) = 10 · 105 = 1050.
+<span class="ln">5.</span>  Quick sanity check — average term × number of terms:
+<span class="ln">6.</span>     mean = (5 + 100)/2 = 52.5;   52.5 × 20 = 1050 ✓.
+</pre>
+</div>
+
+<h3>Applications of APs</h3>
+
+<ul>
+  <li><strong>Salary with fixed annual raise.</strong> A worker earns £25 000 in year 1 with a £1 000 annual increase. Lifetime earnings over 30 years form an AP.</li>
+  <li><strong>Pile of logs / cans.</strong> A triangular stack with \(1\) log on top, \(2\) in the next row, \(\dots\), \(n\) at the base has total \(\tfrac{n}{2}(1 + n)\).</li>
+  <li><strong>Walking / driving with constant change.</strong> First day walk \(5\) km, each day walk \(0.5\) km more — total distance after \(n\) days is an AP sum.</li>
+</ul>
+
+<h2>4. Geometric Sequences</h2>
 <div class="definition">
   A <strong>geometric sequence</strong> has a constant common ratio \(r\) between consecutive terms.
 </div>
@@ -96,8 +189,94 @@
   <tr><td>Identifying feature</td><td>\(u_{n+1} - u_n = d\) (constant)</td><td>\(\frac{u_{n+1}}{u_n} = r\) (constant)</td></tr>
 </table>
 
-<h2>3. Recurrence Relations</h2>
+<h2>5. Worked examples: geometric sequences</h2>
+<p>A geometric progression (GP) is a sequence in which each term is obtained by multiplying the previous one by a fixed non-zero constant called the <em>common ratio</em>.</p>
 
+<div class="definition">
+<strong>Geometric progression.</strong> A sequence \(a_1, a_2, a_3, \dots\) such that \(a_{n+1}/a_n = r\) for all \(n\), where \(r \neq 0\) is a fixed real constant (the <em>common ratio</em>). The \(n\)th term is
+$$ a_n = a \cdot r^{n-1}, $$
+where \(a = a_1\).
+</div>
+
+<h3>Sum of a GP</h3>
+
+<p>Let \(S_n = a + ar + ar^2 + \dots + ar^{n-1}\). Multiplying by \(r\) gives \(rS_n = ar + ar^2 + \dots + ar^n\). Subtracting:</p>
+
+<div class="equation">
+\( S_n = \dfrac{a(r^n - 1)}{r - 1} = \dfrac{a(1 - r^n)}{1 - r}, \qquad r \neq 1. \)
+</div>
+
+<p>The two forms are algebraically identical; the first is neater when \(|r| > 1\), the second when \(|r| < 1\).</p>
+
+<h3>Sum to Infinity — Convergence</h3>
+
+<p>If \(|r| < 1\) then \(r^n \to 0\) as \(n \to \infty\), and the infinite sum has a finite value:</p>
+
+<div class="equation">
+\( S_\infty = \dfrac{a}{1 - r}, \qquad \text{valid only if } |r| < 1. \)
+</div>
+
+<p>If \(|r| \geq 1\) the partial sums do not settle to any single number — we say the series <em>diverges</em> and \(S_\infty\) is undefined.</p>
+
+<div class="definition">
+<strong>Convergence of a GP.</strong> An infinite geometric series \(a + ar + ar^2 + \dots\) converges if and only if \(|r| < 1\). When it converges, its sum is \(S_\infty = a/(1 - r)\). When \(|r| \geq 1\) (and \(a \neq 0\)) it diverges — the partial sums either grow without bound or oscillate.
+</div>
+
+<div class="definition">
+<strong>Limit of a sequence.</strong> The sequence \((a_n)\) has limit \(L\) (written \(a_n \to L\) or \(\lim_{n \to \infty} a_n = L\)) if, informally, \(a_n\) can be made arbitrarily close to \(L\) by taking \(n\) sufficiently large. If no such \(L\) exists, the sequence diverges.
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — check convergence <em>before</em> summing.</strong> A common mistake is to use \(S_\infty = a/(1-r)\) without checking that \(|r| < 1\). If the ratio is \(r = 2\) or \(r = -3\), the infinite sum is undefined — writing down \(a/(1-r)\) anyway will score zero on that part. Always state the validity condition explicitly in your answer.
+</div>
+
+<h3>AP vs GP — at a glance</h3>
+
+<table>
+<tr><th>Feature</th><th>Arithmetic progression</th><th>Geometric progression</th></tr>
+<tr><td>Recurrence</td><td>\(a_{n+1} = a_n + d\)</td><td>\(a_{n+1} = r \cdot a_n\)</td></tr>
+<tr><td>\(n\)th term</td><td>\(a + (n-1)d\)</td><td>\(a \cdot r^{n-1}\)</td></tr>
+<tr><td>Sum to \(n\) terms</td><td>\(\tfrac{n}{2}[2a + (n-1)d]\)</td><td>\(a(r^n - 1)/(r - 1)\)</td></tr>
+<tr><td>Sum to infinity</td><td>Always diverges (unless all terms zero)</td><td>Converges iff \(|r| < 1\), with \(S_\infty = a/(1-r)\)</td></tr>
+<tr><td>Test if given</td><td>Successive differences constant</td><td>Successive ratios constant</td></tr>
+<tr><td>Example</td><td>\(3, 7, 11, 15, \dots\)</td><td>\(3, 6, 12, 24, \dots\)</td></tr>
+</table>
+
+<div class="example">
+<h3>Worked example: GP with known sum</h3>
+<p>A GP has 5 terms with first term \(2\) and sum \(62\). Find the common ratio (\(r > 0\)).</p>
+<pre>
+<span class="ln">1.</span>  S_n = a(r^n − 1)/(r − 1):
+<span class="ln">2.</span>     62 = 2(r⁵ − 1)/(r − 1).
+<span class="ln">3.</span>  ⇒ 31 = (r⁵ − 1)/(r − 1) = 1 + r + r² + r³ + r⁴.
+<span class="ln">4.</span>  Try r = 2:  1 + 2 + 4 + 8 + 16 = 31 ✓.
+<span class="ln">5.</span>  ∴ r = 2.     <span class="cm">// common ratio</span>
+<span class="ln">6.</span>  Verify series: 2, 4, 8, 16, 32. Sum = 62 ✓.
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: Sum to infinity</h3>
+<p>A convergent GP has sum to infinity \(8\) and first term \(6\). Find the common ratio, and write down the first four terms.</p>
+<pre>
+<span class="ln">1.</span>  S∞ = a/(1 − r):
+<span class="ln">2.</span>     8 = 6/(1 − r)  ⇒  1 − r = 6/8 = 3/4  ⇒  r = 1/4.
+<span class="ln">3.</span>  Check convergence:  |r| = 1/4 < 1 ✓ — valid.
+<span class="ln">4.</span>  First four terms:  6, 6·(1/4) = 3/2, 3/2·(1/4) = 3/8, 3/8·(1/4) = 3/32.
+<span class="ln">5.</span>  Sum check:  6 + 1.5 + 0.375 + 0.09375 + ... ≈ 8 ✓.
+</pre>
+</div>
+
+<h3>Applications of GPs</h3>
+
+<ul>
+  <li><strong>Compound interest.</strong> £1000 invested at 5% per year grows as \(1000, 1000(1.05), 1000(1.05)^2, \dots\) — a GP with \(r = 1.05\).</li>
+  <li><strong>Radioactive decay.</strong> Mass remaining after \(n\) half-lives is \(M_0, M_0/2, M_0/4, \dots\) — a GP with \(r = 1/2\).</li>
+  <li><strong>Repeating decimals as fractions.</strong> \(0.\overline{3} = 0.3 + 0.03 + 0.003 + \dots = \tfrac{0.3}{1 - 0.1} = \tfrac{1}{3}\).</li>
+  <li><strong>Bouncing ball.</strong> A ball dropped from \(h\) metres rebounds to a fraction \(r\) of its previous height, so total distance travelled is a converging GP sum.</li>
+</ul>
+
+<h2>6. Recurrence Relations</h2>
 <div class="definition">
   A <strong>recurrence relation</strong> defines each term in terms of previous terms:<br>
   $$u_{n+1} = f(u_n), \quad u_1 = k$$
@@ -110,8 +289,7 @@
 
 <p>A sequence is <strong>periodic</strong> if it repeats a cycle of values. A sequence is <strong>increasing/decreasing</strong> if each term is greater/less than the previous.</p>
 
-<h2>4. Sigma Notation and Standard Results</h2>
-
+<h2>7. Sigma Notation and Standard Results</h2>
 <div class="equation">$$\sum_{r=1}^{n} r = \frac{n(n+1)}{2}$$</div>
 <div class="equation">$$\sum_{r=1}^{n} r^2 = \frac{n(n+1)(2n+1)}{6}$$</div>
 <div class="equation">$$\sum_{r=1}^{n} r^3 = \left[\frac{n(n+1)}{2}\right]^2$$</div>
@@ -122,8 +300,66 @@
   \(= 3\sum_{r=1}^{20} r^2 - \sum_{r=1}^{20} r = 3 \cdot \dfrac{20 \cdot 21 \cdot 41}{6} - \dfrac{20 \cdot 21}{2} = 3 \times 2870 - 210 = 8610 - 210 = 8400\)
 </div>
 
-<h2>5. Binomial Expansion (Positive Integer \(n\))</h2>
+<h2>8. Work with sigma notation</h2>
+<p>Sigma notation compresses long sums into a compact symbol. The Greek capital sigma \(\Sigma\) means "add up".</p>
 
+<div class="equation">
+\( \displaystyle\sum_{k=1}^{n} f(k) \;=\; f(1) + f(2) + f(3) + \dots + f(n). \)
+</div>
+
+<p>Here \(k\) is the <em>dummy index</em> (any letter will do — \(i, j, r\) are common alternatives). The lower limit is the starting value; the upper limit is the last value (inclusive). Changing the letter does not change the sum.</p>
+
+<h3>Standard Sums</h3>
+
+<table>
+<tr><th>Sum</th><th>Closed form</th><th>Used for</th></tr>
+<tr><td>\(\displaystyle\sum_{k=1}^{n} 1\)</td><td>\(n\)</td><td>Counting</td></tr>
+<tr><td>\(\displaystyle\sum_{k=1}^{n} k\)</td><td>\(\dfrac{n(n+1)}{2}\)</td><td>AP sum (natural numbers)</td></tr>
+<tr><td>\(\displaystyle\sum_{k=1}^{n} k^2\)</td><td>\(\dfrac{n(n+1)(2n+1)}{6}\)</td><td>Sum of squares — used in Pearson correlation, moment of inertia</td></tr>
+<tr><td>\(\displaystyle\sum_{k=1}^{n} k^3\)</td><td>\(\left[\dfrac{n(n+1)}{2}\right]^2\)</td><td>Sum of cubes — equals \((\sum k)^2\), a surprising identity</td></tr>
+</table>
+
+<h3>Linearity of Sigma</h3>
+
+<p>Sums distribute over addition and scalar multiplication:</p>
+
+<div class="equation">
+\( \displaystyle\sum_{k=1}^{n} [\,\alpha f(k) + \beta g(k)\,] = \alpha \sum_{k=1}^{n} f(k) + \beta \sum_{k=1}^{n} g(k). \)
+</div>
+
+<p>This is used to split a complicated sum into pieces you can evaluate using standard results.</p>
+
+<h3>Changing Limits</h3>
+
+<p>To compute \(\sum_{k=m}^{n}\) where \(m > 1\), subtract:</p>
+
+<div class="equation">
+\( \displaystyle\sum_{k=m}^{n} f(k) = \sum_{k=1}^{n} f(k) - \sum_{k=1}^{m-1} f(k). \)
+</div>
+
+<div class="example">
+<h3>Worked example: Using standard sum results</h3>
+<p>Evaluate \(\displaystyle\sum_{k=1}^{20} (3k^2 - 2k + 1).\)</p>
+<pre>
+<span class="ln">1.</span>  Split using linearity:
+<span class="ln">2.</span>     Σ (3k² − 2k + 1) = 3 Σ k² − 2 Σ k + Σ 1.
+<span class="ln">3.</span>  Apply standard results with n = 20:
+<span class="ln">4.</span>     Σ k²  = 20·21·41/6 = 2870.
+<span class="ln">5.</span>     Σ k   = 20·21/2    = 210.
+<span class="ln">6.</span>     Σ 1   = 20.
+<span class="ln">7.</span>  Combine:
+<span class="ln">8.</span>     3(2870) − 2(210) + 20
+<span class="ln">9.</span>     = 8610 − 420 + 20
+<span class="ln">10.</span>    = 8210.
+<span class="ln">11.</span> ∴ Σ_{k=1..20} (3k² − 2k + 1) = 8210.
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — watch the index start.</strong> \(\sum_{k=0}^{n}\) has \(n + 1\) terms, not \(n\). \(\sum_{k=1}^{n}\) has \(n\) terms. A frequent slip is taking \(\sum_{k=0}^{4} ar^k\) to have 4 terms (the upper limit) and using \(n = 4\) in the GP sum formula, when it actually has <em>five</em> terms (\(k = 0, 1, 2, 3, 4\)), so \(n = 5\). Count the terms explicitly before plugging in.
+</div>
+
+<h2>9. Binomial Expansion (Positive Integer \(n\))</h2>
 <div class="definition">
   For positive integer \(n\):
   $$(a + b)^n = \sum_{r=0}^{n} \binom{n}{r} a^{n-r} b^r$$
@@ -176,8 +412,7 @@
   \(= 16 + 32x + 24x^2 + 8x^3 + x^4\)
 </div>
 
-<h2>6. Binomial Expansion for Any Rational \(n\)</h2>
-
+<h2>10. Binomial Expansion for Any Rational \(n\)</h2>
 <div class="definition">
   For any rational \(n\) and \(|x| < 1\):
   $$(1+x)^n = 1 + nx + \frac{n(n-1)}{2!}x^2 + \frac{n(n-1)(n-2)}{3!}x^3 + \cdots$$
@@ -201,6 +436,100 @@
 
 <div class="exam-tip">
   <strong>Exam Tip:</strong> Always state the range of validity for any binomial expansion with rational \(n\). The series only approximates the function within this range. Do NOT use Pascal's triangle for rational (non-integer positive) \(n\).
+</div>
+
+<h2>11. Expand (a + bx)ⁿ</h2>
+<p>For a real (not necessarily integer) exponent \(n\), the binomial series still has a meaning, but as an <em>infinite</em> series that only converges for \(|x| < 1\).</p>
+
+<div class="equation">
+\( (1 + x)^n = 1 + nx + \dfrac{n(n-1)}{2!} x^2 + \dfrac{n(n-1)(n-2)}{3!} x^3 + \dots, \qquad |x| < 1. \)
+</div>
+
+<p>Notice two differences from the integer case:</p>
+
+<ul>
+  <li>The expansion is infinite — it does not terminate because \(n(n-1)(n-2)\cdots(n-k+1)\) is never zero when \(n\) is not a non-negative integer.</li>
+  <li>It is only valid for \(|x| < 1\). Outside this range the series diverges and gives nonsense.</li>
+</ul>
+
+<div class="definition">
+<strong>Generalised binomial coefficient.</strong> For any real \(n\) and non-negative integer \(k\),
+$$ \binom{n}{k} = \dfrac{n(n-1)(n-2)\cdots(n-k+1)}{k!}. $$
+When \(n\) is a non-negative integer and \(k > n\) one of the factors in the numerator is zero, so \(\binom{n}{k} = 0\), recovering the terminating case.
+</div>
+
+<h3>Expanding \((a + bx)^n\)</h3>
+
+<p>When the constant inside the brackets is not \(1\), factor it out first:</p>
+
+<div class="equation">
+\( (a + bx)^n = a^n \left(1 + \dfrac{bx}{a}\right)^n, \qquad \text{valid for } \left|\dfrac{bx}{a}\right| < 1, \text{ i.e. } |x| < |a/b|. \)
+</div>
+
+<p>Then expand \((1 + u)^n\) with \(u = bx/a\) and multiply through by \(a^n\).</p>
+
+<h3>Validity Range Summary</h3>
+
+<table>
+<tr><th>Form</th><th>Expansion</th><th>Valid for</th></tr>
+<tr><td>\((1 + x)^n\), \(n\) positive integer</td><td>Finite polynomial (\(n+1\) terms)</td><td>All real \(x\)</td></tr>
+<tr><td>\((1 + x)^n\), \(n\) negative or fractional</td><td>Infinite series</td><td>\(|x| < 1\)</td></tr>
+<tr><td>\((a + bx)^n\), \(n\) negative or fractional</td><td>\(a^n(1 + bx/a)^n\), infinite series</td><td>\(|bx/a| < 1\), i.e. \(|x| < |a/b|\)</td></tr>
+<tr><td>\((1 - x)^n\), \(n\) negative or fractional</td><td>Replace \(x\) with \(-x\) in standard expansion</td><td>\(|x| < 1\)</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Exam tip — always state the validity range.</strong> There is often a mark for stating the correct range of \(x\) for which the expansion is valid. For \((1 + 3x)^{-2}\), valid for \(|3x| < 1\), i.e. \(|x| < 1/3\). Writing just "valid for \(|x| < 1\)" is wrong here — the coefficient inside matters.
+</div>
+
+<div class="example">
+<h3>Worked example: First four terms of (1 + 3x)⁻²</h3>
+<p>Find the first four terms of the expansion of \((1 + 3x)^{-2}\) in ascending powers of \(x\), and state the range of \(x\) for which it is valid.</p>
+<pre>
+<span class="ln">1.</span>  General expansion:
+<span class="ln">2.</span>     (1 + u)^n = 1 + nu + n(n−1)/2! · u² + n(n−1)(n−2)/3! · u³ + ...
+<span class="ln">3.</span>  Here n = −2, u = 3x.
+<span class="ln">4.</span>  Compute coefficients:
+<span class="ln">5.</span>     n           =  −2
+<span class="ln">6.</span>     n(n−1)/2!   =  (−2)(−3)/2    =  3
+<span class="ln">7.</span>     n(n−1)(n−2)/3! = (−2)(−3)(−4)/6 = −4.
+<span class="ln">8.</span>  Terms:
+<span class="ln">9.</span>     1
+<span class="ln">10.</span>    (−2)(3x)           = −6x
+<span class="ln">11.</span>    3 · (3x)²          = 3 · 9x²     = 27x²
+<span class="ln">12.</span>    (−4) · (3x)³       = −4 · 27x³   = −108x³.
+<span class="ln">13.</span> ∴ (1 + 3x)⁻² = 1 − 6x + 27x² − 108x³ + ...
+
+<span class="ln">14.</span> Validity:  |3x| < 1   ⇒   |x| < 1/3.
+</pre>
+</div>
+
+<h2>12. Approximation Using the Binomial</h2>
+<p>The binomial series lets us approximate powers of numbers close to \(1\). If \(x\) is small the first few terms of \((1 + x)^n\) give a good estimate.</p>
+
+<div class="example">
+<h3>Worked example: Approximating √1.02</h3>
+<p>Use a binomial expansion up to the \(x^2\) term to approximate \(\sqrt{1.02}\), and estimate the error.</p>
+<pre>
+<span class="ln">1.</span>  Write √1.02 = (1 + 0.02)^(1/2).
+<span class="ln">2.</span>  Expansion with n = 1/2, u = 0.02:
+<span class="ln">3.</span>     (1 + u)^(1/2) = 1 + (1/2)u + (1/2)(−1/2)/2! · u² + ...
+<span class="ln">4.</span>                   = 1 + u/2 − u²/8 + ...
+<span class="ln">5.</span>  Substitute u = 0.02:
+<span class="ln">6.</span>     ≈ 1 + 0.01 − (0.0004)/8
+<span class="ln">7.</span>     = 1 + 0.01 − 0.00005
+<span class="ln">8.</span>     = 1.00995.
+
+<span class="ln">9.</span>  Calculator value:  √1.02 = 1.00995049...
+<span class="ln">10.</span> Error ≈ 5 × 10⁻⁷ — extremely accurate because u is small.
+
+<span class="cm">// The next term (u³ term) has coefficient (1/2)(−1/2)(−3/2)/6 = 1/16,</span>
+<span class="cm">// giving u³/16 ≈ (8 × 10⁻⁶)/16 = 5 × 10⁻⁷, consistent with observed error.</span>
+</pre>
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — how many terms for a target accuracy?</strong> Each successive term in the binomial series shrinks roughly by a factor of \(x\) (when \(|x|\) is small). So if you want four-decimal-place accuracy and \(|x| = 0.02\), two terms past the constant usually suffice. Rule of thumb: the first omitted term is the dominant error — estimate it and check it is below your tolerance.
 </div>
 
 </div>

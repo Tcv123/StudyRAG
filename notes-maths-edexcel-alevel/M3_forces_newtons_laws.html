@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -63,7 +67,14 @@
 <div class="equation">$$\mathbf{F}_{net} = m\mathbf{a}$$</div>
 <p>For problems in a single direction, resolve forces along that direction and apply \(F = ma\) as a scalar equation.</p>
 
-<h2>3. Common Forces in Mechanics</h2>
+<h2>3. Newton's third law</h2>
+<div class="exam-tip">
+A third-law pair acts on <strong>two different bodies</strong>. A book resting on a table: the normal reaction from the table on the book and the book's weight both act on the <em>book</em>, so they are <strong>not</strong> a third-law pair — they merely happen to be equal here because the book is in equilibrium. The true partner of the book's weight is the gravitational pull of the book on the Earth.
+</div>
+
+<p>The test is simple: if two forces act on the same object, they cannot be a third-law pair.</p>
+
+<h2>4. Common Forces in Mechanics</h2>
 <table>
   <tr><th>Force</th><th>Symbol</th><th>Definition</th></tr>
   <tr><td>Weight</td><td>\(W\)</td><td>\(W = mg\) downward; \(g = 9.8\ \text{m/s}^2\)</td></tr>
@@ -73,7 +84,7 @@
   <tr><td>Thrust</td><td>\(P\)</td><td>Along a rod, pushing the particle (compressive)</td></tr>
 </table>
 
-<h2>4. Resolving Forces</h2>
+<h2>5. Resolving Forces</h2>
 <p>Any force \(F\) at angle \(\theta\) to the horizontal can be split into:</p>
 <div class="equation">$$F_x = F\cos\theta \qquad F_y = F\sin\theta$$</div>
 <p>To solve problems: choose axes (usually horizontal/vertical or along/perpendicular to slope), resolve all forces, apply \(F = ma\) in each direction.</p>
@@ -82,7 +93,7 @@
   <strong>Exam Tip:</strong> Always draw a clear force diagram before writing equations. Label every force with its magnitude and direction. Never omit the weight \(mg\).
 </div>
 
-<h2>5. Equilibrium</h2>
+<h2>6. Equilibrium</h2>
 <div class="definition">
   A particle is in <strong>equilibrium</strong> when the resultant force is zero:<br>
   $$\sum F_x = 0 \qquad \text{and} \qquad \sum F_y = 0$$
@@ -119,7 +130,7 @@
 <p style="font-size:0.88rem;color:#64748b;margin-top:4px;">Particle on a rough horizontal surface: R (normal), mg (weight), F (applied), Fr (friction)</p>
 </div>
 
-<h2>6. Connected Particles</h2>
+<h2>7. Connected Particles</h2>
 <p>When two particles are connected by a <strong>light inextensible string</strong> over a <strong>smooth pulley</strong> (Atwood machine):</p>
 <ul>
   <li>The string has the same tension \(T\) throughout (light string, smooth pulley).</li>
@@ -182,7 +193,54 @@
   <li>Solve: \(a = \dfrac{m_2 g}{m_1 + m_2}\), \quad \(T = \dfrac{m_1 m_2 g}{m_1 + m_2}\)</li>
 </ul>
 
-<h2>7. Particle in a Lift</h2>
+<h2>8. Worked examples: connected particles</h2>
+<p>A system may be modelled as a set of connected particles — pulley systems, trains, tow ropes (n4, n5).</p>
+
+<p>Two standard assumptions do the work:</p>
+<ul>
+  <li><strong>Light, inextensible string</strong>: the tension is the same throughout, and both particles have accelerations of equal magnitude.</li>
+  <li><strong>Smooth pulley</strong>: the tension is unchanged in passing over it, so it is equal on both sides.</li>
+</ul>
+
+<h3>Two strategies</h3>
+
+<table>
+  <tr><th>Approach</th><th>Use it to find</th><th>Why</th></tr>
+  <tr><td>Whole system as one body</td><td>The acceleration</td><td>Internal tensions cancel, leaving only external forces</td></tr>
+  <tr><td>Each particle separately</td><td>The tension or coupling force</td><td>Internal forces appear explicitly</td></tr>
+</table>
+
+<div class="example">
+<strong>Worked example.</strong> Masses of 5 kg and 3 kg hang from a light inextensible string over a smooth pulley, with \(g=9.8\).
+<p>For the 5 kg mass, taking downwards as positive: \(5g - T = 5a\).</p>
+<p>For the 3 kg mass, taking upwards as positive: \(T - 3g = 3a\).</p>
+<p>Adding eliminates \(T\):</p>
+$$2g = 8a \Longrightarrow a = \frac{2(9.8)}{8} = 2.45 \text{ m s}^{-2}$$
+<p>Substituting back: \(T = 3(9.8 + 2.45) = 36.75\) N.</p>
+</div>
+
+<div class="exam-tip">
+Check the tension against the <em>other</em> equation: \(T = 5(9.8-2.45) = 36.75\) N. Agreement confirms the arithmetic. Note also that the tension lies <strong>between</strong> the two weights, 29.4 N and 49 N — if yours does not, something is wrong.
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A 4 kg block on a smooth table is connected over a smooth pulley to a 2 kg hanging mass.
+<p>Whole system: the only external driving force is the hanging weight, \(2g\), acting on a total mass of 6 kg:</p>
+$$2(9.8) = 6a \Longrightarrow a = 3.27 \text{ m s}^{-2} \text{ (3 s.f.)}$$
+<p>For the block alone, \(T = 4a = 13.1\) N.</p>
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> An engine of mass 20 000 kg pulls a carriage of mass 10 000 kg with a total driving force of 45 000 N and no resistance. Find the coupling force.
+<p>Whole system: \(45\,000 = 30\,000a\), so \(a = 1.5\) m s\(^{-2}\).</p>
+<p>Carriage alone: the coupling force is the only force on it, so \(T = 10\,000 \times 1.5 = 15\,000\) N.</p>
+</div>
+
+<div class="exam-tip">
+Take moments — figuratively — over which body to isolate. To find an internal force, always write the equation for the body on <strong>one side</strong> of it, choosing whichever has fewer forces acting.
+</div>
+
+<h2>9. Particle in a Lift</h2>
 <p>A particle of mass \(m\) stands on the floor of a lift. The normal reaction \(N\) (apparent weight) depends on the lift's acceleration \(a\):</p>
 <div class="equation">$$N = m(g + a) \quad \text{(accelerating upward)}$$
 $$N = m(g - a) \quad \text{(accelerating downward)}$$</div>
@@ -195,7 +253,26 @@ $$N = m(g - a) \quad \text{(accelerating downward)}$$</div>
   <strong>Exam Tip:</strong> In a lift problem, always define positive direction clearly (e.g., upward positive). Apply \(F = ma\) in that direction. If lift accelerates upward, net upward force = \(N - mg = ma\), giving \(N = m(g+a)\).
 </div>
 
-<h2>8. Worked Example</h2>
+<h2>10. Lifts and apparent weight</h2>
+<p>For a person of mass \(m\) in a lift, the forces are the normal reaction \(R\) upwards and the weight \(mg\) downwards.</p>
+
+<table>
+  <tr><th>Lift motion</th><th>Equation</th><th>Reaction</th></tr>
+  <tr><td>Accelerating upwards at \(a\)</td><td>\(R - mg = ma\)</td><td>Greater than the weight</td></tr>
+  <tr><td>Accelerating downwards at \(a\)</td><td>\(mg - R = ma\)</td><td>Less than the weight</td></tr>
+  <tr><td>Constant velocity</td><td>\(R = mg\)</td><td>Equal to the weight</td></tr>
+</table>
+
+<div class="example">
+<strong>Worked example.</strong> A 70 kg passenger in a lift accelerating upwards at 2 m s\(^{-2}\), with \(g=9.8\).
+$$R = m(g+a) = 70(11.8) = 826 \text{ N}$$
+</div>
+
+<div class="exam-tip">
+A lift <em>descending</em> but <em>decelerating</em> has its acceleration directed <strong>upwards</strong>, so the reaction exceeds the weight. Read the direction of the acceleration, not the direction of travel.
+</div>
+
+<h2>11. Worked Example</h2>
 <div class="example">
   <strong>Example:</strong> Two particles, A (\(3\ \text{kg}\)) and B (\(5\ \text{kg}\)), are connected by a light inextensible string over a smooth pulley. Find the acceleration and tension.<br><br>
   <strong>Take downward as positive for each particle in its direction of motion (B descends).</strong><br>
@@ -205,7 +282,7 @@ $$N = m(g - a) \quad \text{(accelerating downward)}$$</div>
   Sub into (2): \(T = 29.4 + 3(2.45) = 36.75\ \text{N}\)
 </div>
 
-<h2>9. Key Formulae Summary</h2>
+<h2>12. Key Formulae Summary</h2>
 <table>
   <tr><th>Formula</th><th>Use</th></tr>
   <tr><td>\(\mathbf{F} = m\mathbf{a}\)</td><td>Newton's Second Law (vector)</td></tr>

@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -103,7 +107,42 @@
   Total distance \(= 4 + 4 = 8\ \text{m}\)
 </div>
 
-<h2>5. v-t Graph Interpretation</h2>
+<h2>5. More examples with calculus</h2>
+<p>When acceleration is not constant, differentiate to go down the chain and integrate to go up (k5):</p>
+
+$$v = \frac{\mathrm{d}s}{\mathrm{d}t}, \qquad a = \frac{\mathrm{d}v}{\mathrm{d}t} = \frac{\mathrm{d}^2s}{\mathrm{d}t^2}$$
+$$v = \int a\,\mathrm{d}t, \qquad s = \int v\,\mathrm{d}t$$
+
+<div class="example">
+<strong>Worked example.</strong> For \(s = t^3 - 3t\), find the velocity at \(t=2\).
+$$v = 3t^2-3 \Longrightarrow v(2) = 12-3 = 9 \text{ m s}^{-1}$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A particle has \(a = 6t\) and velocity 2 m s\(^{-1}\) at \(t=0\).
+$$v = \int 6t\,\mathrm{d}t = 3t^2 + c, \qquad v(0)=2 \Rightarrow c = 2$$
+$$v = 3t^2+2$$
+</div>
+
+<div class="exam-tip">
+The constant of integration is fixed by the initial condition. Omitting it, or forgetting to apply the condition, is the standard error in these questions.
+</div>
+
+<h3>Distance travelled when the direction reverses</h3>
+
+<div class="example">
+<strong>Worked example.</strong> For \(s = t^3-6t^2+9t\), find the times at rest and the total distance travelled from \(t=0\) to \(t=4\).
+$$v = 3t^2-12t+9 = 3(t-1)(t-3) = 0 \Longrightarrow t = 1 \text{ and } t = 3$$
+<p>Evaluating the displacement at the key times:</p>
+$$s(0)=0, \quad s(1)=4, \quad s(3)=0, \quad s(4)=4$$
+<p>The particle moves forward 4 m, back 4 m, then forward 4 m again. So the <strong>distance travelled</strong> is 12 m, while the <strong>displacement</strong> is only 4 m.</p>
+</div>
+
+<div class="exam-tip">
+Whenever the velocity changes sign inside the interval, split at those instants and add the magnitudes. Integrating straight through gives the displacement, not the distance — and the question usually wants the distance.
+</div>
+
+<h2>6. v-t Graph Interpretation</h2>
 <div style="text-align:center;margin:20px 0;">
 <svg width="480" height="220" viewBox="0 0 480 220">
   <!-- Axes -->
@@ -148,16 +187,6 @@
 <p style="font-size:0.88rem;color:#64748b;">v-t graph for \(v = 3t^2 - 12t + 9\): green area = positive displacement, red area = negative displacement</p>
 </div>
 
-<h2>6. The Alternative Form: \(a = v\,\dfrac{dv}{ds}\) <span style="font-size:0.85rem;color:#7c3aed;font-weight:600;">[Further Maths — beyond the Edexcel A-level Maths spec]</span></h2>
-<p>This form is used when acceleration is given as a function of displacement \(s\), or when you need to find velocity as a function of position.</p>
-<div class="example">
-  <strong>Example:</strong> A particle has acceleration \(a = 2s + 1\) m/s². Given \(v = 3\) when \(s = 0\), find \(v\) when \(s = 2\).<br><br>
-  Use \(v\dfrac{dv}{ds} = 2s + 1\)<br>
-  Integrate: \(\dfrac{v^2}{2} = s^2 + s + C\)<br>
-  At \(s = 0\), \(v = 3\): \(C = \dfrac{9}{2}\)<br>
-  At \(s = 2\): \(\dfrac{v^2}{2} = 4 + 2 + 4.5 = 10.5 \Rightarrow v^2 = 21 \Rightarrow v = \sqrt{21} \approx 4.58\ \text{m/s}\)
-</div>
-
 <h2>7. Vectors in 2D — Variable Acceleration</h2>
 <p>For a particle moving in 2D, position is a vector function of time:</p>
 <div class="equation">$$\mathbf{r}(t) = x(t)\,\mathbf{i} + y(t)\,\mathbf{j}$$</div>
@@ -171,7 +200,39 @@
   Speed \(= \sqrt{81 + 64} = \sqrt{145} \approx 12.0\ \text{m/s}\)
 </div>
 
-<h2>8. Key Formulae Summary</h2>
+<h2>8. Motion in two dimensions</h2>
+<p>In two dimensions each quantity becomes a vector with \(\mathbf{i}\) and \(\mathbf{j}\) components.</p>
+
+<table>
+  <tr><th>Quantity</th><th>Symbol</th><th>Relationship</th></tr>
+  <tr><td>Position</td><td>\(\mathbf{r}\)</td><td>Measured from a fixed origin</td></tr>
+  <tr><td>Velocity</td><td>\(\mathbf{v}\)</td><td>\(\mathbf{v} = \dfrac{\mathrm{d}\mathbf{r}}{\mathrm{d}t}\)</td></tr>
+  <tr><td>Acceleration</td><td>\(\mathbf{a}\)</td><td>\(\mathbf{a} = \dfrac{\mathrm{d}\mathbf{v}}{\mathrm{d}t}\)</td></tr>
+</table>
+
+<p>Going the other way, \(\mathbf{v} = \int \mathbf{a}\,\mathrm{d}t\) and \(\mathbf{r} = \int \mathbf{v}\,\mathrm{d}t\), each with a vector constant of integration fixed by the initial conditions.</p>
+
+<p>Differentiation and integration act <strong>component by component</strong>, which is what makes two-dimensional motion tractable: the \(\mathbf{i}\) and \(\mathbf{j}\) directions behave independently.</p>
+
+<div class="example">
+<strong>Worked example.</strong> A particle has \(\mathbf{r} = 3t\,\mathbf{i} + t^2\,\mathbf{j}\). Find its velocity, speed at \(t=2\), and acceleration.
+$$\mathbf{v} = 3\mathbf{i} + 2t\,\mathbf{j}$$
+<p>At \(t=2\), \(\mathbf{v} = 3\mathbf{i}+4\mathbf{j}\), so the speed is \(|\mathbf{v}| = \sqrt{9+16} = 5\).</p>
+$$\mathbf{a} = 2\mathbf{j}$$
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> A particle has \(\mathbf{a} = 2\mathbf{i} + 6t\,\mathbf{j}\) and \(\mathbf{v} = \mathbf{i}\) at \(t=0\). Find \(\mathbf{v}\) at time \(t\).
+$$\mathbf{v} = \int (2\mathbf{i}+6t\,\mathbf{j})\,\mathrm{d}t = 2t\,\mathbf{i} + 3t^2\,\mathbf{j} + \mathbf{c}$$
+<p>At \(t=0\), \(\mathbf{v}=\mathbf{i}\), so \(\mathbf{c} = \mathbf{i}\) and</p>
+$$\mathbf{v} = (1+2t)\mathbf{i} + 3t^2\,\mathbf{j}$$
+</div>
+
+<div class="exam-tip">
+<strong>Speed</strong> is the magnitude of the velocity vector, so it is a scalar: \(|\mathbf{v}| = \sqrt{v_1^2+v_2^2}\). Quoting a "speed" as a vector loses the mark.
+</div>
+
+<h2>9. Key Formulae Summary</h2>
 <table>
   <tr><th>Operation</th><th>Formula</th></tr>
   <tr><td>Velocity from displacement</td><td>\(v = \dfrac{ds}{dt}\)</td></tr>

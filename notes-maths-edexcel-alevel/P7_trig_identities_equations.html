@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>P7: Trigonometric Identities and Equations</h1>
 
 <h2>1. Fundamental Trigonometric Identities</h2>
-
 <div class="definition">
   <strong>Pythagorean Identity (Year 1 core):</strong><br>
   $$\sin^2\theta + \cos^2\theta \equiv 1$$
@@ -80,8 +83,44 @@
   <strong>Exam Tip:</strong> Always start from the more complicated side in a proof. Never move terms across the equals sign — work on each side independently until they match.
 </div>
 
-<h2>2. The CAST Diagram</h2>
+<h2>2. Worked example: the Pythagorean identity</h2>
+<p>On the unit circle the point at angle \(\theta\) has coordinates \((\cos\theta, \sin\theta)\). Since the radius is \(1\), Pythagoras's theorem gives the foundational identity</p>
 
+<div class="equation">
+\( \sin^2\theta + \cos^2\theta = 1 \qquad \text{for all } \theta. \)
+</div>
+
+<p>Dividing through by \(\cos^2\theta\) (valid when \(\cos\theta \neq 0\)) gives the \(\tan\)-\(\sec\) form; dividing by \(\sin^2\theta\) gives the \(\cot\)-\(\csc\) form:</p>
+
+<div class="equation">
+\( \tan^2\theta + 1 = \sec^2\theta, \qquad 1 + \cot^2\theta = \csc^2\theta. \)
+</div>
+
+<table>
+<tr><th>Identity</th><th>Rearrangement useful for</th></tr>
+<tr><td>\(\sin^2\theta + \cos^2\theta = 1\)</td><td>Swapping between \(\sin^2\) and \(\cos^2\); simplifying under a surd.</td></tr>
+<tr><td>\(\sec^2\theta = 1 + \tan^2\theta\)</td><td>Integrals like \(\int \sec^2 x\, dx\); eliminating \(\sec\) in equations.</td></tr>
+<tr><td>\(\csc^2\theta = 1 + \cot^2\theta\)</td><td>Integrals like \(\int \csc^2 x\, dx\); eliminating \(\csc\).</td></tr>
+</table>
+
+<div class="example">
+<h3>Worked example: Using the Pythagorean identity to solve a quadratic in sin</h3>
+<p>Solve \(2\cos^2 x + \sin x = 1\) for \(0 \leq x \leq 2\pi\).</p>
+<pre>
+<span class="ln">1.</span>  Replace cos²x using cos²x = 1 − sin²x:
+<span class="ln">2.</span>     2(1 − sin²x) + sin x = 1
+<span class="ln">3.</span>     2 − 2sin²x + sin x = 1
+<span class="ln">4.</span>     2sin²x − sin x − 1 = 0.
+<span class="ln">5.</span>  Let s = sin x:  2s² − s − 1 = 0  ⇒  (2s + 1)(s − 1) = 0.
+<span class="ln">6.</span>     s = 1   or   s = −1/2.
+<span class="ln">7.</span>  Case sin x = 1:  x = π/2.
+<span class="ln">8.</span>  Case sin x = −1/2:  principal value arcsin(−1/2) = −π/6,
+<span class="ln">9.</span>     in [0, 2π]:  x = π + π/6 = 7π/6   or   x = 2π − π/6 = 11π/6.
+<span class="ln">10.</span> ∴ x ∈ {π/2, 7π/6, 11π/6}.
+</pre>
+</div>
+
+<h2>3. The CAST Diagram</h2>
 <p>The CAST diagram shows which trig ratios are <strong>positive</strong> in each quadrant (angles measured anticlockwise from positive x-axis).</p>
 
 <div style="text-align:center; margin: 20px 0;">
@@ -140,8 +179,7 @@
   <strong>Exam Tip:</strong> Always check how many solutions are expected in the given interval. For \(0° \leq x \leq 360°\) there are usually 2 solutions for sin and cos equations, 2 for tan equations.
 </div>
 
-<h2>3. Solving Trigonometric Equations</h2>
-
+<h2>4. Solving Trigonometric Equations</h2>
 <h3>Basic Method</h3>
 <ol>
   <li>Rearrange to get a single trig function = number</li>
@@ -202,8 +240,7 @@
   Divide by 2: \(x = 15°, 75°, 195°, 255°\)
 </div>
 
-<h2>4. Disguised Quadratics in Trig</h2>
-
+<h2>5. Disguised Quadratics in Trig</h2>
 <p>Many Edexcel exam questions disguise a quadratic equation using trig functions. Spot these by looking for squared trig terms.</p>
 
 <div class="example">
@@ -229,8 +266,7 @@
   <strong>Exam Tip:</strong> When the equation involves both \(\sin^2 x\) and \(\cos^2 x\), use the identity \(\sin^2 x = 1 - \cos^2 x\) to rewrite everything in terms of one function.
 </div>
 
-<h2>5. Using Identities to Solve Equations</h2>
-
+<h2>6. Using Identities to Solve Equations</h2>
 <p>If an equation contains mixed trig functions, use identities to reduce to one function.</p>
 
 <div class="example">
@@ -245,8 +281,7 @@
   \(x = 90°, 210°, 330°\)
 </div>
 
-<h2>6. General Solutions</h2>
-
+<h2>7. General Solutions</h2>
 <p>For equations where solutions in all of \(\mathbb{R}\) are needed:</p>
 
 <div class="equation">
@@ -261,8 +296,85 @@
 
 <p>where \(n \in \mathbb{Z}\) (any integer).</p>
 
-<h2>7. Introduction to R sin(x + α) Form</h2>
+<h2>8. Worked examples: trigonometric equations</h2>
+<p>Solving a trig equation means finding every angle that satisfies it — usually within a specified interval such as \([0, 2\pi]\) or \([0^\circ, 360^\circ]\), sometimes over all real numbers. The workflow is:</p>
 
+<ol>
+  <li>Manipulate the equation (using identities if necessary) until it has the form \(\sin(\text{stuff}) = k\), \(\cos(\text{stuff}) = k\) or \(\tan(\text{stuff}) = k\).</li>
+  <li>Find the <em>principal value</em> using \(\arcsin\), \(\arccos\) or \(\arctan\).</li>
+  <li>Use symmetry of the graph — or the CAST diagram — to list all other solutions in the range for the transformed argument.</li>
+  <li>Undo any substitution and check every candidate is in the stated interval.</li>
+</ol>
+
+<h3>The CAST Diagram</h3>
+
+<p>The CAST diagram summarises in which of the four quadrants each trig function is positive. Starting in the fourth quadrant and moving anticlockwise, the letters read C, A, S, T:</p>
+
+<table>
+<tr><th>Quadrant</th><th>Angle range</th><th>Functions positive</th><th>Label</th></tr>
+<tr><td>I</td><td>\(0 \leq \theta < \pi/2\)</td><td>\(\sin, \cos, \tan\)</td><td>A (All)</td></tr>
+<tr><td>II</td><td>\(\pi/2 \leq \theta < \pi\)</td><td>\(\sin\) only</td><td>S (Sine)</td></tr>
+<tr><td>III</td><td>\(\pi \leq \theta < 3\pi/2\)</td><td>\(\tan\) only</td><td>T (Tangent)</td></tr>
+<tr><td>IV</td><td>\(3\pi/2 \leq \theta < 2\pi\)</td><td>\(\cos\) only</td><td>C (Cosine)</td></tr>
+</table>
+
+<p>Rules of thumb for moving from the principal value \(\theta_0\) to the others:</p>
+
+<ul>
+  <li>If \(\sin\theta = k\) with \(k > 0\): solutions in Q1 and Q2, so \(\theta = \theta_0\) and \(\pi - \theta_0\).</li>
+  <li>If \(\cos\theta = k\) with \(k > 0\): solutions in Q1 and Q4, so \(\theta = \theta_0\) and \(2\pi - \theta_0\).</li>
+  <li>If \(\tan\theta = k\): period \(\pi\), so \(\theta = \theta_0\) and \(\theta_0 + \pi\).</li>
+  <li>If \(k\) is negative, mirror the positive-\(k\) rules to the quadrants where the function is negative.</li>
+</ul>
+
+<div class="exam-tip">
+<strong>Exam tip — always state the range.</strong> The phrase "in the interval \(0 \leq x \leq 2\pi\)" changes the answer. A solution outside the interval loses a mark, as does a missing solution inside. Sketch the graph or run through the CAST rule exhaustively, count solutions, and check your count matches what the graph predicts (e.g. \(\sin\) equation should have either \(2\) or \(0\) solutions per period, \(\tan\) exactly \(1\)).
+</div>
+
+<div class="example">
+<h3>Worked example: Linear argument</h3>
+<p>Solve \(\sin 2x = \tfrac{\sqrt{3}}{2}\) for \(0 \leq x \leq 2\pi\).</p>
+<pre>
+<span class="ln">1.</span>  Let u = 2x, so u runs over [0, 4π].
+<span class="ln">2.</span>  Principal value: arcsin(√3/2) = π/3.
+<span class="ln">3.</span>  All solutions in one period [0, 2π]:
+<span class="ln">4.</span>     u = π/3  
+<span class="ln">5.</span>     u = π − π/3 = 2π/3  
+<span class="ln">6.</span>  Add 2π for second period (within [0, 4π]):
+<span class="ln">7.</span>     u = 2π + π/3 = 7π/3
+<span class="ln">8.</span>     u = 2π + 2π/3 = 8π/3.
+<span class="ln">9.</span>  Back-substitute x = u/2:
+<span class="ln">10.</span>    x = π/6,  π/3,  7π/6,  4π/3.
+<span class="ln">11.</span> ∴ four solutions in [0, 2π]. ✓
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: Reciprocal function</h3>
+<p>Solve \(\sec x = 2\) for \(0 \leq x \leq 2\pi\).</p>
+<pre>
+<span class="ln">1.</span>  sec x = 2  ⇔  cos x = 1/2.
+<span class="ln">2.</span>  Principal value:  arccos(1/2) = π/3.
+<span class="ln">3.</span>  Solutions (cos > 0 in Q1, Q4):
+<span class="ln">4.</span>     x = π/3      
+<span class="ln">5.</span>     x = 2π − π/3 = 5π/3 .
+<span class="ln">6.</span>  ∴ x ∈ {π/3, 5π/3}.
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: Quadratic in sin</h3>
+<p>Solve \(2\sin^2 x - 3\sin x + 1 = 0\) for \(0 \leq x \leq 2\pi\).</p>
+<pre>
+<span class="ln">1.</span>  Let s = sin x:   2s² − 3s + 1 = 0  ⇒  (2s − 1)(s − 1) = 0.
+<span class="ln">2.</span>  s = 1/2  or  s = 1.
+<span class="ln">3.</span>  sin x = 1/2:  x = π/6, 5π/6.
+<span class="ln">4.</span>  sin x = 1:    x = π/2.
+<span class="ln">5.</span>  ∴ x ∈ {π/6, π/2, 5π/6}.
+</pre>
+</div>
+
+<h2>9. Introduction to R sin(x + α) Form</h2>
 <p>Expressions of the form \(a\sin x + b\cos x\) can be written as \(R\sin(x + \alpha)\) where:</p>
 
 <div class="equation">$$R = \sqrt{a^2 + b^2}, \qquad \tan\alpha = \frac{b}{a}$$</div>

@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>M1: Modelling in Mechanics</h1>
 
 <h2>1. Mathematical Models in Mechanics</h2>
-
 <p>Mechanics uses <strong>mathematical models</strong> to simplify real-world situations. A model makes assumptions to make the mathematics tractable, then solutions are interpreted in context.</p>
 
 <div class="definition">
@@ -73,8 +76,31 @@
   <strong>Exam tip:</strong> If asked to "state an assumption" or "comment on whether the model is valid," think about which idealisation is most questionable in the context. For example, a rope is not truly inextensible; a surface is never perfectly smooth.
 </div>
 
-<h2>2. SI Units</h2>
+<h2>2. The language of modelling assumptions</h2>
 
+
+<table>
+  <tr><th>Assumption</th><th>Means</th><th>Consequence</th></tr>
+  <tr><td><strong>Particle</strong></td><td>Mass but negligible size</td><td>All forces act at one point; rotation is ignored</td></tr>
+  <tr><td><strong>Light</strong></td><td>Negligible mass</td><td>The object's weight can be ignored; tension is constant along a light string</td></tr>
+  <tr><td><strong>Smooth</strong></td><td>No friction</td><td>No frictional force at the surface or pulley</td></tr>
+  <tr><td><strong>Rough</strong></td><td>Friction present</td><td>A frictional force must be included</td></tr>
+  <tr><td><strong>Inextensible</strong></td><td>Cannot stretch</td><td>Connected particles share the same magnitude of acceleration</td></tr>
+  <tr><td><strong>Uniform</strong></td><td>Mass evenly distributed</td><td>The weight acts at the geometric centre</td></tr>
+  <tr><td><strong>Thin</strong></td><td>Negligible thickness</td><td>Treated as a line or a lamina</td></tr>
+  <tr><td><strong>Rigid</strong></td><td>Does not bend or deform</td><td>Its shape is fixed under load</td></tr>
+  <tr><td><strong>Long term</strong></td><td>After a long time has elapsed</td><td>Transient behaviour has died away</td></tr>
+</table>
+
+<div class="exam-tip">
+Two of these do specific work in pulley problems. <strong>Light</strong> means the tension is the same throughout the string; <strong>smooth</strong> means the pulley does not change it either, so the tension is equal on both sides. <strong>Inextensible</strong> is what lets you write one acceleration for both particles.
+</div>
+
+<h3>When the particle model breaks down</h3>
+
+<p>Modelling a car as a particle is fine when its size is small compared with the distances involved. It is not fine when rotation or the distribution of mass matters — a ladder against a wall, a spinning ball, or a bridge cable whose length is the whole point of the problem. Those need a rigid body.</p>
+
+<h2>3. SI Units</h2>
 <table>
   <tr><th>Quantity</th><th>SI Unit</th><th>Symbol</th></tr>
   <tr><td>Length / Distance</td><td>metre</td><td>m</td></tr>
@@ -86,8 +112,28 @@
   <tr><td>Momentum</td><td>kilogram metres per second</td><td>kg m s⁻¹</td></tr>
 </table>
 
-<h2>3. Scalars and Vectors</h2>
+<h2>4. Derived quantities</h2>
+<table>
+  <tr><th>Quantity</th><th>Unit</th><th>In base units</th></tr>
+  <tr><td>Velocity</td><td>m s\(^{-1}\)</td><td>m s\(^{-1}\)</td></tr>
+  <tr><td>Acceleration</td><td>m s\(^{-2}\)</td><td>m s\(^{-2}\)</td></tr>
+  <tr><td>Force, weight</td><td>newton (N)</td><td>kg m s\(^{-2}\)</td></tr>
+  <tr><td>Moment</td><td>newton metre (N m)</td><td>kg m\(^2\) s\(^{-2}\)</td></tr>
+</table>
 
+<div class="exam-tip">
+A moment is quoted in <strong>N m</strong>, never in joules, even though the base units coincide. The units distinguish a turning effect from an energy.
+</div>
+
+<h3>Conversions</h3>
+
+<div class="example">
+<strong>Worked example.</strong> Convert 36 km h\(^{-1}\) to m s\(^{-1}\).
+$$\frac{36\,000 \text{ m}}{3600 \text{ s}} = 10 \text{ m s}^{-1}$$
+<p>Going the other way, 5 m s\(^{-1}\) is 18 km h\(^{-1}\). A mass of 200 g is 0.2 kg.</p>
+</div>
+
+<h2>5. Scalars and Vectors</h2>
 <table>
   <tr><th>Scalar (magnitude only)</th><th>Vector (magnitude AND direction)</th></tr>
   <tr><td>Distance</td><td>Displacement</td></tr>
@@ -101,8 +147,27 @@
   <strong>Displacement</strong> is the vector from the starting position to the current position — it includes direction. <strong>Distance</strong> is the total length of path travelled (scalar, always positive).
 </div>
 
-<h2>4. Newton's Three Laws of Motion</h2>
+<h2>6. Mass and weight</h2>
+<div class="definition">
+<strong>Mass</strong> is a scalar measured in kilograms and is a property of the object. <strong>Weight</strong> is the <em>force</em> of gravity on it, a vector measured in newtons:
+$$W = mg$$
+</div>
 
+<div class="example">
+A mass of 5 kg has weight \(5 \times 9.8 = 49\) N. A mass of 2 kg hanging at rest from a light string produces a tension of 19.6 N.
+</div>
+
+<p>Taken to the Moon, the object's <strong>mass is unchanged</strong> but its weight falls, because \(g\) is smaller there.</p>
+
+<h3>The value of \(g\)</h3>
+
+<div class="exam-tip">
+The acceleration due to gravity is <strong>not</strong> a universal constant — it depends on location. On Earth it is modelled as constant, and the specification states that <strong>unless otherwise specified, examinations use \(g = 9.8\)</strong>. Using 10 introduces a systematic error of about 2%.
+</div>
+
+<p>The inverse square law for gravitation is <strong>excluded</strong> from this specification.</p>
+
+<h2>7. Newton's Three Laws of Motion</h2>
 <div class="definition">
   <strong>Newton's First Law:</strong> An object remains at rest, or moves with constant velocity, unless a resultant (net) external force acts on it.
 </div>
@@ -121,8 +186,7 @@
   <strong>Exam tip:</strong> Newton's Third Law pairs must act on <em>different</em> objects. The normal reaction on a book from a table and the book's weight are NOT a Newton's Third Law pair — they happen to be equal only because the book is in equilibrium.
 </div>
 
-<h2>5. Forces Acting on Objects</h2>
-
+<h2>8. Forces Acting on Objects</h2>
 <h3>Weight</h3>
 <p>Every object with mass experiences a downward gravitational force:</p>
 <div class="equation">
@@ -145,8 +209,7 @@
 <h3>Thrust</h3>
 <p>A rod under compression exerts a thrust (push) at its ends, in contrast to tension which pulls.</p>
 
-<h2>6. Free Body Diagrams</h2>
-
+<h2>9. Free Body Diagrams</h2>
 <p>A <strong>free body diagram (FBD)</strong> shows all forces acting on a single object, drawn as arrows from or at the object's centre. It is essential for applying Newton's Second Law.</p>
 
 <!-- SVG: Free body diagram of a particle on a slope -->
@@ -208,8 +271,7 @@
   \(R = mg\cos 30° = 5 \times 9.8 \times \cos 30° = 49 \times \dfrac{\sqrt{3}}{2} \approx 42.4 \text{ N}\)
 </div>
 
-<h2>7. Applying Newton's Second Law</h2>
-
+<h2>10. Applying Newton's Second Law</h2>
 <div class="example">
   <strong>Example:</strong> A 3 kg box is pushed along a rough horizontal floor by a force of 20 N. The coefficient of friction is 0.4. Find the acceleration.<br><br>
   Normal reaction: \(R = mg = 3 \times 9.8 = 29.4 \text{ N}\)<br>
@@ -218,8 +280,7 @@
   Newton's Second Law: \(F = ma \Rightarrow a = \dfrac{8.24}{3} \approx 2.75 \text{ m s}^{-2}\)
 </div>
 
-<h2>8. Summary of Modelling Assumptions</h2>
-
+<h2>11. Summary of Modelling Assumptions</h2>
 <table>
   <tr><th>Scenario</th><th>Key assumption(s)</th></tr>
   <tr><td>Ball rolling down a ramp</td><td>Particle; smooth surface; ignore air resistance</td></tr>

@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>P4: Graphs and Transformations</h1>
 
 <h2>1. Common Curve Shapes</h2>
-
 <table>
   <tr><th>Function</th><th>Key features</th></tr>
   <tr><td>\(y = x^2\)</td><td>Upward parabola, vertex at origin, symmetric about y-axis</td></tr>
@@ -62,8 +65,51 @@
   <strong>Exam Tip:</strong> For any sketch, always label axes, key coordinates (intercepts, vertex, asymptotes), and the equation of any asymptote. Marks are awarded for these labels.
 </div>
 
-<h2>2. Graph Transformations</h2>
+<h2>2. Polynomial curves and repeated roots</h2>
+<p>Factorised form tells you almost everything. A polynomial of degree \(n\) has at most \(n\) real roots and at most \(n-1\) turning points.</p>
 
+<table>
+  <tr><th>Factor</th><th>Behaviour at that root</th></tr>
+  <tr><td>\((x-a)\)</td><td><strong>Crosses</strong> the axis straight through.</td></tr>
+  <tr><td>\((x-a)^2\)</td><td><strong>Touches</strong> the axis and turns back — a minimum or maximum sitting on the axis.</td></tr>
+  <tr><td>\((x-a)^3\)</td><td>Crosses, but <strong>flattens</strong> at the crossing (point of inflection).</td></tr>
+</table>
+
+<div class="example">
+<strong>Worked example.</strong> Sketch \(y = x^2(x-2)\).
+<p>Roots at \(x=0\) (repeated, so the curve touches) and \(x=2\) (single, so it crosses). It is a cubic with positive leading coefficient, so \(y \to -\infty\) as \(x\to-\infty\) and \(y \to +\infty\) as \(x\to+\infty\). The curve comes up from the bottom left, touches the axis at the origin, dips, then crosses at \(x=2\).</p>
+</div>
+
+<div class="example">
+<strong>Worked example.</strong> Find where \(y=(x+1)(x-2)(x-4)\) crosses the axes.
+<p>\(x\)-intercepts at \(x=-1,\,2,\,4\). For the \(y\)-intercept set \(x=0\): \(y = (1)(-2)(-4) = 8\), so \((0,8)\).</p>
+</div>
+
+<h2>3. Asymptotes</h2>
+<div class="definition">
+An <strong>asymptote</strong> is a line the curve approaches arbitrarily closely without meeting (at least in the limit).
+</div>
+
+<ul>
+  <li><strong>Vertical:</strong> where the denominator is zero and the numerator is not. For \(y = \dfrac{1}{x-3}\), the asymptote is \(x=3\).</li>
+  <li><strong>Horizontal:</strong> found from the behaviour as \(x \to \pm\infty\). For \(y = \dfrac{x}{x-1}\), dividing top and bottom by \(x\) gives \(\dfrac{1}{1-1/x} \to 1\), so \(y=1\).</li>
+  <li><strong>Oblique (slant):</strong> arises when the numerator's degree is one more than the denominator's. For \(y = \dfrac{x^2+1}{x} = x + \dfrac1x\), the term \(\tfrac1x \to 0\), so the curve approaches \(y=x\).</li>
+</ul>
+
+<div class="example">
+<strong>Worked example.</strong> State the asymptotes of \(y = \dfrac{2}{x+1} - 3\).
+<p>Vertical: \(x = -1\). As \(x \to \pm\infty\), the fraction tends to 0, so the horizontal asymptote is \(y = -3\).</p>
+</div>
+
+<div class="exam-tip">
+A curve <em>may</em> cross a horizontal or oblique asymptote — the asymptote only describes behaviour far out. It can never cross a vertical asymptote, because the function is undefined there.
+</div>
+
+<div class="exam-tip">
+Watch for a cancelling factor. In \(y = \dfrac{x^2-1}{x-1} = x+1\) there is no asymptote at \(x=1\) — instead there is a <strong>hole</strong> in the line, because the function is undefined at that single point.
+</div>
+
+<h2>4. Graph Transformations</h2>
 <div class="definition">
   A <strong>transformation</strong> maps each point \((x,y)\) on \(y = f(x)\) to a new point according to specific rules. You must know all four types for the exam.
 </div>
@@ -99,8 +145,7 @@
   <tr><td>Reflection in the y-axis</td><td>\(y = f(-x)\)</td><td>Negate all x-coordinates</td></tr>
 </table>
 
-<h2>3. Transformations of a Parabola — Visual</h2>
-
+<h2>5. Transformations of a Parabola — Visual</h2>
 <svg viewBox="0 -6 480 293" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:16px auto;max-width:480px;">
   <!-- Axes -->
   <line x1="30" y1="240" x2="460" y2="240" stroke="#1a1a2e" stroke-width="1.5"/>
@@ -135,8 +180,7 @@
   <text x="170" y="278" font-size="12" fill="#9333ea">y=-f(x)</text>
 </svg>
 
-<h2>4. Combined Transformations</h2>
-
+<h2>6. Combined Transformations</h2>
 <div class="definition">
   When applying multiple transformations, the <strong>order matters</strong>. As a general rule:
   <ol>
@@ -159,8 +203,31 @@
   </ol>
 </div>
 
-<h2>5. Using Intersections to Solve Equations</h2>
+<h2>7. Order of transformations</h2>
+<p>Starting from the graph of \(y = f(x)\), a sequence of standard transformations produces related graphs. The four families are <em>translation</em>, <em>stretch</em>, <em>reflection</em>, and combinations thereof.</p>
 
+<h3>Transformation Summary</h3>
+
+<table>
+<tr><th>New function</th><th>Effect on graph of \(y = f(x)\)</th><th>Worded description</th></tr>
+<tr><td>\(f(x) + a\)</td><td>Translate vertically</td><td>Shift up by \(a\) (down if \(a&lt;0\))</td></tr>
+<tr><td>\(f(x - a)\)</td><td>Translate horizontally</td><td>Shift right by \(a\) (left if \(a&lt;0\))</td></tr>
+<tr><td>\(a \cdot f(x)\)</td><td>Vertical stretch</td><td>Scale \(y\)-coordinates by factor \(a\)</td></tr>
+<tr><td>\(f(ax)\)</td><td>Horizontal stretch</td><td>Scale \(x\)-coordinates by factor \(1/a\)</td></tr>
+<tr><td>\(-f(x)\)</td><td>Reflect in \(x\)-axis</td><td>Flip vertically</td></tr>
+<tr><td>\(f(-x)\)</td><td>Reflect in \(y\)-axis</td><td>Flip horizontally</td></tr>
+<tr><td>\(|f(x)|\)</td><td>Reflect negative parts upwards</td><td>Any part below the \(x\)-axis is flipped above</td></tr>
+<tr><td>\(f(|x|)\)</td><td>Right half mirrored to left</td><td>Keep \(x \geq 0\) part; reflect it in the \(y\)-axis</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Exam tip — direction of horizontal shifts.</strong> Horizontal transformations behave <em>opposite</em> to what the sign suggests. \(f(x - 3)\) shifts the graph <strong>right</strong> by 3 (because the \(x\)-value that used to give \(f(0)\) now needs \(x = 3\)). Similarly \(f(2x)\) <strong>compresses</strong> horizontally by factor 2; \(f(x/2)\) stretches by factor 2. Many students get the sign wrong under pressure — practise this until it's automatic.
+</div>
+
+<h3>Combining Transformations</h3>
+<p>Order matters. For \(y = a f(b(x - c)) + d\): the inside (\(b(x-c)\)) acts first on \(x\) — horizontal stretch by \(1/b\), then translation right by \(c\); the outside (\(a \cdot + d\)) acts next on \(y\) — vertical stretch by \(a\), then translation up by \(d\).</p>
+
+<h2>8. Using Intersections to Solve Equations</h2>
 <p>The solutions of \(f(x) = g(x)\) are the x-coordinates of the intersections of \(y = f(x)\) and \(y = g(x)\).</p>
 
 <div class="example">
@@ -171,7 +238,29 @@
   Setting equal: \(x^3 = 1 \Rightarrow x = 1\). One solution.
 </div>
 
-<h2>6. Summary Table of Transformations</h2>
+<h2>9. Sketch a curve step by step</h2>
+<p>A complete sketch of \(y = f(x)\) should show:</p>
+<ol>
+  <li><strong>Intercepts</strong> — values where \(x = 0\) (the \(y\)-intercept) and \(f(x) = 0\) (the \(x\)-intercepts).</li>
+  <li><strong>Stationary points</strong> — solve \(f'(x) = 0\); classify as max/min/inflection.</li>
+  <li><strong>Asymptotes</strong> — vertical where the function is undefined, horizontal from end behaviour.</li>
+  <li><strong>End behaviour</strong> — as \(x \to \pm\infty\), what does \(f(x)\) do?</li>
+  <li><strong>Symmetries</strong> — is \(f\) even (\(f(-x) = f(x)\)) or odd (\(f(-x) = -f(x)\))?</li>
+</ol>
+
+<div class="example">
+<h3>Worked example: Sketch \(y = x^3 - 3x\)</h3>
+<pre>
+<span class="ln">1.</span>  Intercepts: y(0) = 0. Roots of x³ − 3x = x(x² − 3) = 0 ⇒ x = 0, ±√3.
+<span class="ln">2.</span>  Stationary points: y' = 3x² − 3 = 0 ⇒ x = ±1.
+<span class="ln">3.</span>    At x = 1: y = 1 − 3 = −2 (local min, y'' = 6x = 6 > 0).
+<span class="ln">4.</span>    At x = −1: y = −1 + 3 = 2 (local max, y'' = −6 < 0).
+<span class="ln">5.</span>  End behaviour: x → +∞ ⇒ y → +∞;  x → −∞ ⇒ y → −∞.
+<span class="ln">6.</span>  Symmetry: f(−x) = −x³ + 3x = −f(x) — odd, rotationally symmetric about origin.
+</pre>
+</div>
+
+<h2>10. Summary Table of Transformations</h2>
 <table>
   <tr><th>Equation</th><th>Type</th><th>Effect on points \((x, y)\)</th></tr>
   <tr><td>\(y = f(x) + a\)</td><td>Vertical translation</td><td>\((x,\; y+a)\)</td></tr>

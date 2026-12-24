@@ -80,6 +80,7 @@ function buildPage(cfg, page) {
     body = from instanceof RegExp ? body.replace(from, to) : body.split(from).join(to);
   }
   body = body.replace(/(<h3[^>]*>\s*)(?:[A-Z]{0,2}\d+(?:\.\d+)+)\s+(?:&mdash;\s*|—\s*)?/g, '$1');
+  if (process.env.ALL) for (const x of body.match(new RegExp(`.{0,90}(?:${cfg.banned}).{0,110}`, "g")) || []) console.log("    " + x); // ALL=1 lists every board name
   const bad = body.replace(/<svg[\s\S]*?<\/svg>/g, x => x.replace(/\sid="[^"]*"/g, '')).match(new RegExp(`.{0,60}(?:${cfg.banned}).{0,60}`));
   if (bad) fail(`names another course: ${bad[0]}`);
   const done = `${ordered.length} sections, ${text(body.replace(/<svg[\s\S]*?<\/svg>/g, ' ')).split(' ').length} words, ${(body.match(/<svg/g) || []).length} diagrams`;

@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -61,7 +65,6 @@
 </ul>
 
 <h2>2. Common Parametric Curves</h2>
-
 <table>
   <tr><th>Curve</th><th>Parametric form</th><th>Cartesian form</th></tr>
   <tr><td>Circle (radius \(r\), centre origin)</td><td>\(x = r\cos t,\; y = r\sin t\)</td><td>\(x^2 + y^2 = r^2\)</td></tr>
@@ -114,7 +117,77 @@
   </ul>
 </div>
 
-<h2>4. Domain and Range from Parametric Equations</h2>
+<h2>4. Worked examples: Cartesian form</h2>
+<p>Not every curve in the plane is conveniently described by a single equation \(y = f(x)\) or \(F(x, y) = 0\). <em>Parametric equations</em> describe a curve by letting both \(x\) and \(y\) depend on a third variable, the <em>parameter</em>, often called \(t\) or \(\theta\).</p>
+
+<div class="definition">
+<strong>Parametric equations.</strong> A curve given by
+$$ x = f(t), \quad y = g(t), \qquad t \in I, $$
+for some interval (or union of intervals) \(I \subseteq \mathbb{R}\). As \(t\) varies over \(I\), the point \((x, y)\) traces out the curve.
+</div>
+
+<div class="definition">
+<strong>Parameter.</strong> The independent variable \(t\) (or \(\theta, s, \lambda\), etc.) indexing the points of a parametric curve. The parameter often has a physical or geometric meaning — time in mechanics; angle for circles and ellipses; a non-geometric algebraic label otherwise.
+</div>
+
+<h3>Standard Parametrisations</h3>
+
+<table>
+<tr><th>Curve</th><th>Parametric form</th><th>Cartesian equation</th><th>Elimination technique</th></tr>
+<tr><td>Parabola</td><td>\(x = t^2,\ y = 2t\)</td><td>\(y^2 = 4x\)</td><td>From \(y = 2t\), \(t = y/2\); substitute</td></tr>
+<tr><td>Circle, radius \(a\)</td><td>\(x = a\cos t,\ y = a\sin t\)</td><td>\(x^2 + y^2 = a^2\)</td><td>Pythagorean identity \(\sin^2 t + \cos^2 t = 1\)</td></tr>
+<tr><td>Ellipse</td><td>\(x = a\cos t,\ y = b\sin t\)</td><td>\(\dfrac{x^2}{a^2} + \dfrac{y^2}{b^2} = 1\)</td><td>\((x/a)^2 + (y/b)^2 = 1\)</td></tr>
+<tr><td>Rectangular hyperbola</td><td>\(x = t,\ y = c^2/t\)</td><td>\(xy = c^2\)</td><td>Multiply \(x\) and \(y\)</td></tr>
+<tr><td>Line</td><td>\(x = p + \lambda u,\ y = q + \lambda v\)</td><td>\(v(x - p) - u(y - q) = 0\)</td><td>Solve one for \(\lambda\), substitute</td></tr>
+</table>
+
+<h3>Conversion Techniques — Parametric to Cartesian</h3>
+
+<table>
+<tr><th>Parametric feature</th><th>Elimination method</th></tr>
+<tr><td>Polynomial in \(t\), one equation easily invertible</td><td>Solve for \(t\) in one equation, substitute into the other</td></tr>
+<tr><td>Both \(x\) and \(y\) are trigonometric (e.g. \(\cos t, \sin t\))</td><td>Use \(\sin^2 t + \cos^2 t = 1\), or \(1 + \tan^2 t = \sec^2 t\)</td></tr>
+<tr><td>Exponential parameters (e.g. \(e^t, e^{-t}\))</td><td>Multiply, or use \(\cosh^2 - \sinh^2 = 1\)</td></tr>
+<tr><td>Involves reciprocals \(t\) and \(1/t\)</td><td>Add or multiply to produce a simple symmetric function</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Exam tip — range of the curve.</strong> Eliminating the parameter gives an equation \(F(x, y) = 0\) that the points of the curve must satisfy — but the Cartesian equation often describes a <em>larger</em> set than the original parametric curve. For example, \(x = t^2,\ y = t\) with \(t \in \mathbb{R}\) yields \(x = y^2\) — the full sideways parabola. But \(x = t^2,\ y = t,\ t \geq 0\) traces only the upper half (\(y \geq 0\)). Always state any restrictions on \(x\) or \(y\) inherited from the parameter's range.
+</div>
+
+<div class="example">
+<h3>Worked example: Trigonometric parametrisation</h3>
+<p>Show that \(x = 4\cos\theta,\ y = 4\sin\theta\) traces a circle; give its Cartesian equation and state its centre and radius.</p>
+<pre>
+<span class="ln">1.</span>   x² = 16 cos²θ,     y² = 16 sin²θ.
+<span class="ln">2.</span>   x² + y² = 16(cos²θ + sin²θ) = 16 · 1 = 16.
+<span class="ln">3.</span>   ∴ x² + y² = 16  —  circle, centre (0, 0), radius 4.
+
+<span class="cm">// As θ runs over [0, 2π), (x, y) traces the whole circle exactly once.</span>
+<span class="cm">// θ = 0 → (4, 0); θ = π/2 → (0, 4); θ = π → (−4, 0); θ = 3π/2 → (0, −4).</span>
+</pre>
+</div>
+
+<div class="example">
+<h3>Worked example: Parabolic parametrisation</h3>
+<p>A curve is given by \(x = t^2,\ y = 2t\). (a) Find its Cartesian equation. (b) Find the points where it meets the line \(y = x - 3\).</p>
+<pre>
+<span class="cm">// (a) Eliminate t.</span>
+<span class="ln">1.</span>  From y = 2t:  t = y/2.
+<span class="ln">2.</span>  Substitute into x = t²:  x = (y/2)² = y²/4.
+<span class="ln">3.</span>  ∴ y² = 4x  —  a parabola, vertex at origin, axis along the x-axis.
+
+<span class="cm">// (b) Intersection with y = x − 3.</span>
+<span class="ln">4.</span>  Substitute x = y + 3 into y² = 4x:
+<span class="ln">5.</span>     y² = 4(y + 3)
+<span class="ln">6.</span>     y² − 4y − 12 = 0
+<span class="ln">7.</span>     (y − 6)(y + 2) = 0
+<span class="ln">8.</span>  ⇒ y = 6, x = 9    or    y = −2, x = 1.
+<span class="ln">9.</span>  Intersection points:  (9, 6) and (1, −2).
+</pre>
+</div>
+
+<h2>5. Domain and Range from Parametric Equations</h2>
 <p>The <strong>domain</strong> of \(x\) and the <strong>range</strong> of \(y\) are determined by the allowed values of the parameter \(t\).</p>
 
 <div class="example">
@@ -127,7 +200,7 @@
   Note: you must trace the curve over the full parameter range to find domain/range correctly.
 </div>
 
-<h2>5. Differentiating Parametric Equations</h2>
+<h2>6. Differentiating Parametric Equations</h2>
 <div class="definition">
   <strong>Chain rule for parametric differentiation:</strong>
   $$\frac{dy}{dx} = \frac{dy/dt}{dx/dt} = \frac{\dot{y}}{\dot{x}}$$
@@ -150,7 +223,46 @@
   \(\dfrac{d}{dt}\!\left(\dfrac{3t}{2}\right) = \dfrac{3}{2}\), so \(\dfrac{d^2y}{dx^2} = \dfrac{3/2}{2t} = \dfrac{3}{4t}\)
 </div>
 
-<h2>6. Tangents and Normals to Parametric Curves</h2>
+<h2>7. Worked example: a tangent to a parametric curve</h2>
+<p>When \(x\) and \(y\) are both functions of \(t\), the gradient \(\mathrm{d}y/\mathrm{d}x\) of the curve can be computed without first eliminating the parameter.</p>
+
+<div class="equation">
+\( \dfrac{\mathrm{d}y}{\mathrm{d}x} = \dfrac{\mathrm{d}y/\mathrm{d}t}{\mathrm{d}x/\mathrm{d}t}, \qquad \text{provided } \dfrac{\mathrm{d}x}{\mathrm{d}t} \neq 0. \)
+</div>
+
+<p>This is the chain rule in disguise: \(\dfrac{\mathrm{d}y}{\mathrm{d}x} = \dfrac{\mathrm{d}y}{\mathrm{d}t} \cdot \dfrac{\mathrm{d}t}{\mathrm{d}x}\). When \(\mathrm{d}x/\mathrm{d}t = 0\) the tangent is vertical — the formula breaks down, which it should, because the gradient is undefined.</p>
+
+<div class="exam-tip">
+<strong>Exam tip — parametric \(\mathrm{d}y/\mathrm{d}x\).</strong> Always write out both \(\mathrm{d}y/\mathrm{d}t\) and \(\mathrm{d}x/\mathrm{d}t\) separately on the page, then divide. The derivatives and the division are separate steps. Also: leave your answer in terms of \(t\) (not \(x\) or \(y\)) unless asked to convert — converting midway adds unnecessary algebra and is a common source of errors.
+</div>
+
+<h3>Worked Derivatives</h3>
+
+<table>
+<tr><th>Curve</th><th>\(\mathrm{d}x/\mathrm{d}t\)</th><th>\(\mathrm{d}y/\mathrm{d}t\)</th><th>\(\mathrm{d}y/\mathrm{d}x\)</th></tr>
+<tr><td>Parabola: \(x = t^2,\ y = 2t\)</td><td>\(2t\)</td><td>\(2\)</td><td>\(1/t\) (equivalently \(2/y\))</td></tr>
+<tr><td>Circle: \(x = a\cos t,\ y = a\sin t\)</td><td>\(-a\sin t\)</td><td>\(a\cos t\)</td><td>\(-\cot t = -x/y\)</td></tr>
+<tr><td>Ellipse: \(x = a\cos t,\ y = b\sin t\)</td><td>\(-a\sin t\)</td><td>\(b\cos t\)</td><td>\(-\dfrac{b}{a}\cot t\)</td></tr>
+<tr><td>Rect. hyperbola: \(x = t,\ y = c^2/t\)</td><td>\(1\)</td><td>\(-c^2/t^2\)</td><td>\(-c^2/t^2 = -y/x\)</td></tr>
+</table>
+
+<div class="example">
+<h3>Worked example: Tangent to a parametric curve</h3>
+<p>Find the equation of the tangent to the curve \(x = t^2,\ y = 2t\) at the point where \(t = 3\).</p>
+<pre>
+<span class="ln">1.</span>  Point at t = 3:  (x, y) = (9, 6).
+<span class="ln">2.</span>  dx/dt = 2t,   dy/dt = 2.
+<span class="ln">3.</span>  dy/dx = 2/(2t) = 1/t.
+<span class="ln">4.</span>  At t = 3:   dy/dx = 1/3.
+<span class="ln">5.</span>  Tangent:   y − 6 = (1/3)(x − 9)
+<span class="ln">6.</span>             3y − 18 = x − 9
+<span class="ln">7.</span>             x − 3y + 9 = 0.
+<span class="ln">8.</span>  Check on Cartesian form y² = 4x: implicit differentiation
+<span class="ln">   </span>     2y·y' = 4 ⇒ y' = 2/y = 2/6 = 1/3 ✓.
+</pre>
+</div>
+
+<h2>8. Tangents and Normals to Parametric Curves</h2>
 <p>At parameter value \(t = t_0\):</p>
 <ul>
   <li><strong>Gradient of tangent</strong>: \(m = \dfrac{dy}{dx}\bigg|_{t=t_0}\)</li>
@@ -171,7 +283,7 @@
   <strong>Stationary points:</strong> occur where \(\dfrac{dy}{dt} = 0\) and \(\dfrac{dx}{dt} \ne 0\). Points where \(\dfrac{dx}{dt} = 0\) give <em>vertical tangents</em>.
 </div>
 
-<h2>7. Integrating Parametric Equations</h2>
+<h2>9. Integrating Parametric Equations</h2>
 <p>To find the area under a parametric curve between \(t = \alpha\) and \(t = \beta\):</p>
 <div class="definition">
   $$A = \int y \, dx = \int_\alpha^\beta y(t) \cdot \frac{dx}{dt} \, dt$$
@@ -193,7 +305,7 @@
   $$A = \frac{1}{2}\int_\alpha^\beta \left(x\frac{dy}{dt} - y\frac{dx}{dt}\right) dt$$
 </div>
 
-<h2>8. Visualising Parametric Curves</h2>
+<h2>10. Visualising Parametric Curves</h2>
 <p>The diagram below shows how a parameter \(t\) moves along an interval and traces a curve in the \(xy\)-plane. The arrows indicate the direction of travel as \(t\) increases.</p>
 
 <svg viewBox="0 0 540 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:540px;display:block;margin:20px auto;background:#f8fafc;border-radius:8px;border:1px solid #cbd5e1;">
@@ -239,7 +351,7 @@
   <strong>Exam tip — direction matters:</strong> When computing a parametric area, always check whether \(x\) increases or decreases as \(t\) increases. If the curve is traced right-to-left, the integral gives a negative value — take the modulus for area.
 </div>
 
-<h2>9. Summary of Key Formulae</h2>
+<h2>11. Summary of Key Formulae</h2>
 <table>
   <tr><th>Topic</th><th>Formula</th></tr>
   <tr><td>First derivative</td><td>\(\dfrac{dy}{dx} = \dfrac{dy/dt}{dx/dt}\)</td></tr>

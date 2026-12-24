@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>S6: Regression, Correlation and Hypothesis Testing</h1>
 
 <h2>1. Scatter Diagrams and Correlation</h2>
-
 <p>A <strong>scatter diagram</strong> plots bivariate data (two variables, one on each axis) to reveal the relationship between them. The independent variable is placed on the x-axis; the dependent variable on the y-axis.</p>
 
 <div class="definition">
@@ -96,8 +99,34 @@
   <text x="250" y="20" text-anchor="middle" font-size="13" fill="#1e3a5f" font-weight="600">Strong positive correlation with regression line</text>
 </svg>
 
-<h2>2. Product Moment Correlation Coefficient (PMCC)</h2>
+<h2>2. Bivariate data and correlation</h2>
+<p>A <strong>scatter diagram</strong> displays paired observations. Correlation measures how closely the points lie to a straight line (H10).</p>
 
+<table>
+  <tr><th>Pattern</th><th>Description</th></tr>
+  <tr><td>Points rising left to right</td><td>Positive correlation</td></tr>
+  <tr><td>Points falling left to right</td><td>Negative correlation</td></tr>
+  <tr><td>No pattern</td><td>Little or no correlation</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Correlation does not imply causation.</strong> Ice cream sales and drownings correlate strongly, but neither causes the other — hot weather drives both. Always consider a possible third variable.
+</div>
+
+<h3>Regression lines</h3>
+
+<p>A line or curve of best fit lets you estimate one variable from the other.</p>
+
+<ul>
+  <li><strong>Interpolation</strong> — estimating within the range of the data. Generally reliable.</li>
+  <li><strong>Extrapolation</strong> — estimating beyond it. Not justified, since the relationship may not continue.</li>
+</ul>
+
+<div class="exam-tip">
+<strong>What this specification does and does not require.</strong> You are expected to <em>interpret</em> a regression line or other best-fit model, including judging interpolation and extrapolation — but <strong>calculating</strong> the equation of a regression line is excluded. Likewise, you use a <em>given</em> correlation coefficient to make an inference; calculating one, and knowing the names of particular coefficients, are both excluded. A <strong>rank</strong> correlation coefficient measures correlation between the ranks rather than the raw values.
+</div>
+
+<h2>3. Product Moment Correlation Coefficient (PMCC)</h2>
 <div class="definition">
   <strong>PMCC</strong>, denoted \(r\), measures the strength and direction of the <em>linear</em> relationship between two variables. It always satisfies \(-1 \leq r \leq 1\).
 </div>
@@ -136,8 +165,7 @@
   This indicates moderate positive linear correlation.
 </div>
 
-<h2>3. Linear Regression</h2>
-
+<h2>4. Linear Regression</h2>
 <p>The <strong>regression line of y on x</strong> (also called the least squares regression line) minimises the sum of squared <em>vertical</em> residuals. Its equation is:</p>
 
 <div class="equation">
@@ -176,8 +204,53 @@
   Predict y when x = 3 (interpolation): \(\hat{y} = 1.5 \times 3 = 4.5\).
 </div>
 
-<h2>4. Coding Data for Regression</h2>
+<h2>5. Worked example: a regression line</h2>
+<p>Given paired data \((x_i, y_i)\), how strongly are the variables related? The <em>product-moment correlation coefficient</em> (PMCC), denoted \(r\), measures the strength and direction of a linear relationship.</p>
 
+<div class="definition">
+<strong>Product-moment correlation coefficient.</strong> For paired data \((x_1, y_1), \ldots, (x_n, y_n)\),
+$$ r = \dfrac{S_{xy}}{\sqrt{S_{xx}\,S_{yy}}}, \qquad \text{where } S_{xy} = \sum(x_i - \bar{x})(y_i - \bar{y}), $$
+and \(S_{xx}, S_{yy}\) are defined analogously. The value \(r\) lies in \([-1, +1]\). \(r = +1\) indicates perfect positive linear relationship, \(r = -1\) perfect negative, \(r = 0\) no linear relationship.
+</div>
+
+<table>
+<tr><th>Value of \(r\)</th><th>Interpretation</th></tr>
+<tr><td>\(|r| \gtrsim 0.8\)</td><td>Strong linear correlation.</td></tr>
+<tr><td>\(0.5 \lesssim |r| \lesssim 0.8\)</td><td>Moderate linear correlation.</td></tr>
+<tr><td>\(0.2 \lesssim |r| \lesssim 0.5\)</td><td>Weak linear correlation.</td></tr>
+<tr><td>\(|r| \lesssim 0.2\)</td><td>Little or no linear correlation.</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Exam tip — correlation is not causation.</strong> A high \(|r|\) shows an association, not that \(x\) causes \(y\) or \(y\) causes \(x\). There may be a hidden third (confounding) variable, or the relationship may be coincidental. Always state the <em>direction</em> and <em>strength</em> of correlation in words, and resist claims of causation.
+</div>
+
+<p>When a linear relationship is present, the <em>least-squares regression line</em> of \(y\) on \(x\) is the straight line that minimises the sum of squared vertical residuals \(\sum (y_i - \hat{y}_i)^2\):</p>
+
+<div class="equation">
+\( y = a + b x, \qquad b = \dfrac{S_{xy}}{S_{xx}}, \qquad a = \bar{y} - b\bar{x}. \)
+</div>
+
+<p>The regression line is <em>asymmetric</em> in \(x\) and \(y\): the line of \(y\) on \(x\) is designed to predict \(y\) from \(x\), not vice versa. It is appropriate when (i) the scatter diagram suggests a linear relationship, (ii) \(x\) is the controlled or explanatory variable, and (iii) predictions are <em>within</em> the range of observed \(x\) (interpolation). Predictions outside that range (extrapolation) are unreliable.</p>
+
+<div class="example">
+<h3>Worked example: Regression line and prediction</h3>
+<p>Summary statistics for 10 paired observations: \(\bar{x} = 5\), \(\bar{y} = 12\), \(S_{xx} = 40\), \(S_{yy} = 90\), \(S_{xy} = 54\). Find \(r\) and the regression line of \(y\) on \(x\), and use it to predict \(y\) when \(x = 6\).</p>
+<pre>
+<span class="ln">1.</span>  r = S_xy / √(S_xx · S_yy)
+<span class="ln">2.</span>    = 54 / √(40·90) = 54 / √3600 = 54/60 = 0.90.
+<span class="ln">3.</span>  Strong positive linear correlation.
+<span class="ln">4.</span>
+<span class="ln">5.</span>  b = S_xy / S_xx = 54 / 40 = 1.35.
+<span class="ln">6.</span>  a = ȳ − b·x̄ = 12 − 1.35·5 = 12 − 6.75 = 5.25.
+<span class="ln">7.</span>  Regression line:  y = 5.25 + 1.35 x.
+<span class="ln">8.</span>
+<span class="ln">9.</span>  At x = 6:  ŷ = 5.25 + 1.35·6 = 5.25 + 8.10 = 13.35.
+<span class="ln">10.</span> (6 is within the x-range, so this is interpolation — reasonable.)
+</pre>
+</div>
+
+<h2>6. Coding Data for Regression</h2>
 <p>When data is <strong>coded</strong> (transformed) to simplify calculations, the regression equation must be decoded to express y in terms of x (original variables).</p>
 
 <p>Common coding: \(p = \dfrac{x - a}{b}\) and \(q = \dfrac{y - c}{d}\). If the regression of q on p is \(q = \alpha + \beta p\), then substitute back:</p>
@@ -192,8 +265,7 @@
   <strong>Exam tip:</strong> The PMCC \(r\) is unaffected by linear coding (it is dimensionless). You get the same value of \(r\) whether you use raw or coded data.
 </div>
 
-<h2>5. Hypothesis Testing for \(\rho\) (Population PMCC)</h2>
-
+<h2>7. Hypothesis Testing for \(\rho\) (Population PMCC)</h2>
 <div class="definition">
   The <strong>population PMCC</strong> \(\rho\) (rho) measures the true underlying linear correlation. The sample PMCC \(r\) is an estimate of \(\rho\). A hypothesis test determines whether observed correlation is statistically significant.
 </div>
@@ -227,8 +299,20 @@
   <strong>Exam tip:</strong> Always look up the correct critical value for your \(n\) and significance level. For a two-tailed test at 5%, use the 2.5% column. State the conclusion in the context of the problem — say what the variables are.
 </div>
 
-<h2>6. Key Formulae Summary</h2>
+<h2>8. Test a correlation in context</h2>
+<p>Correlation measures how close data points lie to a straight line; a <strong>rank</strong> correlation coefficient measures it between the ranks rather than the raw values (H10).</p>
 
+<p>For a correlation test, the null hypothesis is that there is <strong>no correlation</strong> (or no association) in the population. You compare a <em>given</em> coefficient against a given critical value or p-value and draw the inference (H11).</p>
+
+<div class="exam-tip">
+<strong>What is excluded.</strong> Calculating a correlation coefficient is not required, and neither is knowing the names of particular coefficients. Questions supply the coefficient and indicate whether correlation or association is being tested. "Association" refers to a more general relationship than a straight-line one.
+</div>
+
+<div class="exam-tip">
+A significant correlation still does not establish <strong>causation</strong>. A third variable may drive both — the standard example being hot weather driving both ice cream sales and drownings.
+</div>
+
+<h2>9. Key Formulae Summary</h2>
 <table>
   <tr><th>Formula</th><th>Description</th></tr>
   <tr><td>\(S_{xy} = \sum xy - \dfrac{\sum x \sum y}{n}\)</td><td>Sum of products (coded)</td></tr>

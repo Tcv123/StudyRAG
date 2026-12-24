@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
   .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
@@ -26,7 +26,11 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .spec-ref { color: #64748b; font-style: italic; font-size: 0.95rem; margin-bottom: 20px; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 14px 18px; border-radius: 6px; margin: 14px 0; overflow-x: auto; font-family: "Cascadia Code", Consolas, Menlo, monospace; font-size: 0.92rem; line-height: 1.55; }
+  pre .ln { color: #94a3b8; }
+  pre .cm { color: #fbbf24; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -47,7 +51,6 @@
 <h1>S4: Statistical Distributions — Binomial</h1>
 
 <h2>1. Conditions for a Binomial Distribution</h2>
-
 <p>A random variable \(X\) follows a <strong>binomial distribution</strong> \(X \sim B(n, p)\) when ALL four conditions hold:</p>
 
 <div class="definition">
@@ -64,7 +67,6 @@
 </div>
 
 <h2>2. Binomial Formula</h2>
-
 <div class="definition">
   If \(X \sim B(n, p)\), then:
   $$P(X = r) = \binom{n}{r} p^r (1-p)^{n-r}, \quad r = 0, 1, 2, \ldots, n$$
@@ -77,7 +79,6 @@
 </div>
 
 <h2>3. Mean, Variance and Standard Deviation</h2>
-
 <div class="equation">$$E(X) = np$$</div>
 <div class="equation">$$\text{Var}(X) = np(1-p) = npq \quad \text{where } q = 1-p$$</div>
 <div class="equation">$$\sigma = \sqrt{np(1-p)}$$</div>
@@ -90,7 +91,6 @@
 </div>
 
 <h2>4. Cumulative Probabilities</h2>
-
 <p>Use your calculator's binomial CDF (cumulative distribution function) to find \(P(X \leq r)\). Key conversions:</p>
 
 <table>
@@ -107,7 +107,6 @@
 </div>
 
 <h2>5. Worked Example: B(10, 0.3) Distribution Table</h2>
-
 <table>
   <tr><th>\(r\)</th><th>\(P(X=r)\)</th><th>\(P(X \leq r)\)</th></tr>
   <tr><td>0</td><td>0.0282</td><td>0.0282</td></tr>
@@ -130,7 +129,6 @@
 </div>
 
 <h2>6. Bar Chart of B(10, 0.5)</h2>
-
 <!-- SVG: Bar chart of B(10,0.5) -->
 <svg viewBox="0 0 540 250" width="100%" style="margin:20px 0;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;">
   <!-- Axes -->
@@ -184,8 +182,97 @@
   <text x="285" y="14" text-anchor="middle" font-size="13" fill="#1e3a5f" font-weight="600">B(10, 0.5) — Symmetric Distribution</text>
 </svg>
 
-<h2>7. Modelling with the Binomial Distribution</h2>
+<h2>7. Use the binomial distribution</h2>
+<div class="definition">
+\(X \sim \mathrm{B}(n,p)\) counts the number of successes in \(n\) trials. The symbol \(\sim\) is read "has the distribution".
+</div>
 
+<h3>When a binomial model applies</h3>
+
+<p>The specification lists the conditions explicitly:</p>
+<ul>
+  <li>The trial is conducted a <strong>fixed</strong> number of times.</li>
+  <li>There are exactly <strong>two</strong> outcomes, "success" and "failure".</li>
+  <li>The probability of success is the <strong>same</strong> each time.</li>
+  <li>The trials are <strong>independent</strong> of one another.</li>
+</ul>
+
+<p>Writing \(q = 1-p\), the probability of exactly \(r\) successes is</p>
+$$\mathrm{P}(X=r) = \binom{n}{r}p^r q^{\,n-r}$$
+
+<div class="example">
+<strong>Worked example.</strong> \(X \sim \mathrm{B}(10,0.4)\). Find \(\mathrm{P}(X=3)\).
+$$\binom{10}{3}(0.4)^3(0.6)^7 = 120 \times 0.064 \times 0.0279936 \approx 0.215$$
+</div>
+
+<h3>Mean and expected frequencies</h3>
+$$\text{mean} = np$$
+
+<div class="example">
+For \(X\sim\mathrm{B}(20,0.3)\) the mean is \(20\times0.3 = 6\). In 50 trials with \(p=0.2\), the expected number of successes is 10.
+</div>
+
+<div class="exam-tip">
+Use the complement for "at least one": \(\mathrm{P}(X\ge1) = 1-\mathrm{P}(X=0) = 1-q^n\). For \(X\sim\mathrm{B}(5,0.2)\) this is \(1-0.8^5\).
+</div>
+
+<div class="exam-tip">
+A binomial model <strong>fails</strong> when sampling without replacement from a small population, because the probability of success changes between trials. It remains a reasonable <em>approximation</em> when the population is very large relative to the sample.
+</div>
+
+<h2>8. Discrete random variables</h2>
+<p>A <em>random variable</em> is a numerical quantity whose value depends on the outcome of a random experiment. A <em>discrete</em> random variable \(X\) takes values in a countable set; its <em>probability function</em> \(P(X = x)\) gives the probability of each possible value, with \(\sum_x P(X = x) = 1\).</p>
+
+<div class="definition">
+<strong>Expectation and variance of a discrete random variable.</strong> For \(X\) with values \(x_1, x_2, \ldots\) and probabilities \(p_i = P(X = x_i)\),
+$$ E(X) = \mu = \sum_i x_i\,p_i, \qquad \text{Var}(X) = \sigma^2 = E(X^2) - [E(X)]^2 = \sum_i x_i^2\,p_i - \mu^2. $$
+Expectation is a weighted average of possible values; variance is the expected squared deviation from the mean.
+</div>
+
+<h3>The binomial distribution</h3>
+
+<p>Many experiments consist of \(n\) independent repetitions of a <em>Bernoulli trial</em> — a single trial with just two outcomes, "success" (probability \(p\)) or "failure" (probability \(1 - p\)). The number of successes \(X\) in the \(n\) trials is then a <em>binomial</em> random variable.</p>
+
+<div class="definition">
+<strong>Binomial distribution \(X \sim B(n, p)\).</strong> \(X\) is the number of successes in \(n\) independent Bernoulli trials, each with success probability \(p\). The probability mass function is
+$$ P(X = k) = \binom{n}{k} p^k (1-p)^{n-k}, \qquad k = 0, 1, 2, \ldots, n. $$
+Mean \(E(X) = np\); variance \(\text{Var}(X) = np(1-p)\). Valid when: fixed \(n\); each trial independent; constant \(p\); only two possible outcomes per trial.
+</div>
+
+<div class="exam-tip">
+<strong>Exam tip — check all four binomial conditions.</strong> Some questions look binomial but aren't. Sampling without replacement from a small population violates the "constant \(p\)" condition (each draw changes the remaining probabilities); a variable number of trials violates "fixed \(n\)". Always state the conditions \(B(n,p)\) assumes and justify each.
+</div>
+
+<div class="example">
+<h3>Worked example: Binomial probabilities</h3>
+<p>A biased coin has \(P(\text{head}) = 0.3\). It is tossed 10 times. Let \(X\) be the number of heads.</p>
+<ol>
+  <li>Find \(P(X = 3)\).</li>
+  <li>Find \(P(X \le 2)\).</li>
+  <li>Find \(P(X \ge 4)\).</li>
+  <li>State the mean and variance of \(X\).</li>
+</ol>
+<pre>
+<span class="ln">1.</span>  X ~ B(10, 0.3).
+<span class="ln">2.</span>
+<span class="ln">3.</span>  (a)  P(X = 3) = C(10, 3)·(0.3)^3·(0.7)^7
+<span class="ln">4.</span>              = 120 · 0.027 · 0.0823543
+<span class="ln">5.</span>              ≈ 0.2668.
+<span class="ln">6.</span>
+<span class="ln">7.</span>  (b)  P(X ≤ 2) = P(0) + P(1) + P(2).
+<span class="ln">8.</span>      P(0) = C(10,0)·(0.3)^0·(0.7)^10 = 1·1·0.028248 ≈ 0.0282.
+<span class="ln">9.</span>      P(1) = C(10,1)·(0.3)^1·(0.7)^9  = 10·0.3·0.040354 ≈ 0.1211.
+<span class="ln">10.</span>     P(2) = C(10,2)·(0.3)^2·(0.7)^8  = 45·0.09·0.057648 ≈ 0.2335.
+<span class="ln">11.</span>     P(X ≤ 2) ≈ 0.0282 + 0.1211 + 0.2335 ≈ 0.3828.
+<span class="ln">12.</span>
+<span class="ln">13.</span> (c)  P(X ≥ 4) = 1 − P(X ≤ 3) = 1 − (0.3828 + 0.2668) ≈ 1 − 0.6496 = 0.3504.
+<span class="ln">14.</span>
+<span class="ln">15.</span> (d)  E(X) = np = 10·0.3 = 3.   Var(X) = np(1 − p) = 10·0.3·0.7 = 2.1.
+<span class="ln">16.</span>      SD(X) = √2.1 ≈ 1.449.
+</pre>
+</div>
+
+<h2>9. Modelling with the Binomial Distribution</h2>
 <p>Before applying \(B(n, p)\), check all four conditions hold in context. Then identify \(n\) and \(p\) from the problem.</p>
 
 <div class="example">
@@ -200,8 +287,23 @@
   <strong>Exam Tip:</strong> If sampling without replacement from a small finite population, the binomial model is not strictly appropriate (probabilities change). However, if the population is large relative to the sample, the binomial is used as an approximation and the assumption of independence is stated.
 </div>
 
-<h2>8. Summary of Key Formulae</h2>
+<h2>10. Choosing and criticising a model</h2>
+<p>Modelling with probability includes recognising when the binomial or Normal model is <strong>not</strong> appropriate (R13).</p>
 
+<table>
+  <tr><th>Situation</th><th>Model</th><th>Why</th></tr>
+  <tr><td>Number of heads in 20 tosses</td><td>Binomial</td><td>Fixed trials, two outcomes, constant \(p\), independent</td></tr>
+  <tr><td>Number of sixes in 30 rolls</td><td>\(\mathrm{B}(30,\tfrac16)\)</td><td>Same conditions hold</td></tr>
+  <tr><td>Heights of adults</td><td>Normal</td><td>Continuous, symmetric, clustered about a mean</td></tr>
+  <tr><td>Drawing from a small bag without replacement</td><td>Neither cleanly</td><td>\(p\) changes between trials</td></tr>
+  <tr><td>Markedly skewed data</td><td>Not Normal</td><td>The Normal curve is symmetric</td></tr>
+</table>
+
+<div class="exam-tip">
+Criticising a model means examining whether its <strong>assumptions</strong> hold in the given context — not recalculating. Say which condition is doubtful and why it matters.
+</div>
+
+<h2>11. Summary of Key Formulae</h2>
 <table>
   <tr><th>Formula</th><th>Meaning</th></tr>
   <tr><td>\(P(X=r) = \binom{n}{r}p^r(1-p)^{n-r}\)</td><td>Binomial probability formula</td></tr>
