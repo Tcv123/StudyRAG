@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E3411', 'Adult working lives', [['1769', 'Watt’s steam', 'patent'], ['1833', 'Factory', 'Act'], ['1853', 'Saltaire mill', 'opens'], ['1888', 'Matchgirls’', 'strike'], ['1914–18', 'Women in', 'munitions'], ['1926', 'General', 'Strike']]),
+  line('E3412', 'Childhood', [['1802', 'Apprentices', 'Act'], ['1842', 'Mines', 'Act'], ['1870', 'School boards;', 'Barnardo'], ['1880', 'School', 'compulsory'], ['1908', 'Children', 'Act'], ['1918', 'Leaving age', '14']]),
+  line('E3413', 'Josiah Wedgwood', [['1759', 'Own', 'business'], ['1765', 'Queen’s', 'order'], ['1766', 'Canal', 'Act'], ['1769', 'Etruria', 'opens'], ['1774', 'Russian service', 'on show'], ['1787', 'Anti-slavery', 'medallion']]),
+  line('E3414', 'Samuel Greg', [['1784', 'Quarry Bank', 'opens'], ['1789', 'Marries Hannah', 'Lightbody'], ['1790', 'Apprentice', 'House'], ['1802', 'Apprentices', 'Act'], ['1806', 'Two boys', 'run away'], ['1810', 'Steam', 'engine']]),
+  line('E3415', 'Brunel', [['1833', 'Great Western', 'engineer'], ['1838', 'Steams to', 'New York'], ['1841', 'Line opens', 'to Bristol'], ['1843', 'Great Britain', 'launched'], ['1855', 'Renkioi', 'hospital'], ['1859', 'Saltash;', 'dies']]),
+  line('E3416', 'John Kemp Starley', [['1885', 'Rover', 'safety'], ['1888', 'Dunlop’s', 'tyre'], ['1894', 'Clarion', 'club'], ['1896', 'Rover Cycle', 'Company'], ['1897–98', 'Cycle', 'slump'], ['1901', 'Starley', 'dies']]),
+  line('E3417', 'Herbert Austin', [['1905', 'Longbridge', ''], ['1914', 'War', 'work'], ['1917', 'Knighted; village', 'built'], ['1921', 'Receiver called', 'in'], ['1922', 'Austin', 'Seven'], ['1927', 'Built in', 'Germany']]),
   line('E331', 'Changing attitudes in Britain', [['1584', 'Scot’s', 'book'], ['1597', 'Boy of', 'Burton'], ['1634', 'Pendle boy', 'exposed'], ['1662', 'Drummer of', 'Tedworth'], ['1712', 'Jane Wenham', 'pardoned'], ['1736', 'Laws', 'repealed']]),
   line('E332', 'Science and reason', [['1597', 'Gresham', 'College'], ['1610', 'Galileo’s', 'telescope'], ['1620', 'Bacon on', 'method'], ['1660', 'Royal', 'Society'], ['1687', 'Newton’s', 'Principia'], ['1690', 'Locke’s', 'Essay']]),
   line('E333', 'North Berwick, 1590–97', [['1589–90', 'Storms at', 'sea'], ['Late 1590', 'Gilly Duncan', 'arrested'], ['Jan 1591', 'Sampson', 'executed'], ['Apr 1591', 'Bothwell', 'accused'], ['1593', 'Bothwell', 'cleared'], ['1597', 'Commissions', 'recalled']]),

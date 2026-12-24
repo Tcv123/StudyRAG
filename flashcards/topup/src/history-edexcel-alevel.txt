@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 34.1.1
+Which peer led the campaign for factory reform in the Commons from 1833? ~~ Lord Ashley, later Shaftesbury.
+What did the 1833 Factory Act create? ~~ Four factory inspectors.
+What did the 1847 Factory Act limit to ten hours a day? ~~ The work of women and young people in textile mills.
+Which Act of 1844 limited women to a 12-hour day in textile mills? ~~ Graham's Factory Act.
+What had to be fitted to machines under the Factory Act of 1844? ~~ Guards.
+Which three groups made up the Triple Alliance of unions? ~~ Miners, railwaymen and transport workers.
+When did the General Strike take place? ~~ May 1926.
+Who led the miners' union in 1926 with the slogan "Not a penny off the pay"? ~~ A. J. Cook.
+What was the government's newspaper in the General Strike? ~~ The British Gazette.
+Which model village did Titus Salt build near Bradford? ~~ Saltaire.
+Which journalist helped the matchgirls to win their strike? ~~ Annie Besant.
+What was the "domestic system"? ~~ Work done at home for a merchant.
+Who improved the steam engine in the 1760s and 1770s? ~~ James Watt.
+Which source of power spread in factories after about 1890? ~~ Electricity.
+What name was given to skilled handloom workers thrown out by power looms? ~~ Handloom weavers.
+What was a "navvy"? ~~ A labourer who dug canals and railways.
+What were women who made shells in the First World War called? ~~ Munitionettes.
+Which laws banned trade unions in 1799 and 1800? ~~ Combination Acts.
+Which great London strike of 1889 won sixpence an hour? ~~ The dock strike.
+What were the main terms of the 1833 Factory Act for textile mills? ~~ No children under nine; those aged nine to twelve limited to nine hours, with some schooling.
+Why did many Tories support factory reform? ~~ They cared about the duty of the rich and disliked the new mill owners.
+What did the Treasury Agreement of March 1915 say? ~~ Union leaders would give up strikes in war industries.
+What was "dilution"? ~~ Using less skilled workers to do parts of skilled jobs.
+Why were trade unions so strong in 1920? ~~ Membership had doubled since 1914 to over eight million.
+Why did unions merge between 1920 and 1924? ~~ Larger unions could stand up better to employers and to slumps.
+How did factory work differ from work at home? ~~ Hours were set by the clock and the speed of machines.
+Why did early mill owners use fines and bells? ~~ They wanted new workers to keep strict time.
+How did steam power change where people worked? ~~ Factories could be built in towns near coal and not only by rivers.
+Why did many employers oppose the 1833 Factory Act? ~~ They feared higher costs and disliked the state telling them what to do.
+Why were the inspectors of 1833 important, though there were only four? ~~ They set the rule that the state could enter and check workplaces.
+
+## 34.1.2
+Who ran the model mill village of New Lanark? ~~ Robert Owen.
+What did Forster's Education Act of 1870 set up? ~~ School boards.
+Which Education Act raised the school leaving age to 14? ~~ The Fisher Act of 1918.
+Who opened a home for poor boys in Stepney in 1870? ~~ Dr Thomas Barnardo.
+What did the Act of 1802 try to protect? ~~ Apprentices in cotton mills.
+What age did a boy have to be to work underground after 1842? ~~ Ten.
+Who wrote The Water Babies in 1863? ~~ Charles Kingsley.
+Who wrote A Christmas Carol in 1843? ~~ Charles Dickens.
+Who created Peter Pan? ~~ J. M. Barrie.
+What kind of child is Tom in The Water Babies? ~~ A chimney sweep's boy.
+What did Parliament give for school building for the first time in 1833? ~~ A grant of £20,000.
+What did the Children Act of 1908 set up? ~~ Juvenile courts.
+Which Act stopped the sale of cigarettes to children? ~~ The Children Act of 1908.
+Which royal helped to make the family Christmas tree popular? ~~ Prince Albert.
+What was a "ragged school"? ~~ A free school for the poorest children.
+What was a "pauper apprentice"? ~~ A child sent by a parish to work for a master.
+What were "agricultural gangs"? ~~ Groups of women and children hired out for farm work.
+Which society for protecting children was founded nationally in 1889? ~~ The NSPCC.
+What did Owen do at New Lanark? ~~ He cut hours, employed no children under ten, and built a school and a fair shop.
+Why did some critics dislike Barnardo's methods? ~~ He sometimes took children away without parents' consent.
+What did the 1842 Mines Act change? ~~ Women, girls and boys under ten could no longer work underground.
+Why did early mills use so many child workers? ~~ They were cheap, had small hands and could be made to obey.
+Why was the 1802 Act so weak? ~~ It covered only apprentices and was left to local visitors to enforce.
+Why did the report of 1842 on the mines shock the public? ~~ Drawings showed half-dressed children and women pulling coal.
+What did the Acts of 1867 do? ~~ They brought more workshops and farm gangs under control.
+Why did working-class parents often oppose limits on child labour? ~~ Families needed the wages to buy food and pay rent.
+What did Barnardo believe about children in need? ~~ No destitute child should ever be refused admission.
+Why did the state start to spend money on schools in 1833? ~~ It wanted to help Church societies to teach order and basic skills.
+Why was the Education Act of 1870 passed? ~~ Too few school places, new voters and fear of foreign rivals.
+What did the school boards do? ~~ They built schools with rate money where there were not enough places.
+
+## 34.1.3
+Which potter made the medallion with the words "Am I not a man and a brother?" ~~ Josiah Wedgwood.
+Whom did Wedgwood marry in 1764? ~~ His cousin Sarah.
+Who became his business partner? ~~ Thomas Bentley.
+What was his famous cream-coloured ware called after 1766? ~~ Queen's Ware.
+Which queen gave him permission to use her name? ~~ Charlotte.
+What was the name of the factory that he opened in 1769? ~~ Etruria.
+Which canal did Wedgwood support? ~~ The Trent and Mersey.
+Which engineer planned that canal? ~~ James Brindley.
+Which duke was known for his canal at Worsley? ~~ Bridgewater.
+What colour is Jasper ware most often thought to be? ~~ Pale blue with white figures.
+Which Russian ruler ordered a dinner service of over 900 pieces? ~~ Catherine the Great.
+What happened to Wedgwood's leg in 1768? ~~ It was cut off.
+What did Wedgwood invent to measure heat in a kiln? ~~ The pyrometer.
+Which scientific body made him a Fellow in 1783? ~~ The Royal Society.
+Which group of thinkers from the Midlands did Wedgwood know well? ~~ The Lunar Society.
+What cause did his medallion of 1787 support? ~~ The end of the slave trade.
+Why was Staffordshire a good place for making pots? ~~ It had clay and coal, and many skilled potters.
+How did illness affect the young Wedgwood? ~~ A weak knee kept him from the wheel, and he turned to design and testing.
+How did Sarah Wedgwood help the business? ~~ She brought money, tested wares and gave advice on what women would buy.
+Why was Thomas Bentley so useful to Wedgwood? ~~ He knew merchants, taste and polite society.
+Why did Wedgwood value royal customers such as Queen Charlotte? ~~ Others wanted to buy what the royal family used.
+How did Wedgwood use division of labour? ~~ Each worker did one task, and so became quick and exact.
+What was Wedgwood trying to do when he said that he would make "such machines of the men as cannot err"? ~~ Train workers to do the same task perfectly each time.
+How did Wedgwood enforce time-keeping at Etruria? ~~ A bell and a system for recording when workers arrived.
+Why did Wedgwood want a canal to pass his factory? ~~ Clay and flint could come in, and fragile pots go out, cheaply and safely.
+How did Wedgwood help the canal project? ~~ He gave money and time, and won over landowners and Parliament.
+What was the condition of the roads around Burslem before the 1760s? ~~ So poor that pots were carried by packhorse and often broken.
+What was new about Wedgwood's showrooms? ~~ Goods were set out like an exhibition, and changed often.
+Which modern selling methods did Wedgwood use? ~~ Catalogues, travelling salesmen and money-back offers.
+Why did Wedgwood lend the Russian service for show in London in 1774? ~~ It drew rich visitors and publicity before it was sent away.
+
+## 34.1.4
+Which industry made Samuel Greg rich? ~~ Cotton.
+What is the name of Greg's mill? ~~ Quarry Bank.
+Which river drove the mill's water wheel? ~~ The Bollin.
+Which nearby city was the centre of the cotton trade? ~~ Manchester.
+Whom did Greg marry in 1789? ~~ Hannah Lightbody.
+Who became Greg's partner and engineer in the 1790s? ~~ Peter Ewart.
+What was Matthew Fawkner's role at Quarry Bank? ~~ Mill manager.
+What was built in 1790 to house child workers? ~~ The Apprentice House.
+Which machine did Greg use to spin cotton by water power? ~~ The water frame.
+Whose patent on that machine ended in 1785? ~~ Richard Arkwright's.
+Which religion did the Gregs follow? ~~ Unitarian.
+Who was the doctor who cared for the apprentices? ~~ Peter Holland.
+What was added to the mill in 1810 to help in dry weather? ~~ A steam engine.
+How long was the usual working day for apprentices? ~~ About twelve hours.
+Why did Greg choose Styal for his mill? ~~ It had a strong flow of water and was close to Manchester.
+Why was the end of Arkwright's patent helpful to Greg? ~~ He could use the water frame without paying for a licence.
+Why was labour a problem at Quarry Bank? ~~ The site was in the country, with few people living near.
+Why did parishes send children to Greg? ~~ It saved the ratepayers the cost of keeping them.
+What did Greg promise parishes when he took apprentices? ~~ Food, clothing, lodging and some teaching.
+What did apprentices do in the mill? ~~ Joined broken threads, cleaned under machines and moved bobbins.
+How did the care of apprentices compare with that in other mills? ~~ It was better than in most, with a doctor, fresh food and lessons.
+Why did Greg provide good food and a doctor? ~~ He believed that it was right, and healthy children worked better.
+How were apprentices punished? ~~ Extra hours, fines, being locked in, and threats to cut a girl's hair.
+What did the case of the runaways of 1806 show? ~~ Some apprentices missed their families, though they did not claim cruelty.
+What did Hannah Greg do for the mill community? ~~ She helped with teaching, health and moral guidance.
+Why was Hannah Greg troubled by the source of the family's wealth? ~~ It came in part from slavery, which many of her friends opposed.
+What did Peter Ewart bring to the business? ~~ Engineering skill, which improved the wheel and the machines.
+Why did water power have limits? ~~ Drought or frost could stop the wheel.
+How did Greg attract adult workers and families? ~~ He built cottages and set up a shop in the village.
+How did war with France affect cotton businesses? ~~ Trade was disrupted, and sales could rise or fall suddenly.
+
+## 34.1.5
+Which railway company made Brunel its engineer in 1833? ~~ The Great Western.
+Which two cities did his first great railway join? ~~ London and Bristol.
+How wide was Brunel's broad gauge? ~~ Just over seven feet.
+How wide was the standard gauge? ~~ Four feet eight and a half inches.
+Which engineer's railways used the standard gauge? ~~ George Stephenson's.
+Which long tunnel on the line was finished in 1841? ~~ Box Tunnel.
+Which London station did Brunel design? ~~ Paddington.
+What was Brunel's first great steamship, launched in 1837? ~~ The Great Western.
+Which ship of 1843 had an iron hull and a screw propeller? ~~ The Great Britain.
+What was the name of his last and largest ship? ~~ The Great Eastern.
+Which bridge did Brunel build over the River Tamar at Saltash? ~~ The Royal Albert Bridge.
+Which bridge in Bristol was finished after his death as a memorial? ~~ Clifton Suspension Bridge.
+Where was this hospital put up? ~~ Renkioi in Turkey.
+What was the name of Brunel's father? ~~ Marc.
+Which great project had he helped his father with as a young man? ~~ The Thames Tunnel.
+Who was in charge of locomotives for the Great Western Railway? ~~ Daniel Gooch.
+Which Act of Parliament in 1846 favoured the standard gauge? ~~ The Gauge Act.
+Why did the merchants of Bristol want a railway to London? ~~ They feared that Liverpool was taking their trade.
+Why did Brunel choose a broad gauge? ~~ He believed that it would give speed, comfort and stability.
+What problem did two gauges cause? ~~ People and goods had to change trains where the lines met.
+What did the Gauge Commission of 1845 to 1846 find? ~~ Broad gauge trains were faster, but standard gauge lines were far longer.
+Why did the narrower gauge win in the end? ~~ Far more miles of it had already been built.
+Why was the Great Western line so level? ~~ Brunel cut through hills and built bridges to keep slopes gentle.
+What was the human cost of Box Tunnel? ~~ About a hundred workers were killed.
+What was special about Maidenhead Bridge? ~~ Its brick arches were very wide and flat, and critics said that it would fall.
+Why did Brunel build steamships as well as a railway? ~~ He saw them as a way to carry passengers on from Bristol to New York.
+What did the voyage of the Great Western in 1838 prove? ~~ A steamship could cross the Atlantic with coal to spare.
+Why was the Great Britain so advanced? ~~ She joined an iron hull, great size and a screw propeller.
+What went wrong with the Great Britain in 1846? ~~ She ran aground on the coast of Ireland.
+What was the atmospheric railway? ~~ A line on which air pressure in a pipe pulled the trains.
+
+## 34.1.6
+What did John Kemp Starley produce in 1885? ~~ The Rover safety bicycle.
+Who was James Starley? ~~ John's uncle, a pioneer of the cycle trade.
+What was the high-wheeled bicycle later called? ~~ The penny-farthing.
+Who invented an air-filled tyre in 1888? ~~ John Boyd Dunlop.
+What drove the rear wheel of the safety bicycle? ~~ A chain.
+Which socialist newspaper gave its name to cycling clubs? ~~ The Clarion.
+Who edited that newspaper? ~~ Robert Blatchford.
+Which trade had been important in Coventry before cycles? ~~ Ribbon weaving.
+What did the Rational Dress Society want? ~~ Practical clothes for women.
+What were the loose trousers worn by some women cyclists called? ~~ Bloomers.
+What phrase was used in the 1890s for independent, educated women? ~~ The New Woman.
+What was the company called from 1896? ~~ The Rover Cycle Company.
+Which cycling body, founded in 1878, put up signs and listed inns? ~~ The Cyclists' Touring Club.
+Which novelist wrote The Wheels of Chance, about a cycling holiday? ~~ H. G. Wells.
+What happened to the cycle trade in 1897 to 1898? ~~ A boom turned into a slump.
+What did Starley experiment with in 1888? ~~ An electric tricycle.
+What did the Rover company start to make after Starley's death? ~~ Motor cars.
+Why was the high-wheeled bicycle dangerous? ~~ Riders sat high up and could be thrown over the front.
+What made Starley's bicycle a "safety"? ~~ Two wheels of similar size, a low seat and a chain to the back wheel.
+How did the pneumatic tyre help cycling? ~~ It made riding on rough roads faster and more comfortable.
+Why was Coventry a good place for the cycle industry? ~~ It had skilled metalworkers and people who needed new work.
+How had the sewing machine trade helped Coventry? ~~ Its workers knew how to make small, exact metal parts.
+Why did cycle prices fall during the 1890s? ~~ Mass production, many rival firms and a glut after the boom.
+Who could afford a bicycle by about 1900? ~~ Clerks and many skilled workers, often second-hand or by instalments.
+How did cycling change leisure? ~~ People could leave the town for the countryside on a day off.
+What did the Clarion clubs combine? ~~ Cycling, friendship and spreading socialist ideas.
+How did the bicycle help some women to be more independent? ~~ They could travel without a carriage, a ticket or a male escort.
+Why did some doctors warn women against cycling? ~~ They claimed that it would harm the body and the ability to have children.
+How did women's clothes change because of cycling? ~~ Some women wore shorter or divided skirts, or bloomers.
+What was the reaction to women in "rational dress"? ~~ Many people laughed at them, and some inns refused to serve them.
+
+## 34.1.7
+Where was Austin's factory? ~~ Longbridge, near Birmingham.
+Which small car did Austin launch in 1922? ~~ The Austin Seven.
+What had that company made before it turned to cars? ~~ Sheep-shearing machines.
+What did Longbridge make during the First World War? ~~ Shells, guns, vehicles and aircraft.
+What honour did Austin receive in 1917? ~~ He was knighted.
+Who was the young designer who helped with the Austin Seven? ~~ Stanley Edge.
+Who was the American car maker whose methods Austin studied? ~~ Henry Ford.
+Who was Austin's main British rival in the 1920s? ~~ William Morris.
+Where were William Morris's main works? ~~ Cowley.
+What happened to Austin's company in 1921? ~~ A receiver was called in because of its debts.
+What did Austin build for his workers in 1917? ~~ A village of houses at Longbridge.
+How many people was the Austin Seven designed to carry? ~~ A small family of four.
+What was car tax based on from 1921? ~~ The horsepower of the engine.
+What is an assembly line? ~~ A system in which a product moves from worker to worker.
+Which German firm built the Austin Seven under licence as the Dixi? ~~ BMW's Eisenach works.
+What nickname was given to the little car? ~~ The Baby Austin.
+Why did Austin leave Wolseley in 1905? ~~ He disagreed with the directors about engine design and control.
+Why was Longbridge a good site for a car factory? ~~ It had an empty works, a railway line and room to grow.
+What kind of cars did Austin make before 1914? ~~ A range of well-made cars for well-off buyers.
+How did the First World War change Longbridge? ~~ It grew from about 2,500 workers to over 20,000.
+Who made up much of the new workforce during the war? ~~ Women, and refugees from Belgium.
+Why did the end of the war bring problems for Austin? ~~ War orders stopped, and a huge factory needed new products.
+Why did Austin's plan for one large car after 1918 fail? ~~ It cost too much for most people when the slump came.
+Why did the tax of 1921 help small British cars? ~~ Cars with large engines, such as Ford's, cost more to run.
+Why did the directors doubt the Austin Seven? ~~ The firm was in debt, and they thought the car too small to sell.
+How did Austin get round these doubts? ~~ He worked on the design at home with one young draughtsman.
+Who was the Austin Seven aimed at? ~~ People who might otherwise buy a motorcycle and sidecar.
+Why did the Austin Seven sell so well? ~~ It was cheap to buy and run, but it was still a real car.
+How did production methods at Longbridge change in the 1920s? ~~ Moving tracks and better planning cut the time and cost of each car.
+Who helped to rebuild the firm after 1921? ~~ Ernest Payton on finance and Carl Engelbach on production.
+
 ## 33.1
 Which Englishman wrote the sceptical Discoverie of Witchcraft in 1584? ~~ Reginald Scot.
 Which king published Daemonologie in 1597? ~~ James VI of Scotland.

@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "34.1.1": {
+  "green": [
+   {
+    "q": "Outline two ways in which factories changed working lives.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Clock\n• Machines\n• Fines\n• Women and children\n• Towns",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of Saltaire.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mill\n• Houses\n• School\n• Baths\n• No public houses",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the matchgirls went on strike in 1888.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pay\n• Fines\n• Phosphorus\n• Sacking\n• Besant's article",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three dates in the history of working lives between 1759 and 1928.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Watt 1769\n• Combination Acts 1799\n• Factory Act 1833\n• Ten Hours 1847\n• Saltaire 1853\n• Matchgirls 1888\n• Triple Alliance 1914\n• General Strike 1926",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the coming of steam power changed the way people worked.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Towns\n• Speed\n• Discipline\n• Size\n• Skills lost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the unskilled began to join unions in the 1880s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Matchgirls\n• Docks\n• Low fees\n• Socialists\n• Poverty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the First World War changed working lives.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Women\n• Munitions\n• State control\n• Union growth\n• Dilution",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Ten Hours Act was passed in 1847.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ashley\n• Fielden\n• Short Time Committees\n• Tory anger over the Corn Laws\n• Trade slump",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Changes in technology did more than changes in the law to alter adult working lives in the years 1759 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: steam, factories, electricity\n• Against: Acts of 1833 and 1847, unions, war\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Trade unions were the main reason for improvements in the lives of adult workers in the years 1759 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1889, 1914 to 1920\n• Against: Parliament, model employers, rising productivity, 1926\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "34.1.2": {
+  "green": [
+   {
+    "q": "Outline two kinds of work done by children before 1850.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Piecer\n• Trapper\n• Sweep\n• Farm gangs\n• Servant",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the Children Act of 1908.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Juvenile courts\n• Cruelty\n• No tobacco\n• Pubs\n• Inspection of homes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two works of fiction that shaped views of childhood.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• A Christmas Carol\n• Oliver Twist\n• Water Babies\n• Peter Pan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three laws that changed children's lives between 1802 and 1918.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1802\n• 1833\n• 1842\n• 1867\n• 1870\n• 1880\n• 1908\n• 1918",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why children were employed in mines and mills.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cheap\n• Size\n• Families\n• Apprentices\n• Obedience",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the 1870 Education Act was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Boards\n• Places\n• Rates\n• State duty\n• Girls",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Dr Barnardo opened homes for children.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cholera\n• Homeless boys\n• Faith\n• No state help\n• Donations",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why attitudes to childhood changed in the middle-class home.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Albert\n• Books\n• Toys\n• Smaller families\n• Servants",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Education did more than factory reform to change the lives of children in the years 1759 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1870, 1880, 1918\n• Against: 1833, 1842, 1867\n• Links between them\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Changing attitudes were more important than new laws in creating a protected childhood in the years 1759 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Dickens, Kingsley, Barnardo, Albert\n• Against: enforcement, 1833, 1880, 1908\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "34.1.3": {
+  "green": [
+   {
+    "q": "Outline two methods that Wedgwood used to sell his goods.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Royal name\n• Showrooms\n• Catalogues\n• Salesmen\n• Money back",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which Wedgwood changed the work of potters.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Division of labour\n• Training\n• Bell\n• Rules\n• Quality checks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two benefits of the Trent and Mersey Canal to the Potteries.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Clay\n• Coal\n• Fewer breakages\n• Lower cost\n• Ports",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people linked with Wedgwood's success.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Sarah\n• Bentley\n• Queen Charlotte\n• Brindley\n• Bridgewater\n• Catherine\n• Darwin\n• Boulton",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Wedgwood became so successful as a potter.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Experiments\n• Quality\n• Partner\n• Marketing\n• Transport",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Wedgwood supported the building of the Trent and Mersey Canal.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Breakages\n• Clay\n• Cost\n• Markets\n• Etruria",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why royal and noble customers mattered to Wedgwood.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fashion\n• Queen's Ware\n• Russia\n• Publicity\n• Middle classes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Wedgwood produced the anti-slavery medallion.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Belief\n• Society of 1787\n• Skill\n• Fashion\n• Clarkson",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Wedgwood's success in the years 1759 to 1787 was the result of clever marketing more than of new methods of production.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Queen's Ware, showrooms, salesmen\n• Against: division of labour, experiments, canal\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a visitor to Etruria, 1777. \"We saw one man who turns, one who makes handles and does nothing else from Monday to Saturday, and a girl who paints a line of blue about the edge of a plate, and I think could do it asleep. A bell calls them, and a clerk writes down the late ones. Mr Wedgwood stumped about on his wooden leg and broke a vase that did not please him. A turner told me that the money is regular, but that his father used to go fishing when he liked.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the way in which work was organised at Etruria and the attitude of the workers. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Organisation: division of labour, bell, clerk, quality\n• Attitude: regular pay, loss of freedom\n• Origin: guest shown round, not a worker\n• Limits: one worker's words, a short visit\n• Knowledge: Etruria 1769, fines and rules, sick club",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "34.1.4": {
+  "green": [
+   {
+    "q": "Outline two reasons why Greg chose Styal.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• River\n• Fall of water\n• Near Manchester\n• Land\n• Bridgewater Canal",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of life in the Apprentice House.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Superintendents\n• Shared beds\n• Porridge\n• Lessons\n• Church on Sunday",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two jobs done by children in the mill.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Piecing\n• Cleaning\n• Doffing bobbins\n• Carrying",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people linked with Quarry Bank between 1784 and 1816.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Samuel Greg\n• Hannah\n• Ewart\n• Fawkner\n• Dr Holland\n• Apprentices\n• Parish officers\n• Buyers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Greg used parish apprentices.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Few people\n• Cheap\n• Seven years\n• Obedience\n• Parishes willing",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Greg's business grew in the years 1784 to 1816.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Water\n• Ewart\n• Labour\n• Markets\n• Management",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Greg cared for the health of his apprentices.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• Hannah\n• Output\n• Reputation\n• 1802 Act",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Greg built up a village at Styal.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Adult workers\n• Loyalty\n• Rent\n• Control\n• Families",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The success of Quarry Bank Mill in the years 1784 to 1816 depended mainly on child labour.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: apprentices, cost, piecing\n• Against: water, Ewart, markets, adult families\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a statement made to a magistrate by a boy who had run away from a Cheshire mill, 1806. \"We have porridge in the morning, so thick that we eat it from our hands, and there is bacon on some days. I sleep with one other boy, and the sheets are clean every month. We work from six until seven at night. If we break a rule we are made to work over hours, and those who run away must pay it back. I was not beaten. I ran because I had not seen my mother for two years. I wanted only to see her, and then I would have gone back.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the conditions in which apprentices lived and the methods used to control them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Conditions: enough food, clean beds, long day\n• Control: overwork, fines, debt\n• Origin: apprentice in his own words, legal setting\n• Limits: may be careful in what he says, one mill\n• Knowledge: Apprentice House, Dr Holland, 1802 Act",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "34.1.5": {
+  "green": [
+   {
+    "q": "Outline two features of the Great Western Railway.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Broad gauge\n• Level line\n• Box Tunnel\n• Maidenhead\n• Paddington",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the Great Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Iron\n• Screw\n• Size\n• Bristol\n• Passengers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two failures or setbacks in Brunel's career.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Atmospheric railway\n• Broad gauge\n• Great Eastern\n• Costs\n• Dundrum Bay",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three projects of Brunel between 1833 and 1859.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• GWR\n• Great Western\n• Box Tunnel\n• Great Britain\n• South Devon\n• Renkioi\n• Saltash\n• Great Eastern",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was a \"gauge war\" in the 1840s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Two systems\n• Gloucester\n• Rival companies\n• Pride\n• Commission",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Brunel built the steamship Great Western.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• New York\n• Bristol\n• Coal question\n• Railway company\n• Rivals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Renkioi hospital was a success.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Drains\n• Air\n• Sections\n• Site\n• Dr Parkes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Great Western Railway was so expensive to build.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tunnel\n• Bridges\n• Land\n• Broad gauge\n• High standards",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Brunel was more successful as a builder of railways than as a builder of ships in the years 1833 to 1859.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: GWR, Saltash, Paddington\n• Against: Great Western, Great Britain, gauge and Devon failures\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Wiltshire clergyman, July 1841. \"The line is open through Box, and one can now breakfast in Bristol and dine in London. My coal is cheaper by a third, and the fish on Friday is fresh. The inns on the Bath road stand empty, and forty horses have been sold. Our farmers said that cows would not give milk within sight of it. They gave it. Old Mrs P. will not go into the tunnel, for she has heard that the noise stops the heart. I held my hat, and thought of the hundred men who died to make it.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the benefits of the Great Western Railway and the fears that people had about it. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Benefits: speed, cheap coal, fresh food\n• Fears: tunnel, animals, loss of coaching trade\n• Origin: educated local man, at the time of opening\n• Limits: can afford the fare, one district\n• Knowledge: Box Tunnel, critics such as Dr Lardner, navvies",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "34.1.6": {
+  "green": [
+   {
+    "q": "Outline two features of the Rover safety bicycle.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Equal wheels\n• Chain\n• Low seat\n• Strong frame\n• Direct steering",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why cycling became popular in the 1890s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Safety\n• Tyres\n• Prices\n• Leisure\n• Clubs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which cycling affected women.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Travel\n• Dress\n• Friendship\n• Health debate\n• New Woman",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three stages in the growth of cycling and of Starley's firm.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1870s Ordinary\n• 1885 Rover\n• 1888 Dunlop\n• 1894 Clarion club\n• 1896 company\n• 1897 slump\n• 1901 death\n• 1904 car",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the safety bicycle replaced the high-wheeler.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Falls\n• Ease\n• Women\n• Speed\n• Tyres",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Coventry became the centre of the cycle industry.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ribbon slump\n• Sewing machines\n• James Starley\n• Skills\n• Railway",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Clarion cycling clubs were formed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Blatchford\n• Socialism\n• Fresh air\n• Fellowship\n• Cheaper cycles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why some people disapproved of women cyclists.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Dress\n• Chaperones\n• Doctors\n• Class\n• New Woman",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The safety bicycle did more to change the lives of women than the lives of men in the years 1885 to 1901.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: escort, dress, confidence\n• Against: workers' leisure, travel to work, cost, class\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a school teacher in Leeds to her sister, May 1896. \"I have bought a second-hand Rover, for seven pounds, on the instalment plan. On Saturday four of us rode to Harewood and back, with no one's brother to look after us. I wore the divided skirt. Two boys threw mud, and an old farmer said that he had never seen a woman's ankle move so fast. The landlady at the inn would give us tea only in the back room. Mother has cut out a piece from the newspaper about the damage to one's face. I have not felt so well for years.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the freedom that cycling gave to women and the reactions that women cyclists met. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Freedom: trips without men, health, friendship\n• Reactions: mud, jokes, back room, mother's worry\n• Origin: private, by a cyclist\n• Limits: employed and middle class, one outing\n• Knowledge: Rational Dress, \"bicycle face\", New Woman",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "34.1.7": {
+  "green": [
+   {
+    "q": "Outline two features of the Austin Seven.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Small\n• Four seats\n• Four cylinders\n• Cheap\n• Brakes on all wheels",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the First World War affected Longbridge.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Shells\n• Workforce\n• New buildings\n• Women\n• Village",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Austin's company was in trouble in 1921.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Slump\n• One model\n• Debts\n• Empty works\n• Strikes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three stages in Austin's career from 1905 to 1928.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Longbridge 1905\n• War work 1914\n• Knighted 1917\n• MP 1918\n• Receiver 1921\n• Seven 1922\n• Licences from 1927",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Herbert Austin set up his own company in 1905.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wolseley quarrel\n• Experience\n• Backers\n• Market\n• Ambition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Austin Seven was developed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Debt\n• Tax\n• Sidecar market\n• Vision\n• Ford",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why output at Longbridge rose so quickly in the 1920s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Demand\n• Engelbach\n• Moving lines\n• Bonuses\n• Standard parts",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the motor car changed British society in the 1920s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Leisure\n• Suburbs\n• Jobs\n• Women drivers\n• Accidents",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Austin Seven was more important for its effect on society than for its effect on the motor industry in the years 1922 to 1928.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: family motoring, leisure\n• Against: saved Longbridge, copied abroad, small-car market\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a bank clerk in Derby, June 1924. \"We have done it. A hundred and fifty-five pounds, and we have sold the motorcycle and put the baby in the back with the sandwiches. Mary drives better than I do. My father says that it looks like a bath on wheels, but he came with us to Matlock. The tax is only eight pounds, and I can mend most of it with a spanner and the little book. There are three in our road now. The doctor still has his big Sunbeam, and he does not wave.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the appeal of the Austin Seven and the kind of people who bought it. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Appeal: price, low tax, simple repair, room for a child\n• People: clerks and families moving up from motorcycles\n• Origin: buyer, private\n• Limits: pleased new owner, not a worker's income\n• Knowledge: horsepower tax, price at launch about £165, women drivers",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "33.1": {
   "green": [
    {

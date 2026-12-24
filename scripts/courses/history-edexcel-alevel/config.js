@@ -97,6 +97,7 @@ module.exports = {
   subject: 'History', board: 'Edexcel', level: 'alevel', levelName: 'A-level', code: '9HI0',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('34.1', 'Industry and Society', ['Adult Working Lives', 'The Changing Nature of Childhood', 'Josiah Wedgwood, 1759–87', 'Samuel Greg, 1784–1816', 'Isambard Kingdom Brunel, 1833–59', 'John Kemp Starley, 1885–1901', 'Herbert Austin, 1905–28']),
     ...list('33', 'The Witch Craze', ['Changing Attitudes in Britain', 'Science, Reason and Witchcraft', 'North Berwick, 1590–97', 'The Lancashire Witches, 1604–13', 'The Bamberg Hunt, 1623–32', 'Matthew Hopkins, 1645–47', 'Cotton Mather and Salem, 1692–93']),
     ...list('30', 'Lancastrians to Henry VII', ['The Crown and the Nobility', 'The Sinews of Power', 'The Crisis of 1399–1405', 'Henry V and France, 1413–21', 'Losing France and Civil War, c1449–61', 'The Yorkists Divided, 1478–85', 'Henry VII and the Yorkist Threat, 1485–97']),
     ...list('34.2', 'Poverty and Health', ['The Impetus for Public Health', 'Changes in Public Health', 'Paupers and Pauperism, 1780–1832', 'The Poor Law Amendment Act, 1832–47', 'Less Eligibility Reinforced, 1847–80', 'Paupers and Pauperism, 1880–1914', 'Depression and the Dole, 1920–39']),
