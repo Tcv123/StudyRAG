@@ -4358,7 +4358,7 @@
       emoji: '📜',
       page: 'diagnostics/history-aqa-alevel-diagnostic.html',
       examinedTotal: 10,
-      /* One breadth study and one depth study, so 10 of these 106 topics are examined.
+      /* One breadth study and one depth study, so 10 of these 110 topics are examined.
          AQA has more options than these; they are added when their content is built. */
       optionGroups: [
         {
@@ -4369,6 +4369,7 @@
             { value: '1C', label: '1C The Tudors, 1485–1603', prefix: '1C.' },
             { value: '1D', label: '1D Stuart Britain, 1603–1702', prefix: '1D.' },
             { value: '1F', label: '1F Industrialisation and the People: Britain, c1783–1885', prefix: '1F.' },
+            { value: '1G', label: '1G Challenge and Transformation: Britain, c1851–1964', prefix: '1G.' },
             { value: '1H', label: '1H Tsarist and Communist Russia, 1855–1964', prefix: '1H.' },
             { value: '1J', label: '1J The British Empire, c1857–1967', prefix: '1J.' },
             { value: '1K', label: '1K The Making of a Superpower: USA, 1865–1975', prefix: '1K.' },
@@ -4409,6 +4410,10 @@
         { id: '1F.2', name: 'Industrial Britain: Government and a Changing Society, 1812–32', sub: 'Liverpool, Peterloo, Catholics, 1832' },
         { id: '1F.3', name: 'Industrial Britain: Political Change and Social Reform, 1832–46', sub: 'Whigs, Poor Law, Chartism, Peel' },
         { id: '1F.4', name: 'Industrial Britain: Economy, Society and Politics, 1846–85', sub: 'Gladstone, Disraeli, democracy, Ireland' },
+        { id: '1G.1', name: 'Challenge and Transformation: Reform and Challenge, 1851–86', sub: 'Gladstone, Disraeli, unions, Home Rule' },
+        { id: '1G.2', name: 'Challenge and Transformation: Challenges to the Status Quo, 1886–1914', sub: 'Salisbury, Labour, Liberals, the Lords' },
+        { id: '1G.3', name: 'Challenge and Transformation: The Great War and its Impact, 1914–39', sub: 'War, 1931, the slump, Irish Treaty' },
+        { id: '1G.4', name: 'Challenge and Transformation: Transformation and Change, 1939–64', sub: 'Attlee, NHS, affluence, Stormont' },
         { id: '1H.1', name: 'Tsarist and Communist Russia: Preserving Autocracy, 1855–94', sub: 'Alexander II and III, reform and reaction' },
         { id: '1H.2', name: 'Tsarist and Communist Russia: Collapse of Autocracy, 1894–1917', sub: 'Nicholas II, 1905, Dumas, the First World War' },
         { id: '1H.3', name: 'Tsarist and Communist Russia: Communist Dictatorship, 1917–41', sub: 'Lenin, Stalin, collectivisation, terror' },
