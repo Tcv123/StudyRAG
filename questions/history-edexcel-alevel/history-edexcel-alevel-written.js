@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "38.1.1": {
+  "green": [
+   {
+    "q": "Outline two features of serfdom before 1861.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tied to the land\n• Barshchina\n• Obrok\n• Lord's courts\n• Sold or conscripted",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which Stolypin tried to change the status of peasants.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Leave the mir\n• Join up strips\n• Land Bank loans\n• Passports\n• Siberia",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two differences between a kolkhoz and a sovkhoz.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Members or employees\n• Workdays or wages\n• Charter or director\n• Size\n• Private plots",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three changes in the status of peasants between 1861 and 1935.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Emancipation\n• Land Captains\n• End of redemption\n• Stolypin\n• Decree on Land\n• NEP\n• Collectivisation\n• Kolkhoz charter",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the end of serfdom did not make peasants fully free.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mir\n• Redemption\n• Passes\n• Separate courts\n• Land Captains",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why peasants welcomed the Decree on Land.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land hunger\n• Nobles gone\n• No payment\n• Village control\n• Tradition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why collective farmers were treated as second-class citizens.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No passports\n• Workdays\n• No pensions\n• Quotas\n• Fear",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Stalin attacked the kulaks.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Grain\n• Resistance\n• Ideology\n• Example to others\n• Land and tools",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Collectivisation was the most important change in the status of the peasantry in the years 1855 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: loss of land, passports, famine\n• Against: 1861, 1917, slow gains after 1953\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Russian peasants were never truly free in the years 1861 to 1953.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: mir, Land Captains, kolkhoz\n• Against: Stolypin, 1917, the NEP\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "38.1.2": {
+  "green": [
+   {
+    "q": "Outline two reasons why peasant farming produced so little in 1855.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Strips\n• Wooden plough\n• Fallow land\n• Few animals\n• Serf labour",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which collectivisation harmed farm output.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Animals killed\n• Best farmers exiled\n• Low pay\n• Bad planning\n• Famine",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two farming policies of Khrushchev.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Virgin Lands\n• Maize\n• MTS closed\n• Higher prices\n• Larger farms",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three dates in the history of feeding Russia between 1891 and 1982.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Famine 1891\n• Civil War famine 1921\n• Famine 1932\n• Famine 1946\n• Virgin Lands 1954\n• Imports 1963\n• US grain 1972\n• Food Programme 1982",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Russian grain exports grew before 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Railways\n• Taxes\n• Gold\n• Black earth\n• Vyshnegradsky",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was famine in 1921 to 1922.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Requisitioning\n• Drought\n• War\n• Less sown\n• Transport",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Soviet towns were usually fed before the villages.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Industry\n• Fear of unrest\n• Quotas\n• Rationing\n• Ideology",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the USSR had to buy grain from the West after 1963.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Harvests\n• Meat\n• Waste\n• Weak incentives\n• Oil money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Government policy did more harm than good to farming in Russia in the years 1855 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: requisitioning, collectives, maize\n• Against: Stolypin, NEP, investment\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Collectivisation was the main reason why the Soviet Union could not feed its people well.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: animals, incentives\n• Against: climate, planning, transport, older weakness\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "38.1.3": {
+  "green": [
+   {
+    "q": "Outline two reasons why Alexander II freed the serfs.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Defeat in the Crimean War\n• Fear of peasant revolt\n• Need for a modern army\n• Serfdom held back the economy\n• Moral arguments",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reforms made by Alexander II apart from Emancipation.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Zemstva, 1864\n• Law courts, 1864\n• Army, 1874\n• Education and censorship in the 1860s",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two problems with the Emancipation Edict.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Less land\n• Redemption payments\n• Mir\n• Nobles in debt\n• Unclear terms and riots",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three domestic reforms of Alexander II.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Emancipation, 1861\n• Zemstva and courts, 1864\n• Universities, 1863\n• Censorship, 1865\n• Towns, 1870\n• Army, 1874",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Emancipation of the serfs disappointed many Russians.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Peasants: less land, redemption payments, the mir\n• Nobles: loss of labour and debts\n• Radicals: too little\n• Unrest at Bezdna in 1861",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Alexander II's government became more cautious after 1866.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Karakozov\n• Tolstoy and Shuvalov\n• Student unrest\n• Poland\n• Family grief",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the zemstva were important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Schools\n• Clinics\n• Roads\n• Liberal ideas\n• Some local choice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the nobles were unhappy with Alexander II by 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lost labour\n• Debts\n• Less status\n• Not consulted\n• No assembly",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Fear of revolt was the main reason why Alexander II freed the serfs.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: peasant risings, \"from above\" speech\n• Against: Crimea, economy, morality, army\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the private diary of a landowner in Tula province, April 1856. \"The Tsar has spoken to the marshals of the nobility in Moscow. He says that it is better to end serfdom from above than to wait until it ends itself from below. My neighbours went pale. Half of them are in debt to the bank and have nothing but their serfs to pledge. One old general told me that we lost Sevastopol because God was angry with us. I think that we lost it because we had no railway. We shall talk about committees, write nothing, and hope that His Majesty forgets.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the Emancipation of the serfs and the attitude of the nobles to reform. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: fear of revolt from below\n• Crimea and lack of railways\n• The Tsar's own lead. Enquiry 2: shock\n• Debt secured on serfs\n• Plan to delay\n• Not all think alike. Origin: private and frank, but one province and one writer. Knowledge: Moscow speech of March 1856, Nazimov Rescript 1857, Editing Commissions",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.1.4": {
+  "green": [
+   {
+    "q": "Outline two reasons for discontent in Russia by 1904.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taxes\n• Land hunger\n• Long hours\n• No voice\n• Russification",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two results of the war with Japan for Russia.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Port Arthur lost\n• Fleet sunk\n• Prestige\n• Unrest\n• Costs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two powers that the Tsar kept under the Fundamental Laws.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Veto\n• Article 87\n• Ministers\n• Army\n• Right to dissolve",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events of 1905.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Bloody Sunday\n• Tsushima\n• Potemkin\n• August Manifesto\n• General strike\n• October Manifesto\n• Moscow Rising",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was a revolution in 1905.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War with Japan\n• Bloody Sunday\n• Peasant land hunger\n• Poor factory conditions\n• Liberal demands\n• National groups",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Nicholas II survived the 1905 Revolution.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• October Manifesto\n• Loyal army back from the Far East\n• Divided opponents\n• Force in Moscow\n• Foreign loan of 1906",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the war with Japan went so badly for Russia.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Distance\n• Railway\n• Commanders\n• Underrated Japan\n• Old ships",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the first Duma lasted only 73 days.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Ministers\n• Fundamental Laws\n• Kadets\n• Tsar's attitude",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Defeat by Japan was the main cause of the 1905 Revolution.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Port Arthur, Mukden, Tsushima, prices and shortages\n• Against: land hunger, working conditions, slump after 1900\n• Bloody Sunday as the trigger\n• Liberal demands already growing in 1904\n• Judgement: war exposed older problems",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the account of a St Petersburg metalworker, written down by a relative soon after January 1905. \"We put on our Sunday clothes. My wife carried an icon and the old men sang. We wanted to tell the Tsar about the eleven hours and the fines, and that the masters had sacked four men for joining Father Gapon's club. At the Narva Gate there were horsemen and then rifles. I heard a bugle, but nobody told us what it meant. After the first shots we thought that they were blanks. That night my father took the Tsar's picture off the wall.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the causes of the unrest in January 1905 and the reaction of the authorities. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: hours, fines, Putilov sackings\n• Loyal and religious mood\n• Faith in the Tsar. Enquiry 2: troops at the gates\n• Warning not understood\n• Live fire on a peaceful crowd\n• Loss of trust. Origin: an eyewitness, recorded soon after, but angry and seeing one place only. Knowledge: about 200 killed by most estimates\n• Tsar not in the city\n• Strikes spread",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.1.5": {
+  "green": [
+   {
+    "q": "Outline two reasons why Nicholas II was unpopular by the start of 1917.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• He was blamed for defeats after he took command in August 1915\n• He left Alexandra and Rasputin in charge at home\n• Food and fuel shortages and high prices\n• He would not work with the Duma or the Progressive Bloc",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the Petrograd Soviet limited the Provisional Government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Order No. 1 gave it control over soldiers\n• It had influence over railways, post and factories\n• Its support was needed for any major decision",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two promises made by Lenin in the April Theses.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• An end to the \"imperialist\" war\n• All power to the soviets\n• Land taken over for the peasants\n• No support for the Provisional Government",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three mistakes made by the Provisional Government.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Carried on with the war, with a failed offensive in June\n• Delayed land reform\n• Delayed elections to the Constituent Assembly\n• Armed the Bolsheviks in the Kornilov affair",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Nicholas II lost power in February 1917.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War: defeats, losses and the Tsar's own command\n• Food shortages and 1917 strikes\n• Garrison mutiny, the turning point\n• Generals and Duma leaders advised him to go\n• Long-term refusal to reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Provisional Government was weak from the start.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No election, so little right to rule\n• Shared power with the Soviet, Order No. 1\n• Split between liberals and socialists\n• Inherited war and economic collapse\n• No loyal police",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Kornilov affair helped the Bolsheviks.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Red Guards were given weapons\n• Prisoners were released\n• They seemed to be defenders of the revolution\n• Kerensky lost the trust of the army and the left\n• Majorities in the soviets followed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Constituent Assembly was closed in January 1918.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bolsheviks won about 175 of just over 700 seats\n• SRs were the largest party\n• Lenin said soviets were a higher form of democracy\n• A rival source of power\n• Little protest followed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Bolsheviks took power in October 1917 because nobody else was willing to defend the government.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: garrison, Kornilov affair, few defenders\n• Against: Lenin, Trotsky, slogans, planning\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a hospital nurse in Petrograd to her sister in the country, 12 January 1917. \"You ask if we have enough. I stood from five in the morning for black bread, and the shutters came down before I reached them. Flour is there, people say, but it is sitting in wagons near Moscow. The wounded talk openly now. A sergeant told the whole ward that the Empress telephones the Kaiser. Nobody told him to be quiet. Since Rasputin was killed the officers' wives say that everything will be better. The laundry women say that they killed the wrong man.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing conditions in Petrograd in the winter of 1916 to 1917 and attitudes to the Tsar and his government. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: queues, transport failure, rumours, shortages in the capital. Enquiry 2: open talk of treason, hatred of Alexandra, divided views by class. Origin: private letter by someone in daily contact with soldiers and staff\n• Repeats gossip, which is itself evidence of mood. Knowledge: Rasputin killed December 1916, Zemgor, inflation, February rising",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.1.6": {
+  "green": [
+   {
+    "q": "Outline two criticisms of Stalin in the Secret Speech.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cult of personality\n• Killing of loyal party members\n• Mistakes in 1941\n• Broke Lenin's rules of collective leadership",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three policies of Khrushchev at home.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Virgin Lands\n• Housing programme\n• Release of prisoners\n• Decentralised economic councils\n• Consumer goods\n• Campaign against religion",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two economic changes made by Khrushchev.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Virgin Lands\n• Maize\n• Regional councils\n• End of tractor stations\n• Seven-Year Plan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events of Khrushchev's years in power.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Secret Speech, 1956\n• Anti-Party Group, 1957\n• Sputnik, 1957\n• Seven-Year Plan, 1959\n• Gagarin, 1961\n• Novocherkassk, 1962\n• Fall, 1964",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Khrushchev made the Secret Speech in 1956.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• To break with terror\n• To weaken rivals close to Stalin\n• To answer returning prisoners\n• To renew faith in Lenin's party",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Virgin Lands scheme was launched.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Food shortages\n• Quick results\n• Volunteers' enthusiasm\n• Boosted his standing against Malenkov",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Anti-Party Group failed to remove Khrushchev.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Central Committee\n• Zhukov's planes\n• Regional support\n• Rivals tied to Stalin",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Secret Speech caused problems for the Soviet Union.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poland\n• Hungary\n• Georgia\n• China\n• Doubt in the party",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Khrushchev's agricultural policies were a failure in the years 1956 to 1961.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: maize, MTS, soil\n• Against: 1956 harvest, prices, rural incomes\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the private diary of a teacher in Sverdlovsk, a party member, March 1956. \"They locked the doors and read it to us for nearly three hours. No questions were allowed. An old man in front of me wept, and I could not tell for whom. My brother went in 1937, and in 1950 I taught my class to thank Stalin for their childhood. Now we learn that he signed the lists. Nobody read out the names of those who carried the lists to him. When it was over, the secretary told us not to discuss it in front of the pupils. On Monday his portrait was still on the wall.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reaction to the Secret Speech and the limits of de-Stalinisation. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: shock, grief, guilt\n• Personal losses\n• Different feelings. Enquiry 2: closed meeting, no questions, silence on others' guilt, portrait stays. Origin: private diary of a member who was present\n• One town, but honest about her own part. Knowledge: read at closed meetings\n• Khrushchev's own role in Ukraine\n• Releases\n• 1961",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.1.7": {
+  "green": [
+   {
+    "q": "Outline two reforms that Gorbachev made to the political system.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Glasnost\n• Contested elections 1989\n• End of Article 6\n• Office of President",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two economic problems that Gorbachev faced in 1985.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Slow growth\n• Arms spending\n• Oil price\n• Poor farming",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two republics where national movements were strong by 1990.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lithuania\n• Latvia\n• Estonia\n• Georgia\n• Ukraine\n• Armenia",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events of 1991 that led to the end of the USSR.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Vilnius\n• Yeltsin elected\n• August coup\n• Party banned\n• Ukraine's vote\n• Belovezha\n• Resignation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why perestroika failed to improve the economy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Half measures\n• Old system broken\n• Prices\n• Alcohol campaign\n• Officials' resistance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why nationalism grew in the Soviet republics after 1985.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Glasnost\n• 1939 pact\n• Chernobyl\n• Economy\n• Eastern Europe",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the coup of August 1991 failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poor plan\n• Yeltsin\n• Crowds\n• Army divided\n• Television",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Gorbachev lost support at home.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Queues\n• Hard-liners\n• Reformers\n• Vilnius\n• Never elected",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Gorbachev's economic policies were the main reason for the fall of the Soviet Union in 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: shortages, alcohol, half reform\n• Against: nationalism, glasnost, coup, Yeltsin\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the private diary of a Leningrad librarian, December 1990. \"Coupons for sugar, for soap and now for sausage, when there is any. In 1987 I cried with joy when we moved the forbidden books back to the open shelves. I would have followed Mikhail Sergeyevich anywhere. Today a man in the queue said that at least under Brezhnev there was something to buy, and the whole queue agreed. I said that under Brezhnev he would not have dared to say so. He replied that you cannot spread freedom on bread. The co-operative by the station has everything, at ten times the price.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effects of economic reform on daily life and changing attitudes to Gorbachev. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: rationing, shortages, high prices in co-operatives. Enquiry 2: early hope, freedom to read and speak, disappointment by 1990. Origin: private and thoughtful\n• An educated person who gained from glasnost, reporting others' views too. Knowledge: 500 Days dropped, Nobel Prize abroad, food coupons, Yeltsin's popularity",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "34.1.1": {
   "green": [
    {

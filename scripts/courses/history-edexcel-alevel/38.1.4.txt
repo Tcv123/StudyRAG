@@ -1,0 +1,48 @@
+# The Challenge to Autocracy, 1904 to 1906
+## green
+@2C.2.1.green 4-7,9,10,17-20
+@2C.2.2.green 5,6,15,16
+Which Russian port in China was attacked by Japan in February 1904? | Port Arthur | Vladivostok | Shanghai | Mukden
+What was the All-Russian Peasant Union, formed in 1905? | A body that called for land to be given to peasants | A bank that lent peasants money to buy their land | A police group that spied on the village communes | A church group that fed people during the famine
+Who were the Black Hundreds? | Violent supporters of the Tsar who attacked Jews and radicals | Sailors from the Black Sea fleet who led the 1905 mutinies | Rich merchants from Moscow who paid for the liberal press | Groups of peasants who seized noble land in the summer of 1905
+Which liberal party, led by Milyukov, was the largest in the first Duma? | The Kadets | The Octobrists | The Mensheviks | The Trudoviks
+Which treaty ended the Russo-Japanese War in September 1905? | Portsmouth | Paris | Berlin | Brest-Litovsk
+Who became prime minister in October 1905 and negotiated a huge French loan? | Sergei Witte | Peter Stolypin | Ivan Goremykin | Alexander Kerensky
+## amber
+@2C.2.1.amber 3-6,10,14,16-20
+@2C.2.2.amber 2,16,18
+What did Plehve hope that a short war with Japan would do? | Hold back the tide of revolution at home | Give Russia the wealth to end all taxes | Win the support of Britain and the USA | Replace the Tsar with a military leader
+What did Gapon's petition of January 1905 ask for? | Better pay and hours, and an elected assembly | The end of the monarchy and a workers' state | A new war to win back the lands lost to Japan | The handing over of all factories to the unions
+Why did the French loan of April 1906 matter? | It made the Tsar less dependent on the Duma | It paid for the peasants' land in full | It gave France control of the Russian army | It allowed Russia to go on fighting Japan
+How did the Fundamental Laws limit the new Duma? | The Tsar kept a veto and could rule by decree under Article 87 | The Tsar chose all its members and could end any of its debates | The Duma could discuss only farming and the running of schools | The Duma could meet only when the army council gave permission
+How did the State Council weaken the Duma after 1906? | Half its members were chosen by the Tsar, and it could block laws | All its members were peasants, and they refused to pass any laws | It was elected by the zemstva, and it took over the Duma's budget | It commanded the police, and it arrested deputies who spoke out
+Why did most deputies in the first Duma clash with the government? | They demanded land reform and ministers who answered to the Duma | They demanded a return to serfdom and the end of all local councils | They wanted to renew the war with Japan against the Tsar's wishes | They wanted Witte to become Tsar in the place of Nicholas II
+## red
+@2C.2.1.red 1,2,5-9
+@2C.2.2.red 9
+Which is the best argument that the Tsar was the real winner by the end of 1906? | He had kept the army, his veto and the right to dissolve the Duma | He had won back all of the land that Russia had lost to Japan | He had gained the loyal support of workers and peasants again | He had closed the Duma for ever and gone back to ruling alone
+Which is the best argument that autocracy had been weakened for good by 1906? | Parties, unions and an elected Duma now existed in law | Nicholas II had given up his right to choose ministers | The army had sworn an oath to the Duma and not the Tsar | Peasants had been given all of the nobles' land for free
+## w-green
+O4 | reasons for discontent in Russia by 1904. | Taxes; Land hunger; Long hours; No voice; Russification
+O4 | results of the war with Japan for Russia. | Port Arthur lost; Fleet sunk; Prestige; Unrest; Costs
+O4 | powers that the Tsar kept under the Fundamental Laws. | Veto; Article 87; Ministers; Army; Right to dissolve
+O6 | events of 1905. | Bloody Sunday; Tsushima; Potemkin; August Manifesto; General strike; October Manifesto; Moscow Rising
+## w-amber
+@2C.2.1.w-amber 1,2
+P10 | Explain why the war with Japan went so badly for Russia. | Distance; Railway; Commanders; Underrated Japan; Old ships
+P10 | Explain why the first Duma lasted only 73 days. | Land; Ministers; Fundamental Laws; Kadets; Tsar's attitude
+## w-red
+@2C.2.1.w-red 1
+V20 | the causes of the unrest in January 1905 and the reaction of the authorities ~ From the account of a St Petersburg metalworker, written down by a relative soon after January 1905. "We put on our Sunday clothes. My wife carried an icon and the old men sang. We wanted to tell the Tsar about the eleven hours and the fines, and that the masters had sacked four men for joining Father Gapon's club. At the Narva Gate there were horsemen and then rifles. I heard a bugle, but nobody told us what it meant. After the first shots we thought that they were blanks. That night my father took the Tsar's picture off the wall." | Enquiry 1: hours, fines, Putilov sackings; loyal and religious mood; faith in the Tsar. Enquiry 2: troops at the gates; warning not understood; live fire on a peaceful crowd; loss of trust. Origin: an eyewitness, recorded soon after, but angry and seeing one place only. Knowledge: about 200 killed by most estimates; Tsar not in the city; strikes spread
+## practice
+@2C.2.1.practice 2,6-8,10-15
+O4 | demands made by the liberals in 1904 and 1905. | Assembly; Civil rights; Rule of law; Free press; Wider vote
+O4 | ways in which peasants protested in 1905 and 1906. | Seized land; Burned manors; Cut timber; Refused rent; Peasant Union
+O6 | dates in the history of the Duma and the Tsar in 1905 and 1906. | August Manifesto; October Manifesto; French loan; Fundamental Laws; Duma opens; Duma dissolved; Vyborg; Stolypin
+P10 | Explain why Stolypin was made prime minister in 1906. | Order as governor; Firm; Loyal; Reform plans; Duma closed
+E25 | The Fundamental Laws of 1906 took back all that had been given in the October Manifesto. | For: veto, Article 87, State Council; Against: Duma, parties, press; Judgement
+E25 | Witte did more than anyone else to save the Tsar in the years 1905 to 1906. | For: Portsmouth, Manifesto, loan; Against: army, Durnovo, divided opposition; Judgement
+E25 | Bloody Sunday was the most important event of the years 1904 to 1906. | For: trust lost, strikes; Against: war, October strike, Manifesto; Judgement
+V20 | the impact of the October Manifesto and the divisions among the Tsar's opponents ~ From a letter by a lawyer in Moscow to a cousin in Kiev, late October 1905. "On Tuesday strangers kissed each other in the street. By Friday there was blood on the same stones. My friends in the zemstvo say that the fight is won and that we must now make the best of the Duma. The students spit when they hear this. They say that the Tsar has thrown us a bone and kept the whip. The workers at the railway shops have rifles, I am told. I confess that I begin to fear them more than I fear the police. I shall vote for the Kadets, if we are ever allowed to vote." | Enquiry 1: joy, then violence; hopes of the Duma; not trusted by all. Enquiry 2: liberals satisfied, students scornful, workers arming; middle-class fear of the left. Origin: private and frank; a professional man, so sees workers from outside. Knowledge: pogroms, Octobrists, St Petersburg Soviet, Moscow Rising
+V20 | peasant grievances and the methods used to restore order in 1905 to 1906 ~ From a report by an army officer to his general, Saratov province, winter 1905. "The manor had been burned before we came. The library was used to light the stoves. The peasants do not deny it. They say that the land is God's, and that they waited until the harvest was in. I had nineteen men flogged in front of the church and took hostages until the horses were returned. My own soldiers obeyed, but several come from villages like this one. I should not wish to use them here again in the spring." | Enquiry 1: land hunger; belief that land belongs to those who work it; planned timing. Enquiry 2: flogging, hostages, troops; doubts over the soldiers. Origin: internal report, so frank on methods, but a soldier's view. Knowledge: over 3,000 manors damaged; field courts martial 1906; redemption payments cancelled
+E25 | Nicholas II survived the crisis of 1905 to 1906 because of the loyalty of the army. | For: Moscow, punishment of villages; Against: Manifesto, divided opposition, loan; Judgement

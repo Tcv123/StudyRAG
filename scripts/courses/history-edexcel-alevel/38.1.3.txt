@@ -1,0 +1,43 @@
+# Alexander II and the Making of a Reformer, 1855 to 1870
+## green
+@history-ocr-alevel/Y318.5.green 1-7,12-14,16,17,19,20
+Which treaty ended the Crimean War in 1856? | The Treaty of Paris | The Treaty of Berlin | The Treaty of San Stefano | The Treaty of Vienna
+Which port fell to the British and French in September 1855? | Sevastopol | Odessa | Riga | Archangel
+Which member of the Tsar's family supported reform and modernised the navy? | Grand Duke Constantine | Grand Duke Sergei | Prince Lvov | Prince Potemkin
+In which year did Poland rise against Russian rule? | 1863 | 1855 | 1870 | 1848
+Which land did Russia sell to the USA in 1867? | Alaska | Finland | Sakhalin | Crimea
+In which year did the judicial reform bring in trial by jury? | 1864 | 1856 | 1870 | 1881
+## amber
+@history-ocr-alevel/Y318.5.amber 1-7,9,10,13-19
+What did Alexander II do for critics of the old regime in 1856? | He freed the surviving Decembrists from exile | He gave them seats in a new national parliament | He made them judges in the new jury courts | He paid them to leave for Britain or France
+Why did the Tsar have to push the nobles towards reform? | They sent in few plans and tried to keep the land | They wanted to give the serfs all the land at once | They refused to talk until Poland had been freed | They had already freed their serfs in most provinces
+How did the Polish rising of 1863 affect reform in Russia? | It strengthened conservatives and Russian nationalists | It forced the Tsar to grant a constitution to Russia | It persuaded the Tsar to end censorship of the press | It ended all debate about the power of the nobles
+What was the zemstvo voting system designed to do? | Give nobles far more seats than their numbers deserved | Give peasants a majority on every one of the councils | Give women who owned land the same vote as men | Give the governors the right to choose every member
+## red
+@history-ocr-alevel/Y318.5.red 1,2,4,6-9
+Which best explains why reform slowed after 1866? | The shooting strengthened ministers who already feared change | The Tsar had by then completed every reform that he had planned | The peasants asked the Tsar to bring back the old system | The great powers forced him to undo the reforms of 1861
+What did the new law courts show about the limits of autocracy? | Judges could act freely, yet the Tsar could still go round them | Judges had to obey the Tsar, since their posts could be sold | Juries could remove the Tsar's ministers, though few ever tried | Juries were chosen by the police, so every trial was fixed
+Which judgement on the years 1855 to 1870 is best supported? | Society was changed in depth while the Tsar's own power was not | The Tsar's own power was cut back while society stayed the same | Both society and the power of the Tsar were left as they had been | Both society and government were handed over to elected bodies
+## w-green
+@history-ocr-alevel/Y318.5.w-green 1-4
+## w-amber
+@history-ocr-alevel/Y318.5.w-amber 1,3,4
+P10 | Explain why the nobles were unhappy with Alexander II by 1870. | Lost labour; Debts; Less status; Not consulted; No assembly
+## w-red
+E25 | Fear of revolt was the main reason why Alexander II freed the serfs. | For: peasant risings, "from above" speech; Against: Crimea, economy, morality, army; Judgement
+V20 | the reasons for the Emancipation of the serfs and the attitude of the nobles to reform ~ From the private diary of a landowner in Tula province, April 1856. "The Tsar has spoken to the marshals of the nobility in Moscow. He says that it is better to end serfdom from above than to wait until it ends itself from below. My neighbours went pale. Half of them are in debt to the bank and have nothing but their serfs to pledge. One old general told me that we lost Sevastopol because God was angry with us. I think that we lost it because we had no railway. We shall talk about committees, write nothing, and hope that His Majesty forgets." | Enquiry 1: fear of revolt from below; Crimea and lack of railways; the Tsar's own lead. Enquiry 2: shock; debt secured on serfs; plan to delay; not all think alike. Origin: private and frank, but one province and one writer. Knowledge: Moscow speech of March 1856, Nazimov Rescript 1857, Editing Commissions
+## practice
+@history-ocr-alevel/Y318.5.practice 3,4,6,8,12,13,15
+O4 | weaknesses of Russia shown by the Crimean War. | No railway to the south; Old weapons; Serf army; Disease; Poor officers
+O6 | dates in the reign of Alexander II from 1855 to 1870. | Accession 1855; Treaty of Paris 1856; Emancipation 1861; University statute 1863; Zemstva and courts 1864; Karakozov 1866; Town councils 1870
+P10 | Explain why the shooting of 1866 mattered. | Shock; Tolstoy; Shuvalov; Censorship; Schools
+P10 | Explain why the reform of the universities caused problems for the government. | Self-government; Poor students; New ideas; Protests; Closed in 1866
+E25 | The Emancipation Edict created more problems than it solved. | For: redemption, land, mir; Against: freedom, new reforms, no great rising; Judgement
+E25 | The reforms of 1864 were more important than the Emancipation of 1861. | For: courts, zemstva; Against: 1861 made them needed, numbers affected; Judgement
+E25 | Alexander II had become an opponent of change by 1870. | For: Tolstoy, Shuvalov, press; Against: town councils 1870, army plans, courts kept; Judgement
+E25 | The Crimean War was the main reason for the reforms of the years 1855 to 1870. | For: army, railways, finance; Against: ideas, Tsar's character, peasants; Judgement
+E25 | Russia in 1870 was still in essence the Russia of 1855. | For: autocracy, nobles, poverty; Against: free peasants, juries, zemstva; Judgement
+@history-ocr-alevel/Y318.5.practice 17
+V20 | the way Emancipation was carried out and the reaction of the peasants ~ From a report to the governor by a peace mediator in Kazan province, summer 1861. "I read the statute aloud in eleven villages. In each they heard me in silence, and then asked when the real freedom would come. They will not believe that the Tsar means them to pay for land which they say has always been theirs. In one village a man who can read a little told them that the golden charter was being hidden by the nobles. I sent for the police, but no soldiers were needed. They have signed nothing. The work in the fields is being done slowly and badly." | Enquiry 1: read aloud by mediators; signed agreements; use of police. Enquiry 2: disbelief, rumours of a second freedom, refusal to sign, slow work, little violence. Origin: an official on the spot, reporting to his superior, so well informed but keen to seem in control. Knowledge: Bezdna, 1861; over a thousand disturbances; redemption over 49 years
+V20 | the work of the zemstva and the limits placed on them ~ From a letter by a doctor employed by a zemstvo, 1868. "We have opened a hospital with twelve beds, and a school where the priest's daughter teaches forty boys and a few girls. The peasants pay the most in rates and speak the least at the meetings, for they are afraid of the marshal in the chair. Last month we wished to write to the next province about the cattle disease. The governor forbade it. He says that we are here to mend bridges and not to form a parliament." | Enquiry 1: hospitals, schools, cattle disease, roads; trained staff. Enquiry 2: governor's veto, no links between provinces, noble control, peasants silent. Origin: private letter from an employee with inside knowledge, but likely to favour the zemstvo. Knowledge: statute of 1864, limits on taxes 1866, weighted voting
+E25 | The zemstva were the most promising of Alexander II's reforms in the years 1855 to 1870. | For: schools, health, elected; Against: governors, noble control, courts went further; Judgement

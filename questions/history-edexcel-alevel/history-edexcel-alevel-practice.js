@@ -4,6 +4,881 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
+ "38.1.1": {
+  "name": "Russia 1855–1991: The Changing Status of the Peasantry",
+  "questions": [
+   {
+    "q": "Outline two duties and limits that kept peasants tied to the mir.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Redemption\nShared tax\nPasses\nStrips\nFamily elders\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two punishments used against peasants under Stalin.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Exile\nCamps\nShooting\nFines\nBlacklisted villages\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two improvements in the status of collective farmers after 1953.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lower tax on plots\nHigher prices\nPensions 1964\nGuaranteed pay 1966\nPassports from 1974\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three groups in the Russian countryside between 1855 and 1930.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Serfs\nState peasants\nHousehold serfs\nKulaks\nPoor peasants\nLandless labourers\nNobles\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three laws that affected the status of peasants.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1861\n1889\n1906\n1917\n1921\n1932\n1935\n1964\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the famine of 1891 to 1892 hit the peasants so hard.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Drought\nTaxes\nExports\nNo reserves\nSlow relief\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why many peasants chose to stay in the commune after 1906.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Security\nCustom\nPoor soil\nFear\nWar\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why peasants rose against the communists in 1920 to 1921.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Requisitioning\nConscription\nFamine\nCheka\nTambov\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why private plots survived the whole Soviet period.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Food\nIncentive\nKolkhoz charter\nWeak farms\nReform in 1953\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Emancipation in 1861 did little to change the status of the peasantry.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: mir, redemption, courts\nAgainst: marriage, property, no sale of people\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Stolypin did more than any other minister or ruler to improve the status of peasants in the years 1855 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: choice, ownership, Land Bank\nAgainst: Alexander II, Lenin, Khrushchev\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The peasants gained more from the Bolsheviks than from the Tsars.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: land, literacy, NEP\nAgainst: requisitioning, collectives, 1861\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The New Economic Policy was the best time to be a peasant in the years 1855 to 1953.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: land, trade, calm\nAgainst: scissors crisis, poverty, insecurity\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Collectivisation was a return to serfdom.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: tied to the farm, unpaid work\nAgainst: schools, chances in towns, no private lord\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The state feared the peasants more than it helped them in the years 1855 to 1953.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Land Captains, Tambov, dekulakisation\nAgainst: Emancipation, Land Bank, schools\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The status of the peasantry was changed only when the state was weak or frightened.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1861, 1905, 1917, 1921\nAgainst: 1929, 1953\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The village commune did more harm than good to peasants in the years 1861 to 1930.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: strips, limits\nAgainst: security, shared land, 1917\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Changes after 1953 mattered little to the status of those who worked on the land.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no ownership, control\nAgainst: pensions, wages, passports\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Famine did more than law to shape the lives of Russian peasants in the years 1891 to 1953.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1891, 1921, 1932, 1946\nAgainst: 1906, 1917, 1929\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The status of peasants in 1991 was very different from that of 1855.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: citizens, passports, pay\nAgainst: no land of their own, state control, low standing\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "38.1.2": {
+  "name": "Russia 1855–1991: Farming Output and Feeding the People",
+  "questions": [
+   {
+    "q": "Outline two problems of gentry estates after 1861.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Debts\nLabour\nLow prices\nLand sold\nOld methods\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why food rotted before it reached Soviet shops.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Roads\nStorage\nRailways\nLate harvests\nTheft\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two signs that diets improved between 1953 and 1980.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "More meat\nMore milk\nSubsidised bread\nFruit\nEnd of famine\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three famines and food shortages between 1891 and 1991.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1891\n1917\n1921\n1932\n1941\n1946\n1963\n1990\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Virgin Lands scheme began well.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "New soil\nRain in 1956\nVolunteers\nMachines\nLarge areas\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why private plots produced so much.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Own benefit\nVegetables and milk\nMarkets\nCare\nBetter prices\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why heavy spending under Brezhnev brought poor results.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Waste\nLow skills\nPrices\nFertiliser misused\nOld system\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Stolypin hoped to raise output by breaking up the commune.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Strips\nOwnership\nLoans\nNew methods\nStrong farmers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Farming in Russia made steady progress in the years 1861 to 1914.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: output, exports, Siberia\nAgainst: 1891, strips, uneven gains\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The famine of 1932 to 1933 was the worst result of government farming policy in the years 1855 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: deaths, Ukraine, exports\nAgainst: 1921, 1946\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Khrushchev did more than any other ruler to feed the Soviet people.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Virgin Lands, prices, meat\nAgainst: maize, 1963, NEP\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Lack of incentive was the main reason why Russian farming was weak in the years 1855 to 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: serfs, workdays, plots\nAgainst: climate, machines, transport\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Railways did more than reform to improve the food supply before 1917.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: markets, Siberia\nAgainst: Stolypin, 1861, 1916 breakdown\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The state cared more about controlling grain than about growing it.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: requisitioning, quotas, exports\nAgainst: Virgin Lands, 1982, Land Bank\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Soviet farming had failed by 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: imports, waste, shortages\nAgainst: no famine, better diet, higher output\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Machines made little difference to farming in Russia before 1953.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: sokha, broken tractors, dead horses\nAgainst: MTS, southern estates\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Climate mattered more than politics in causing famine in Russia.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1891, 1921, 1946 droughts\nAgainst: exports, seizures, 1932\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The New Economic Policy showed that Russia could feed itself without force.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: recovery by 1926\nAgainst: grain crisis of 1927, scissors\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Gorbachev inherited a farming problem that no Soviet leader had been able to solve.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Virgin Lands, Brezhnev's spending\nAgainst: improved diets, his own mistakes\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The people of the towns gained at the expense of the countryside in the years 1891 to 1964.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: exports, quotas, 1932\nAgainst: urban hunger, 1953 prices\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "38.1.3": {
+  "name": "Russia 1855–1991: Alexander II and Reform, 1855–70",
+  "questions": [
+   {
+    "q": "Outline two features of the Emancipation Edict of 1861.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Personal freedom\nLand given through the mir\nRedemption payments over 49 years\nTwo-year period of change\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two weaknesses of the zemstva.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Nobles dominated\nGovernors could block decisions\nFew powers over police or taxes\nNot set up in all areas\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Crimean War was important to Russia.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Showed weakness of army and transport\nHarmed prestige\nPeasant unrest\nOpened the way to reform\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the judicial reforms mattered.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Juries and open trials\nTrained lawyers\nVera Zasulich found not guilty in 1878\nLater limits show the fear of independence\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why many nobles disliked the reforms.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Lost labour\nDebts\nZemstva with other classes\nCourts\nNo assembly in return\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two limits on the reforms of the 1860s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mir\nGovernors' power\nNo national assembly\nPolitical trials\nCensorship kept\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "\"Alexander II was forced into reform against his will.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: defeat, unrest\nAgainst: own decision, pressed nobles, aunt and brother\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two weaknesses of Russia shown by the Crimean War.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "No railway to the south\nOld weapons\nSerf army\nDisease\nPoor officers\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three dates in the reign of Alexander II from 1855 to 1870.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Accession 1855\nTreaty of Paris 1856\nEmancipation 1861\nUniversity statute 1863\nZemstva and courts 1864\nKarakozov 1866\nTown councils 1870\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the shooting of 1866 mattered.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Shock\nTolstoy\nShuvalov\nCensorship\nSchools\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the reform of the universities caused problems for the government.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Self-government\nPoor students\nNew ideas\nProtests\nClosed in 1866\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Emancipation Edict created more problems than it solved.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: redemption, land, mir\nAgainst: freedom, new reforms, no great rising\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The reforms of 1864 were more important than the Emancipation of 1861.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: courts, zemstva\nAgainst: 1861 made them needed, numbers affected\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Alexander II had become an opponent of change by 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Tolstoy, Shuvalov, press\nAgainst: town councils 1870, army plans, courts kept\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Crimean War was the main reason for the reforms of the years 1855 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: army, railways, finance\nAgainst: ideas, Tsar's character, peasants\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Russia in 1870 was still in essence the Russia of 1855.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: autocracy, nobles, poverty\nAgainst: free peasants, juries, zemstva\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The nobles lost more than the peasants from Emancipation.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Nobles: land, debts\nPeasants: payments, mir, less land\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report to the governor by a peace mediator in Kazan province, summer 1861. \"I read the statute aloud in eleven villages. In each they heard me in silence, and then asked when the real freedom would come. They will not believe that the Tsar means them to pay for land which they say has always been theirs. In one village a man who can read a little told them that the golden charter was being hidden by the nobles. I sent for the police, but no soldiers were needed. They have signed nothing. The work in the fields is being done slowly and badly.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the way Emancipation was carried out and the reaction of the peasants. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: read aloud by mediators\nSigned agreements\nUse of police. Enquiry 2: disbelief, rumours of a second freedom, refusal to sign, slow work, little violence. Origin: an official on the spot, reporting to his superior, so well informed but keen to seem in control. Knowledge: Bezdna, 1861\nOver a thousand disturbances\nRedemption over 49 years\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a doctor employed by a zemstvo, 1868. \"We have opened a hospital with twelve beds, and a school where the priest's daughter teaches forty boys and a few girls. The peasants pay the most in rates and speak the least at the meetings, for they are afraid of the marshal in the chair. Last month we wished to write to the next province about the cattle disease. The governor forbade it. He says that we are here to mend bridges and not to form a parliament.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the work of the zemstva and the limits placed on them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: hospitals, schools, cattle disease, roads\nTrained staff. Enquiry 2: governor's veto, no links between provinces, noble control, peasants silent. Origin: private letter from an employee with inside knowledge, but likely to favour the zemstvo. Knowledge: statute of 1864, limits on taxes 1866, weighted voting\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "\"The zemstva were the most promising of Alexander II's reforms in the years 1855 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: schools, health, elected\nAgainst: governors, noble control, courts went further\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "38.1.4": {
+  "name": "Russia 1855–1991: The Challenge to Autocracy, 1904–06",
+  "questions": [
+   {
+    "q": "Outline two promises made in the October Manifesto.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Freedom of speech, assembly and conscience\nAn elected duma\nNo law without the duma's consent\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which Nicholas II regained control in late 1905.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "October Manifesto to win over liberals\nArrest of the St Petersburg Soviet\nTroops crushed the Moscow Rising\nRedemption payments cancelled\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three features of the St Petersburg Soviet of 1905.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Elected by workers in factories\nOrganised strikes\nPrinted its own newspaper\nLasted about fifty days before the arrests\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the October Manifesto split the opposition.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Moderate liberals, the Octobrists, were satisfied\nKadets wanted more but feared disorder\nWorkers and socialists wanted social change\nSo the Tsar could isolate the Soviet\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Witte's policies caused discontent.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "High indirect taxes\nGrain exports\nBad conditions in fast-growing cities\nDependence on foreign loans and the slump after 1900\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the army stayed loyal in 1905.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Most mutinies were small\nTroops came home from the east with better pay and conditions\nPeasant soldiers had little link with city workers\nPeace with Japan came before October\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The 1905 Revolution failed because the opposition was divided.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: aims of liberals, workers, peasants\nManifesto split them\nAgainst: army stayed loyal\nConcessions\nTiming of peace\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The 1905 Revolution changed nothing of importance.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Fundamental Laws, 1907, repression\nAgainst: Duma, legal parties and unions, redemption payments ended, lost trust\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Nicholas II himself was the main reason for opposition to Tsarism in the years 1894 to 1905.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: \"senseless dreams\", advice of Pobedonostsev, Bloody Sunday\nAgainst: economic change, land, minorities, ideas\nSystem or man\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The peasants were a greater threat to the Tsar than the workers in the years 1894 to 1905.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Peasants: numbers, 1902 risings, land seizures in 1905\nWorkers: strikes, Soviet, Moscow Rising, in the capital\nLinks\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two demands made by the liberals in 1904 and 1905.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Assembly\nCivil rights\nRule of law\nFree press\nWider vote\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which peasants protested in 1905 and 1906.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Seized land\nBurned manors\nCut timber\nRefused rent\nPeasant Union\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three dates in the history of the Duma and the Tsar in 1905 and 1906.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "August Manifesto\nOctober Manifesto\nFrench loan\nFundamental Laws\nDuma opens\nDuma dissolved\nVyborg\nStolypin\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Stolypin was made prime minister in 1906.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Order as governor\nFirm\nLoyal\nReform plans\nDuma closed\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Fundamental Laws of 1906 took back all that had been given in the October Manifesto.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: veto, Article 87, State Council\nAgainst: Duma, parties, press\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Witte did more than anyone else to save the Tsar in the years 1905 to 1906.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Portsmouth, Manifesto, loan\nAgainst: army, Durnovo, divided opposition\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Bloody Sunday was the most important event of the years 1904 to 1906.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: trust lost, strikes\nAgainst: war, October strike, Manifesto\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a lawyer in Moscow to a cousin in Kiev, late October 1905. \"On Tuesday strangers kissed each other in the street. By Friday there was blood on the same stones. My friends in the zemstvo say that the fight is won and that we must now make the best of the Duma. The students spit when they hear this. They say that the Tsar has thrown us a bone and kept the whip. The workers at the railway shops have rifles, I am told. I confess that I begin to fear them more than I fear the police. I shall vote for the Kadets, if we are ever allowed to vote.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the impact of the October Manifesto and the divisions among the Tsar's opponents. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: joy, then violence\nHopes of the Duma\nNot trusted by all. Enquiry 2: liberals satisfied, students scornful, workers arming\nMiddle-class fear of the left. Origin: private and frank\nA professional man, so sees workers from outside. Knowledge: pogroms, Octobrists, St Petersburg Soviet, Moscow Rising\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a report by an army officer to his general, Saratov province, winter 1905. \"The manor had been burned before we came. The library was used to light the stoves. The peasants do not deny it. They say that the land is God's, and that they waited until the harvest was in. I had nineteen men flogged in front of the church and took hostages until the horses were returned. My own soldiers obeyed, but several come from villages like this one. I should not wish to use them here again in the spring.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing peasant grievances and the methods used to restore order in 1905 to 1906. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: land hunger\nBelief that land belongs to those who work it\nPlanned timing. Enquiry 2: flogging, hostages, troops\nDoubts over the soldiers. Origin: internal report, so frank on methods, but a soldier's view. Knowledge: over 3,000 manors damaged\nField courts martial 1906\nRedemption payments cancelled\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "\"Nicholas II survived the crisis of 1905 to 1906 because of the loyalty of the army.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Moscow, punishment of villages\nAgainst: Manifesto, divided opposition, loan\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "38.1.5": {
+  "name": "Russia 1855–1991: The Bolshevik Revolution, 1916–18",
+  "questions": [
+   {
+    "q": "Outline two reasons for the strikes in Petrograd in February 1917.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bread shortages and rumours of rationing\nLock-out at the Putilov works\nInternational Women's Day march\nHigh prices and long hours\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two groups that supported the Bolsheviks by October 1917.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Factory workers in Petrograd and Moscow\nSoldiers and sailors, such as those from Kronstadt\nRed Guards\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two things that the Bolsheviks did in the first weeks after October 1917.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Decree on Peace\nDecree on Land\nSet up Sovnarkom\nClosed hostile newspapers\nSet up the Cheka in December\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three reasons why soldiers stopped obeying their officers in 1917.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Order No. 1\nHeavy losses and the failed June offensive\nHope of land at home\nBolshevik propaganda for peace\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three roles played by Trotsky in 1917.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Chairman of the Petrograd Soviet\nLed the Military Revolutionary Committee\nPlanned the takeover of key points\nPowerful speaker\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Petrograd garrison mattered so much in 1917.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mutiny in February ended tsarist power\nOrder No. 1\nRefused to leave for the front in October\nBacked the MRC\nFew defended the Winter Palace\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Lenin's return in April 1917 was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ended support for the Provisional Government\nApril Theses\nClear promises\nPushed for action in October\nBut support was still small at first\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Provisional Government did not end the war.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Promises to the Allies and need for loans\nFear of harsh German terms\nHope that victory would unite Russia\nBelief in defending the revolution\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Lenin's leadership was the main reason for the Bolshevik seizure of power in October 1917.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: April Theses, pressure on the Central Committee\nAgainst: Trotsky's planning\nGovernment mistakes\nKornilov\nWar\nPopular support in the soviets\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The October Revolution was a coup by a small minority.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: small numbers, planned by the MRC, timed before the Congress\nLow resistance\nAgainst: soviet majorities, workers and soldiers, peasants acting for themselves\nJudgement: a planned takeover in a popular revolution\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The February Revolution was a spontaneous rising.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: leaders abroad, bread, Women's Day\nAgainst: experienced workers and strike leaders\nDuma politicians and generals shaped the outcome\nJudgement: unplanned at the start, but shaped by elites\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Explain why the Bolsheviks signed the Treaty of Brest-Litovsk.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No army\nGerman advance\nPromise of peace\nLenin's threat to resign\nHope of revolution in Germany\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three dates in the revolution between 1916 and 1918.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Brusilov 1916\nRasputin killed\nFebruary 1917\nApril Theses\nJuly Days\nKornilov\nOctober\nAssembly closed\nBrest-Litovsk\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "\"The Tsar's own mistakes were the main reason for his fall in February 1917.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: command, Alexandra, refused reform\nAgainst: war, food, garrison\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Bolsheviks ruled by force from the start.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Cheka, Assembly closed, press decree\nAgainst: land and peace decrees, Left SRs, soviets\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The decision to go on with the war destroyed the Provisional Government.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: June offensive, desertion\nAgainst: land, Kornilov, dual authority\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The closing of the Constituent Assembly was more important than the October Revolution in making a dictatorship.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: elections ignored\nAgainst: October first, Cheka, Civil War\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Brest-Litovsk was a price worth paying.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: survival, time\nAgainst: land, grain, Left SRs, Civil War\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by a government commissar with the army, September 1917. \"Since the business with Kornilov no officer can give an order without a vote. The men do not ask who will win the war. They ask when the land will be shared out, and whether they will be home for it. The Bolshevik papers come up with the bread wagons, and ours do not come at all. I spoke for an hour about the Constituent Assembly. A private replied that he had been hearing about it since March. The committee thanked me politely and voted for peace.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the weakness of the Provisional Government and the appeal of the Bolsheviks to soldiers. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: authority lost after Kornilov\nDelay over the Assembly and land\nPoor propaganda. Enquiry 2: peace, land, newspapers reaching the front. Origin: a government official admitting failure in private, so convincing\nOne unit only. Knowledge: Order No. 1, June offensive, desertion, Peace, Land, Bread\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From the diary of a member of the Constituent Assembly from the SR Party, 6 January 1918. \"It lasted for one day. We passed a law on the land with rifles pointing at us from the gallery. At about four in the morning a sailor came up to the chairman and said that the guard was tired. The hall was locked when we returned. Yesterday a crowd that marched for us was fired on, as the Tsar's men fired in 1905. My colleagues talk of going to the Volga. I asked who would follow us there. The villages have the land already, and that is all that they wanted from us.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing how the Bolsheviks used power in early 1918 and the reaction of their opponents. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: armed men in the hall\nDoors locked\nCrowd fired on. Enquiry 2: shock, comparison with 1905, plans to resist, doubts about support. Origin: written at once by a participant, but a defeated opponent. Knowledge: SR victory in the election, Cheka, Left SRs, Komuch on the Volga\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.1.6": {
+  "name": "Russia 1855–1991: Khrushchev and De-Stalinisation, 1956–61",
+  "questions": [
+   {
+    "q": "Outline two successes of Khrushchev's economic policy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Higher grain harvests in the mid-1950s\nHousing\nSpace programme\nMore consumer goods and pensions\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two signs of the Thaw in culture.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Solzhenitsyn published in 1962\nForeign visitors and the 1957 youth festival\nFewer writers arrested\nWestern films and music\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Virgin Lands scheme ran into trouble.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Soil\nClimate\nPoor storage\nNo rest for land\nToo few experts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Khrushchev attacked the Church.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ideology\nBreak with Stalin's wartime deal\nEducation\nEasy target for party support\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why cultural freedom went up and down under Khrushchev.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Hungary\nParty critics\nHis own taste\nUse against Stalin\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Secret Speech was the most important event of Khrushchev's years in power.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ended terror, satellites\nAgainst: 1957, 1962, economic change\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Khrushchev's economic policies failed.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: farming, targets\nAgainst: housing, space, incomes\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"De-Stalinisation was a weapon against Khrushchev's rivals and not a policy of principle.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: timing, Molotov\nAgainst: releases, risk, 1961\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Khrushchev was a true believer in communism.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: promises for 1980, Church, equality\nAgainst: practical changes, own survival\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline three events between 1956 and 1961.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Secret Speech\nHungary\nAnti-Party Group\nSputnik\nMTS closed\nSeven-Year Plan\nGagarin\nParty Programme\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two limits of cultural freedom in the years 1956 to 1961.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Pasternak\nCensorship\nParty unions\nChurch\nTrials of poets\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two results of the closing of the MTS in 1958.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Farm debts\nMachines broken\nMechanics left\nFewer small farms\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "\"Khrushchev's defeat of the Anti-Party Group mattered more than the Secret Speech.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: control, new men\nAgainst: end of the cult, releases, impact abroad\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Khrushchev improved the lives of the peasants more than those of town workers in the years 1956 to 1961.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prices, plots, incomes\nAgainst: flats, pensions, shorter hours\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Thaw was over by 1961.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Pasternak, churches, parasite law\nAgainst: 1961 congress, Stalin's body moved, new poets\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Decentralisation was a bold idea that was badly carried out.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: regional councils, confusion\nAgainst: aimed at rivals, some local gains\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"By 1961 Khrushchev had broken with Stalin but not with Stalinism.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: one party, plans, censorship\nAgainst: end of terror, consumer goods\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter home by a young volunteer on a state farm in Kazakhstan, September 1956. \"Mama, you will have seen us in the newsreel. The grain is higher than my belt and we work until we fall over. There are heaps of it lying by the railway, under the sky, because there is no store and there are no sacks. It rained on Tuesday. We are eleven to a tent, and there is one stove. The director promises us huts before the snow. Half of the boys who came in spring have gone home. I shall stay, because they gave me a medal and because I do not wish to say that you were right.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the success of the Virgin Lands scheme and the conditions faced by those who worked there. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: huge harvest, but grain wasted for lack of stores and transport. Enquiry 2: tents, long hours, many leaving, pride and rewards. Origin: private letter by a participant\nKeen but honest\nOne farm in the best year. Knowledge: 300,000 volunteers\nRecord harvest of 1956\nDust storms by the early 1960s\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a factory worker to a Moscow newspaper, 1960, marked by the editor \"Not for printing. Forward to the district committee\". \"We moved in June from one room to two, with a bath and our own front door. My wife cried. We are grateful to the party. But the lift has not worked since the day it was opened, and there is no shop within three kilometres. Meat has been on sale twice since New Year. We read that we shall overtake America in meat and milk. My mates ask whether the Americans know that they are in a race.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing improvements in living standards under Khrushchev and the attitude of the authorities to complaints. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: private flat, bath\nBut shops, meat and quality poor. Enquiry 2: letters read but not printed\nPassed to the party\nJokes a risk. Origin: ordinary worker, both grateful and critical\nEditor's note is valuable in itself. Knowledge: khrushchevki, Seven-Year Plan, 1957 slogan on meat and milk\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Explain why Khrushchev replaced ministries with regional councils in 1957.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Waste\nLocal knowledge\nRivals in Moscow\nSpeed\nParty control\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ]
+ },
+ "38.1.7": {
+  "name": "Russia 1855–1991: Gorbachev and the End of the USSR, 1985–91",
+  "questions": [
+   {
+    "q": "Outline two results of the Chernobyl disaster.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths and sickness\nHuge cost\nShowed secrecy\nPushed glasnost\nAnger in Ukraine and Belarus\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why the republics wanted independence.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Memory of 1940\nLanguage\nEconomy\nExample of 1989\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of the elections of March 1989.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Choice of candidates\nSeats kept for the party\nLeading officials beaten\nDebates on television\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two weaknesses of the Soviet economy that reform did not solve.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Prices\nQuality\nFarming\nArms burden\nShortages\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three stages in Gorbachev's reforms.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Uskoreniye 1985\nGlasnost 1986\nState Enterprise 1987\nCooperatives 1988\nElections 1989\nEnd of Article 6 in 1990\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three differences between Gorbachev and Yeltsin by 1991.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Reform or end communism\nElected or not\nUnion or Russia\nSlow or fast market\nParty member or not\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three explanations that historians give for the fall of the USSR.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Economy\nGorbachev\nNationalism\nEastern Europe\nYeltsin\nCold War pressure\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Gorbachev introduced glasnost.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Win support\nBeat resistance\nChernobyl\nLearn the truth\nImage abroad\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Gorbachev found it hard to reform the Communist Party.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Officials' privileges\nHard-liners\nHe was its leader\nElections\nSplits\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the loss of Eastern Europe weakened the USSR.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prestige\nExample\nArmy anger\nTrade lost\nNo use of force\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Yeltsin became so popular.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Attacked privileges\nExpelled from Politburo\nElections\nAugust 1991\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Communist Party lost its authority.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Glasnost on its past\nElections\nArticle 6\nMembers left\nCoup\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Gorbachev's reforms were bound to fail.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: contradictions, officials, economy\nAgainst: choices, prices, timing\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The coup of August 1991 was the main reason for the end of the USSR.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: party banned, republics leave\nAgainst: economy, nationalism, 1990\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Gorbachev was a more important figure than Yeltsin in the fall of the USSR.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Gorbachev: reforms, no force\nYeltsin: Russia, 1991\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The arms race did more than anything else to weaken the Soviet Union.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 15 per cent or more, technology\nAgainst: planning, farming, politics\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Soviet Union could have survived without the coup of August 1991.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: March vote, union treaty\nAgainst: Baltics, Yeltsin, economy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a student in Moscow to a friend in Perm, 24 August 1991. \"We sat on the barricade for two nights in the rain. The tank crews were boys of our own age. Somebody's grandmother gave them soup and asked if they were going to shoot her. By the second night some of them had painted out the numbers on their tanks, and others had turned their guns the other way. On television the plotters' hands were shaking. Then Gorbachev came back from the Crimea and spoke about renewing the party. We looked at each other. He had come home to a different country, and nobody had told him.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the failure of the August coup and the position of Gorbachev after it. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: crowds, soldiers unwilling to fire, weak plotters. Enquiry 2: out of touch, still defending the party, power moved to Yeltsin. Origin: eyewitness on the barricade, soon after\nYoung and hopeful, so not typical of the whole USSR. Knowledge: White House, Yeltsin on the tank, party suspended, resignation as General Secretary on 24 August\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From the account of a radio engineer in Vilnius, recorded for a Lithuanian archive in 1992. \"In August 1989 I held a stranger's hand on the road to Riga, and the line went on farther than I could see. We were not angry then. We sang. In January 1991 I was at the television tower when the tanks came. The loudspeaker told us that power had passed to a committee, but nobody knew the names of its members. A girl near me went under the tracks. In Moscow they said that Gorbachev had been asleep and had known nothing. Either he lied, or he was no longer in charge. For us it came to the same thing.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the growth of nationalism in the republics and the response of the Soviet government. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: Baltic Way, peaceful mass movement, song\nHarder after January 1991. Enquiry 2: force, secret committee, denial of blame, loss of trust. Origin: eyewitness, recorded soon after for a national archive, so strong feeling and patriotic purpose. Knowledge: 14 deaths at Vilnius, independence declared March 1990, blockade, 1940\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Outline two groups that opposed Gorbachev by 1991.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Hard-liners\nArmy officers\nNationalists\nYeltsin's supporters\nMiners\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   }
+  ]
+ },
  "34.1.1": {
   "name": "Industry and Society: Adult Working Lives",
   "questions": [

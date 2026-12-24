@@ -1,0 +1,37 @@
+# The Bolshevik Revolution, 1916 to 1918
+## green
+@history-aqa-alevel/2N.1.green 2-10,13,16-19
+@2C.2.4.green 1-3
+What was the Brusilov Offensive of 1916? | A Russian attack that broke the Austrian lines at great cost | A strike by engineers that closed the Petrograd arms works | A German advance that reached the edge of Petrograd itself | A campaign by the Duma to remove Rasputin from the court
+Who asked in the Duma in November 1916, "Is this stupidity or is it treason?" | Pavel Milyukov | Alexander Guchkov | Vladimir Lenin | Mikhail Rodzianko
+What new capital did the Bolsheviks choose in March 1918? | Moscow | Kiev | Minsk | Kazan
+## amber
+@history-aqa-alevel/2N.1.amber 2-7,11,12,14-17,19
+@2C.2.4.amber 1-3
+@2C.2.3.amber 13,14
+How did the Germans help Lenin to get back to Russia in April 1917? | They let him cross Germany in a sealed train | They sent him by warship to the port of Riga | They gave him an army of freed prisoners of war | They signed a secret peace with the Tsar's family
+How many seats did the Bolsheviks win in the Constituent Assembly elections? | About a quarter, well behind the SRs | About two thirds, well ahead of the SRs | Almost none, since they were banned | Exactly half, sharing power with the Kadets
+## red
+@history-aqa-alevel/2N.1.red 1,3-6,8,10
+Why did the events of 1916 matter so much for February 1917? | Defeat, prices and scandal lost the Tsar even his natural allies | Victory made the Tsar too confident to notice the bread queues | The Bolsheviks won control of the Duma and the War Ministry | The peasants rose and drove the nobles off most of their land
+How did the Bolsheviks make their power safer by March 1918? | Popular decrees, a secret police and peace at a very high price | Free elections, a coalition of all parties and a victory in war | The return of the Tsar, a new Duma and an alliance with France | A national vote, the end of censorship and help from Britain
+Which is the best judgement on Brest-Litovsk? | A humiliating peace that bought the new regime time to survive | A fair peace that left Russia's western lands as they had been | A brilliant peace that won Russia new land in Poland and Ukraine | A useless peace, since Germany took Moscow within a few weeks
+## w-green
+@history-aqa-alevel/2N.1.w-green 1-4
+## w-amber
+@history-aqa-alevel/2N.1.w-amber 1,2,4
+@2C.2.4.w-amber 4
+## w-red
+E25 | The Bolsheviks took power in October 1917 because nobody else was willing to defend the government. | For: garrison, Kornilov affair, few defenders; Against: Lenin, Trotsky, slogans, planning; Judgement
+V20 | conditions in Petrograd in the winter of 1916 to 1917 and attitudes to the Tsar and his government ~ From a letter by a hospital nurse in Petrograd to her sister in the country, 12 January 1917. "You ask if we have enough. I stood from five in the morning for black bread, and the shutters came down before I reached them. Flour is there, people say, but it is sitting in wagons near Moscow. The wounded talk openly now. A sergeant told the whole ward that the Empress telephones the Kaiser. Nobody told him to be quiet. Since Rasputin was killed the officers' wives say that everything will be better. The laundry women say that they killed the wrong man." | Enquiry 1: queues, transport failure, rumours, shortages in the capital. Enquiry 2: open talk of treason, hatred of Alexandra, divided views by class. Origin: private letter by someone in daily contact with soldiers and staff; repeats gossip, which is itself evidence of mood. Knowledge: Rasputin killed December 1916, Zemgor, inflation, February rising
+## practice
+@history-aqa-alevel/2N.1.practice 1-3,5,7-10,13-15
+P10 | Explain why the Bolsheviks signed the Treaty of Brest-Litovsk. | No army; German advance; Promise of peace; Lenin's threat to resign; Hope of revolution in Germany
+O6 | dates in the revolution between 1916 and 1918. | Brusilov 1916; Rasputin killed; February 1917; April Theses; July Days; Kornilov; October; Assembly closed; Brest-Litovsk
+E25 | The Tsar's own mistakes were the main reason for his fall in February 1917. | For: command, Alexandra, refused reform; Against: war, food, garrison; Judgement
+E25 | The Bolsheviks ruled by force from the start. | For: Cheka, Assembly closed, press decree; Against: land and peace decrees, Left SRs, soviets; Judgement
+E25 | The decision to go on with the war destroyed the Provisional Government. | For: June offensive, desertion; Against: land, Kornilov, dual authority; Judgement
+E25 | The closing of the Constituent Assembly was more important than the October Revolution in making a dictatorship. | For: elections ignored; Against: October first, Cheka, Civil War; Judgement
+E25 | Brest-Litovsk was a price worth paying. | For: survival, time; Against: land, grain, Left SRs, Civil War; Judgement
+V20 | the reasons for the weakness of the Provisional Government and the appeal of the Bolsheviks to soldiers ~ From a report by a government commissar with the army, September 1917. "Since the business with Kornilov no officer can give an order without a vote. The men do not ask who will win the war. They ask when the land will be shared out, and whether they will be home for it. The Bolshevik papers come up with the bread wagons, and ours do not come at all. I spoke for an hour about the Constituent Assembly. A private replied that he had been hearing about it since March. The committee thanked me politely and voted for peace." | Enquiry 1: authority lost after Kornilov; delay over the Assembly and land; poor propaganda. Enquiry 2: peace, land, newspapers reaching the front. Origin: a government official admitting failure in private, so convincing; one unit only. Knowledge: Order No. 1, June offensive, desertion, Peace, Land, Bread
+V20 | how the Bolsheviks used power in early 1918 and the reaction of their opponents ~ From the diary of a member of the Constituent Assembly from the SR Party, 6 January 1918. "It lasted for one day. We passed a law on the land with rifles pointing at us from the gallery. At about four in the morning a sailor came up to the chairman and said that the guard was tired. The hall was locked when we returned. Yesterday a crowd that marched for us was fired on, as the Tsar's men fired in 1905. My colleagues talk of going to the Volga. I asked who would follow us there. The villages have the land already, and that is all that they wanted from us." | Enquiry 1: armed men in the hall; doors locked; crowd fired on. Enquiry 2: shock, comparison with 1905, plans to resist, doubts about support. Origin: written at once by a participant, but a defeated opponent. Knowledge: SR victory in the election, Cheka, Left SRs, Komuch on the Volga

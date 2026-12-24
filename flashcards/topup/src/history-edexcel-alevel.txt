@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 38.1.1
+What was a serf? ~~ A peasant owned by a landowner.
+What was the mir? ~~ The village commune.
+What were redemption payments? ~~ Yearly payments by peasants for their land.
+Which law gave Russian serfs their freedom? ~~ The Emancipation Edict of 1861.
+What was barshchina? ~~ Labour that a serf owed on the lord's land.
+What was obrok? ~~ Rent paid by a serf in money or goods.
+Who were state peasants? ~~ Peasants who lived on land owned by the state.
+What was the Peasant Land Bank, set up in 1883? ~~ A bank that lent peasants money to buy land.
+When did redemption payments finally end? ~~ 1907.
+What did Stolypin's decree of November 1906 let a peasant do? ~~ Leave the commune and own a farm.
+What did the Decree on Land of 1917 abolish? ~~ Private ownership of land by nobles.
+What was the prodrazvyorstka of the Civil War? ~~ The forced taking of grain from villages.
+What did peasants pay under the NEP from 1921? ~~ A tax in kind, fixed as a share of the crop.
+What was a kolkhoz? ~~ A collective farm run by its members.
+What was a sovkhoz? ~~ A state farm whose workers got wages.
+Who were the "twenty-five thousanders"? ~~ Town workers sent to enforce collectivisation.
+What did the internal passport system of 1932 do to collective farmers? ~~ It left them without one, so they could not freely leave.
+What was a "workday" (trudoden)? ~~ The unit used to measure and pay work on a kolkhoz.
+What was a private plot? ~~ A small piece of land a kolkhoz family farmed for itself.
+Who had been offered state pensions by the law of 1964? ~~ Collective farmers.
+Why were many peasants disappointed by Emancipation? ~~ They got less land than before and had to pay for it.
+How did the mir limit change on the land? ~~ It shared out strips and controlled who could leave.
+How did redemption payments affect peasants after 1861? ~~ They tied most of them to the mir and kept them poor.
+What did peasants gain from the Decree on Land and lose again by 1930? ~~ Control of their own strips of land.
+Why did household serfs do badly from the reform of 1861? ~~ They were freed without being given any land.
+Why did the authorities want to keep the mir after 1861? ~~ It made villages jointly responsible for tax and order.
+What were the "cut-offs" (otrezki)? ~~ Land lost by peasants to the lords in 1861.
+Why did peasants flee or riot in the famine of 1891 to 1892? ~~ Taxes and exports had left them no reserves.
+How did Land Captains affect the peasants from 1889? ~~ Nobles gained wide powers over village affairs.
+How many peasant households had left the commune by 1915? ~~ Roughly a quarter, and fewer had joined up their strips.
+
+## 38.1.2
+What was the three-field system? ~~ A rotation that left one third of the land unused each year.
+What tool did most Russian peasants use to turn the soil in 1855? ~~ A light wooden plough, the sokha.
+Which area is known for its rich black earth? ~~ Ukraine and southern Russia.
+What was the main Russian farm export before 1914? ~~ Grain.
+Which railway helped Siberian butter reach Europe? ~~ The Trans-Siberian.
+Which finance minister is linked with "we shall go hungry, but export"? ~~ Vyshnegradsky.
+Which wartime problem did most to cut food supply to Petrograd in 1916 to 1917? ~~ A breakdown of the railways.
+What did an MTS provide for collective farms? ~~ Tractors and drivers.
+Which area suffered most in the famine of 1932 to 1933? ~~ Ukraine.
+What was the Virgin Lands scheme? ~~ Ploughing unused land in Kazakhstan and Siberia.
+Which crop was Khrushchev famous for promoting? ~~ Maize.
+Which export brought the USSR large sums of money in the 1970s? ~~ Oil.
+What did the USSR have to buy abroad from the 1970s? ~~ Grain.
+Who was the scientist whose false ideas on crops were backed by Stalin? ~~ Trofim Lysenko.
+Where was most of the Virgin Land? ~~ Northern Kazakhstan and western Siberia.
+Which country did Khrushchev visit in 1959, when he praised its maize farms? ~~ The USA.
+What happened to bread in Soviet cities in 1963? ~~ It ran short, and grain was bought abroad.
+What was the Food Programme of 1982? ~~ A plan to invest in farming and food supply.
+What returned to many Soviet cities by 1990? ~~ Rationing of basic foods.
+Which leader first bought large amounts of grain from the USA, in 1972? ~~ Brezhnev.
+Why did many gentry estates produce less after 1861? ~~ Owners had lost free labour and lacked money to invest.
+Why did strip farming keep output low? ~~ Time and land were wasted, and new methods were hard to try.
+How did railways change grain farming after 1870? ~~ They linked the black earth region to ports and cities.
+How did grain output change between the 1880s and 1913? ~~ It rose faster than the population, but unevenly.
+Why did output not end hunger before 1914? ~~ Grain was exported, and the poorest had little to spare.
+What was the effect of War Communism on farming by 1921? ~~ Peasants sowed less, and the harvest fell to about half.
+How far had farming recovered by 1926 under the NEP? ~~ The harvest was close to its pre-war level.
+What happened to animals during collectivisation? ~~ Peasants killed about half of the cattle and horses.
+How did Stalin's government feed the towns in the 1930s? ~~ It took a fixed share of the crop whatever the harvest.
+Why did Khrushchev promote maize? ~~ He wanted fodder, so that people could eat more meat.
+
+## 38.1.3
+Which Tsar came to the throne in 1855? ~~ Alexander II.
+Which war was Russia losing when Alexander II became Tsar? ~~ The Crimean War.
+What was a serf? ~~ A peasant owned by a landowner.
+What was the mir? ~~ The village commune.
+What were redemption payments? ~~ Yearly payments by peasants for their land.
+What was a zemstvo? ~~ An elected local council.
+Who was the Minister of Finance who built up railways and the budget from 1862? ~~ Mikhail Reutern.
+Which official did much of the work on the Emancipation law? ~~ Nikolai Milyutin.
+Who tried to shoot Alexander II in 1866? ~~ Dmitry Karakozov.
+Which new elected councils were set up in towns in 1870? ~~ Dumas.
+Which minister was put in charge of schools after 1866? ~~ Dmitry Tolstoy.
+What were peace mediators in 1861? ~~ Officials who settled land terms between nobles and peasants.
+Which treaty ended the Crimean War in 1856? ~~ The Treaty of Paris.
+Which port fell to the British and French in September 1855? ~~ Sevastopol.
+Which member of the Tsar's family supported reform and modernised the navy? ~~ Grand Duke Constantine.
+Which land did Russia sell to the USA in 1867? ~~ Alaska.
+Why did defeat in the Crimean War lead to reform? ~~ It showed that Russia had fallen behind in arms and transport.
+Why did Alexander II say it was better to abolish serfdom "from above"? ~~ He feared that it would end through revolt from below.
+Why were many peasants disappointed by Emancipation? ~~ They got less land than before and had to pay for it.
+How did the mir limit change on the land? ~~ It shared out strips and controlled who could leave.
+Why were many nobles unhappy after 1861? ~~ They lost labour and much of their payment went on debts.
+What was new about the law courts after 1864? ~~ Open trials, juries and independent judges.
+What was the limit on the power of the zemstva? ~~ Nobles dominated them and governors could overrule them.
+Why did Alexander II become more cautious after 1866? ~~ An attempt was made on his life by a student.
+What did Dmitry Tolstoy do as Minister of Education after 1866? ~~ He put schools and universities under tighter control.
+How did the reform of 1863 change the universities? ~~ They were given more control over their own affairs.
+Why did censorship become an issue after 1865? ~~ Looser rules had let critics write more openly.
+Why did many nobles sell their land after 1861? ~~ They were in debt and could not run estates without serfs.
+Which people were left out of the new jury system? ~~ Peasants at the volost level, who kept their own courts.
+What did state peasants gain that private serfs did not? ~~ Better terms and more land when they were freed in 1866.
+
+## 38.1.4
+Which country defeated Russia in the war of 1904 to 1905? ~~ Japan.
+What happened on Bloody Sunday in January 1905? ~~ Soldiers fired on a peaceful march in St Petersburg.
+Who led the march on Bloody Sunday? ~~ Father Gapon.
+What did the Tsar promise in the October Manifesto of 1905? ~~ An elected parliament and more freedom.
+Which moderate party accepted the October Manifesto? ~~ The Octobrists.
+What was the League (Union) of Liberation, founded in 1904? ~~ A liberal group that wanted a constitution.
+Which minister of the interior was murdered in July 1904? ~~ Plehve.
+Who became a leading voice in the St Petersburg Soviet in 1905? ~~ Trotsky.
+Who was prime minister from 1906 until he was shot in 1911? ~~ Stolypin.
+What were the Fundamental Laws of 1906? ~~ Rules that kept supreme power with the Tsar.
+What was "Stolypin's necktie"? ~~ The hangman's noose.
+Which Russian port in China was attacked by Japan in February 1904? ~~ Port Arthur.
+What was the All-Russian Peasant Union, formed in 1905? ~~ A body that called for land to be given to peasants.
+Who were the Black Hundreds? ~~ Violent supporters of the Tsar who attacked Jews and radicals.
+Which liberal party, led by Milyukov, was the largest in the first Duma? ~~ The Kadets.
+Which treaty ended the Russo-Japanese War in September 1905? ~~ Portsmouth.
+Who became prime minister in October 1905 and negotiated a huge French loan? ~~ Sergei Witte.
+How did the defeat by Japan harm the Tsar? ~~ It exposed poor leadership and caused unrest at home.
+Why did Bloody Sunday matter so much? ~~ It broke the image of the Tsar as the people's protector.
+Why did the 1905 Revolution fail to remove the Tsar? ~~ Opponents were divided and most of the army stayed loyal.
+How did the October Manifesto split the opposition? ~~ Liberals were satisfied while radicals wanted more.
+Why did autocracy make reform so hard under Nicholas II? ~~ He saw any sharing of power as breaking a sacred duty.
+Why did opposition groups have little success before 1905? ~~ They were divided, illegal and full of police spies.
+What was the August Manifesto of 1905? ~~ A plan for an advisory duma with no real power.
+Why did the August Manifesto fail to calm Russia? ~~ It offered advice, not law-making, and most people had no vote.
+What made the general strike of October 1905 so dangerous? ~~ Railways stopped, so troops and food could not move.
+How did the government deal with peasants in late 1905? ~~ It cancelled redemption payments and sent troops to punish villages.
+Why could Nicholas crush the Moscow Rising in December 1905? ~~ Loyal troops had returned and the liberals no longer backed revolt.
+What was Stolypin's "wager on the strong"? ~~ Helping able peasants to set up their own farms.
+Why was the first Duma closed after only 73 days? ~~ It demanded land reform and control over ministers.
+
+## 38.1.5
+Who ruled Russia after the Tsar abdicated? ~~ The Provisional Government.
+Who was the leader of the Provisional Government from July 1917? ~~ Alexander Kerensky.
+What was a soviet? ~~ A council of workers, soldiers or peasants.
+What did the Bolsheviks promise in 1917? ~~ Peace, land and bread.
+What did Lenin call his demands of April 1917? ~~ The April Theses.
+Which building was attacked in the October/November Revolution? ~~ The Winter Palace.
+Which order said that soldiers should obey only the Soviet on army matters? ~~ Soviet Order No. 1.
+Which general marched towards Petrograd in August 1917? ~~ Kornilov.
+What was the Military Revolutionary Committee? ~~ The group that organised the takeover.
+Who was the first head of the Provisional Government? ~~ Prince Lvov.
+Who refused the throne after Nicholas II gave it up? ~~ Grand Duke Michael.
+Who murdered Rasputin in December 1916? ~~ A group led by Prince Yusupov.
+What was Sovnarkom? ~~ The new Bolshevik government.
+What was the Cheka? ~~ The Bolshevik secret police.
+What happened to the Constituent Assembly in January 1918? ~~ Lenin closed it after one day.
+Which treaty took Russia out of the First World War? ~~ Brest-Litovsk.
+What was the Brusilov Offensive of 1916? ~~ A Russian attack that broke the Austrian lines at great cost.
+Who asked in the Duma in November 1916, "Is this stupidity or is it treason?" ~~ Pavel Milyukov.
+What new capital did the Bolsheviks choose in March 1918? ~~ Moscow.
+Why did food run short in Petrograd by early 1917? ~~ Railways broke down and peasants held grain back.
+What made the strikes of late February 1917 so dangerous? ~~ The Petrograd garrison joined the crowds.
+Why did Nicholas II abdicate? ~~ His generals told him that he had lost the army.
+What was the "dual authority" of 1917? ~~ The Provisional Government and the Soviet shared power.
+Why did the Petrograd Soviet not take power in February 1917? ~~ Its leaders thought a middle-class stage must come first.
+Which claim did Lenin make in the April Theses? ~~ Power should pass to the soviets at once.
+Why did the Kornilov affair weaken Kerensky? ~~ He armed the Red Guards and lost the army's trust.
+What happened in the Petrograd Soviet in September 1917? ~~ The Bolsheviks won a majority and Trotsky led it.
+What did Trotsky use to organise the October rising? ~~ The Military Revolutionary Committee.
+What did the Second Congress of Soviets do in October 1917? ~~ Approved the takeover after other socialists walked out.
+What did the Decree on Peace call for? ~~ An end to war without annexations.
+
+## 38.1.6
+Who gave the "Secret Speech" in 1956? ~~ Khrushchev.
+What does "de-Stalinisation" mean? ~~ Moving away from Stalin's methods and cult.
+What was the Virgin Lands scheme? ~~ Ploughing unused land in Kazakhstan and Siberia.
+Which crop was Khrushchev famous for promoting? ~~ Maize.
+Who became the first person in space in 1961? ~~ Yuri Gagarin.
+What was the "Thaw"? ~~ A time of looser cultural control after 1953.
+Which city was renamed Volgograd in 1961? ~~ Stalingrad.
+Whose body was moved out of the mausoleum on Red Square in 1961? ~~ Stalin's.
+Which marshal helped Khrushchev to defeat his rivals in June 1957? ~~ Zhukov.
+What was Sputnik, launched in October 1957? ~~ The first satellite to orbit the Earth.
+What were the sovnarkhozy, set up in 1957? ~~ Regional councils that managed the economy.
+Which writer was forced to refuse the Nobel Prize in 1958? ~~ Boris Pasternak.
+What was closed in 1958, so that farms could buy their own tractors? ~~ The Machine Tractor Stations.
+What was held in Moscow in the summer of 1957, when 30,000 foreigners came? ~~ The World Festival of Youth.
+What happened at the party congress of October 1961? ~~ A new party programme and new attacks on Stalin.
+What was a "parasite", according to a law of 1961? ~~ A person who was not doing approved work.
+Which novel by Boris Pasternak was first published abroad in 1957? ~~ Doctor Zhivago.
+What did the pension law of 1956 do for town workers? ~~ It raised and widened state pensions.
+What did the Secret Speech criticise? ~~ Stalin's cult and his crimes against the party.
+What was the effect of the Secret Speech in Eastern Europe? ~~ It helped to set off unrest in Poland and Hungary.
+What was the "Anti-Party Group" of 1957? ~~ Senior leaders who tried to remove Khrushchev.
+Why did the Virgin Lands scheme fade after early success? ~~ Soil erosion and poor planning cut the harvests.
+What changed in housing under Khrushchev? ~~ Millions of small, cheap flats were built.
+How did Khrushchev treat the Church? ~~ He closed thousands of churches in a new campaign.
+Why was the Gulag cut back after 1953? ~~ Risings and poor output made it a burden.
+Why did the Central Committee matter in the crisis of June 1957? ~~ Khrushchev used it to overturn a vote against him in the Presidium.
+What was new about the treatment of the Anti-Party Group? ~~ They were given minor jobs and were not killed.
+What did Khrushchev do about the camps after 1956? ~~ He released large numbers of prisoners and cleared many names.
+How did Khrushchev try to improve workers' lives? ~~ He raised the lowest wages, cut hours and improved pensions.
+Why did many managers dislike the regional councils of 1957? ~~ They broke links between ministries and factories in different areas.
+
+## 38.1.7
+Who became leader of the USSR in 1985? ~~ Mikhail Gorbachev.
+What does "glasnost" mean? ~~ Openness.
+What does "perestroika" mean? ~~ Restructuring.
+Who became the most powerful politician in Russia after the coup of 1991? ~~ Boris Yeltsin.
+Which nuclear accident in April 1986 shook the USSR? ~~ Chernobyl.
+When did the last Soviet troops leave Afghanistan? ~~ February 1989.
+Which Baltic state declared independence first, in March 1990? ~~ Lithuania.
+What happened in Moscow in August 1991? ~~ Hard-line communists tried and failed to take power.
+What was the policy of "uskoreniye", announced in 1985? ~~ Speeding up economic growth.
+What did Gorbachev's campaign of 1985 try to cut? ~~ The drinking of alcohol.
+What was democratisation? ~~ Letting voters choose between candidates.
+What was the new parliament elected in March 1989 called? ~~ The Congress of People's Deputies.
+What did Article 6 of the constitution protect until March 1990? ~~ The Communist Party's monopoly of power.
+Which law of 1988 let people set up small private businesses? ~~ The Law on Cooperatives.
+Which reformer is often called the "father of glasnost"? ~~ Alexander Yakovlev.
+Which old scientist and critic was allowed home from exile in Gorky in 1986? ~~ Andrei Sakharov.
+Why did Gorbachev want better relations with the West? ~~ The USSR could not afford the arms race and reform together.
+How did glasnost weaken communist rule? ~~ People could speak about past crimes and present failures.
+Why did perestroika fail to improve the economy? ~~ It broke up the old system without building a working market.
+Why did the republics of the USSR want independence? ~~ National feeling, economic failure and freedom to speak.
+What did the failed coup of August 1991 do? ~~ It destroyed the authority of the party and of Gorbachev.
+What role did Yeltsin play in August 1991? ~~ He led resistance to the coup from outside the parliament.
+What replaced the USSR in December 1991? ~~ The Commonwealth of Independent States.
+How did the falling price of oil in 1985 to 1986 affect the USSR? ~~ It lost much of the foreign money that paid for grain and machines.
+Why did the campaign against alcohol cause economic problems? ~~ The state lost a large part of its tax income, and home brewing spread.
+Why did the Law on State Enterprise of 1987 disappoint? ~~ Managers gained some freedom, but prices and supplies were still controlled.
+What was the "500 Days" plan of 1990? ~~ A plan for a quick move to a market economy, which Gorbachev dropped.
+How did glasnost affect the history of the USSR? ~~ Stalin's crimes and the secret deal of 1939 were openly discussed.
+Why did conflict break out between Armenia and Azerbaijan from 1988? ~~ Both claimed the region of Nagorno-Karabakh.
+What was the new Union Treaty of 1991 meant to do? ~~ Give the republics far more power in a looser union.
+
 ## 34.1.1
 Which peer led the campaign for factory reform in the Commons from 1833? ~~ Lord Ashley, later Shaftesbury.
 What did the 1833 Factory Act create? ~~ Four factory inspectors.

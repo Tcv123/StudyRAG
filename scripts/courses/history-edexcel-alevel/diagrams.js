@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E3811', 'The status of the peasantry', [['1861', 'Serfs', 'freed'], ['1906', 'Stolypin’s', 'decree'], ['1917', 'Decree on', 'Land'], ['1929', 'Mass', 'collectivisation'], ['1932', 'Passports', 'denied'], ['1964', 'Farm', 'pensions']]),
+  line('E3812', 'Feeding Russia', [['1891', 'Famine', ' '], ['1913', 'Record', 'harvest'], ['1921', 'Famine', 'after war'], ['1932', 'Famine in', 'Ukraine'], ['1954', 'Virgin', 'Lands'], ['1972', 'US grain', 'bought']]),
+  line('E3813', 'Alexander II, 1855 to 1870', [['1856', 'Treaty of', 'Paris'], ['1861', 'Serfs', 'freed'], ['1863', 'Polish', 'rising'], ['1864', 'Zemstva', 'and courts'], ['1866', 'Karakozov', 'shoots'], ['1870', 'Town', 'councils']]),
+  line('E3814', 'Autocracy in crisis', [['Feb 1904', 'War with', 'Japan'], ['Jan 1905', 'Bloody', 'Sunday'], ['Oct 1905', 'October', 'Manifesto'], ['Dec 1905', 'Moscow', 'Rising'], ['Apr 1906', 'Fundamental', 'Laws'], ['Jul 1906', 'Duma', 'closed']]),
+  line('E3815', 'Revolution, 1916 to 1918', [['Dec 1916', 'Rasputin', 'killed'], ['Feb 1917', 'Tsar', 'falls'], ['Aug 1917', 'Kornilov', 'affair'], ['Oct 1917', 'Bolsheviks', 'take power'], ['Jan 1918', 'Assembly', 'closed'], ['Mar 1918', 'Brest-', 'Litovsk']]),
+  line('E3816', 'Khrushchev, 1956 to 1961', [['Feb 1956', 'Secret', 'Speech'], ['Nov 1956', 'Hungary', 'crushed'], ['Jun 1957', 'Rivals', 'beaten'], ['1958', 'MTS', 'closed'], ['1959', 'Seven-Year', 'Plan'], ['1961', 'Gagarin;', '22nd Congress']]),
+  line('E3817', 'Gorbachev, 1985 to 1991', [['1985', 'Gorbachev', 'leader'], ['1986', 'Chernobyl;', 'glasnost'], ['1987', 'Perestroika', ' '], ['1989', 'Contested', 'elections'], ['Aug 1991', 'Coup', 'fails'], ['Dec 1991', 'USSR', 'ends']]),
   line('E3411', 'Adult working lives', [['1769', 'Watt’s steam', 'patent'], ['1833', 'Factory', 'Act'], ['1853', 'Saltaire mill', 'opens'], ['1888', 'Matchgirls’', 'strike'], ['1914–18', 'Women in', 'munitions'], ['1926', 'General', 'Strike']]),
   line('E3412', 'Childhood', [['1802', 'Apprentices', 'Act'], ['1842', 'Mines', 'Act'], ['1870', 'School boards;', 'Barnardo'], ['1880', 'School', 'compulsory'], ['1908', 'Children', 'Act'], ['1918', 'Leaving age', '14']]),
   line('E3413', 'Josiah Wedgwood', [['1759', 'Own', 'business'], ['1765', 'Queen’s', 'order'], ['1766', 'Canal', 'Act'], ['1769', 'Etruria', 'opens'], ['1774', 'Russian service', 'on show'], ['1787', 'Anti-slavery', 'medallion']]),

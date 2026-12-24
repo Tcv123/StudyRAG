@@ -1,0 +1,26 @@
+# Gorbachev and the End of the Soviet Union, 1985 to 1991
+## green
+@1E.5.green 1-3,5-8,10-20
+Which reformer is often called the "father of glasnost"? | Alexander Yakovlev | Yegor Ligachev | Boris Pugo | Andrei Gromyko
+Which old scientist and critic was allowed home from exile in Gorky in 1986? | Andrei Sakharov | Alexander Solzhenitsyn | Trofim Lysenko | Yuri Orlov
+## amber
+@1E.5.amber 1-3,5-14,16-18,20
+What was the letter of Nina Andreyeva in March 1988 about? | An attack on glasnost and a defence of Stalin | A plea for the Baltic states to be set free | A plan to bring in free prices within a year | A call for women to join the Congress
+What did the miners' strikes of July 1989 show? | Workers no longer trusted the party to provide for them | Workers wanted a return to the rule of Stalin's methods | Workers were content and struck only in support of the coup | Workers had been paid by the West to bring down the state
+How did people vote on keeping a reformed union in March 1991? | About three quarters said yes, but six republics refused to take part | About three quarters said no, and the union was ended the next day | Every republic took part, and the vote was split down the middle | Only Russia took part, and its voters rejected the union
+## red
+@1E.5.red 1,2,4-10
+Which best explains why economic and political reform worked against each other? | Openness let people blame the party before the economy had improved | Openness raised production so fast that the planners lost control | Economic success made people demand a return to the old system | Economic success came too early for people to want any elections
+## w-green
+@1E.5.w-green 1-4
+## w-amber
+@1E.5.w-amber 1-4
+## w-red
+E25 | Gorbachev's economic policies were the main reason for the fall of the Soviet Union in 1991. | For: shortages, alcohol, half reform; Against: nationalism, glasnost, coup, Yeltsin; Judgement
+V20 | the effects of economic reform on daily life and changing attitudes to Gorbachev ~ From the private diary of a Leningrad librarian, December 1990. "Coupons for sugar, for soap and now for sausage, when there is any. In 1987 I cried with joy when we moved the forbidden books back to the open shelves. I would have followed Mikhail Sergeyevich anywhere. Today a man in the queue said that at least under Brezhnev there was something to buy, and the whole queue agreed. I said that under Brezhnev he would not have dared to say so. He replied that you cannot spread freedom on bread. The co-operative by the station has everything, at ten times the price." | Enquiry 1: rationing, shortages, high prices in co-operatives. Enquiry 2: early hope, freedom to read and speak, disappointment by 1990. Origin: private and thoughtful; an educated person who gained from glasnost, reporting others' views too. Knowledge: 500 Days dropped, Nobel Prize abroad, food coupons, Yeltsin's popularity
+## practice
+@1E.5.practice 1-16
+E25 | The Soviet Union could have survived without the coup of August 1991. | For: March vote, union treaty; Against: Baltics, Yeltsin, economy; Judgement
+V20 | the reasons for the failure of the August coup and the position of Gorbachev after it ~ From a letter by a student in Moscow to a friend in Perm, 24 August 1991. "We sat on the barricade for two nights in the rain. The tank crews were boys of our own age. Somebody's grandmother gave them soup and asked if they were going to shoot her. By the second night some of them had painted out the numbers on their tanks, and others had turned their guns the other way. On television the plotters' hands were shaking. Then Gorbachev came back from the Crimea and spoke about renewing the party. We looked at each other. He had come home to a different country, and nobody had told him." | Enquiry 1: crowds, soldiers unwilling to fire, weak plotters. Enquiry 2: out of touch, still defending the party, power moved to Yeltsin. Origin: eyewitness on the barricade, soon after; young and hopeful, so not typical of the whole USSR. Knowledge: White House, Yeltsin on the tank, party suspended, resignation as General Secretary on 24 August
+V20 | the growth of nationalism in the republics and the response of the Soviet government ~ From the account of a radio engineer in Vilnius, recorded for a Lithuanian archive in 1992. "In August 1989 I held a stranger's hand on the road to Riga, and the line went on farther than I could see. We were not angry then. We sang. In January 1991 I was at the television tower when the tanks came. The loudspeaker told us that power had passed to a committee, but nobody knew the names of its members. A girl near me went under the tracks. In Moscow they said that Gorbachev had been asleep and had known nothing. Either he lied, or he was no longer in charge. For us it came to the same thing." | Enquiry 1: Baltic Way, peaceful mass movement, song; harder after January 1991. Enquiry 2: force, secret committee, denial of blame, loss of trust. Origin: eyewitness, recorded soon after for a national archive, so strong feeling and patriotic purpose. Knowledge: 14 deaths at Vilnius, independence declared March 1990, blockade, 1940
+O4 | groups that opposed Gorbachev by 1991. | Hard-liners; Army officers; Nationalists; Yeltsin's supporters; Miners
