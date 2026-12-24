@@ -4880,7 +4880,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 110 topics are examined.
+      /* One option from each of three papers, so 16 of these 117 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -4926,6 +4926,7 @@
           prompt: 'Which Paper 3 option are you taking?',
           choices: [
             { value: '31', label: '31 Rebellion and Disorder under the Tudors 1485–1603', prefix: '31.' },
+            { value: '36.1', label: '36.1 Protest, Agitation and Parliamentary Reform in Britain c1780–1928', prefix: '36.1.' },
             { value: '39.1', label: '39.1 Civil Rights and Race Relations in the USA 1850–2009', prefix: '39.1.' },
           ],
         },
@@ -5034,6 +5035,13 @@
         { id: '31.5', name: 'Tudor Rebellion: Kett’s Rebellion, 1549', sub: 'Enclosure, Norwich, Dussindale' },
         { id: '31.6', name: 'Tudor Rebellion: The Northern Earls, 1569–70', sub: 'Mary Stuart and the North' },
         { id: '31.7', name: 'Tudor Rebellion: Tyrone’s Rebellion, 1594–1603', sub: 'Tyrone, the Nine Years’ War, Ireland' },
+        { id: '36.1.1', name: 'Protest and Reform: Reform of Parliament', sub: 'The vote, the seats and cleaner elections, 1780s to 1928' },
+        { id: '36.1.2', name: 'Protest and Reform: Changing Influences on Parliament', sub: 'Crown, aristocracy, parties and the rise of Labour' },
+        { id: '36.1.3', name: 'Protest and Reform: Radical Reformers, c1790–1819', sub: 'The London Corresponding Society to Peterloo' },
+        { id: '36.1.4', name: 'Protest and Reform: Chartism, c1838–c1850', sub: 'Petitions, Newport, Kennington Common and the government’s response' },
+        { id: '36.1.5', name: 'Protest and Reform: Contagious Diseases Acts, 1862–86', sub: 'Josephine Butler and the campaign for repeal' },
+        { id: '36.1.6', name: 'Protest and Reform: The WSPU, 1903–14', sub: 'The suffragettes, their tactics and their opponents' },
+        { id: '36.1.7', name: 'Protest and Reform: Trades Union Militancy, 1915–27', sub: 'Red Clydeside to the General Strike and the 1927 Act' },
         { id: '39.1.1', name: 'Civil Rights USA: The Geography of Civil Rights', sub: 'Where Black Americans lived, 1850–2009' },
         { id: '39.1.2', name: 'Civil Rights USA: Fiction and Film', sub: 'Race in novels, films and TV' },
         { id: '39.1.3', name: 'Civil Rights USA: ‘Free at Last’, 1865–77', sub: 'Freedom, the amendments, sharecropping' },
