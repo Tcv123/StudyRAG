@@ -5094,12 +5094,52 @@
         { id: '3C', name: 'Neurobiology and Behaviour (Option C)', sub: 'The brain, imaging, neuroplasticity, innate and learned behaviour' },
       ],
     },
+    'Chemistry_Eduqas|alevel': {
+      label: 'Chemistry — Eduqas (A-level)',
+      emoji: '🧪',
+      page: 'diagnostics/chemistry-eduqas-alevel-diagnostic.html',
+      examinedTotal: 32,
+      topics: [
+        { id: 'C1.1', name: 'Formulae and Equations', sub: 'Formulae of ions, oxidation numbers, balanced and ionic equations' },
+        { id: 'C1.2', name: 'Basic Ideas About Atoms', sub: 'Radioactivity, ionisation energy, orbitals and atomic spectra' },
+        { id: 'C1.3', name: 'Chemical Calculations', sub: 'Moles, mass spectra, ideal gases, titrations, yield and errors' },
+        { id: 'C1.4', name: 'Bonding', sub: 'Ionic, covalent and coordinate bonds, polarity, intermolecular forces, shapes' },
+        { id: 'C1.5', name: 'Solid Structures', sub: 'Sodium chloride, caesium chloride, diamond, graphite, iodine, ice and metals' },
+        { id: 'C1.6', name: 'The Periodic Table', sub: 'Trends, Groups 1 and 2, halogens, flame tests, water treatment' },
+        { id: 'C2.1', name: 'Simple Equilibria and Acid–Base Reactions', sub: 'Le Chatelier, Kc, pH, titrations, strong and weak acids' },
+        { id: 'C2.2', name: 'Thermochemistry', sub: 'Enthalpy changes, calorimetry, Hess\'s law and bond enthalpies' },
+        { id: 'C2.3', name: 'Rates of Reaction', sub: 'Collision theory, Boltzmann distribution, catalysts and measuring rate' },
+        { id: 'C2.4', name: 'The Wider Impact of Chemistry', sub: 'Energy, resources, green chemistry and sustainability' },
+        { id: 'C3.1', name: 'Organic Compounds', sub: 'Formulae, naming, isomers, boiling temperature and types of reagent' },
+        { id: 'C3.2', name: 'Hydrocarbons', sub: 'Combustion, radical substitution, alkenes, E–Z isomers and polymers' },
+        { id: 'C3.3', name: 'Halogenoalkanes', sub: 'Substitution, elimination, hydrolysis rates, CFCs and the ozone layer' },
+        { id: 'C3.4', name: 'Alcohols and Carboxylic Acids', sub: 'Ethanol, oxidation, dehydration, esters and tests' },
+        { id: 'C3.5', name: 'Instrumental Analysis', sub: 'Mass spectra, infrared and low resolution NMR' },
+        { id: 'PI1.1', name: 'Redox and Standard Electrode Potential', sub: 'Half-cells, cell EMF, feasibility and fuel cells' },
+        { id: 'PI1.2', name: 'Redox Reactions', sub: 'Dichromate, manganate(VII) and thiosulfate, half-equations and titrations' },
+        { id: 'PI2.1', name: 'Chemistry of the p-Block', sub: 'Groups 3, 4 and 7, amphoteric behaviour, inert pair effect, chlorine' },
+        { id: 'PI2.2', name: 'Chemistry of the d-Block', sub: 'Oxidation states, complexes, colours, ligand exchange and catalysis' },
+        { id: 'PI3', name: 'Chemical Kinetics', sub: 'Orders, rate equations, rate-determining step and the Arrhenius equation' },
+        { id: 'PI4.1', name: 'Enthalpy Changes for Solids and Solutions', sub: 'Lattice, hydration and solution enthalpies, Born–Haber cycles' },
+        { id: 'PI4.2', name: 'Entropy and Feasibility of Reactions', sub: 'Entropy changes, Gibbs free energy and temperature' },
+        { id: 'PI5.1', name: 'Equilibrium Constants', sub: 'Kp and Kc calculations and the effect of temperature' },
+        { id: 'PI5.2', name: 'Acid–Base Equilibria', sub: 'pH, Ka, Kw, buffers, titration curves, indicators and salt hydrolysis' },
+        { id: 'OA1.1', name: 'Stereoisomerism', sub: 'E–Z isomers, chiral centres, enantiomers and racemic mixtures' },
+        { id: 'OA1.2', name: 'Aromaticity', sub: 'Benzene, nitration, halogenation and Friedel–Crafts reactions' },
+        { id: 'OA2.1', name: 'Alcohols and Phenols', sub: 'Making alcohols, their reactions, acidity of phenol and its tests' },
+        { id: 'OA2.2', name: 'Aldehydes and Ketones', sub: 'Oxidation, reduction, HCN, 2,4-DNPH and the triiodomethane test' },
+        { id: 'OA2.3', name: 'Carboxylic Acids and Their Derivatives', sub: 'Acidity, acid chlorides, esters, amides and nitriles' },
+        { id: 'OA3.1', name: 'Amines', sub: 'Making amines, basicity, diazonium salts and azo dyes' },
+        { id: 'OA3.2', name: 'Amino Acids, Peptides and Proteins', sub: 'Zwitterions, dipeptides, protein structure and enzymes' },
+        { id: 'OA4', name: 'Organic Synthesis and Analysis', sub: 'Multi-step routes, purification, polymers, high resolution NMR, chromatography' },
+      ],
+    },
     'English Literature_AQA A|alevel': {
       label: 'English Literature — AQA A (A-level)',
       emoji: '📖',
       page: 'diagnostics/english-literature-aqa-a-alevel-diagnostic.html',
       examinedTotal: 14,
-      /* Students study one route through these 38 topics: about 14 are examined.
+      /* Students study one route through these 42 topics: about 14 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5140,7 +5180,7 @@
           prompt: 'Which Paper 2 option are you taking?',
           choices: [
             { value: '2A', label: '2A WW1 and its aftermath', hides: ['HMT.', 'SCD.', 'FEM.', 'SKI.', 'PLA.'] },
-            { value: '2B', label: '2B Modern times, 1945 to the present', hides: ['JNE.', 'WAR.'] },
+            { value: '2B', label: '2B Modern times, 1945 to the present', hides: ['JNE.', 'REG.', 'BIR.', 'WAR.'] },
           ],
         },
       ],
@@ -5169,6 +5209,10 @@
         { id: 'ATO.2', name: 'Atonement: Themes, Context and Critics', sub: 'Guilt, storytelling, class, war' },
         { id: 'JNE.1', name: 'Journey’s End: Plot, Characters and Structure', sub: 'Act by act, Stanhope, Osborne, Raleigh' },
         { id: 'JNE.2', name: 'Journey’s End: Themes, Context and Critics', sub: 'War, duty, fear, class, critics' },
+        { id: 'REG.1', name: 'Regeneration: Plot, Characters and Structure', sub: 'Rivers, Sassoon, Prior and the hospital' },
+        { id: 'REG.2', name: 'Regeneration: Themes, Context and Critics', sub: 'Sanity, silence, class, Freud, critics' },
+        { id: 'BIR.1', name: 'Birdsong: Plot, Characters and Structure', sub: 'Stephen, Jack, Isabelle and Elizabeth' },
+        { id: 'BIR.2', name: 'Birdsong: Themes, Context and Critics', sub: 'Memory, the body, the Somme, critics' },
         { id: 'WAR.1', name: 'First World War Poetry: Up the Line to Death', sub: 'Owen, Brooke, Rosenberg, Sassoon' },
         { id: 'WAR.2', name: 'First World War Poetry: Scars Upon My Heart and Critics', sub: 'Brittain, Pope, Mew, home and front' },
         { id: 'HMT.1', name: 'The Handmaid’s Tale: Plot, Characters and Structure', sub: 'Offred, Serena, the Commander, Moira' },
@@ -5190,7 +5234,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-edexcel-alevel-diagnostic.html',
       examinedTotal: 14,
-      /* Students study one route through these 52 topics: about 14 are examined.
+      /* Students study one route through these 54 topics: about 14 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5223,10 +5267,10 @@
           label: 'Paper 2: Prose',
           prompt: 'Which prose theme are you studying?',
           choices: [
-            { value: 'SCI', label: 'Science and Society', hides: ['DRA.', 'DOR.', 'TES.', 'WUT.', 'MRS.', 'ATO.'] },
+            { value: 'SCI', label: 'Science and Society', hides: ['DRA.', 'DOR.', 'BEL.', 'TES.', 'WUT.', 'MRS.', 'ATO.'] },
             { value: 'SUP', label: 'The Supernatural', hides: ['FRA.', 'HMT.', 'NLG.', 'TES.', 'WUT.', 'MRS.', 'ATO.'] },
-            { value: 'WOM', label: 'Women and Society', hides: ['FRA.', 'HMT.', 'NLG.', 'DRA.', 'DOR.', 'ATO.'] },
-            { value: 'CHI', label: 'Childhood', hides: ['FRA.', 'HMT.', 'NLG.', 'DRA.', 'DOR.', 'TES.', 'WUT.', 'MRS.'] },
+            { value: 'WOM', label: 'Women and Society', hides: ['FRA.', 'HMT.', 'NLG.', 'DRA.', 'DOR.', 'BEL.', 'ATO.'] },
+            { value: 'CHI', label: 'Childhood', hides: ['FRA.', 'HMT.', 'NLG.', 'DRA.', 'DOR.', 'BEL.', 'TES.', 'WUT.', 'MRS.'] },
           ],
         },
         {
@@ -5274,6 +5318,8 @@
         { id: 'DRA.2', name: 'Dracula: Themes, Context and Critics', sub: 'Fear, desire, invasion, critics' },
         { id: 'DOR.1', name: 'The Picture of Dorian Gray: Plot, Characters and Structure', sub: 'Dorian, Lord Henry, Basil, Sibyl' },
         { id: 'DOR.2', name: 'The Picture of Dorian Gray: Themes, Context and Critics', sub: 'Beauty, influence, secrecy, critics' },
+        { id: 'BEL.1', name: 'Beloved: Plot, Characters and Structure', sub: 'Sethe, Beloved, Paul D and Denver' },
+        { id: 'BEL.2', name: 'Beloved: Themes, Context and Critics', sub: 'Rememory, slavery, the Gothic, critics' },
         { id: 'TES.1', name: 'Tess of the D’Urbervilles: Plot, Characters and Structure', sub: 'Phase by phase, Tess, Angel, Alec' },
         { id: 'TES.2', name: 'Tess of the D’Urbervilles: Themes, Context and Critics', sub: 'Purity, class, fate, critics' },
         { id: 'WUT.1', name: 'Wuthering Heights: Plot, Characters and Structure', sub: 'Two generations, Cathy, Heathcliff, Nelly' },
@@ -5301,7 +5347,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-ocr-alevel-diagnostic.html',
       examinedTotal: 12,
-      /* Students study one route through these 44 topics: about 12 are examined.
+      /* Students study one route through these 46 topics: about 12 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5340,10 +5386,10 @@
           label: 'Component 02: Close reading and comparison',
           prompt: 'Which topic are you studying?',
           choices: [
-            { value: 'AME', label: 'American Literature 1880 to 1940', hides: ['DRA.', 'BCH.', 'FRA.', 'DOR.', 'HMT.', 'NEF.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
+            { value: 'AME', label: 'American Literature 1880 to 1940', hides: ['DRA.', 'BCH.', 'FRA.', 'DOR.', 'BEL.', 'HMT.', 'NEF.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
             { value: 'GOT', label: 'The Gothic', hides: ['GAT.', 'HMT.', 'NEF.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
-            { value: 'DYS', label: 'Dystopia', hides: ['GAT.', 'DRA.', 'BCH.', 'FRA.', 'DOR.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
-            { value: 'WOM', label: 'Women in Literature', hides: ['GAT.', 'DRA.', 'BCH.', 'FRA.', 'DOR.', 'HMT.', 'NEF.'] },
+            { value: 'DYS', label: 'Dystopia', hides: ['GAT.', 'DRA.', 'BCH.', 'FRA.', 'DOR.', 'BEL.', 'SEN.', 'MRS.', 'JEY.', 'TES.'] },
+            { value: 'WOM', label: 'Women in Literature', hides: ['GAT.', 'DRA.', 'BCH.', 'FRA.', 'DOR.', 'BEL.', 'HMT.', 'NEF.'] },
           ],
         },
       ],
@@ -5378,6 +5424,8 @@
         { id: 'FRA.2', name: 'Frankenstein: Themes, Context and Critics', sub: 'Ambition, science, blame, critics' },
         { id: 'DOR.1', name: 'The Picture of Dorian Gray: Plot, Characters and Structure', sub: 'Dorian, Lord Henry, Basil, Sibyl' },
         { id: 'DOR.2', name: 'The Picture of Dorian Gray: Themes, Context and Critics', sub: 'Beauty, influence, secrecy, critics' },
+        { id: 'BEL.1', name: 'Beloved: Plot, Characters and Structure', sub: 'Sethe, Beloved, Paul D and Denver' },
+        { id: 'BEL.2', name: 'Beloved: Themes, Context and Critics', sub: 'Rememory, slavery, the Gothic, critics' },
         { id: 'HMT.1', name: 'The Handmaid’s Tale: Plot, Characters and Structure', sub: 'Offred, Serena, the Commander, Moira' },
         { id: 'HMT.2', name: 'The Handmaid’s Tale: Themes, Context and Critics', sub: 'Control, language, resistance, critics' },
         { id: 'NEF.1', name: 'Nineteen Eighty-Four: Plot, Characters and Structure', sub: 'Part by part, Winston, Julia, O’Brien' },
@@ -5399,7 +5447,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-eduqas-alevel-diagnostic.html',
       examinedTotal: 14,
-      /* Students study one route through these 40 topics: about 14 are examined.
+      /* Students study one route through these 42 topics: about 14 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5441,7 +5489,7 @@
           label: 'Component 2: Drama',
           prompt: 'Which pair of plays are you studying?',
           choices: [
-            { value: 'DS', label: 'The Duchess of Malfi and A Streetcar Named Desire', hides: ['FAU.'] },
+            { value: 'DS', label: 'The Duchess of Malfi and A Streetcar Named Desire', hides: ['FAU.', 'ENR.'] },
             { value: 'FE', label: 'Doctor Faustus and Enron', hides: ['DOM.', 'SCD.'] },
           ],
         },
@@ -5485,48 +5533,10 @@
         { id: 'SCD.2', name: 'A Streetcar Named Desire: Themes, Context and Critics', sub: 'Desire, class, the South, critics' },
         { id: 'FAU.1', name: 'Doctor Faustus: Plot, Characters and Structure', sub: 'Scene by scene, Faustus, Mephistopheles' },
         { id: 'FAU.2', name: 'Doctor Faustus: Themes, Context and Critics', sub: 'Ambition, damnation, magic, critics' },
+        { id: 'ENR.1', name: 'Enron: Plot, Characters and Structure', sub: 'Skilling, Lay, Roe, Fastow and raptors' },
+        { id: 'ENR.2', name: 'Enron: Themes, Context and Critics', sub: 'Belief, hubris, 2008, with Faustus' },
         { id: 'UN.1', name: 'Unseen Texts: Unseen Poetry', sub: 'Reading, analysing, comparing poems' },
         { id: 'UN.2', name: 'Unseen Texts: Unseen Prose', sub: 'Reading and analysing an extract' },
-      ],
-    },
-    'Chemistry_Eduqas|alevel': {
-      label: 'Chemistry — Eduqas (A-level)',
-      emoji: '🧪',
-      page: 'diagnostics/chemistry-eduqas-alevel-diagnostic.html',
-      examinedTotal: 32,
-      topics: [
-        { id: 'C1.1', name: 'Formulae and Equations', sub: 'Formulae of ions, oxidation numbers, balanced and ionic equations' },
-        { id: 'C1.2', name: 'Basic Ideas About Atoms', sub: 'Radioactivity, ionisation energy, orbitals and atomic spectra' },
-        { id: 'C1.3', name: 'Chemical Calculations', sub: 'Moles, mass spectra, ideal gases, titrations, yield and errors' },
-        { id: 'C1.4', name: 'Bonding', sub: 'Ionic, covalent and coordinate bonds, polarity, intermolecular forces, shapes' },
-        { id: 'C1.5', name: 'Solid Structures', sub: 'Sodium chloride, caesium chloride, diamond, graphite, iodine, ice and metals' },
-        { id: 'C1.6', name: 'The Periodic Table', sub: 'Trends, Groups 1 and 2, halogens, flame tests, water treatment' },
-        { id: 'C2.1', name: 'Simple Equilibria and Acid–Base Reactions', sub: 'Le Chatelier, Kc, pH, titrations, strong and weak acids' },
-        { id: 'C2.2', name: 'Thermochemistry', sub: 'Enthalpy changes, calorimetry, Hess\'s law and bond enthalpies' },
-        { id: 'C2.3', name: 'Rates of Reaction', sub: 'Collision theory, Boltzmann distribution, catalysts and measuring rate' },
-        { id: 'C2.4', name: 'The Wider Impact of Chemistry', sub: 'Energy, resources, green chemistry and sustainability' },
-        { id: 'C3.1', name: 'Organic Compounds', sub: 'Formulae, naming, isomers, boiling temperature and types of reagent' },
-        { id: 'C3.2', name: 'Hydrocarbons', sub: 'Combustion, radical substitution, alkenes, E–Z isomers and polymers' },
-        { id: 'C3.3', name: 'Halogenoalkanes', sub: 'Substitution, elimination, hydrolysis rates, CFCs and the ozone layer' },
-        { id: 'C3.4', name: 'Alcohols and Carboxylic Acids', sub: 'Ethanol, oxidation, dehydration, esters and tests' },
-        { id: 'C3.5', name: 'Instrumental Analysis', sub: 'Mass spectra, infrared and low resolution NMR' },
-        { id: 'PI1.1', name: 'Redox and Standard Electrode Potential', sub: 'Half-cells, cell EMF, feasibility and fuel cells' },
-        { id: 'PI1.2', name: 'Redox Reactions', sub: 'Dichromate, manganate(VII) and thiosulfate, half-equations and titrations' },
-        { id: 'PI2.1', name: 'Chemistry of the p-Block', sub: 'Groups 3, 4 and 7, amphoteric behaviour, inert pair effect, chlorine' },
-        { id: 'PI2.2', name: 'Chemistry of the d-Block', sub: 'Oxidation states, complexes, colours, ligand exchange and catalysis' },
-        { id: 'PI3', name: 'Chemical Kinetics', sub: 'Orders, rate equations, rate-determining step and the Arrhenius equation' },
-        { id: 'PI4.1', name: 'Enthalpy Changes for Solids and Solutions', sub: 'Lattice, hydration and solution enthalpies, Born–Haber cycles' },
-        { id: 'PI4.2', name: 'Entropy and Feasibility of Reactions', sub: 'Entropy changes, Gibbs free energy and temperature' },
-        { id: 'PI5.1', name: 'Equilibrium Constants', sub: 'Kp and Kc calculations and the effect of temperature' },
-        { id: 'PI5.2', name: 'Acid–Base Equilibria', sub: 'pH, Ka, Kw, buffers, titration curves, indicators and salt hydrolysis' },
-        { id: 'OA1.1', name: 'Stereoisomerism', sub: 'E–Z isomers, chiral centres, enantiomers and racemic mixtures' },
-        { id: 'OA1.2', name: 'Aromaticity', sub: 'Benzene, nitration, halogenation and Friedel–Crafts reactions' },
-        { id: 'OA2.1', name: 'Alcohols and Phenols', sub: 'Making alcohols, their reactions, acidity of phenol and its tests' },
-        { id: 'OA2.2', name: 'Aldehydes and Ketones', sub: 'Oxidation, reduction, HCN, 2,4-DNPH and the triiodomethane test' },
-        { id: 'OA2.3', name: 'Carboxylic Acids and Their Derivatives', sub: 'Acidity, acid chlorides, esters, amides and nitriles' },
-        { id: 'OA3.1', name: 'Amines', sub: 'Making amines, basicity, diazonium salts and azo dyes' },
-        { id: 'OA3.2', name: 'Amino Acids, Peptides and Proteins', sub: 'Zwitterions, dipeptides, protein structure and enzymes' },
-        { id: 'OA4', name: 'Organic Synthesis and Analysis', sub: 'Multi-step routes, purification, polymers, high resolution NMR, chromatography' },
       ],
     },
     'Politics_AQA|alevel': {
