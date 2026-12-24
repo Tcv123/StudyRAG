@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 38.2.1
+When did the first Five-Year Plan begin? ~~ 1953.
+Which country helped China with its first Five-Year Plan? ~~ The USSR.
+What did the first Five-Year Plan concentrate on? ~~ Heavy industry such as coal and steel.
+What were Special Economic Zones? ~~ Areas opened to foreign investment with lower taxes.
+Which small town next to Hong Kong became the best known Special Economic Zone? ~~ Shenzhen.
+Which city became the centre of modern industry and banking after 1842? ~~ Shanghai.
+Which currency did the Guomindang introduce in 1935? ~~ The fabi.
+Which short railway near Shanghai, opened in 1876, was bought by officials and torn up? ~~ The Wusong line.
+Which steamship company was set up by Li Hongzhang in 1872? ~~ China Merchants' Steam Navigation Company.
+Which country built the Chinese Eastern Railway across Manchuria? ~~ Russia.
+Who was the engineer of the Beijing to Zhangjiakou railway, finished in 1909? ~~ Zhan Tianyou.
+Which Chinese city had the largest cotton textile industry by the 1920s? ~~ Shanghai.
+Which region did Japan turn into a base for coal, iron and steel after 1931? ~~ Manchuria.
+Which great bridge, opened in 1957, carried trains across the Yangzi? ~~ The Wuhan bridge.
+Which island did Shanghai's first long telegraph cable link it to in 1871? ~~ Hong Kong.
+What were "backyard furnaces"? ~~ Small home-made furnaces for making steel in 1958.
+Which industry grew quickly around Shenzhen in the 1980s and 1990s? ~~ Electronics.
+Which international computer network did China join fully in 1994? ~~ The internet.
+What was the scale of Soviet help in the First Five-Year Plan? ~~ About 10,000 advisers and help with over 150 projects.
+How successful was the first Five-Year Plan? ~~ Heavy industry grew fast, but few goods were made for ordinary people.
+What was the effect of the Cultural Revolution on industry? ~~ Output fell in 1967–68, as workers fought and experts were removed.
+What were Township and Village Enterprises? ~~ Local businesses that gave work to millions in the countryside.
+Why were Special Economic Zones placed on the south coast? ~~ They were close to Hong Kong and to overseas Chinese investors.
+What did the Self-Strengthening Movement build? ~~ Arsenals, shipyards, mines and a steamship company.
+Why did railways cause political anger before 1911? ~~ Many were paid for by foreign loans, and the state then took over local lines.
+How did the Guomindang try to modernise the economy from 1928 to 1937? ~~ It took back control of tariffs, reformed the currency and built roads and railways.
+What was the Third Front of the 1960s? ~~ A plan to build industry deep inland, safe from attack.
+Why did many officials oppose railways in the 1870s? ~~ They feared foreign control, lost jobs for carriers and harm to graves.
+Why did railway building speed up after 1895? ~~ Defeat by Japan showed China's weakness, and foreign powers demanded contracts.
+What was the drawback of foreign-built railways? ~~ They served foreign trade and influence, and left China with debts.
+
+## 38.2.2
+Who led the Nationalists? ~~ Jiang Jieshi (Chiang Kai-shek).
+Who led the Chinese Communist Party? ~~ Mao Zedong.
+Which party meeting of December 1978 marked the start of reform? ~~ The Third Plenum.
+Which emperor launched the Hundred Days' Reform of 1898? ~~ Guangxu.
+What were the Four Modernisations? ~~ Agriculture, industry, defence, and science and technology.
+What was the household responsibility system? ~~ Families farmed land by contract and sold what was left over.
+Which protest movement began in Beijing on 4 May 1919? ~~ A movement against the treaty terms on Shandong.
+Which official led many Self-Strengthening projects from the 1860s to the 1890s? ~~ Li Hongzhang.
+Which merchant official managed steamship, telegraph and railway companies for the Qing? ~~ Sheng Xuanhuai.
+Which modern bank was founded by Sheng Xuanhuai in 1897? ~~ The Imperial Bank of China.
+Who was the American-educated finance minister of the Nationalist government? ~~ T. V. Soong.
+What was the China Development Finance Corporation of 1934 meant to do? ~~ Bring Chinese and foreign money into industry and railways.
+What two figures did writers of the May Fourth period call on to save China? ~~ "Mr Science" and "Mr Democracy".
+Which policy slogan described growing industry and farming together, using both modern and simple methods? ~~ "Walking on two legs".
+Whose saying was "It does not matter if a cat is black or white, so long as it catches mice"? ~~ Deng Xiaoping.
+Which leader first set out the Four Modernisations in the 1960s and 1970s, before Deng took them up? ~~ Zhou Enlai.
+What did "mass mobilisation" mean under Mao? ~~ Using huge numbers of people and their enthusiasm to reach goals.
+Which Chinese leader opened the first stock exchanges after 1949? ~~ Deng Xiaoping, in 1990.
+What did Deng mean by "Seek truth from facts"? ~~ Policies should be judged by results and not by Mao's words.
+What were Deng's Four Cardinal Principles of 1979? ~~ Limits on debate that protected socialism and party rule.
+Why did the Hundred Days' Reform fail? ~~ Cixi and conservative officials stopped it and shut the emperor away.
+What were Sun Yat-sen's Three Principles of the People? ~~ Nationalism, democracy and the people's livelihood.
+Why did Mao launch the Great Leap Forward? ~~ He wanted China to catch up with the West quickly by using its huge population.
+What did Deng mean by "socialism with Chinese characteristics"? ~~ Markets and foreign money under firm control by the party.
+What did the Self-Strengthening Movement build? ~~ Arsenals, shipyards, mines and a steamship company.
+What did Self-Strengtheners mean by "Chinese learning for the base, Western learning for use"? ~~ Western machines could be adopted without changing Chinese values.
+What did "government supervision, merchant management" mean? ~~ Officials oversaw firms that were run with private merchants' money.
+What was the weakness of "government supervision, merchant management"? ~~ Officials interfered and took profits, so merchants were slow to invest.
+Why is Sheng Xuanhuai both praised and criticised? ~~ He built up modern firms, but also grew rich and relied on foreign loans.
+What did the May Fourth Movement change in thinking about the economy? ~~ Many now believed that old values themselves held China back.
+
+## 38.2.3
+Which territory did China give to Britain in 1842? ~~ Hong Kong.
+Which palace did British and French troops loot and burn in 1860? ~~ The Summer Palace.
+Which dynasty ruled China in 1839? ~~ The Qing.
+Which great rebellion of 1850 to 1864 was led by Hong Xiuquan? ~~ The Taiping Rebellion.
+Which woman dominated Chinese government from 1861 to 1908? ~~ Cixi.
+Which 1858 treaty was enforced after the war of 1860? ~~ The Treaty of Tianjin.
+What was agreed in October 1860 after foreign troops had entered Beijing? ~~ The Convention of Beijing.
+Which land opposite Hong Kong island was given to Britain in 1860? ~~ Kowloon.
+What right did foreign diplomats gain in 1860? ~~ To live in Beijing.
+What was the Zongli Yamen, set up in 1861? ~~ An office to deal with foreign affairs.
+Which Briton ran the Chinese Maritime Customs from 1863? ~~ Robert Hart.
+What was the Tongwen Guan, opened in Beijing in 1862? ~~ A school for foreign languages and later science.
+Which city's International Settlement was formed in 1863? ~~ Shanghai.
+Which trade became legal under the settlement of 1858 to 1860? ~~ Opium.
+What were missionaries allowed to do after 1860? ~~ Travel and preach inland.
+What rumour helped to start the Tianjin massacre? ~~ That nuns were harming children in their orphanage.
+Which French official was killed after he fired a gun in Tianjin in 1870? ~~ Consul Henri Fontanier.
+Which senior Chinese official was first sent to settle the Tianjin crisis? ~~ Zeng Guofan.
+What name was given to the force of Chinese soldiers with Western officers who fought the Taiping? ~~ The Ever Victorious Army.
+Why were the treaties of 1842 to 1860 called "unequal"? ~~ China gave up land, control of tariffs and legal power over foreigners and got nothing back.
+What was extraterritoriality? ~~ Foreigners in China were tried under their own laws and not under Chinese law.
+What caused the Second Opium War of 1856 to 1860? ~~ The search of the ship Arrow, a missionary's death and a wish for wider trade rights.
+Why did the Taiping Rebellion weaken the Qing? ~~ Over twenty million people died, and power passed to regional Chinese armies.
+How many more ports were opened by the treaties of 1858 to 1860? ~~ About eleven, along the coast and up the Yangzi.
+Why was the opening of the Yangzi to foreign ships so important? ~~ It let foreign trade reach deep into the richest part of China.
+Why did Prince Gong favour cooperation with the powers after 1860? ~~ He thought that peace would give China time to put down rebels and grow stronger.
+What was the "Cooperative Policy" of the 1860s? ~~ The powers agreed to work through talks and support the Qing in keeping order.
+Why did foreign powers help the Qing against the Taiping after 1860? ~~ They had won treaty rights from the Qing and wanted order for trade.
+What did Robert Hart's customs service achieve? ~~ It gave the Qing a reliable income and paid for new schools and projects.
+How did Shanghai change in the 1860s? ~~ Refugees, foreign firms and new shipping made it China's leading port.
+
+## 38.2.4
+Which country defeated China in the war of 1894 to 1895? ~~ Japan.
+Which treaty ended that war? ~~ Shimonoseki.
+What did the Boxers believe that their rituals would do? ~~ Protect them from bullets.
+Which group of Chinese people did the Boxers attack most often? ~~ Christian converts.
+Which European country seized Jiaozhou Bay in Shandong in 1897? ~~ Germany.
+Which slogan did many Boxers use? ~~ Support the Qing, destroy the foreigner.
+Which part of Beijing was besieged for 55 days? ~~ The Legation Quarter.
+Which country sent the largest number of troops to the relief force of August 1900? ~~ Japan.
+When did foreign troops enter Beijing? ~~ August 1900.
+What was the peace settlement of September 1901 called? ~~ The Boxer Protocol.
+How large was the payment that China had to make? ~~ 450 million taels of silver.
+Which American Secretary of State issued the Open Door Notes? ~~ John Hay.
+Which island did China give to Japan in 1895? ~~ Taiwan.
+Which three powers made Japan give back the Liaodong peninsula in 1895? ~~ Russia, Germany and France.
+Which port did Britain lease in 1898 to balance Russia at Port Arthur? ~~ Weihaiwei.
+Where was the Chinese northern fleet finally destroyed in February 1895? ~~ Weihaiwei.
+What did the powers do after China's defeat by Japan in 1895? ~~ They competed for leases, railways and spheres of influence.
+What was the American "Open Door" policy of 1899? ~~ All countries should be able to trade in China, and China should stay whole.
+How did natural disasters help the Boxers to grow? ~~ Floods of the Yellow River and then drought left many young men hungry and without work.
+Why were Christian missionaries resented? ~~ They interfered in lawsuits, rejected village rites and were protected by foreign power.
+How did railways and steamships add to the anger? ~~ They put boatmen and porters out of work and were said to disturb the spirits of the land.
+How did defeat by Japan in 1895 prepare the way for the Boxers? ~~ It showed the weakness of China and began a rush for leases and spheres of influence.
+Why did the court change its mind about the Boxers? ~~ Some officials saw them as loyal fighters who could be used against foreigners.
+What decided Cixi to declare war in June 1900? ~~ Allied ships had demanded the Dagu forts, and she was told that the powers wanted to remove her.
+Why was there little fighting in the south-east? ~~ Governors there ignored the declaration of war and made their own deal with the powers.
+Why did the defenders of the legations survive? ~~ The siege was half-hearted, because leading generals such as Ronglu did not press the attack.
+How did foreign troops behave after they took Beijing? ~~ They looted palaces and homes, and killed many people who had no link with the Boxers.
+What did the Boxer Protocol demand apart from money? ~~ Executions of officials, foreign guards in Beijing and an end to the Dagu forts.
+Why did the powers not divide China up after 1901? ~~ They distrusted each other and preferred a weak Chinese government that would pay them.
+How did the crisis affect reform in China? ~~ Cixi accepted changes that she had blocked in 1898, such as new schools and a modern army.
+
+## 38.2.5
+Which country invaded Manchuria in 1931? ~~ Japan.
+Who wrote the League's report on Manchuria? ~~ Lord Lytton.
+What name did Japan give to the state that it set up in Manchuria? ~~ Manchukuo.
+Which country did Japan invade in full in July 1937? ~~ China.
+Which former German area in China was given to Japan in 1919? ~~ Shandong.
+Who led the Chinese Nationalists from the mid 1920s? ~~ Chiang Kai-shek.
+Which railway did Japan control in southern Manchuria? ~~ The South Manchurian Railway.
+What was the name of the Japanese army in Manchuria? ~~ The Kwantung Army.
+What was the "Greater East Asia Co-Prosperity Sphere"? ~~ Japan's name for an Asia under its own leadership.
+What was the other name for the Nationalist Party? ~~ Guomindang (GMD).
+Who was the "Young Marshal" who kidnapped Jiang Jieshi in 1936? ~~ Zhang Xueliang.
+Where was Jiang Jieshi kidnapped in December 1936? ~~ Xi'an.
+What was the Second United Front? ~~ An agreement between the GMD and the CCP to resist Japan.
+Which city became the GMD's wartime capital from 1938? ~~ Chongqing.
+Who led the pro-Japanese government set up in Nanjing in 1940? ~~ Wang Jingwei.
+What agreement of May 1933 left Japan in control north of the Great Wall? ~~ The Tanggu Truce.
+Who was made ruler of Manchukuo by the Japanese? ~~ Puyi, the last Qing emperor.
+Which road was opened in 1938 to bring supplies to Free China? ~~ The Burma Road.
+Why did Japan want Manchuria? ~~ It had raw materials and room for expansion.
+What was the Mukden Incident? ~~ An explosion on a railway, blamed on China.
+Why did Britain and France not act against Japan over Manchuria? ~~ It was far away, they were weak in Asia, and the USA would not join in.
+Why did Japan move into French Indochina? ~~ To cut supplies to China and to get closer to oil and rubber.
+How did Chinese nationalism threaten Japan? ~~ A united China might take back Japan's rights in Manchuria.
+What did the USA say about Manchukuo in 1932? ~~ It would not recognise changes that had been made by force.
+What brought about full war between Japan and China in 1937? ~~ A small clash near Beijing grew because neither side would back down.
+Why did Zhang Xueliang kidnap Jiang Jieshi? ~~ To make him stop fighting the CCP and resist Japan.
+Why did Stalin want Jiang to be released at Xi'an? ~~ He thought that only Jiang could lead China against Japan.
+What did the CCP agree to under the Second United Front? ~~ To put its army under GMD command in name and stop seizing land.
+How did the war with Japan weaken the GMD? ~~ It lost its best troops and the rich cities of the coast.
+How did the war with Japan help the CCP? ~~ It spread its bases behind Japanese lines and won patriotic support.
+
+## 38.2.6
+When did China test its first atomic bomb? ~~ October 1964.
+Which Soviet leader signed a treaty with Mao in February 1950? ~~ Stalin.
+Which Soviet leader quarrelled with Mao from 1958? ~~ Nikita Khrushchev.
+What had Khrushchev done in 1956 that angered Mao? ~~ Attacked Stalin's record in a secret speech.
+What did "peaceful coexistence" mean? ~~ Living alongside the West without a major war.
+What did the USSR withdraw from China in 1960? ~~ Its technical experts and their plans.
+Which small European communist state sided with China? ~~ Albania.
+Which islands did China shell in August 1958? ~~ Quemoy and Matsu.
+What insult did Chinese writers use for Soviet leaders? ~~ Revisionists.
+Which island in the Ussuri river was fought over in March 1969? ~~ Zhenbao, or Damansky.
+Which Soviet leader was in power at the time of the border fighting of 1969? ~~ Leonid Brezhnev.
+What was the name of the doctrine by which the USSR claimed a right to act in other communist states? ~~ The Brezhnev Doctrine.
+Who met Zhou Enlai at Beijing airport in September 1969 to calm the crisis? ~~ Alexei Kosygin.
+Which crisis of 1962 led China to accuse Khrushchev of weakness? ~~ The Cuban Missile Crisis.
+Which treaty of 1963 did China see as aimed against it? ~~ The Partial Test Ban Treaty.
+What did crowds of Red Guards besiege in Beijing in early 1967? ~~ The Soviet embassy.
+How long, roughly, was the border between China and the USSR? ~~ About 4,000 miles or more.
+Which side did the USSR lean towards in the border war of 1962 between China and India? ~~ India.
+Why did China and the USSR quarrel in public by 1963? ~~ China called Khrushchev a "revisionist" who had gone soft on the West.
+Why was the atomic test of 1964 important to China? ~~ It raised national pride and showed that China could manage without Soviet help.
+Why did Mao look down on Khrushchev? ~~ He saw himself as the senior revolutionary after Stalin's death.
+What went wrong during Khrushchev's visit to Beijing in 1958? ~~ Mao was angered by plans for a joint fleet and radio station, and treated him rudely.
+How did the Taiwan Strait crisis of 1958 divide the allies? ~~ Mao acted without warning Moscow, which feared being pulled into a nuclear war.
+Why did Soviet leaders criticise the Great Leap Forward? ~~ They thought communes reckless and disliked the claim to be nearer to communism.
+What did the USSR do in 1959 that upset Chinese military plans? ~~ It went back on a promise to help China to build an atomic bomb.
+What damage did the withdrawal of experts do in 1960? ~~ Hundreds of projects were left unfinished in the middle of the famine.
+What was the quarrel about ideas? ~~ Whether to seek peace with the West or press on with world revolution.
+What did both sides compete for in Africa and Asia? ~~ Leadership of revolutionary movements and new states.
+How did history feed the border quarrel? ~~ China said that Tsarist Russia had taken land through unequal treaties.
+How did the Cultural Revolution make relations worse? ~~ Soviet leaders were attacked as an example of the "capitalist road".
+
+## 38.2.7
+What were the Four Modernisations? ~~ Agriculture, industry, defence, and science and technology.
+What were Special Economic Zones? ~~ Areas opened to foreign investment with lower taxes.
+Which small town next to Hong Kong became the best known Special Economic Zone? ~~ Shenzhen.
+Where did students protest in Beijing in spring 1989? ~~ Tiananmen Square.
+When did troops clear the protesters from the centre of Beijing? ~~ 3 to 4 June 1989.
+Which Soviet leader visited Beijing in May 1989? ~~ Mikhail Gorbachev.
+What was Deng's Southern Tour of 1992? ~~ A trip on which he called for faster economic reform.
+When did Deng Xiaoping die? ~~ February 1997.
+Which territory returned from Britain to China in July 1997? ~~ Hong Kong.
+Who was China's most powerful leader from 1978 to the 1990s? ~~ Deng Xiaoping.
+Which two world money organisations did China join in 1980? ~~ The International Monetary Fund and World Bank.
+Which British Prime Minister signed the Joint Declaration on Hong Kong in 1984? ~~ Margaret Thatcher.
+Who was the last British governor of Hong Kong? ~~ Chris Patten.
+Which American president visited China in 1984? ~~ Ronald Reagan.
+Which country did China attack in February 1979? ~~ Vietnam.
+What slogan describes the promise made for Hong Kong after 1997? ~~ "One country, two systems".
+Why were Special Economic Zones placed on the south coast? ~~ They were close to Hong Kong and to overseas Chinese investors.
+What did "one country, two systems" promise Hong Kong? ~~ It could keep its economic system and way of life for 50 years.
+How did relations with the USA change in 1979? ~~ The two countries opened full diplomatic relations.
+What did China do in February 1979 that did little for its reputation? ~~ It invaded Vietnam and met strong resistance.
+What change came in relations with Britain in 1984? ~~ A joint declaration agreed that Hong Kong would return to China in 1997.
+Why did Deng want a peaceful international setting? ~~ China needed trade, technology and investment in order to modernise.
+What did membership of the World Bank and IMF bring? ~~ Loans, advice and a place in the world economy.
+Why did Japan become so important to China after 1978? ~~ It offered loans, trade and technology close at hand.
+What still caused tension between China and Japan? ~~ School books and visits to a war shrine that seemed to excuse wartime crimes.
+What remained the main problem between China and the USA? ~~ American arms sales and other support for Taiwan.
+What did the Taiwan Relations Act of 1979 say? ~~ The USA would go on supplying arms for Taiwan's defence.
+Why did China attack Vietnam in 1979? ~~ To punish it for removing the Khmer Rouge in Cambodia and for its links with Moscow.
+How did the West react to the killings of June 1989? ~~ With condemnation, an arms ban and limits on loans, though trade soon recovered.
+Why did China's isolation after 1989 not last long? ~~ Foreign firms wanted its market, and China helped or stood aside at the UN over the Gulf.
+
 ## 37.1.1
 Which photographer's studio recorded the American Civil War? ~~ Mathew Brady's.
 What is propaganda? ~~ Information spread to shape opinion.

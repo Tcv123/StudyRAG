@@ -1,0 +1,56 @@
+# Japanese Intervention in China, 1931 to 1941
+## green
+@history-ocr-alevel/Y218.4.green 1-4,7,11-13,15,16,20
+@history-ocr-alevel/Y317.1.green 1
+@history-aqa-alevel/2P.1.green 9-12,14
+What agreement of May 1933 left Japan in control north of the Great Wall? | The Tanggu Truce | The Treaty of Shimonoseki | The Boxer Protocol | The Lytton Pact
+Who was made ruler of Manchukuo by the Japanese? | Puyi, the last Qing emperor | Zhang Xueliang, the "Young Marshal" | Wang Jingwei, a Nationalist politician | Yuan Shikai, a former president
+Which road was opened in 1938 to bring supplies to Free China? | The Burma Road | The Silk Road | The Ho Chi Minh Trail | The Spanish Road
+## amber
+@history-ocr-alevel/Y218.4.amber 1,2,4,5,15,17,18
+@history-aqa-alevel/2P.1.amber 2,4-9,16
+What did the Tanggu Truce of 1933 mean for China? | It accepted a zone without Chinese troops south of the Great Wall | It won back Manchuria in return for a large payment in silver | It gave Japan the port of Shanghai for a period of ninety-nine years | It brought the USA into the war as an ally of the Nationalists
+Why did Jiang choose to fight at Shanghai in August 1937? | To use his best troops, draw Japan south and win attention from abroad | To protect his capital from the Communists, who were attacking from the south | To win back Hong Kong from Britain while the Japanese were busy in the north | To test new American tanks, which had just been landed at the city's docks
+Why did the Nationalists move to Chongqing? | It was far inland, behind mountains and river gorges | It was on the coast, close to supplies from America | It was in Manchuria, near to coal and steel works | It was beside the Soviet border, near to Stalin's army
+How did the Chinese slow the Japanese advance in June 1938? | They broke the Yellow River dykes, which also drowned or ruined huge numbers of Chinese people | They blew up the Great Wall, which blocked the roads out of Manchuria for the rest of the war | They set fire to Shanghai, which left the Japanese navy without a harbour for many months | They made peace with Japan for a year, which gave them time to train a new army of tanks
+How did US policy towards the war in China change from 1937 to 1941? | From words of protest to loans, Lend-Lease supplies and an oil embargo on Japan | From sending troops to China to a policy of selling more oil and steel to Japan | From an alliance with Japan to a surprise attack on the Japanese home islands | From support for the Communists to support for the government of Wang Jingwei
+## red
+@history-ocr-alevel/Y218.4.red 3,6
+@history-aqa-alevel/2P.1.red 1,3
+How far did Japan control China by 1941? | It held the main cities, ports and railways, but not the vast countryside between them | It held all of China, apart from the city of Chongqing and a few islands in the south | It held only Manchuria, since each attack to the south had been driven back to the coast | It held the countryside, but the main cities and the ports had remained in Chinese hands
+What does the Nanjing massacre show about the war? | Extreme violence against civilians stiffened Chinese resistance and shocked the world | Careful treatment of civilians helped Japan to win over most of the Chinese people | Fighting was limited to soldiers, and the city's civilians had left before the attack | Chinese troops were to blame, since they had burned the city before the Japanese came
+How should the Nationalist war effort of 1937 to 1941 be judged? | It bore most of the heavy fighting, but at a cost that weakened the government | It avoided any fighting, and left the whole of the war to the Communist forces | It defeated Japan by 1939, but then lost the peace to the government of Wang Jingwei | It depended on American troops, who did most of the fighting in the Yangzi valley
+How is the total number killed at Nanjing best treated? | As debated, with estimates from tens of thousands to 300,000, but with no doubt of a massacre | As settled, since a full list of all the dead was made by the Japanese army at the time | As unknowable, and so there is no proof that any large number of people was killed there | As exaggerated, since foreign witnesses in the city reported that very few people had died
+Why did Japan fail to end the war in China? | It could win battles, but could not make Jiang or the peasants give up | It could not win battles, and had to rely on its allies in Europe | It had no wish to win, and offered to leave China in each year | It ran out of soldiers in 1938, and withdrew most of its army
+Which overall judgement on 1931 to 1941 is best supported? | Japanese aggression damaged the Nationalists most and gave the Communists room to grow | Japanese aggression damaged the Communists most and left the Nationalists much stronger | Japanese aggression united China for good and ended the rivalry between the two parties | Japanese aggression had few effects, since the war was confined to the north-east
+## w-green
+@history-ocr-alevel/Y218.4.practice 4
+@history-ocr-alevel/Y218.4.w-green 1
+@history-aqa-alevel/2P.1.practice 3
+O6 | events in the conflict between China and Japan from 1931 to 1941. | Mukden; Manchukuo; Shanghai 1932; Tanggu; Xi'an; Marco Polo; Nanjing; Chongqing; Pearl Harbor
+## w-amber
+@history-ocr-alevel/Y218.4.w-amber 2
+@history-ocr-alevel/Y317.4.w-amber 2
+@history-aqa-alevel/2P.1.w-amber 1
+P10 | Explain why the USA became more involved in China between 1937 and 1941. | Nanjing; Trade; Loans; Axis pact; Indochina
+## w-red
+E25 | Chinese weakness was the main reason for Japanese success in China in the years 1931 to 1941. | For: division, Jiang's priorities, army; Against: Japan's strength, League, terror; Judgement
+V20 | the actions of Japanese troops in Nanjing and the efforts made to protect civilians there ~ From the diary of a European businessman who stayed in Nanjing, December 1937. "The flag is spread on the lawn, and under it and around it there are now six hundred people, and I have learned to step over them. We have drawn a zone upon the map, and told both armies that it is safe. One of them agreed to think about it. Today I was called out eleven times. I have no weapon but an armband and a loud voice, and when I shout at a soldier who is climbing the wall he generally climbs back again. That is in the garden. What is done in the streets where I am not I can see in the morning. I write to their embassy every day, with the numbers and the addresses. They are most polite. The young man there told me that he believed every word, and that the army does not read his letters either." | Enquiry 1: soldiers breaking in, killings seen after the event, diplomats without control. Enquiry 2: safety zone, daily reports, personal courage, partial success. Origin: neutral eyewitness, daily record; sees only part of the city. Knowledge: capital fell 13 December 1937, International Safety Zone sheltered about 200,000 or more, weeks of killing and rape
+## practice
+@history-ocr-alevel/Y218.4.practice 1,2,8
+@history-aqa-alevel/2P.1.practice 8,9
+O4 | reasons why Jiang did not resist Japan strongly before 1937. | Communists; Weak army; Time; League; Unity first
+O4 | effects of the move to Chongqing. | Factories moved; Bombing; Lost taxes; Inflation; Cut off
+O6 | foreign reactions to Japan's attacks on China between 1931 and 1941. | Lytton; Non-recognition; USSR aid; German advisers; US loans; Lend-Lease; Oil
+P10 | Explain why the Battle of Shanghai in 1937 was important. | Best troops lost; World press; Three months; Yangzi; Nanjing
+E25 | Jiang Jieshi's policy towards Japan in the years 1931 to 1941 was a failure. | For: land lost, best troops; Against: time gained, survived, allies; Judgement
+E25 | The invasion of Manchuria was the most important event in relations between China and Japan in the years 1931 to 1941. | For: resources, League; Against: 1937, Nanjing, 1940; Judgement
+E25 | The Communists gained more than they gave in the war against Japan to 1941. | For: bases, numbers; Against: Hundred Regiments, guerrillas; Judgement
+E25 | The USA did little to help China before December 1941. | For: oil sales, neutrality; Against: loans, Lend-Lease, embargo; Judgement
+E25 | The Xi'an Incident was the turning point in Chinese resistance to Japan. | For: United Front; Against: 1937 attack, Shanghai, New Fourth Army; Judgement
+E25 | Japan's use of terror in China was counter-productive. | For: resistance, world opinion; Against: cities held, fear, puppets; Judgement
+E25 | The League of Nations was mainly to blame for the loss of Manchuria. | For: slow, no sanctions; Against: Jiang, Zhang, Japanese army; Judgement
+E25 | The war had destroyed the Nationalists' chances of governing China successfully by 1941. | For: inflation, army, taxes; Against: prestige, allies; Judgement
+E25 | Japan had won the war in China by 1938. | For: Nanjing, Wuhan, coast; Against: Chongqing, guerrillas, stalemate; Judgement
+V20 | life in Chongqing during the Japanese bombing and the morale of the people ~ From a letter by a Chinese nurse in Chongqing to a friend in Kunming, June 1940. "When there is one red paper ball on the pole we finish what we are doing, and when there are two we go down. The tunnel holds a thousand, and there are two thousand of us. My patients who cannot walk stay, and I draw lots with Miss Lin for who shall stay with them. When we come up, the noodle man is generally at work before the dust is down. He says that he has been bombed out of four shops, and that each has been smaller, and that next he will sell noodles out of his hat. People laugh at the Japanese quite freely. They do not laugh about rice, which is up by half since the New Year. They say that someone is sitting upon it, and they look up the hill towards the big houses." | Enquiry 1: warning signals, packed tunnels, repeated destruction, danger to the sick. Enquiry 2: humour and stubbornness, but anger over prices and the rich. Origin: private, by a worker on the spot; she lifts her friend's spirits. Knowledge: bombing 1938 to 1943, inflation, corruption
+V20 | the Japanese case for action in Manchuria and Chinese responses to the occupation ~ From a report by a Japanese railway company official in Mukden to his head office, November 1931. "The line is again in order, and freight has recovered to four-fifths. I am asked for the feeling of the population. The shopkeepers have put out our flag, in many cases the right way up. Bandits are the difficulty. In September they were soldiers of the Young Marshal, and since they were told not to resist us and went home with their rifles, they are bandits. The army explains to visitors that it acted because the line was blown up. I have been shown the place. The express from Changchun passed over it, some minutes afterwards, and was on time. I do not put this in the monthly report, but I think that the directors should know what it is that we may be asked to say." | Enquiry 1: claim to protect the railway, shown to be weak. Enquiry 2: outward submission, order not to resist, guerrillas. Origin: Japanese insider writing in confidence, so his doubt is valuable. Knowledge: 18 September 1931, Kwantung Army, Lytton Report 1932

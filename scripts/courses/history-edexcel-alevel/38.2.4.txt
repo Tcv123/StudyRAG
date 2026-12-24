@@ -1,0 +1,39 @@
+# Foreigners and Resentment, 1894 to 1901
+## green
+@history-ocr-alevel/Y317.4.green 16,17
+@history-ocr-alevel/Y317.6.green 1,4-6,8,10,11,13-17,19
+Over which country did China and Japan go to war in 1894? | Korea | Vietnam | Burma | Mongolia
+Which island did China give to Japan in 1895? | Taiwan | Hong Kong | Hainan | Macao
+Which three powers made Japan give back the Liaodong peninsula in 1895? | Russia, Germany and France | Britain, France and Italy | The USA, Britain and Russia | Germany, Austria and Spain
+Which port did Britain lease in 1898 to balance Russia at Port Arthur? | Weihaiwei | Qingdao | Shanghai | Tianjin
+Where was the Chinese northern fleet finally destroyed in February 1895? | Weihaiwei | Hong Kong | Fuzhou | Ningbo
+## amber
+@history-ocr-alevel/Y317.4.amber 14,15
+@history-ocr-alevel/Y317.6.amber 1-4,6,8-10,12,13,15,17,18
+@history-ocr-alevel/Y317.1.amber 14
+Why was China's defeat in 1895 such a shock? | It was beaten by an Asian neighbour that it had long looked down upon | It was beaten by a European army that it had never heard of before | It had a larger and more modern army than any of the Western powers | It had been promised help by Britain, which then sided with Japan
+What did the Treaty of Shimonoseki allow foreigners to do? | Set up factories in the treaty ports | Choose the governors of the provinces | Buy farmland in all of the villages | Train and command the Chinese army
+What did Japan feel after the Triple Intervention? | Humiliation, above all when Russia later took Port Arthur for itself | Gratitude, above all because Russia had saved it from a longer war | Relief, since it had wanted to give up the peninsula from the start | Confusion, since it had not been told the terms of the treaty
+What was the "scramble for concessions" of 1897 to 1898? | Powers rushed to win leases, railways and spheres of influence in China | Powers rushed to give back leases, railways and customs duties to China | Chinese merchants rushed to buy shares in the new companies in Europe | Chinese officials rushed to leave Beijing before the Boxers had arrived
+## red
+@history-ocr-alevel/Y317.6.red 1-3,5,7-10
+Which did more to weaken China: defeat by Japan or the Boxer crisis? | Defeat exposed its weakness, and the crisis then made the damage far worse | Defeat made it stronger, and the crisis then gave back all of its lost land | Neither, since China had lost no land, money or prestige by the year 1901 | Only the crisis, since the war with Japan had ended in a draw in 1895
+How united were the foreign powers in China in 1895 to 1901? | They worked together in 1900, but were rivals for land and influence | They had one shared plan, and ruled China through a single governor | They were at war with each other in China for the whole of the period | They took no interest in China until the legations had been attacked
+## w-green
+@history-ocr-alevel/Y317.4.w-green 2
+@history-ocr-alevel/Y317.6.w-green 1,3,4
+## w-amber
+@history-ocr-alevel/Y317.6.w-amber 1-4
+## w-red
+E25 | The war with Japan of 1894 to 1895 was the main cause of the Boxer Uprising. | For: weakness, concessions, taxes; Against: missionaries, drought, court; Judgement
+V20 | the beliefs of the Boxers and the reasons why villagers supported them ~ From notes made by a village schoolteacher in Zhili, summer 1900. "They have set up an altar behind the temple. The boys kneel and breathe until they foam, and then they say that a general of old times is in them, and they strike each other with swords. Zhao's son was cut to the bone, and it was explained that his heart had not been pure. I laughed, though indoors. But I note who goes to watch. The boatmen go, who have had no loads since the railway was opened. Those go who planted twice this spring and have seen nothing come up. It is said that the foreigners have nailed up the sky with the points of their churches. When the rain came on the day after the chapel was burned, even my wife looked at me." | Enquiry 1: spirit possession, claims to be proof against weapons, purity, blame of churches for drought. Enquiry 2: lost work through railways, failed crops, rain taken as proof. Origin: educated local, private, sceptical but close; one village. Knowledge: drought of 1899 to 1900, converts attacked, Boxers enter Beijing in June
+## practice
+@history-ocr-alevel/Y317.6.practice 4,5,7-10,12,14-17,20
+O4 | results of the war of 1894 to 1895 for China. | Taiwan; Korea; Payment; Factories; Fleet lost; Concessions
+O4 | lands or rights gained by foreign powers in 1897 to 1898. | Jiaozhou; Port Arthur; Weihaiwei; New Territories; Railways
+P10 | Explain why China lost the war with Japan in 1894 to 1895. | Fleet; Command; Money; One region; Japanese training
+E25 | Japan gained more than any other power from the weakness of China in the years 1894 to 1901. | For: Taiwan, payment, status; Against: Russia in Manchuria, Britain's trade; Judgement
+E25 | The foreign powers wanted trade and not territory in China in the years 1894 to 1901. | For: Open Door, Britain, USA; Against: leases, Russia, Germany; Judgement
+E25 | The Boxer Protocol was a fair response to the events of 1900. | For: deaths, declaration of war; Against: size, looting, punishment of all; Judgement
+V20 | the conditions in the besieged legations and the attitudes of those inside ~ From the diary of the wife of a junior American diplomat in Beijing, July 1900. "Pony again, with rice. The curtains of the British legation have been made into sandbags, and there is a great deal of red silk brocade along the wall, holding up China. Mr S. has offered to write a book about it all if we live. In the park across the canal there are above two thousand Chinese Christians who dig the trenches and carry the earth, and it was some days before I learned that they were eating leaves. I asked at dinner whether our rice might be shared, and was told that it was being looked into. The firing stopped altogether on Tuesday, and a cart of melons came in from the Empress, with her compliments. Nobody can explain it. We ate them." | Enquiry 1: horse meat, sandbags, hunger worse among converts, sudden truces. Enquiry 2: humour, prejudice, unequal treatment, confusion over Cixi. Origin: private daily record; inside the siege, so cannot know court debates. Knowledge: 55 days, 20 June to 14 August, divided court
+V20 | the conduct of the allied troops after the relief of Beijing and its effects on the Chinese people ~ From a letter by a British officer in the Indian Army to his sister, September 1900. "You will read that Peking has been saved. I am not sure from whom. Each nation has a quarter of the town, and one can tell them apart by what is left. There is a daily auction of loot in our legation, with a proper clerk, and ladies bid. The Germans arrived too late for the fighting and are making up for it in the villages. Our Sikhs have behaved a good deal better than many of those who call them natives. In the lane by our mess there was a family of eleven, down the well. The old man who keeps our gate goes past it each morning and bows. He has never once complained to me. I wish that he would." | Enquiry 1: looting by all, organised auction, German raids. Enquiry 2: suicides, killings, silent resentment. Origin: officer on the allied side, private, ashamed; a soldier with little reason to invent. Knowledge: capture of 14 August, punitive expeditions under Waldersee, Protocol of 1901

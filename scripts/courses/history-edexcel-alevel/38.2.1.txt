@@ -1,0 +1,65 @@
+# Changes in Industry and Communications in China
+## green
+@history-ocr-alevel/Y317.2.green 5-8,13,14,18,20
+Which short railway near Shanghai, opened in 1876, was bought by officials and torn up? | The Wusong line | The Trans-Siberian line | The Beijing to Hankou line | The Chinese Eastern line
+Which steamship company was set up by Li Hongzhang in 1872? | China Merchants' Steam Navigation Company | British and American Tobacco Company | South Manchuria Railway Company | Hudson's Bay Company
+Which country built the Chinese Eastern Railway across Manchuria? | Russia | Britain | France | The USA
+Who was the engineer of the Beijing to Zhangjiakou railway, finished in 1909? | Zhan Tianyou | Sheng Xuanhuai | Li Hongzhang | T. V. Soong
+Which Chinese city had the largest cotton textile industry by the 1920s? | Shanghai | Chongqing | Beijing | Xi'an
+Which region did Japan turn into a base for coal, iron and steel after 1931? | Manchuria | Tibet | Yunnan | Guangdong
+Which great bridge, opened in 1957, carried trains across the Yangzi? | The Wuhan bridge | The Marco Polo bridge | The Pearl River bridge | The Harbour bridge
+Which island did Shanghai's first long telegraph cable link it to in 1871? | Hong Kong | Taiwan | Singapore | Macao
+What were "backyard furnaces"? | Small home-made furnaces for making steel in 1958 | Ovens in which village women baked bread for the army | Large steelworks built near Beijing by Soviet experts | Stoves that heated the flats of factory workers
+Which industry grew quickly around Shenzhen in the 1980s and 1990s? | Electronics | Whaling | Coal mining | Shipbreaking
+Which international computer network did China join fully in 1994? | The internet | The telex | The telegraph | The Minitel
+Which of these was a problem for early Chinese railways? | Fears that they would disturb graves | A law against the use of steel | A lack of any rivers to cross | A ban on the sale of tickets
+## amber
+@history-ocr-alevel/Y317.2.amber 7-9,11,12,15-17,19
+Why did many officials oppose railways in the 1870s? | They feared foreign control, lost jobs for carriers and harm to graves | They thought that trains were too slow to be of use in so large a country | They wanted the money to be spent on building telegraph lines to Tibet | They had been told by foreign powers that railways would not be allowed
+Why did railway building speed up after 1895? | Defeat by Japan showed China's weakness, and foreign powers demanded contracts | Victory over Japan brought in money, and foreign powers left the country | The Empress ordered that each village should have a station within a year | The Boxers had asked for railways so that their armies could move more quickly
+What was the drawback of foreign-built railways? | They served foreign trade and influence, and left China with debts | They were built only in deserts, where nobody wished to live or work | They were too wide for Chinese trains, and so they were never used | They were free for all to use, and so Chinese boatmen lost their work
+Why did the telegraph spread more easily than the railway? | It was cheap, and officials saw at once how it helped them to govern | It was hidden under the ground, and so nobody knew that it was there | It was paid for by the Boxers, who wanted to send news to the villages | It was run by the Church, which had offices in all of the provinces
+How did the First World War help Shanghai's textile mills? | European imports fell, so Chinese mills could win more of the market | European soldiers were sent there, so the mills had many more workers | European mills moved there, so Chinese owners could learn from them | European orders for silk rose, so the cotton mills were turned to silk
+What happened to Manchuria's industry in 1945 to 1946? | The Soviet army took away a large share of its machines | The Americans bombed it so heavily that nothing was left | The Japanese gave it as a gift to the Communist Party | The Nationalists moved it to the south by river and rail
+Why did roads and lorries matter during the war with Japan? | The Burma Road became a vital supply line when the coast was lost | The coast road allowed the army to attack Japan's home islands | The new roads led Japanese troops away from the main cities | The roads replaced all railways, which had been sold for scrap
+What was the main result of the first Five-Year Plan for the location of industry? | New plants were built inland and in the north-east, away from the coast | New plants were built only in Shanghai, near to the foreign banks | New plants were built only in Tibet, near to the border with India | New plants were built in villages, and those in cities were closed
+How did air travel develop in China before 1937? | Small airlines run with American and German partners linked the main cities | A large state airline carried millions of peasants to jobs in the cities | Air travel was banned by the Guomindang, who feared Communist pilots | Only the Japanese were allowed to fly, under a treaty signed in 1901
+How did television affect China by the 1990s? | Most homes had a set, which spread news, adverts and new wants | Few homes had a set, since the party had kept it for officials only | It replaced all newspapers, which were closed down by law in 1989 | It showed only foreign channels, since there were no Chinese ones
+What was limited about China's digital growth by 1997? | Only a small, mostly urban group used the internet, under state control | Everyone in the country used it, and the state had given up all control | It was used only by the army, and no civilian computers were allowed | It had been brought in by villages, and the cities had refused to use it
+## red
+@history-ocr-alevel/Y317.2.red 5,9,10
+Why did industry grow so unevenly before 1949? | It was clustered in treaty ports and Manchuria, where foreigners invested | It was clustered in Tibet and the west, where most of the people lived | It was spread evenly, but war destroyed the factories along the coast | It was planned by the state, which kept it out of all the port cities
+Did railways do more to unite China or to divide it? | They linked regions and markets, but foreign control also sharpened conflict | They united China at once, and so there were no civil wars after 1900 | They divided China, since each line was built with a wall alongside it | They did neither, since there were no railways in China until after 1949
+How far did industry depend on foreigners from 1860 to 1997? | Heavily for ideas and money, though Chinese managers and workers built on them | Completely, since no Chinese person ever owned or managed a modern firm | Not at all, since foreign machines were never allowed to enter the country | Only after 1978, since there had been no foreign trade before Deng's reforms
+Which development did most to change ordinary lives after 1949? | The spread of factories, electricity and transport under state plans and later reforms | The return of the sedan chair and the canal boat as the main forms of transport | The end of all factory work, as people were sent back to live in the villages | The building of a railway to Europe, which allowed most people to travel abroad
+How should the figures for steel in 1958 be used? | With doubt, since targets led to false reports and useless metal | With trust, since each figure had been checked by foreign experts | As proof of success, since the steel was exported to the USA | As proof that no steel at all was produced during that year
+What was the main continuity in industrial policy between Li Hongzhang and Mao? | The state led, and defence and heavy industry came first | The state stood back, and private traders came first | The coast was closed, and farming was given up | The Church led, and schools and hospitals came first
+Which overall judgement on industry and communications from 1860 to 1997 is best supported? | Change was slow and broken by war until 1949, then fast but costly, and fastest after 1978 | Change was fastest before 1900, and then came to a stop until the death of Deng Xiaoping | Change was steady in every decade, and no war or political campaign ever interrupted it | Change was only in the villages, and the cities of the coast stayed the same throughout
+## w-green
+@history-ocr-alevel/Y317.2.w-green 2
+@history-ocr-alevel/Y317.2.practice 7
+O4 | problems of railway building in China before 1937. | Officials; Graves; Foreign loans; War; Terrain
+O6 | developments in communications in China between 1860 and 1997. | Steamships; Telegraph; Railways; Roads; Air; Radio; Television; Internet
+## w-amber
+@history-ocr-alevel/Y317.2.practice 2,10,11
+P10 | Explain why Shanghai became the centre of the textile industry. | Port; Foreign capital; Labour; Banks; War years
+## w-red
+E25 | Industrial progress in China in the years 1860 to 1997 depended mainly on the actions of the state. | For: Self-Strengthening, plans; Against: foreigners, private mills, TVEs; Judgement
+E25 | Railways were the most important development in communications in China in the years 1860 to 1997. | For: trade, armies, 1911; Against: telegraph, steamships, television; Judgement
+## practice
+@history-ocr-alevel/Y317.2.practice 1,8
+O4 | features of the textile industry in Shanghai before 1937. | Cotton; Foreign mills; Women; Long hours; Strikes
+O4 | ways in which Japan developed Manchuria after 1931. | Steel; Coal; Railways; Settlers; Forced labour
+P10 | Explain why the Self-Strengthening projects had limited success. | Officials; Money; Corruption; Provinces; 1894
+P10 | Explain why the Great Leap Forward failed in industry. | Furnaces; False figures; Labour; Soviet withdrawal; Famine
+@history-ocr-alevel/Y317.2.practice 3,13,17,20
+E25 | The First Five-Year Plan was the turning point in China's industrial development in the years 1860 to 1997. | For: steel, scale, state; Against: 1978, Manchuria, treaty ports; Judgement
+E25 | Foreign powers held back industry in China in the years 1860 to 1949. | For: tariffs, debts, Japan; Against: capital, skills, Shanghai; Judgement
+E25 | Heavy industry was given too much importance in China in the years 1860 to 1997. | For: arsenals, 1953, 1958; Against: defence, base for later growth; Judgement
+E25 | Improvements in communications did more to change China than new factories in the years 1860 to 1997. | For: rail, telegraph, television; Against: steel, textiles, jobs; Judgement
+E25 | Political change was the main obstacle to industrial growth in China in the years 1860 to 1997. | For: 1911, warlords, 1966; Against: foreign powers, lack of money; Judgement
+E25 | The coast gained far more than the interior from industrial change in the years 1860 to 1997. | For: treaty ports, SEZs; Against: 1950s plants, Third Front; Judgement
+E25 | Deng Xiaoping did more than Mao Zedong to modernise Chinese industry. | For: growth, technology; Against: 1953 base, bomb, rail; Judgement
+E25 | Li Hongzhang's projects laid the foundations of modern Chinese industry. | For: ships, mines, telegraph; Against: failures, corruption, 1895; Judgement
+E25 | China's industrial growth was built on the hard work of its people more than on new technology in the years 1860 to 1997. | For: mills, mobilisation, TVEs; Against: Soviet plants, SEZs, rail; Judgement
+E25 | War did more to help than to hinder industry in China in the years 1860 to 1949. | For: 1914 to 1918, arsenals; Against: 1937, civil war, Manchuria stripped; Judgement

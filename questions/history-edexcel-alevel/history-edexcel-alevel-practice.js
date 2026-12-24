@@ -4,6 +4,881 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
+ "38.2.1": {
+  "name": "The Making of Modern China: Industry and Communications",
+  "questions": [
+   {
+    "q": "Outline three ways in which the USSR helped the First Five-Year Plan.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Loans\nTechnical advisers\nDesigns for factories\nTraining for Chinese students\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the treaty ports.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Banks\nFactories\nForeign control\nNew middle class\nShanghai\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of the textile industry in Shanghai before 1937.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cotton\nForeign mills\nWomen\nLong hours\nStrikes\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which Japan developed Manchuria after 1931.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Steel\nCoal\nRailways\nSettlers\nForced labour\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Self-Strengthening projects had limited success.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Officials\nMoney\nCorruption\nProvinces\n1894\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Great Leap Forward failed in industry.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Furnaces\nFalse figures\nLabour\nSoviet withdrawal\nFamine\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Second Five-Year Plan failed in industry.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Poor quality steel\nWithdrawal of Soviet experts in 1960\nLack of planning\nWorkers weakened by hunger\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Foreign influence was the main cause of economic change in China from 1839 to 1989.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ports, railways, Soviet plan, zones\nAgainst: Mao, Deng, population\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"War was the greatest obstacle to economic progress in China from 1839 to 1949.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Taiping, Japan, Civil War\nAgainst: landlords, population, foreign control\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Great Leap Forward was the greatest economic disaster in the period.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: deaths, waste\nAgainst: Taiping, war, inflation\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The First Five-Year Plan was the turning point in China's industrial development in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: steel, scale, state\nAgainst: 1978, Manchuria, treaty ports\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Foreign powers held back industry in China in the years 1860 to 1949.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: tariffs, debts, Japan\nAgainst: capital, skills, Shanghai\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Heavy industry was given too much importance in China in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: arsenals, 1953, 1958\nAgainst: defence, base for later growth\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Improvements in communications did more to change China than new factories in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: rail, telegraph, television\nAgainst: steel, textiles, jobs\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Political change was the main obstacle to industrial growth in China in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1911, warlords, 1966\nAgainst: foreign powers, lack of money\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The coast gained far more than the interior from industrial change in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: treaty ports, SEZs\nAgainst: 1950s plants, Third Front\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Deng Xiaoping did more than Mao Zedong to modernise Chinese industry.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: growth, technology\nAgainst: 1953 base, bomb, rail\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Li Hongzhang's projects laid the foundations of modern Chinese industry.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ships, mines, telegraph\nAgainst: failures, corruption, 1895\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"China's industrial growth was built on the hard work of its people more than on new technology in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: mills, mobilisation, TVEs\nAgainst: Soviet plants, SEZs, rail\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"War did more to help than to hinder industry in China in the years 1860 to 1949.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1914 to 1918, arsenals\nAgainst: 1937, civil war, Manchuria stripped\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "38.2.2": {
+  "name": "The Making of Modern China: Ideologies and Individuals",
+  "questions": [
+   {
+    "q": "Outline two features of Deng Xiaoping's economic ideas.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Results\nMarkets\nOpen door\nZones\nParty rule\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two actions of T. V. Soong in finance.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Tariffs\nCentral Bank\nCurrency\nLoans\nBudget\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of the work of Sheng Xuanhuai.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Steamships\nTelegraph\nBank\nRailways\nHanyeping iron\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ideologies that influenced the Chinese economy between 1860 and 1997.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Confucian\nSelf-Strengthening\nNationalism\nMarxism\nMaoism\nMarket socialism\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the reforms of 1898 were stopped.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cixi\nSpeed\nOfficials' jobs\nYuan Shikai\nFear of Kang Youwei\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why farming improved after 1978.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Contracts\nHigher state prices\nMarkets\nFertiliser\nChoice of crops\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why reform after 1978 began in the countryside.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Food\nMost people\nLocal trials\nLow cost\nMao's failures\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Mao distrusted experts.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Yan'an\nBureaucracy\nSoviet model\nMasses\nHundred Flowers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Li Hongzhang was a failure as a moderniser.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1895, corruption\nAgainst: ships, mines, limits set by court\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Marxism was the most important influence on the Chinese economy in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: plans, collectives\nAgainst: nationalism, markets, West\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Deng Xiaoping abandoned Marxism in order to save the Communist Party.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: markets, stock exchange\nAgainst: party control, state firms\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Self-Strengthening Movement and the Four Modernisations had similar aims and very different results.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: technology, defence\nAgainst: scale, stable state\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Nationalism was the driving force behind economic change in China in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: defence, 1919, 1949\nAgainst: Marxism, profit, foreigners\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Nationalists had better economic ideas than the Communists.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Soong, tariffs, currency\nAgainst: peasants ignored, inflation\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The May Fourth Movement was the most important turning point in ideas about modernising China in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: science, Marxism\nAgainst: 1895, 1949, 1978\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Mass mobilisation was an effective way to develop China.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: dams, health\nAgainst: 1958, waste\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Chinese leaders were always more interested in national power than in the living standards of the people in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: arsenals, steel, bomb\nAgainst: 1978, land reform\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Foreign ideas had more influence than Chinese ones on the economy in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Marx, technology, markets\nAgainst: two legs, Confucian, Deng\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Change in China was held back by leaders who feared losing control.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Cixi, Mao, 1989\nAgainst: poverty, war, foreigners\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Private enterprise achieved more than the state in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Shanghai mills, TVEs\nAgainst: plans, rail, heavy industry\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "38.2.3": {
+  "name": "The Making of Modern China: The Opening Up of China, 1860–70",
+  "questions": [
+   {
+    "q": "Outline two rights held by foreigners in the treaty ports.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Own courts\nLow tariffs\nLand\nPolice\nMissions\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two results of the Tianjin massacre.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Executions\nPayment\nApology\nZeng disgraced\nFear\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reforms of the Tongzhi Restoration.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Zongli Yamen\nSchools\nArsenals\nOrder\nTaxes\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events in relations between China and the West between 1860 and 1870.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Palace\nConvention\nZongli Yamen\nHart\nLanguage school\nSettlement\nTianjin\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Zongli Yamen was set up in 1861.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Diplomats\nTreaties\nPrince Gong\nEquality\nCoordination\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Shanghai grew so quickly in the 1860s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Yangzi\nRefugees\nSafety\nBanks\nShipping\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why some officials resisted Western learning.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Confucian pride\nExams\nShame\nFear of change\nWar\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Robert Hart was trusted by the Qing.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Honest\nIncome\nLanguage\nAdvice\nLoyal\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Foreigners gained more than China from the treaties of 1858 to 1860.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ports, courts, opium\nAgainst: customs income, help against Taiping\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Prince Gong's policy of cooperation was successful in the years 1860 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: peace, rebels beaten\nAgainst: unequal treaties, Tianjin\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Missionaries did more than merchants to cause tension in China in the years 1860 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: inland, converts\nAgainst: opium, ports, extraterritoriality\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The opening of China weakened Qing authority in the years 1860 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prestige, courts, provinces\nAgainst: survival, income\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Western education had little effect on China in the years 1860 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: few students, contempt\nAgainst: Tongwen Guan, translators, arsenals\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Tianjin massacre was the fault of the French.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: consul, nuns' payments\nAgainst: rumour, officials slow, mob\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"China had become part of the world economy by 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ports, silk, tea\nAgainst: villages, small trade\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Taiping Rebellion mattered more than foreigners to the Qing in the years 1860 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: millions dead, Nanjing\nAgainst: Beijing taken, treaties\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The years 1860 to 1870 were a missed chance for reform in China.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: limited aims, court\nAgainst: war-torn, first steps taken\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Second Opium War did more to change China than the First.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Beijing, inland, diplomats\nAgainst: Hong Kong, five ports\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a British missionary in Shandong to a friend at home, October 1867. \"We have rented two rooms after being refused at nine inns. The landlord was visited in the night, and has asked us to go. My wife treats eyes in the courtyard each morning, and they will come to that, though they come early, and leave by the back. It is said that she keeps the eyes. I preach in the afternoon to boys, who admire my buttons. Two men wish to be baptised. I should be glad of it, had I not learned that both have a lawsuit against the same neighbour. If I write to the consul about our rooms, as I have a right to do, the magistrate will punish somebody, and we shall have our lease and not one friend. I have not yet written.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the work of missionaries and the reactions of villagers to them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: preaching, eye clinic, search for rooms, few converts. Enquiry 2: secret use of the clinic, rumours, pressure on landlord, converts who want legal help. Origin: private and unusually frank, from one couple. Knowledge: Convention of Beijing, treaty right to rent inland, consul's protection, Tianjin 1870\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From the diary of a young British clerk in a Shanghai trading house, 1864. \"The Bund is all lamps and new stone, and one might be in Liverpool if one did not look at the river. Behind it are streets that I am told not to walk in. Since the rebels took the country round about, everyone with money has fled to us, and Mr Dent lets land by the inch to people whom he would not have at his table. Our Chinese manager is cleverer than any of us and knows it. He does all of the buying, and he bowed to me yesterday with a look that I am still thinking of. Last week a drunken sailor beat a boatman nearly to death. He went before our own consul, and was fined four dollars. The boatman's brother stood outside the door for the whole of the day.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing life in the foreign settlement in Shanghai and relations between foreigners and Chinese people there. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: modern waterfront, crowding with refugees, high rents, reliance on Chinese managers. Enquiry 2: social distance, unequal justice, silent anger. Origin: private, observant newcomer\nTrading-house view. Knowledge: International Settlement 1863, Taiping, extraterritoriality, compradors\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.2.4": {
+  "name": "The Making of Modern China: Foreigners and Resentment, 1894–1901",
+  "questions": [
+   {
+    "q": "Outline two reasons why Christian converts were unpopular.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Refused temple payments\nLegal help\nForeign link\nOld feuds\nAncestor rites\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the crisis on foreign powers in China.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Troops in Beijing\nRussia in Manchuria\nOpen Door\nAnglo-Japanese alliance\nPayments\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people involved in the Boxer crisis.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Cixi\nGuangxu\nYuan Shikai\nRonglu\nVon Ketteler\nSeymour\nLi Hongzhang\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three foreign powers involved in the crisis and an interest of each.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Germany, Shandong\nRussia, Manchuria\nJapan, Korea\nBritain, Yangzi\nFrance, south\nUSA, trade\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the coup of 1898 mattered for the crisis of 1900.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Conservatives\nEmperor confined\nReformers gone\nForeign disapproval\nPrince Duan\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the siege of the legations aroused so much feeling abroad.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Envoys\nWomen and children\nFalse reports\nMissionaries\nPrestige\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why provincial governors refused to join the war.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trade\nWeak forces\nJudgement of Cixi\nDeal with consuls\nPower\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Boxer Uprising was doomed to fail.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: weapons, no unity\nAgainst: Seymour's retreat, court support\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Foreign powers gained little from the crisis of 1900 to 1901.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: rivalry, cost, resistance\nAgainst: payment, troops, Manchuria\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Qing dynasty was more to blame than foreigners for the Boxer crisis.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Qing: coup, use of Boxers\nForeigners: leases, Dagu\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Boxer Uprising made the fall of the Qing certain.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: debt, shame\nAgainst: reforms, ten years, railways\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Boxer Uprising was a turning point in China's relations with the wider world.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Protocol, Russia, reform\nAgainst: continuity from 1842, 1915, 1919\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two results of the war of 1894 to 1895 for China.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Taiwan\nKorea\nPayment\nFactories\nFleet lost\nConcessions\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two lands or rights gained by foreign powers in 1897 to 1898.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Jiaozhou\nPort Arthur\nWeihaiwei\nNew Territories\nRailways\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why China lost the war with Japan in 1894 to 1895.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fleet\nCommand\nMoney\nOne region\nJapanese training\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Japan gained more than any other power from the weakness of China in the years 1894 to 1901.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Taiwan, payment, status\nAgainst: Russia in Manchuria, Britain's trade\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The foreign powers wanted trade and not territory in China in the years 1894 to 1901.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Open Door, Britain, USA\nAgainst: leases, Russia, Germany\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Boxer Protocol was a fair response to the events of 1900.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: deaths, declaration of war\nAgainst: size, looting, punishment of all\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of the wife of a junior American diplomat in Beijing, July 1900. \"Pony again, with rice. The curtains of the British legation have been made into sandbags, and there is a great deal of red silk brocade along the wall, holding up China. Mr S. has offered to write a book about it all if we live. In the park across the canal there are above two thousand Chinese Christians who dig the trenches and carry the earth, and it was some days before I learned that they were eating leaves. I asked at dinner whether our rice might be shared, and was told that it was being looked into. The firing stopped altogether on Tuesday, and a cart of melons came in from the Empress, with her compliments. Nobody can explain it. We ate them.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the conditions in the besieged legations and the attitudes of those inside. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: horse meat, sandbags, hunger worse among converts, sudden truces. Enquiry 2: humour, prejudice, unequal treatment, confusion over Cixi. Origin: private daily record\nInside the siege, so cannot know court debates. Knowledge: 55 days, 20 June to 14 August, divided court\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a British officer in the Indian Army to his sister, September 1900. \"You will read that Peking has been saved. I am not sure from whom. Each nation has a quarter of the town, and one can tell them apart by what is left. There is a daily auction of loot in our legation, with a proper clerk, and ladies bid. The Germans arrived too late for the fighting and are making up for it in the villages. Our Sikhs have behaved a good deal better than many of those who call them natives. In the lane by our mess there was a family of eleven, down the well. The old man who keeps our gate goes past it each morning and bows. He has never once complained to me. I wish that he would.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the conduct of the allied troops after the relief of Beijing and its effects on the Chinese people. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: looting by all, organised auction, German raids. Enquiry 2: suicides, killings, silent resentment. Origin: officer on the allied side, private, ashamed\nA soldier with little reason to invent. Knowledge: capture of 14 August, punitive expeditions under Waldersee, Protocol of 1901\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.2.5": {
+  "name": "The Making of Modern China: Japanese Intervention, 1931–41",
+  "questions": [
+   {
+    "q": "Outline two results of the Manchurian crisis.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Manchukuo\nLytton\nJapan leaves League\nExample to others\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two aims of Japanese expansion.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Raw materials\nChina\nNew order in Asia\nEnd Western empires\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Manchurian crisis was so important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "League\nArmy\nChina\nPrecedent\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Zhang Xueliang kidnapped Jiang Jieshi in December 1936.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Loss of Manchuria\nAnger at fighting other Chinese\nContacts with the CCP\nPublic protest\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the GMD lost popular support during the war years.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Inflation\nCorruption\nTaxes and conscripts\nDefeats\nHenan famine of 1942 to 1943\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Jiang did not resist Japan strongly before 1937.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Communists\nWeak army\nTime\nLeague\nUnity first\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the move to Chongqing.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Factories moved\nBombing\nLost taxes\nInflation\nCut off\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three foreign reactions to Japan's attacks on China between 1931 and 1941.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Lytton\nNon-recognition\nUSSR aid\nGerman advisers\nUS loans\nLend-Lease\nOil\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Battle of Shanghai in 1937 was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Best troops lost\nWorld press\nThree months\nYangzi\nNanjing\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Jiang Jieshi's policy towards Japan in the years 1931 to 1941 was a failure.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: land lost, best troops\nAgainst: time gained, survived, allies\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The invasion of Manchuria was the most important event in relations between China and Japan in the years 1931 to 1941.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: resources, League\nAgainst: 1937, Nanjing, 1940\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Communists gained more than they gave in the war against Japan to 1941.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: bases, numbers\nAgainst: Hundred Regiments, guerrillas\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The USA did little to help China before December 1941.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: oil sales, neutrality\nAgainst: loans, Lend-Lease, embargo\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Xi'an Incident was the turning point in Chinese resistance to Japan.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: United Front\nAgainst: 1937 attack, Shanghai, New Fourth Army\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Japan's use of terror in China was counter-productive.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: resistance, world opinion\nAgainst: cities held, fear, puppets\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The League of Nations was mainly to blame for the loss of Manchuria.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: slow, no sanctions\nAgainst: Jiang, Zhang, Japanese army\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The war had destroyed the Nationalists' chances of governing China successfully by 1941.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: inflation, army, taxes\nAgainst: prestige, allies\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Japan had won the war in China by 1938.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Nanjing, Wuhan, coast\nAgainst: Chongqing, guerrillas, stalemate\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Chinese nurse in Chongqing to a friend in Kunming, June 1940. \"When there is one red paper ball on the pole we finish what we are doing, and when there are two we go down. The tunnel holds a thousand, and there are two thousand of us. My patients who cannot walk stay, and I draw lots with Miss Lin for who shall stay with them. When we come up, the noodle man is generally at work before the dust is down. He says that he has been bombed out of four shops, and that each has been smaller, and that next he will sell noodles out of his hat. People laugh at the Japanese quite freely. They do not laugh about rice, which is up by half since the New Year. They say that someone is sitting upon it, and they look up the hill towards the big houses.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing life in Chongqing during the Japanese bombing and the morale of the people. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: warning signals, packed tunnels, repeated destruction, danger to the sick. Enquiry 2: humour and stubbornness, but anger over prices and the rich. Origin: private, by a worker on the spot\nShe lifts her friend's spirits. Knowledge: bombing 1938 to 1943, inflation, corruption\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a report by a Japanese railway company official in Mukden to his head office, November 1931. \"The line is again in order, and freight has recovered to four-fifths. I am asked for the feeling of the population. The shopkeepers have put out our flag, in many cases the right way up. Bandits are the difficulty. In September they were soldiers of the Young Marshal, and since they were told not to resist us and went home with their rifles, they are bandits. The army explains to visitors that it acted because the line was blown up. I have been shown the place. The express from Changchun passed over it, some minutes afterwards, and was on time. I do not put this in the monthly report, but I think that the directors should know what it is that we may be asked to say.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the Japanese case for action in Manchuria and Chinese responses to the occupation. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: claim to protect the railway, shown to be weak. Enquiry 2: outward submission, order not to resist, guerrillas. Origin: Japanese insider writing in confidence, so his doubt is valuable. Knowledge: 18 September 1931, Kwantung Army, Lytton Report 1932\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.2.6": {
+  "name": "The Making of Modern China: The Sino-Soviet Split, 1958–69",
+  "questions": [
+   {
+    "q": "Outline three changes in China's relations with Russia or the USSR between 1839 and 1989.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Lands lost, 1858–60\nManchuria\n1920s advisers\nTreaty, 1950\nSplit\nGorbachev, 1989\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two Chinese criticisms of Khrushchev.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Stalin\nCuba\nTest ban\nIndia\nWeak\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two Soviet criticisms of Mao.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Communes\nReckless\nWar talk\nCult\nSplitter\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which China prepared for a possible war with the USSR.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Shelters\nThird Front\nTroops\nBomb\nTalks with USA\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Khrushchev's visit to China in 1958 went badly.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Joint fleet\nRadio station\nPool\nPride\nTaiwan\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the atomic bomb was an issue between China and the USSR.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Promise\n1959\nFear\nIndependence\nTest ban\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Cultural Revolution damaged relations with the USSR.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Embassy\nRevisionism\nRed Guards\nBorder\nLiu Shaoqi\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the USSR moved more troops to the Chinese border after 1965.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Claims\nCultural Revolution\nBomb\nMongolia\nFear\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Mao was more to blame than Khrushchev for the split between China and the USSR.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: insults, Taiwan, pride\nAgainst: experts, bomb, India\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The withdrawal of Soviet experts in 1960 was the turning point in the split.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: economy, bitterness\nAgainst: 1958, 1963, 1969\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The split did more harm to China than to the USSR in the years 1958 to 1969.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: aid, famine, threat\nAgainst: Soviet leadership lost, border costs\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The border was an excuse for the quarrel and not a cause of it.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ideology first, compromise possible\nAgainst: 1969, old treaties, troops\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The alliance between China and the USSR had been weak from the start.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Stalin and Mao, Korea debt\nAgainst: aid, 1950s projects\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"China's foreign policy in the years 1958 to 1969 was a failure.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: isolation, danger\nAgainst: bomb, independence, influence\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The split was the most important change in the Cold War in the 1960s.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: three powers, 1972\nAgainst: Cuba, Vietnam, test ban\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Events at home explain Mao's policy towards the USSR better than events abroad.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Great Leap critics, 1966\nAgainst: Taiwan, bomb, Prague\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"War between China and the USSR was avoided in 1969 because of fear.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: nuclear weapons\nAgainst: Zhou and Kosygin, no real aims for war\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The USA gained most from the split between China and the USSR.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: triangle, 1972\nAgainst: Vietnam still supplied, slow to see it\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the private notebook of a Chinese army clerk in Heilongjiang, March 1969. \"The island is about as large as the parade ground at home, and is under water in the spring. On the second we went over the ice in white capes. I was not in front. The Russians came down as they always did, with sticks, to push and to shout, and it was different this time. On the fifteenth they brought the heavy guns, and then the ice was no longer white. Our story is that they fired first on both days. I typed it. We have since had a visit from a singing troupe, and the political officer read out that four hundred million people have marched in the streets for us. The cook asked him if any of them would like to come here. He had to write a self-criticism, and I typed that as well.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the fighting on the Ussuri river in 1969 and the way it was explained to Chinese people. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: prepared Chinese action on 2 March, heavy Soviet reply on 15 March. Enquiry 2: official claim of Soviet guilt, mass marches, visits\nDoubts punished. Origin: insider who typed the reports, hidden notes\nNot in the front line. Knowledge: Zhenbao, earlier scuffles, Ninth Party Congress April 1969\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From notes made by a Soviet interpreter after talks in Beijing, October 1959. \"N. S. came straight from America and spoke of the President as a man who wished for peace. Nobody at the table lifted his glass. He then raised the matter of the five Americans who are held in prison here, and one of the hosts answered so sharply that I asked him to repeat it. It went on for some hours. India was mentioned, and Taiwan, and each time N. S. said that a small thing should not be allowed to become a big war, the Chairman smiled at the ceiling. I softened what I could. One word I did not translate at all. In the car to the airport nobody on our side spoke for a long while, and then somebody remarked that it had been like the old days, by which we all knew that he meant Stalin. We did not stay for the rest of the programme.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing Khrushchev's view of Mao and the reasons for tension in 1958 to 1959. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: Soviet party finds Mao arrogant and reckless, a second Stalin. Enquiry 2: talks with the USA, prisoners, India, Taiwan. Origin: interpreter present at the talks, private\nSoviet side, admits that he softened words. Knowledge: tenth anniversary visit, Camp David, bomb promise withdrawn in June 1959\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.2.7": {
+  "name": "The Making of Modern China: China and the Wider World, 1978–97",
+  "questions": [
+   {
+    "q": "Outline two reasons why China's relations with the USA improved after 1969.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "USSR\nVietnam\nTaiwan\nTrade\nUN seat\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "\"Foreign policy was the area of least change in China in the years 1976 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Taiwan, sovereignty\nAgainst: USA, trade, Hong Kong, USSR\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two steps by which China joined the world economy after 1978.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "IMF\nWorld Bank\nZones\nJoint ventures\nTrade\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two events that affected Hong Kong between 1982 and 1997.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Thatcher visit\nDeclaration\nBasic Law\n1989\nPatten\nHandover\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three countries with which China's relations changed between 1978 and 1997.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "USA\nJapan\nUK\nUSSR\nVietnam\nSouth Korea\nTaiwan\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why China and the USA grew closer between 1978 and 1984.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "USSR\nTrade\nDeng's visit\nTechnology\nAfghanistan\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why relations between China and the USSR improved by 1989.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Gorbachev\nBorder\nAfghanistan\nReform\nCambodia\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Taiwan remained a cause of tension.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Claim\nArms\nDemocracy\nMissiles\nUS law\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why many people in Hong Kong were worried about 1997.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "1989\nRefugees\nFreedoms\nTrust\nCourts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The return of Hong Kong was China's greatest success in foreign affairs in the years 1978 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: peaceful, century of shame ended\nAgainst: USA, trade, IMF\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The events of 1989 did lasting damage to China's position in the world.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: arms ban, image\nAgainst: trade, UN, 1997\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"China's relations with Japan were more important than its relations with the USA in the years 1978 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: loans, trade\nAgainst: security, market, Taiwan\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Fear of the USSR did most to shape Chinese foreign policy in the years 1978 to 1989.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1979, USA, Japan treaty\nAgainst: economy, Taiwan\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"China had become a great power by 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: growth, UN, bomb\nAgainst: poverty, navy, Taiwan\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Deng Xiaoping deserves most of the credit for China's new place in the world by 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: open door, two systems\nAgainst: Zhou, Nixon, Jiang Zemin, overseas Chinese\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"China gave up very little in return for its entry into the world economy.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: party rule, human rights\nAgainst: rules, foreign firms, inequality\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Britain had no choice but to accept China's terms over Hong Kong.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: lease, geography\nAgainst: two systems, Patten, talks\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"China's foreign policy changed more in the years 1978 to 1997 than its politics at home.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: IMF, USA\nAgainst: links with 1971, party at home did reform\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Hong Kong toy manufacturer to his brother in Vancouver, March 1986. \"You remember Shenzhen as the place where we could see ducks. I have four hundred girls there now, in a building that went up in five months. They come from Hunan and Sichuan, they sleep eight to a room, and they send home more in a month than their fathers see in half a year. I pay a third of what I paid in Kowloon. The officials want whatever I want, provided that I also want lunch. My manager was in a commune ten years ago, and he now has opinions on wine. They are learning quickly. Last week I saw our own rabbit in the market, with the ears wrong, made by a man who used to work for me. I was angry, and then I thought that it is what our uncle did with the Germans.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effects of the open door in the Special Economic Zones and the role of overseas Chinese. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: rapid building, migrants, low wages but higher than on farms, official favours. Enquiry 2: money and skills from Hong Kong, spread of know-how through copying. Origin: private letter by an employer with an interest in low wages\nDetailed. Knowledge: zones from 1980, two thirds of investment through Hong Kong, migrant labour\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From notes by an American official after Deng Xiaoping's visit to the USA, February 1979. \"He is under five feet and was the largest man in every room. At the rodeo he put on the hat, and I think that did more for us than the communiqué. He wants, in this order: technology, credit, students in our universities, and the Russians worried. We want the last of these too. On Taiwan he was asked if he would promise not to use force, and he said that he would not promise, because then they would never talk to him. The Hill will not care for that. In private he told the President that a certain small neighbour needed to have its bottom smacked. We advised against it. I had the impression that we were being told and not asked.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the USA's new relationship with China and the limits of agreement. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Enquiry 1: shared fear of the USSR, trade, technology, good publicity. Enquiry 2: no promise on Taiwan, warning about Vietnam ignored, trouble in Congress. Origin: official present, informal notes, not for the public\nAmerican interests. Knowledge: 1 January 1979, Taiwan Relations Act April 1979, attack on Vietnam 17 February\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "37.1.1": {
   "name": "Changing Warfare: Reporting and Portraying War",
   "questions": [
@@ -1741,10 +2616,10 @@ const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
     "markScheme": "For: speed, limited aims\nAgainst: scale, distance, Lanuza\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
    },
    {
-    "q": "Source 1: From notes kept by a secretary to a committee of ministers in Madrid, October 1591. \"The Count said that one good occasion does not come twice, and that His Majesty might now make of Aragon what Castile is. Others said that the Catalans and the Portuguese would be reading every line. It was argued that the laws there protect chiefly thieves and gentlemen. The secretary Vázquez's old paper was read again. The Marquis asked what it was all for, if a man condemned in Madrid need only ride for three days to be safe. It was agreed to advise that the army should cross the border, that the towns should be told that it was bound for France, and that nothing be said as yet of the laws. His Majesty has written in the margin that he wishes to take away no man's rights, but that he will be obeyed.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the attitudes of royal ministers to the fueros and the options open to the king. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "q": "Source 1: From notes kept by a secretary to a committee of ministers in Madrid, October 1591. \"The Count said that one good occasion does not come twice, and that His Majesty might now make of Aragon what Castile is. Others said that the Catalans and the Portuguese would be reading every line. It was argued that the laws there protect chiefly thieves and gentlemen. The secretary Vázquez's old paper was read again. The Marquis asked what it was all for, if a man condemned in Madrid need only ride for three days to be safe. It was agreed to advise that the army should cross the border, that the towns should be told that it was bound for France, and that nothing be said as yet of the laws. The advice has gone to His Majesty, who has kept it for four days and has not yet written in the margin.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the attitudes of royal ministers to the fueros and the options open to the king. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
     "marks": 20,
     "command": "Assess the value of the source",
-    "markScheme": "Enquiry 1: laws seen as shelter for criminals, some wish to abolish them. Enquiry 2: full change, caution over Catalonia and Portugal, disguise of the army's aim. Origin: internal record, not for the public, shows real debate\nCastilian view. Knowledge: Vargas's army, Tarazona, fueros kept\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+    "markScheme": "Enquiry 1: laws seen as shelter for criminals, some wish to abolish them. Enquiry 2: full change, caution over Catalonia and Portugal, disguise of the army's aim, slow decision by the king. Origin: internal record, not for the public, shows real debate\nCastilian view. Knowledge: Vargas's army, Tarazona, fueros kept\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
    },
    {
     "q": "Source 1: From an account written by a canon of the cathedral in Zaragoza for his own use, December 1591. \"On the twelfth of November the Castilians marched in and nobody lifted a hand. They paid for their bread, and people began to say that the wolf was a sheep. For five weeks it was so. Then on the nineteenth, as he was leaving Mass, they took the Justicia. He asked who had judged him, and was shown a paper in the king's own hand, which was three lines long. By ten next morning it was done, in the market, with the drums beating so that he should not be heard. He was twenty-seven. The shops were shut and I saw no one in the streets but soldiers, and some of them did not look up. I have buried many men, but never before an office.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the entry of the royal army into Zaragoza and the execution of the Justicia. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
@@ -2616,13 +3491,13 @@ const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
     "markScheme": "For: 1916, Connolly\nAgainst: small numbers, union growth, housing inquiry\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
    },
    {
-    "q": "Source 1: From a private letter by the owner of a Dublin biscuit warehouse to a customer in Bristol, September 1913. \"You will have to wait for the order. I have a hundred and ten people, and I have had no quarrel with them in twenty years. But the carters will not touch flour from one firm, nor the girls pack for another, and nobody can tell me what we ourselves are supposed to have done. A business cannot be run from Liberty Hall. Mr Murphy put it to the meeting that we must all stand together or be eaten singly, and four hundred of us put our names down. I gave out the forms on Friday. Some of the older hands cried. I do not say that wages in this city are what they ought to be, but that is not what we were asked.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the employers' reasons for the lockout and their view of the union. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "q": "Source 1: From a private letter by the owner of a Dublin biscuit warehouse to a customer in Bristol, September 1913. \"You will have to wait for the order. I have a hundred and ten people, and I have had no quarrel with them in twenty years. But the carters will not touch flour from one firm, nor the girls pack for another, and nobody can tell me what we ourselves are supposed to have done. A business cannot be run from Liberty Hall. It was put to our meeting that we must all stand together or be eaten singly, and four hundred of us put our names down. I gave out the forms on Friday. Some of the older hands cried. I do not say that wages in this city are what they ought to be, but that is not what we were asked.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the employers' reasons for the lockout and their view of the union. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
     "marks": 20,
     "command": "Assess the value of the source",
-    "markScheme": "Enquiry 1: sympathetic action, loss of control, Murphy's call for unity. Enquiry 2: union seen as an outside power\nOwn workers seen as misled. Origin: private and fairly frank, admits low wages\nDefends himself to a customer. Knowledge: 404 employers, 3 September 1913, pledge, Askwith\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+    "markScheme": "Enquiry 1: sympathetic action, loss of control, call for unity. Enquiry 2: union seen as an outside power\nOwn workers seen as misled. Origin: private and fairly frank, admits low wages\nDefends himself to a customer. Knowledge: 404 employers, 3 September 1913, pledge, Askwith\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
    },
    {
-    "q": "Source 1: From a letter by a carter in Belfast to his brother in Glasgow, August 1907. \"You would not have known the place on the Twelfth. Collections were taken for the strike at the Orange field, and there was one of our lads and one from the Falls holding the same box. Larkin said that he did not care if a man went to Mass or to meeting so long as he did not go to work, and they cheered him from both sides. Now the soldiers are on the quays and up the Falls, where there was no strike to guard, and two are dead there. The papers call it a Fenian riot. Already I hear fellows say that they were taken in. I think that is what the soldiers were for.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effects of the Belfast strike of 1907 on relations between religious groups and the reaction of the authorities. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "q": "Source 1: From a letter by a carter in Belfast to his brother in Glasgow, August 1907. \"You would not have known the place on the Twelfth. Collections were taken for the strike at the Orange field, and there was one of our lads and one from the Falls holding the same box. Larkin spoke from a cart, and there was not a word in it about Pope or King, and they cheered him from both sides. Now the soldiers are on the quays and up the Falls, where there was no strike to guard, and two are dead there. The papers call it a Fenian riot. Already I hear fellows say that they were taken in. I think that is what the soldiers were for.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effects of the Belfast strike of 1907 on relations between religious groups and the reaction of the authorities. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
     "marks": 20,
     "command": "Assess the value of the source",
     "markScheme": "Enquiry 1: shared collections and cheers, but old suspicion returning. Enquiry 2: troops, shootings in the Falls, press picture of a Fenian riot. Origin: striker's private letter, vivid and partisan\nHis view of motives is a guess. Knowledge: July to August 1907, police unrest, Sexton's settlement\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."

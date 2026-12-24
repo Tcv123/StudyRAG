@@ -97,6 +97,7 @@ module.exports = {
   subject: 'History', board: 'Edexcel', level: 'alevel', levelName: 'A-level', code: '9HI0',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('38.2', 'The Making of Modern China', ['Industry and Communications', 'Ideologies and Individuals', 'The Opening Up of China, 1860–70', 'Foreigners and Resentment, 1894–1901', 'Japanese Intervention, 1931–41', 'The Sino-Soviet Split, 1958–69', 'China and the Wider World, 1978–97']),
     ...list('37.1', 'Changing Warfare', ['Reporting and Portraying War', 'Influencing the Public', 'Fire and Steam Power, 1859–70', 'Defence, c1900–16', 'Mobile Warfare, 1917–40', 'Sea Warfare, 1917–45', 'Air and Nuclear Warfare, 1943–91']),
     ...list('32', 'The Golden Age of Spain', ['The Reach of Spanish Power', 'Military and Financial Power', 'The Inquisition and the Jews, 1478–92', 'Charles I and the Comuneros, 1516–29', 'The Price Revolution, c1500–70', 'Enforcing Orthodoxy, 1558–70', 'The Revolt of Aragon, 1590–93']),
     ...list('36.2', 'Ireland and the Union', ['Irish Nationalism', 'The British Reaction', 'Towards Emancipation, 1774–1830', 'Industrial Ulster, 1825–55', 'The Irish Famine, 1843–51', 'The Land Issue, 1870–82', 'Union Militancy, 1907–14']),

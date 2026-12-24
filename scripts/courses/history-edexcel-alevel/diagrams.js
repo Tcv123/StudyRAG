@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E3821', 'Industry and communications', [['1872', 'Steamship', 'company'], ['1876', 'Wusong', 'railway'], ['1931', 'Japan takes', 'Manchuria'], ['1953', 'First', 'Five-Year Plan'], ['1980', 'Special', 'zones'], ['1994', 'Internet', ' ']]),
+  line('E3822', 'Ideologies and individuals', [['1861', 'Self-', 'Strengthening'], ['1897', 'Imperial', 'Bank'], ['1919', 'May Fourth', ' '], ['1934', 'Soong\'s', 'corporation'], ['1958', 'Great Leap', 'Forward'], ['1978', 'Four Moderni-', 'sations']]),
+  line('E3823', 'The opening up of China', [['1858', 'Treaty of', 'Tianjin'], ['1860', 'Beijing', 'taken'], ['1861', 'Zongli', 'Yamen'], ['1863', 'Hart runs', 'customs'], ['1864', 'Taiping', 'defeated'], ['1870', 'Tianjin', 'massacre']]),
+  line('E3824', 'Foreigners and resentment', [['1894', 'War with', 'Japan'], ['1895', 'Shimonoseki', ' '], ['1897', 'Germany in', 'Shandong'], ['1898', 'Reform', 'stopped'], ['1900', 'Boxer', 'Uprising'], ['1901', 'Protocol', ' ']]),
+  line('E3825', 'Japanese intervention', [['1931', 'Mukden', ' '], ['1933', 'Tanggu', 'Truce'], ['1936', 'Xi\'an', 'Incident'], ['Aug 1937', 'Shanghai', ' '], ['Dec 1937', 'Nanjing', ' '], ['1938', 'Move to', 'Chongqing']]),
+  line('E3826', 'The Sino-Soviet split', [['1956', 'Secret', 'speech'], ['1958', 'Taiwan', 'crisis'], ['1960', 'Experts', 'leave'], ['1963', 'Test Ban', 'Treaty'], ['1964', 'China tests', 'bomb'], ['1969', 'Border', 'fighting']]),
+  line('E3827', 'China and the world', [['1978', 'Treaty with', 'Japan'], ['1979', 'Links with', 'the USA'], ['1980', 'IMF and', 'World Bank'], ['1984', 'Hong Kong', 'deal'], ['1989', 'Tiananmen', ' '], ['1997', 'Hong Kong', 'returns']]),
   line('E3711', 'Reporting war', [['1862', 'Dead of', 'Antietam'], ['1898', 'Yellow', 'press'], ['1916', 'Battle of the', 'Somme film'], ['1940', 'Murrow', 'in London'], ['1968', 'Tet on', 'television'], ['1991', 'CNN in', 'Baghdad']]),
   line('E3712', 'Influencing the public', [['1863', 'Gettysburg and', 'draft riots'], ['1916', 'Conscription', 'in Britain'], ['1917', 'Creel\'s', 'committee'], ['1941', 'Pearl Harbor', ' '], ['1970', 'Kent State', ' '], ['1991', 'Gulf War', 'support']]),
   line('E3713', 'Fire and steam power', [['1859', 'Rail to', 'Italy'], ['1863', 'Vicksburg', 'falls'], ['1864', 'Grant\'s', 'campaign'], ['1866', 'Königgrätz', ' '], ['Aug 1870', 'Gravelotte', ' '], ['Sep 1870', 'Sedan', ' ']]),

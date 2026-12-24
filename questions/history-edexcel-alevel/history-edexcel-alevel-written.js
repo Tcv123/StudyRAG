@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "38.2.1": {
+  "green": [
+   {
+    "q": "Outline two successes of the First Five-Year Plan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Steel, coal and electricity output rose sharply\n• New railways and bridges such as the one at Wuhan\n• Growth of the industrial workforce",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two weaknesses of industry in China before 1949.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Foreign ownership\n• Coast only\n• Little capital\n• War\n• Poor transport",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two problems of railway building in China before 1937.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Officials\n• Graves\n• Foreign loans\n• War\n• Terrain",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three developments in communications in China between 1860 and 1997.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Steamships\n• Telegraph\n• Railways\n• Roads\n• Air\n• Radio\n• Television\n• Internet",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the First Five-Year Plan put heavy industry first.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Soviet model\n• Needs of defence after Korea\n• Base for later growth\n• National pride",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why China was slow to industrialise in the nineteenth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Confucian values\n• Little capital\n• Rebellion\n• Court\n• Foreign pressure",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the war with Japan damaged the economy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lost cities\n• Inflation\n• Transport\n• Farm labour\n• Debt",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Shanghai became the centre of the textile industry.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Port\n• Foreign capital\n• Labour\n• Banks\n• War years",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Industrial progress in China in the years 1860 to 1997 depended mainly on the actions of the state.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Self-Strengthening, plans\n• Against: foreigners, private mills, TVEs\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Railways were the most important development in communications in China in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: trade, armies, 1911\n• Against: telegraph, steamships, television\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "38.2.2": {
+  "green": [
+   {
+    "q": "Outline two the Four Modernisations.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Agriculture\n• Industry\n• Defence\n• Science and technology",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two aims or projects of the Self-Strengthening Movement.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Arsenals\n• Ships\n• Telegraph\n• Schools\n• Defence",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ideas behind the Great Leap Forward.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Masses\n• Two legs\n• Communes\n• Self-reliance\n• Overtake Britain",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three individuals who influenced the Chinese economy between 1860 and 1997.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Li\n• Sheng\n• Soong\n• Mao\n• Zhou\n• Liu\n• Chen Yun\n• Deng",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Mao launched the Great Leap Forward.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wish to overtake Britain\n• Belief in mass effort\n• Break from the Soviet model\n• Pride after collectivisation\n• Low cost, as China had more people than machines",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why economic reform sped up after 1992.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Southern Tour\n• Fall of the USSR as a warning\n• Need for growth to keep support\n• Foreign investment",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Self-Strengthening Movement was started.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Opium Wars\n• Taiping\n• Western arms\n• Li\n• Defence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the May Fourth Movement was important for ideas about China's future.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Versailles\n• Science\n• Democracy\n• Marxism\n• Students",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Leaders who borrowed ideas from abroad did most to improve the Chinese economy in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Li, Soong, Deng, Soviet plan\n• Against: Mao's own ideas, land reform, treaty ports\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Individuals were more important than ideologies in changing the Chinese economy in the years 1860 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Li, Mao, Deng\n• Against: Marxism, nationalism, foreign pressure\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "38.2.3": {
+  "green": [
+   {
+    "q": "Outline two effects of the Second Opium War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• More ports\n• Opium legal\n• Legations in Beijing\n• Kowloon\n• Summer Palace burned",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the treaties of 1858 to 1860.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ports\n• Beijing\n• Yangzi\n• Missionaries\n• Opium\n• Kowloon\n• Payment",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of Shanghai in the 1860s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Settlement\n• Refugees\n• Banks\n• Shipping\n• Own police",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people and organisations in China's contact with the West in the 1860s.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Prince Gong\n• Zongli Yamen\n• Hart\n• Elgin\n• Cixi\n• Zeng Guofan\n• Li Hongzhang\n• Fontanier",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain and France attacked Beijing in 1860.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Treaty\n• Envoys\n• Trade\n• Prisoners\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was hostility to missionaries in China in the 1860s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Protection\n• Converts\n• Rumours\n• Customs\n• Gentry\n• Land",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the powers supported the Qing after 1860.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Treaties\n• Trade\n• Taiping\n• Order\n• Rivalry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Tianjin massacre took place in 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Orphanage\n• Rumour\n• Epidemic\n• Fontanier\n• French church",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The main result of the opening of China in the years 1860 to 1870 was greater hostility to foreigners.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Tianjin, missions\n• Against: trade, cooperation, reform\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a private letter by a junior official in Tianjin to his brother, late June 1870. \"You will hear that the people here have gone mad. I was there, and they were frightened, which is worse. It has been dry since the spring, and children have died everywhere, but those who died with the foreign women were buried at night, two in a box, and dogs dug them up. The magistrate went in and found nothing. He was willing to say so. Then the French consul came running with a pistol, and fired at him, and missed, and hit his servant. After that nobody could have held them. I counted the smoke of four buildings. His Excellency will have to find heads for the French, and he will find them. We shall be called cowards by men who live a very long way from the sea.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the causes of the Tianjin massacre and the attitudes of Chinese officials to foreigners. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: drought, child deaths, secret burials, rumour, consul's shot. Enquiry 2: official finds no proof, fear of France, expects to punish Chinese, resentment of critics in Beijing. Origin: local official present at the scene, private\n• Plays down his superiors' failure. Knowledge: 21 June 1870, about 20 foreigners killed, Zeng Guofan",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.2.4": {
+  "green": [
+   {
+    "q": "Outline two results of the war with Japan in 1894 to 1895.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taiwan lost\n• Korea\n• Payment\n• Foreign rush for bases\n• Reform movement",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for hostility to foreigners in northern China by 1899.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Missionaries\n• Leases\n• Railways\n• Defeat by Japan\n• Opium",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Boxer Protocol.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 450 million taels\n• Executions\n• Legation guards\n• Dagu forts destroyed\n• Exams stopped in some towns",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events of the Boxer crisis between 1898 and 1901.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Coup\n• Shandong attacks\n• Yuan's repression\n• Siege\n• Relief\n• Protocol",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Boxer movement grew in Shandong.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Germany\n• Converts\n• Floods and drought\n• Martial traditions\n• Weak officials",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Cixi supported the Boxers in 1900.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Conservatives\n• Anger at powers\n• Dagu\n• False message\n• Popular support",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the uprising was defeated.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Weapons\n• South-east\n• Divided court\n• Eight powers\n• Poor organisation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Boxer Protocol was so damaging to the Qing.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Payment\n• Taxes\n• Foreign troops\n• Shame\n• Revolutionaries",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The war with Japan of 1894 to 1895 was the main cause of the Boxer Uprising.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: weakness, concessions, taxes\n• Against: missionaries, drought, court\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From notes made by a village schoolteacher in Zhili, summer 1900. \"They have set up an altar behind the temple. The boys kneel and breathe until they foam, and then they say that a general of old times is in them, and they strike each other with swords. Zhao's son was cut to the bone, and it was explained that his heart had not been pure. I laughed, though indoors. But I note who goes to watch. The boatmen go, who have had no loads since the railway was opened. Those go who planted twice this spring and have seen nothing come up. It is said that the foreigners have nailed up the sky with the points of their churches. When the rain came on the day after the chapel was burned, even my wife looked at me.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the beliefs of the Boxers and the reasons why villagers supported them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: spirit possession, claims to be proof against weapons, purity, blame of churches for drought. Enquiry 2: lost work through railways, failed crops, rain taken as proof. Origin: educated local, private, sceptical but close\n• One village. Knowledge: drought of 1899 to 1900, converts attacked, Boxers enter Beijing in June",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.2.5": {
+  "green": [
+   {
+    "q": "Outline two results of the Marco Polo Bridge incident.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Beijing falls\n• Shanghai\n• Nanjing\n• Full war",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Japan invaded Manchuria.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Raw materials\n• Markets\n• Army\n• Railway\n• Depression",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the Japanese occupation on Chinese people.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Massacres\n• Refugees\n• Forced labour\n• Famine and loss of trade",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the conflict between China and Japan from 1931 to 1941.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Mukden\n• Manchukuo\n• Shanghai 1932\n• Tanggu\n• Xi'an\n• Marco Polo\n• Nanjing\n• Chongqing\n• Pearl Harbor",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why war broke out between Japan and China in 1937.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Marco Polo Bridge\n• Army\n• Chinese unity\n• Resources",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Japan attacked China in the 1930s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Resources\n• Space\n• Weak China\n• Army\n• Fear of USSR",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Second United Front was formed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Japanese threat\n• Xi'an Incident\n• Pressure from Stalin\n• Public opinion\n• CCP's weakness",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the USA became more involved in China between 1937 and 1941.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nanjing\n• Trade\n• Loans\n• Axis pact\n• Indochina",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Chinese weakness was the main reason for Japanese success in China in the years 1931 to 1941.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: division, Jiang's priorities, army\n• Against: Japan's strength, League, terror\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a European businessman who stayed in Nanjing, December 1937. \"The flag is spread on the lawn, and under it and around it there are now six hundred people, and I have learned to step over them. We have drawn a zone upon the map, and told both armies that it is safe. One of them agreed to think about it. Today I was called out eleven times. I have no weapon but an armband and a loud voice, and when I shout at a soldier who is climbing the wall he generally climbs back again. That is in the garden. What is done in the streets where I am not I can see in the morning. I write to their embassy every day, with the numbers and the addresses. They are most polite. The young man there told me that he believed every word, and that the army does not read his letters either.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the actions of Japanese troops in Nanjing and the efforts made to protect civilians there. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: soldiers breaking in, killings seen after the event, diplomats without control. Enquiry 2: safety zone, daily reports, personal courage, partial success. Origin: neutral eyewitness, daily record\n• Sees only part of the city. Knowledge: capital fell 13 December 1937, International Safety Zone sheltered about 200,000 or more, weeks of killing and rape",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.2.6": {
+  "green": [
+   {
+    "q": "Outline two issues that divided China and the USSR by 1963.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Stalin\n• Coexistence\n• Bomb\n• Taiwan\n• India\n• Great Leap",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two events of the border crisis of 1969.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Zhenbao\n• Deaths\n• Xinjiang\n• Nuclear hints\n• Kosygin",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the withdrawal of Soviet experts.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Projects\n• Blueprints\n• Debt\n• Famine\n• Pride",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three stages in the Sino-Soviet split.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1956\n• 1958\n• 1959\n• 1960\n• 1962\n• 1963\n• 1967\n• 1969",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why China and the USSR became enemies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Khrushchev\n• Leadership\n• Borders\n• Atomic help\n• Taiwan and India",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Mao rejected \"peaceful coexistence\".",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Taiwan\n• Revolution\n• USA\n• Leadership\n• Korea",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the USSR withdrew its experts in 1960.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Insults\n• Great Leap\n• Bomb\n• Control\n• Anger",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why fighting broke out on the border in 1969.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Old treaties\n• Troops\n• Czechoslovakia\n• Mao at home\n• Islands",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Ideology was the main cause of the split between China and the USSR in the years 1958 to 1969.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: coexistence, revisionism\n• Against: border, bomb, Mao's pride, nation\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Chinese engineer at a machine plant in the north-east to his sister, August 1960. \"Pavel Ivanovich left on Thursday. He was given nine days. He had been with us for three years and he had taught me to read a drawing, and to swear. There was a dinner, with a very small fish. He wept, and said that it was not his doing, and I was told afterwards that I had wept too warmly. They took the drawings. The big press stands in its hall with its top half in crates, and nobody is certain which way up some of it goes. The director says that we shall now do it ourselves, and do it better. I believe him about the first part. We are to pay them back in grain and eggs. I have not seen an egg since the spring, and I should have liked to look at the ones that we are sending.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the relationship between Soviet experts and Chinese workers and the effects of the withdrawal of 1960. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: friendship and training, watched by the party. Enquiry 2: plans removed, machines unfinished, self-reliance, debt repaid during famine. Origin: private letter by a skilled worker, wry and risky\n• One factory. Knowledge: about 1,400 experts, 1960, some 340 agreements ended, Great Leap famine",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "38.2.7": {
+  "green": [
+   {
+    "q": "Outline three changes in China's foreign relations between 1976 and 1997.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• US recognition, 1979\n• War with Vietnam, 1979\n• Gorbachev's visit, 1989\n• Sanctions\n• Hong Kong",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Joint Declaration on Hong Kong.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 1997\n• Fifty years\n• Own laws\n• Capitalism\n• Foreign affairs to Beijing",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for good relations between China and Japan after 1978.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Treaty\n• Loans\n• Trade\n• USSR\n• Technology",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two causes of tension between China and the USA between 1979 and 1997.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taiwan\n• Arms\n• 1989\n• Human rights\n• Trade gap",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why China opened Special Economic Zones.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Foreign money and technology\n• Exports\n• Test reforms safely\n• Hong Kong\n• Jobs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Deng opened China to the West.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Technology\n• Investment\n• USSR\n• Hong Kong\n• Growth",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Britain and China reached agreement over Hong Kong in 1984.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lease\n• Economy\n• Two systems\n• Talks\n• No force",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why China's relations with the West recovered so quickly after 1989.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Gulf War\n• Southern Tour\n• Rivalry\n• Investment",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Economic needs were the main influence on China's foreign relations in the years 1978 to 1997.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: zones, IMF, Japan\n• Against: USSR, Taiwan, Hong Kong, party\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a secondary school teacher in Kowloon, 30 June 1997. \"It rained on the British all day, which my father says is manners. We watched it on the television with the sound off, as each of us wished to say something different. My father walked here from Guangdong in 1962, at night, with my sister on his back, and he has not said one word against tonight, but he has kept his passport in his shirt. My husband's firm has six factories over the border, and he says that nobody shoots a goose like this one. Fifty years, they have promised. I am to teach it on Wednesday: same laws, same dollars, same horse racing. A boy in 4B asked me what happens in the fifty-first. When the flag came down I found that I was crying, and I could not have said for which of them.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the attitudes of people in Hong Kong to the handover and the promises made by China. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: mixed feelings, fear among refugees, confidence in business, family divided. Enquiry 2: two systems for fifty years, laws and money unchanged\n• Doubt over the future. Origin: private, on the day, open about confusion\n• A middle-class view. Knowledge: 1984 Declaration, 1989 marches, Patten, emigration",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "37.1.1": {
   "green": [
    {
