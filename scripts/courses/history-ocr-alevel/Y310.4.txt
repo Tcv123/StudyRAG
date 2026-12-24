@@ -1,0 +1,77 @@
+# The impact of war on French stability and unity, 1498-1610
+## green
+@Y207.4.green 1,4,6,7,10,16,19,20
+Which French king first invaded Italy in 1494? | Charles VIII | Louis XII | Francis I | Henry II
+Which battle of 1515 gave Francis I the duchy of Milan? | Marignano | Pavia | Agnadello | Ravenna
+How many wars of religion do historians usually count between 1562 and 1598? | Eight | Two | Fifteen | Three
+What happened to English-held Calais in 1558? | The Duke of Guise captured it | It was sold to the Emperor | Henry VIII gave it away | The Dutch burned it down
+What did French soldiers returning from Italy after 1559 do? | Many joined the armed followings of rival nobles | Most settled as farmers in the French colonies | Most entered monasteries near the Spanish border | Many went to fight for the Ottomans in Hungary
+What was the Day of the Barricades in May 1588? | Paris rose for the Guise and Henry III fled | Bordeaux rose against the tax on salt | Huguenots seized the port of La Rochelle | Spanish troops captured the city of Lyon
+Which Huguenot port held out against a royal siege in 1573? | La Rochelle | Calais | Marseille | Dieppe
+At which battle of March 1590 did Henry IV defeat the League? | Ivry | Coutras | Jarnac | Moncontour
+Which foreign king sent troops to help the Catholic League? | Philip II | James VI | Sigismund III | Christian IV
+Which commander brought a Spanish army to relieve Paris in 1590? | The Duke of Parma | The Duke of Alva | Don John of Austria | Ambrogio Spinola
+Which treaty with Spain ended the foreign war in 1598? | Vervins | Cambrai | Madrid | Crépy
+In which year did the crown stop payments to its bankers in a great financial crisis? | 1557 to 1558 | 1498 to 1499 | 1515 to 1516 | 1604 to 1605
+## amber
+@Y207.4.amber 1,3,12,18,19
+Why did French kings fight in Italy? | They claimed Milan and Naples and wanted glory, wealth and work for their nobles | They wished to end the power of the Pope and to make northern Italy Protestant | They had been invited by Charles V to share the lands that he had won in the south | They needed more farmland for French peasants who had lost their homes in floods
+How did foreign war help to unite France? | It gave the king and nobles a common cause and strengthened royal taxation | It gave the provinces their own armies and strengthened regional languages | It took the nobles away for good, so that the peasants could govern France | It made France Protestant, so that all of the people shared the same faith
+How did the Habsburg-Valois Wars change royal finance? | They pushed kings to raise taxes, sell offices and borrow on a large scale | They brought in so much wealth that kings were able to abolish the taille | They were paid for by the Pope, and so royal finance stayed as it was | They ended borrowing, since bankers refused to deal with any king at war
+What crisis followed the king's capture in 1525? | A regency under Louise of Savoy had to hold France together and win his release | A civil war under the Duke of Guise broke out and split France into two halves | A new king was elected by the Estates General and Francis lost his crown for good | A Spanish army occupied Paris and governed the whole of France for ten years
+How did the peace of 1559 help to cause civil war? | It ended the outlet for noble ambition just as debt and heresy were growing | It gave the crown so much money that nobles rebelled to gain a larger share | It forced France to accept Protestantism as the religion of the royal family | It handed Paris to Spain, and the nobles took up arms to win the city back
+How large was the crown's debt in 1559? | About 40 million livres, several times its yearly income | About 40 thousand livres, less than its daily income | About 4 livres for each soldier, paid off within a year | There was none, since all of the loans had been repaid
+Why did the wars of religion last so long? | No side could win outright, and peace edicts broke down again and again | Each side won in turn, and governed France well for about ten years | The kings enjoyed the fighting, and refused all offers of a peace treaty | The armies were so large that no battle could be fought until the 1590s
+Why did foreign powers intervene in France? | Spain backed Catholics, while England and German princes helped the Huguenots | Spain backed Huguenots, while England and German princes helped the League | All foreign powers backed the crown, and sent money to help it pay its debts | All foreign powers wished to stay neutral, and closed their borders to France
+What effect did the civil wars have on the economy? | Fields, trade and towns were damaged and taxes grew heavier in many regions | Farming and trade grew quickly, and taxes were ended in almost all regions | Only foreign merchants suffered, since the armies had paid for all their food | Nothing changed, since the armies had fought only in the winter months
+How did civil war affect royal government? | Taxes, troops and towns fell under the control of parties and local leaders | Taxes, troops and towns were all handed over to the Estates General | The crown gained full control, since the nobles had killed each other | The crown moved to Rome, and it ruled through letters to the bishops
+How did Spanish intervention help Henry IV in the end? | It let him present himself as the defender of France against foreigners | It gave him the money with which he paid for the conversion of Paris | It destroyed the Huguenots, and so removed his most dangerous rivals | It persuaded the Pope to make him ruler of the Spanish Netherlands
+Why did Henry IV declare war on Spain in 1595? | To unite French people against a foreign enemy and discredit the League | To win the throne of Spain and make his son the ruler of Portugal | To please the League, which had asked for war against Philip II | To protect the Moriscos, whom Philip II had driven out of Granada
+How did Henry IV win over the leaders of the League? | He paid them large sums and confirmed offices and titles | He had them all executed in public outside the Louvre | He became the head of the League and joined with Spain | He sent them to govern new colonies that lay in Canada
+What did war do to the size of armies and their cost? | Both grew, so that kings depended more on credit and heavier taxes | Both fell, so that kings no longer needed any taxes or any credit | Armies grew, but the cost fell because soldiers were no longer paid | Armies fell, but the cost rose because all soldiers became nobles
+How did the wars of religion change ideas about monarchy? | After resistance theories, many came to want a stronger king who could ensure peace | After royal victories, most came to want an elected king who would change each year | After foreign conquest, most came to want a Spanish king who would live in Madrid | After long peace, many came to want no king and a union with the Dutch Republic
+## red
+Which wars did more to shape the French state: foreign or civil? | Foreign wars built up taxes and officials, while civil wars nearly broke the state and then led to its renewal | Foreign wars had no effect, while civil wars were small local quarrels that did not involve the king at all | Civil wars built up taxes and officials, while foreign wars led to the loss of Paris and of the royal family | Neither had any effect, since the French state of 1610 was in every way the same as it had been in 1498
+Were the Italian wars a waste for France? | They won no lasting land in Italy, but they strengthened royal finance and kept nobles busy, at the cost of debt | They won most of Italy for France, and kept it until 1610, without any cost to the people or to the crown | They were a complete waste, since no French king had ever won a battle or had ever gained anything from them | They were a private matter, since the wars had been paid for by the nobles and had not involved the crown
+How far did the Habsburg-Valois Wars cause the civil wars? | They left debt, armed nobles and rivalry, but religion and the king's death turned these into war | They caused them alone, since the religious quarrel had been settled before the wars came to an end | They had no link, since the civil wars had begun fifty years after the last battle against Charles V | They delayed them, since the peace of 1559 had included rules for the toleration of Protestants
+Was France close to breaking up in the early 1590s? | It was in grave danger, but belief in monarchy and fear of Spain helped Henry IV to rebuild it | It was in no danger, since all of the provinces and main towns had stayed loyal to the crown | It had broken up already, and the parts were joined together again only under Louis XIV | It was ruled by Spain, and Henry IV had governed only as an officer of King Philip II
+What best explains the end of the civil wars? | Henry IV's victories, conversion and payments, helped by exhaustion and hostility to Spain | The total defeat of the Huguenots, who had been driven out of France by the League | A Spanish victory, which had placed Philip II's daughter on the throne in Paris | An agreement at Trent, which had ended all religious division in western Europe
+How far was civil war a result of royal weakness? | Weak kings could not control faction and faith, though stronger ones might also have struggled | Royal power was at its height in 1562, and the nobles had rebelled because it was too strong | The kings had started each of the wars, since they had wished to destroy the Catholic Church | The kings took no part at all, since they had lived in Italy for most of the wars of religion
+Did war bring France more unity or more division? | Foreign war tended to unite and civil war to divide, though the ordeal made many value a strong crown | Foreign war always divided and civil war always united, since only Protestants had fought in Italy | War always united, since all French people had fought on the same side in every war of the period | War always divided, since the nobles had refused to serve the king in any of his foreign campaigns
+Who suffered most from the civil wars? | Peasants and townspeople, who faced armies, hunger, disease and heavy taxes | Foreign bankers, who had been forced to live in France and pay for the armies | The great nobles, who had lost all of their lands and titles by the peace of 1598 | The kings' officials, who had been removed from every one of the provinces
+How important was foreign intervention? | It made the wars longer and bloodier, but did not decide who would rule France | It decided every war, since French people had not taken any part in the fighting | It ended the wars quickly, since foreign armies had stopped both of the sides | It never took place, since foreign rulers had signed a treaty to stay neutral
+Which overall judgement on war is best supported? | War both built and threatened the nation state, and the monarchy of 1610 was marked by both effects | War only built the nation state, and the monarchy had not been in danger at any time after 1498 | War only destroyed the nation state, and no royal power was left in France when Henry IV died | War was of little account, and the nation state had been created by peaceful votes in the Estates General
+## w-green
+O4 | effects of the Habsburg-Valois Wars on France. | Debt; Taxes; Offices; Nobles; Territory
+O4 | causes of the French Wars of Religion. | Religion; Faction; Weak kings; Debt; Peace of 1559
+O4 | effects of the civil wars on ordinary people. | Tax; Hunger; Soldiers; Massacre; Disease
+O6 | battles, sieges or treaties that affected France. | Marignano; Pavia; Cambrai; Metz; Saint-Quentin; Calais; Cateau-Cambrésis; Ivry; Vervins
+## w-amber
+P10 | Explain why the capture of Francis I in 1525 was dangerous for France. | Regency; Invasion; Bourbon; Madrid; Money
+P10 | Explain why the Peace of Cateau-Cambrésis created problems for France. | Nobles; Soldiers; Honour; Heresy; Death
+P10 | Explain why the civil wars were so hard to end. | Trust; Balance; Foreigners; Edicts; Leaders
+P10 | Explain why Spain intervened in France. | Religion; Netherlands; Navarre; Rivalry; Isabella
+## w-red
+E25 | War did more to weaken than to strengthen the French state in the years 1498 to 1610. | Weaken: debt, civil war, foreign troops; Strengthen: taxes, officials, unity, Henry IV; Judgement across the period
+E25 | The French Wars of Religion had a greater effect on the development of the nation state than the Habsburg-Valois Wars. | Religion: collapse, renewal; Habsburg: finance, offices, legacy; Judgement across the period
+## practice
+O4 | reasons why France fought the Habsburgs. | Milan; Burgundy; Encirclement; Glory; Rivalry
+O4 | gains made by France in the peace of 1559. | Calais; Metz; Toul; Verdun; Peace
+O4 | effects of war on royal finance. | Taille; Loans; Offices; 1557; Church
+O4 | ways in which Henry IV ended the civil wars. | Ivry; Mass; Payments; Spain; Nantes
+O6 | leaders in the wars of 1498 to 1610. | Francis I; Guise; Condé; Coligny; Montmorency; Parma; Henry IV
+P10 | Explain why French kings wanted Milan. | Claim; Wealth; Route; Glory; Charles V
+P10 | Explain why the Day of the Barricades was a turning point. | Paris; Guise; Flight; Blois; Murder
+P10 | Explain why the war of 1595 to 1598 helped Henry IV. | Spain; League; Unity; Vervins; Prestige
+P10 | Explain why England helped the Huguenots. | Faith; Spain; Calais; Ports; Navarre
+P10 | Explain why war led to social unrest. | Tax; Troops; Prices; Croquants; Law
+E25 | The Habsburg-Valois Wars were the main cause of the French Wars of Religion. | For: debt, nobles; Against: religion, weak kings; Judgement
+E25 | Foreign wars united the French people behind their kings. | For: nobles, 1595; Against: tax, Bourbon; Judgement
+E25 | The French monarchy survived the wars of religion only because of Henry IV. | For: skill; Against: Politiques, exhaustion; Judgement
+E25 | The peace treaty of 1559 was a disaster for France. | For: nobles; Against: Calais, debt; Judgement
+E25 | Economic damage was the worst effect of war on France. | For: fields, tax; Against: authority, faith; Judgement
+E25 | The nobility gained more than the crown from war. | For: payments; Against: taxes; Judgement
+E25 | Foreign intervention was the main reason why the wars of religion lasted so long. | For: Spain, England; Against: faith, balance; Judgement
+E25 | France was more stable in 1610 than in 1498. | For: Sully, peace; Against: murder, Huguenots; Judgement
+E25 | The battle of Pavia was the most important military event for France in the years 1498 to 1610. | For: capture; Against: 1557, Ivry; Judgement
+E25 | Civil war changed the way in which the French thought about their kings. | For: resistance, Bodin; Against: loyalty; Judgement

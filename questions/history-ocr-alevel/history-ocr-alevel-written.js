@@ -15448,6 +15448,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y310.1": {
+  "green": [
+   {
+    "q": "Outline two powers of the French kings.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Law\n• War\n• Offices\n• Taxes\n• Church",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two limits on the power of the French kings.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Custom\n• Parlements\n• Money\n• Nobles\n• Provinces",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Henry IV restored royal authority.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Battle\n• Conversion\n• Bribes\n• Nantes\n• Sully",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three kings of France between 1498 and 1610.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Louis XII\n• Francis I\n• Henry II\n• Francis II\n• Charles IX\n• Henry III\n• Henry IV",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the death of Henry II in 1559 weakened the monarchy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Age\n• Factions\n• Debt\n• Religion\n• Regency",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the royal court was important in government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Patronage\n• Nobles\n• Display\n• Council\n• Loyalty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Estates General met so rarely.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Danger\n• Taxes\n• Custom\n• Division\n• Provinces",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Henry III was unpopular.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Favourites\n• Money\n• League\n• Heir\n• Murder",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The personality of the king was the most important factor in the strength of the French monarchy in the years 1498 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Francis I, Henry IV, weak Valois\n• Against: money, religion, nobles, institutions\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The French monarchy was no more powerful in 1610 than it had been in 1498.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: limits, provinces, nobles\n• Against: taxes, offices, Church, Brittany\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y310.2": {
+  "green": [
+   {
+    "q": "Outline two features of the French tax system.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taille\n• Gabelle\n• Exemptions\n• Estates\n• Officials",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two powers of the parlements.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Appeals\n• Register laws\n• Remonstrance\n• Order\n• Precedent",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which provinces differed from each other.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Law\n• Language\n• Estates\n• Tax\n• Privileges",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three types of official or institution in the provinces.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Governor\n• Bailli\n• Parlement\n• Estates\n• Élu\n• Town council\n• Lieutenant",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Constable of Bourbon rebelled in 1523.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Inheritance\n• Louise\n• Honour\n• Charles V\n• Power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why provincial governors could threaten royal authority.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Troops\n• Clients\n• Distance\n• War\n• Birth",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the sale of offices was both useful and harmful to the crown.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cash\n• Loyalty\n• Control\n• Numbers\n• Heredity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there were revolts against taxation.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gabelle\n• Privilege\n• Harvests\n• War\n• Collectors",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Provincial privileges were the main obstacle to the development of the French nation state in the years 1498 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: estates, law, tax, language\n• Against: religion, nobles, war, weak kings\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Clientage did more to strengthen than to weaken royal power in the years 1498 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Francis I, Henry IV\n• Against: Bourbon, Guise, League\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y310.3": {
+  "green": [
+   {
+    "q": "Outline two terms of the Concordat of Bologna, 1516.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bishops\n• Abbots\n• Pope confirms\n• Annates\n• Appeals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the growth of Calvinism in France.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Geneva\n• Pastors\n• Nobles\n• Print\n• Discipline",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the Edict of Nantes, 1598.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Conscience\n• Worship\n• Courts\n• Offices\n• Towns",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three groups or leaders in the religious conflicts.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Huguenots\n• Condé\n• Coligny\n• Guise\n• League\n• Politiques\n• Navarre",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Affair of the Placards was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mass\n• King\n• Fear\n• Executions\n• Exile",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why so many nobles became Huguenots.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• Women\n• Pastors\n• Faction\n• Peace of 1559",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Catholic League opposed Henry III.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Peace\n• Navarre\n• Favourites\n• Spain\n• Paris",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Henry IV issued the Edict of Nantes.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Peace\n• Huguenots\n• Spain\n• Order\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religious division was the greatest threat to the development of the French nation state in the years 1498 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1562 to 1598, League\n• Against: faction, money, provinces, foreign war\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The French crown controlled the Church effectively in the years 1498 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Concordat, appointments, money\n• Against: Huguenots, League, Pope, Parlement\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y310.4": {
+  "green": [
+   {
+    "q": "Outline two effects of the Habsburg-Valois Wars on France.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Debt\n• Taxes\n• Offices\n• Nobles\n• Territory",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two causes of the French Wars of Religion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Religion\n• Faction\n• Weak kings\n• Debt\n• Peace of 1559",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the civil wars on ordinary people.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tax\n• Hunger\n• Soldiers\n• Massacre\n• Disease",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three battles, sieges or treaties that affected France.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Marignano\n• Pavia\n• Cambrai\n• Metz\n• Saint-Quentin\n• Calais\n• Cateau-Cambrésis\n• Ivry\n• Vervins",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the capture of Francis I in 1525 was dangerous for France.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Regency\n• Invasion\n• Bourbon\n• Madrid\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Peace of Cateau-Cambrésis created problems for France.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nobles\n• Soldiers\n• Honour\n• Heresy\n• Death",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the civil wars were so hard to end.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trust\n• Balance\n• Foreigners\n• Edicts\n• Leaders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Spain intervened in France.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Religion\n• Netherlands\n• Navarre\n• Rivalry\n• Isabella",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"War did more to weaken than to strengthen the French state in the years 1498 to 1610.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Weaken: debt, civil war, foreign troops\n• Strengthen: taxes, officials, unity, Henry IV\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The French Wars of Religion had a greater effect on the development of the nation state than the Habsburg-Valois Wars.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Religion: collapse, renewal\n• Habsburg: finance, offices, legacy\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y310.5": {
+  "green": [
+   {
+    "q": "Outline two limits on the power of Francis I.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Parlement\n• Custom\n• Money\n• Nobles\n• Provinces",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Francis I raised money.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taille\n• Offices\n• Loans\n• Church\n• Crown lands",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Francis I's patronage of the arts.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Leonardo\n• Fontainebleau\n• Chambord\n• Library\n• Royal readers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three ways in which Francis I strengthened the crown.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Concordat\n• Brittany\n• Bourbon lands\n• Épargne\n• 1539\n• Court\n• Lit de justice",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Concordat of Bologna was opposed in France.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Parlement\n• Gallican\n• Elections\n• Pope\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Francis I had financial problems.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wars\n• Ransom\n• Palaces\n• Exemptions\n• Loans",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Francis I supported artists and scholars.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prestige\n• Rivalry\n• Interest\n• Italy\n• Court",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Francis I clashed with the Parlement of Paris.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Concordat\n• Offices\n• Heresy\n• Semblançay\n• Captivity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Francis meant to be obeyed, and he was. He forced the Concordat on an angry Parlement, and in 1527 he told the judges that they had no authority over him beyond what he chose to give. He took the lands of the greatest noble in France, sent his chief banker to the gallows and never once called the Estates General. If this was not absolute monarchy, it was as near to it as any king had yet come.\nPassage B: We should listen less to what Francis said and look at what he did. He bargained with provincial estates, sold offices that he could never take back and begged for loans from the merchants of Lyon. Laws were delayed for years, and many were ignored. He travelled without rest because a king who was not seen was not obeyed. His power was real, but it was the power to persuade.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of how powerful Francis I was as king",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: near-absolute ruler\n• Support: Concordat, 1527, Bourbon, Semblançay\n• Passage B: negotiated power\n• Support: estates, venality, loans\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The need for money was the main influence on the domestic policies of Francis I.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: offices, treasury, Church, 1523\n• Against: authority, religion, culture, law\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y310.6": {
+  "green": [
+   {
+    "q": "Outline two causes of tension in Paris in August 1572.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Marriage\n• Prices\n• Sermons\n• Huguenots\n• Coligny",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two groups or people suspected of planning the attack on Coligny.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Guise\n• Catherine\n• Anjou\n• Spain\n• Maurevert",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the massacre for the Huguenots.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Conversion\n• Exile\n• La Rochelle\n• Theory",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events between 1570 and 1573.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Saint-Germain\n• Jeanne's death\n• Wedding\n• Shooting\n• Council\n• 24 August\n• Provinces\n• La Rochelle",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Coligny was a target.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• King\n• Guise\n• Faith\n• Revenge",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the killing spread beyond the Huguenot leaders.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hatred\n• Rumour\n• Militia\n• Sermons\n• Theft",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why massacres took place in some provincial towns.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• News\n• Orders\n• Hatred\n• Leaders\n• Fear",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the massacre weakened royal authority.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trust\n• Blame\n• Resistance\n• Politiques\n• War",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Catherine had spent ten years trying to keep the peace, and she saw Coligny about to destroy it. He was dragging her son into a war with Spain that France could not win. She wanted one death. When Maurevert missed, she faced discovery and revolt, and frightened the king into agreeing to many more. The responsibility for the night of 24 August is hers.\nPassage B: Blaming the Italian widow has always been convenient. The evidence for her part in the first shot is thin, and the Guise had a blood feud and a house in the right street. She gained nothing from the ruin of a marriage that was her own work. When the council met it was as a body of frightened people, king and all, and the massacre that followed was the work of Paris.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the role of Catherine de' Medici in the massacre",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Catherine responsible\n• Support: fear of war, influence over Charles\n• Passage B: scapegoat\n• Support: Guise feud, marriage policy, popular hatred\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Fear of a Huguenot rising was the main reason for the Massacre of St Bartholomew.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: council of 23 August, demands for justice\n• Against: Guise feud, Netherlands, popular hatred\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y310.7": {
+  "green": [
+   {
+    "q": "Outline two problems facing Henry IV in 1589.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Religion\n• League\n• Paris\n• Spain\n• Money",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms made by Sully.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Debts\n• Accounts\n• Roads\n• Farming\n• Reserve",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the defeat of the Catholic League.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Conversion\n• Divisions\n• Spain\n• Payments\n• Battles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the reign of Henry IV.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Arques\n• Ivry\n• Paris siege\n• Mass\n• Chartres\n• Nantes\n• Vervins\n• Biron\n• Murder",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Henry IV became a Catholic in 1593.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Paris\n• League\n• Estates\n• Spain\n• Majority",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Edict of Nantes was accepted.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Exhaustion\n• King\n• Terms\n• Payments\n• Peace",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why royal finances recovered after 1598.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sully\n• Peace\n• Debts\n• Taxes\n• Paulette",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Henry IV was assassinated.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• War\n• Sermons\n• Tyranny\n• Ravaillac",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Henry won his crown in the saddle. At Arques and Ivry he beat larger armies with speed and nerve, and he showed the undecided that he was a king worth following. Conversion came only when the sword had done its work. Had he knelt in 1589 he would have looked weak, and he would have been despised by both sides.\nPassage B: Four years of battle had brought Henry no nearer to the gates of Paris. Twice Parma came and went as he pleased. It was a morning at Saint-Denis in July 1593 that ended the war. Within a year of his Mass, Paris, Lyon, Rouen and most of the League's great towns were his, and scarcely a shot was fired for them.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the reasons for Henry IV's victory over the League",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: military success\n• Support: Arques, Ivry, loyalty of nobles\n• Passage B: conversion\n• Support: Paris 1594, Estates of 1593, payments\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The Edict of Nantes was Henry IV's greatest achievement.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: peace, crown as arbiter\n• Against: Vervins, Sully, nobles, monarchy\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y311.1": {
   "green": [
    {
