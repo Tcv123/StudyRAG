@@ -7180,6 +7180,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y202.1": {
+  "green": [
+   {
+    "q": "Outline two peoples against whom Charlemagne fought.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Saxons\n• Lombards\n• Avars\n• Basques\n• Danes\n• Slavs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for Charlemagne's wars.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Defence\n• Plunder\n• Faith\n• Papacy\n• Prestige",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Frankish methods of warfare.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Columns\n• Cavalry\n• Supply\n• Forts\n• Siege",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the wars of Charlemagne.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Irminsul\n• Pavia\n• Roncesvalles\n• Verden\n• Bavaria\n• Ring\n• Barcelona",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Saxon wars lasted so long.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No king\n• Terrain\n• Religion\n• Other wars\n• Harshness",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charlemagne conquered the Lombard kingdom.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pope\n• Carloman's sons\n• Wealth\n• Prestige\n• Alps",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the attack on Muslim Spain failed in 778.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Allies\n• Saragossa\n• Saxons\n• Basques\n• Supply",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the destruction of the Avar ring was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Treasure\n• Church\n• Border\n• Prestige\n• Mission",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religious motives were the main reason for Charlemagne's wars.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Saxony, papacy, Avars\n• Against: plunder, security, nobles, family\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater military achievement?\n(i) (i) the conquest of the Saxons\n(ii) (ii) the conquest of the Lombards\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) 30 years, new land, conversion\n• (ii) speed, wealth, crown, Rome\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y202.2": {
+  "green": [
+   {
+    "q": "Outline two duties of the counts.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Courts\n• Army\n• Taxes\n• Orders\n• Order",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the missi dominici.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pairs\n• Regions\n• Reports\n• Justice\n• Oaths",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two aims of the religious reforms of Charlemagne.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Clergy\n• Schools\n• Unity\n• Belief\n• Morals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three methods used by Charlemagne to govern the empire.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Counts\n• Missi\n• Capitularies\n• Assemblies\n• Church\n• Oaths\n• Vassals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Charlemagne used missi dominici.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Distance\n• Counts\n• Justice\n• Information\n• Orders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Church was important to effective government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Literacy\n• Network\n• Loyalty\n• Missi\n• Land",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charlemagne issued the Programmatic Capitulary of 802.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Emperor\n• Abuses\n• Oath\n• Missi\n• Justice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charlemagne reformed the coinage.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Control\n• Weight\n• Unity\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Charlemagne's administration of his empire was effective.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: missi, capitularies, Church, coinage\n• Against: corruption, distance, personal rule\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was more important in Charlemagne's government?\n(i) (i) the counts\n(ii) (ii) the Church\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) courts, army, local power\n• (ii) literacy, missi, unity\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y202.3": {
+  "green": [
+   {
+    "q": "Outline two reasons why Charlemagne supported learning.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Worship\n• Clergy\n• Officials\n• Prestige\n• Interest",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the palace chapel at Aachen.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Dome\n• Octagon\n• Columns\n• Throne\n• Mosaic",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two achievements of the Carolingian Renaissance.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Script\n• Texts\n• Schools\n• Chant\n• Buildings",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three scholars and artists linked with Charlemagne's court.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Alcuin\n• Einhard\n• Paul\n• Theodulf\n• Peter\n• Angilbert\n• Odo",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Carolingian minuscule was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Clear\n• Speed\n• Unity\n• Survival\n• Printing",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Alcuin was important to the revival of learning.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• School\n• Bible\n• Letters\n• Tours\n• Pupils",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why monasteries were central to the revival.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Books\n• Schools\n• Benedict\n• Wealth\n• Network",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charlemagne built a great palace at Aachen.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Springs\n• Hunting\n• Image\n• Rome\n• Centre",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Carolingian Renaissance had only a limited effect on the empire of Charlemagne.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: elite, few schools, uneven\n• Against: clergy, script, government, legacy\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was more important in the Carolingian Renaissance?\n(i) (i) the work of foreign scholars\n(ii) (ii) the patronage of Charlemagne\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Alcuin, Paul, Theodulf\n• (ii) money, orders, court\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y202.4": {
+  "green": [
+   {
+    "q": "Outline two reasons why Leo III crowned Charlemagne.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Attack\n• Protection\n• Gratitude\n• Authority\n• Byzantium",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two problems that Charlemagne faced after 800.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Danes\n• Health\n• Succession\n• Famine\n• Corruption",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the Divisio Regnorum of 806.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Charles\n• Pippin\n• Louis\n• Church\n• Peace",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events between 799 and 814.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Attack\n• Coronation\n• Oath\n• Divisio\n• Deaths\n• Treaty\n• Louis",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Charlemagne was crowned emperor in 800.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Leo\n• Power\n• Irene\n• Scholars\n• Church",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Byzantines objected to the imperial title.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• One emperor\n• Rome\n• Italy\n• Venice\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Divisio Regnorum was issued.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Custom\n• Sons\n• Civil war\n• Borders\n• Experience",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Louis was crowned at Aachen in 813.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Only son\n• Pope\n• Franks\n• Precedent\n• Age",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The imperial coronation of 800 made little difference to the rule of Charlemagne.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: titles kept, Divisio, customs\n• Against: oath of 802, duty, Byzantium, prestige\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following better explains the imperial coronation of 800?\n(i) (i) the needs of Pope Leo III\n(ii) (ii) the ambitions of Charlemagne\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) attack, charges, protector\n• (ii) power, planning, Alcuin\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y203.1": {
   "green": [
    {

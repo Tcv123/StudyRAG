@@ -46832,6 +46832,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y202.1": {
+  "name": "Charlemagne 768–814: Charlemagne: war and conquest",
+  "green": [
+   {
+    "q": "Which people did Charlemagne rule from 768?",
+    "options": [
+     "The Franks",
+     "The Lombards",
+     "The Saxons",
+     "The Visigoths"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Charlemagne's father?",
+    "options": [
+     "Charles Martel",
+     "Carloman",
+     "Louis the Pious",
+     "Pippin III (the Short)"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "With whom did he share the kingdom at first?",
+    "options": [
+     "His son Pippin",
+     "His cousin Tassilo",
+     "His brother Carloman",
+     "His uncle Grifo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did his brother die?",
+    "options": [
+     "768",
+     "771",
+     "774",
+     "800"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which kingdom in Italy did Charlemagne conquer in 774?",
+    "options": [
+     "The Lombard kingdom",
+     "The Kingdom of Naples",
+     "The Kingdom of Sicily",
+     "The Papal States"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Lombard capital fell after a long siege?",
+    "options": [
+     "Rome",
+     "Milan",
+     "Venice",
+     "Pavia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the last independent Lombard king?",
+    "options": [
+     "Alboin",
+     "Widukind",
+     "Desiderius",
+     "Aistulf"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Irminsul?",
+    "options": [
+     "A crown worn by the Lombard kings",
+     "A sacred pillar or tree of the Saxons",
+     "A fortress built by the Avars",
+     "A law code used by the Franks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led Saxon resistance until 785?",
+    "options": [
+     "Widukind",
+     "Tassilo",
+     "Desiderius",
+     "Godfred"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which place were many Saxon prisoners killed in 782?",
+    "options": [
+     "Aachen",
+     "Pavia",
+     "Poitiers",
+     "Verden"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How long did the Saxon wars last?",
+    "options": [
+     "About 3 years",
+     "About 10 years",
+     "About 30 years",
+     "About 60 years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which people were defeated in 791 to 796 in the plain of the Danube?",
+    "options": [
+     "The Danes",
+     "The Avars",
+     "The Basques",
+     "The Lombards"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"ring\"?",
+    "options": [
+     "The fortified centre and treasure store of the Avars",
+     "The wall that Charlemagne built around Aachen",
+     "The group of nobles who met in the royal chapel",
+     "The seal used on letters to the Pope"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where was the Frankish rearguard destroyed in 778?",
+    "options": [
+     "Barcelona",
+     "Pamplona",
+     "Tours",
+     "Roncesvalles"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which people attacked it?",
+    "options": [
+     "The Avars",
+     "The Danes",
+     "The Basques",
+     "The Slavs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which officer of the Breton border died there and later became a legend?",
+    "options": [
+     "Einhard",
+     "Roland",
+     "Alcuin",
+     "Oliver of Pavia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Spanish city was captured in 801?",
+    "options": [
+     "Barcelona",
+     "Cordoba",
+     "Toledo",
+     "Seville"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Danish king threatened the Franks from 804?",
+    "options": [
+     "Harald",
+     "Sweyn",
+     "Cnut",
+     "Godfred"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which duke of Bavaria was removed in 788?",
+    "options": [
+     "Widukind",
+     "Waifar",
+     "Tassilo",
+     "Arichis"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a march?",
+    "options": [
+     "A yearly tax on horses",
+     "A border district under military command",
+     "A song sung by soldiers",
+     "A kind of cavalry shield"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Charlemagne inherit in 768?",
+    "options": [
+     "A strong kingdom, a tradition of yearly war and an alliance with the Pope",
+     "A weak kingdom, a long peace and an alliance with the Saxon dukes",
+     "An empire, a crown given by the Pope and control of the whole of Italy",
+     "A small duchy, a large debt and a war with the people of Constantinople"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did relations with Carloman become dangerous?",
+    "options": [
+     "He had become a Saxon ally, and had attacked Aachen in 769",
+     "He had refused the crown, and wished to give his lands to Rome",
+     "He was much younger, and was ruled by the King of the Lombards",
+     "He refused to help in Aquitaine, and each distrusted the other"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Carloman's death help Charlemagne?",
+    "options": [
+     "It gave him the crown of Italy without a battle",
+     "It ended the Saxon wars before they had begun",
+     "It let him take the whole kingdom and avoid civil war",
+     "It brought him the friendship of Desiderius"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Charlemagne go to war with the Lombards?",
+    "options": [
+     "Desiderius had joined the Saxons and had burned the city of Aachen",
+     "Desiderius threatened the Pope and sheltered Carloman's sons",
+     "Desiderius had refused to become a Christian and had killed the Pope",
+     "Desiderius had promised to sell Pavia and had then given it to Byzantium"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were the Saxons so hard to conquer?",
+    "options": [
+     "They had no single king, lived in forest and marsh, and rose again when he left",
+     "They had a huge army, lived in stone castles and were supplied by the Pope",
+     "They had moved to England, and came back only in the summer to fight",
+     "They had better cavalry, and had defeated the Franks in each open battle"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did religion affect the Saxon wars?",
+    "options": [
+     "The Saxons were left free to worship, and only their taxes were changed by the Franks",
+     "The Saxons had been Christian first, and wished to convert the pagan Franks by force",
+     "The Pope had forbidden the war, and priests were not allowed to go with the armies",
+     "Conquest was joined with forced baptism, and pagan worship was punished by death"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the first law code for Saxony (c.785) do?",
+    "options": [
+     "It gave the Saxons their freedom and their own bishop at Aachen",
+     "It removed all taxes and ended the duty of military service",
+     "It set the death penalty for many acts against the Church and the king",
+     "It let the Saxons choose their own king from among the nobles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was Saxon resistance finally ended?",
+    "options": [
+     "A single great battle was won, and Widukind was put to death at Verden",
+     "Large numbers were moved from their homes, and milder laws were issued",
+     "The Danes conquered them, and gave their land to the Franks as a gift",
+     "The nobles were paid to leave, and the land was given to Avar settlers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the defeat of the Avars so profitable?",
+    "options": [
+     "Vast treasure was taken and used to reward the Church and nobles",
+     "They had the best farmland in Europe and paid a yearly rent in grain",
+     "They had a great fleet, which was used to defeat Byzantium at sea",
+     "They owned gold mines, which supplied the coinage for a century"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What led to the Spanish expedition of 778?",
+    "options": [
+     "The Basques had been attacked by the Danes and asked for his help",
+     "The Pope had called a crusade to win back the city of Jerusalem",
+     "The Emir of Cordoba had raided Aachen and stolen the royal treasure",
+     "Muslim governors opposed to the Emir of Cordoba asked for his help"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was that expedition a failure?",
+    "options": [
+     "Barcelona was burned by mistake, and the army died of hunger in the mountains",
+     "The Emir defeated him in battle, and he was held as a prisoner for several years",
+     "Saragossa did not open its gates, and the rearguard was destroyed on the way home",
+     "The Saxons joined the Emir, and the two of them captured all of southern France"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did his policy towards Spain change after 778?",
+    "options": [
+     "He gave up all interest in Spain and signed a treaty that lasted for ever",
+     "He built up a border march step by step with his son Louis as King of Aquitaine",
+     "He led larger armies every year until the city of Cordoba was captured",
+     "He paid the Basques to conquer Spain and made one of them its emperor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did he act against Tassilo of Bavaria?",
+    "options": [
+     "Tassilo was too independent and was accused of dealing with the Avars",
+     "Tassilo was too poor and was unable to feed the army that passed by",
+     "Tassilo was a pagan and had destroyed the churches of the Saxons",
+     "Tassilo was a Byzantine and had claimed to be the rightful emperor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did he deal with the Slavs beyond the Elbe?",
+    "options": [
+     "He moved all of them to Italy and gave their land to the monks of Fulda",
+     "He made them all his subjects and ruled them through counts from Aachen",
+     "He left them alone, because they were protected by the Emperor of Byzantium",
+     "He used some as allies, demanded tribute and did not try to settle their land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were the Danes a danger?",
+    "options": [
+     "They had cavalry, raided Bavaria, and the Franks had no horses of their own",
+     "They had castles, held Saxony, and the Franks had never crossed the Rhine",
+     "They had ships, raided Frisia, and the Franks had few means of defence at sea",
+     "They had treasure, bribed the counts, and the Franks had not been paid"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How were Frankish armies raised?",
+    "options": [
+     "A paid army lived at Aachen all year and was trained by monks",
+     "Counts, bishops and great landowners had to bring armed men each year",
+     "Every man in the empire had to serve for ten years without a break",
+     "Soldiers were hired from Byzantium and paid with Avar treasure"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What made his campaigns effective?",
+    "options": [
+     "Planning, several columns, good supply and heavy cavalry",
+     "Night attacks, small numbers, light boats and archers",
+     "Surprise, siege guns, large fleets and foreign soldiers",
+     "Prayer, long truces, single combat and paid spies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did motives for war change over time?",
+    "options": [
+     "Early wars of defence gave way to raids for plunder and slaves alone",
+     "Early wars for the Church gave way to trade wars with Byzantium",
+     "Early wars of conquest gave way to a crusade for the Holy Land",
+     "Early raids for plunder and prestige gave way to conversion, control and defence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did war help him to rule at home?",
+    "options": [
+     "Soldiers did the farm work and kept the harvests high",
+     "It let him close the courts and keep the counts in prison",
+     "Plunder and land rewarded nobles and kept them loyal",
+     "It made the empire smaller and so easier to control"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did expansion slow down after about 800?",
+    "options": [
+     "The Pope had ordered peace, and the army had been sent home",
+     "Little rich land was left within reach, and the borders were long",
+     "The nobles had refused to serve, and Charlemagne had left the throne",
+     "The empire had been divided, and the parts were at war with each other"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the main reason for Charlemagne's success in war?",
+    "options": [
+     "Organisation and persistence, with rich resources and enemies who were often divided",
+     "Superior weapons, since no other people in Europe had possessed any horses or iron swords",
+     "Good luck, since he had never planned a campaign and had left each one to his generals",
+     "Weight of numbers, since every man in the empire had marched with him in every single year"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far were the wars against the Saxons religious?",
+    "options": [
+     "They were wholly religious, since there had been no fighting along the border before the year 772",
+     "They were not religious, since no Saxon had been baptised until after the death of Charlemagne",
+     "They were religious only for the Saxons, since they had wished to convert the Franks to their gods",
+     "Faith gave them purpose and harshness, but security, tribute and control were also at stake"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the killing at Verden in 782 a sign of strength or weakness?",
+    "options": [
+     "It showed complete control, since there had been no further fighting in Saxony afterwards",
+     "It showed mercy, since those who were killed had asked to die for their old religion",
+     "It showed anger and frustration, and was followed by more revolt and not by peace",
+     "It showed nothing, since it had been carried out by the Danes and not by the Franks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which conquest was most important?",
+    "options": [
+     "Spain, since the whole of it had been held by the Franks and had supplied all of their silver",
+     "Italy, for its wealth and the link with Rome, though Saxony took the most effort and changed most",
+     "Denmark, since its fleet had made Charlemagne the ruler of the seas and of the English kingdoms",
+     "Brittany, since it had been the centre of the Lombard kingdom and the home of the popes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should the defeat at Roncesvalles be judged?",
+    "options": [
+     "As a sharp but limited setback, made famous by later poems more than by its results",
+     "As the end of his career as a soldier, since he had never again led an army in the field",
+     "As a victory for Cordoba, since the Emir had led the attack and had then taken Aquitaine",
+     "As a legend with no truth in it, since no Frankish army had ever crossed the Pyrenees"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far did Charlemagne build on the work of his father and grandfather?",
+    "options": [
+     "They had done nothing useful, since the Franks had been ruled by the Lombards until the year 768",
+     "They had conquered all of the empire, and he had only defended what they had handed down to him",
+     "They had lost the kingdom, and he had had to win it back from the Saxons before he could expand",
+     "They had created the army, the papal link and royal power, but he used them on a far greater scale"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How useful is Einhard for the study of the wars?",
+    "options": [
+     "He is wholly reliable, since he had written his account during the campaigns themselves",
+     "He is of no use, since he had never met the king and had written in the thirteenth century",
+     "He knew the king and gives a clear account, but he copies Roman models and hides failures",
+     "He is hostile, since he was a Saxon who had wished to show the Franks as cruel and greedy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Were there limits to Frankish military power?",
+    "options": [
+     "No, since it had won each battle that it fought and had conquered each of its enemies",
+     "Yes, since it struggled at sea, in mountains and against enemies with no fixed centre",
+     "Yes, since it had never been able to capture a town or to fight outside its own lands",
+     "No, since it had been joined by the armies of Byzantium and of the Emir of Cordoba"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the effect of constant war on the Franks?",
+    "options": [
+     "It brought wealth and unity for a time, but was a heavy burden on poorer free men",
+     "It brought only poverty, since the plunder had all been given to the Pope in Rome",
+     "It had no effect, since only foreigners had been allowed to serve in the army",
+     "It made every free man rich, since land in Saxony had been shared out equally"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on Charlemagne as a conqueror is best supported?",
+    "options": [
+     "He lost half of the kingdom, but left borders that had been made safe by mountains and seas",
+     "He kept the kingdom as it was, but left an army that had never been defeated in any battle",
+     "He conquered the old Roman Empire in full, and left it to be ruled by the Pope and his bishops",
+     "He doubled the size of the kingdom, but left borders that would be hard for his heirs to hold"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y202.2": {
+  "name": "Charlemagne 768–814: Charlemagne: administration and internal affairs",
+  "green": [
+   {
+    "q": "What was a count?",
+    "options": [
+     "A monk who kept the king's accounts",
+     "A royal officer who governed a district",
+     "A foreign soldier paid by the king",
+     "A bishop who lived at the royal court"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the missi dominici?",
+    "options": [
+     "Royal envoys who inspected the counts",
+     "Songs used in the royal chapel",
+     "Soldiers who guarded the borders",
+     "Monks who copied the Bible"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the missi usually travel?",
+    "options": [
+     "Alone, dressed as poor pilgrims",
+     "In groups of ten, all of them soldiers",
+     "With the king, wherever he went",
+     "In pairs, a noble and a churchman"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a capitulary?",
+    "options": [
+     "A helmet worn by the cavalry",
+     "A coin with the head of the king",
+     "A royal order set out in short chapters",
+     "A school attached to a monastery"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a benefice?",
+    "options": [
+     "A payment made to a poor widow",
+     "Land held in return for service",
+     "A prayer said before a battle",
+     "A fine for missing the army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main silver coin?",
+    "options": [
+     "The denier, or penny",
+     "The ducat",
+     "The solidus of gold",
+     "The mark of iron"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many pennies were struck from one pound of silver?",
+    "options": [
+     "100",
+     "20",
+     "1,000",
+     "240"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year was the Admonitio Generalis issued?",
+    "options": [
+     "768",
+     "800",
+     "789",
+     "813"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Admonitio Generalis deal with above all?",
+    "options": [
+     "The supply of horses for the army",
+     "Reform of the Church and of Christian life",
+     "The division of the empire among his sons",
+     "The price of goods in the market towns"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year was the Programmatic Capitulary issued?",
+    "options": [
+     "802",
+     "774",
+     "789",
+     "814"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did all free men over twelve have to do under it?",
+    "options": [
+     "Join the army for the war against Byzantium",
+     "Learn to read the Bible in Latin at school",
+     "Pay a tax of one penny to the Pope in Rome",
+     "Swear a new oath to Charlemagne as emperor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Salic Law?",
+    "options": [
+     "The law of the Church on marriage",
+     "The law used by the Lombard kings",
+     "The traditional law of the Franks",
+     "The law that ruled the sale of salt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a tithe?",
+    "options": [
+     "A third of plunder paid to the king",
+     "A tenth of income paid to the Church",
+     "A group of ten men who kept the peace",
+     "A gift of land made to a count"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a synod?",
+    "options": [
+     "A meeting of churchmen",
+     "A royal hunting lodge",
+     "A school for nobles",
+     "A border fortress"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the scabini?",
+    "options": [
+     "Slaves who worked on the estates of the king",
+     "Priests who travelled with the army to baptise",
+     "Merchants who sold goods at the royal palace",
+     "Trained local men who judged in the count's court"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the capitulary De Villis about?",
+    "options": [
+     "The building of new towns",
+     "The training of village priests",
+     "The running of royal estates",
+     "The defence of the coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which general assembly met each year?",
+    "options": [
+     "The Witan",
+     "The Marchfield, later the Mayfield",
+     "The Senate",
+     "The Great Council of Pavia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the count of the palace?",
+    "options": [
+     "An official who dealt with lay cases at court",
+     "An architect who built the chapel at Aachen",
+     "A prince who governed in the king's absence",
+     "A soldier who carried the royal standard"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which sort of church did the king want every bishopric and monastery to have attached?",
+    "options": [
+     "A hospital for soldiers",
+     "A mint",
+     "A stable",
+     "A school"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did immunity give to a church?",
+    "options": [
+     "Freedom from having to say prayers for the king",
+     "Freedom from the Pope's authority on matters of faith",
+     "Freedom from the count's interference on its land",
+     "Freedom from attack by foreign enemies in war"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What were Charlemagne's main aims in government?",
+    "options": [
+     "Equality, free trade and an elected assembly",
+     "Order, justice, loyalty and a Christian people",
+     "Low taxes, small armies and no more Church land",
+     "The return of Roman religion, law and language"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the empire hard to govern?",
+    "options": [
+     "It was huge, with poor roads, many peoples and few officials who could read",
+     "It was small, but its people spoke one language and refused to travel",
+     "It was rich, but it had too many officials, and they were all lawyers",
+     "It was new, and none of its peoples had ever been ruled by a king before"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the duties of a count?",
+    "options": [
+     "To say Mass, teach in the school and look after the poor",
+     "To visit other counts, write reports and advise the Pope",
+     "To mint coins, set prices and trade with other countries",
+     "To hold courts, collect dues and lead local men in war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were counts not always reliable?",
+    "options": [
+     "They were foreigners and could not speak to the king or the people",
+     "They were changed every month and never learned about their duties",
+     "They were tempted to take bribes and to build up family power",
+     "They were priests and were not allowed to give orders to soldiers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the purpose of the missi?",
+    "options": [
+     "To carry letters to foreign rulers and to arrange royal marriages",
+     "To check on officials, hear complaints and announce royal orders",
+     "To lead the army in Saxony and to build churches on the border",
+     "To collect books for the royal library and to teach in its school"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How were the missi reformed in 802?",
+    "options": [
+     "Richer men were chosen, who were less likely to take bribes, with fixed regions",
+     "Poorer men were chosen, who knew the peasants, and were given no fixed regions",
+     "Only monks were chosen, and they were told to stay inside their own monasteries",
+     "They were abolished, and their work was given to the dukes and to the bishops"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were oaths of loyalty demanded in 789 and 802?",
+    "options": [
+     "To force the Saxons to join the Church and to give up their weapons",
+     "To choose the next king and to settle the borders of each kingdom",
+     "To replace the old law codes and to end the need for any courts",
+     "To bind all free men personally to the ruler after plots against him"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was new in the oath of 802?",
+    "options": [
+     "It was sworn only by women and children who lived at the royal court",
+     "It was sworn to the Pope and not to Charlemagne as the ruler",
+     "It included duties to God, the Church and the weak as well as loyalty",
+     "It promised lower taxes and an end to service in the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Charlemagne deal with the laws of different peoples?",
+    "options": [
+     "He ended them all, and forced everyone to follow the law of Rome",
+     "He let each keep its own law, but had codes written down and improved",
+     "He let judges make up the law as they wished in each separate case",
+     "He gave all law to the bishops, who used only the words of the Bible"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did he try to improve justice in the courts?",
+    "options": [
+     "He used trained judges and told counts not to hold court when drunk or to delay cases",
+     "He ended all courts and told people to settle their quarrels by fighting one another",
+     "He made himself the only judge and told people to travel to Aachen with every case",
+     "He let the richest man in each village decide and told the missi not to interfere"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the purpose of the coinage reform of c.793 to 794?",
+    "options": [
+     "To replace silver with gold and to copy the coins of Baghdad",
+     "To let each count make coins and to keep the profit for himself",
+     "To end the use of money and to return to the exchange of goods",
+     "To provide a heavier, standard silver penny under royal control"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What other economic measures did he take?",
+    "options": [
+     "He closed all ports, ended trade and burned foreign goods",
+     "He ended tolls, freed the slaves and gave land to the poor",
+     "He set maximum prices for grain in famine and standard measures",
+     "He set up banks, sold shares and lent money to merchants"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did he forbid the taking of interest?",
+    "options": [
+     "It was used only by the Danes, and he wished to break off their trade",
+     "It was against Church teaching, and people suffered in times of famine",
+     "It had made the king poor, and the bishops had asked for more income",
+     "It was a Roman custom, and the Franks had refused to follow it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the Church essential to government?",
+    "options": [
+     "It supplied educated men, a network of bishoprics and a message of obedience",
+     "It supplied most of the soldiers, the horses and the weapons for the wars",
+     "It was the only body that could make laws and choose the counts and dukes",
+     "It was independent of the king and could judge him if he broke the law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Admonitio Generalis ask of the clergy?",
+    "options": [
+     "To marry, to own land and to serve as judges in the courts of the counts",
+     "To fight in the front line, to carry arms and to lead the attack on pagans",
+     "To leave the towns, to live as hermits and to give up all contact with people",
+     "To be educated, to teach the faith and to live by the rules of the Church"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did he want schools for the clergy?",
+    "options": [
+     "Priests were needed as officers in the army and had to read maps",
+     "The Pope had threatened to close churches where no one spoke Greek",
+     "Mistakes in Latin and in copying led to mistakes in prayer and belief",
+     "He wished every peasant to be able to read the laws for himself"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Synod of Frankfurt do in 794?",
+    "options": [
+     "It crowned Charlemagne as emperor and divided the lands among his sons",
+     "It condemned Adoptionism and rejected the Byzantine position on images",
+     "It ended the Saxon wars and gave Widukind the title of Duke of Saxony",
+     "It moved the papacy to Aachen and chose a Frankish monk as the Pope"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did he support parishes?",
+    "options": [
+     "He made payment of tithes a legal duty",
+     "He gave each parish its own army",
+     "He let peasants choose their bishops",
+     "He closed churches in the countryside"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did gifts of land help him to govern?",
+    "options": [
+     "They removed nobles from court and freed them from duty",
+     "They made the Church poor and dependent on the counts",
+     "They ended the need for war by giving everyone a farm",
+     "They rewarded service and tied vassals to the king"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What do repeated orders in the capitularies suggest?",
+    "options": [
+     "That the king had forgotten what he had written",
+     "That the laws were popular and widely copied",
+     "That officials often did not carry them out",
+     "That the missi were writing their own rules"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How effective was the system of missi dominici?",
+    "options": [
+     "It solved every problem, since no count had been accused of any crime after the year 802",
+     "It extended the king's reach, but depended on the honesty of a few men and on his own energy",
+     "It was never used, since the capitulary that describes it had been written after his death",
+     "It weakened the king, since the missi had become independent rulers of their own regions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was Charlemagne's government personal or institutional?",
+    "options": [
+     "It used institutions, but these worked mainly through his presence, his prestige and loyalty to him",
+     "It was wholly institutional, since the king had left government to clerks and had lived in retirement",
+     "It was wholly personal, since there had been no counts, courts, laws or written orders of any kind",
+     "It was neither, since government had been carried out by the Pope and by the bishops of Italy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do the capitularies tell historians?",
+    "options": [
+     "They show how each case was decided, since they are records of the count's court",
+     "They show nothing, since all of them were forged by monks in the twelfth century",
+     "They show the king's private thoughts, since they were never meant to be read out",
+     "They show clear aims and close attention to abuses, but not how far they were obeyed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did religious policy serve political ends?",
+    "options": [
+     "It served only political ends, since he had taken no part in worship and had doubted the faith",
+     "It served only religious ends, since bishops had been kept out of every part of government",
+     "Unity of belief and unity of rule supported each other, and he saw no clear line between them",
+     "It worked against political ends, since the reforms had caused a rebellion by all the monks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How successful was legal reform?",
+    "options": [
+     "It was a complete success, since there had been one law for all peoples from the year 789",
+     "Codes were revised and judges trained, but local custom, bribery and force remained",
+     "It was a complete failure, since every written code had been destroyed by the counts",
+     "It was not attempted, since the king had believed that law came only from the Pope"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was the empire governed in the same way everywhere?",
+    "options": [
+     "No, since old Frankish lands were held more closely than Italy, Bavaria or Saxony",
+     "Yes, since the same law, language and officials had been imposed upon all of them",
+     "No, since only Saxony had been given counts, courts, churches and written laws",
+     "Yes, since each region had been left to govern itself without any orders at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was the coinage reform?",
+    "options": [
+     "It had no effect, since no coins of his reign have ever been found outside Aachen",
+     "It ended poverty, since each family had been given a pound of silver by the king",
+     "It was harmful, since the new coins had been lighter and had caused prices to rise",
+     "Its system of pounds, shillings and pence lasted for centuries, though most exchange was local"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the greatest weakness of his administration?",
+    "options": [
+     "It relied on slaves who had been captured in war and could not be trusted",
+     "It relied on Byzantine officials who had sent secret reports to the emperor",
+     "It relied on local nobles whose interests did not always match the king's",
+     "It relied on the peasants who had been given the right to elect the counts"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far were the religious reforms carried out across the empire?",
+    "options": [
+     "They were carried out in every village, since each priest had been trained at Aachen",
+     "Bishops and great monasteries responded, but change in the villages was slow and uneven",
+     "They were carried out nowhere, since the bishops had refused to read the king's letters",
+     "They were carried out only in Spain, since the other lands had no churches or monasteries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on Charlemagne's administration is best supported?",
+    "options": [
+     "It was ambitious and impressive for its time, but its results fell short of its ideals",
+     "It was careless and old-fashioned, but its results were better than anyone had hoped",
+     "It was copied from Baghdad, and its results had been the same as those of a modern state",
+     "It was left to others, and its results had been hidden from the king until he was dying"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y202.3": {
+  "name": "Charlemagne 768–814: The Carolingian Renaissance",
+  "green": [
+   {
+    "q": "What was the Carolingian Renaissance?",
+    "options": [
+     "A rebirth of Roman armies and warfare in northern Italy",
+     "A movement to end the power of the Church in Francia",
+     "A revival of learning and art under Charlemagne and his heirs",
+     "A style of painting found only in Byzantine churches"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which English scholar became the leading teacher at court?",
+    "options": [
+     "Bede of Jarrow",
+     "Alcuin of York",
+     "Boniface",
+     "Asser"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who wrote the Life of Charlemagne?",
+    "options": [
+     "Einhard",
+     "Paul the Deacon",
+     "Theodulf",
+     "Alcuin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which scholar wrote a History of the Lombards?",
+    "options": [
+     "Einhard",
+     "Peter of Pisa",
+     "Angilbert",
+     "Paul the Deacon"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which scholar came from Spain and became Bishop of Orleans?",
+    "options": [
+     "Alcuin",
+     "Arno",
+     "Theodulf",
+     "Paulinus"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Carolingian minuscule?",
+    "options": [
+     "A tiny coin made of silver",
+     "A clear, small form of handwriting",
+     "A short prayer used at Mass",
+     "A kind of small harp"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which palace became Charlemagne's favourite home?",
+    "options": [
+     "Aachen",
+     "Paris",
+     "Pavia",
+     "Paderborn"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which earlier building helped to inspire the chapel there?",
+    "options": [
+     "The Parthenon at Athens",
+     "The Great Mosque of Cordoba",
+     "St Paul's in London",
+     "San Vitale at Ravenna"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who designed the palace chapel?",
+    "options": [
+     "Einhard of Fulda",
+     "Alcuin of York",
+     "Odo of Metz",
+     "Paul the Deacon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "From which two Italian cities were columns brought for the chapel?",
+    "options": [
+     "Venice and Milan",
+     "Rome and Ravenna",
+     "Naples and Pisa",
+     "Florence and Siena"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What kind of music was promoted in churches?",
+    "options": [
+     "Roman (Gregorian) chant",
+     "Songs with harp and drum",
+     "Byzantine opera",
+     "Dances for the court"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city had a famous school of chant?",
+    "options": [
+     "Aachen",
+     "London",
+     "Barcelona",
+     "Metz"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Of which monastery did Alcuin become abbot in 796?",
+    "options": [
+     "Fulda",
+     "St Gall",
+     "St Martin's at Tours",
+     "Monte Cassino"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are the liberal arts?",
+    "options": [
+     "Painting, weaving, cooking, riding, hunting, sailing and farming",
+     "Grammar, rhetoric, logic, arithmetic, geometry, music and astronomy",
+     "Law, medicine, war, trade, building, mining and shipbuilding",
+     "Prayer, fasting, preaching, singing, confession, charity and silence"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which three form the trivium?",
+    "options": [
+     "Grammar, rhetoric and logic",
+     "Music, geometry and astronomy",
+     "Reading, riding and writing",
+     "Law, medicine and theology"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the St Gall plan?",
+    "options": [
+     "A scheme to divide the empire",
+     "A list of books in the royal library",
+     "A map of the Saxon border",
+     "A drawing of an ideal monastery"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which rule did he want monasteries to follow?",
+    "options": [
+     "The Rule of St Francis",
+     "The Rule of St Columba",
+     "The Rule of St Benedict",
+     "The Rule of St Augustine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the letter De litteris colendis about?",
+    "options": [
+     "The price of parchment in markets",
+     "The study of letters by monks",
+     "The punishment of pagans",
+     "The building of a canal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Alcuin's main work on the Bible?",
+    "options": [
+     "He produced a corrected Latin text",
+     "He translated it into Frankish",
+     "He shortened it for soldiers",
+     "He set it to music for the court"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did scholars at court refer to Charlemagne?",
+    "options": [
+     "Caesar",
+     "Moses",
+     "Solomon",
+     "David"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Charlemagne support learning?",
+    "options": [
+     "He wanted to become a monk and to give his crown to one of his teachers",
+     "He wanted to replace Latin with Frankish in the churches and in the courts",
+     "He wanted correct worship, able officials and the glory of a Christian king",
+     "He wanted to please the merchants, who had paid for the schools and books"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did correct Latin matter to religion?",
+    "options": [
+     "People would not pay tithes to a priest who could not sing",
+     "Errors in the texts might make prayers and sacraments wrong",
+     "The Pope refused to read letters that had any mistakes",
+     "Saxons would be baptised only if the priest was a scholar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did he invite scholars from abroad?",
+    "options": [
+     "Learning had survived better in England, Ireland and Italy than in Francia",
+     "Frankish monks had refused to teach, and had moved to England and Ireland",
+     "He wished to hold them as hostages, so that their kings would obey him",
+     "He had no books in Aachen, and only foreigners were allowed to own them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What part did the court school play?",
+    "options": [
+     "It trained soldiers and horsemen and sent them to the border marches",
+     "It taught only the king's daughters and was closed when they married",
+     "It taught only law and was used to train the judges of the Lombards",
+     "It trained young nobles and future bishops and spread its methods"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the new script so useful?",
+    "options": [
+     "It was secret, and so letters could not be read by enemies in war",
+     "It was quick to carve, and so laws could be written on stone in towns",
+     "It was easy to read, with spaces between words, and spread across Europe",
+     "It used pictures and not letters, and so everyone could understand it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the revival help classical literature to survive?",
+    "options": [
+     "Many ancient works were printed in Aachen and sold all over Europe",
+     "Many ancient works are known to us from copies made in this period",
+     "Ancient books were hidden, so that the Church could not burn them",
+     "Ancient authors were invited to court and asked to write new books"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the role of monasteries?",
+    "options": [
+     "Their schools and writing rooms copied and kept books",
+     "Their halls were used as barracks and stored weapons",
+     "Their abbots were made to give all of their books to Rome",
+     "Their monks were sent away and replaced by lay teachers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was one form of chant encouraged?",
+    "options": [
+     "It was easier to dance to and drew larger crowds to church",
+     "It was used to train soldiers to march in step with each other",
+     "It replaced prayer, which few of the priests could remember",
+     "It linked the Frankish Church with Rome and gave worship unity"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the chapel at Aachen express?",
+    "options": [
+     "A Frankish king who had rejected Rome and Byzantium",
+     "A pagan king who wished to be buried with his weapons",
+     "A Christian king who was heir to both Rome and Byzantium",
+     "A humble king who disliked show and rich materials"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the design of the chapel show ideas of kingship?",
+    "options": [
+     "His throne was outside the church, so that he would not be nearer to God than monks",
+     "His throne was above the people and faced the altar, between earth and heaven",
+     "His throne was below the floor, so that he could pray without being seen by anyone",
+     "His throne was in the altar, so that people would worship him in place of Christ"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was important about the palace at Paderborn?",
+    "options": [
+     "It showed royal and Christian power in conquered Saxony",
+     "It was the home of the popes for the whole of the reign",
+     "It was the first castle in Europe to be built of brick",
+     "It was built by the Danes and captured in the year 808"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was Einhard?",
+    "options": [
+     "A Saxon leader who wrote about the wars while in prison",
+     "A pope who had crowned the king and wrote about the event",
+     "A Lombard king who wrote about his defeat at Pavia",
+     "A scholar and builder at court who wrote after the king's death"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Einhard's model for his book?",
+    "options": [
+     "Bede's history of the English people",
+     "The Bible's account of King David",
+     "Suetonius's lives of the Roman emperors",
+     "The laws of the emperor Justinian"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Theodulf do in his diocese?",
+    "options": [
+     "He closed the village churches and moved the children to Aachen",
+     "He told priests to open schools for village children without charge",
+     "He forbade anyone but nobles from learning to read and write",
+     "He replaced Latin with Arabic in the schools of the towns"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far could Charlemagne himself read and write?",
+    "options": [
+     "He could read and spoke Latin, but had learned to write late and with little success",
+     "He could neither read nor speak Latin, but wrote poems in the Frankish language",
+     "He was a famous writer, and all of the capitularies are in his own handwriting",
+     "He refused to learn, and had forbidden anyone at court to read in his presence"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What kind of art was produced at court?",
+    "options": [
+     "Large oil paintings of battles and of nobles",
+     "Bronze statues of the old gods of the Saxons",
+     "Wall paintings that showed the life of peasants",
+     "Richly decorated gospel books and ivory carvings"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might the word \"renaissance\" mislead?",
+    "options": [
+     "The aim was to destroy Christian learning, and to bring back the worship of the Roman gods",
+     "The movement took place in Italy only, and had begun in the time of Leonardo da Vinci",
+     "The aim was to correct and renew Christian learning, not to rediscover Rome for its own sake",
+     "The movement was about trade only, and had no link with books, schools or the arts"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was excluded from most of this revival?",
+    "options": [
+     "Monks, who were forbidden to own or copy books",
+     "Ordinary people, few of whom had any schooling",
+     "Bishops, who were too busy to read or to write",
+     "Foreigners, who were not allowed to visit the court"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the revival help government?",
+    "options": [
+     "It produced men who could draft, copy and read royal orders",
+     "It produced machines that could copy orders without clerks",
+     "It produced maps that showed every farm within the empire",
+     "It produced a new language that only officials could speak"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to the revival after 814?",
+    "options": [
+     "It ended at once, because Louis closed all of the schools",
+     "It moved to England, where Alcuin had set up a new court",
+     "It was forgotten until his grave was opened in the year 1000",
+     "It went on and even grew in monasteries and at later courts"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How far was the Carolingian Renaissance the work of Charlemagne himself?",
+    "options": [
+     "It was entirely his own work, since he had written the books and had taught in the schools",
+     "He had no part in it, since it had begun after his death and he had been opposed to it",
+     "His will and money drove it, but scholars and monasteries gave it content and lasting life",
+     "It was the work of his wife, since the king had been away at war for the whole of the reign"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the revival mainly religious or political in purpose?",
+    "options": [
+     "It was political only, since no work of religion had been copied or written in the period",
+     "Religious renewal came first, but in a Christian kingdom it also strengthened royal authority",
+     "It was religious only, since the king had not allowed scholars to help with government",
+     "It was neither, since the scholars had been invited to court only to amuse the nobles"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How original was the culture of the period?",
+    "options": [
+     "Its strength lay in saving, correcting and combining, more than in new ideas",
+     "It was wholly original, since no earlier book or building had been used as a model",
+     "It had no value, since the copies had been so poor that none of them could be read",
+     "It was original only in science, since it had shown that the earth goes round the sun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How wide was the cultural revival?",
+    "options": [
+     "It reached every village, since most peasants could read Latin by the year 800",
+     "It reached only Aachen, since no other place had owned a book or had a school",
+     "It reached only the army, since schools had been used to train cavalry officers",
+     "It reached courts, cathedrals and monasteries, but touched few ordinary people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the most lasting legacy of the revival?",
+    "options": [
+     "Its laws on trade, which were still used by merchants in the time of the First World War",
+     "Its palaces, all of which are still standing and are used by the governments of today",
+     "Its script and its copies of ancient and Christian texts, on which later learning was built",
+     "Its songs in Frankish, which became the national songs of both France and Germany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did the arts serve royal image?",
+    "options": [
+     "They did not, since no building or book of the period had ever mentioned the king by name",
+     "Buildings and books linked him with David, Constantine and Rome, and so raised his standing",
+     "They harmed it, since the scholars had used them to complain about his wars and his wives",
+     "They served only the Pope, since all of the buildings and books had been sent to Rome"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How reliable is Einhard's picture of Charlemagne's interest in learning?",
+    "options": [
+     "It comes from a member of the circle and rings true, but it also idealises his patron",
+     "It is wholly invented, since Einhard was a Danish enemy who had never visited Aachen",
+     "It is wholly neutral, since Einhard had been paid by no one and had disliked the king",
+     "It is of no value, since Einhard says that the king had hated books and all scholars"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Would the revival have happened without foreign scholars?",
+    "options": [
+     "It would have been the same, since they had come only as visitors and had taught nothing",
+     "It would have been greater, since they had destroyed the books of the Frankish libraries",
+     "It would not have mattered, since the king had wanted only better weapons and horses",
+     "It would have been slower and poorer, since they brought books, methods and high standards"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the revival compare with that at Alfred's court in the next century?",
+    "options": [
+     "It was smaller and mainly in English, while Alfred had turned to Latin for his soldiers",
+     "It was the same, since both kings had shared the same teachers and the same books",
+     "It was larger and mainly in Latin, while Alfred turned more to the language of his people",
+     "It was a copy of Alfred's, since he had written to Charlemagne to tell him what to do"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on the Carolingian Renaissance is best supported?",
+    "options": [
+     "Large in the number of people it reached, but of no importance for the survival of learning",
+     "Small in the number of people it reached, but of great importance for the survival of learning",
+     "A complete failure, since all of its schools and its books had been lost by the year 814",
+     "A popular movement, since it had begun among the peasants and had spread to the court"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y202.4": {
+  "name": "Charlemagne 768–814: Charlemagne: later kingship and imperial rule",
+  "green": [
+   {
+    "q": "On which date was Charlemagne crowned emperor?",
+    "options": [
+     "1 January 814",
+     "25 December 774",
+     "5 June 799",
+     "25 December 800"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did the coronation take place?",
+    "options": [
+     "The chapel at Aachen",
+     "The cathedral at Reims",
+     "St Peter's in Rome",
+     "San Vitale at Ravenna"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which pope crowned him?",
+    "options": [
+     "Hadrian I",
+     "Leo III",
+     "Stephen II",
+     "Gregory I"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What had happened to this pope in April 799?",
+    "options": [
+     "He was attacked by enemies in Rome",
+     "He was captured by the Lombards",
+     "He was exiled by the Byzantines",
+     "He was elected for the first time"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did the pope meet Charlemagne in 799?",
+    "options": [
+     "Pavia",
+     "Metz",
+     "Barcelona",
+     "Paderborn"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who ruled the Byzantine Empire in 800?",
+    "options": [
+     "Justinian",
+     "Heraclius",
+     "Irene",
+     "Theodora"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Byzantine emperor recognised his title in 812?",
+    "options": [
+     "Nicephorus I",
+     "Michael I",
+     "Leo V",
+     "Constantine VI"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which area did Charlemagne give up to Byzantium in that settlement?",
+    "options": [
+     "Venice",
+     "Bavaria",
+     "Rome",
+     "Barcelona"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Divisio Regnorum?",
+    "options": [
+     "A treaty of 812 to share Italy with the Danes",
+     "A law of 789 to separate Church and state",
+     "A tax of 802 to pay for the imperial court",
+     "A plan of 806 to divide the lands among his sons"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which three sons were included in it?",
+    "options": [
+     "Carloman, Lothar and Louis",
+     "Charles, Lothar and Bernard",
+     "Charles, Pippin and Louis",
+     "Pippin, Grifo and Carloman"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of his sons died in 810?",
+    "options": [
+     "Louis",
+     "Pippin",
+     "Lothar",
+     "Hugh"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of his sons died in 811?",
+    "options": [
+     "Charles the Younger",
+     "Louis the Pious",
+     "Drogo",
+     "Pippin the Hunchback"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was crowned co-emperor in 813?",
+    "options": [
+     "Bernard of Italy",
+     "Lothar",
+     "Charles the Younger",
+     "Louis the Pious"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did that coronation take place?",
+    "options": [
+     "Rome",
+     "Reims",
+     "Aachen",
+     "Pavia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did Charlemagne die?",
+    "options": [
+     "25 December 800",
+     "28 January 814",
+     "14 October 806",
+     "1 May 811"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where was he buried?",
+    "options": [
+     "Aachen",
+     "Rome",
+     "St Denis",
+     "Metz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which caliph of Baghdad sent him an elephant?",
+    "options": [
+     "Al-Mansur",
+     "Abd al-Malik",
+     "Umar II",
+     "Harun al-Rashid"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the elephant called?",
+    "options": [
+     "Harun",
+     "Irminsul",
+     "Abul-Abbas",
+     "Boukephalos"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which kingdom had Louis ruled since childhood?",
+    "options": [
+     "Italy",
+     "Aquitaine",
+     "Bavaria",
+     "Saxony"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who said that the king would not have entered the church had he known the Pope's plan?",
+    "options": [
+     "Einhard",
+     "Alcuin",
+     "Leo III",
+     "Theodulf"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Leo III need Charlemagne's help?",
+    "options": [
+     "He was old, had lost his voice and needed someone to preach for him",
+     "He was a Frank, had never lived in Rome and wished to return home",
+     "He was at war with Venice, had no ships and needed a safe harbour",
+     "He was accused of crimes, had been attacked and had few friends in Rome"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Charlemagne deal with the charges against Leo?",
+    "options": [
+     "He put Leo in prison at Aachen and chose another pope himself",
+     "He ignored them, and told the Byzantines to decide the matter",
+     "He went to Rome, and Leo cleared himself by swearing an oath",
+     "He judged Leo guilty, but let him remain in office for a year"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might the Pope have wanted to crown an emperor?",
+    "options": [
+     "To gain an army and to show that he wished to give up his office",
+     "To gain a protector and to show that the title came from the Church",
+     "To please Irene and to show that the two empires were at peace",
+     "To annoy the Franks and to show that they had no right to Rome"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why might Charlemagne have wanted the title?",
+    "options": [
+     "It matched his real power over many peoples and his role as defender of the Church",
+     "It gave him the right to rule in Constantinople and to choose the next Pope",
+     "It let him leave the Frankish crown to his brother and move his home to Rome",
+     "It freed him from debts to the Church and from the cost of the Saxon wars"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the throne in Constantinople seen as empty?",
+    "options": [
+     "It had been captured by the Avars, who had killed the emperor",
+     "It had been given up by the emperor, who had become a monk",
+     "It was held by a child, who had been taken prisoner in Baghdad",
+     "It was held by a woman, Irene, who had blinded her own son"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is Einhard's story of the king's surprise doubted?",
+    "options": [
+     "Einhard had not been born in 800, and no other writer had mentioned the ceremony",
+     "The Pope had said that it was false, and had refused to allow it to be copied",
+     "The visit had been planned for months, and Alcuin had already written of an empire",
+     "Charlemagne had already been crowned in 799, and had worn the crown at Paderborn"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What may explain that story?",
+    "options": [
+     "He may have wished to be crowned by Irene, or Einhard wished to insult the Pope",
+     "He may have disliked the Pope's leading part, or Einhard wished to show his modesty",
+     "He may have forgotten the date, or Einhard had confused him with his son Louis",
+     "He may have been asleep, or Einhard had been told to make the event amusing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What title did he use after 800?",
+    "options": [
+     "Emperor governing the Roman Empire, and King of the Franks and Lombards",
+     "Emperor of the East and West, and Lord of the whole of the Christian world",
+     "King of Rome, and servant of the Pope and of all the churches in Italy",
+     "Caesar of the Saxons, and Duke of the Franks and of the Lombard people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did he keep his older titles?",
+    "options": [
+     "The Pope had refused to let him use the new title in writing",
+     "The Byzantines had asked him to do so in return for a marriage",
+     "He had promised his sons that he would never use the new title",
+     "His power rested on the Franks and Lombards, not on the Romans"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did imperial rule affect his ideas of duty?",
+    "options": [
+     "He gave up any concern for religion and left the Church to the Pope",
+     "He thought only of war and planned a campaign against Constantinople",
+     "He stressed his responsibility before God for the lives of all his people",
+     "He gave more freedom to the counts and stopped sending out the missi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did Frankish customs change?",
+    "options": [
+     "Greatly, since he wore Roman dress every day and spoke only in Greek at court",
+     "Little, since he went on wearing Frankish dress and planned to divide the lands",
+     "Greatly, since the Franks were told to give up their law and to follow Roman law",
+     "Little, since no one in Francia was ever told that he had become an emperor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Byzantium object to the title?",
+    "options": [
+     "It believed that there could be only one Roman emperor",
+     "It believed that only a priest could be crowned in Rome",
+     "It had promised the title to the Caliph of Baghdad in 797",
+     "It had wished to give the title to the King of the Lombards"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was the dispute with Byzantium settled?",
+    "options": [
+     "A marriage with Irene took place, and the two empires were joined together",
+     "A battle at sea destroyed both fleets, and the title was given up by both",
+     "The Pope divided Italy, and gave the south to the Franks and Rome to Byzantium",
+     "Fighting over Venice ended with a treaty, and he was addressed as emperor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did he have friendly relations with Harun al-Rashid?",
+    "options": [
+     "They shared a religion and had been taught by the same scholars in Baghdad",
+     "They shared a border in Italy and wished to avoid a war over the price of silk",
+     "They shared rivals in Cordoba and Constantinople and had no common border",
+     "They shared a plan to conquer India and had already sent an army there in 797"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Divisio of 806 show?",
+    "options": [
+     "That he wished the empire to pass as a single unit to his eldest son Charles alone",
+     "That he still thought of the realm as family land to be shared by Frankish custom",
+     "That he had lost all hope and wished the Pope to rule the empire after his death",
+     "That he feared the Danes and wished to leave the north to the King of Denmark"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Divisio not mention?",
+    "options": [
+     "What would happen to the imperial title",
+     "Which lands each of the sons would have",
+     "How the sons should help each other",
+     "Who should protect the Church in Rome"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the deaths of 810 and 811 change his plans?",
+    "options": [
+     "Only Bernard was left, so the empire was given to Italy",
+     "No son was left, so the crown was offered to the Pope",
+     "All three sons survived, so the plan did not change",
+     "Only Louis was left, so the empire could pass to one heir"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was important about the coronation of Louis in 813?",
+    "options": [
+     "It took place in Rome, and the Pope claimed the right to choose him",
+     "It was carried out by the Byzantines, who had approved of the choice",
+     "It took place at Aachen without the Pope, by his father's authority",
+     "It was held in secret, because the nobles had wanted Bernard to rule"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What problems grew in the last years?",
+    "options": [
+     "Saxon raids, a revolt by Louis and the loss of the whole of Italy",
+     "Danish raids, famine, complaints of injustice and fewer victories",
+     "Attacks by Byzantium, the murder of Leo and the fall of Barcelona",
+     "A quarrel with Alcuin, the end of coinage and a war in England"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did his health affect government after about 808?",
+    "options": [
+     "He travelled less, and the court stayed mostly at Aachen",
+     "He gave up the throne, and Louis governed from Rome",
+     "He became blind, and the Pope signed his orders for him",
+     "He moved to Spain, and the counts governed by themselves"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Who gained more from the coronation of 800?",
+    "options": [
+     "The Pope gained nothing, since he had been removed from office on the day after the coronation",
+     "Charlemagne gained nothing, since he had never used the title and had kept the event a secret",
+     "Irene gained most, since the ceremony had made her the ruler of both of the Christian empires",
+     "Both gained at first, but the precedent that a pope could make an emperor mattered more later on"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the imperial coronation planned by Charlemagne?",
+    "options": [
+     "He certainly planned each detail, since he had left written orders for it in his own hand",
+     "He certainly knew nothing, since he had gone to Rome only to pray and had come alone",
+     "He probably knew and approved of the title, even if the form of the ceremony annoyed him",
+     "It was planned by the Byzantines, since they had hoped to be rid of the title for good"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did the title of emperor change Charlemagne's rule?",
+    "options": [
+     "It changed everything, since he had moved the capital to Rome and had governed by Roman law",
+     "It strengthened a sense of Christian duty, but his power and methods stayed largely Frankish",
+     "It changed nothing, since he had never mentioned it in any law, coin, letter or oath",
+     "It weakened him, since the Franks had rebelled against the idea of having an emperor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did Charlemagne's empire decline in his last years?",
+    "options": [
+     "There were signs of strain, but no collapse, and he passed on power without a struggle",
+     "It collapsed, since the Danes had taken Aachen and the sons had fought a civil war by 810",
+     "There were no problems, since the borders were safe and the harvests had always been good",
+     "It had already been divided into three, since the Divisio had been put into effect in 806"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the Divisio suggest about his view of the empire?",
+    "options": [
+     "That he had always meant to create a single state to be ruled from the city of Rome",
+     "That he had wished to give the title of emperor to each of his three sons in turn",
+     "That he had never wanted to be followed by any member of his own family at all",
+     "That he may have seen the title as a personal honour and not as a lasting state"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How significant was Byzantine recognition in 812?",
+    "options": [
+     "It was worthless, since the Byzantine Empire had already been conquered by the Caliph of Baghdad",
+     "It gave him the right to rule in Constantinople, which he had passed on to Louis the next year",
+     "It confirmed his status, though the Byzantines did not accept that he was emperor of the Romans",
+     "It made him a subject of Byzantium, and he had been forced to pay tribute until his own death"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the survival of one son good fortune for the empire?",
+    "options": [
+     "It was a disaster, since Louis had been a child and had no experience of any government",
+     "It avoided division in 814, though it only put off the problem until the next generation",
+     "It made no difference, since the Divisio had already given the entire empire to Louis alone",
+     "It was planned, since Charlemagne had removed his other sons in order to leave one heir"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Einhard's account of the coronation be used?",
+    "options": [
+     "With care, since he wrote about twenty or more years later and had reasons to present the king as humble",
+     "As the full truth, since he had stood beside the king and had written it down on the same day",
+     "Not at all, since he had been an enemy of the king and had wished to make him look foolish",
+     "As a joke, since he had said that the king was asleep and that the Pope had crowned a statue"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What weaknesses in the empire were hidden by Charlemagne's success?",
+    "options": [
+     "It depended on trade with China, a large navy and slave soldiers, and all three were lost",
+     "It depended on the Pope's army, Byzantine gold and Saxon farmers, and all three were weak",
+     "It depended on a written constitution, elections and free towns, and all three were disliked",
+     "It depended on conquest, personal loyalty and family agreement, and all three were uncertain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on Charlemagne's later rule is best supported?",
+    "options": [
+     "Prestige was lost at once as the Franks refused to accept the title given by the Pope",
+     "Conquest reached its height as he led armies into Greece, Egypt and the Holy Land",
+     "Prestige reached its height as the energy of conquest faded and new problems appeared",
+     "Government came to an end as he gave up his crown and went to live in a monastery"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "Y203.1": {
   "name": "The Crusades: The First Crusade",
   "green": [
