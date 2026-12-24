@@ -1,5 +1,5 @@
 /* GCSE English Literature: the texts, and how each board asks about them.
- * One <topic>.txt and notes/<topic>.md per topic here serve all four boards.
+ * One <topic>.txt and notes/<topic>.md per topic here serve all of our boards.
  * Question rows (written and practice sections), "CODE | text | points":
  *   Q | "quotation" (place) ~ focus      short language task, 8 marks on every board
  *   Q | the moment when ... ~ focus      the same, for texts we do not quote
@@ -53,6 +53,15 @@ const texts = {
   WB: T('The Woman in Black', 'Hill', 'modern'),
   BDC: T('Boys Don’t Cry', 'Blackman', 'modern'),
   ORA: T('Oranges Are Not the Only Fruit', 'Winterson', 'modern'),
+  TKM: T('To Kill a Mockingbird', 'Lee', 'modern'),
+  OMM: T('Of Mice and Men', 'Steinbeck', 'modern'),
+  WR: T('The Whale Rider', 'Ihimaera', 'modern'),
+  JLC: T('The Joy Luck Club', 'Tan', 'modern'),
+  TFA: T('Things Fall Apart', 'Achebe', 'modern'),
+  AVB: T('A View from the Bridge', 'Miller', 'play'),
+  KIN: T('Kindertransport', 'Samuels', 'play'),
+  DKH: T('Death and the King’s Horseman', 'Soyinka', 'play'),
+  SL: T('The Scarlet Letter', 'Hawthorne', 'novel'),
 };
 const poetry = {
   PC: ['Power and Conflict', ['Ozymandias to My Last Duchess', 'War Poems, 1854 to Today', 'Memory, Identity and Nature']],
@@ -65,6 +74,7 @@ const poetry = {
   OL: ['Love and Relationships', ['Older Love Poems', 'Modern Love', 'Families and Partners']],
   OC: ['Conflict', ['Older Poems of Conflict', 'War and Its Victims', 'Power, Prejudice and Protest']],
   OY: ['Youth and Age', ['Older Poems of Youth and Time', 'Babies and Parents', 'Growing Up and Growing Old']],
+  IA: ['Poetry Anthology', ['Childhood, Memory and Family', 'Love, Loss and Death', 'Language, Culture and War', 'Power, Fear and Advice']],
   WE: ['Eduqas Anthology', ['Nature, Childhood and Memory', 'Love and Identity', 'War and Its Effects']],
 };
 const unseen = { UN: ['Unseen Poetry', ['How to Read and Compare']] };
@@ -121,10 +131,29 @@ const boards = {
     V: (a, b, f) => `Poem 1:\n${a}\n\nPoem 2:\n${b}\n\nBoth poems are about ${f}. Now compare the two poems. You should compare what they are about, how they are written and their effects on you.`,
   },
 };
+const plain = f => /^(the use|the structure|the way that|the effect|the setting|how |symbols|symbol|minor|the minor|the narrator|settings|the attic|the last|imagery|performance|the Ratcatcher|the three)/.test(f);
+const heritage = k => /shakespeare|novel/.test(k);
+boards['Edexcel IGCSE'] = {
+  marks: { E: { modern: 40, all: 30 }, S: { modern: 40, all: 30 }, P: { all: 15 }, C: { all: 30 }, U: { all: 20 }, V: { all: 20 } }, bands: () => 5,
+  end: {
+    E: k => (k === 'modern' ? 'Half of the marks are for knowledge and your own ideas, and half are for linking the novel to its context. This part of the exam is closed book.' : heritage(k) ? 'The marks are shared equally between knowledge, methods (language, form and structure) and context.' : 'Half of the marks are for knowledge and your own ideas, and half are for language, form and structure. You do not need context.'),
+    S: k => boards['Edexcel IGCSE'].end.E(k),
+    P: () => 'This is practice for one half of the 30-mark comparison question. The marks here are for language, form and structure.',
+    C: () => 'Half of the marks are for language, form and structure, and half are for comparing. An answer about only one poem cannot reach the higher levels.',
+    U: () => 'All of the marks are for language, form and structure.', V: () => 'In the exam you write about one unseen poem. Comparing two is extra practice.',
+  },
+  E: (t, m, f) => `${m}\n\nStarting with this moment, explore how ${t.author} presents ${f} in the ${place(t.kind)}. ${boards['Edexcel IGCSE'].must(t)} (In the exam there is no extract, so practise choosing moments of your own as well.)`,
+  S: (t, f0, f = f0.replace(/ in the (novel|play)$/, '')) => `${plain(f) ? `Explore ${f} in ${t.title}.` : `How does ${t.author} present ${f} in ${t.title}?`} ${boards['Edexcel IGCSE'].must(t)}`,
+  must: t => (t.kind === 'modern' ? 'You must refer to the context of the novel in your answer.' : heritage(t.kind) ? `You must consider language, form and structure, and refer to the context of the ${place(t.kind)}.` : 'You must consider language, form and structure in your answer.'),
+  P: (p, f) => `Re-read ‘${p}’. ${plain(f) ? `Explore ${f} in the poem.` : `How does the poet present ${f}?`} You should refer to language, form and structure. (In the exam you will always compare two poems.)`,
+  C: (p, f) => `${plain(f) ? `Compare ${f}` : `Compare how the writers present ${f}`} in ‘${p}’ and in one other poem from the anthology. Refer closely to language, form and structure, and support your ideas with examples from both poems.`,
+  U: (p, f) => `${p}\n\nExplore how the writer presents ${f} in this poem. In your answer, consider the writer’s descriptive skills, the choice of language, and the use of structure and form.`,
+  V: (a, b, f) => `Poem 1:\n${a}\n\nPoem 2:\n${b}\n\nCompare how the writers present ${f} in the two poems. Consider language, structure and form.`,
+};
 const names = { Q: 'Analyse', E: 'Explore', S: 'Essay', P: 'Explore', C: 'Compare', U: 'Unseen', V: 'Compare unseen' };
 
 /* Builds one board's config. papers = { shakespeare: 'Paper 1 Section A', ... } */
-module.exports = function board({ name, code, use, clusters, papers }) {
+module.exports = function board({ name, code, use, clusters, papers, levelName = 'GCSE', notes }) {
   const B = boards[name], topics = {}, info = {};
   const add = (key, label, parts, rec) => parts.forEach((p, i) => { topics[`${key}.${i + 1}`] = `${label}: ${p}`; info[`${key}.${i + 1}`] = rec; });
   use.forEach(k => add(k, texts[k].title, texts[k].parts, texts[k]));
@@ -157,8 +186,9 @@ module.exports = function board({ name, code, use, clusters, papers }) {
     practice: (c, id) => { const [m, n, q, pts, key] = row(c, id); return [m, n, q, `${pts} @@ ${key}`]; },
     written: (c, id) => { const [m, , q, pts, key] = row(c, id); return [m, q, pts, key]; },
     practiceCount: 20,
-    paper: id => papers[isPoem(info[id].kind) ? info[id].kind : /play|modern|stories/.test(info[id].kind) ? 'modern' : info[id].kind],
-    subject: 'English Literature', board: name, level: 'gcse', levelName: 'GCSE', code,
+    notes,
+    paper: id => papers[info[id].kind] || papers[isPoem(info[id].kind) ? info[id].kind : /play|modern|stories/.test(info[id].kind) ? 'modern' : info[id].kind],
+    subject: 'English Literature', board: name, level: 'gcse', levelName, code,
     colours: ['#7c3aed', '#5b21b6', '#4c1d95', '#ede9fe', '#f5f3ff'],
     topics, levels: lv, info,
   };

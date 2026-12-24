@@ -300,6 +300,11 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Business Analysis and Strategy', date: '2027-05-19', time: 'AM', duration: '2h 15m' },
     { paper: 'Component 3 — Business in a Changing World', date: '2027-06-08', time: 'PM', duration: '2h 15m' },
   ],
+  // Pearson Edexcel International GCSE English Literature 4ET1, from Pearson's final summer 2027 timetable. Schools that do coursework (Paper 3) do not sit Paper 2.
+  'English Literature_Edexcel IGCSE|gcse': [
+    { paper: 'Paper 1: Poetry and Modern Prose', date: '2027-05-12', time: 'AM', duration: '2h' },
+    { paper: 'Paper 2: Modern Drama and Literary Heritage Texts', date: '2027-05-19', time: 'AM', duration: '1h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

@@ -126,6 +126,7 @@
     'Business Studies_OCR 2027|alevel': 'diagnostics/business-ocr-2027-alevel-diagnostic.html',
     'Business Studies_OCR|alevel': 'diagnostics/business-ocr-alevel-diagnostic.html',
     'Business Studies_Eduqas|alevel': 'diagnostics/business-eduqas-alevel-diagnostic.html',
+    'English Literature_Edexcel IGCSE|gcse': 'diagnostics/english-literature-edexcel-igcse-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',
