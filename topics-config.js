@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 253 topics are examined.
+      /* One unit from each of three groups, so 18 of these 257 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4642,6 +4642,7 @@
             { value: 'Y207', label: 'Y207 The German Reformation and the Rule of Charles V 1500–1559', prefix: 'Y207.' },
             { value: 'Y208', label: 'Y208 Philip II 1556–1598', prefix: 'Y208.' },
             { value: 'Y210', label: 'Y210 Russia 1645–1741', prefix: 'Y210.' },
+            { value: 'Y211', label: 'Y211 The Rise and Decline of the Mughal Empire in India 1526–1739', prefix: 'Y211.' },
             { value: 'Y212', label: 'Y212 The American Revolution 1740–1796', prefix: 'Y212.' },
             { value: 'Y213', label: 'Y213 The French Revolution and the Rule of Napoleon 1774–1815', prefix: 'Y213.' },
             { value: 'Y214', label: 'Y214 France 1814–70', prefix: 'Y214.' },
@@ -4801,6 +4802,10 @@
         { id: 'Y210.2', name: 'Russia 1645–1741: The Reforms of Peter the Great', sub: 'Army, Senate, Church, soul tax, nobles' },
         { id: 'Y210.3', name: 'Russia 1645–1741: Foreign Relations, 1645–1725', sub: 'Kiev, Nerchinsk, Poltava, Nystad' },
         { id: 'Y210.4', name: 'Russia 1645–1741: Opposition and Reaction, 1645–1741', sub: 'Razin, Old Believers, Mazeppa, the Guards' },
+        { id: 'Y211.1', name: 'The Mughal Empire 1526–1739: The foundation of the Mughal Empire, 1526–56', sub: 'Babur, Panipat, Humayun, Persia and Sher Shah' },
+        { id: 'Y211.2', name: 'The Mughal Empire 1526–1739: Akbar the Great, 1556–1605', sub: 'Rajputs, religion, government, conquest and culture' },
+        { id: 'Y211.3', name: 'The Mughal Empire 1526–1739: Jahangir and Shah Jahan, 1605–58', sub: 'Nur Jahan, Persian influence, the Taj Mahal, the British and civil war' },
+        { id: 'Y211.4', name: 'The Mughal Empire 1526–1739: Rule and decline, 1658–1739', sub: 'Aurangzeb, the Marathas, the Sikhs and Nadir Shah' },
         { id: 'Y212.1', name: 'American Revolution: British Hegemony in America', sub: 'Colonies, Louisbourg, Quebec, 1763' },
         { id: 'Y212.2', name: 'American Revolution: The Causes of the American Revolution', sub: 'Stamp Act, Townshend, the Tea Party' },
         { id: 'Y212.3', name: 'American Revolution: The Revolution, 1774–83', sub: 'Congress, Saratoga, Yorktown, Paris' },

@@ -49952,6 +49952,9 @@ window.SUBJECTS = [
           { id: 'hist-ocr-h505-2023-y321', year: 'June 2023', paperName: 'Unit 3 — The Middle East 1908–2011', paperCode: 'H505/Y321', totalMarks: 80, durationMins: 150, printOnly: true, verified: '2026-12-23',
             qpUrl: 'https://www.ocr.org.uk/Images/703700-question-paper-the-middle-east-1908-2011-ottomans-to-arab-spring.pdf',
             msUrl: 'https://www.ocr.org.uk/Images/703753-mark-scheme-the-middle-east-1908-2011-ottomans-to-arab-spring.pdf' },
+          { id: 'hist-ocr-h505-spec-y211', year: 'Specimen', paperName: 'Unit 2 — The Rise and Decline of the Mughal Empire in India 1526–1739', paperCode: 'H505/Y211', totalMarks: 30, durationMins: 60, printOnly: true, verified: '2026-12-24',
+            qpUrl: 'https://www.ocr.org.uk/Images/170335-unit-h505-y211-the-rise-and-decline-of-the-mughal-empire-in-india-1526-1739-sample-assessment-material.pdf',
+            msUrl: 'https://www.ocr.org.uk/Images/170335-unit-h505-y211-the-rise-and-decline-of-the-mughal-empire-in-india-1526-1739-sample-assessment-material.pdf' },
         ],
       },
       // ── AQA A-level History 7042 — links to AQA's own PDFs, found and checked on 2026-12-23.
