@@ -784,6 +784,396 @@ const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "1D.1": {
+  "green": [
+   {
+    "q": "Outline two features of the unreformed House of Commons.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rotten boroughs\n• Pocket boroughs\n• Open voting\n• Different franchises\n• No seats for new towns",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the 1832 Reform Act.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 56 boroughs lost all seats\n• 42 new boroughs\n• £10 householders\n• More county seats\n• Voters registered",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for the failure of Chartism.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hostile Parliament\n• Divided leaders\n• Strong police and army\n• Better trade\n• Lack of middle-class help",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three points or methods of the Chartist movement.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Votes for men\n• Secret ballot\n• No property test\n• Payment of Members\n• Equal districts\n• Annual parliaments\n• Petitions\n• Northern Star\n• Land plan\n• Strikes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why demands for parliamentary reform failed between 1785 and 1820.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• French Revolution\n• War\n• Repression\n• Loyalism\n• Tory strength\n• Divided reformers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Great Reform Act was passed in 1832.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tory split\n• Whig government\n• Distress\n• Political unions\n• Riots\n• King gave way on peers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Chartism won mass support after 1838.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Disappointment of 1832\n• New Poor Law\n• Trade depression\n• Northern Star\n• Speakers\n• Failure of unions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Parliament extended the vote in 1867.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Reform League\n• Hyde Park\n• Bright\n• Party rivalry\n• Disraeli\n• Respectable workers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Reform Act of 1832 changed the political system less than the Reform Act of 1867.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• 1832: principle, seats, middle class\n• 1867: numbers, workers, party organisation\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Fear of revolution was the main reason for parliamentary reform in the years 1785 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1831 riots, Days of May, Hyde Park\n• Against: party gain, ideas, social change\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1D.2": {
+  "green": [
+   {
+    "q": "Outline two reasons why industry grew in Britain between 1785 and 1850.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Coal and iron\n• Steam\n• Capital and banks\n• Growing population\n• Overseas trade\n• Transport",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two dangers of work in factories and mines.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Unguarded machines\n• Dust\n• Long hours\n• Gas explosions\n• Beatings\n• Deformity",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two causes of the Swing riots.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Threshing machines\n• Low wages\n• Bad harvests\n• Poor relief cut\n• Unrest abroad",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three laws on factories, mines and health between 1833 and 1864.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1833 Act\n• 1842 Mines Act\n• 1844 Act\n• 1847 Ten Hours Act\n• 1848 Public Health Act\n• 1850 Act\n• 1864 Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why banking and investment were important to industrial growth.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Credit\n• Bills\n• Country banks\n• Savings moved\n• Railways\n• Joint-stock companies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Luddites broke machines.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Falling wages\n• Status\n• War and prices\n• Unions banned\n• Failed petitions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Ten Hours Act was passed in 1847.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ashley\n• Fielden\n• Short Time Committees\n• Tory anger over the Corn Laws\n• Trade slump",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why urban living conditions were so poor before 1848.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rapid growth\n• Speculative builders\n• No planning\n• Bad water\n• Laissez-faire\n• Low wages",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The factory legislation of 1833 to 1864 made little difference to working people.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: gaps, few inspectors, men left out\n• Against: hours, children, mines, principle\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Popular protest against industrial change in the years 1785 to 1850 failed because of government repression.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: troops, hangings\n• Against: divided groups, economic forces, some success\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1D.3": {
+  "green": [
+   {
+    "q": "Outline two features of the new model unions.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Skilled members\n• High fees\n• Benefits\n• Paid officials\n• Preference for talks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two improvements made by Robert Owen at New Lanark.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• School\n• No children under ten\n• Shorter day\n• Better housing\n• Fair shop",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the GNCTU collapsed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Too many trades\n• Lack of funds\n• Lock-outs\n• Tolpuddle case\n• Quarrels among leaders",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the history of trade unions between 1799 and 1868.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Combination Acts\n• Repeal, 1824\n• New Act, 1825\n• Doherty's unions\n• GNCTU, 1834\n• Tolpuddle\n• ASE, 1851\n• Sheffield, 1866\n• TUC, 1868",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why trade unions found it hard to survive before 1834.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Combination Acts\n• Employers\n• Slumps\n• Local differences\n• Lack of funds",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the new model unions were more successful than earlier unions.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Skill\n• Funds\n• Leadership\n• Prosperity\n• Moderate image",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Rochdale Pioneers were important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pure food\n• Dividend\n• Democratic rules\n• Model for others\n• Education",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the TUC was founded in 1868.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sheffield\n• Hornby v Close\n• Royal Commission\n• Trades councils\n• Need for a national voice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Trade unions made little progress in the years 1785 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: small membership, legal limits\n• Against: ASE, TUC, 1824\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The cooperative movement and friendly societies did more for working people than trade unions in the years 1785 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Coops and societies: food, sickness\n• Unions: wages, law\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1D.4": {
+  "green": [
+   {
+    "q": "Outline two features of the old Poor Law.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Parish\n• Overseers\n• Poor rate\n• Outdoor relief\n• Settlement\n• Local variety",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Poor Law Amendment Act, 1834.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Commission of three\n• Unions\n• Elected guardians\n• Workhouses\n• No outdoor relief for the able-bodied",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two conditions inside a workhouse.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Families split\n• Uniform\n• Plain food\n• Hard dull work\n• Strict rules",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people who shaped ideas about poverty between 1785 and 1870.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Malthus\n• Bentham\n• Ricardo\n• Senior\n• Chadwick\n• Oastler\n• Dickens\n• Mayhew\n• Smiles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the old Poor Law was criticised by the 1820s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Allowances\n• Malthus\n• Low wages\n• Unfairness between parishes\n• Laziness feared",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was opposition to the new Poor Law.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cruelty\n• Separation\n• Trade slumps\n• Local control lost\n• Fear\n• Tory radicals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Andover scandal was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hunger\n• Press\n• Inquiry\n• End of the Commission\n• Weakness of control",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why private charity grew in the years 1834 to 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Religion\n• Harsh Poor Law\n• Middle-class wealth\n• Dickens\n• Cotton famine",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Poor Law Amendment Act of 1834 was a failure.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: outdoor relief, scandal, opposition\n• Against: costs, national system, deterrent\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Attitudes towards the poor became harsher in the years 1785 to 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1834, self-help, COS\n• Against: Dickens, charity, sick poor\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1D.5": {
+  "green": [
+   {
+    "q": "Outline two reasons given for the abolition of the slave trade in 1807.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Religious campaign\n• Evidence of cruelty\n• Economic change\n• War tactics\n• Fear of revolt\n• New ministers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two methods used by the abolition campaign.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Petitions\n• Pamphlets\n• Medallions\n• Brookes plan\n• Sugar boycott\n• Evidence to Parliament",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two arguments used to defend the slave trade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Wealth\n• Sailors\n• Foreign rivals\n• Property\n• False claims about Africans",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people who helped to bring about abolition.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Clarkson\n• Wilberforce\n• Equiano\n• Sharp\n• Newton\n• Cugoano\n• Wedgwood\n• Stephen\n• Grenville\n• Fox\n• Hannah More",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the campaign against the slave trade won mass support after 1787.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Quakers\n• Evangelicals\n• Clarkson\n• Equiano\n• Print\n• Local committees",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why abolition was not achieved in the 1790s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• West India interest\n• French Revolution\n• War\n• Saint-Domingue\n• Lords\n• Delay by Dundas",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why some historians have stressed economic reasons for abolition.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Williams\n• Decline\n• Free trade\n• Industry\n• Overproduction of sugar",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why abolition was achieved in 1807.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Grenville\n• 1806 Act\n• Weaker rivals\n• Irish Members\n• Moral case\n• Stephen",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Extract 1: \"No calculation of profit can explain why a cotton spinner in Manchester signed his name against the slave trade. He gained nothing by it. What had changed was conscience. Between 1787 and 1792 a small group of Quakers and evangelicals taught a nation to see a distant cruelty as its own sin, and once seen it could not be forgotten. Parliament was slow, but in 1807 it gave way to a moral judgement that the public had already made.\" (Written for this course in the style of a historian who stresses religion)\nExtract 2: \"The moral case was as strong in 1792 as it was in 1807, and it was far louder. It failed. What had changed in the years between was the balance of interests. Sugar was in surplus, the old colonies were in debt, and Britain's new wealth came from cotton, iron and trade with the world. Statesmen could at last afford to have a conscience, and it is no surprise that they then discovered that they had one.\" (Written for this course in the style of a historian who stresses economics)\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that the slave trade was abolished mainly because of a humanitarian and religious campaign? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Extract 1: changed conscience, workers with nothing to gain, public judgement\n• Extract 2: moral case failed in 1792, interests changed, wealth elsewhere\n• Knowledge: 519 petitions in 1792, Clarkson, Equiano, sugar surplus in 1806, trade still profitable\n• Judgement: moral campaign necessary, timing needs more",
+    "marks_scheme": "Level 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   },
+   {
+    "q": "Extract 1: \"Abolition was won by lawyers and ministers. James Stephen saw that a House which would not vote for mercy would vote against the French. The Act of 1806 was sold as a blow to the enemy, and it cut away more than half of the trade before its defenders understood. With Pitt dead and Grenville in office, the final bill was hardly a contest.\" (Written for this course in the style of a historian who stresses high politics)\nExtract 2: \"Ministers did not decide the fate of the trade alone. From Jamaica to Saint-Domingue, enslaved people had made it plain that they would never accept their condition. Each ship that landed brought new rebels to islands that were already hard to hold. By 1807 Members could see that to go on importing Africans was to import the next revolution.\" (Written for this course in the style of a historian who stresses resistance)\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that the political climate of 1806 to 1807 was the main reason for abolition? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Extract 1: tactics, Stephen, 1806 Act, Grenville\n• Extract 2: resistance, danger of new arrivals, fear of revolution\n• Knowledge: Haiti independent in 1804, vote of 283 to 16, earlier defeats, petitions\n• Judgement: politics gave the moment, resistance and campaign gave the reasons",
+    "marks_scheme": "Level 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   }
+  ]
+ },
  "1E.1": {
   "green": [
    {
@@ -3900,6 +4290,630 @@ const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
     "marks": 20,
     "tier": "red",
     "modelAnswer": "• Source 1: insider at the moment of decision, to persuade doubters\n• Frank on peasants\n• Source 2: rebels' own aims, aimed at winning support\n• Shows political as well as economic anger\n• Knowledge: Tambov, famine, output\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2D.1.1": {
+  "green": [
+   {
+    "q": "Outline two obstacles to Italian unity in the 1830s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Austrian power\n• The papacy\n• Local loyalties\n• Different languages\n• Rulers' self-interest\n• Poor communications",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ideas of Giuseppe Mazzini.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Unity\n• Republic\n• Democracy\n• Action by the people\n• Education\n• God and duty",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for the failure of the revolutions of 1848 to 1849.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Radetzky's army\n• Divided aims\n• Papal Allocution\n• Few peasants involved\n• French troops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the revolutions of 1848 to 1849.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Palermo, January\n• Statuto, March\n• Five Days\n• Venice\n• Custoza, July\n• Pope flees, November\n• Roman Republic, February\n• Novara, March\n• Fall of Rome, July\n• Fall of Venice, August",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the revolutions of 1831 to 1832 failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Local\n• Middle-class only\n• No help from France\n• Austria\n• No common plan",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Pius IX was so important in the years 1846 to 1849.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Reforms\n• Hope\n• Allocution\n• Flight\n• Call for foreign help",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Piedmont was defeated in 1848 to 1849.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Slow leadership\n• Lack of allies\n• Radetzky\n• Quadrilateral forts\n• Distrust",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Roman Republic was defeated in 1849.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• French army\n• Louis Napoleon\n• Catholic powers\n• Isolation\n• Lack of money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The revolutions of 1848 to 1849 failed mainly because of the strength of Austria.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Custoza, Novara, Quadrilateral\n• Against: divisions, Pope, France, no mass support\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Milanese volunteer to his sister, August 1848. \"We threw out the Austrians with chairs and roof tiles. Then the King came to help, and since that day we have been asked every morning whether we wish to join Piedmont, and never whether we have enough cartridges.\"\nSource 2: From a private note by an officer on the staff of Charles Albert, July 1848. \"The Milanese send us committees when we ask for bread. Our maps are of Piedmont. We have none of Lombardy, and the King prays while Radetzky moves his guns.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the failure of the war of 1848 against Austria? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: volunteer, bitter, sees royal ambition\n• Private, honest feeling\n• Source 2: insider, criticises both allies and command\n• Together: distrust and poor planning\n• Knowledge: plebiscite for union, Custoza, papal and Neapolitan withdrawal, Quadrilateral\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2D.1.2": {
+  "green": [
+   {
+    "q": "Outline two features of the Statuto.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Two houses\n• King names ministers\n• Small electorate\n• Free press within the law\n• Catholic state religion with toleration",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reforms made by Cavour in the 1850s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trade treaties\n• Railways\n• Port of Genoa\n• Law on Convents\n• Banks\n• Army",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the Crimean War on Piedmont.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Place at Paris\n• Sympathy\n• Links with Napoleon III\n• Costs\n• Army's reputation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the rise of Piedmont between 1849 and 1856.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Victor Emmanuel, 1849\n• Moncalieri\n• Siccardi Laws, 1850\n• Connubio, 1852\n• Cavour in office\n• Convents, 1855\n• Crimea\n• Paris, 1856",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Piedmont was able to become the leading Italian state after 1849.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Statuto\n• Independence\n• Economy\n• Army\n• Refugees\n• Cavour",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the power of the Church was reduced in Piedmont.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Courts\n• Land\n• Modern state\n• Liberal majority\n• Money for priests' pay",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Cavour was able to dominate politics in the 1850s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Connubio\n• Speeches\n• Economic skill\n• Crisis of 1855\n• Press",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Piedmont entered the Crimean War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Allied pressure\n• Fear of Austria\n• King\n• Prestige\n• Place at the peace",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Economic progress was the main reason for the rise of Piedmont in the years 1849 to 1856.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: trade, railways\n• Against: constitution, diplomacy, King\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a member of Cavour's staff at Paris, April 1856. \"We go home without a village to show for it. But for one afternoon the great powers spoke of Italy as if it were a sick man in the next room, and it was our Count whom they had asked for the diagnosis.\"\nSource 2: From a report by an Austrian diplomat, April 1856. \"Sardinia has received words. Words cost Lord Clarendon nothing, and he will have forgotten them by summer. The Emperor Napoleon forgets less, and it is he who should be watched.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the effect of the Congress of Paris on the position of Piedmont? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: insider, disappointed but proud\n• May want to defend the trip\n• Source 2: opponent, plays down gains but fears France\n• Together: no land, new attention\n• Knowledge: session of 8 April, Clarendon, Napoleon's interest, Plombières 1858\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2D.1.3": {
+  "green": [
+   {
+    "q": "Outline two terms agreed at Plombières in 1858.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• War with Austria\n• Kingdom of Upper Italy\n• Federation under the Pope\n• Nice and Savoy\n• Marriage\n• 200,000 French troops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons for Garibaldi's success in 1860.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Leadership\n• Sicilian revolt\n• Weak Bourbon army\n• Speed\n• British attitude\n• Promise of land",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Napoleon III made peace in 1859.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Losses at Solferino\n• Prussia\n• Revolts in central Italy\n• Catholics at home\n• Strong Austrian forts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps by which the Kingdom of Italy was formed between 1858 and 1861.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Plombières\n• War of 1859\n• Lombardy\n• Villafranca\n• Central Italy, 1860\n• The Thousand\n• Papal States\n• Teano\n• Plebiscites\n• Kingdom, 1861",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Napoleon III agreed to help Piedmont.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Orsini\n• Sympathy\n• 1815\n• Prestige\n• Nice and Savoy\n• Family tie",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the central Italian states joined Piedmont in 1860.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rulers fled\n• National Society\n• Ricasoli and Farini\n• Britain\n• Nice and Savoy deal",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Garibaldi was able to conquer the Kingdom of the Two Sicilies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Revolt\n• Tactics\n• Francis II\n• Desertion\n• Britain\n• Reputation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Cavour sent troops into the Papal States in 1860.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rome\n• France\n• Republicans\n• Control\n• Prestige of the King",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Garibaldi contributed more than Cavour to the creation of the Kingdom of Italy in the years 1856 to 1861.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Garibaldi: South, legend\n• Cavour: France, centre, papal lands\n• Others\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a private letter by Cavour to a friend, summer 1860 (adapted). \"If Garibaldi crosses to the mainland and takes Naples, he becomes absolute master of the situation. King Victor Emmanuel loses almost all his prestige. Yet we cannot oppose him by force, for he has done Italy the greatest service.\"\nSource 2: From the diary of a volunteer with the Thousand, May 1860. \"We asked the government at Genoa for the good rifles that lay in store, and we were given a thousand old muskets, most of them rusted. The General laughed and said that Turin had lent us everything except its good wishes.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the relationship between Cavour and Garibaldi in 1860? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: private, honest fears for the monarchy, respect and rivalry\n• Source 2: loyal follower, resentful\n• Shows half-help from Turin\n• Together: distrust hidden by need\n• Knowledge: Nice, La Farina sent to Sicily, invasion of papal lands, Teano\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2D.1.4": {
+  "green": [
+   {
+    "q": "Outline two problems that faced the new Kingdom of Italy in 1861.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Death of Cavour\n• Debt\n• South\n• Rome and Venetia\n• Hostile Pope\n• Different laws",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two causes of the Brigands' War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taxes\n• Conscription\n• Land\n• Old loyalties\n• Papal and Bourbon support\n• Northern officials",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Italy gained Rome in 1870.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• War with Prussia\n• French troops leave\n• Napoleon falls\n• Small papal army\n• Public pressure",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the completion of Italian unity between 1861 and 1871.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Aspromonte, 1862\n• September Convention, 1864\n• Florence capital, 1865\n• Prussian alliance\n• Custoza and Lissa\n• Venetia, 1866\n• Mentana, 1867\n• Porta Pia, 1870\n• Law of Guarantees, 1871",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was violent opposition to the new state in the South.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Taxes\n• Conscription\n• Land\n• Church\n• Bourbons\n• Harsh troops",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Italy gained Venetia in 1866 in spite of military defeat.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prussian alliance\n• Sadowa\n• Napoleon III\n• Austria's wish to end the war",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Rome did not become part of Italy until 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• French troops\n• Catholic opinion\n• Pope\n• Weak government\n• Garibaldi's failures",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why relations between Church and state were so bad by 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loss of lands\n• Syllabus\n• Sale of Church property\n• Rome\n• Pius IX's character",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Kingdom of Italy was united in name only by 1870.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: South, Pope, language, vote\n• Against: laws, army, railways, Rome\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by a Piedmontese officer in Basilicata, 1862. \"This is not Italy, it is Africa. Every peasant is a brigand after dark. We shoot those who are found with bread for more than one, and still their numbers grow. Our own men have fever and ask what we are here for.\"\nSource 2: From a statement by a labourer to a court in Calabria, 1864. \"They told us that the common land would be ours. Don Pasquale has it, and he wears the new colours in his hat. They took my son for seven years and put a tax on my mule. I went up the mountain, but I never went for any king.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for unrest in southern Italy in the 1860s? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: outsider, prejudiced, but honest about failure and harsh methods\n• Source 2: accused man, may excuse himself, but gives social causes and denies Bourbon loyalty\n• Together: misunderstanding on one side and grievance on the other\n• Knowledge: Pica Law, land sales, conscription, 100,000 troops\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2D.2.1": {
+  "green": [
+   {
+    "q": "Outline two features of the German Confederation.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 39 states\n• Diet at Frankfurt\n• Austrian president\n• Protects rulers\n• No parliament\n• Weak army",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two economic problems in Germany in the 1840s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Potato blight\n• Bad harvests\n• Food prices\n• Craftsmen in decline\n• Unemployment",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two aims of German liberals in the 1840s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Constitutions\n• Free press\n• Equality before the law\n• Trial by jury\n• National parliament",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three developments that encouraged German nationalism before 1848.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• War against Napoleon\n• Universities\n• Zollverein\n• Railways\n• Rhine crisis\n• Songs\n• Schleswig-Holstein\n• Heppenheim",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Zollverein was important to Prussia.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Money\n• Leadership\n• Links\n• Austria left out",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Frederick William IV disappointed liberals in the years 1840 to 1847.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hopes\n• Divine right\n• United Diet\n• No constitution\n• Censorship returned",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why economic distress was so serious in 1846 to 1847.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Harvests\n• Potato\n• Prices\n• Credit crisis\n• Population",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why liberals and nationalists had achieved so little by 1848.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Metternich\n• Rulers\n• Censorship\n• Divisions\n• Few supporters",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Economic distress was the main cause of the revolutions of 1848 in Germany.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1846-47, crafts, peasants\n• Against: liberal demands, nationalism, Paris\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by a doctor sent to Upper Silesia, 1848 (adapted). \"The people do not know what it means to eat meat. Fever is their neighbour. Medicine will not cure them. Only education, freedom and prosperity will.\"\nSource 2: From a letter by a mill owner in Silesia, June 1844. \"They broke my looms, my windows and my piano. I pay what the market allows. If I paid more I should be a weaver myself within the year. The soldiers were slow to come.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the condition of the poor in Germany in the 1840s? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: medical expert, official visit, sympathetic\n• Blames social conditions\n• Source 2: employer, victim of the riot, defends low wages\n• Together: poverty and the limits of help\n• Knowledge: revolt of June 1844, British competition, typhus in 1847 to 1848\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2D.2.2": {
+  "green": [
+   {
+    "q": "Outline two reasons for the weakness of the Frankfurt Parliament.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No army\n• No taxes\n• Divisions\n• Slow debate\n• Depended on states",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two actions of Frederick William IV in 1848 to 1849.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Withdrew troops\n• Wore national colours\n• Closed the assembly\n• Issued a constitution\n• Refused the crown",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the Erfurt Union.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Led by Prussia\n• Radowitz\n• Princes agree\n• Without Austria\n• Parliament, March 1850",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the German revolutions of 1848 to 1851.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Vienna and Berlin, March\n• Frankfurt, May\n• Malmö, August\n• Berlin retaken, November\n• Basic Rights, December\n• Crown refused, April 1849\n• Revolts, May\n• Erfurt\n• Olmütz, 1850",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the revolutions of March 1848 were at first successful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shock\n• Weak rulers\n• Crowds\n• Wide demands\n• Metternich's fall",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Frankfurt Parliament failed to unite Germany.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Power\n• Austria\n• King's refusal\n• Divisions\n• Malmö\n• Time",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the rulers of Prussia and Austria were able to recover power.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Armies\n• Divided opponents\n• New ministers\n• Peasants content\n• Fear of radicals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Prussia gave way at Olmütz.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Austria's strength\n• Russia\n• Weak support\n• Army not ready\n• Conservatives\n• King",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Frankfurt Parliament was itself to blame for its failure.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: debate, divisions, Malmö\n• Against: no army, Austria, Frederick William\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a private letter by Frederick William IV, December 1848 (adapted). \"The crown which a Hohenzollern could accept is not one made by an assembly born of revolution. This one stinks of the revolution of 1848. It is a dog collar with which they would chain me.\"\nSource 2: From a note by a Prussian general, April 1849. \"The King asked what Vienna would do. I said that Vienna would march, and that the Tsar would hold its coat. He then spoke for an hour about the honour of princes, but he had gone pale at the word 'march'.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for Frederick William IV's refusal of the German crown? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: private and frank, shows divine right and contempt\n• Source 2: inside witness, suggests fear of war behind principle\n• Together: belief and caution\n• Knowledge: offer of 3 April, vote of 290, Austria recovering, 28 states had accepted\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2D.2.3": {
+  "green": [
+   {
+    "q": "Outline two weaknesses of Austria in the 1850s and 1860s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Debt\n• Slow industry\n• Nationalities\n• Isolation\n• Army leadership",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two strengths of the Prussian economy by 1860.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Coal\n• Iron and steel\n• Railways\n• Zollverein\n• Education\n• Banks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reforms planned for the Prussian army after 1859.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Larger intake\n• Three years' service\n• Weaker Landwehr\n• New regiments\n• New weapons",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps by which Prussia and Austria came to war between 1862 and 1866.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Bismarck, 1862\n• Congress of Princes, 1863\n• Poland\n• Denmark, 1864\n• Gastein, 1865\n• Biarritz\n• Italian alliance, 1866\n• Holstein occupied\n• Diet's vote, June 1866",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was a constitutional crisis in Prussia in 1862.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army reform\n• Budget\n• Liberal majority\n• Principle\n• William I",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Austria was unable to join the Zollverein.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• High tariffs\n• Weak industry\n• Prussian policy\n• French treaty\n• Interests of small states",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Austria and Prussia fought a war against Denmark in 1864.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Schleswig\n• Treaty of 1852\n• National feeling\n• Bismarck\n• Austrian fears",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Prussia defeated Austria so quickly in 1866.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Moltke\n• Railways\n• Needle gun\n• Two fronts\n• Austrian mistakes\n• Morale",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Economic strength was the main reason for Prussia's victory over Austria by 1866.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Zollverein, railways, steel\n• Against: army, Bismarck, isolation\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From Bismarck's speech to the budget committee, 30 September 1862 (adapted). \"Germany does not look to Prussia's liberalism but to its power. Prussia must gather its strength for the favourable moment, which has been missed several times. Not by speeches and majority votes are the great questions of the day decided, but by iron and blood.\"\nSource 2: From a letter by a liberal deputy, October 1862. \"He smoked, he smiled and he showed us an olive branch from Avignon. Then he said that thing about blood. Half of us thought him drunk and the other half thought him mad. No one thought that he would last until Easter.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate Bismarck's aims when he came to power in 1862? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: public statement to opponents, may be meant to win liberals to a national aim\n• Source 2: private, shows shock and poor opinion of him\n• Together: his aims were clear but not believed\n• Knowledge: budget crisis, gap theory, 1849 to 1850, Austria\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2D.2.4": {
+  "green": [
+   {
+    "q": "Outline two terms of the peace settlement of 1866.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Confederation ended\n• Austria out\n• Prussian annexations\n• Northern union\n• Venetia to Italy\n• South independent",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the North German Confederation.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 22 states\n• King of Prussia as president\n• Chancellor\n• Bundesrat\n• Reichstag elected by all men",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the southern states were slow to accept unity.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Religion\n• Independence\n• Taxes\n• Military service\n• Links with Austria",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps from 1866 to the German Empire of 1871.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Prague\n• Northern Confederation, 1867\n• Luxemburg\n• Zollparlament, 1868\n• Spanish throne, 1870\n• Ems\n• War\n• Sedan\n• November treaties\n• Versailles, 1871",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Bismarck treated Austria mildly in 1866.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• France\n• Future friend\n• King restrained\n• Costs\n• Disease in the army",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Hohenzollern candidature led to war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• French fear\n• Gramont's speech\n• Benedetti\n• Ems telegram\n• Public anger\n• Bismarck",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Prussia and its allies defeated France.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Numbers\n• Planning\n• Railways\n• Krupp guns\n• French confusion\n• No allies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the southern states joined the German Empire in 1870 to 1871.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• National feeling\n• Special rights\n• Economy\n• Ludwig II\n• No alternative",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The German Empire was created by Bismarck's diplomacy more than by Prussia's army.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Diplomacy: isolation, treaties\n• Army: 1866, 1870\n• Others: economy, nationalism\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From Bismarck's memoirs, published in 1898 (adapted). \"I said that if I published this text at once, it would be known in Paris before midnight, and would have the effect of a red rag upon the Gallic bull. Fight we must, if we do not want to act the part of the beaten without a battle.\"\nSource 2: From a letter by a journalist in Paris, 15 July 1870. \"They were shouting 'To Berlin!' before anyone had read the telegram to the end. The Duke of Gramont has asked for the moon, been given half of it, and now declares that he has been insulted.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate Bismarck's part in the outbreak of war with France in 1870? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: Bismarck years later, proud, may exaggerate his control\n• Source 2: eyewitness in Paris, shows French mood and errors\n• Together: a trap and a willing victim\n• Knowledge: Leopold withdrew on 12 July, demand for guarantees, declaration of 19 July\n• Judgement on the enquiry",
     "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
    }
   ]

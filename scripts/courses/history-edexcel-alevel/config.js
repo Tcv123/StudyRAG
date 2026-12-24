@@ -104,6 +104,8 @@ module.exports = {
     ...list('2B.1', 'Luther and Germany', ['Germany before the Reformation', 'Luther’s Early Challenge, 1517–21', 'Lutheran Beliefs and Leadership, 1521–46', 'Spread and Survival, 1521–55']),
     ...list('2C.1', 'France in Revolution', ['Origins and Onset, 1774–89', 'The Failure of Constitutional Monarchy, 1789–93', 'The Convention, Jacobins and Terror, 1793–94', 'From the Directory to Brumaire, 1795–99']),
     ...list('2C.2', 'Russia in Revolution', ['The Rule of Nicholas II, 1894–1905', 'The End of Romanov Rule, 1906–17', 'The Provisional Government, 1917', 'Defending the Revolution, 1917–24']),
+    ...list('2D.1', 'Unification of Italy', ['Challenges to the Restored Order, 1830–49', 'The Rise of Piedmont, 1849–56', 'Creating the Kingdom, 1856–61', 'Unifying the Kingdom, 1861–70']),
+    ...list('2D.2', 'Unification of Germany', ['Causes of Revolution, 1840–48', 'Failure of Revolution, 1848–51', 'Austria and Prussia, 1852–66', 'The Kleindeutschland Solution, 1866–71']),
     ...list('2E.1', 'Mao’s China', ['Establishing Communist Rule', 'Agriculture and Industry, 1949–65', 'The Cultural Revolution, 1966–76', 'Social and Cultural Changes']),
     ...list('2G.1', 'Fascism in Italy', ['The Liberal State, c1911–18', 'The Rise of Mussolini, 1919–26', 'The Fascist State, 1925–40', 'The Fall of Fascism, c1935–46']),
     ...list('2H.1', 'USA c1920–55', ['Boom and Crash, 1920–29', 'Depression and New Deal, 1929–38', 'New Deal and War, to 1945', 'Transformation, 1945–55']),
