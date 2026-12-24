@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 275 topics are examined.
+      /* One unit from each of three groups, so 18 of these 282 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4666,6 +4666,7 @@
           choices: [
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
             { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
+            { value: 'Y310', label: 'Y310 The Development of the Nation State: France', prefix: 'Y310.' },
             { value: 'Y311', label: 'Y311 The Origins and Growth of the British Empire', prefix: 'Y311.' },
             { value: 'Y312', label: 'Y312 Popular Culture and the Witchcraze of the 16th and 17th Centuries', prefix: 'Y312.' },
             { value: 'Y313', label: 'Y313 The Ascendancy of France 1610–1715', prefix: 'Y313.' },
@@ -4879,6 +4880,13 @@
         { id: 'Y307.5', name: 'Tudor Foreign Policy: Henry VIII’s Foreign Policy, 1509–20', sub: 'Flodden, Tournai, London, Cloth of Gold' },
         { id: 'Y307.6', name: 'Tudor Foreign Policy: The Loss of Calais, 1557–59', sub: 'Philip, Guise, the garrison, the treaty' },
         { id: 'Y307.7', name: 'Tudor Foreign Policy: The Armada, 1588', sub: 'Cadiz, Calais, Gravelines, Tilbury' },
+        { id: 'Y310.1', name: 'The Development of the Nation State: France 1498–1610: The French monarchy and central government, 1498–1610', sub: 'The kings, the council, the court and the limits of power' },
+        { id: 'Y310.2', name: 'The Development of the Nation State: France 1498–1610: Law, provincial government and society, 1498–1610', sub: 'Customs, taxes, governors, clientage and Bourbon' },
+        { id: 'Y310.3', name: 'The Development of the Nation State: France 1498–1610: Religion, the Church and the state, 1498–1610', sub: 'The Concordat, Calvinism, the League and Nantes' },
+        { id: 'Y310.4', name: 'The Development of the Nation State: France 1498–1610: The impact of war on stability and unity, 1498–1610', sub: 'The Habsburg-Valois Wars and the Wars of Religion' },
+        { id: 'Y310.5', name: 'The Development of the Nation State: France 1498–1610: Francis I and Renaissance Monarchy', sub: 'The Concordat, Parlement, venality and Fontainebleau' },
+        { id: 'Y310.6', name: 'The Development of the Nation State: France 1498–1610: The Massacre of St Bartholomew, 1572', sub: 'Coligny, Catherine, the Guise and the people of Paris' },
+        { id: 'Y310.7', name: 'The Development of the Nation State: France 1498–1610: Henry IV, 1589–1610', sub: 'Conversion, the Edict of Nantes and Sully' },
         { id: 'Y311.1', name: 'The Origins and Growth of the British Empire 1558–1783: Drivers of imperial expansion, 1558–1783', sub: 'Trade, religion, rivalry, the crown and Parliament' },
         { id: 'Y311.2', name: 'The Origins and Growth of the British Empire 1558–1783: The nature of colonial rule, 1558–1783', sub: 'Companies, slavery, assemblies and trade laws' },
         { id: 'Y311.3', name: 'The Origins and Growth of the British Empire 1558–1783: The impact of empire on Britain and its colonies, 1558–1783', sub: 'Trade, society, politics, settlers and native peoples' },
