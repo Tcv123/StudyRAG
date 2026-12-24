@@ -185,4 +185,11 @@ module.exports = Object.fromEntries([
   line('Y2132', 'the Revolution to 1795', [['1790', 'Clergy', 'reform'], ['June 1791', 'Varennes'], ['1792', 'War; the', 'Republic'], ['1793–94', 'Terror'], ['1795', 'Directory']]),
   line('Y2133', 'Napoleon to 1807', [['1796–97', 'Italy'], ['1799', 'Brumaire'], ['1801–04', 'Concordat,', 'Civil Code'], ['1804', 'Emperor'], ['1805–07', 'Austerlitz', 'to Tilsit']]),
   line('Y2134', 'the fall of Napoleon', [['1808', 'Spain', 'rises'], ['1812', 'Russia'], ['1813', 'Leipzig'], ['1814', 'Paris falls;', 'Elba'], ['1815', 'Waterloo']]),
+  line('Y3211', 'outside powers', [['1920', 'Mandates'], ['1953', 'Iran coup'], ['1956', 'Suez'], ['1973', 'Oil', 'weapon'], ['2003', 'Iraq', 'invaded']]),
+  line('Y3212', 'Israel and Palestine', [['1917', 'Balfour'], ['1948', 'Israel;', 'Nakba'], ['1967', 'Six Day', 'War'], ['1987', 'Intifada'], ['1993', 'Oslo']]),
+  line('Y3213', 'states and unity', [['1923', 'Turkish', 'Republic'], ['1945', 'Arab', 'League'], ['1958', 'UAR'], ['1979', 'Iran'], ['2011', 'Arab', 'Spring']]),
+  line('Y3214', 'faith and minorities', [['1915', 'Armenian', 'genocide'], ['1928', 'Muslim', 'Brotherhood'], ['1975', 'Lebanon'], ['1979', 'Iran'], ['1988', 'Halabja']]),
+  line('Y3215', 'Britain in the region', [['1917', 'Balfour'], ['1921', 'Cairo'], ['1932', 'Iraq free'], ['1939', 'White', 'Paper'], ['1948', 'Leaves', 'Palestine']]),
+  line('Y3216', 'conflict 1948–56', [['1947', 'UN vote'], ['1948', 'War'], ['1949', 'Armistice'], ['1955', 'Gaza raid'], ['1956', 'Sinai']]),
+  line('Y3217', 'Nasser', [['1952', 'Coup'], ['1956', 'Suez'], ['1958', 'UAR'], ['1962', 'Yemen'], ['1967', 'Defeat']]),
 ]);

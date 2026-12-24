@@ -102821,6 +102821,3569 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
     "answer": 0
    }
   ]
+ },
+ "Y321.1": {
+  "name": "The Middle East: The Great Powers, 1908–2011",
+  "green": [
+   {
+    "q": "Which countries attacked Egypt together with Israel in 1956?",
+    "options": [
+     "The USA and the USSR",
+     "Jordan and Syria",
+     "Britain and France",
+     "Italy and Germany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which product did Arab states use as a weapon in 1973–74?",
+    "options": [
+     "Gold",
+     "Oil",
+     "Wheat",
+     "Cotton"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which US Secretary of State flew between countries to make peace after 1973?",
+    "options": [
+     "Henry Kissinger",
+     "Jimmy Carter",
+     "George Marshall",
+     "Ronald Reagan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was his method of travelling between countries called?",
+    "options": [
+     "Open door policy",
+     "Containment",
+     "Appeasement",
+     "Shuttle diplomacy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which US President led the Camp David talks in 1978?",
+    "options": [
+     "Richard Nixon",
+     "Bill Clinton",
+     "Jimmy Carter",
+     "Ronald Reagan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which empire ruled most of the Arab Middle East in 1908?",
+    "options": [
+     "The British Empire",
+     "The Ottoman Empire",
+     "The Persian Empire",
+     "The Russian Empire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which two countries made the Sykes-Picot Agreement in 1916?",
+    "options": [
+     "Britain and France",
+     "Britain and Germany",
+     "France and Italy",
+     "The USA and Russia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a mandate?",
+    "options": [
+     "A colony bought from the Ottoman Sultan in return for a loan",
+     "A treaty that gave an Arab state its complete independence",
+     "An area of desert that was open to all oil companies",
+     "Territory governed by a power on behalf of the League of Nations"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which power held the mandate for Syria and Lebanon?",
+    "options": [
+     "Britain",
+     "Italy",
+     "France",
+     "The USA"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which power held the mandates for Iraq and Palestine?",
+    "options": [
+     "France",
+     "Britain",
+     "Russia",
+     "Greece"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the \"Seven Sisters\"?",
+    "options": [
+     "The largest Western oil companies",
+     "The Arab states that founded the Arab League",
+     "The British bases around the Persian Gulf",
+     "The Soviet Union's allies in the region"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Iranian leader was overthrown in 1953 after nationalising oil?",
+    "options": [
+     "Khomeini",
+     "Reza Shah",
+     "Zahedi",
+     "Mossadeq"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which two countries' secret services helped to plan the coup of 1953?",
+    "options": [
+     "France and Israel",
+     "The USSR and Iraq",
+     "The USA and Britain",
+     "The USA and Turkey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which organisation did oil-producing states set up in 1960?",
+    "options": [
+     "CENTO",
+     "OPEC",
+     "NATO",
+     "UNRWA"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which doctrine of 1957 offered American help against communism in the region?",
+    "options": [
+     "The Eisenhower Doctrine",
+     "The Carter Doctrine",
+     "The Truman Doctrine",
+     "The Monroe Doctrine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country did the Soviet Union supply with arms from 1955 through Czechoslovakia?",
+    "options": [
+     "Saudi Arabia",
+     "Jordan",
+     "Iran",
+     "Egypt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which pact of 1955 linked Britain with Iraq, Turkey, Iran and Pakistan?",
+    "options": [
+     "The Warsaw Pact",
+     "The Tripartite Pact",
+     "The Baghdad Pact",
+     "The Locarno Pact"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country's invasion of Kuwait led to war in 1991?",
+    "options": [
+     "Iran's",
+     "Iraq's",
+     "Syria's",
+     "Saudi Arabia's"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was ruler of Iraq when the USA and Britain invaded in 2003?",
+    "options": [
+     "Saddam Hussein",
+     "Hafez al-Assad",
+     "King Faisal II",
+     "Nouri al-Maliki"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did the last American combat troops leave Iraq after that war?",
+    "options": [
+     "2003",
+     "2005",
+     "1991",
+     "2011"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Britain and France want to attack Egypt?",
+    "options": [
+     "They wanted to help Nasser to build the Aswan Dam",
+     "They wanted to protect Palestinian refugees in Gaza",
+     "They wanted to win back the canal and to remove Nasser",
+     "They wanted to stop the USSR from attacking Israel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Britain and France have to withdraw from Suez?",
+    "options": [
+     "Their soldiers were beaten by the Egyptian army at the canal",
+     "The USA was angry and put pressure on their money and oil",
+     "The canal had been destroyed, so there was nothing to win",
+     "Israel had changed sides and joined Nasser's army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the USSR help to cause the crisis of 1967?",
+    "options": [
+     "It told Egypt that Israel was about to attack Syria, which was untrue",
+     "It told Israel that Egypt was about to leave Sinai, which was untrue",
+     "It sent its own soldiers to capture the Golan Heights from Syria",
+     "It gave Israel hundreds of new tanks and told it to attack Egypt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the superpowers become involved in 1973?",
+    "options": [
+     "The USA armed Egypt, and the USSR armed Israel and Jordan",
+     "Both sent large armies that fought each other in Sinai",
+     "Both refused to have anything to do with the war",
+     "The USA armed Israel, and the USSR armed Egypt and Syria"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Arab oil producers cut supplies in 1973?",
+    "options": [
+     "To lower the price of oil for poor countries",
+     "To help the USA in its war in Vietnam",
+     "To punish countries that supported Israel",
+     "To save oil for use by their own armies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Kissinger achieve in 1974 and 1975?",
+    "options": [
+     "A full peace treaty between Israel and all of the Arab states, including Syria",
+     "Agreements in which Israeli troops pulled back from the canal and part of the Golan",
+     "A Palestinian state in the West Bank that was led by Arafat and the PLO",
+     "An end to the sale of all weapons to Israel, Egypt and Syria by the USA"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Gulf War of 1991 help the peace process?",
+    "options": [
+     "The PLO lost support because it had backed Iraq, so it needed a deal",
+     "The PLO gained support because it had fought Iraq, so it could refuse a deal",
+     "Israel lost the war, so it had to give up all of the occupied territories",
+     "Iraq won the war, so it could make all the Arab states sign a treaty"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Britain interested in the Middle East before 1914?",
+    "options": [
+     "To protect the Sultan and spread democracy among the Arabs",
+     "To gain farmland for settlers and close the Suez Canal to France",
+     "To win the support of the Tsar and share the area with Austria",
+     "To protect the route to India and gain secure supplies of oil"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the First World War change the role of the powers?",
+    "options": [
+     "It strengthened Ottoman rule and drove Britain and France from the region",
+     "It gave the Arab states full independence and closed the area to foreigners",
+     "It destroyed Ottoman rule and let Britain and France divide its Arab lands",
+     "It brought the USA and Russia into the region as its first joint rulers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How were mandates meant to differ from colonies?",
+    "options": [
+     "The ruling power had to pay taxes to the people and leave after exactly five years",
+     "The ruling power had to prepare the people for independence and report to the League",
+     "The people chose the ruling power by vote and could change it every ten years",
+     "The people were already independent and only shared a flag with the ruling power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Britain keep influence in Iraq after its independence in 1932?",
+    "options": [
+     "By treaty rights, air bases, oil interests and links with the royal family",
+     "By direct rule, a large army and a British governor chosen by the League",
+     "By joint rule with France, a shared currency and a ban on political parties",
+     "By controlling its schools and by moving the capital from Baghdad to Basra"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the USA become more involved after 1945?",
+    "options": [
+     "It wanted to restore the Ottomans, end the oil trade and gain colonies",
+     "It had been asked by Britain and France to rule their mandates for them",
+     "It had to find homes for American farmers who had lost land in the 1930s",
+     "It wanted to contain the USSR, secure oil and support chosen allies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Suez show about Britain and France?",
+    "options": [
+     "They could still control Egypt so long as the USSR had stayed neutral",
+     "They were the only powers that the Arab states would accept as friends",
+     "They could no longer act alone in the region against American wishes",
+     "They had more influence in the region than the USA and USSR combined"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the USSR support Egypt and Syria?",
+    "options": [
+     "To spread Christianity and protect the Orthodox Church",
+     "To weaken Western influence and win allies and bases",
+     "To gain oil, since it had no supplies within its own borders",
+     "To destroy Israel, which it had never recognised as a state"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the coup of 1953 have long effects in Iran?",
+    "options": [
+     "It tied the Shah to the USA and fed resentment that burst out in 1979",
+     "It ended the monarchy and brought religious leaders to power at once",
+     "It gave Iran full control of its oil and made it an ally of the USSR",
+     "It led to the division of Iran into separate zones ruled by the UN"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did oil-producing states gain more control from the 1950s to the 1970s?",
+    "options": [
+     "They closed all wells, refused to sell to Europe and used only coal at home",
+     "They asked the UN to fix prices and let the Western companies set output",
+     "They gave the companies longer contracts in return for military protection",
+     "They won larger shares of profits, joined in OPEC and nationalised companies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the USA respond to the war between Iraq and Iran in the 1980s?",
+    "options": [
+     "It invaded both countries and placed the oilfields under the UN",
+     "It mostly favoured Iran, because it still had close ties with Khomeini",
+     "It mostly favoured Iraq, although it secretly sold some arms to Iran",
+     "It took no interest, because no oil was carried through the Gulf"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the end of the Cold War affect the region?",
+    "options": [
+     "The USSR became the leading outside power, and American clients lost their backer",
+     "The USA was left as the leading outside power, and Soviet clients lost their backer",
+     "Both superpowers withdrew at once, and all foreign bases in the Gulf were closed",
+     "Britain and France returned to their old mandates with the approval of the UN"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the invasion of Iraq in 2003 so controversial?",
+    "options": [
+     "It had no clear UN approval, and the weapons said to be there were not found",
+     "It had been approved by the UN, but the USA had refused to send any soldiers",
+     "It had been requested by all Arab states, but was carried out by the USSR",
+     "It had been meant to protect Kuwait, but the attack had been made on Iran"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a common way for outside powers to use \"client states\"?",
+    "options": [
+     "They gave them votes at the UN in return for giving up their army",
+     "They bought the land outright and moved their own people there",
+     "They removed their armies and asked the League to rule instead",
+     "They gave money, arms and advice in return for loyalty and bases"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which was the main aim of the Great Powers in the whole period?",
+    "options": [
+     "Religious change, in which missions and churches mattered more than trade routes and supplies of oil",
+     "The spread of democracy, which had been placed above oil and strategy by each power in turn",
+     "Strategic control, in which routes, oil and rivals mattered more than the wishes of local people",
+     "The settlement of farmers, since each power had hoped to move large numbers of its people there"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the greater turning point: the First World War or the Suez Crisis?",
+    "options": [
+     "The war ended European control, while Suez marked its return and the retreat of the superpowers",
+     "The war brought European control, while Suez marked its end and the lead of the superpowers",
+     "Neither had any effect, because the Ottoman Empire had continued to rule until the 1970s",
+     "They had the same result, because both had ended with full independence for every Arab state"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did outside powers control events in the region?",
+    "options": [
+     "They set limits and supplied means, but local rulers often used them for their own purposes",
+     "They decided everything, because no local ruler had been able to act without their written consent",
+     "They had no influence, because all of the states had refused foreign arms, loans and advisers",
+     "They controlled events until 1920, after which no outside power had any part in the region"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did methods of influence change across the period?",
+    "options": [
+     "From alliances and aid, to mandates and direct rule, and at last to complete annexation",
+     "From trade alone, to religious missions, and then to colonies settled by European farmers",
+     "They did not change, because each power had relied on elections and the UN from the start",
+     "From direct rule and mandates, to alliances, aid and coups, and at times back to occupation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How important was oil in Great Power policy?",
+    "options": [
+     "It was the only concern from 1908, and no decision had ever been made for any other reason",
+     "It mattered only before 1914, since Western states had stopped buying oil from the region later",
+     "It grew in weight through the period, but security, rivalry and Israel also shaped decisions",
+     "It never mattered, since the oilfields had been discovered after the end of the Cold War"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How effective was the UN in the region?",
+    "options": [
+     "It governed most of the region, and its decisions had been obeyed by all states",
+     "It offered plans, relief and peacekeepers, but depended on the will of the great powers",
+     "It took no part in the region, because Arab states and Israel were not members",
+     "It ended each conflict quickly, because it had the largest army in the region"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did the Cold War cause the conflicts of the region?",
+    "options": [
+     "It made them more dangerous and better armed, but most had local roots older than 1945",
+     "It caused all of them, because there had been no conflict in the region before the year 1945",
+     "It prevented them, because the superpowers had kept every one of their allies at peace",
+     "It had no link with them, because neither side had sold arms to any state in the region"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which period saw the greatest Western influence?",
+    "options": [
+     "The years 1956 to 1967, when Britain and France had returned to Egypt and Syria",
+     "The years 1908 to 1914, when the Ottoman Empire had been ruled from London and Paris",
+     "The years 1973 to 1979, when all oilfields had been handed back to Western companies",
+     "The years between the wars, when Britain and France ruled or guided most Arab lands"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which comparison between Britain and the USA is best?",
+    "options": [
+     "Both sought colonies, but the USA had ruled land directly while Britain had relied on the UN alone",
+     "Britain sought only trade while the USA sought only territory, so they had nothing in common",
+     "Both sought security and oil, but Britain ruled land directly while the USA relied more on allies and aid",
+     "Neither had a policy, because both had left decisions to private companies and to churches"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on the years 1908 to 2011 is best supported?",
+    "options": [
+     "One power ruled throughout, and its methods and aims did not change in any important way",
+     "The powers changed and their methods changed, but the search for influence was constant",
+     "Outside interest fell steadily, until no foreign power had any concern with the region",
+     "Outside powers brought lasting peace, and their role had been welcomed by nearly all groups"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y321.2": {
+  "name": "The Middle East: Zionism, Israel and the Palestinians, 1908–2011",
+  "green": [
+   {
+    "q": "What is a Zionist?",
+    "options": [
+     "A person who wants a British empire",
+     "A person who opposes the United Nations",
+     "A person who comes from Egypt",
+     "A person who supports a Jewish homeland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did UN Resolution 181 of 1947 suggest?",
+    "options": [
+     "Making Palestine part of Egypt",
+     "Keeping British rule for 50 years",
+     "Dividing Palestine into a Jewish and an Arab state",
+     "Moving all refugees to Europe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the Arabic word \"Nakba\" mean?",
+    "options": [
+     "Victory",
+     "Catastrophe",
+     "Homeland",
+     "Agreement"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year was the Cairo Conference that set up the PLO?",
+    "options": [
+     "1964",
+     "1948",
+     "1973",
+     "1956"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does PLO stand for?",
+    "options": [
+     "Peace and Land Order",
+     "Party for Lebanese Order",
+     "Palestinian League of Officers",
+     "Palestine Liberation Organisation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which group was led by Yasser Arafat?",
+    "options": [
+     "Irgun",
+     "The Haganah",
+     "Fatah",
+     "Hezbollah"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which two areas did Israel capture from Egypt in 1967?",
+    "options": [
+     "The West Bank and Jerusalem",
+     "Sinai and Gaza",
+     "The Golan Heights and Galilee",
+     "Cairo and Suez"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which area did Israel capture from Jordan in 1967?",
+    "options": [
+     "The West Bank",
+     "The Golan Heights",
+     "Sinai",
+     "Gaza"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which area did Israel capture from Syria in 1967?",
+    "options": [
+     "The West Bank",
+     "Sinai",
+     "Gaza",
+     "The Golan Heights"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which land did Israel agree to give back to Egypt in 1979?",
+    "options": [
+     "The West Bank",
+     "The Golan Heights",
+     "Sinai",
+     "Gaza"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country did Israel invade in 1982?",
+    "options": [
+     "Jordan",
+     "Lebanon",
+     "Egypt",
+     "Iraq"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the word \"Intifada\" mean?",
+    "options": [
+     "Uprising, or shaking off",
+     "Peace agreement",
+     "Holy city",
+     "Land for peace"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did the First Intifada begin?",
+    "options": [
+     "1973",
+     "1993",
+     "1967",
+     "1987"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Oslo Accords of 1993 set up?",
+    "options": [
+     "The State of Israel",
+     "The Arab League",
+     "The Palestinian National Authority",
+     "The United Arab Republic"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Israeli Prime Minister shook hands with Arafat in Washington in 1993?",
+    "options": [
+     "Menachem Begin",
+     "Yitzhak Rabin",
+     "Golda Meir",
+     "Benjamin Netanyahu"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group opposed to the peace process was founded in Gaza in 1987?",
+    "options": [
+     "Hamas",
+     "Fatah",
+     "Irgun",
+     "Black September"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Balfour Declaration of 1917 promise?",
+    "options": [
+     "British support for one independent Arab state",
+     "A Jewish state in the whole of the Ottoman Empire",
+     "An end to all immigration into Palestine",
+     "British support for a Jewish national home in Palestine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which body acted for the Jewish community in Palestine before 1948?",
+    "options": [
+     "The Arab League",
+     "The Palestinian Authority",
+     "The Jewish Agency",
+     "The Knesset"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which peace plan was put forward in 2003 by the USA, EU, Russia and UN?",
+    "options": [
+     "The Camp David Accords",
+     "The Road Map",
+     "The Peel Plan",
+     "The Rogers Plan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which movement won the Palestinian elections of 2006?",
+    "options": [
+     "Hamas",
+     "Fatah",
+     "Hezbollah",
+     "The PFLP"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did many people support a Jewish state after 1945?",
+    "options": [
+     "The Arab states had asked for one to be set up next to them",
+     "The British had promised to stay and to pay for its army",
+     "The Suez Canal had been given to Jewish settlers in 1944",
+     "The Holocaust had shown how much danger Jews had faced without one"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Arabs reject the UN plan of 1947?",
+    "options": [
+     "It gave all of the land to the Jews, who were then more than half of the people",
+     "It gave Jerusalem to the Arabs, who had asked for it to be given to Britain",
+     "It gave more than half the land to the Jews, who were a third of the people",
+     "It gave the Arabs more land than the Jews, but none of it was near the sea"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Palestinians leave their homes in 1948?",
+    "options": [
+     "They had been offered better homes in Europe and America",
+     "They fled from fighting and fear, and some were forced out",
+     "They wanted to join the Israeli army and to fight Egypt",
+     "They had all agreed to sell their land to the United Nations"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What problem did the occupied territories bring to Israel?",
+    "options": [
+     "It now ruled over about a million more Arabs",
+     "It now had to share its army with the PLO",
+     "It now had to pay rent to Egypt and Jordan",
+     "It now had no land borders with any Arab states"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did different sides disagree about Resolution 242?",
+    "options": [
+     "It did not mention that there had been a war in 1967",
+     "It said that Israel had to give all of its land to Egypt",
+     "It said that the Arab states had to give more land to Israel",
+     "It did not say clearly how much land Israel had to leave"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did some Palestinians turn to hijacking and terrorism?",
+    "options": [
+     "They wanted the Arab states to make peace with Israel after 1967",
+     "They had been told to do so by the USA to put pressure on Israel",
+     "They wanted the world to notice their cause after Arab armies had failed",
+     "They had no other way to travel from Jordan to the camps in Lebanon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Camp David Accords say about the Palestinians?",
+    "options": [
+     "There should be a full Palestinian state with Jerusalem as its capital",
+     "There should be self-government for them in the West Bank and Gaza",
+     "They should all be moved to Sinai, which Egypt would then give up",
+     "They should join with Jordan and accept King Hussein as their ruler"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the result of Arafat's speech at the UN in 1974?",
+    "options": [
+     "The PLO was accepted as the voice of the Palestinians and got observer status",
+     "The PLO was banned from the UN and lost the support of all Arab states",
+     "The UN voted to end the State of Israel and to give its land to the PLO",
+     "The UN sent an army to help the PLO to take control of the West Bank"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Israel invade Lebanon in 1982?",
+    "options": [
+     "To help the PLO, which was under attack by the army of Lebanon there",
+     "To win control of Lebanon's oil and its largest ports for good",
+     "To stop Egypt from making Lebanon a part of its own country",
+     "To drive out the PLO, which was attacking northern Israel from there"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the result of the invasion of Lebanon for the PLO?",
+    "options": [
+     "It took control of Beirut and all of Lebanon",
+     "It was given a new base in Jordan by the king",
+     "It had to leave Beirut and move to Tunisia",
+     "It joined the government of Israel in 1983"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the First Intifada break out?",
+    "options": [
+     "People in Gaza and the West Bank were angry that the Oslo talks had failed",
+     "People in Gaza and the West Bank were angry after 20 years of occupation",
+     "People in Lebanon wanted the PLO to return to Beirut from its new base",
+     "People in Israel wanted their government to leave Sinai and the Suez Canal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were the Oslo talks kept secret at first?",
+    "options": [
+     "Leaders on both sides feared anger from their own people",
+     "Leaders on both sides feared that Norway would stop the talks",
+     "The USA had banned all contact between Israel and other states",
+     "The UN had asked for peace talks to be held only in New York"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Israel and the PLO agree in 1993?",
+    "options": [
+     "They agreed on full borders, and Jerusalem would be shared between them",
+     "They agreed that all refugees would return and that all settlements would go",
+     "They agreed to form one state with one army and a single government",
+     "They recognised each other, and Palestinians would gain some self-rule"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which issues were left for later by the Oslo Accords?",
+    "options": [
+     "Oil, water, trade and the Suez Canal",
+     "Sinai, the Golan Heights, Lebanon and Iraq",
+     "Jerusalem, refugees, settlements and borders",
+     "Schools, hospitals, roads and railways"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the First World War affect Zionism?",
+    "options": [
+     "It ended British backing and strengthened Ottoman rule in Palestine",
+     "It brought British backing and ended Ottoman rule in Palestine",
+     "It created a Jewish state, which had been recognised by the League",
+     "It stopped immigration, which did not begin again until after 1948"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Palestinian Arabs respond to British rule and Jewish immigration in the 1930s?",
+    "options": [
+     "With a general strike and revolt from 1936 to 1939",
+     "With a peace treaty and shared government from 1936",
+     "With a mass move to Egypt that emptied most of the towns",
+     "With support for partition, which Britain then refused to allow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Second Intifada begin in 2000?",
+    "options": [
+     "Peace talks had succeeded, and groups on both sides celebrated the end of the occupation",
+     "The PLO had been expelled from Jordan, and its leaders had just moved to the city of Beirut",
+     "Israel had left the West Bank, and rival Arab states had sent their armies to occupy it",
+     "Peace talks had failed, and Ariel Sharon's visit to a holy site in Jerusalem set off protests"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why has the barrier that Israel began to build in 2002 been disputed?",
+    "options": [
+     "Israel says it marks an agreed frontier, while Palestinians object that it is too short to be useful",
+     "Israel says that the UN had built it, while Palestinians object that it has been taken down too soon",
+     "Israel says it prevents attacks, while Palestinians object that it takes land and divides communities",
+     "Israel says it protects holy sites only, while Palestinians object that it runs entirely inside Israel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the settlements become a major issue after 1967?",
+    "options": [
+     "They placed Arab communities on Israeli land that had been bought before the war",
+     "They placed Israeli communities on occupied land that Palestinians wanted for a state",
+     "They were built by the UN, which had refused to consult either side about them",
+     "They were built only in Sinai, and had remained there after the peace of 1979"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened in Gaza in the years 2005 to 2008?",
+    "options": [
+     "Israel withdrew its settlers, Hamas took control, and there was war at the end of 2008",
+     "Egypt withdrew its army, Fatah took control, and there was a peace treaty by the end of 2008",
+     "Israel annexed the area, Hamas was dissolved, and a new city was built there by the year 2008",
+     "The UN took over, elections were banned, and there was no fighting of any kind until after 2011"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did the war of 1948–49 not bring a lasting peace?",
+    "options": [
+     "There was a full treaty, but Israel broke it on the following day",
+     "There was a clear winner, and all refugees had been allowed home",
+     "There was a new vote at the UN, which ended the State of Israel",
+     "There was only a ceasefire, and Arab states did not accept Israel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why do the names \"War of Independence\" and \"Nakba\" matter?",
+    "options": [
+     "They show that Israelis and Palestinians had agreed about what had happened",
+     "They show that there had been two different wars in two different countries",
+     "They show that Israelis and Palestinians saw the same events very differently",
+     "They show that the war was fought by Britain and not by Israel or the Arabs"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What made the refugee problem so difficult to solve?",
+    "options": [
+     "Israel wanted them back, but the refugees preferred to live in the camps",
+     "Israel would not let them back, and most Arab states would not settle them",
+     "The UN refused to accept that there were any refugees outside Palestine",
+     "The refugees had all moved to the USA and did not wish to return home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which event did most to change the Israeli-Palestinian conflict: 1948 or 1967?",
+    "options": [
+     "1948 created Israel and the refugee question, while 1967 brought occupation, so each reshaped the conflict",
+     "1948 had few results, while 1967 created both the state of Israel and the first Palestinian refugees",
+     "1948 ended the conflict, while 1967 began a wholly separate one that had no link with the earlier war",
+     "Neither changed much, because the borders and the population had stayed the same from 1917 to 2011"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why has peace been so hard to reach?",
+    "options": [
+     "Neither side has ever been willing to meet, and no outside power has offered to help with any talks between them",
+     "The two sides had agreed on every issue by 1993, but the UN refused to allow the final treaty to be signed",
+     "The conflict concerns only water, and both sides have waited for new technology that would solve the problem",
+     "Core issues of land, security, refugees and Jerusalem divide the two sides, and opponents of compromise exist on both"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did Oslo mark a turning point?",
+    "options": [
+     "It brought a full peace and two agreed states, although extremists on both sides had tried to stop the talks",
+     "It brought no change, because the two sides had already recognised each other after the war of 1973",
+     "It brought recognition and limited self-rule, but left the hardest questions open and trust soon broke down",
+     "It brought war, because both leaders had refused to sign and had called their supporters to arms at once"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the role of Arab states in the Palestinian cause?",
+    "options": [
+     "They gave it no support, and refused to discuss it at any Arab summit",
+     "They gave it support and a voice, but often put their own interests first",
+     "They controlled it fully, and the PLO had never acted without permission",
+     "They ended it, because they had made peace with Israel as a group in 1949"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the leadership of the Palestinians change?",
+    "options": [
+     "From local notables in the 1920s, to the PLO from the 1960s, and then to rivalry with Hamas",
+     "From the PLO in the 1920s, to Hamas from the 1960s, and then to local notables after Oslo",
+     "From kings in the 1920s, to the UN from the 1960s, and then to the leaders of Egypt",
+     "It did not change, because Yasser Arafat had led the movement from 1917 to 2011"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was outside support to the growth of Zionism and Israel?",
+    "options": [
+     "Outside support was the only factor, because there had been few immigrants and no local organisations",
+     "Outside support did not matter, because no foreign state had recognised Israel until after Suez",
+     "Arab support mattered most, because the Arab states had voted for partition and paid for the settlements",
+     "British backing and later American aid mattered, but so did organisation, immigration and determination"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the years 1908 to 2011 is best supported?",
+    "options": [
+     "Two religious groups fought over trade, and diplomacy had settled every part of the dispute by 1993",
+     "One national movement had existed, and the dispute was invented by the powers during the Cold War",
+     "Two national movements claimed the same land, and force and diplomacy settled only parts of the dispute",
+     "A short quarrel after the Second World War had been ended by the decisions of the United Nations"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y321.3": {
+  "name": "The Middle East: Statehood and Pan-Arabism, 1908–2011",
+  "green": [
+   {
+    "q": "Which two countries joined to form the United Arab Republic in 1958?",
+    "options": [
+     "Egypt and Syria",
+     "Egypt and Jordan",
+     "Iraq and Iran",
+     "Syria and Lebanon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Pan-Arabism?",
+    "options": [
+     "The belief that Arabs should live under Ottoman rule",
+     "A plan to give every tribe its own independent state",
+     "A religious movement for the return of the caliph",
+     "The idea that Arab peoples should be united politically"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which group took power in the Ottoman Empire in 1908?",
+    "options": [
+     "The Muslim Brotherhood",
+     "The Free Officers",
+     "The Young Turks",
+     "The Baath Party"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the Arab Revolt of 1916 against the Ottomans?",
+    "options": [
+     "Ibn Saud of Riyadh",
+     "Sharif Hussein of Mecca",
+     "Saad Zaghlul of Egypt",
+     "Mustafa Kemal of Ankara"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who founded the Republic of Turkey in 1923?",
+    "options": [
+     "Mustafa Kemal Atatürk",
+     "Enver Pasha",
+     "Reza Shah",
+     "Ismet Inönü"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which religious office did Atatürk abolish in 1924?",
+    "options": [
+     "The papacy",
+     "The patriarchate",
+     "The ayatollahs",
+     "The caliphate"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which kingdom was formally united in 1932 under Ibn Saud?",
+    "options": [
+     "Iraq",
+     "Yemen",
+     "Saudi Arabia",
+     "Jordan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "With which strict religious movement was the Saudi family allied?",
+    "options": [
+     "Sufism",
+     "Wahhabism",
+     "Zionism",
+     "Shi'ism"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became the first king of Iraq in 1921?",
+    "options": [
+     "Faisal",
+     "Abdullah",
+     "Farouk",
+     "Hussein"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country did Abdullah, son of Sharif Hussein, rule?",
+    "options": [
+     "Syria",
+     "Egypt",
+     "Kuwait",
+     "Transjordan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became Shah of Iran in 1925?",
+    "options": [
+     "Mohammad Mossadeq",
+     "Ruhollah Khomeini",
+     "Reza Khan (Reza Shah)",
+     "Ahmad Qajar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which city was the Arab League founded in 1945?",
+    "options": [
+     "Baghdad",
+     "Cairo",
+     "Damascus",
+     "Beirut"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which monarchy was overthrown by the Free Officers in July 1952?",
+    "options": [
+     "Egypt's",
+     "Jordan's",
+     "Iran's",
+     "Saudi Arabia's"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year was the Iraqi royal family killed in a coup?",
+    "options": [
+     "1941",
+     "1932",
+     "1979",
+     "1958"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the slogan of the Baath Party?",
+    "options": [
+     "\"Land, bread, peace\"",
+     "\"Neither East nor West\"",
+     "\"Unity, freedom, socialism\"",
+     "\"God, king, country\""
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who ruled Syria from 1970 to 2000?",
+    "options": [
+     "Bashar al-Assad",
+     "Hafez al-Assad",
+     "Shukri al-Quwatli",
+     "Michel Aflaq"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became president of Iraq in 1979?",
+    "options": [
+     "Saddam Hussein",
+     "Abd al-Karim Qasim",
+     "Nuri al-Said",
+     "Jalal Talabani"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led Iran after the revolution of 1979?",
+    "options": [
+     "Mohammad Reza Shah",
+     "Mahmoud Ahmadinejad",
+     "Mohammad Mossadeq",
+     "Ayatollah Khomeini"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which country did the Arab Spring begin in December 2010?",
+    "options": [
+     "Egypt",
+     "Syria",
+     "Tunisia",
+     "Libya"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Egyptian president was forced out in February 2011?",
+    "options": [
+     "Anwar Sadat",
+     "Hosni Mubarak",
+     "Gamal Abdel Nasser",
+     "Mohamed Morsi"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did the Suez Crisis affect Nasser?",
+    "options": [
+     "He became a hero in the Arab world",
+     "He was forced to leave Egypt",
+     "He gave the canal back to Britain",
+     "He lost the support of the USSR"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Arab leaders respond at Khartoum in 1967?",
+    "options": [
+     "They said yes to peace, talks and recognition of Israel",
+     "They agreed to pay Israel to leave the occupied land",
+     "They agreed to give up the fight for the Palestinians",
+     "They said no to peace, talks and recognition of Israel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did other Arab states expel Egypt from the Arab League?",
+    "options": [
+     "It had refused to sell oil to the USA",
+     "It had attacked the PLO in Lebanon",
+     "It had made a separate peace with Israel",
+     "It had joined with Israel in a war against Syria"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did early Arab nationalists want before 1914?",
+    "options": [
+     "Mostly full union with Egypt under the rule of the British king",
+     "Mostly more self-rule and use of Arabic within the Ottoman Empire",
+     "Mostly the end of Islam in public life and a republic in Istanbul",
+     "Mostly the return of all Arab lands to the rule of the Persian Shah"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the peace after the First World War set back Arab hopes?",
+    "options": [
+     "The Arab lands were split into separate mandates and not joined in one state",
+     "The Arab lands were given back to the Ottoman Sultan and not made free",
+     "The Arab lands were joined under one king whom most Arabs had rejected",
+     "The Arab lands were handed to the USA, which had closed all of their ports"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Atatürk try to build a modern state?",
+    "options": [
+     "He made religion the basis of law, kept the Arabic script and closed schools to women",
+     "He restored the Sultan, brought back the caliph and rejected all of the Western laws",
+     "He joined the Arab League, gave up Anatolia and invited the French to train his army",
+     "He separated religion from government, changed the alphabet and gave women the vote"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Turkey develop after Atatürk?",
+    "options": [
+     "It returned to rule by a sultan, though the army tried to stop the change",
+     "It became a communist state, though the Soviet Union did not support it",
+     "It moved to multi-party elections, though the army stepped in several times",
+     "It joined the United Arab Republic, though most voters were against union"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Ibn Saud's kingdom able to survive?",
+    "options": [
+     "Free elections, religious freedom, heavy taxes and Soviet friendship supported it",
+     "Family rule, religious backing, oil wealth and American friendship supported it",
+     "It had been protected by the French army and by laws that banned all oil exports",
+     "It had been joined to Egypt and had been defended by Nasser's army until 1970"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Hashemite monarchy survive in Jordan but not in Iraq?",
+    "options": [
+     "It kept the army's loyalty and managed its rivals and foreign friends more skilfully",
+     "It had larger oil reserves and a bigger army than any other state in the region",
+     "It gave up power to an elected assembly and allowed the king to be chosen by vote",
+     "It joined the Soviet side and received an army of occupation from Moscow in 1958"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Baath Party stand for?",
+    "options": [
+     "Religious law and the return of an Arab caliph",
+     "Free trade and close friendship with Britain",
+     "The independence of each city and each tribe",
+     "Arab unity and socialism in a mainly secular state"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the union of Egypt and Syria break up in 1961?",
+    "options": [
+     "Many Egyptians had moved to Syria and demanded their own government",
+     "Israel had invaded Syria and forced it to sign a separate peace",
+     "Many Syrians resented control from Cairo and Egypt's economic policies",
+     "The Soviet Union had offered Syria a union with Iraq in its place"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the defeat of 1967 affect Pan-Arabism?",
+    "options": [
+     "It united all Arab states under one flag for the next decade",
+     "It badly damaged the prestige of Nasser and of the wider idea",
+     "It had no effect, because Nasser had already given up the idea",
+     "It proved to most people that only monarchies could win a war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Hafez al-Assad hold power in Syria?",
+    "options": [
+     "Through the army, the party, security forces and loyal members of his Alawite community",
+     "Through free elections, a strong parliament and an agreement with the Muslim Brotherhood",
+     "Through the support of Israel, which had returned the Golan Heights to him in the year 1974",
+     "Through a union with Iraq, whose oil had paid for his army and for his secret police"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Saddam Hussein govern Iraq?",
+    "options": [
+     "By consent, elections, foreign loans and appeals to religion alone",
+     "By sharing power equally with the Kurds, the Shi'a and the old royal family",
+     "By leaving all decisions to the Arab League and to the oil companies",
+     "By fear, patronage, oil money and appeals to nationalism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Shah's rule in Iran collapse in 1978 to 1979?",
+    "options": [
+     "Weak police, slow change, equal incomes and ties to the USSR had pleased everybody",
+     "He had been defeated in a war with Iraq and had been captured by its army in Tehran",
+     "Repression, rapid change, inequality and ties to the West had united many opponents",
+     "He had given up his throne to Mossadeq, who then invited Khomeini to form a government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What made Iran's government after 1979 different from its neighbours?",
+    "options": [
+     "An elected king held supreme authority over the religious courts",
+     "A senior cleric held supreme authority over elected institutions",
+     "An army council governed and all religious parties had been banned",
+     "A foreign governor ruled and the parliament had been closed down"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did rivalry between Arab states weaken Pan-Arabism?",
+    "options": [
+     "Rulers put the survival of their own states and regimes first",
+     "Rulers had agreed to share one army and one budget from 1945",
+     "Rulers wanted unity, but their peoples had voted against it in 1950",
+     "Rulers were not able to meet because the Arab League had banned it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What united protesters in the Arab Spring of 2011?",
+    "options": [
+     "Anger at democracy, high wages, free speech and rulers who changed too often",
+     "A wish to restore the Ottoman Empire and to bring back the caliph to Istanbul",
+     "A wish to join Israel and Iran in a single state with one common currency",
+     "Anger at corruption, unemployment, repression and rulers who never changed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Iraq and Kuwait's quarrel in 1990 split the Arab world?",
+    "options": [
+     "All states joined Iraq, while only the Gulf rulers had supported a peaceful solution",
+     "All states stayed neutral, while the Arab League had moved its base to Kuwait City",
+     "Some states joined the American-led coalition, while others sympathised with Iraq",
+     "Some states joined the Soviet army, while others had asked Israel to protect them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the effect on Iraq of the events of 2003?",
+    "options": [
+     "The Baath state was strengthened, and Sunni rule became more secure and more peaceful",
+     "The Baath state was destroyed, and Shi'a parties and Kurds gained power amid violence",
+     "The monarchy was restored, and the country was united with Jordan under one royal family",
+     "The country was divided by treaty into three states, which all joined the United Nations"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Was Pan-Arabism ever a realistic goal?",
+    "options": [
+     "It had wide emotional appeal, but rival rulers, interests and states always limited it",
+     "It was fully achieved, because all Arab states had been joined in one from 1958 to 2011",
+     "It had no appeal, because very few Arabs had heard of the idea before the year 2011",
+     "It was realistic only before 1914, because the Ottomans had offered to put it into force"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which type of state proved most durable?",
+    "options": [
+     "All republics had lasted, because each had held free elections from its foundation",
+     "All monarchies had fallen by 1958, because oil wealth had turned people against them",
+     "Only the mandates had lasted, because the Western powers had never left the region",
+     "Several monarchies lasted throughout, helped by oil, alliances and traditional loyalties"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did Nasser change Arab nationalism?",
+    "options": [
+     "He invented it, because no one had spoken of Arab unity before he took power in 1952",
+     "He ended it, because he had cared only about Egypt and had left the Arab League in 1954",
+     "He made it a mass movement with a leader, but could not turn feeling into lasting union",
+     "He turned it into a religious movement, which was led after him by the Muslim Brotherhood"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How significant was the Iranian Revolution for statehood in the region?",
+    "options": [
+     "It offered a communist alternative to monarchy, and turned Iran into a close ally of the Soviet Union",
+     "It offered an Islamic alternative to monarchy and secular nationalism, and alarmed Iran's neighbours",
+     "It had little effect, because the Shah had returned to power with American help a few weeks later",
+     "It strengthened Pan-Arabism, because Iran had joined the Arab League and led it for the next decade"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Were borders drawn after 1918 the main cause of weak states?",
+    "options": [
+     "They left problems in Iraq, Syria and Lebanon, but later rulers and wars mattered as much",
+     "They were the only cause, because every state in the region had collapsed by the year 1930",
+     "They were no problem, because they had followed exactly the wishes of the people who lived there",
+     "They were temporary, because the League had redrawn every one of them before the war of 1939"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Atatürk's state compare with later secular regimes?",
+    "options": [
+     "Turkey stayed under one family, while the Baathist states had developed competitive elections in time",
+     "All had been the same, because each of them had been governed by the Turkish army until the year 2011",
+     "None had been secular, because religious leaders had held the highest office in all of them throughout",
+     "Turkey developed competitive elections in time, while Baathist states stayed under one party and one family"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which was the greater turning point for Arab states: 1952 or 1967?",
+    "options": [
+     "1952 ended the age of nationalism, and 1967 showed its strength and led to the union of all Arab states",
+     "1952 had no effect outside Egypt, and 1967 had no effect outside Israel, so neither can be a turning point",
+     "1952 opened an age of revolutionary nationalism, and 1967 showed its limits and prepared its decline",
+     "1952 restored the monarchy in Egypt, and 1967 restored it in Syria and Iraq with the support of the West"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did democracy remain weak in most Arab states?",
+    "options": [
+     "People had voted in each state to end elections, because they had been satisfied with their rulers",
+     "Armies, ruling families, oil income, outside backing and conflict all favoured strong rulers",
+     "The Arab League had banned elections, because it wanted to protect the interests of the voters",
+     "Western powers had insisted on it from 1918, but local people had refused to accept any vote"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How new was the Arab Spring?",
+    "options": [
+     "Mass protest was not new, but its spread, speed and focus on rulers at home were striking",
+     "Mass protest was wholly new, because no crowds had ever gathered in an Arab city before",
+     "It repeated the events of 1916 exactly, because it was aimed at the rule of the Ottomans",
+     "It was a movement of armies alone, because ordinary people had taken no part in the events"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on the years 1908 to 2011 is best supported?",
+    "options": [
+     "The dream of unity replaced the separate states, and it had been achieved with its people's consent",
+     "Empire survived throughout, and neither separate states nor the dream of unity had been important",
+     "Separate states disappeared by 1967, and the region was governed from Cairo until the year 2011",
+     "The separate state outlasted both empire and the dream of unity, but often lacked its people's consent"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y321.4": {
+  "name": "The Middle East: Religion, Ethnicity and Minorities, 1908–2011",
+  "green": [
+   {
+    "q": "Which group opposed to the peace process was founded in Gaza in 1987?",
+    "options": [
+     "Fatah",
+     "Hamas",
+     "Irgun",
+     "Black September"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the main division within Islam?",
+    "options": [
+     "Sunni and Shi'a",
+     "Copt and Druze",
+     "Turk and Arab",
+     "Kurd and Alawite"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which branch do most Muslims worldwide belong to?",
+    "options": [
+     "Shi'a",
+     "Alawite",
+     "Ibadi",
+     "Sunni"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which large country in the region has a Shi'a majority and is not Arab?",
+    "options": [
+     "Turkey",
+     "Egypt",
+     "Iran",
+     "Saudi Arabia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who founded the Muslim Brotherhood?",
+    "options": [
+     "Sayyid Qutb",
+     "Hassan al-Banna",
+     "Michel Aflaq",
+     "Yasser Arafat"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which country was the Muslim Brotherhood founded in 1928?",
+    "options": [
+     "Egypt",
+     "Syria",
+     "Jordan",
+     "Iraq"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Brotherhood thinker was executed by Nasser's government in 1966?",
+    "options": [
+     "Hassan al-Banna",
+     "Saad Zaghlul",
+     "Naguib Mahfouz",
+     "Sayyid Qutb"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which people suffered genocide in the Ottoman Empire from 1915?",
+    "options": [
+     "The Copts",
+     "The Druze",
+     "The Armenians",
+     "The Persians"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Christian community lives mainly in Egypt?",
+    "options": [
+     "The Maronites",
+     "The Copts",
+     "The Armenians",
+     "The Assyrians"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Christian community was the most powerful in Lebanon?",
+    "options": [
+     "The Maronites",
+     "The Copts",
+     "The Assyrians",
+     "The Orthodox Greeks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which people live mainly across Turkey, Iraq, Iran and Syria without a state of their own?",
+    "options": [
+     "The Copts",
+     "The Maronites",
+     "The Druze",
+     "The Kurds"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which Iraqi town were thousands of Kurds killed with poison gas in 1988?",
+    "options": [
+     "Fallujah",
+     "Kirkuk",
+     "Halabja",
+     "Basra"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which group has fought the Turkish state since 1984 over Kurdish rights?",
+    "options": [
+     "The PLO",
+     "The PKK",
+     "The Baath Party",
+     "Hezbollah"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Between which years was there civil war in Lebanon?",
+    "options": [
+     "1975 and 1990",
+     "1948 and 1956",
+     "1967 and 1970",
+     "2003 and 2011"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Shi'a movement grew up in Lebanon after 1982?",
+    "options": [
+     "Hamas",
+     "Fatah",
+     "Al-Qaeda",
+     "Hezbollah"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country gave most support to Hezbollah?",
+    "options": [
+     "Egypt",
+     "Jordan",
+     "Iran",
+     "Turkey"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led al-Qaeda at the time of the attacks of 11 September 2001?",
+    "options": [
+     "Sayyid Qutb",
+     "Osama bin Laden",
+     "Hassan Nasrallah",
+     "Saddam Hussein"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "To which religious community did the Assad family belong?",
+    "options": [
+     "The Alawites",
+     "The Copts",
+     "The Maronites",
+     "The Druze"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which system in the Ottoman Empire let religious communities run some of their own affairs?",
+    "options": [
+     "The mandate system",
+     "The caliphate",
+     "The Baath system",
+     "The millet system"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a diaspora?",
+    "options": [
+     "A council of religious leaders",
+     "A border drawn by treaty",
+     "A people living outside their original homeland",
+     "A tax on religious minorities"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did minorities live under the Ottoman millet system?",
+    "options": [
+     "They had full equality with Muslims, but were not allowed to practise religion",
+     "They ran their own religious and family affairs, but were not equal to Muslims",
+     "They governed the Empire, but were not allowed to live within the capital",
+     "They had no rights at all, and had been forced to convert before the year 1908"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Armenians suffer so terribly from 1915?",
+    "options": [
+     "Ottoman leaders treated them as a disloyal group in wartime and set out to destroy them",
+     "They had asked to be ruled by the Sultan alone and refused to join the Arab Revolt in Mecca",
+     "They had been given a state by the British, and the Arab armies had tried to take it back",
+     "They were caught up by chance in fighting between the French army and the Turkish navy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What promise to the Kurds in the Treaty of Sèvres was not kept?",
+    "options": [
+     "A Kurdish king for Turkey, who had been rejected by the people of Ankara",
+     "A seat on the Council of the League, which was then given to Iraq instead",
+     "A share of the Suez Canal, which had been sold to the British before 1920",
+     "A possible Kurdish state, which was left out of the Treaty of Lausanne"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Muslim Brotherhood win support?",
+    "options": [
+     "It offered secular law, higher taxes, and closer ties with Britain",
+     "It offered land in Palestine to all members who joined its army",
+     "It offered faith, welfare and schools, and opposed foreign influence",
+     "It offered jobs in the government, which it controlled until 1952"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Nasser turn against the Brotherhood?",
+    "options": [
+     "It had joined the Free Officers and had supported all of his policies",
+     "It was a rival for mass support, and a member tried to kill him in 1954",
+     "It had supported Israel in 1948, and its leaders had left to live there",
+     "It wanted a union with Syria, which he had refused to consider in 1954"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did 1967 affect political Islam?",
+    "options": [
+     "The defeat of secular nationalism led some to seek answers in religion",
+     "The victory of secular nationalism led most to turn away from religion",
+     "It ended all religious parties, which had been blamed for the defeat",
+     "It gave the Brotherhood control of Egypt until the war of 1973 began"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What effect did Iran's revolution have on Shi'a elsewhere?",
+    "options": [
+     "It turned them into supporters of the Shah, above all in Egypt and Jordan",
+     "It led them to leave their homes and to settle in Iran in large numbers",
+     "It had none, because Shi'a lived only within the borders of Iran itself",
+     "It inspired movements, above all in Lebanon, and worried Sunni rulers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the balance in Lebanon so fragile?",
+    "options": [
+     "Power had been held by one sect alone, while the others were not allowed to live there",
+     "Power had been shared by lot each year, while the army had chosen the president",
+     "Power had been shared by sect using old numbers, while the population was changing",
+     "Power had been held by the UN, while the people had wanted to be joined to Israel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Palestinian refugees affect Lebanon?",
+    "options": [
+     "They kept the peace between the sects and had run the government until 1990",
+     "Their arrival and the PLO's raids upset the balance and drew in outside powers",
+     "They had all been given citizenship, which had pleased the Maronite leaders",
+     "They had left for Jordan in 1970, which removed the last cause of a civil war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Hezbollah win support among Lebanese Shi'a?",
+    "options": [
+     "It fought the Israeli occupation of the south and provided schools and clinics",
+     "It worked with the Israeli army in the south and had closed schools and clinics",
+     "It promised to restore French rule and to make Christianity the state religion",
+     "It stood for a union of Lebanon with Iraq under the rule of Saddam Hussein"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Hamas differ from the PLO of Arafat?",
+    "options": [
+     "It was a secular movement that had signed the Oslo Accords",
+     "It was a Christian movement that worked only in Lebanon",
+     "It was a trade union that took no part in the conflict",
+     "It was an Islamist movement that rejected the Oslo Accords"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Osama bin Laden turn against the USA and the Saudi rulers?",
+    "options": [
+     "American troops had refused to defend Saudi Arabia after Iraq invaded Kuwait",
+     "The Saudi rulers had left the Arab League and had made a treaty with Iran",
+     "American troops were stationed in Saudi Arabia after Iraq invaded Kuwait",
+     "The USA had stopped buying Saudi oil and had supported Soviet rule in Kabul"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to most Jewish communities in Arab countries after 1948?",
+    "options": [
+     "Most of their members stayed and formed governments in Egypt, Iraq and Yemen",
+     "Most of their members left under pressure or by choice, many of them for Israel",
+     "They grew quickly, because Jews from Europe chose to settle in Baghdad and Cairo",
+     "They were unaffected, because the Arab states had recognised Israel in that year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Iraqi governments treat the Kurds?",
+    "options": [
+     "Promises of self-rule were broken, and force was used, most terribly in 1988",
+     "They were given independence in 1970, and there was no conflict afterwards",
+     "They were given control of the army, which had led to the coup of 1958",
+     "They were moved to Turkey by agreement, and none had been left in Iraq by 1988"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Kurds of Iraq gain more freedom after 1991?",
+    "options": [
+     "They defeated Iraq in open war, and their state joined the UN in 1992",
+     "They were invited to govern in Baghdad by the leaders of the Baath Party",
+     "They were united with the Kurds of Turkey by a vote held by the Arab League",
+     "A no-fly zone protected them, and they built a self-governing region"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What difficulties did Egypt's Copts face?",
+    "options": [
+     "They were banned from worship, but had held most of the seats in the parliament since 1952",
+     "They were forced to leave Egypt in 1956, but were allowed to return after the peace of 1979",
+     "They were free to worship, but met discrimination, limits on building churches and attacks",
+     "They had full control of the army, but were not allowed to attend schools or universities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the diaspora influence the region?",
+    "options": [
+     "Migrants had to break all links with home, and governments kept them silent",
+     "Migrants sent money home, and groups abroad raised support for their causes",
+     "Migrants returned home in 1948, and no Middle Eastern groups lived abroad later",
+     "Migrants had taken over the oil companies, and they closed them in protest"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the fall of Saddam Hussein affect relations between Sunni and Shi'a in Iraq?",
+    "options": [
+     "Power moved to Shi'a parties, and sectarian violence became severe by 2006",
+     "Power moved to Sunni parties, and all sectarian violence had ended by 2006",
+     "Power was shared by the two groups, who had joined to restore the monarchy",
+     "Power stayed with the Baath Party, which had removed religion from public life"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Atatürk's nationalism affect minorities?",
+    "options": [
+     "It stressed many identities, and Kurdish became the main language of the schools",
+     "It stressed Islam alone, and the Turkish language had been replaced with Arabic",
+     "It had no effect, because no minorities had been left within Turkey after 1923",
+     "It stressed one Turkish identity, and Kurdish language and claims were repressed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why should \"Sunni against Shi'a\" be used with care as an explanation?",
+    "options": [
+     "The two groups had never lived in the same country and so could not have been rivals",
+     "The two groups had identical beliefs, and the names had been invented after 2003",
+     "Politics, power and foreign rivalry often used religious difference and made it sharper",
+     "Religion had been banned in most of the states, so few people had any faith at all"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Why do the names \"War of Independence\" and \"Nakba\" matter?",
+    "options": [
+     "They show that Israelis and Palestinians had agreed about what had happened",
+     "They show that Israelis and Palestinians saw the same events very differently",
+     "They show that there had been two different wars in two different countries",
+     "They show that the war was fought by Britain and not by Israel or the Arabs"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did religion become more important in politics across the period?",
+    "options": [
+     "It was always present, but it gained force as secular nationalism lost credit after 1967",
+     "It was strong only before 1908, and no religious movement had any influence after that",
+     "It fell steadily, because the revolution in Iran had separated religion from the state",
+     "It stayed exactly the same, because no religious parties had been founded or banned"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which minority suffered most in the period?",
+    "options": [
+     "The Alawites have the strongest case, because they had been driven from Syria in 1970",
+     "The Maronites have the strongest case, because they had never had a share in government",
+     "No minority had suffered, because each new state had protected all of its communities",
+     "The Armenians have the strongest case, though Kurds and others also met mass violence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Were ethnic or religious divisions more destructive?",
+    "options": [
+     "Only religious divisions mattered, because the Kurds had been driven out for being Christians",
+     "Only ethnic divisions mattered, because all of the groups in Lebanon had shared one religion",
+     "They often overlapped, so the Kurdish and Lebanese conflicts show different mixes of the two",
+     "Neither had led to violence, because all of the conflicts had been between states over trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far were minorities' problems caused by outside powers?",
+    "options": [
+     "Outside powers caused them all, because governments in the region had no armies or police",
+     "Borders and promises did harm, but governments in the region made many of the harshest choices",
+     "Outside powers caused none, because they had never drawn borders or made any promises",
+     "Outside powers solved them, because each minority had been given a state by the year 1923"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Kurds not gain a state?",
+    "options": [
+     "They were divided among strong states and movements, and outside help was never lasting",
+     "They had never asked for one, because they were content with the Treaty of Lausanne",
+     "They were too few, since there were under a hundred thousand Kurds in the region",
+     "They had been offered one in 1991, but had voted to remain a part of Turkey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How significant was the Muslim Brotherhood?",
+    "options": [
+     "It ruled Egypt for most of the period, and its leaders had signed the peace with Israel",
+     "It had no influence outside one city, and it was closed for good after the year 1928",
+     "It was the founder of Arab socialism, and Nasser had led it until he became president",
+     "It gave later Islamist movements ideas and a model, even though it rarely held power itself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Did Lebanon's civil war have mainly internal causes?",
+    "options": [
+     "It had only external causes, because the Lebanese sects had agreed on all political questions before 1975",
+     "It had only internal causes, because no foreign army had entered Lebanon at any time between 1975 and 1990",
+     "Sectarian power-sharing was the root, but refugees, Israel, Syria and others turned crisis into long war",
+     "It had no clear causes, because the fighting had started and finished by accident within a single week"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which event did most to change political Islam: 1928, 1967 or 1979?",
+    "options": [
+     "1928 has the only claim, because no Islamic movement had been founded after that date",
+     "1979 has a strong claim, because it proved that an Islamic movement could take a state",
+     "1967 has the only claim, because the Brotherhood had led the Arab armies in that war",
+     "None has a claim, because political Islam had not appeared in the region before 2001"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on the years 1908 to 2011 is best supported?",
+    "options": [
+     "The move from a mixed empire to nation states often left minorities more exposed",
+     "The move from nation states to a mixed empire had given minorities full protection",
+     "Minorities had disappeared by 1923, and religion was no longer a source of conflict",
+     "Minorities had governed each state, and the majority groups were left without rights"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y321.5": {
+  "name": "The Middle East: British Policy, 1908–48",
+  "green": [
+   {
+    "q": "Which country ruled Palestine under a mandate until 1948?",
+    "options": [
+     "France",
+     "Egypt",
+     "Britain",
+     "The USA"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which building in Jerusalem was bombed in July 1946?",
+    "options": [
+     "The Western Wall",
+     "The King David Hotel",
+     "The Dome of the Rock",
+     "The United Nations office"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which group bombed the King David Hotel?",
+    "options": [
+     "Irgun",
+     "Fatah",
+     "The Arab Legion",
+     "The Haganah alone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which company began to pump oil in Persia after the discovery of 1908?",
+    "options": [
+     "Standard Oil of New Jersey",
+     "The Turkish Petroleum Company",
+     "Royal Dutch Shell",
+     "The Anglo-Persian Oil Company"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the British government do in 1914 to secure oil for the navy?",
+    "options": [
+     "It occupied the whole of Persia with an army from India",
+     "It closed the Suez Canal to all foreign oil tankers",
+     "It bought a controlling share in the Anglo-Persian company",
+     "It bought the oilfields of Iraq from the Ottoman Sultan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What status did Britain give Egypt in December 1914?",
+    "options": [
+     "A colony of settlement",
+     "A protectorate",
+     "A League mandate",
+     "A dominion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was British High Commissioner in Egypt when he wrote to Sharif Hussein in 1915?",
+    "options": [
+     "Sir Henry McMahon",
+     "Lord Cromer",
+     "Sir Mark Sykes",
+     "Lord Allenby"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which British officer became famous for his part in the Arab Revolt?",
+    "options": [
+     "Edmund Allenby",
+     "Orde Wingate",
+     "Herbert Kitchener",
+     "T. E. Lawrence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who captured Jerusalem in December 1917?",
+    "options": [
+     "General Townshend",
+     "General Maude",
+     "General Allenby",
+     "General Montgomery"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "To whom was the Balfour Declaration addressed?",
+    "options": [
+     "Chaim Weizmann",
+     "Lord Rothschild",
+     "Sharif Hussein",
+     "David Ben-Gurion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which conference of 1920 were the mandates shared out?",
+    "options": [
+     "San Remo",
+     "Cairo",
+     "Lausanne",
+     "Biltmore"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country saw a large rising against British rule in 1920?",
+    "options": [
+     "Kuwait",
+     "Transjordan",
+     "Persia",
+     "Iraq"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which conference of 1921 did Churchill plan the future of Iraq and Transjordan?",
+    "options": [
+     "Versailles",
+     "Sèvres",
+     "Cairo",
+     "Geneva"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the first British High Commissioner in Palestine?",
+    "options": [
+     "Sir Harold MacMichael",
+     "Sir Herbert Samuel",
+     "Sir Alec Kirkbride",
+     "Lord Peel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Egyptian nationalist led the Wafd?",
+    "options": [
+     "Saad Zaghlul",
+     "Hassan al-Banna",
+     "Ahmad Urabi",
+     "Anwar Sadat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year did Britain declare Egypt independent, with important limits?",
+    "options": [
+     "1936",
+     "1914",
+     "1948",
+     "1922"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Peel Commission of 1937 recommend?",
+    "options": [
+     "An end to the mandate for Iraq",
+     "A Jewish state in all of Palestine",
+     "The partition of Palestine",
+     "A union of Palestine with Egypt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the White Paper of 1939 do?",
+    "options": [
+     "It allowed unlimited Jewish immigration for five years",
+     "It limited Jewish immigration to 75,000 over five years",
+     "It declared Palestine a part of the British Empire for good",
+     "It gave Palestine to Transjordan with immediate effect"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the Mufti of Jerusalem and a leader of Palestinian Arab opposition?",
+    "options": [
+     "Haj Amin al-Husseini",
+     "King Abdullah",
+     "Izz al-Din al-Qassam",
+     "Nuri al-Said"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Biltmore Declaration of 1942 demand?",
+    "options": [
+     "A single Arab state in Palestine and an end to immigration",
+     "An American mandate for Palestine lasting for ten years",
+     "A British withdrawal from Egypt before the end of the war",
+     "A Jewish commonwealth in Palestine and free immigration"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the British limit Jewish immigration to Palestine after 1945?",
+    "options": [
+     "They wanted all Jewish refugees to settle in Britain and in its colonies",
+     "They had been told to do so by the United States and by President Truman",
+     "They feared trouble with the Arabs, on whom they relied for oil and bases",
+     "They planned to give the whole of Palestine to France within a few years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the bombing of the King David Hotel show?",
+    "options": [
+     "British control was accepted by both sides",
+     "British control was under violent attack",
+     "The Arabs had won the war against Britain",
+     "The UN had already sent in soldiers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain hand the problem of Palestine to the United Nations in 1947?",
+    "options": [
+     "It was costly, soldiers were being killed, and neither side would agree",
+     "It had been beaten in a war with Egypt and had lost all of its soldiers",
+     "It had promised the USA that it would leave as soon as the war ended",
+     "It wanted the UN to make Palestine a part of the British Empire for ever"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were Britain's main aims in the region before 1914?",
+    "options": [
+     "To convert the Arabs to Christianity, and to restore the crusader states",
+     "To end Ottoman rule, and to join the Arab lands in one independent state",
+     "To settle British farmers in Iraq, and to grow wheat for the home market",
+     "To guard the Suez Canal and the Gulf, and to keep rivals away from India"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Britain encourage an Arab revolt in 1915 to 1916?",
+    "options": [
+     "To strengthen the Ottomans and to answer the French demand for Syria",
+     "To win control of Mecca and to replace Islam with the Anglican Church",
+     "To weaken the Ottomans and to answer the Sultan's call for a holy war",
+     "To stop the Russians from joining the war on the side of the Germans"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was unclear in McMahon's letters to Sharif Hussein?",
+    "options": [
+     "Whether the Ottomans were at war with Britain when the letters were sent",
+     "Whether Palestine was among the areas left out of the promise to the Arabs",
+     "Whether Hussein had been asked to fight or only to pay for the campaign",
+     "Whether the letters had been written in London, in Paris or in Jerusalem"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Sykes-Picot Agreement conflict with other promises?",
+    "options": [
+     "It planned British and French zones in lands that Arabs hoped to rule",
+     "It gave all of the Arab lands to Sharif Hussein, against French wishes",
+     "It gave the whole of Palestine to Zionists, against British wishes",
+     "It promised the lands to the Ottomans, if they would leave the war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Britain issue the Balfour Declaration?",
+    "options": [
+     "To win Arab support for the war and to weaken its own claim to Palestine",
+     "To please the Ottoman Sultan and to bring the fighting in Gaza to an end",
+     "To answer the demands of the League of Nations and to end its own mandate",
+     "To win Jewish support for the war and to strengthen its claim to Palestine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Balfour Declaration say about people already living in Palestine?",
+    "options": [
+     "They should be given a separate state of their own before the end of the war",
+     "They should be moved to Iraq with payment from the British government",
+     "Nothing should harm the civil and religious rights of its non-Jewish communities",
+     "They should vote every five years on whether Jewish immigration could go on"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Britain choose Faisal as king of Iraq?",
+    "options": [
+     "He was the elected leader of the rising against Britain and controlled Baghdad",
+     "He was an ally with Arab prestige who could rule cheaply on Britain's behalf",
+     "He was a member of the Ottoman royal family and had the support of the Turks",
+     "He was the French choice and was accepted by Britain in return for Syria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Britain control Iraq at low cost in the 1920s?",
+    "options": [
+     "Through the RAF, advisers and a friendly king",
+     "Through a large army, settlers and a governor",
+     "Through the Wafd, elections and a French loan",
+     "Through the League, which paid for the police"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Transjordan separated from Palestine?",
+    "options": [
+     "To give Faisal a second kingdom and to open the area to Jewish settlement",
+     "To hand the area to France and to end the dispute over the Syrian frontier",
+     "To make a new home for the Kurds and to reward them for their help in the war",
+     "To give Abdullah a throne and to keep the Balfour promise from applying there"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What limits did Britain place on Egypt's independence in 1922?",
+    "options": [
+     "It kept control of the schools, the mosques, the courts and farming",
+     "It kept control of the press, the crown, the parliament and the Nile",
+     "It kept control of the Canal, defence, foreign interests and Sudan",
+     "It kept no control, and all of its troops had left by the end of the year"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Anglo-Egyptian Treaty of 1936 change?",
+    "options": [
+     "British troops were to leave the Canal and to occupy only Cairo",
+     "British troops were to be limited to the Canal Zone, except in war",
+     "Egypt was to become a British colony with its own seat in Parliament",
+     "Egypt was to take over Palestine when the mandate came to an end"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did tension rise in Palestine in the 1930s?",
+    "options": [
+     "Nazi persecution increased Jewish immigration, while Arabs feared losing land and majority",
+     "Jewish immigration had stopped, while Arabs feared that the British were about to leave them",
+     "The British had disarmed both sides, while the French were sending settlers from Syria",
+     "A new oilfield had been found, while neither side was allowed to work for the company"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Britain respond to the Arab Revolt of 1936 to 1939?",
+    "options": [
+     "With immediate withdrawal, and then with a treaty that ended the mandate",
+     "With the gift of land to both sides, and then with a joint Arab-Jewish army",
+     "With no action, and then with a letter that asked the French to take over",
+     "With harsh force, and then with a White Paper that made concessions to Arabs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Britain change policy in the White Paper of 1939?",
+    "options": [
+     "It needed Jewish goodwill as war with Germany came closer",
+     "It had been told to do so by the League and by the Americans",
+     "It needed Arab goodwill as war with Germany came closer",
+     "It had lost control of Egypt and wanted to move its army there"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Britain treat Egypt's king in February 1942?",
+    "options": [
+     "It gave him command of the desert army and asked him to appoint its generals",
+     "It surrounded his palace with tanks and made him appoint a Wafd government",
+     "It helped him to leave the country and put a British prince in his place",
+     "It gave him control of the Canal in return for a declaration of war on Italy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Second World War weaken Britain's hold on Palestine?",
+    "options": [
+     "Its resources were exhausted, and American pressure for Jewish immigration grew",
+     "Its resources had grown, and American interest in the area had come to an end",
+     "Its army had been defeated in Palestine, and German rule had lasted until 1945",
+     "Its mandate had run out in 1940, and the League had appointed the USA instead"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Britain want to keep bases in the region after 1945?",
+    "options": [
+     "To protect wheat and cotton and to face the United States",
+     "To prepare a war against France and to recover Lebanon",
+     "To support the Zionists and to face the kings of Jordan",
+     "To protect oil and the Canal and to face the Soviet Union"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Were Britain's wartime promises impossible to reconcile?",
+    "options": [
+     "Not at all, since all three had been drafted together and agreed by Arabs, Zionists and the French",
+     "Largely, since each had promised the whole of the region to the Ottoman Sultan after the war",
+     "Largely, since each was made for short-term advantage and their terms were vague or in conflict",
+     "Not at all, since no one outside the government had learned about them until the year 1948"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How successful was British policy in Iraq up to 1932?",
+    "options": [
+     "It failed completely, since Faisal had expelled the British and closed the oilfields in 1921",
+     "It secured oil and bases cheaply, but its settlement rested on a narrow and unpopular elite",
+     "It created a strong democracy, but it lost Britain all influence over oil, bases and defence",
+     "It secured neither oil nor bases, but it gave the Kurds and the Shi'a full control of the state"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain fail to find a solution in Palestine?",
+    "options": [
+     "It had taken on obligations to two peoples whose aims for the same land conflicted",
+     "It had refused to consider any proposal, and no commission had ever visited the area",
+     "It had promised the land to France, which had blocked each plan put to the League",
+     "It had supported only one side throughout and had never changed its policy on immigration"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best explains Britain's withdrawal from Palestine in 1948?",
+    "options": [
+     "A defeat in battle by the Arab Legion had made it impossible for the British to remain there",
+     "The discovery of oil in Britain had removed any need for bases and allies in the region",
+     "A decision by the UN to extend the mandate had been rejected by the American Congress",
+     "Exhaustion, violence and American pressure made the cost greater than the strategic gain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was oil the main reason for British policy between 1908 and 1948?",
+    "options": [
+     "It was the only reason, because the Suez Canal had been owned and used by France alone until 1948",
+     "It had no part in policy, because oil was not found in the region until after the Second World War",
+     "It grew in importance, but the route to India and imperial defence came first for much of the period",
+     "It mattered only in Palestine, because the largest British oilfields had been found near Jerusalem"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did Britain keep control of Egypt after 1922?",
+    "options": [
+     "Not at all, because the last troops had left and all advisers had been sent home",
+     "To a large extent, through troops, the treaty of 1936 and pressure on the king",
+     "Completely, because Egypt had been ruled as a colony without a king or parliament",
+     "Only in the Sudan, because the Canal had been handed to the Egyptians in 1922"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why do historians disagree about British policy?",
+    "options": [
+     "Some see calculated imperial interest, while others see muddle and competing departments",
+     "Some see it as French policy, while others deny that Britain was in the region at all",
+     "Some use only maps, while others have refused to look at any of the official papers",
+     "Some think it had ended in 1914, while others think that it began only after 1948"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was the Second World War in British policy?",
+    "options": [
+     "It ended Britain's position at once, because Egypt had been lost to the Germans by 1942",
+     "It strengthened Britain for decades, because the USA had promised to pay for the mandate",
+     "It had no effect, because no fighting had taken place in the Middle East or North Africa",
+     "It saved Britain's position for the moment, but left it too weak to hold on for long"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Did indirect rule work for Britain?",
+    "options": [
+     "It was costly and useless, but it won Britain the lasting friendship of the nationalist movements",
+     "It was never tried, because every territory had been ruled directly by a governor sent from London",
+     "It was cheap and useful in the short term, but tied Britain to rulers whom nationalists resented",
+     "It worked perfectly, because no rising against British influence had taken place in the period"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on British policy from 1908 to 1948 is best supported?",
+    "options": [
+     "It met none of the needs of the empire, but it won trust and brought lasting stability",
+     "It met many immediate needs of the empire, but at the cost of trust and lasting stability",
+     "It had been guided by the wishes of local people, and each promise had been kept in full",
+     "It had been decided in Paris, and Britain had done little more than follow French orders"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "Y321.6": {
+  "name": "The Middle East: The Arab-Israeli Conflict, 1948–56",
+  "green": [
+   {
+    "q": "When was the State of Israel declared?",
+    "options": [
+     "29 October 1956",
+     "5 June 1967",
+     "8 May 1945",
+     "14 May 1948"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the first Prime Minister of Israel?",
+    "options": [
+     "Golda Meir",
+     "Menachem Begin",
+     "David Ben-Gurion",
+     "Moshe Dayan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How many Arab states attacked Israel in May 1948?",
+    "options": [
+     "One",
+     "Five",
+     "Ten",
+     "Two"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "About how many Palestinian Arabs became refugees in 1948–49?",
+    "options": [
+     "700,000",
+     "7,000",
+     "7 million",
+     "70,000"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do the letters IDF stand for?",
+    "options": [
+     "International Debt Fund",
+     "Independent Druze Front",
+     "Israeli Department of Farming",
+     "Israel Defence Forces"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Law of Return of 1950 say?",
+    "options": [
+     "All Arab refugees could go home",
+     "British soldiers had to leave",
+     "Any Jew could come to live in Israel",
+     "Egypt had to give back Gaza"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which countries attacked Egypt together with Israel in 1956?",
+    "options": [
+     "The USA and the USSR",
+     "Britain and France",
+     "Jordan and Syria",
+     "Italy and Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which strip of land on the coast did Egypt control after 1949?",
+    "options": [
+     "Gaza",
+     "The West Bank",
+     "The Golan Heights",
+     "Galilee"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country took control of the West Bank after the war of 1948–49?",
+    "options": [
+     "Egypt",
+     "Syria",
+     "Lebanon",
+     "Jordan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were fedayeen?",
+    "options": [
+     "British officials in Jerusalem",
+     "Jewish settlers in the desert",
+     "Palestinian fighters who raided Israel",
+     "UN soldiers in Sinai"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which organised Jewish force became the core of the Israeli army?",
+    "options": [
+     "The Arab Legion",
+     "The Haganah",
+     "The Irgun",
+     "The Free Officers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Arab army of 1948 was the best trained and had British officers?",
+    "options": [
+     "The Arab Legion of Transjordan",
+     "The army of Egypt",
+     "The army of Lebanon",
+     "The army of Syria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which village near Jerusalem were Palestinian villagers killed in April 1948?",
+    "options": [
+     "Latrun",
+     "Karameh",
+     "Qibya",
+     "Deir Yassin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which UN mediator was murdered in Jerusalem in September 1948?",
+    "options": [
+     "Ralph Bunche",
+     "Dag Hammarskjöld",
+     "Count Folke Bernadotte",
+     "Trygve Lie"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What agreements ended the fighting in 1949?",
+    "options": [
+     "A full peace treaty signed by all of the Arab states together",
+     "Armistice agreements signed separately with four Arab states",
+     "A UN order that placed the whole country under a new mandate",
+     "A secret deal between Israel and the Palestinian leaders"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which king was murdered in Jerusalem in July 1951?",
+    "options": [
+     "Abdullah of Jordan",
+     "Farouk of Egypt",
+     "Faisal II of Iraq",
+     "Hussein of Jordan"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which UN agency was set up to help Palestinian refugees?",
+    "options": [
+     "UNICEF",
+     "UNESCO",
+     "UNPROFOR",
+     "UNRWA"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which waterway to the port of Eilat did Egypt block?",
+    "options": [
+     "The Bosphorus",
+     "The Straits of Hormuz",
+     "The Straits of Tiran",
+     "The River Jordan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which place near Paris was the secret plan of October 1956 agreed?",
+    "options": [
+     "Versailles",
+     "Sèvres",
+     "Compiègne",
+     "Fontainebleau"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Israeli general led the army in the Sinai campaign of 1956?",
+    "options": [
+     "Moshe Dayan",
+     "Yitzhak Rabin",
+     "Ariel Sharon",
+     "Yigael Yadin"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did fighting increase between November 1947 and May 1948?",
+    "options": [
+     "Both sides wanted to stop the British from leaving",
+     "The USA and the USSR had sent armies to Palestine",
+     "The UN had asked both sides to fight for the land",
+     "Both sides tried to win land before the British left"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Israel win the war of 1948–49?",
+    "options": [
+     "It had a much larger population than all of the Arab states",
+     "It was protected by British soldiers until the end of the war",
+     "It was well organised and united and got weapons from abroad",
+     "It had the support of the armies of Jordan and Iraq"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Arab states lose the war of 1948–49?",
+    "options": [
+     "They had no weapons and had never trained soldiers",
+     "They did not work together or trust each other",
+     "They were attacked by the United Nations as well",
+     "They had agreed to give up as soon as Israel was declared"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the results of the war for land?",
+    "options": [
+     "Israel held about 78 per cent of Palestine",
+     "Israel held only a small area near the coast",
+     "The Arabs held all of the land that the UN had offered",
+     "The land was shared equally between Israel and Egypt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Law of Return help Israel?",
+    "options": [
+     "It brought back people who had left Palestine in 1948",
+     "It brought in soldiers from Britain, France and the USA",
+     "It brought in money from the oil fields of the Arab states",
+     "It brought in people who could build and defend the country"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was aid from the USA important to Israel?",
+    "options": [
+     "It helped to pay for the return of Palestinian refugees to Haifa",
+     "It helped to build the Suez Canal, which Israel then controlled",
+     "It helped to pay for homes, food and work for new immigrants",
+     "It helped to end the friendship between Israel and Britain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did tension grow between Israel and Egypt after 1954?",
+    "options": [
+     "Egypt wanted to buy land in Israel for its farmers",
+     "Egypt blocked Israeli ships and supported raids from Gaza",
+     "Egypt had asked Israel to help it to build a new dam",
+     "Egypt had given the Suez Canal to Israel's enemies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the effect of the Israeli raid on Gaza in 1955?",
+    "options": [
+     "Nasser looked for weapons and got them from the Soviet bloc",
+     "Nasser made peace with Israel and opened the Suez Canal",
+     "Nasser asked Britain to send its soldiers back to Egypt",
+     "Nasser lost power, and King Farouk came back to the throne"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the secret plan for Suez in October 1956?",
+    "options": [
+     "Britain would attack, and Israel and France would step in as \"peacemakers\"",
+     "Egypt would attack, and the USA would step in to protect the canal from harm",
+     "France would leave the canal, and Britain would share it with Israel for a year",
+     "Israel would attack, and Britain and France would step in as \"peacemakers\""
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Israel gain from the Suez Crisis?",
+    "options": [
+     "Control of the Suez Canal and the right to tax all ships that used it",
+     "The whole of Sinai and Gaza, which it kept for the next forty years",
+     "UN troops in Sinai and the opening of the route to the port of Eilat",
+     "A peace treaty with Egypt, which was signed by Nasser in Jerusalem"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Arab states send armies into Palestine in May 1948?",
+    "options": [
+     "They had accepted partition, wished to protect Israel and trusted each other fully",
+     "They rejected partition, faced pressure from their peoples and distrusted one another",
+     "They had been ordered to do so by the UN and were commanded by a British general",
+     "They wanted to restore the mandate and to return Palestine to the Ottoman family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were King Abdullah's aims in 1948?",
+    "options": [
+     "To take the Arab part of Palestine for his own kingdom",
+     "To hand the Arab part of Palestine to its own leaders",
+     "To help Egypt to gain control over Jerusalem and Syria",
+     "To destroy the British officers who led his own army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the balance of forces change during the war of 1948?",
+    "options": [
+     "The Arab states gained arms from the USA, and Israel ran out of troops by the first truce",
+     "Neither side changed, since the UN had stopped all arms and recruits from arriving",
+     "Israel lost its early lead in numbers, since most of its soldiers had gone back to Europe",
+     "Israel gained arms, mainly from Czechoslovakia, and soon had more troops in the field"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why do historians disagree about the flight of Palestinians in 1948?",
+    "options": [
+     "They cannot agree about whether any Palestinians had left their homes in 1948",
+     "They have no Israeli, Arab or UN records of any kind from the year in question",
+     "They weigh expulsion, fear, fighting and the collapse of leadership differently",
+     "They think that all of the refugees had moved to Europe before the fighting began"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did defeat in 1948 affect politics in the Arab states?",
+    "options": [
+     "It strengthened the old rulers and ended all talk of reform until 1967",
+     "It discredited old rulers and helped to bring on coups in Syria and Egypt",
+     "It had little effect, because news of the war was kept secret until 1956",
+     "It led each state to sign a full peace with Israel and cut its army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did many Arab leaders mean when they spoke of a \"second round\"?",
+    "options": [
+     "The war of 1948 had not ended, and defeat would be avenged",
+     "The peace of 1949 would be renewed by a second treaty",
+     "The UN should hold a second vote on admitting Israel",
+     "The refugees should be moved for a second time to Iraq"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Jordan's treatment of refugees differ from Lebanon's?",
+    "options": [
+     "Jordan refused to let them in, while Lebanon gave them seats in parliament",
+     "Jordan sent them all to Egypt, while Lebanon settled them on new farms",
+     "Jordan and Lebanon had both closed their borders before the war began",
+     "Jordan gave most of them citizenship, while Lebanon largely excluded them"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did border raids increase in the early 1950s?",
+    "options": [
+     "Tourists crossed the lines, some lost, and Israel answered with fines and warnings",
+     "The UN had removed the lines, and no one knew where one state ended and another began",
+     "Refugees crossed the lines, some armed, and Israel answered with heavy reprisals",
+     "Arab armies had agreed to patrol together, and Israel had no soldiers near the lines"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Czech arms deal of 1955 alarm Israel?",
+    "options": [
+     "It ended the supply of all weapons from Europe to the Middle East",
+     "It threatened to give Egypt a lead in modern tanks and aircraft",
+     "It gave Jordan the power to close the Mediterranean to shipping",
+     "It showed that the USSR was about to recognise a Palestinian state"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Suez affect Jordan and Syria?",
+    "options": [
+     "Their nationalists grew stronger, and both states moved further from Britain",
+     "Their kings grew stronger, and both states joined the attack on Egypt",
+     "They made peace with Israel, and both states asked for British garrisons",
+     "They were occupied by Israel, and both states lost their capitals until 1957"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did the war of 1948–49 not bring a lasting peace?",
+    "options": [
+     "There was a full treaty, but Israel broke it on the following day",
+     "There was a clear winner, and all refugees had been allowed home",
+     "There was a new vote at the UN, which ended the State of Israel",
+     "There was only a ceasefire, and Arab states did not accept Israel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Suez Crisis change the influence of the great powers?",
+    "options": [
+     "Britain and France gained influence, and the USA and the USSR lost it",
+     "All four countries left the area and played no further part in events",
+     "Britain and France lost influence, and the USA and the USSR gained it",
+     "All four countries agreed to rule Egypt together for the next ten years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Suez a victory for Israel?",
+    "options": [
+     "It lost the fighting, but it was allowed to keep the whole of Sinai",
+     "It won the fighting and gained some security, but it had to leave Sinai",
+     "It won the fighting, and Egypt agreed to accept the State of Israel",
+     "It lost the fighting, and it was forced to leave Jerusalem as well"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What made the refugee problem so difficult to solve?",
+    "options": [
+     "Israel would not let them back, and most Arab states would not settle them",
+     "Israel wanted them back, but the refugees preferred to live in the camps",
+     "The UN refused to accept that there were any refugees outside Palestine",
+     "The refugees had all moved to the USA and did not wish to return home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was Israel's survival in 1949 a \"miracle\"?",
+    "options": [
+     "Fully, since it had only a few hundred soldiers against millions of trained and united Arab troops",
+     "Not at all, since the Arab states had agreed before the war to lose and had sent no armies to fight",
+     "It cannot be judged, since neither the size nor the weapons of either side had ever been recorded",
+     "Less than the legend says, since its forces were united, motivated and soon larger than its enemies'"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which weakness did most to defeat the Arab states in 1948 to 1949?",
+    "options": [
+     "A lack of any soldiers, because their governments had refused to declare war",
+     "A shortage of oil, because the wells had been captured by Israel in the first week",
+     "Rivalry and lack of joint planning, which made poor training and supply even worse",
+     "Too much help from the UN, which had taken over command of all of the armies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the Suez Crisis caused mainly by Arab-Israeli hostility?",
+    "options": [
+     "It was the only cause, because Britain and France had no interest of their own in the Canal",
+     "It gave Israel its reasons to fight, but the Canal and European power mattered more to its allies",
+     "It had no part, because Israel had taken no share in the planning or in the fighting of 1956",
+     "It was a cause for Egypt alone, because Nasser had attacked Israel in order to win the Canal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the \"New Historians\" change the study of 1948?",
+    "options": [
+     "They used newly opened Israeli files to question older accounts of the war and the refugees",
+     "They used newly found Ottoman files to prove that the war had taken place before 1914",
+     "They agreed with all of the older accounts and added nothing about the refugees",
+     "They argued that no war had been fought and that the armistices were a later legend"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did the events of 1948 to 1956 make further war certain?",
+    "options": [
+     "They made it certain, because both sides had signed an agreement to fight in 1967",
+     "They made it unlikely, because all disputes had been settled at Sèvres in 1956",
+     "They made it impossible, because the UN had disarmed both sides by the year 1957",
+     "They left strong reasons for conflict, but later decisions by leaders still mattered"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the years 1948 to 1956 is best supported?",
+    "options": [
+     "Israel became fully accepted by its neighbours, and the refugees had returned to their homes by 1956",
+     "The Arab states became united and strong, and Israel had lost much of its land by the end of 1956",
+     "Israel became secure enough to survive, but not to be accepted, and the refugees paid a lasting price",
+     "The conflict had been settled by the UN, and neither side had reason for complaint by the end of 1956"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y321.7": {
+  "name": "The Middle East: Nasserism, 1952–70",
+  "green": [
+   {
+    "q": "Which canal did Egypt take over in 1956?",
+    "options": [
+     "The Suez Canal",
+     "The Panama Canal",
+     "The Red Sea Canal",
+     "The Jordan Canal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did the Six Day War begin?",
+    "options": [
+     "6 October 1973",
+     "14 May 1948",
+     "29 October 1956",
+     "5 June 1967"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which group of army officers seized power in Egypt in July 1952?",
+    "options": [
+     "The Young Turks",
+     "The Arab Legion",
+     "The Free Officers",
+     "The Fedayeen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which general was the first president of the Egyptian republic?",
+    "options": [
+     "Gamal Abdel Nasser",
+     "Muhammad Neguib",
+     "Anwar Sadat",
+     "Abdel Hakim Amer"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which king lost his throne in 1952?",
+    "options": [
+     "Farouk",
+     "Faisal II",
+     "Abdullah",
+     "Fuad I"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the law of September 1952 limit?",
+    "options": [
+     "The number of children in each family",
+     "The number of foreign ships in the Canal",
+     "The hours that shops could stay open",
+     "The amount of land that one person could own"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the great project on the Nile at Aswan?",
+    "options": [
+     "The Grand Canal",
+     "The Nile Railway",
+     "The High Dam",
+     "The National Museum"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who withdrew an offer to pay for the great dam in July 1956?",
+    "options": [
+     "The USSR",
+     "The USA",
+     "India",
+     "Yugoslavia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country then helped to pay for and build it?",
+    "options": [
+     "The USSR",
+     "France",
+     "China",
+     "Britain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which conference of 1955 made Nasser known as a leader of the newly free countries?",
+    "options": [
+     "Geneva",
+     "Yalta",
+     "San Francisco",
+     "Bandung"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which two leaders were close partners of Nasser in the Non-Aligned Movement?",
+    "options": [
+     "Eden and Mollet",
+     "Khrushchev and Mao",
+     "Nehru and Tito",
+     "Hussein and Faisal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which radio station spread Nasser's message across the region?",
+    "options": [
+     "Radio Free Europe",
+     "Voice of the Arabs",
+     "Radio Baghdad",
+     "The Voice of America"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which years did the United Arab Republic unite Egypt and Syria?",
+    "options": [
+     "1958 to 1961",
+     "1952 to 1956",
+     "1961 to 1967",
+     "1967 to 1970"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Iraqi leader became Nasser's rival after 1958?",
+    "options": [
+     "Nuri al-Said",
+     "Saddam Hussein",
+     "Faisal II",
+     "Qasim"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which country did Egyptian troops fight a long war from 1962 to 1967?",
+    "options": [
+     "Libya",
+     "Sudan",
+     "Yemen",
+     "Algeria"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which kingdom was Nasser's main opponent in that war?",
+    "options": [
+     "Morocco",
+     "Saudi Arabia",
+     "Libya",
+     "Greece"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the decrees of July 1961 do?",
+    "options": [
+     "They nationalised most large companies and banks",
+     "They returned the Canal to its shareholders",
+     "They sold state land to foreign companies",
+     "They ended the union with Syria by agreement"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the name of the single political party set up in 1962?",
+    "options": [
+     "The Wafd",
+     "The National Democratic Party",
+     "The Baath Party",
+     "The Arab Socialist Union"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Nasser offer to do on 9 June 1967?",
+    "options": [
+     "Declare war on the USA",
+     "Return to union with Syria",
+     "Resign",
+     "Recognise Israel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did Nasser die?",
+    "options": [
+     "June 1967",
+     "September 1970",
+     "October 1973",
+     "July 1961"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Nasser take over the Suez Canal in 1956?",
+    "options": [
+     "The USA and Britain had withdrawn money for the Aswan Dam",
+     "The USA and Britain had asked him to run it for them",
+     "Israel had attacked the canal and closed it to all ships",
+     "The USSR had ordered him to stop ships from Europe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Britain and France want to attack Egypt?",
+    "options": [
+     "They wanted to help Nasser to build the Aswan Dam",
+     "They wanted to protect Palestinian refugees in Gaza",
+     "They wanted to stop the USSR from attacking Israel",
+     "They wanted to win back the canal and to remove Nasser"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Britain and France have to withdraw from Suez?",
+    "options": [
+     "Their soldiers were beaten by the Egyptian army at the canal",
+     "The canal had been destroyed, so there was nothing to win",
+     "The USA was angry and put pressure on their money and oil",
+     "Israel had changed sides and joined Nasser's army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Suez Crisis affect Nasser?",
+    "options": [
+     "He was forced to leave Egypt",
+     "He became a hero in the Arab world",
+     "He gave the canal back to Britain",
+     "He lost the support of the USSR"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Nasser do in May 1967?",
+    "options": [
+     "He sent troops to Sinai, told the UN to leave and closed the Straits of Tiran",
+     "He took troops out of Sinai, asked the UN to stay and opened the Suez Canal",
+     "He signed an agreement with Israel and then broke his alliance with Syria",
+     "He resigned as president and gave control of the army to King Hussein"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Arab leaders respond at Khartoum in 1967?",
+    "options": [
+     "They said yes to peace, talks and recognition of Israel",
+     "They agreed to pay Israel to leave the occupied land",
+     "They agreed to give up the fight for the Palestinians",
+     "They said no to peace, talks and recognition of Israel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Free Officers seize power?",
+    "options": [
+     "Anger at victory in 1948, free elections, equality and French influence",
+     "Orders from the British, who had wanted to remove the king from power",
+     "Anger at defeat in 1948, corruption, inequality and British influence",
+     "Support for the king, who had been held prisoner by the leaders of the Wafd"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Nasser replace General Neguib in 1954?",
+    "options": [
+     "He defeated him in a free election, after a campaign in which both had toured the country",
+     "He used his support in the army and the police, and accused Neguib of links with the Brotherhood",
+     "He asked the British to arrest him, after a dispute over the ownership of the Suez Canal",
+     "He waited for him to die, after a long illness that had kept Neguib from public life"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the agreement of 1954 with Britain achieve?",
+    "options": [
+     "British troops were to leave the Canal base within twenty months",
+     "British troops were to stay in Cairo for another twenty years",
+     "Britain was to give the Canal Company to Egypt without delay",
+     "Britain was to pay for the dam in return for cheap cotton"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Nasser oppose the Baghdad Pact?",
+    "options": [
+     "He saw it as a way to help Israel and to restore King Farouk",
+     "He wanted to lead it himself, but Turkey had refused to let him",
+     "He had already signed a military alliance with the USA and Britain",
+     "He saw it as a way to keep Western control and to favour Iraq"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did land reform change the countryside?",
+    "options": [
+     "It gave equal farms to every family, but landlords had kept all of their influence",
+     "It moved most peasants to the cities, and the land was sold to foreign companies",
+     "It broke the power of the largest landlords, but many of the poorest gained no land",
+     "It made little difference, because nobody in Egypt had owned more than fifty acres"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was meant by \"Arab Socialism\"?",
+    "options": [
+     "Workers' control of factories, revolution from below and an official ban on religion",
+     "State control of large industry, reform from above and social welfare, without class war",
+     "Private control of industry, low taxes and a small state, with help from foreign banks",
+     "Shared ownership of all homes and farms, under the guidance of the Soviet Communist Party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What gains did ordinary Egyptians make?",
+    "options": [
+     "More schools, free higher education, clinics and state jobs",
+     "Free elections, a free press, trade unions and lower prices",
+     "Land for each family, high wages and holidays paid for abroad",
+     "Lower taxes, private hospitals and shares in foreign firms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the weaknesses of the economy under Nasser?",
+    "options": [
+     "Too little state control, no debt, a falling population and a very small army",
+     "Too much private investment, a lack of schools and the closing of the Aswan works",
+     "Too much oil income, high wages and a shortage of people willing to work for the state",
+     "Inefficient state firms, debt, a growing population and heavy military spending"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Nasser treat political opponents?",
+    "options": [
+     "Parties were encouraged, and opponents were given seats in the Cabinet",
+     "Opponents were paid to live abroad, and the prisons were closed in 1956",
+     "Parties were banned, and Communists and Muslim Brothers were imprisoned",
+     "Opponents were tried in public by the Arab League, and most were set free"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Syria ask for union with Egypt in 1958?",
+    "options": [
+     "Baath leaders disliked Nasser and wanted to control the Canal",
+     "Baath leaders admired Nasser and feared a Communist takeover",
+     "The Syrian king had died and had named Nasser as his heir",
+     "The USA had demanded it as the price of military help"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"Arab Cold War\"?",
+    "options": [
+     "Rivalry between revolutionary republics led by Egypt and conservative monarchies led by Saudi Arabia",
+     "Rivalry between Arab states that supported Israel and those that had wished to destroy it",
+     "A trade dispute between Egypt and Syria over cotton, which had lasted from 1958 until 1961",
+     "A period of peace between all Arab states, which had been arranged by the USA and USSR"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Nasser mean by \"positive neutrality\"?",
+    "options": [
+     "Egypt would have no contact with other states until it was rich",
+     "Egypt would support the West in Europe and the East in Asia",
+     "Egypt would give up its army and rely on the UN for its defence",
+     "Egypt would deal with both superpowers without joining either bloc"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the war in Yemen harm Nasser?",
+    "options": [
+     "It was won in a week, but led to a war with Britain and to the loss of Sinai",
+     "It ended the alliance with the USSR, which had supported the Yemeni king",
+     "It tied down up to 70,000 troops, cost a great deal and could not be won",
+     "It gave Israel a base in the Red Sea and led to the closing of the Canal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did crowds ask Nasser to stay after the defeat of 1967?",
+    "options": [
+     "Many had been told that he had won and had captured Jerusalem",
+     "Many still saw him as the symbol of their dignity and hopes",
+     "Many feared that King Farouk would return with a British army",
+     "Many wanted him to lead talks for an immediate peace with Israel"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How did the Suez Crisis change the influence of the great powers?",
+    "options": [
+     "Britain and France lost influence, and the USA and the USSR gained it",
+     "Britain and France gained influence, and the USA and the USSR lost it",
+     "All four countries left the area and played no further part in events",
+     "All four countries agreed to rule Egypt together for the next ten years"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Nasser use tension with Israel?",
+    "options": [
+     "It helped him to become a close friend of Britain and France",
+     "It helped him to avoid any contact with the Soviet Union",
+     "It helped him to persuade Syria to accept the State of Israel",
+     "It helped him to present himself as the leader of all Arabs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Nasserism a clear ideology?",
+    "options": [
+     "It was a complete system, which Nasser had written down in detail before he took power in 1952",
+     "It was a form of Soviet communism, and it had been directed by advisers sent from Moscow since 1952",
+     "It was more a mix of nationalism, reform and personal appeal that developed in response to events",
+     "It was a religious programme, and it had been drawn up with the help of the Muslim Brotherhood"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was Nasser's greatest success?",
+    "options": [
+     "Building a lasting union with Syria, Iraq and Jordan that survived until after 1970",
+     "Ending foreign control of the Canal and giving Egyptians and other Arabs new pride",
+     "Winning the war of 1967, which had returned the West Bank and Gaza to the Arabs",
+     "Creating a free parliament with several parties, which had governed Egypt since 1954"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the United Arab Republic fail?",
+    "options": [
+     "It was rushed and ruled from Cairo, and it threatened the interests of Syrian officers and business",
+     "It was slow and ruled from Damascus, and it threatened the interests of the peasants along the Nile",
+     "It was attacked by Israel and Jordan, and its two armies had been destroyed within a single week",
+     "It was never put into effect, because both of the parliaments had voted against it in early 1958"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far did 1967 end Pan-Arabism?",
+    "options": [
+     "It had no effect, because all Arab states had united under Nasser's leadership within a few months",
+     "It ended all Arab feeling, because no Arab states had worked together again after the war of 1967",
+     "It strengthened the idea, because the war had proved that Egypt could win without any allies",
+     "It broke the faith in Nasser's leadership, though the idea had already been weakened by rivalry"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How independent was Nasser's foreign policy?",
+    "options": [
+     "He followed Soviet orders from 1952, and he had never met or bargained with any Western leader",
+     "He followed American orders until his death, and he refused each offer of help made by the USSR",
+     "He played the powers against each other with skill, but depended more and more on Soviet arms and aid",
+     "He had no foreign policy, because the officers had agreed to deal only with affairs within Egypt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Nasser's domestic policy more successful than his foreign policy?",
+    "options": [
+     "It achieved nothing, because no schools, dams or factories had been built between 1952 and 1970",
+     "It brought real social change, but it was limited by debt, bureaucracy and the cost of war",
+     "It made Egypt the richest state in the region, and this had paid for each of his victories",
+     "It cannot be compared, because Nasser had left all home affairs to the king and the Wafd"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Nasser's responsibility for the war of 1967 be judged?",
+    "options": [
+     "He took great risks for prestige, though Soviet reports, Syrian tension and Israeli choices also mattered",
+     "He had no part in it, because he had been in Yemen and learned of the crisis only when it was over",
+     "He alone caused it, because he had ordered a surprise attack on Israel's airfields on the 5th of June",
+     "He did all he could to prevent it, because he had asked for more UN troops to be sent to Sinai"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on Nasserism is best supported?",
+    "options": [
+     "It gave Arabs unity and democracy, but was destroyed by the poverty that it had failed to notice",
+     "It gave Arabs nothing, but it lasted because the superpowers had agreed to keep Nasser in office",
+     "It gave Arabs a religious state, but was ended by the secular officers who took power in 1970",
+     "It gave Arabs pride and independence, but relied on one man and promised more than it could deliver"
+    ],
+    "answer": 3
+   }
+  ]
  }
 };
 

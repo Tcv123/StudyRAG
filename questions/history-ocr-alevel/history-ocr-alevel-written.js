@@ -15759,6 +15759,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
     "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
    }
   ]
+ },
+ "Y321.1": {
+  "green": [
+   {
+    "q": "Outline two methods used by outside powers in the Middle East.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mandates\n• Bases\n• Coups\n• Aid\n• Invasion\n• Client states",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why oil mattered to the Great Powers.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Navies\n• Industry\n• Profit\n• Cold War\n• 1973",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of Great Power peacemaking after 1918.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mandates\n• Borders\n• Iraq\n• Jordan\n• Resentment",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three crises between 1908 and 2011 in which outside powers took part.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1914 to 1918\n• 1953\n• 1956\n• 1973\n• 1980s\n• 1991\n• 2003",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain and France took mandates after the First World War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oil\n• Routes\n• Rivalry\n• League\n• Wartime plans",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the USA supported the Shah of Iran.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• USSR\n• Oil\n• 1953\n• Arms sales\n• Gulf",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Soviet Union became involved in the Middle East.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• West\n• Allies\n• Arms\n• Suez\n• Border",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why oil-producing states set up OPEC.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prices\n• Companies\n• Income\n• Nationalism\n• Bargaining",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Oil was the main reason for Great Power involvement in the Middle East in the period from 1908 to 2011.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Mossadeq, 1973, Gulf\n• Against: India, Cold War, Israel, prestige\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Suez Crisis was the most important turning point in the role of the Great Powers in the Middle East in the period from 1908 to 2011.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Europe's retreat, superpowers\n• Against: 1918, 1945, 1991, 2003\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y321.2": {
+  "green": [
+   {
+    "q": "Outline two reasons why support for Zionism grew before 1948.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Antisemitism\n• Balfour\n• Immigration\n• Holocaust\n• Jewish Agency",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the war of 1967.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• West Bank\n• Gaza\n• Golan\n• Sinai\n• Resolution 242\n• PLO",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two issues in the peace talks.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Borders\n• Jerusalem\n• Refugees\n• Settlements\n• Security\n• Water",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three attempts to reach a peace between 1947 and 2011.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1947\n• 242\n• Camp David\n• Madrid\n• Oslo\n• 2000\n• Road Map",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Palestinian national movement grew after 1967.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Defeat of Arab states\n• Occupation\n• Fatah\n• Refugees\n• Karameh",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Israel invaded Lebanon in 1982.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• PLO\n• Rockets\n• Allies\n• Syria\n• Begin",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Oslo process broke down.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rabin\n• Settlements\n• Bombings\n• Trust\n• Final issues",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Palestinians became divided after 2000.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Arafat's death\n• Corruption\n• Hamas\n• 2006\n• Gaza",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The war of 1967 was the most important turning point in the Israeli-Palestinian conflict in the period from 1908 to 2011.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: occupation, settlements, PLO\n• Against: 1917, 1948, 1993\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Outside powers did more than Israelis and Palestinians to shape the conflict in the period from 1908 to 2011.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Balfour, UN, US aid, Arab states\n• Against: local decisions, leaders, intifadas\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y321.3": {
+  "green": [
+   {
+    "q": "Outline two features of Atatürk's reforms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Secular law\n• Alphabet\n• Dress\n• Women\n• Schools",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two types of state in the Middle East after 1945.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Monarchy\n• Military republic\n• Baathist\n• Islamic republic\n• Democracy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the overthrow of monarchies.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Britain\n• Army\n• Inequality\n• 1948\n• Nationalism",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three attempts at Arab unity or cooperation.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1916\n• Greater Syria\n• Arab League\n• Baghdad Pact rivals\n• UAR\n• Oil embargo\n• Union talks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Pan-Arabism was popular in the 1950s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nasser\n• Suez\n• Radio\n• Palestine\n• Independence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Baath Party gained power in Syria and Iraq.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army\n• Weak rivals\n• Ideas\n• Coups\n• Minorities",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a revolution in Iran in 1979.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shah\n• Police\n• USA\n• Clergy\n• Economy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there were risings in the Arab world in 2011.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Jobs\n• Prices\n• Corruption\n• Media\n• Example",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Pan-Arabism was a failure throughout the period from 1908 to 2011.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1920, 1961, 1967, 1990\n• Against: independence, Arab League, 1973, identity\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Iranian Revolution of 1979 was the most important change in the government of any Middle Eastern state in the period from 1908 to 2011.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Islamic state, model\n• Against: Atatürk, 1952, Iraq 2003\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y321.4": {
+  "green": [
+   {
+    "q": "Outline two minorities in the Middle East.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Kurds\n• Armenians\n• Copts\n• Maronites\n• Jews\n• Alawites",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the Muslim Brotherhood.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Al-Banna\n• Welfare\n• Anti-British\n• Repression\n• Branches",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Iranian Revolution for the region.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hezbollah\n• War with Iraq\n• Gulf fears\n• Islamism\n• USA",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three Islamist movements and their aims.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Brotherhood\n• Hamas\n• Hezbollah\n• Al-Qaeda\n• Khomeini's supporters\n• Egyptian Islamic Jihad",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why political Islam grew after 1967.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Defeat\n• Poverty\n• Repression\n• Iran\n• Afghanistan",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why civil war broke out in Lebanon in 1975.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sects\n• Numbers\n• PLO\n• Wealth\n• Militias",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Kurds have been in conflict with several governments.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lausanne\n• Language\n• Oil\n• Self-rule\n• Repression",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why al-Qaeda attacked the USA.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Saudi bases\n• Israel\n• Iraq\n• Ideas\n• Publicity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religion was a more important cause of conflict than ethnicity in the Middle East in the period from 1908 to 2011.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Religion: Lebanon, 1979, Iraq\n• Ethnicity: Armenians, Kurds\n• Overlap\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Kurds were treated worse than any other minority in the Middle East in the period from 1908 to 2011.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Lausanne, 1988, Turkey\n• Against: Armenians, Palestinians, Jews\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y321.5": {
+  "green": [
+   {
+    "q": "Outline two British promises made during the First World War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• McMahon\n• Sykes-Picot\n• Balfour\n• Independence\n• Zones",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for British interest in the Middle East by 1914.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• India\n• Canal\n• Oil\n• Gulf\n• Russia and Germany",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods used by Britain to control its territories.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Kings\n• Treaties\n• RAF\n• Advisers\n• Garrisons",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three proposals and plans for Palestine between 1917 and 1947.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Balfour\n• 1922\n• Passfield\n• Peel\n• 1939\n• Anglo-American\n• UN",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain made conflicting promises in the First World War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Survival\n• Allies\n• Departments\n• Vague words\n• Strategy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a rising in Iraq in 1920.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mandate\n• Taxes\n• Tribes\n• Independence\n• San Remo",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Peel plan of 1937 was not carried out.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Arabs\n• Zionist doubts\n• Cost\n• War\n• Practical problems",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain gave up Palestine in 1948.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Violence\n• USA\n• India\n• UN",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: There was more confusion than cunning in what Britain did between 1915 and 1917. Different offices dealt with different people: Cairo with the Arabs, London with the French, and a few ministers with the Zionists. Each promise was a tool for winning a war that Britain feared it was losing. Nobody sat down to add them up. When peace came, officials searched their own files in some surprise.\nPassage B: It is too kind to speak of muddle. The men who wrote to Hussein took care to leave the borders vague, and they did so because they were already talking to Picot. They knew what the Arabs hoped for, and they let them hope. The promises were not forgotten afterwards. They were weighed, and those made to the weak were found to be light.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of British wartime promises in the Middle East",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: confusion, war needs\n• Support: departments, dates, danger of 1915 to 1917\n• Passage B: deliberate deceit\n• Support: vagueness, Sykes-Picot, San Remo\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Britain's policy in Palestine between 1917 and 1948 was a failure.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: revolt, 1939, violence, 1948\n• Against: strategic value, order for a time, impossible task\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y321.6": {
+  "green": [
+   {
+    "q": "Outline two reasons for Israel's survival in 1948 to 1949.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Unity\n• Arms\n• Leadership\n• Motivation\n• Arab divisions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two consequences of the war of 1948 to 1949.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Borders\n• Refugees\n• West Bank\n• Gaza\n• Coups",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why Israel joined the attack on Egypt in 1956.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Fedayeen\n• Tiran\n• Arms deal\n• Allies\n• Gaza",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages from the end of the mandate to the war of 1956.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1947 vote\n• May 1948\n• 1949\n• Raids\n• Gaza 1955\n• Arms\n• Suez",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Arab states attacked Israel in 1948.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Partition\n• Refugees\n• Opinion\n• Abdullah\n• Rivalry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why so many Palestinians became refugees.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear\n• Expulsion\n• Fighting\n• Leaders gone\n• No return",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why no peace treaty was signed after 1949.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Recognition\n• Refugees\n• Borders\n• Opinion\n• Abdullah's fate",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Israel was successful in Sinai in 1956.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speed\n• Air power\n• Allies\n• Egypt's withdrawal\n• Planning",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The young state won because it had to. Its people, many of them survivors of the camps, had nowhere to go. A state had in truth existed for years in the Jewish Agency, the unions and the Haganah, and it needed only a flag. Within weeks of the invasion it was calling up every man and woman of fighting age. Such a people cannot easily be beaten.\nPassage B: It was not that Israel was strong but that its enemies were barely allies at all. Abdullah wanted the West Bank and fought for little else. Farouk sent his army chiefly to stop Abdullah. No plan was shared and no supreme command was obeyed. Their soldiers were brave and badly served. Five armies marched into Palestine, and each of them fought alone.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the reasons for Israel's survival in 1948 to 1949",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Israeli unity and institutions\n• Support: Haganah, mobilisation, Czech arms\n• Passage B: Arab division\n• Support: Abdullah, Farouk, no command\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The war of 1948 to 1949 had more important consequences for the Arab states than for Israel.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Arab states: refugees, coups, humiliation\n• Israel: survival, land, insecurity\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y321.7": {
+  "green": [
+   {
+    "q": "Outline two features of Arab Socialism in Egypt.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Land reform\n• Nationalisation\n• Schools\n• Jobs\n• One party",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two aims of Nasser's foreign policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Independence\n• Arab unity\n• Non-alignment\n• Arms\n• Leadership",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the war of 1967 for Nasser.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sinai\n• Prestige\n• Resignation\n• USSR\n• Debt\n• Khartoum",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in Nasser's career between 1952 and 1970.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1952\n• 1954\n• Bandung\n• Suez\n• UAR\n• Yemen\n• 1967",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Nasser became a hero in the Arab world.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Suez\n• Britain\n• Speeches\n• Radio\n• Israel",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Nasser turned to the Soviet Union.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Arms\n• Dam\n• West\n• Suez\n• 1967",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the United Arab Republic was created in 1958.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Baath\n• Communists\n• Suez\n• Unity\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was rivalry between Egypt and other Arab states.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Leadership\n• Monarchy\n• Iraq\n• Yemen\n• Cold War",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Nasser gave the Egyptians back their country. For the first time in more than two thousand years they were governed by one of their own. Peasants received land, their sons went to university and their daughters could vote. The foreigners who had owned the Canal, the banks and the best streets of Cairo went home. If he ruled alone, it was because millions wished it.\nPassage B: The revolution belonged to the officers and never left their hands. It was they who ran the nationalised companies, and they who filled the villas of those who had fled. The peasant who received five acres could not say what he thought of them. Behind the smile on the posters lay the prison camps, where Communists and Muslim Brothers met at last.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the nature of Nasser's rule",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: liberation and reform\n• Support: Suez, land, schools\n• Passage B: military dictatorship\n• Support: one party, prisons, officers' privileges\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Nasser failed to achieve his aims in the years 1952 to 1970.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: UAR, Yemen, 1967, economy\n• Against: Suez, British withdrawal, dam, social reform\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
  }
 };
 

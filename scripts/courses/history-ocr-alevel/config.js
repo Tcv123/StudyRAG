@@ -126,6 +126,7 @@ module.exports = {
     ...list('Y318', 'Russia and its Rulers', ['The Nature of Government', 'Economy and Society', 'War and Revolution', 'Empire and Nationalities', 'Depth Study: Alexander II', 'Depth Study: Provisional Government', 'Depth Study: Khrushchev']),
     ...list('Y319', 'Civil Rights in the USA', ['African Americans', 'Trade Unions and Workers', 'Native Americans', 'Women', 'Depth Study: Gilded Age', 'Depth Study: New Deal', 'Depth Study: Black Power']),
     ...list('Y320', 'The British Empire', ['Governance and Administration', 'Opposition to British Rule', 'The Impact of Imperial Power', 'The Empire and International Relations', 'Depth Study: The War of 1857', 'Depth Study: Palestine 1914–48', 'Depth Study: Kenya 1945–65']),
+    ...list('Y321', 'The Middle East', ['The Great Powers, 1908–2011', 'Zionism, Israel and the Palestinians, 1908–2011', 'Statehood and Pan-Arabism, 1908–2011', 'Religion, Ethnicity and Minorities, 1908–2011', 'British Policy, 1908–48', 'The Arab-Israeli Conflict, 1948–56', 'Nasserism, 1952–70']),
   },
   diagrams: { ...require('../history-aqa-alevel/diagrams.js'), ...require('./diagrams.js') },
 };
