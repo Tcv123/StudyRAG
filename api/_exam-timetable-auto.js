@@ -97,6 +97,7 @@ const SPECS = [
   aqa('Spanish',             'AQA', 'gcse', [['Listening', '8692/LF', '8692/LH'], ['Reading', '8692/RF', '8692/RH'], ['Writing', '8692/WF', '8692/WH']]),
   aqa('Business Studies',    'AQA', 'gcse', [['Paper 1 — Operations and HRM', '8132/1'], ['Paper 2 — Marketing and Finance', '8132/2']]),
   aqa('Psychology',          'AQA', 'gcse', [['Paper 1 — Cognition and Behaviour', '8182/1'], ['Paper 2 — Social Context and Behaviour', '8182/2']]),
+  aqa('Sociology',           'AQA', 'gcse', [['Paper 1 — The Sociology of Families and Education', '8192/1'], ['Paper 2 — The Sociology of Crime and Deviance and Social Stratification', '8192/2']]),
 
   /* ── OCR A-level ── */
   ocr('Psychology',          'OCR', 'alevel', [['Component 1 — Research Methods', 'H567/01'], ['Component 2 — Psychological Themes through Core Studies', 'H567/02'], ['Component 3 — Applied Psychology', 'H567/03']]),
@@ -176,6 +177,7 @@ const SPECS = [
   eduqas('Mathematics',      'Eduqas', 'gcse',   [['Component 1 — Non-calculator', 'C300U10-1', 'C300UA0-1'], ['Component 2 — Calculator allowed', 'C300U20-1', 'C300UB0-1']]),
   eduqas('Computer Science', 'Eduqas', 'gcse',   [['Component 1 — Understanding Computer Science', 'C500U10-1'], ['Component 2 — Computer Programming (on screen)', 'C500U20-1']]),
   eduqas('Business Studies', 'Eduqas', 'gcse',   [['Component 1 — Business Dynamics', 'C510U10-1'], ['Component 2 — Business Considerations', 'C510U20-1']]),
+  eduqas('Sociology',        'Eduqas', 'gcse',   [['Component 1 — Understanding Social Processes', 'C200U10-1'], ['Component 2 — Understanding Social Structures', 'C200U20-1']]),
   eduqas('Geography',        'Eduqas A', 'gcse', [['Component 1 — Changing Physical and Human Landscapes', 'C111U10-1'], ['Component 2 — Environmental and Development Issues', 'C111U20-1'], ['Component 3 — Applied Fieldwork Enquiry', 'C111U30-1']]),
   eduqas('Geography',        'Eduqas', 'gcse',   [['Component 1 — Investigating Geographical Issues', 'C112U10-1'], ['Component 2 — Problem Solving Geography', 'C112U20-1'], ['Component 3 — Applied Fieldwork Enquiry', 'C112U30-1']]),
   eduqas('English Literature', 'Eduqas', 'alevel', [['Component 1 — Poetry', 'A720U10-1'], ['Component 2 — Drama', 'A720U20-1'], ['Component 3 — Unseen Texts', 'A720U30-1']]),

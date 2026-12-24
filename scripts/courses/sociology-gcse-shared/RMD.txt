@@ -1,0 +1,95 @@
+# Aims, hypotheses, sampling, ethics (a e)
+## green
+What is a "hypothesis"? | A statement that research can test | A list of people who take part in a study | A final report on a piece of research | A question that has no possible answer
+What is the "aim" of a study? | What the researcher wants to find out | Where the researcher finds the money | Who the researcher asks to take part | When the researcher ends the study
+What is a "pilot study"? | A small trial run before the main research | A very large study of a whole country | A study in which airline workers take part | A study that is repeated every ten years
+What is a "sample"? | The smaller group of people who are studied | All the people in whom the researcher is interested | The list of questions that is used in an interview | The results that are shown in a table or a graph
+What is the "target population"? | The whole group that the researcher wants to know about | The small group that the researcher actually speaks to | The people who refuse to take part in the research | The people who pay for the research to be carried out
+What is a "sampling frame"? | A list from which a sample is chosen | A graph that shows the results | A border around a questionnaire | A room in which interviews are held
+What is a "random" sample? | Everyone in the sampling frame has an equal chance of being chosen | The researcher picks people who happen to be near at the time | One person tells the researcher about another person to ask | The researcher picks a fixed number of people from each group
+What is a "systematic" sample? | Every nth name on a list is chosen | Names are pulled from a hat | People choose themselves after an advert | Only friends of the researcher are chosen
+What is a "stratified" sample? | The population is divided into groups, and people are chosen from each in proportion | The population is divided into groups, and people are chosen from only the largest one | The researcher stands in a street and asks everyone who agrees to stop and talk | The researcher asks one person to suggest another person, who suggests a third
+What is a "quota" sample? | The researcher finds a set number of people of each type | The researcher chooses every tenth name from a list | The researcher sends an email to everyone in a country | The researcher uses the first person to find the next
+What is a "snowball" sample? | One person puts the researcher in touch with others | The researcher picks names from a list at random | People are chosen in proportion to their group | The research takes place only during the winter
+What does "representative" mean? | The sample is like the target population | The sample is smaller than the population | The sample is chosen by a politician | The sample is made up of volunteers
+What does "generalise" mean in research? | To apply the findings to the whole target population | To ask each person only very general questions | To use a general as one of the people in a study | To write down only the most common answers
+What is "informed consent"? | People agree to take part after they've been told about the study | People are told about the study only after it has been published | People have to take part, because the government says that they must | People give information about others without telling them about it
+What does "confidentiality" mean? | Personal information is kept private | Personal information is given to the media | The researcher is confident about the results | The researcher trusts all of the answers
+What does "anonymity" mean? | People's names aren't given | People's names are always given | People don't know the results | People work without being paid
+What are "ethical" issues in research? | Questions of right and wrong | Questions of time and money | Questions of number and size | Questions of travel and place
+What are "practical" issues in research? | Things such as time, cost and access | Things such as consent and privacy | Things such as theories and concepts | Things such as class and gender
+What does "deception" mean in research? | Misleading people about the study | Asking people to sign a form | Giving people a copy of the report | Letting people leave at any time
+What is a "gatekeeper"? | A person who controls access to a group | A person who analyses the results | A person who writes the questionnaire | A person who takes part in every study
+## amber
+A researcher wants to study pupils in a school. Who is the gatekeeper? | The head teacher | The youngest pupil | The researcher | A bus driver
+There are 1,000 pupils in a school. A researcher picks every 20th name on the register. How many pupils are chosen? | 50 | 20 | 200 | 100
+A school has 60% girls and 40% boys. How many girls should be in a stratified sample of 50? | 30 | 20 | 25 | 40
+A researcher wants to study drug dealers and has no list of them. Which sample is most suitable? | Snowball | Systematic | Stratified | Random
+Why might a random sample not be representative? | By chance, it may include too many people of one type | By law, it must include only people of one type | It is chosen by the people who are taking part | It never includes a list of the target population
+What is a benefit of a pilot study? | Unclear questions can be changed before the main study | It gives the final results at a much lower cost | It means that no main study has to be carried out | It makes sure that every person will agree to take part
+Which of these is a hypothesis? | Girls spend more time on homework than boys | How much time do pupils spend on homework? | To find out about pupils and their homework | Homework and its place in the life of pupils
+Which of these is an aim? | To find out why some people don't vote | Older people are more likely to vote | Did you vote in the last election? | Sixty per cent of the sample had voted
+A researcher tells pupils that a study is about food, but it's really about bullying. Which ethical rule is broken? | Honesty: people must not be deceived | Confidentiality: names must not be given | Representativeness: the sample must fit | Reliability: the study must be repeatable
+A person wants to leave a study halfway through. What should the researcher do? | Let the person stop without giving a reason | Tell the person that it's too late to stop | Ask the person's family to change their mind | Print the person's name in the final report
+What does the "right to withdraw" mean? | People can leave the study at any time | People can take money out of the bank | People can change the researcher's report | People can ask others to take their place
+Why might a questionnaire about domestic violence cause ethical problems? | It could upset people who have been victims | It could be too short to print on one page | It could be answered by too many people | It could use the wrong kind of sample frame
+Research with children under 16 usually needs... | permission from a parent or carer | permission from their best friend | payment to the child in advance | a signature from a politician
+Which type of sample is quick and cheap but isn't random? | Quota | Stratified random | Systematic | Simple random
+Why might an electoral register be a poor sampling frame for a study of teenagers? | Most of them are too young to be on it | Most of them are on it more than once | It lists only people who are under 18 | It lists only people who go to school
+Which list would be the best sampling frame for a study of patients at one doctor's? | The practice's list of patients | The town's telephone directory | The list of nurses in the area | The pupils at the nearest school
+Which step usually comes first in a research project? | Choosing a topic and an aim | Analysing the data | Publishing the report | Choosing the sample
+Which step comes right after a pilot study? | Improving the questions | Publishing the results | Choosing the topic | Writing the conclusion
+A researcher studies 500 women to find out about "people in Britain". What is the problem? | Men are left out, so the sample isn't representative | Women are left out, so the sample isn't representative | Five hundred people are too many for any research project | A target population must have only one gender in it
+A university asks researchers to have their plans checked by a committee. Why? | To make sure that nobody is harmed or treated unfairly | To make sure that the results are positive for the university | To make sure that the hypothesis is always proved right | To make sure that the report is easy to sell to newspapers
+## red
+Why is a larger sample not always better than a smaller one? | If it's chosen badly, it can still be unrepresentative | If it's larger, it must always be less representative | It can never be chosen by using a sampling frame | It can't be used to test a hypothesis or an aim
+Which feature makes a stratified sample more representative than a simple random one? | Each group has the right share by design and not by chance | Each group has the same number, whatever its real size | Each person is chosen by the researcher's personal judgement | Each person suggests the next person who should be asked
+A researcher pays people £50 to answer questions about their income. What could go wrong? | Payment may attract certain people and affect their answers | Payment always makes a sample perfectly representative | Payment means that the research is certain to be valid | Payment stops people from having the right to withdraw
+A secret study of a gang breaks which rule but may have which advantage? | It breaks informed consent, but people act normally | It breaks anonymity, but it's cheaper than a survey | It breaks random sampling, but it's always reliable | It breaks confidentiality, but the sample is larger
+Is it ever right to break confidentiality? What is the best answer? | It may be, if a child is at serious risk of harm | It always is, if the results are interesting | It always is, if a newspaper asks for the names | It may be, if the researcher needs more money
+Why might sociologists who share the same data reach different conclusions? | Their theories lead them to see different things as important | Their theories make them change the numbers in the tables | Their theories stop them from looking at the data at all | Their theories are always the same as the government's
+A survey company phones homes at 11 a.m. on weekdays. What is the likely bias? | People who are at work will be left out | People who are retired will be left out | People who are at home will be left out | People who own a phone will be left out
+Which hypothesis can be tested most easily? | Pupils who eat breakfast miss fewer days of school | Pupils who eat breakfast are better people than others | Breakfast has always been the most beautiful meal of the day | Breakfast should be free for every pupil in the country
+A pilot study finds that 90% of people skip question 7. What is the best response? | Rewrite the question or ask why people skip it | Leave the question as it is and start the study | Answer the question for the people who skipped it | Remove everyone who skipped it from the target population
+The Marxist view of poverty shapes one study, and the New Right view shapes another. What does this show? | Values can affect which questions are asked | Values have no effect on social research | Only Marxists are able to be objective | Only official statistics can be trusted
+## w-green
+D | a hypothesis | a statement that can be tested by research; for example, "girls read more than boys"
+D | a pilot study | a small trial run before the main research; to find problems, for example unclear questions
+K | the main stages of a research project | aim or hypothesis; method; sample; pilot; collect data; analyse; conclude; evaluate
+X | one advantage of a pilot study | finds unclear questions; time; saves money; tests the sample; explained
+## w-amber
+R | reason(s) why sociologists must think about ethical issues | harm; consent; privacy; trust; children; reputation of research
+A | Item: Researchers want to interview pupils aged 14 about bullying at Oak School. ~ two ethical issues that the researchers should think about. | consent of parents and pupils; confidentiality; upset or harm; right to withdraw; what to do if a child is at risk
+X | one disadvantage of a snowball sample | not representative; friends alike; no sampling frame; can't generalise
+C2 | A school has 1,200 pupils, and 300 of them are in the sixth form. How many sixth-formers should be in a stratified sample of 80? Show your working. | 300 out of 1,200 is 25%; 25% of 80 is 20
+## w-red
+E | ethical rules make it too hard to do good research | crime, covert, access; Against: harm, trust, rights, other methods; Conclusion
+E | a random sample is always the best type of sample | fair, generalise; Against: needs a list, chance, hard groups, stratified; Conclusion
+## practice
+D | a sampling frame | a list of everyone in the target population; for example, a school register
+D | a representative sample | a sample with the same features as the target population; so that findings can be generalised
+D | informed consent | people agree to take part; after they've been told about the research
+D | a stratified sample | a sample in which each group has the same share as in the population; for example, by age or gender
+D | a gatekeeper | a person who can allow or refuse access to a group; for example, a head teacher
+R | reason(s) why sociologists use a sample | too many people; cost; time; can generalise if representative
+R | reason(s) why a sample may be unrepresentative | poor list; people refuse; too small; volunteers; wrong time or place
+R | way(s) in which researchers can protect the people they study | anonymity; consent; right to withdraw; safe storage; support after the interview
+X | one practical issue that affects the choice of method | time; cost; access; skills; safety; explained with an example
+X | one advantage of a systematic sample | simple; quick; fair spread; with a list; example
+X | one way in which a researcher could get access to a group | gatekeeper; contact; letter; explain aims; build trust
+K | how to choose a random sample of 50 pupils in a school | get the register; number the names; use a computer or a hat; equal chance; contact those chosen
+K | the difference between random and non-random samples | equal chance; list needed; quota or snowball; quick; representativeness
+A | Item: Ben studies homeless people. He asks one man, who introduces him to four of his friends. ~ why Ben uses this sample and one problem with it. | snowball; no list; trust; friends may be alike; not representative
+A | Item: A sociologist joins a gang without saying who she is. ~ one ethical and one practical problem. | ethical: deception, no consent; practical: danger, hard to take notes or to leave
+C2 | A researcher sends out 400 questionnaires, and 100 come back. Work out the response rate and say why it matters. | 25%; three quarters didn't answer, so the sample may not be representative
+C2 | A factory has 600 workers: 450 men and 150 women. A sample has 20 men and 20 women. Is it representative by gender? | no; women are 25% of the workers but 50% of the sample
+E | practical issues matter more than ethical issues when choosing a method | time, cost, access; Against: harm, law, consent; both limit; theory too; Conclusion
+E | sociologists should never study people in secret | consent, privacy, danger; Against: only way for some groups, natural behaviour; Conclusion
+E | small samples are useless | can't generalise; Against: depth, validity, Willis; depends on aim; Conclusion
+## cards
+What is the difference between an aim and a hypothesis? ~~ An aim says what you want to find out. A hypothesis is a statement that you test.
+What is a sampling frame? ~~ A list from which the sample is chosen, such as a school register.
+What are the main types of sample? ~~ Random, systematic, stratified, quota and snowball.
+What are the main ethical rules in research? ~~ Informed consent, no harm, confidentiality, no deception, right to withdraw.
+What is a pilot study for? ~~ To test the method on a small scale and correct problems.
+What is a gatekeeper? ~~ Someone who controls access to a group, such as a head teacher.

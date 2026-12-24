@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 3.2 — Processes inside Schools</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Processes inside Schools</h1>
+<p class="spec-ref">AQA GCSE Sociology (8192) &mdash; Paper 1: Education</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why does a pupil do well or badly? Part of the answer lies <strong>inside</strong> the school: in labels, sets, friends and the way the school is run. This topic also covers the government <strong>policies</strong> that shape schools.</p>
+
+<h2>1. Labelling</h2>
+
+<div class="definition">
+    <strong>Labelling</strong> means judging a person and treating them according to that judgement.
+</div>
+
+<p><strong>David Hargreaves</strong> studied how teachers form opinions about pupils. They notice things such as appearance, behaviour and how hard a pupil works. Pupils who <strong>stand out</strong> are soon given a label, such as "bright" or "trouble-maker".</p>
+
+<h3>The self-fulfilling prophecy</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The self-fulfilling prophecy" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="sg_sfp" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Label</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Teacher makes</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">a judgement</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Treatment</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Pupil is treated</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">differently</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#sg_sfp)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Self-image</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Pupil accepts</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the label</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#sg_sfp)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Result</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">The label</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">comes true</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#sg_sfp)"/>
+</svg></div>
+
+<ol>
+    <li>A teacher <strong>labels</strong> a pupil.</li>
+    <li>The teacher <strong>treats</strong> the pupil differently, for example with easier work.</li>
+    <li>The pupil begins to <strong>believe</strong> the label.</li>
+    <li>The pupil <strong>behaves</strong> in this way, so the label seems to be true.</li>
+</ol>
+
+<p><strong>Rosenthal and Jacobson</strong> (1968) tested this in an American school. They told teachers that some children would soon make great progress. In fact, the names had been chosen at <strong>random</strong>. Many of these children did improve.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Shows that <strong>teachers</strong> matter</td><td>Pupils can <strong>reject</strong> a label and prove it wrong</td></tr>
+    <tr><td>Explains differences within <strong>one</strong> school</td><td>Says little about <strong>poverty</strong> at home</td></tr>
+</table>
+
+<h2>2. Grouping by ability</h2>
+
+<table>
+    <tr><th></th><th>Meaning</th><th>For</th><th>Against</th></tr>
+    <tr><td><strong>Streaming</strong></td><td>One ability group for <strong>all</strong> subjects</td><td>Pupils work at a similar <strong>speed</strong></td><td>Low streams feel like <strong>failures</strong></td></tr>
+    <tr><td><strong>Setting</strong></td><td>Groups for <strong>each</strong> subject</td><td>Fits pupils' <strong>different</strong> strengths</td><td>Can still <strong>label</strong></td></tr>
+    <tr><td><strong>Mixed ability</strong></td><td><strong>All</strong> abilities together</td><td>No labels, pupils help each other</td><td>Harder to <strong>teach</strong></td></tr>
+</table>
+
+<p>(<strong>Banding</strong> is similar to streaming, but the groups are larger.)</p>
+
+<h3>Ball: Beachside Comprehensive</h3>
+
+<p><strong>Stephen Ball</strong> studied a comprehensive school. Pupils were put in three <strong>bands</strong>.</p>
+
+<ul>
+    <li>Band <strong>one</strong> was seen as hard-working. Band <strong>two</strong> was seen as difficult.</li>
+    <li>Pupils in band two had behaved well at first. Their behaviour got <strong>worse</strong>, because teachers expected it.</li>
+    <li>The bands were linked to <strong>class</strong>. More working-class children were in the lower ones.</li>
+    <li>When the school changed to <strong>mixed-ability</strong> classes, behaviour improved. But teachers still <strong>labelled</strong> middle-class pupils as brighter.</li>
+</ul>
+
+<h2>3. Pupil subcultures</h2>
+
+<table>
+    <tr><th>Pro-school</th><th>Counter-school (anti-school)</th></tr>
+    <tr><td>Accept the school's <strong>values</strong></td><td><strong>Reject</strong> the school's values</td></tr>
+    <tr><td>Get status from <strong>good marks</strong></td><td>Get status from <strong>breaking rules</strong></td></tr>
+</table>
+
+<h3>Willis: the lads</h3>
+
+<p><strong>Paul Willis</strong> (1977) studied <strong>12</strong> working-class boys at a school in the Midlands.</p>
+
+<ul>
+    <li>They "had a <strong>laff</strong>", broke rules and looked down on pupils who worked hard.</li>
+    <li>They saw school as <strong>useless</strong>, because they expected to do <strong>manual</strong> work.</li>
+    <li>They went into factory jobs, where they behaved in a similar way.</li>
+</ul>
+
+<p>Willis used observation and interviews. His study is <strong>Marxist</strong>, but it shows that pupils aren't simply taught to obey. The boys <strong>chose</strong> to rebel, and yet they still ended up in working-class jobs.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Rich <strong>detail</strong> from the boys themselves</td><td>Only 12 boys, so it can't be <strong>generalised</strong></td></tr>
+    <tr><td>Links school to <strong>work</strong> and class</td><td>Ignores <strong>girls</strong> and pupils who conformed</td></tr>
+</table>
+
+<h2>4. The school as a whole</h2>
+
+<ul>
+    <li><strong>Ethos</strong>: the values and atmosphere of the school.</li>
+    <li><strong>Resources</strong>: teachers, books, buildings.</li>
+    <li><strong>Catchment area</strong>: the area from which the school takes its pupils.</li>
+    <li><strong>Hidden curriculum</strong>: see the topic on the role of education.</li>
+</ul>
+
+<h2>5. Policies: who runs education?</h2>
+
+<table>
+    <tr><th>When?</th><th>Policy</th><th>Effect</th></tr>
+    <tr><td><strong>1944</strong></td><td>Free <strong>secondary</strong> education for all. A test at 11 sent children to a grammar, technical or secondary modern school.</td><td>Many children felt like <strong>failures</strong> at 11</td></tr>
+    <tr><td><strong>From 1965</strong></td><td>Most areas changed to <strong>comprehensives</strong></td><td>All abilities in one school</td></tr>
+    <tr><td><strong>1988</strong></td><td>The <strong>Education Reform Act</strong>: National Curriculum, national tests, more parental choice</td><td>Schools <strong>compete</strong> for pupils</td></tr>
+    <tr><td><strong>Since 2000</strong></td><td><strong>Academies</strong>, and later free schools</td><td>More freedom from the local <strong>council</strong></td></tr>
+    <tr><td><strong>2011</strong></td><td>The <strong>pupil premium</strong></td><td>Extra money for <strong>disadvantaged</strong> pupils</td></tr>
+</table>
+
+<h3>Competition</h3>
+
+<div class="definition">
+    <strong>Marketisation</strong> means that schools compete for pupils and money, like businesses.
+</div>
+
+<p><strong>League tables</strong> compare results, and <strong>Ofsted</strong> inspects schools in England.</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>The <strong>New Right</strong>: competition raises <strong>standards</strong></td><td><strong>Ball</strong>: <strong>middle-class</strong> parents gain most. They know the system and can move or pay for travel.</td></tr>
+    <tr><td>Parents have more <strong>choice</strong></td><td>Schools may avoid pupils who could lower their <strong>results</strong> (cream-skimming)</td></tr>
+    <tr><td>Bad schools must <strong>improve</strong></td><td>Popular schools get more money, and others fall <strong>behind</strong></td></tr>
+</table>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark question on an item.</p>
+
+<p><em>Item: Kim is moved to the bottom set. She tells a friend, "There's no point in trying now." How could the self-fulfilling prophecy affect Kim?</em></p>
+
+<div class="answer">
+    <p>Being in the bottom set works like a label. It tells Kim that she isn't good enough, and her teachers may expect less of her and give her easier work. Her words show that she's started to accept this label. If she stops trying, her results will fall. The label will then seem to be true, although it helped to cause the failure. Ball found something similar in the lower bands at Beachside.</p>
+</div>
+
+<h3>Planning the essay</h3>
+
+<p><strong>Question type:</strong> 12-mark "discuss how far" question.</p>
+
+<div class="answer">
+    <p>For the view that school matters more than home, use labelling, streaming, Ball and Rosenthal and Jacobson. Against it, use money, parents' interest and cultural reasons. In your conclusion, explain how they work <strong>together</strong>: teachers may label pupils because of their class.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>setting</strong> and streaming.</li>
+    <li>Saying that a self-fulfilling prophecy is always <strong>negative</strong>. It can be positive.</li>
+    <li>Mixing up <strong>Ball</strong> (bands, choice) and <strong>Willis</strong> (lads).</li>
+    <li>Forgetting that pupils can <strong>reject</strong> a label.</li>
+</ul>
+
+<div class="exam-tip">Learn the four steps of the self-fulfilling prophecy. You can use them for school <strong>and</strong> for crime.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain labelling and the self-fulfilling prophecy?</li>
+    <li>Can you compare streaming, setting and mixed-ability teaching?</li>
+    <li>Can you describe Ball's and Willis's studies?</li>
+    <li>Can you explain the changes of 1944, 1988 and since 2000?</li>
+    <li>Can you argue for and against competition between schools?</li>
+</ul>
+
+</div>
+</body>
+</html>

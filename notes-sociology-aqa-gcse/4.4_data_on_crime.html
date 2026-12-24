@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.4 — Data on Crime</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.4 Data on Crime</h1>
+<p class="spec-ref">AQA GCSE Sociology (8192) &mdash; Paper 2: Crime and deviance</p>
+
+<h2>What this topic covers</h2>
+
+<p>How much crime <strong>is</strong> there? Nobody knows exactly. This topic compares the main <strong>sources</strong> and shows how the <strong>media</strong> can change the way we see crime.</p>
+
+<h2>1. Three sources</h2>
+
+<table>
+    <tr><th>Source</th><th>Who is asked?</th><th>What does it show?</th></tr>
+    <tr><td><strong>Police-recorded crime</strong></td><td>The <strong>police</strong></td><td>Crimes that are reported <strong>and</strong> recorded</td></tr>
+    <tr><td><strong>Victim surveys</strong></td><td>A sample of the <strong>public</strong></td><td>Crimes that people have <strong>suffered</strong></td></tr>
+    <tr><td><strong>Self-report studies</strong></td><td>A sample, often <strong>young</strong> people</td><td>Crimes that people have <strong>committed</strong></td></tr>
+</table>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="How crimes disappear from the figures" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="sg_fig" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="85.25" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Committed</text><text x="85.25" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">All crimes</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Noticed</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Some are</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">never seen</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#sg_fig)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Reported</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Many are not</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">reported</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#sg_fig)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Recorded</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Police may not</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">record them</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#sg_fig)"/>
+</svg></div>
+
+<h2>2. Police-recorded crime</h2>
+
+<p>A crime appears in the figures only if three things happen:</p>
+
+<ol>
+    <li>Someone <strong>notices</strong> it.</li>
+    <li>Someone <strong>reports</strong> it to the police.</li>
+    <li>The police <strong>record</strong> it.</li>
+</ol>
+
+<div class="definition">
+    The <strong>dark figure</strong> is all the crime that isn't reported or recorded.
+</div>
+
+<h3>Why don't people report crime?</h3>
+
+<table>
+    <tr><th>Reason</th><th>Example</th></tr>
+    <tr><td><strong>Fear</strong></td><td>A victim of domestic violence is afraid of the partner</td></tr>
+    <tr><td><strong>Shame</strong></td><td>A victim of sexual assault</td></tr>
+    <tr><td><strong>Too small</strong></td><td>An old phone is stolen</td></tr>
+    <tr><td><strong>No trust</strong></td><td>"The police won't do anything"</td></tr>
+    <tr><td>They <strong>know</strong> the offender</td><td>It was a friend or relative</td></tr>
+    <tr><td>They don't <strong>know</strong> about it</td><td>A customer was cheated by a company</td></tr>
+</table>
+
+<p>Car theft is usually reported, because victims want money from the <strong>insurance</strong>.</p>
+
+<h3>Why do the police not record everything?</h3>
+
+<p>It may seem <strong>minor</strong>, there may be no <strong>evidence</strong>, or the victim may change their mind. Officers also have to decide what's most <strong>important</strong>.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Published <strong>regularly</strong>, easy to get</td><td>The <strong>dark figure</strong></td></tr>
+    <tr><td>Good for <strong>serious</strong> crimes such as murder</td><td><strong>Rules</strong> for counting change</td></tr>
+    <tr><td>Show <strong>trends</strong></td><td>Show what the <strong>police</strong> do as well as what criminals do</td></tr>
+</table>
+
+<h2>3. Victim surveys</h2>
+
+<p>The <strong>Crime Survey for England and Wales</strong> interviews tens of thousands of people each year. They're asked about crimes in the last <strong>12 months</strong>, whether they reported them or not.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Includes <strong>unreported</strong> crime</td><td>People <strong>forget</strong> or get dates wrong</td></tr>
+    <tr><td><strong>Same method</strong> over time, so good for trends</td><td>No <strong>murder</strong>, no crimes without a direct victim (such as drugs)</td></tr>
+    <tr><td><strong>Large</strong> sample</td><td>Leaves out groups such as <strong>homeless</strong> people</td></tr>
+</table>
+
+<h2>4. Self-report studies</h2>
+
+<p>People tick crimes that they've committed, usually without giving their name.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Shows <strong>hidden</strong> crime</td><td>People may <strong>lie</strong> or boast</td></tr>
+    <tr><td>Shows that <strong>many</strong> ordinary people have broken the law</td><td>Serious criminals rarely <strong>answer</strong></td></tr>
+</table>
+
+<p>They suggest that <strong>middle-class</strong> people and <strong>women</strong> commit more crime than police figures show.</p>
+
+<h2>5. Why do the figures change?</h2>
+
+<p>A rise in recorded crime may mean:</p>
+
+<ul>
+    <li>more crime, <strong>or</strong></li>
+    <li>more <strong>reporting</strong>, for example after a campaign</li>
+    <li>better <strong>recording</strong> by the police</li>
+    <li>a new <strong>law</strong></li>
+    <li>more police <strong>officers</strong> in an area</li>
+</ul>
+
+<div class="exam-tip">Never write "crime rose" when you only know that <strong>recorded</strong> crime rose.</div>
+
+<h3>What do sociologists say?</h3>
+
+<ul>
+    <li><strong>Interactionists</strong>: figures are <strong>socially constructed</strong>. They depend on what victims and the police decide.</li>
+    <li><strong>Marxists</strong>: the figures make crime look like a <strong>working-class</strong> problem and leave out crimes by companies.</li>
+    <li><strong>Feminists</strong>: violence against <strong>women</strong> is hidden.</li>
+</ul>
+
+<h2>6. The media and crime</h2>
+
+<h3>What gets into the news?</h3>
+
+<p><strong>News values</strong> decide. Shocking, violent and unusual stories <strong>sell</strong>. Everyday theft and company fraud are rarely shown. So people may think that violent crime is more common than it is.</p>
+
+<h3>Moral panics</h3>
+
+<div class="definition">
+    A <strong>moral panic</strong> is an exaggerated public reaction to a group or a type of behaviour, driven by the media.
+</div>
+
+<p><strong>Stanley Cohen</strong> studied the <strong>Mods and Rockers</strong>, two youth groups. In <strong>1964</strong>, there were some small fights at seaside towns such as Clacton. Newspapers wrote as if whole towns had been destroyed.</p>
+
+<table>
+    <tr><th>Step</th><th>What happens?</th></tr>
+    <tr><td><strong>1</strong></td><td>A small <strong>event</strong></td></tr>
+    <tr><td><strong>2</strong></td><td>The media <strong>exaggerate</strong> and use stereotypes</td></tr>
+    <tr><td><strong>3</strong></td><td>The group becomes a <strong>folk devil</strong></td></tr>
+    <tr><td><strong>4</strong></td><td>The public is <strong>worried</strong> and wants action</td></tr>
+    <tr><td><strong>5</strong></td><td>The police <strong>arrest</strong> more people</td></tr>
+    <tr><td><strong>6</strong></td><td>More arrests seem to <strong>prove</strong> the story. Others join the group. This is <strong>deviancy amplification</strong>.</td></tr>
+</table>
+
+<p><strong>Criticism:</strong> sometimes the fear is based on a <strong>real</strong> problem. And today, people can answer back on social media.</p>
+
+<div class="definition">
+    <strong>Scapegoating</strong> means blaming a group for problems that it didn't cause.
+</div>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark question on an item.</p>
+
+<p><em>Item: "Teenage gangs rule our streets!" says a headline after one fight. A week later, the police send extra patrols, and arrests of teenagers rise. How does the item show a moral panic?</em></p>
+
+<div class="answer">
+    <p>The newspaper exaggerates. There was one fight, but the headline says that gangs rule the streets. Teenagers become folk devils, a group that is seen as a threat. The police react with extra patrols, so they find and arrest more teenagers. The higher number of arrests then seems to prove that the headline was right. Stanley Cohen called this process deviancy amplification.</p>
+</div>
+
+<h3>Planning the essay</h3>
+
+<p><strong>Question type:</strong> 12-mark "discuss how far" question.</p>
+
+<div class="answer">
+    <p>For the view that crime statistics are useless, use the dark figure, labelling and the Marxist view. Against it, say that they show trends and are quite good for serious crime. In your conclusion, suggest using police figures <strong>together</strong> with victim surveys.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>victim</strong> surveys and <strong>self-report</strong> studies.</li>
+    <li>Mixing up <strong>Stanley</strong> Cohen (moral panics) and <strong>Albert</strong> Cohen (status frustration).</li>
+    <li>Thinking that the dark figure means crime at <strong>night</strong>.</li>
+    <li>Saying that statistics are simply <strong>wrong</strong>. Say what they show and what they miss.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the dark figure?</li>
+    <li>Can you give a strength and a weakness of all three sources?</li>
+    <li>Can you give four reasons why crimes aren't reported?</li>
+    <li>Can you explain a moral panic with the Mods and Rockers?</li>
+    <li>Can you explain why recorded crime can rise when real crime doesn't?</li>
+</ul>
+
+</div>
+</body>
+</html>

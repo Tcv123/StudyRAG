@@ -550,6 +550,16 @@ const EXAM_DATES = {
     { paper: 'Component 01 — Studies and Applications in Psychology 1', date: '2027-05-10', time: 'PM', duration: '1h 30m' },
     { paper: 'Component 02 — Studies and Applications in Psychology 2', date: '2027-05-17', time: 'PM', duration: '1h 30m' },
   ],
+  // AQA 8192, from the final summer 2027 timetable.
+  'Sociology_AQA|gcse': [
+    { paper: 'Paper 1 — The Sociology of Families and Education', date: '2027-05-11', time: 'PM', duration: '1h 45m' },
+    { paper: 'Paper 2 — The Sociology of Crime and Deviance and Social Stratification', date: '2027-05-18', time: 'PM', duration: '1h 45m' },
+  ],
+  // Eduqas C200, from the final summer 2027 timetable.
+  'Sociology_Eduqas|gcse': [
+    { paper: 'Component 1 — Understanding Social Processes', date: '2027-05-11', time: 'PM', duration: '1h 45m' },
+    { paper: 'Component 2 — Understanding Social Structures', date: '2027-05-18', time: 'PM', duration: '1h 45m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

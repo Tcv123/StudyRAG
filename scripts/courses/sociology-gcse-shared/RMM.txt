@@ -1,0 +1,95 @@
+# Questionnaires, interviews, observation, mixed methods (a e)
+## green
+What is "primary" data? | Data that researchers collect themselves | Data that other people have already collected | Data that is only about young children | Data that comes from government figures
+What is "quantitative" data? | Data in the form of numbers | Data in the form of words | Data in the form of pictures | Data in the form of diaries
+What is "qualitative" data? | Data in the form of words and descriptions | Data in the form of numbers and percentages | Data that is of a very high quality | Data that comes only from a census
+What does "reliable" mean in research? | If it's repeated, the results will be similar | If it's repeated, the results will be different | The results give a true picture of people's lives | The results are easy to read and to understand
+What does "valid" mean in research? | The results give a true picture of what is studied | The results are the same every time it is repeated | The results are published by the government | The results come from a very large group of people
+What is a "questionnaire"? | A list of written questions for people to answer | A long talk between a researcher and one person | A way of watching people in their daily life | A list of names from which a sample is chosen
+What is a "closed" question? | One with a fixed choice of answers | One that people answer in their own words | One that nobody is allowed to answer | One that is asked at the end of a study
+What is an "open" question? | One that people answer in their own words | One that has only "yes" or "no" as an answer | One that is printed on the first page | One that everyone can see online
+What is a "structured" interview? | One with a fixed list of questions in a fixed order | One that is like a free and relaxed conversation | One with several people talking at the same time | One that takes place in a building with an interviewer
+What is an "unstructured" interview? | One that is like a conversation, with few fixed questions | One that has a fixed list of questions in a fixed order | One in which people write their answers on a form | One in which the interviewer isn't allowed to speak
+What is a "semi-structured" interview? | One with set questions that also allows follow-up questions | One in which half of the questions are never asked | One in which the questions are sent out by post | One with only two people from each target group
+What is a "focus group" or group interview? | Several people discuss a topic together | One person answers questions on the phone | Several researchers watch a single person | One person looks closely at a photograph
+What is "participant" observation? | The researcher joins in with the group | The researcher watches without joining in | The researcher reads what others have written | The researcher asks questions in a letter
+What is "non-participant" observation? | The researcher watches without joining in | The researcher joins in with the group | The researcher isn't in the same country | The researcher studies only official figures
+What is "covert" observation? | People don't know that they're being studied | People know that they're being studied | People are studied for one hour only | People are studied from a long way away
+What is "overt" observation? | People know that they're being studied | People don't know that they're being studied | People are studied at night only | People are studied without being seen
+What is the "observer effect"? | People change their behaviour because they're being watched | The researcher becomes tired after watching for a long time | The researcher sees only the people who are close by | People watch the researcher instead of doing their job
+What is "interviewer bias"? | The interviewer influences the answers | The interviewer asks too few people | The interviewer has a list of names | The interviewer writes a long report
+What is a "longitudinal" study? | A study of the same people over a long time | A study of a very long street in one day | A study with a very long questionnaire | A study of people who live far away
+What is "triangulation" or using "mixed methods"? | Using more than one method in the same study | Asking the same question exactly three times | Choosing three people from each social class | Drawing the results in the shape of a triangle
+## amber
+A researcher wants numbers from 2,000 people quickly and cheaply. Which method is best? | A questionnaire with closed questions | Unstructured interviews | Participant observation | Group interviews
+A researcher wants to understand how victims of abuse feel. Which method is best? | Unstructured interviews | A postal questionnaire with closed questions | Official statistics | Non-participant observation
+Why are structured interviews reliable? | Everyone is asked the same questions in the same way | Everyone is asked different questions about different topics | The interviewer can change the questions at any time | The interviewer becomes a friend of each person
+Why may unstructured interviews be more valid? | People can explain what they mean in their own words | People can tick only the boxes that they're shown | People are asked the same questions in the same order | People's answers can be put into a graph at once
+What is a problem with postal questionnaires? | Many people don't send them back | They cost more than any other method | They need a trained interviewer in each home | They can be answered by only a few people
+What is an advantage of closed questions? | The answers are easy to count and compare | The answers show people's feelings in depth | The answers are always completely honest | The answers can include points that nobody expected
+"You agree that teenagers are lazy, don't you?" What is wrong with this question? | It's a leading question | It's an open question | It's an ethical question | It's a random question
+"How often do you drink and smoke?" What is wrong with this question? | It asks about two things at once | It asks about a topic that nobody knows | It asks for a number and not for words | It asks people to choose from a list
+Why might people give false answers in a face-to-face interview? | They want to look good to the interviewer | They can't see or hear the interviewer | They don't know that they're in an interview | They're always paid for the wrong answer
+What is an advantage of participant observation? | The researcher can understand the group from the inside | The researcher can study thousands of people at once | The researcher can repeat it in the same way | The researcher can finish it in a few minutes
+What is a danger of participant observation? | The researcher may become too involved to be objective | The researcher may never meet anyone from the group | The researcher may collect too many numbers | The researcher may finish the study much too early
+Why might a researcher choose covert observation of a gang? | The gang wouldn't agree or would act differently | The gang has asked for a study of its members | It's the only method that needs no preparation | It's the method that has the fewest ethical problems
+What is an advantage of overt observation? | The researcher can ask questions and take notes openly | The researcher can be sure that nobody changes behaviour | The researcher doesn't need permission from anybody | The researcher doesn't have to be in the same place
+An inspector sits in a classroom, and pupils behave better than usual. What is this? | The observer effect | A pilot study | A leading question | A quota sample
+What is a problem with longitudinal studies? | Some people drop out over the years | Nobody can see how people change | They give only a snapshot of one day | They're always finished too quickly
+What is a strength of a longitudinal study? | It shows how people's lives change over time | It gives results within a few days of the start | It costs less than any other type of research | It doesn't need the same people to take part
+Why do sociologists combine a survey with interviews? | They get both patterns and explanations | They get fewer data and fewer results | They need to ask no people at all | They want to prove that surveys don't work
+What is an advantage of a group interview? | People may be more relaxed and give each other ideas | People will always tell their most private secrets | People can't be influenced by what the others say | People's answers can be counted more easily
+Which problem might come up in a group interview? | One person may talk most of the time | Nobody in the group can hear the others | The researcher can't be in the same room | Each person has to fill in a long form
+Which data would a researcher get from the question "Why did you leave school?" | Qualitative | Quantitative | Statistical | Secondary
+## red
+Why is there often a trade-off between reliability and validity? | Fixed questions can be repeated but give less depth | Fixed questions give more depth but can't be repeated | Free conversations can be repeated but give less depth | Free conversations are both valid and easy to repeat
+A researcher spends a year in a street gang. Why can't the study be checked by others? | Nobody can repeat the same situation in the same way | Nobody is allowed to read a report about a gang | Everybody can repeat the study with a questionnaire | Everybody who was in the gang will agree with the report
+Two methods give different answers about how often men do housework. What should the researcher do? | Ask why they differ, for example because people exaggerate | Throw away both answers and give up on the whole topic | Keep the answer that fits the hypothesis better | Add up the two answers and publish the total
+Why might the gender or ethnicity of an interviewer matter? | People may answer more openly with someone like themselves | People always give the same answers, whoever asks them | People can take part only if the interviewer is a woman | People may not be interviewed by someone like themselves
+Which study would have high reliability but might lack validity? | 1,000 people tick boxes about whether they've ever stolen anything | A researcher lives with a family for a year and takes notes each day | Ten people talk freely about their childhood for two hours each | A researcher joins a group of shoplifters in secret and listens to them
+A researcher observes one class for a week. Which claim goes too far? | All teachers in Britain treat boys and girls differently | This teacher asked boys more questions than girls | In these lessons, girls put up their hands more often | The pupils may have behaved differently because of the observer
+Why might an interactionist reject a questionnaire? | It forces people's ideas into the researcher's categories | It lets people describe their world in their own words | It takes far too long to collect the data from each person | It gives too much detail about each person's private life
+Why might a positivist (someone who wants sociology to be like science) prefer surveys? | They produce numbers that can be compared and checked | They show the feelings of a small group in great depth | They allow the researcher to become a part of the group | They can't be repeated, so each one of them is special
+What is the best reason for doing overt rather than covert observation in a hospital? | Patients have a right to know and to refuse | Patients will behave in the same way in both cases | Covert observation is always more expensive | Covert observation can't be carried out by nurses
+A questionnaire asks, "Do you exercise regularly?" Why might the answers not be valid? | People may understand "regularly" in different ways | People can't be asked about their free time | The question can be answered with "yes" or "no" | The same question is put to everyone in the sample
+## w-green
+D | qualitative data | data in the form of words; that show feelings, meanings or opinions in depth
+D | participant observation | a method in which the researcher joins a group; and takes part in its activities
+K | the main features of an unstructured interview | like a conversation; few fixed questions; open answers; qualitative; follow up; time-consuming
+X | one advantage of questionnaires | cheap; many people; numbers; reliable; anonymous; explained
+## w-amber
+R | reason(s) why a sociologist may choose unstructured interviews | depth; sensitive topic; trust; validity; new ideas; follow up
+A | Item: A sociologist wants to find out how nurses treat elderly patients on a hospital ward. She plans to watch them openly for a week. ~ one advantage and one disadvantage of this method. | advantage: sees real behaviour, not only what nurses say; disadvantage: observer effect, nurses kinder; or only one week and ward
+X | one disadvantage of covert participant observation | no consent; danger; notes; too involved; can't repeat
+C2 | In a questionnaire, 85% of teachers said that they treat all pupils equally. In lessons, an observer saw that boys got 62% of the attention. What does this suggest? | answers may not be valid; observation shows what happens; boys got more than half of the attention
+## w-red
+E | interviews are the best method for studying families | depth, feelings, trust; Against: bias, time, small samples; surveys, observation; mixed; Conclusion
+E | observation gives the truest picture of social life | real behaviour, inside view; Against: observer effect, bias, ethics, small; Conclusion
+## practice
+D | quantitative data | data in the form of numbers; for example, percentages
+D | reliability | research is reliable if it can be repeated; and gives similar results
+D | validity | research is valid if it gives a true picture of what it studies
+D | covert observation | observation in which people don't know that they're being studied
+D | a longitudinal study | research that follows the same group of people over many years
+R | reason(s) why people may not tell the truth in a survey | embarrassed; want to look good; forget; don't care; fear
+R | reason(s) why a sociologist may use more than one method | check results; numbers and depth; balance weaknesses; fuller picture
+R | way(s) in which an interviewer can affect the answers | age, gender or ethnicity; tone; leading questions; body language; status
+X | one difference between structured and unstructured interviews | fixed questions; order; data; reliability and validity; example
+X | one advantage of overt observation | consent; notes; questions; safer; explained
+X | one disadvantage of closed questions | limited answers; no reasons; may not fit; less valid
+K | how to plan a good questionnaire | clear words; no leading questions; short; closed and open; pilot; consent
+K | the different types of observation | participant or non-participant; overt or covert; example; a strength of one
+A | Item: Researchers followed 700 children from birth to the age of 30. By the end, 450 were still taking part. ~ one strength and one weakness of this study. | strength: shows change over time and links to childhood; weakness: 250 dropped out, so less representative
+A | Item: A male teacher interviews girls at his own school about sexism. ~ why the answers might not be valid. | he's a man and a teacher; power; girls may be afraid or polite; use an outsider or a woman
+C2 | A survey of 500 people had 60% women. How many men took part? Say whether this matters. | 200 men; women are over-represented, as they're about half of the population
+C2 | In an interview study with 12 people, 9 said that they felt lonely. Can the researcher say that 75% of people in Britain are lonely? | no; 9 of 12 is 75%, but the sample is too small and may not be representative
+E | questionnaires are the best way to study crime | many people, anonymous, victims; Against: lies, no depth, hard groups; other methods; Conclusion
+E | qualitative research is more useful than quantitative research | meanings, validity; Against: patterns, reliability, generalise; both; Conclusion
+E | sociologists should always use more than one method | check, fuller; Against: time, cost, skills; depends on aim; Conclusion
+## cards
+What is the difference between reliability and validity? ~~ Reliable: you'd get similar results again. Valid: it gives a true picture.
+What is the difference between quantitative and qualitative data? ~~ Quantitative: numbers. Qualitative: words, feelings and meanings.
+What is the difference between overt and covert observation? ~~ Overt: people know about it. Covert: they don't.
+What is the observer effect? ~~ People change their behaviour because they know that they're being watched.
+What is triangulation? ~~ Using two or more methods to check the results.
+What is a leading question? ~~ One that pushes people towards a certain answer.

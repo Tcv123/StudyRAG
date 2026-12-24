@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 4.3 — Secondary Data and Interpreting Data</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.3 Secondary Data and Interpreting Data</h1>
+<p class="spec-ref">Eduqas GCSE Sociology (C200) &mdash; Both components: Research methods</p>
+
+<h2>What this topic covers</h2>
+
+<p>Sociologists don't always collect their own data. They also use <strong>secondary data</strong>, which already exists. In the exam, you'll also have to <strong>read</strong> tables, graphs and short texts.</p>
+
+<h2>1. Primary or secondary?</h2>
+
+<table>
+    <tr><th></th><th>Primary</th><th>Secondary</th></tr>
+    <tr><td><strong>Who collected it?</strong></td><td>The <strong>researcher</strong></td><td><strong>Someone else</strong></td></tr>
+    <tr><td><strong>Examples</strong></td><td>Interviews, questionnaires, observation</td><td>Official statistics, diaries, newspapers, earlier studies</td></tr>
+    <tr><td><strong>For</strong></td><td>Fits the <strong>aim</strong> exactly</td><td><strong>Cheap</strong>, quick, and often the only way to study the <strong>past</strong></td></tr>
+    <tr><td><strong>Against</strong></td><td>Takes <strong>time</strong> and money</td><td>Was made for another <strong>purpose</strong></td></tr>
+</table>
+
+<h2>2. Quantitative secondary data</h2>
+
+<div class="definition">
+    <strong>Official statistics</strong> are figures that the government collects, such as the birth rate, exam results or crime figures.
+</div>
+
+<p>The <strong>census</strong> asks <strong>every</strong> household in the country a set of questions every <strong>ten</strong> years (the last ones were in 2021 in England and Wales and in 2022 in Scotland).</p>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td><strong>Cheap</strong> or free, already available</td><td>Many events are never <strong>reported</strong>, such as domestic violence</td></tr>
+    <tr><td>Cover a <strong>large</strong> number of people</td><td>The state's <strong>definitions</strong> may not suit the study, and they can <strong>change</strong></td></tr>
+    <tr><td>Collected <strong>regularly</strong>, so they show trends</td><td>Give no <strong>reasons</strong> or feelings</td></tr>
+    <tr><td>Often <strong>reliable</strong></td><td>May be <strong>political</strong>: governments like good figures</td></tr>
+</table>
+
+<p><strong>Marxists</strong> and <strong>feminists</strong> add that statistics may serve those in <strong>power</strong>, for example if women's unpaid work isn't counted.</p>
+
+<h2>3. Qualitative secondary data</h2>
+
+<table>
+    <tr><th>Source</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Diaries and letters</strong></td><td>Real <strong>thoughts</strong> at the time</td><td>One person may not be <strong>typical</strong></td></tr>
+    <tr><td><strong>Autobiographies</strong></td><td>Detail of a <strong>life</strong></td><td>Written to be <strong>read</strong>, so may be polished</td></tr>
+    <tr><td><strong>Newspapers, TV, online media</strong></td><td>Show <strong>attitudes</strong> of the time</td><td><strong>Bias</strong>: they want to sell</td></tr>
+    <tr><td><strong>Earlier studies</strong></td><td>Save <strong>time</strong></td><td>May be out of <strong>date</strong></td></tr>
+</table>
+
+<h3>Four questions for every document</h3>
+
+<ol>
+    <li><strong>Who</strong> wrote it?</li>
+    <li><strong>Why</strong>, and for whom?</li>
+    <li>Is it <strong>typical</strong>?</li>
+    <li>Can we <strong>trust</strong> it?</li>
+</ol>
+
+<h3>Content analysis</h3>
+
+<div class="definition">
+    <strong>Content analysis</strong> turns media into numbers. You choose categories and <strong>count</strong>.
+</div>
+
+<p>Example: count how often men and women do housework in 100 adverts. It's cheap and can be repeated. But two researchers may <strong>judge</strong> the same picture differently.</p>
+
+<h2>4. How to read data</h2>
+
+<h3>A method for tables and graphs</h3>
+
+<ol>
+    <li>Read the <strong>title</strong>, the date and the <strong>units</strong> (%, thousands?).</li>
+    <li>Find the <strong>highest</strong> and the lowest figures.</li>
+    <li>Look for the <strong>trend</strong>: up, down, or no change?</li>
+    <li>Look for <strong>exceptions</strong>.</li>
+    <li>Give <strong>figures</strong> as evidence.</li>
+</ol>
+
+<h3>Practice</h3>
+
+<table>
+    <tr><th>Year</th><th>Married couples</th><th>Cohabiting couples</th></tr>
+    <tr><td>2000</td><td>75%</td><td>12%</td></tr>
+    <tr><td>2010</td><td>70%</td><td>18%</td></tr>
+    <tr><td>2020</td><td>66%</td><td>23%</td></tr>
+</table>
+
+<p>(Invented figures for practice.)</p>
+
+<div class="answer">
+    <p>The share of married couples fell from 75% to 66%, a fall of 9 percentage points. In the same period, cohabiting couples rose by 11 points, from 12% to 23%. But married couples were still by far the largest group in 2020.</p>
+</div>
+
+<h3>Useful sums</h3>
+
+<table>
+    <tr><th>Task</th><th>How?</th><th>Example</th></tr>
+    <tr><td><strong>Percentage</strong></td><td>Part ÷ whole × 100</td><td>12 of 30 = <strong>40%</strong></td></tr>
+    <tr><td><strong>Percentage change</strong></td><td>Change ÷ old number × 100</td><td>From 200 to 150: 50 ÷ 200 = a fall of <strong>25%</strong></td></tr>
+    <tr><td><strong>Percentage points</strong></td><td>Take one percentage from the other</td><td>From 40% to 50% = <strong>10 points</strong></td></tr>
+</table>
+
+<h3>Correlation isn't cause</h3>
+
+<div class="definition">
+    A <strong>correlation</strong> means that two things change <strong>together</strong>. This doesn't prove that one <strong>causes</strong> the other.
+</div>
+
+<p>Ice cream sales and burglaries both rise in summer. Ice cream doesn't cause crime. Warm weather affects <strong>both</strong>: people go out and leave windows open.</p>
+
+<h3>Tricks to look out for</h3>
+
+<ul>
+    <li>An axis that doesn't start at <strong>0</strong> makes small changes look big.</li>
+    <li>"Crime <strong>doubles</strong>" may mean from 2 cases to 4.</li>
+    <li>Three <strong>examples</strong> in a newspaper aren't a trend.</li>
+</ul>
+
+<h2>5. Using data in each topic</h2>
+
+<table>
+    <tr><th>Topic</th><th>Useful source</th><th>What to remember</th></tr>
+    <tr><td><strong>Families</strong></td><td>Divorce figures</td><td>They leave out <strong>separations</strong> and empty-shell marriages</td></tr>
+    <tr><td><strong>Education</strong></td><td>Exam results</td><td>Free school meals are only a rough measure of <strong>class</strong></td></tr>
+    <tr><td><strong>Crime</strong></td><td>Police figures and victim surveys</td><td>The <strong>dark figure</strong></td></tr>
+    <tr><td><strong>Inequality</strong></td><td>Income figures</td><td>Depends on how <strong>poverty</strong> is defined</td></tr>
+</table>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark question on an item.</p>
+
+<p><em>Item: For a study of family life in 1900, a sociologist reads the diary of a rich lawyer's wife. Give one strength and one weakness of this source.</em></p>
+
+<div class="answer">
+    <p>One strength is that the diary shows what this woman thought and did at the time. Nobody from 1900 is alive to be interviewed, so personal documents are one of the few ways to learn about private life. One weakness is that she isn't typical. She was rich and probably had servants, so her diary can't tell us how working-class families lived.</p>
+</div>
+
+<h3>Planning the essay</h3>
+
+<p><strong>Question type:</strong> 15-mark "do you agree" question.</p>
+
+<div class="answer">
+    <p>For the view that official statistics give a true picture, use their size, regular collection and trends. Against it, use the dark figure of crime, changing definitions and the Marxist view. Finish with a judgement: they're a good start, but they need to be used with other data.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that secondary data is <strong>less important</strong>. "Secondary" means that someone else collected it.</li>
+    <li>Writing "it rose by 10%" when you mean <strong>10 percentage points</strong>.</li>
+    <li>Describing data without giving any <strong>figures</strong>.</li>
+    <li>Turning a <strong>correlation</strong> into a cause.</li>
+</ul>
+
+<div class="exam-tip">For two marks on data, give <strong>one</strong> clear point and the <strong>figures</strong> that support it.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain primary and secondary data?</li>
+    <li>Can you give three strengths and three weaknesses of official statistics?</li>
+    <li>Can you ask the four questions about a document?</li>
+    <li>Can you work out a percentage change?</li>
+    <li>Can you explain why a correlation isn't a cause?</li>
+</ul>
+
+</div>
+</body>
+</html>

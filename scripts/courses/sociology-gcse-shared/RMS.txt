@@ -1,0 +1,95 @@
+# Official statistics, documents, interpreting data (a e)
+## green
+What is "secondary" data? | Data that already exists and was collected by others | Data that a researcher collects for the first time | Data that is less important than all other data | Data that comes only from secondary schools
+What are "official statistics"? | Figures collected by the government | Figures collected by a school class | Opinions printed in a newspaper | Stories told by family members
+What is the "census"? | A survey of all households in the country every ten years | A survey of a few hundred voters before each election | A yearly count of all the crimes known to the police | A weekly list of all the people who have lost a job
+Which of these is a "personal document"? | A diary | A census form | A crime table | A school league table
+Which of these is a secondary source? | A newspaper article | The researcher's own interview | The researcher's own questionnaire | The researcher's own observation
+What is "content analysis"? | Counting how often something appears in the media | Asking people whether they're content with their life | Watching a group of people in their daily life | Finding the number of pages in a very long book
+What is a "trend"? | The general direction in which figures change over time | A single figure for one year that stands out | A guess about what people will think next | A list of all the people in a survey
+What is a "percentage"? | A part out of 100 | A part out of 10 | A number bigger than 1,000 | A number that can't change
+Which chart best shows change over many years? | A line graph | A pie chart | A map | A single photo
+Which chart best shows how a whole is divided into parts? | A pie chart | A line graph | A diary | A questionnaire
+Who is responsible for many official statistics in the UK? | The Office for National Statistics | The British Broadcasting Corporation | The National Trust | The Football Association
+What does "correlation" mean? | Two things change together | One thing always causes another | Two people have the same opinion | One thing never changes at all
+What does "causation" mean? | One thing makes another happen | Two things happen by chance | Two numbers are the same | One person studies another
+What does "bias" mean? | A one-sided view | A complete list | A true picture | A large sample
+Which of these is quantitative secondary data? | Unemployment figures | A soldier's letters | A family's photo album | A novel about school life
+Which of these is qualitative secondary data? | A person's autobiography | The birth rate | School exam results | The number of divorces
+What are "historical documents"? | Records from the past, such as letters | New surveys that ask about the present | Predictions about life in the future | Lists of questions for a new interview
+What does "average" (mean) refer to? | The total divided by the number of items | The highest number in the whole set | The lowest number in the whole set | The number that comes first in a list
+What is the "source" of a table? | Where the data comes from | How the data is drawn | Who reads the data | What colour the data is
+Which of these might a researcher find in a school's records? | Attendance figures | Crime in other countries | The price of houses | The age of voters
+## amber
+Why do sociologists use official statistics? | They're cheap, cover many people and show trends | They're expensive, cover few people and show feelings | They explain exactly why each person acted as they did | They're always collected by the sociologists themselves
+What is a disadvantage of official statistics? | They may be defined in a way that doesn't suit the study | They always have to be collected again by the researcher | They cover only a small number of people in one town | They can never be compared from one year to the next
+Unemployment fell when the government changed how it's counted. What does this show? | Definitions affect statistics | Statistics have no use at all | Everyone had found a new job | Governments never collect data
+What is a strength of diaries as a source? | They show a person's thoughts at the time | They show the views of the whole population | They can be turned into percentages at once | They are always written to be published
+What is a weakness of diaries as a source? | The writer may exaggerate or leave things out | The writer always tells the complete truth | They never say anything about daily life | They're always written by the government
+Why should a researcher ask who wrote a document and why? | The writer may have wanted to influence people | The writer must always have been a sociologist | Documents without a writer are always true | Documents can't be read without permission
+How could a sociologist study gender roles in adverts? | By content analysis | By a snowball sample | By a census | By a longitudinal study
+The figure was 40% in 2010 and 50% in 2020. How did it change? | It rose by 10 percentage points | It fell by 10 percentage points | It rose by 50 percentage points | It stayed exactly the same
+In a class of 30, 12 pupils walk to school. What percentage is this? | 40% | 12% | 30% | 25%
+A table shows 200 crimes in 2015 and 150 in 2025. What was the percentage change? | A fall of 25% | A fall of 50% | A rise of 25% | A fall of 75%
+Ice cream sales and burglaries both rise in summer. What is the best explanation? | Warm weather affects both | Ice cream causes burglary | Burglary causes ice cream sales | Neither figure can be true
+What should you look at first in a table? | The title, the units and the date | The smallest number in the last row | The colour of the lines and the paper | The number of pages in the book
+Why are statistics on domestic violence likely to be too low? | Many victims don't report it | Victims report it more than once | It's counted by other countries | It isn't a crime in England
+Which question can official statistics on divorce answer? | How many couples divorced last year? | How do children feel about divorce? | Why did this couple stop talking? | What is a happy marriage like?
+A researcher uses letters from the First World War. What is one problem? | Letters that survived may not be typical | Letters were never written at that time | Letters can only be read by the sender | Letters always contain statistics
+Why is secondary data useful for studying the past? | The people may no longer be alive | The past can be observed directly | People in the past filled in online forms | The past has never been recorded
+Which statement about a line graph is correct? | A steeper line means a faster change | A flat line means a very fast change | The line always goes up over time | The line shows only one person's view
+A website doesn't say where its figures come from. What should a researcher do? | Look for the original source before using them | Use them, because all figures online are checked | Change the figures so that they fit the study | Assume that they were collected by the census
+Which is a benefit of the census? | It covers almost everyone | It takes place every week | It asks for people's life stories | It is answered only by volunteers
+Which is a limitation of the census? | It takes place only once every ten years | It covers only a few hundred people | It's collected by one sociologist | It's kept secret for ever
+## red
+Poor areas have more police and more recorded crime. What can't we conclude for certain? | That people there commit more crime | That more crime was recorded there | That more police worked there | That the areas were described as poor
+Marxists and feminists criticise official statistics. Why? | They may reflect the interests of those in power | They're always collected by Marxists and feminists | They give too much detail about people's feelings | They show only the lives of women and workers
+A newspaper headline says "Crime doubles!" The figure rose from 2 to 4 cases in a village. What's the problem? | The numbers are too small to show a real trend | The figure didn't really double in this case | Villages aren't allowed to report any crime | A headline must always give a percentage
+Which pair of sources would best show both the pattern and the experience of poverty? | Income statistics and people's diaries | Income statistics and unemployment figures | Two different sets of people's diaries | House prices and exam results
+Different researchers count "violent scenes" in the same film and get different totals. What is the problem? | They define violence in different ways | They watched the film at different times | They all used the same clear definition | They were too interested in the film
+"Children who eat dinner with their family get better grades." What else could explain this link? | These families may have more money and time | These families may never eat any dinner at all | Good grades may cause people to be hungry | The dinners may contain the exam answers
+Why might a rise in recorded hate crime not mean more hate crime? | People may be more willing to report it, or police record it better | People may be less willing to report it, or police record it badly | Recorded crime always shows exactly what has happened | Hate crime can't be reported to the police in Britain
+A chart's vertical axis starts at 90% and not at 0%. What effect does this have? | Small differences look very large | Large differences look very small | All of the bars have the same height | The data can't be read by anyone
+Which source would be the most useful for a study of how the image of fathers has changed since 1960? | Magazine adverts from each decade | A questionnaire for fathers today | A diary kept by one father in 2020 | The birth rate for the year 1960
+What is the best judgement about secondary data? | It's useful if you check who made it, how and why | It's useless, because the researcher didn't collect it | It's always better, because it has been published | It's only useful if it agrees with the hypothesis
+## w-green
+D | secondary data | data that already exists; it was collected by someone else, for example official statistics
+D | official statistics | figures collected by the government; for example, the birth rate
+K | three types of secondary source | official statistics; diaries or letters; media; school or police records; earlier studies
+X | one advantage of official statistics | cheap; large scale; trends; regular; compare; explained
+## w-amber
+R | reason(s) why sociologists should be careful with secondary data | purpose; definitions; bias; out of date; not representative; can't check
+A | Item: For a study of family life in 1900, a sociologist reads the diary of a rich lawyer's wife. ~ one strength and one weakness of this source. | strength: real thoughts, daily life, no one alive to ask; weakness: one rich woman isn't typical; may leave things out
+X | one disadvantage of using diaries | biased; not representative; hard to read; private; not written for research
+C2 | A table shows that 18% of families in Area A and 36% in Area B have a low income. Compare the two areas. | the figure for Area B is twice as high; a difference of 18 percentage points
+## w-red
+E | official statistics give a true picture of society | large, regular, trends; Against: dark figure, definitions, Marxists, no meanings; Conclusion
+E | secondary data is more useful than primary data | cheap, past, scale; Against: not made for the study, bias, no control; Conclusion
+## practice
+D | the census | a survey of all households by the government; every ten years
+D | content analysis | a method for studying the media; by counting how often words or images appear
+D | a personal document | a private record such as a diary, letter or photo; written or made by an individual
+D | a correlation | a link between two things that change together; one doesn't have to cause the other
+D | a trend | the general direction in which figures move over time; for example, a fall in the birth rate
+R | reason(s) why sociologists use diaries and letters | feelings; past; detail; qualitative; not affected by a researcher
+R | reason(s) why official statistics may not be accurate | not reported; definitions change; mistakes; political pressure
+R | way(s) in which the media can be useful to sociologists | content analysis; images of gender; public debates; past attitudes
+X | one way in which content analysis could be used to study age | adverts; count older people; roles; compare years; result
+X | one difference between primary and secondary data | who collects it; purpose; cost; control; example
+X | one advantage of the census | covers almost everyone; compare over time; planning; law says people must answer
+K | how to read a table of data | title; units; source; date; highest and lowest; trend; exceptions
+K | how a sociologist could use secondary data to study crime | police figures; victim survey; court records; newspapers; limits
+A | Item: A newspaper says that "youth crime is out of control". It gives three examples but no figures. ~ why a sociologist wouldn't rely on this article. | examples not representative; wants to sell; no figures; moral panic; check official data
+A | Item: Two graphs show the same data. In Graph 1, the axis starts at 0. In Graph 2, it starts at 80. ~ why the graphs might give different impressions. | Graph 2 makes small changes look large; data identical; reader must check the axis; possible bias
+C2 | The number of marriages was 400,000 in 1970 and 240,000 in 2020 in one country. Work out the percentage change. | fell by 160,000; 160,000 out of 400,000 is a fall of 40%
+C2 | In a survey of 800 adults, a quarter lived alone. Of these, 120 were women. How many men lived alone? | 200 lived alone; 200 minus 120 is 80 men
+E | sociologists can't trust documents written by individuals | bias, memory, typical?; Against: depth, history, compare with others; Conclusion
+E | statistics tell us more about society than words do | patterns, scale; Against: meanings, reasons, dark figure; both; Conclusion
+E | sociologists should never use data from the media | bias, sells; Against: content analysis, attitudes, check; Conclusion
+## cards
+What is the difference between primary and secondary data? ~~ Primary: you collect it yourself. Secondary: it already exists.
+What are the advantages of official statistics? ~~ Cheap, large-scale, regular, and they show trends.
+What are the disadvantages of official statistics? ~~ They miss unreported cases, use the state's definitions and give no reasons.
+What is content analysis? ~~ Counting how often words or images appear in the media.
+What is the difference between correlation and cause? ~~ Correlation: two things change together. Cause: one makes the other happen.
+What is the census? ~~ A government survey of all households every ten years.

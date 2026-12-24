@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 4.1 — Research Design, Sampling and Ethics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Research Design, Sampling and Ethics</h1>
+<p class="spec-ref">Eduqas GCSE Sociology (C200) &mdash; Both components: Research methods</p>
+
+<h2>What this topic covers</h2>
+
+<p>How do sociologists <strong>plan</strong> research? This topic takes you from the first idea to a fair <strong>sample</strong> and to the <strong>ethical</strong> rules that protect people.</p>
+
+<div class="exam-tip">Research methods are tested on <strong>both</strong> papers, often with an item to read. Always use the <strong>details</strong> of the item in your answer.</div>
+
+<h2>1. The stages of research</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The research process" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="sg_res" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Aim</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">What do we</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">want to know?</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Pilot</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Try it out</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">on a few</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#sg_res)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Collect</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Use the</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">method</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#sg_res)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Analyse</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Look for</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">patterns</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#sg_res)"/>
+</svg></div>
+
+<table>
+    <tr><th>Stage</th><th>What happens?</th></tr>
+    <tr><td><strong>1. Topic and aim</strong></td><td>Decide what you want to <strong>find out</strong></td></tr>
+    <tr><td><strong>2. Hypothesis</strong></td><td>Make a <strong>statement</strong> that you can test</td></tr>
+    <tr><td><strong>3. Method</strong></td><td>Choose <strong>how</strong> to collect data</td></tr>
+    <tr><td><strong>4. Sample</strong></td><td>Choose <strong>who</strong> to study</td></tr>
+    <tr><td><strong>5. Pilot study</strong></td><td><strong>Try out</strong> the method on a few people</td></tr>
+    <tr><td><strong>6. Collect data</strong></td><td>Do the <strong>research</strong></td></tr>
+    <tr><td><strong>7. Analyse</strong></td><td>Look for <strong>patterns</strong></td></tr>
+    <tr><td><strong>8. Conclude and evaluate</strong></td><td>Was the hypothesis <strong>right</strong>? What could be better?</td></tr>
+</table>
+
+<h3>Aim or hypothesis?</h3>
+
+<table>
+    <tr><th>Aim</th><th>Hypothesis</th></tr>
+    <tr><td>"To find out how <strong>much</strong> time pupils spend on homework"</td><td>"<strong>Girls</strong> spend <strong>more</strong> time on homework than boys"</td></tr>
+</table>
+
+<div class="definition">
+    A <strong>hypothesis</strong> is a statement that can be <strong>tested</strong>. The evidence may support it or not.
+</div>
+
+<h3>Why do a pilot study?</h3>
+
+<p>A <strong>pilot study</strong> is a small trial run. It shows whether questions are <strong>unclear</strong>, how <strong>long</strong> the research takes and whether people will <strong>answer</strong>. It costs some time, but it can <strong>save</strong> much more.</p>
+
+<h2>2. Sampling</h2>
+
+<p>It would take too long to ask everyone, so researchers choose a <strong>sample</strong>.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Target population</strong></td><td>The <strong>whole</strong> group that you want to know about</td></tr>
+    <tr><td><strong>Sampling frame</strong></td><td>A <strong>list</strong> of these people, such as a school register</td></tr>
+    <tr><td><strong>Sample</strong></td><td>The people whom you <strong>actually</strong> study</td></tr>
+    <tr><td><strong>Representative</strong></td><td>The sample is <strong>like</strong> the population: same share of women, ages, classes</td></tr>
+    <tr><td><strong>Generalise</strong></td><td>Say that your findings are true for the <strong>whole</strong> population</td></tr>
+</table>
+
+<h3>Types of sample</h3>
+
+<table>
+    <tr><th>Type</th><th>How?</th><th>For</th><th>Against</th></tr>
+    <tr><td><strong>Random</strong></td><td>Everyone on the list has an <strong>equal chance</strong></td><td>No <strong>bias</strong> by the researcher</td><td>May be unbalanced by <strong>chance</strong>. Needs a list.</td></tr>
+    <tr><td><strong>Systematic</strong></td><td>Every <strong>nth</strong> name</td><td>Quick and <strong>simple</strong></td><td>Needs a list</td></tr>
+    <tr><td><strong>Stratified</strong></td><td>Divide into groups, then choose from each <strong>in proportion</strong></td><td>Very <strong>representative</strong></td><td>You need to know a lot about the <strong>population</strong></td></tr>
+    <tr><td><strong>Quota</strong></td><td>Find a set <strong>number</strong> of each type</td><td>Fast, <strong>no list</strong> needed</td><td>The interviewer may choose people who look <strong>friendly</strong></td></tr>
+    <tr><td><strong>Snowball</strong></td><td>One person leads to the <strong>next</strong></td><td>Good for <strong>hidden</strong> groups, such as gangs</td><td>Friends are often <strong>alike</strong></td></tr>
+</table>
+
+<h3>Working out a stratified sample</h3>
+
+<p>A school has 600 girls and 400 boys. You want 50 pupils.</p>
+
+<ul>
+    <li>Girls: 600 out of 1,000 = 60%. 60% of 50 = <strong>30</strong>.</li>
+    <li>Boys: 400 out of 1,000 = 40%. 40% of 50 = <strong>20</strong>.</li>
+</ul>
+
+<h2>3. Practical issues</h2>
+
+<table>
+    <tr><th>Issue</th><th>Question</th></tr>
+    <tr><td><strong>Time</strong></td><td>How long do we have?</td></tr>
+    <tr><td><strong>Cost</strong></td><td>Who pays for travel, printing and interviewers?</td></tr>
+    <tr><td><strong>Access</strong></td><td>Can we reach the group? A <strong>gatekeeper</strong>, such as a head teacher, may say no.</td></tr>
+    <tr><td><strong>Skills</strong></td><td>Can the researcher do this, for example speak the language?</td></tr>
+    <tr><td><strong>Safety</strong></td><td>Is it <strong>dangerous</strong>?</td></tr>
+</table>
+
+<h2>4. Ethical issues</h2>
+
+<div class="definition">
+    <strong>Ethical</strong> issues are about what is right and wrong in research.
+</div>
+
+<table>
+    <tr><th>Rule</th><th>Meaning</th></tr>
+    <tr><td><strong>Informed consent</strong></td><td>People know what the study is about and <strong>agree</strong> to take part</td></tr>
+    <tr><td><strong>No deception</strong></td><td>People aren't <strong>misled</strong></td></tr>
+    <tr><td><strong>Confidentiality and anonymity</strong></td><td>Information is kept <strong>private</strong>, and names aren't used</td></tr>
+    <tr><td><strong>Right to withdraw</strong></td><td>People can <strong>stop</strong> at any time</td></tr>
+    <tr><td><strong>No harm</strong></td><td>People aren't <strong>hurt</strong>, upset or put in danger</td></tr>
+    <tr><td><strong>Children and vulnerable people</strong></td><td>Extra care, and usually <strong>parents'</strong> permission</td></tr>
+</table>
+
+<h3>When is it difficult?</h3>
+
+<ul>
+    <li><strong>Secret</strong> (covert) research breaks informed consent. But people behave <strong>normally</strong>, because they don't know that they're being studied.</li>
+    <li>If a child is in <strong>danger</strong>, the researcher may have to tell someone, although the interview was confidential.</li>
+</ul>
+
+<h2>5. What else shapes research?</h2>
+
+<ul>
+    <li><strong>Theory</strong>: functionalists and Marxists often like large-scale <strong>data</strong>. Interactionists like <strong>detailed</strong> talks.</li>
+    <li><strong>Values</strong>: a researcher's own views may affect the <strong>questions</strong>.</li>
+    <li><strong>Funding</strong>: whoever <strong>pays</strong> may want certain topics.</li>
+</ul>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark question on an item.</p>
+
+<p><em>Item: Researchers want to interview pupils aged 14 about bullying at Oak School. Which ethical issues should they think about?</em></p>
+
+<div class="answer">
+    <p>The first issue is consent. The pupils are only 14, so the researchers should ask the parents as well as the pupils, and explain what the interviews are about. A second issue is harm. Pupils who have been bullied may become upset, so they must be able to stop at any time and should know where to get help. The researchers should also change names, so that no bully can find out who has spoken.</p>
+</div>
+
+<h3>Designing your own research</h3>
+
+<p><strong>Question type:</strong> a six-mark research design question.</p>
+
+<div class="answer">
+    <p>Say <strong>what</strong> you'd do and <strong>why</strong> it suits this aim. For example: "I'd use a stratified sample from the school register, so that boys and girls from each year are represented. I'd do a pilot study with five pupils to check that the questions are clear. I'd ask for consent and keep the answers anonymous, because the topic is sensitive."</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Writing a hypothesis as a <strong>question</strong>. It's a statement.</li>
+    <li>Mixing up the <strong>sampling frame</strong> (list) and the sample (people).</li>
+    <li>Mixing up <strong>stratified</strong> and quota. Both use groups, but only stratified chooses from a <strong>list</strong>.</li>
+    <li>Listing ethical rules without linking them to the <strong>item</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you put the stages of research in order?</li>
+    <li>Can you explain five types of sample with a strength and a weakness?</li>
+    <li>Can you work out a stratified sample?</li>
+    <li>Can you name five practical and five ethical issues?</li>
+    <li>Can you explain what a gatekeeper does?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.2 — Life Chances and Inequality</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.2 Life Chances and Inequality</h1>
+<p class="spec-ref">AQA GCSE Sociology (8192) &mdash; Paper 2: Social stratification</p>
+
+<h2>What this topic covers</h2>
+
+<p>Your background affects your <strong>chances</strong> in life. This topic looks at inequality by class, gender, ethnicity, age, disability, sexuality and religion.</p>
+
+<div class="definition">
+    <strong>Life chances</strong> are a person's chances of getting the things that society values, such as good health, education, housing and a well-paid job. The idea comes from <strong>Weber</strong>.
+</div>
+
+<h2>1. Prejudice and discrimination</h2>
+
+<table>
+    <tr><th>Prejudice</th><th>Discrimination</th></tr>
+    <tr><td>What people <strong>think</strong></td><td>What people <strong>do</strong></td></tr>
+    <tr><td>"Older workers are slow."</td><td>A company doesn't invite a man of 58 to an interview</td></tr>
+</table>
+
+<p>Both often come from <strong>stereotypes</strong>: fixed, simple ideas about a whole group.</p>
+
+<h3>The law</h3>
+
+<p>The <strong>Equality Act 2010</strong> protects people in Great Britain. It names <strong>nine protected characteristics</strong>, including age, disability, race, religion or belief, sex and sexual orientation. <strong>Class</strong> isn't one of them.</p>
+
+<h2>2. Social class</h2>
+
+<table>
+    <tr><th>Area</th><th>Example</th></tr>
+    <tr><td><strong>Health</strong></td><td>People in poor areas have <strong>shorter</strong> lives</td></tr>
+    <tr><td><strong>Education</strong></td><td>Pupils on free school meals get <strong>lower</strong> results on average</td></tr>
+    <tr><td><strong>Housing</strong></td><td>More <strong>damp</strong> and crowded homes</td></tr>
+    <tr><td><strong>Work</strong></td><td>Less <strong>secure</strong> jobs and lower pay</td></tr>
+</table>
+
+<p>The <strong>Black Report</strong> (1980) showed clear differences in health between the classes. Later reports found that they <strong>still</strong> exist.</p>
+
+<p><strong>Why?</strong> Some people point to <strong>choices</strong>, such as smoking. Others point to <strong>living conditions</strong>: low income, bad housing, hard work and stress.</p>
+
+<h2>3. Gender</h2>
+
+<table>
+    <tr><th>Progress</th><th>Still unequal</th></tr>
+    <tr><td><strong>Equal Pay Act 1970</strong>, Sex Discrimination Act 1975</td><td>There's still a <strong>gender pay gap</strong></td></tr>
+    <tr><td>Girls do <strong>better</strong> at school</td><td>Few women <strong>lead</strong> the largest companies</td></tr>
+    <tr><td>More women in <strong>Parliament</strong></td><td>Women do more <strong>unpaid</strong> work</td></tr>
+</table>
+
+<div class="definition">
+    The <strong>glass ceiling</strong> is an invisible barrier that stops women from reaching top jobs.
+</div>
+
+<p><strong>Reasons for the pay gap:</strong></p>
+
+<ul>
+    <li>More women work <strong>part time</strong>, often because of childcare.</li>
+    <li>Jobs with many women, such as <strong>care</strong> work, are badly paid.</li>
+    <li>Career <strong>breaks</strong>.</li>
+    <li><strong>Discrimination</strong> and the <strong>old boys' network</strong>: men from the same schools help each other.</li>
+</ul>
+
+<p><strong>Walby</strong> sees all this as part of <strong>patriarchy</strong>. <strong>Catherine Hakim</strong> disagrees with many feminists. She says that women make different <strong>choices</strong>.</p>
+
+<p>Men can be disadvantaged too, for example in some decisions about <strong>children</strong> after a divorce, or at school.</p>
+
+<h2>4. Ethnicity</h2>
+
+<ul>
+    <li><strong>Experiments</strong> with job applications show that people with names that sound foreign get <strong>fewer</strong> replies, although they have the same qualifications.</li>
+    <li><strong>Pakistani and Bangladeshi</strong> families are more likely to be poor than White British families.</li>
+    <li><strong>Indian and Chinese</strong> people earn as much as White British people or more, on average.</li>
+</ul>
+
+<div class="exam-tip">"Ethnic minorities" aren't <strong>one</strong> group. Give an example of the differences.</div>
+
+<p><strong>Reasons:</strong> discrimination, type of job, area, language, and poverty that is passed on. When a group is blamed for problems such as unemployment, it's called <strong>scapegoating</strong>.</p>
+
+<h2>5. Age</h2>
+
+<table>
+    <tr><th>Young people</th><th>Older people</th></tr>
+    <tr><td><strong>Lower</strong> minimum wage</td><td><strong>Ageism</strong> at work: "too slow", "too expensive"</td></tr>
+    <tr><td>High <strong>housing</strong> costs</td><td>Some have only a small <strong>pension</strong></td></tr>
+    <tr><td><strong>Stereotypes</strong>: lazy, violent</td><td>Stereotypes: weak, bad with technology</td></tr>
+</table>
+
+<p>But age works together with <strong>class</strong>. Some pensioners are rich, and others can't heat their home.</p>
+
+<h2>6. Disability</h2>
+
+<table>
+    <tr><th>Medical model</th><th>Social model</th></tr>
+    <tr><td>The problem is the person's <strong>body or mind</strong></td><td>The problem is <strong>society</strong></td></tr>
+    <tr><td>Find a <strong>cure</strong></td><td><strong>Remove</strong> barriers</td></tr>
+    <tr><td>"He can't use the stairs."</td><td>"The building has no lift."</td></tr>
+</table>
+
+<p>Disabled people are <strong>less</strong> likely to have a job. Employers must now make <strong>reasonable adjustments</strong>, for example a special desk.</p>
+
+<h2>7. Sexuality</h2>
+
+<p>Until <strong>1967</strong>, sex between men was a crime in England. Today, same-sex couples can <strong>marry</strong> and adopt, and the law protects people at work. But many still suffer from <strong>homophobia</strong>, such as bullying or hate crime.</p>
+
+<h2>8. Religion or belief</h2>
+
+<p>People may be treated badly because of their <strong>faith</strong>. For example, some Muslims and Jews in Britain suffer from <strong>hate crime</strong> and discrimination.</p>
+
+<h2>9. Inequalities work together</h2>
+
+<p>A person has a class, a gender, an age and an ethnicity <strong>at the same time</strong>. A Black woman may face racism <strong>and</strong> sexism. Sociologists call this <strong>intersectionality</strong>. In the same way, a disabled pensioner with a low income may meet barriers because of age, disability <strong>and</strong> class. So always ask which inequalities come together in the item.</p>
+
+<h2>10. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark "identify and explain" question.</p>
+
+<p><em>Reason(s) why women earn less than men on average.</em></p>
+
+<div class="answer">
+    <p>One reason is childcare. Many mothers work part time or take a break when their children are small. Part-time jobs are often badly paid, and women may miss promotions while they're away. When they return, men of the same age have moved ahead. Feminists say that this shows patriarchy, because women are still expected to be the main carers.</p>
+</div>
+
+<h3>Planning the essay</h3>
+
+<p><strong>Question type:</strong> 12-mark "discuss how far" question.</p>
+
+<div class="answer">
+    <p>For the view that class has the greatest influence on life chances, use health, education and Marx. Against it, use the glass ceiling, racism and disability. A good conclusion explains that the types of inequality work together, and then says which has the widest effect.</p>
+</div>
+
+<h2>11. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>prejudice</strong> (thought) and <strong>discrimination</strong> (action).</li>
+    <li>Saying that the pay gap means that women get less for the <strong>same</strong> job. That's illegal. The gap compares <strong>averages</strong>.</li>
+    <li>Forgetting about <strong>men</strong>, young people or religion.</li>
+    <li>Listing facts without using a <strong>theory</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define life chances and give four examples?</li>
+    <li>Can you explain prejudice and discrimination?</li>
+    <li>Can you explain the glass ceiling and the pay gap?</li>
+    <li>Can you compare the two models of disability?</li>
+    <li>Can you explain how types of inequality work together?</li>
+</ul>
+
+</div>
+</body>
+</html>

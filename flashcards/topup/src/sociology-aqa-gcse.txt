@@ -1,0 +1,643 @@
+deck: Sociology|AQA|gcse
+# AQA GCSE Sociology (8192).
+# Made by scripts/build-course.js from scripts/courses/sociology-aqa-gcse/.
+
+## 1.1
+What is the difference between norms and values? ~~ Norms are unwritten rules for behaviour. Values are beliefs about what is important.
+What is the difference between primary and secondary socialisation? ~~ Primary: in the family, early in life. Secondary: outside it, for example at school.
+What is the difference between ascribed and achieved status? ~~ Ascribed: you're born with it. Achieved: you earn it.
+What are the main agents of socialisation? ~~ Family, education, peer group, media, religion and work.
+What do cases of feral children suggest? ~~ Human behaviour has to be learnt from other people.
+What is a sanction? ~~ A reward or punishment that makes people follow norms.
+What is meant by social control? ~~ The ways in which society makes people follow its norms. By rewards and punishments.
+What does "culture" mean in sociology? ~~ The whole way of life of a group of people.
+What are "norms"? ~~ Unwritten rules about how to behave.
+What are "values"? ~~ Beliefs about what is important or right.
+What is "socialisation"? ~~ Learning the culture of your society.
+What is "primary socialisation"? ~~ Learning norms and values in the family in early life.
+What is "secondary socialisation"? ~~ Learning norms and values outside the family.
+Which is the main agent of primary socialisation? ~~ The family.
+What is a "role"? ~~ The behaviour that is expected of someone in a position.
+What does "status" mean? ~~ A person's position or standing in society.
+What is "ascribed" status? ~~ Status that you're born with.
+What is "achieved" status? ~~ Status that you've earned through effort.
+What is a "sanction"? ~~ A reward or punishment that encourages people to follow norms.
+What is "identity"? ~~ How we see ourselves and how others see us.
+What is a "subculture"? ~~ A smaller group with some norms and values of its own.
+What does "cultural diversity" mean? ~~ There are many different cultures in a society.
+What is a "peer group"? ~~ People of a similar age and status.
+What does "nature" mean in the nature and nurture debate? ~~ Behaviour is inborn.
+What does "nurture" mean in the nature and nurture debate? ~~ Behaviour is learnt from others.
+What are "feral children"? ~~ Children who grew up with little or no human contact.
+Why do norms differ between societies? ~~ They're learnt as part of a culture.
+Which example shows that norms change over time? ~~ Smoking in restaurants used to be normal in Britain.
+How might the media socialise young people? ~~ By showing images of how men and women should look.
+How does the workplace socialise a new worker? ~~ By teaching the norms of the job, such as what to wear.
+
+## 1.2
+What is the main idea of functionalism? ~~ Society's parts work together, and shared values keep it stable.
+What is the main idea of Marxism? ~~ Society is based on conflict: owners exploit workers.
+What is the main idea of feminism? ~~ Society is patriarchal: men have more power than women.
+What is the main idea of interactionism? ~~ Society is made by individuals, their meanings and the labels they use.
+How did Weber's view differ from Marx's? ~~ He said that status and power matter as well as class.
+What does the New Right believe? ~~ Traditional families and personal responsibility are good. Too much state help isn't.
+What is meant by a consensus theory? ~~ A view that society is based on agreement and shared values. Such as functionalism.
+What do functionalists believe about society? ~~ Its parts work together to keep it stable.
+What do Marxists believe about society? ~~ It is based on conflict between owners and workers.
+What do feminists focus on? ~~ Inequality between men and women.
+What is "patriarchy"? ~~ A society in which men have more power than women.
+What do interactionists study? ~~ How individuals see and treat each other.
+What does "value consensus" mean? ~~ Agreement about what is important.
+What is "capitalism"? ~~ An economic system based on private ownership and profit.
+Which sociologist is a functionalist? ~~ Durkheim.
+Which thinker said that society is divided into two main classes? ~~ Marx.
+Which thinker wrote about class, status and party? ~~ Weber.
+What is a "consensus" view of society? ~~ One that stresses agreement and cooperation.
+What is a "conflict" view of society? ~~ One that says groups compete for power and wealth.
+What does the New Right support? ~~ Traditional families and less help from the state.
+What is a "label"? ~~ A name or judgement that is attached to a person.
+What is a "social structure"? ~~ A part of society, such as the family or education.
+What does "exploitation" mean in Marxism? ~~ Owners profit by paying workers less than their work is worth.
+What does "discrimination" mean? ~~ Treating people unfairly because of the group they belong to.
+What is a common criticism of functionalism? ~~ It ignores conflict and inequality.
+What is a common criticism of Marxism? ~~ It explains everything by class and ignores gender and ethnicity.
+What is a common criticism of feminism? ~~ It may underestimate how much women's lives have improved.
+What is a common criticism of interactionism? ~~ It pays too little attention to power and the wider society.
+Which two views are both conflict theories? ~~ Marxism and feminism.
+How do Marx and Weber differ? ~~ Weber thought that status and power matter as well as class.
+
+## 2.1
+What are the main types of family? ~~ Nuclear, extended, reconstituted, lone-parent, same-sex and beanpole.
+What is the difference between a family and a household? ~~ A family is linked by birth, marriage or partnership. A household shares a home.
+What did the Rapoports say? ~~ Families in Britain are diverse, for example by culture, class and life-course.
+What is a beanpole family, and why are there more of them? ~~ Many generations with few people in each: people live longer and have fewer children.
+What is the difference between an arranged and a forced marriage? ~~ In an arranged marriage, both people agree. A forced marriage is against the law.
+What is the "cereal packet" family? ~~ The media image of a happy nuclear family with traditional roles.
+What is meant by a reconstituted family? ~~ A step-family. Formed when a parent with children finds a new partner.
+What is meant by an extended family? ~~ A family that includes relatives beyond parents and children. For example, grandparents or aunts.
+What is meant by a beanpole family? ~~ A family with several generations. But few people in each of them.
+What is a "nuclear" family? ~~ Two parents and their children living together.
+What is an "extended" family? ~~ A family that includes relatives beyond parents and children.
+What is a "reconstituted" family? ~~ A step-family, formed when a parent finds a new partner.
+What is a "lone-parent" family? ~~ One parent living with dependent children.
+What is a "beanpole" family? ~~ Several generations, with few people in each one.
+What does "cohabitation" mean? ~~ Living together as a couple without being married.
+What is a "household"? ~~ One person or a group of people who share a home.
+What does "monogamy" mean? ~~ Being married to one person at a time.
+What does "polygamy" mean? ~~ Having more than one husband or wife at the same time.
+What is "polygyny"? ~~ One man with two or more wives.
+What is an "arranged marriage"? ~~ A marriage in which families help to choose the partner.
+What is a "same-sex" family? ~~ A couple of the same sex living with children.
+What does "family diversity" mean? ~~ There are many different types of family.
+Who are "kin"? ~~ Relatives by birth or marriage.
+Which couple wrote about five types of family diversity? ~~ The Rapoports.
+What does "serial monogamy" mean? ~~ Having one partner after another, with one at a time.
+What does "singlehood" mean? ~~ Living without a partner.
+What was China's "one-child policy"? ~~ A rule that limited most couples to one child.
+What is a "dependent child"? ~~ A child who relies on parents for support.
+Which reason best explains the growth in beanpole families? ~~ People live longer and have fewer children.
+Which change has led to more reconstituted families? ~~ More divorce and remarriage.
+
+## 2.2
+What are Murdock's four functions of the family? ~~ Sexual, reproductive, economic and educational.
+What did Parsons say about the family? ~~ It carries out primary socialisation and stabilises adult personalities.
+What did Zaretsky say about the family? ~~ It serves capitalism: it raises workers, comforts them and buys goods.
+What did Delphy and Leonard say about the family? ~~ It is patriarchal: men benefit most from women's unpaid work.
+What does the New Right say about the family? ~~ A married couple with traditional roles is best for children and society.
+What is the "dark side" of the family? ~~ Violence, abuse and conflict that are often hidden.
+What is meant by the dark side of the family? ~~ The harmful parts of family life that are often hidden. For example, domestic violence.
+What is meant by stabilisation of adult personalities? ~~ Parsons' idea that family life helps adults to relax. And relieves the stress of work.
+What is meant by a dysfunctional family? ~~ A family that doesn't meet the needs of its members. For example, because of conflict or neglect.
+What is meant by the economic function of the family? ~~ Providing for its members' needs. Such as food, clothes and a home.
+What are the four functions of the family, according to Murdock? ~~ Sexual, reproductive, economic and educational.
+What does the "reproductive" function of the family mean? ~~ Having children for the next generation.
+What does the "economic" function of the family mean? ~~ Providing food, a home and other needs.
+Which two functions did Parsons think were most important? ~~ Primary socialisation and stabilising adult personalities.
+Which sociologist is known for the functionalist view of the family? ~~ Parsons.
+Which sociologist is known for the Marxist view of the family? ~~ Zaretsky.
+Which two sociologists said that men benefit most from women's work in the family? ~~ Delphy and Leonard.
+What do functionalists think of the nuclear family? ~~ It is good for its members and for society.
+What do Marxists think of the family? ~~ It serves the needs of capitalism.
+What do feminists think of the family? ~~ It is often patriarchal and benefits men.
+What does the "warm bath" theory say? ~~ Family life helps adults to relax after a stressful day.
+What does the New Right see as the best type of family? ~~ A married couple with traditional roles.
+What is a "dysfunctional" family? ~~ One that doesn't work well for its members.
+What is "domestic violence"? ~~ Physical or emotional abuse in the home.
+What does "isolation" of the nuclear family mean? ~~ Being cut off from wider kin and neighbours.
+What does "unpaid domestic labour" mean? ~~ Housework and childcare done without wages.
+What does "loss of functions" mean? ~~ Schools and the state now do jobs that families used to do.
+Which institution has taken over much of the education of children? ~~ Schools.
+Why might a woman's status in the family be lower, according to feminists? ~~ Her work at home is unpaid and not valued.
+How does the family help capitalism, according to Marxists? ~~ It produces and cares for the next generation of workers.
+
+## 2.3
+What are segregated and joint conjugal roles? ~~ Segregated: separate tasks. Joint: tasks and leisure are shared.
+What did Willmott and Young say? ~~ The family has become symmetrical, and changes spread from the middle class down.
+What did Oakley say about the symmetrical family? ~~ Women still do most of the housework. Willmott and Young's evidence was weak.
+What is the dual burden? ~~ A paid job plus most of the housework.
+What does "child-centred" mean? ~~ Children's needs come first in the family.
+What is the sandwich generation? ~~ Adults who care for their children and their elderly parents.
+What is meant by segregated conjugal roles? ~~ Partners have separate tasks at home. For example, she cooks, and he does repairs.
+What is meant by a symmetrical family? ~~ A family in which partners' roles are similar and more equal. Both do paid work and housework.
+What is meant by joint conjugal roles? ~~ Partners share tasks such as housework and childcare. And often spend leisure time together.
+What is meant by a child-centred family? ~~ A family in which children's needs and wishes come first. For example, money is spent on their hobbies.
+What are "conjugal roles"? ~~ The roles of partners in a couple within the home.
+What are "segregated" conjugal roles? ~~ Partners have clearly separate tasks.
+What are "joint" conjugal roles? ~~ Partners share housework, childcare and leisure.
+What is a "symmetrical" family? ~~ One in which partners' roles are similar and more equal.
+Which two sociologists wrote about the symmetrical family? ~~ Willmott and Young.
+What does "domestic division of labour" mean? ~~ How housework and childcare are shared at home.
+What is the "dual burden"? ~~ Paid work plus most of the housework.
+Which sociologist criticised the idea of the symmetrical family? ~~ Oakley.
+What is a "dual-career" family? ~~ One in which both partners have a career.
+What is the "New Man"? ~~ A man who shares housework and childcare.
+What are "boomerang children"? ~~ Adults who move back in with their parents.
+What is the "sandwich generation"? ~~ People who care for children and for elderly parents.
+What is "stratified diffusion"? ~~ New family forms start in richer classes and spread down.
+What does "breadwinner" mean? ~~ The person who earns the main income.
+What is "emancipation" of women? ~~ Gaining freedom and equal rights.
+Who has "authority" in a patriarchal family? ~~ The father.
+What is meant by "decision-making" in a couple? ~~ Who has the power to decide about things such as money.
+What is "emotional work" in the family? ~~ Caring about and managing other people's feelings.
+What did Willmott and Young say caused the symmetrical family? ~~ More women in paid work and better homes.
+How did Oakley criticise Willmott and Young's evidence? ~~ A man who helped just once a week could count as sharing.
+
+## 2.4
+What is the divorce rate? ~~ The number of divorces per 1,000 married people in a year.
+What are the main reasons for the rise in divorce after 1970? ~~ The law, women's independence, secularisation, less stigma and higher expectations.
+What did the Divorce Reform Act change? ~~ From 1971, couples could divorce because the marriage had broken down.
+What changed in divorce law in 2022? ~~ No-fault divorce: nobody has to be blamed.
+Why are families smaller than in 1900? ~~ Contraception, women's careers, the cost of children and fewer infant deaths.
+What is an empty-shell marriage? ~~ The couple stay together, but the love has gone.
+What is meant by an empty-shell marriage? ~~ A marriage in which the couple still live together. But there's no love or closeness left.
+What is "divorce"? ~~ The legal end of a marriage.
+What is the "divorce rate"? ~~ The number of divorces per 1,000 married people.
+What is the "birth rate"? ~~ The number of births per 1,000 people in a year.
+What does "life expectancy" mean? ~~ The average number of years that a person can expect to live.
+What is a "separation"? ~~ A couple stop living together but are still married.
+What is an "empty-shell" marriage? ~~ A couple stay together, although the love has gone.
+What does "ageing population" mean? ~~ The share of older people is rising.
+What does "secularisation" mean? ~~ Religion has less influence in society.
+Which law made divorce much easier in England and Wales from 1971? ~~ The Divorce Reform Act.
+What does "stigma" mean? ~~ Social disapproval.
+What is a "generation gap"? ~~ A difference in values between older and younger people.
+What has happened to family size in Britain since 1900? ~~ It has fallen.
+What is "remarriage"? ~~ Getting married again after a divorce or a death.
+What is a "dependent" older person likely to need? ~~ Help from others with daily life.
+What does "fertility rate" mean? ~~ The average number of children born per woman.
+Who heads most lone-parent families in Britain? ~~ Mothers.
+What is "custody" or "residence" about after a divorce? ~~ Where and with whom the children will live.
+Why did the number of divorces rise sharply after 1971? ~~ A new law made divorce possible without proof of a serious fault.
+How have women's jobs affected divorce? ~~ Women can support themselves and leave unhappy marriages.
+How has secularisation affected marriage? ~~ Fewer people think that a marriage must last for life.
+Why do people have smaller families now? ~~ Children cost a lot, and women have careers.
+Why are women having their first child later? ~~ They spend longer in education and build a career.
+How can an ageing population affect families? ~~ More relatives need care.
+
+## 3.1
+What did Durkheim say about education? ~~ It creates social solidarity and teaches the skills that society needs.
+What did Parsons say about education? ~~ It's a bridge between family and society and is meritocratic.
+What did Bowles and Gintis say about education? ~~ School corresponds to work: it produces obedient workers for capitalism.
+What is the hidden curriculum? ~~ What pupils learn outside the formal lessons, such as obedience and punctuality.
+What is meritocracy? ~~ A system in which ability and effort decide who succeeds.
+What did Illich want? ~~ De-schooling: he wanted to abolish schools, because they kill creativity.
+What is meant by social solidarity? ~~ A feeling of belonging to the same community. For example, created by learning a shared history.
+What is "formal" education? ~~ Planned learning in schools and colleges with set subjects.
+What is "informal" education? ~~ Learning in everyday life outside lessons.
+What is the "hidden curriculum"? ~~ Things that pupils learn that aren't taught in lessons.
+Which two sociologists wrote about the "correspondence principle"? ~~ Bowles and Gintis.
+What does the "correspondence principle" say? ~~ School is like the world of work.
+What did Durkheim think was an important function of education? ~~ Creating social solidarity.
+What did Parsons call the school? ~~ A bridge between the family and wider society.
+What does "meritocracy" mean? ~~ People are rewarded for ability and effort.
+What does "role allocation" mean? ~~ Sorting people into the jobs that suit them.
+What is a "comprehensive" school? ~~ A state school that takes pupils of all abilities.
+What is a "grammar" school? ~~ A state school that selects pupils by a test at 11.
+What is an "independent" (private) school? ~~ A school that charges fees.
+What is an "academy"? ~~ A state school funded directly by the government.
+What is a "free school"? ~~ A new state school set up by a group such as parents or a charity.
+What is "home education"? ~~ Parents teach their children instead of sending them to school.
+What does "de-schooling" mean? ~~ The idea that schools should be abolished.
+Who is the thinker linked with "de-schooling"? ~~ Illich.
+What is a "faith" school? ~~ A school with links to a religion.
+What is a "special" school? ~~ A school for pupils with particular needs.
+What is a "vocational" course? ~~ One that prepares students for a type of job.
+How do Parsons and Bowles and Gintis disagree? ~~ Parsons believes in meritocracy, but they call it a myth.
+Why might parents choose a private school? ~~ Smaller classes and better facilities.
+What is a common criticism of private schools? ~~ They give an advantage to rich families.
+
+## 3.2
+What is the self-fulfilling prophecy? ~~ A label changes how someone is treated and sees themselves, so it comes true.
+What did Willis find? ~~ 12 working-class "lads" formed a counter-school culture and went into manual jobs.
+What did Ball find at Beachside? ~~ Teachers expected less of lower bands, and their behaviour got worse.
+What is the difference between setting and streaming? ~~ Setting is for each subject. Streaming is for all subjects.
+What did Ball say about parental choice? ~~ Middle-class parents gain most, because they know how to use the system.
+What did the Education Reform Act 1988 bring? ~~ The National Curriculum, national tests and more competition between schools.
+What is meant by mixed-ability teaching? ~~ When pupils of different abilities are taught together in one class.
+What does "labelling" mean in a school? ~~ Judging a pupil and treating them according to that judgement.
+What is a "self-fulfilling prophecy"? ~~ A prediction that comes true because people act on it.
+What is "streaming"? ~~ Putting pupils in the same ability group for all subjects.
+What is "setting"? ~~ Putting pupils in ability groups for each subject separately.
+What is "mixed-ability" teaching? ~~ Pupils of all abilities learn in the same class.
+What is a "counter-school culture"? ~~ A group whose values go against those of the school.
+Who studied "the lads"? ~~ Paul Willis.
+Who studied Beachside Comprehensive? ~~ Stephen Ball.
+What is "teacher expectation"? ~~ What a teacher believes that a pupil can achieve.
+What is "marketisation" in education? ~~ Making schools compete for pupils like businesses.
+What are "league tables"? ~~ Lists that compare schools by their results.
+What does "parental choice" mean in education? ~~ Parents can say which school they'd like for their child.
+What is the job of Ofsted? ~~ It inspects schools in England.
+What is the "National Curriculum"? ~~ The subjects and content that state schools must teach.
+What is a "pro-school" subculture? ~~ Pupils who accept the school's values and work hard.
+What is a "catchment area"? ~~ The area from which a school takes most of its pupils.
+What is "special educational needs"? ~~ Difficulties that mean that a pupil needs extra support.
+What did Hargreaves study? ~~ How teachers form opinions of their pupils.
+What is the "pupil premium"? ~~ Extra money for schools for disadvantaged pupils.
+What is "exclusion" from school? ~~ A pupil is not allowed to attend for a time or for good.
+Which order shows the self-fulfilling prophecy? ~~ Label, treatment, self-image, behaviour.
+What did Ball find about pupils in band two at Beachside? ~~ Their behaviour got worse because teachers expected it.
+What did Ball find when banding was replaced by mixed-ability groups? ~~ Behaviour improved, but teachers still labelled pupils.
+
+## 3.3
+What is the difference between material and cultural deprivation? ~~ Material: a lack of money and things. Cultural: a lack of values and skills that help at school.
+What is cultural capital? ~~ The knowledge, language and tastes that help middle-class children.
+What did Halsey find? ~~ Boys from the service class had far better chances of staying on and going to university.
+Why do girls do better on average? ~~ Feminism, careers, socialisation, and boys' peer pressure.
+What is an ethnocentric curriculum? ~~ One that puts one culture first, for example only British history.
+What is the crisis of masculinity? ~~ Men feel unsure of their role because traditional male jobs have gone.
+What does "educational achievement" mean? ~~ How well pupils do, for example in exams.
+What is "material deprivation"? ~~ A lack of money and of things such as space or books.
+What is "cultural deprivation"? ~~ A lack of the values and skills that help children at school.
+What is "cultural capital"? ~~ Knowledge, tastes and skills that help middle-class children.
+Which measure is often used to show that a pupil's family has a low income? ~~ Free school meals.
+Which group does better on average in GCSE results in England? ~~ Girls.
+Which sociologist led a famous study of class and education in England and Wales? ~~ Halsey.
+What is an "ethnocentric curriculum"? ~~ One that puts one culture first and ignores others.
+What is "institutional racism"? ~~ Rules or habits of an organisation that disadvantage ethnic groups.
+What is the "language of the home" factor? ~~ Some pupils speak another language at home.
+What does "gendered subject choice" mean? ~~ Boys and girls tend to choose different subjects.
+What is the "crisis of masculinity"? ~~ Uncertainty among men because traditional male roles have declined.
+What is meant by the "feminisation" of schools? ~~ The idea that schools now suit girls more than boys.
+What are "parental attitudes"? ~~ How much parents value and support education.
+What is "compensatory education"? ~~ Extra help for children from poorer backgrounds.
+Which programme gave extra help to young children in poor areas from 1999? ~~ Sure Start.
+What is a "positive role model" for a pupil? ~~ Someone successful whom the pupil wants to be like.
+What does "aspiration" mean? ~~ What someone hopes to achieve.
+What does "socio-economic" background refer to? ~~ Class, income and jobs.
+What does "bilingual" mean? ~~ Able to speak two languages.
+How may higher incomes help pupils to do better? ~~ Parents can pay for tutors, books and trips.
+What did Halsey and his colleagues find in 1980? ~~ Boys from the service class had far better chances of university.
+Which change may explain why girls' results have improved? ~~ Feminism and more careers for women.
+How might socialisation help girls at school? ~~ They're often encouraged to read and talk.
+
+## 4.1
+What is the difference between crime and deviance? ~~ Crime breaks the law. Deviance breaks norms.
+What is the difference between formal and informal social control? ~~ Formal: police, courts, written rules. Informal: family, friends, everyday reactions.
+What are the aims of punishment? ~~ Deterrence, retribution, rehabilitation and protection of the public.
+What is white-collar crime? ~~ Crime by people in their job, such as fraud.
+What do Marxists say about the law? ~~ It protects the rich, and their crimes are punished less.
+Why is deviance called relative? ~~ It depends on time, place, culture and situation.
+What is meant by formal social control? ~~ Control by official bodies with written rules. For example, the police and courts.
+What is meant by informal social control? ~~ Control through everyday reactions of family, friends and others. For example, a joke or a cold look.
+What is a "crime"? ~~ An act that breaks the law.
+What is "deviance"? ~~ Behaviour that goes against society's norms.
+What is "formal" social control? ~~ Control by official bodies such as the police.
+What is "informal" social control? ~~ Control by family, friends and neighbours.
+What is the job of the police? ~~ To prevent and investigate crime.
+What is the job of Parliament? ~~ To make laws.
+What is the job of the courts? ~~ To decide on guilt and give a sentence.
+What is "probation"? ~~ Supervision of offenders in the community.
+What is a "custodial" sentence? ~~ Time in prison or another secure place.
+What is a "community" sentence? ~~ Unpaid work or a programme instead of prison.
+What does "deterrence" mean? ~~ Putting people off crime through fear of punishment.
+What does "rehabilitation" mean? ~~ Helping offenders to change so that they don't reoffend.
+What does "retribution" mean? ~~ Punishing offenders because they deserve it.
+What is "white-collar crime"? ~~ Crime by people in their job, such as fraud.
+What is "corporate crime"? ~~ Crime by a company to increase its profits.
+What is "anti-social behaviour"? ~~ Behaviour that upsets or alarms other people.
+What is a "young offender"? ~~ A person under 18 who has broken the law.
+What does "historically and culturally relative" mean for deviance? ~~ What counts as deviant depends on time and place.
+How do functionalists see formal social control? ~~ It protects everybody and keeps order.
+How do Marxists see laws? ~~ They mainly protect the interests of the rich and powerful.
+Why may white-collar crime often stay hidden? ~~ Victims may not know that they've been cheated.
+Which argument is for prison? ~~ It keeps dangerous people away from the public.
+
+## 4.2
+What is Merton's strain theory? ~~ When people can't reach society's goals by legal means, some turn to crime.
+What are Merton's five responses? ~~ Conformity, innovation, ritualism, retreatism and rebellion.
+What did A. Cohen say about working-class boys? ~~ They feel status frustration at school and get status in a delinquent subculture.
+What did Becker say about deviance? ~~ An act is deviant when others label it so. Labels can lead to a deviant career.
+What do Marxists say about crime? ~~ Capitalism causes greed and inequality, and the law favours the rich.
+What did Durkheim say about crime? ~~ Some crime is normal and useful, because it shows where the limits are.
+What does "anomie" mean? ~~ A situation in which norms are weak or unclear.
+Which sociologist is known for "strain theory"? ~~ Merton.
+What is "strain" in Merton's theory? ~~ A gap between society's goals and the means to reach them.
+Which sociologist wrote about "status frustration"? ~~ Albert Cohen.
+What is "status frustration"? ~~ Anger because you can't get respect in the normal way.
+Which sociologist is known for labelling theory? ~~ Becker.
+What is a "deviant career"? ~~ The stages by which a person takes on a deviant identity.
+What is a "master status"? ~~ A label that is stronger than all the others.
+What is a "delinquent subculture"? ~~ A group whose norms encourage breaking the law.
+What do Marxists see as the main cause of crime? ~~ The inequality and greed of capitalism.
+What does "selective law enforcement" mean? ~~ The law is used more against some groups than others.
+What is a biological explanation of crime? ~~ People are born with features that lead to crime.
+What is "peer pressure"? ~~ Influence from people of the same age.
+What is the "American Dream" in Merton's theory? ~~ The idea that everyone can become successful by hard work.
+What does A. Cohen explain better than Merton? ~~ Crimes without financial gain, such as vandalism.
+How can a prison sentence lead to more crime, according to labelling theory? ~~ The ex-prisoner is seen as a criminal and finds no job.
+How would a Marxist explain shoplifting by poor people? ~~ Adverts create wants that poor people can't afford.
+How would a Marxist explain tax fraud by the rich? ~~ Capitalism encourages greed at every level.
+How can crime be useful for society, according to Durkheim? ~~ It shows people where the limits are and unites them.
+What is a criticism of Merton's theory? ~~ It doesn't explain why most poor people don't commit crime.
+What is a criticism of labelling theory? ~~ It doesn't explain why people first break the rules.
+What is a criticism of the Marxist view of crime? ~~ Not all laws benefit only the ruling class.
+Why do sociologists criticise biological explanations? ~~ What counts as crime differs between societies and times.
+What do feminists say about most theories of crime? ~~ They ignored women or explained them by stereotypes.
+
+## 4.3
+What did Heidensohn say about women and crime? ~~ Women are controlled at home, in public and at work, so they have less opportunity.
+What did Carlen find? ~~ Poor women turned to crime when the class deal and the gender deal had failed.
+What is the chivalry thesis? ~~ The idea that police and courts are gentler with women.
+What did the Macpherson Report say? ~~ In 1999, it said that the Metropolitan Police was institutionally racist.
+Why do young people commit more recorded crime? ~~ Peer pressure, risk-taking, few responsibilities and more attention from the police.
+Why are working-class people over-represented in crime figures? ~~ Poverty and strain, but also labelling and selective enforcement.
+What is meant by a stereotype? ~~ A fixed and simple idea about a group of people. For example, "young men are violent".
+What is meant by over-representation? ~~ When a group's share in the figures is higher. Than its share in the population.
+Which sociologist explained why women commit less crime than men? ~~ Frances Heidensohn.
+Which sociologist interviewed working-class women who had been convicted? ~~ Pat Carlen.
+What does Heidensohn say about women? ~~ They're controlled at home, in public and at work.
+What is the "chivalry thesis"? ~~ Women are treated more gently by the police and courts.
+What is the "typical offender" in the stereotype of the police? ~~ A young working-class man.
+What does "stop and search" mean? ~~ The police stop people and search them for illegal items.
+What is "institutional racism"? ~~ An organisation fails people because of their ethnicity, through its rules and habits.
+Which report of 1999 said that the Metropolitan Police was institutionally racist? ~~ The Macpherson Report.
+Whose murder led to the Macpherson Report? ~~ Stephen Lawrence.
+What does "double deviance" mean? ~~ A woman has broken the law and the norms for women.
+Which type of crime are middle-class people most able to commit at work? ~~ White-collar crime.
+What is a "victim"? ~~ A person who is harmed by a crime.
+Which group is at most risk of violence by strangers in public? ~~ Young men.
+What is "hate crime"? ~~ Crime against someone because of a feature such as ethnicity or religion.
+What does "opportunity" to commit crime mean? ~~ A chance to break the law without being stopped.
+What did Carlen call the two deals that keep women law-abiding? ~~ The class deal and the gender deal.
+What does "over-represented" mean? ~~ A group's share is larger than its share of the population.
+What is "racism"? ~~ Treating people badly because of their ethnic group.
+How does life at home reduce girls' chances of committing crime, according to Heidensohn? ~~ Parents control them more, and they have more housework.
+How are women controlled in public, according to Heidensohn? ~~ Fear of violence and of a bad reputation.
+How are women controlled at work, according to Heidensohn? ~~ Male managers have power over them.
+Why did the women in Carlen's study turn to crime? ~~ They had not been rewarded by work or by family life.
+
+## 4.4
+What is the dark figure of crime? ~~ Crime that isn't reported or recorded.
+What is the difference between a victim survey and a self-report study? ~~ Victim survey: crimes that people suffered. Self-report: crimes that people committed.
+What did Stanley Cohen study? ~~ The media's exaggerated reaction to Mods and Rockers in 1964: a moral panic.
+What are folk devils? ~~ Groups that are shown as a threat to society.
+What is deviancy amplification? ~~ The reaction of media and police makes deviance grow.
+Why don't people report crimes? ~~ Fear, shame, minor loss, no trust in the police, or they know the offender.
+What is meant by the dark figure of crime? ~~ Crimes that aren't reported to or recorded by the police. So they aren't in official figures.
+What is the "dark figure" of crime? ~~ Crime that isn't reported or recorded.
+What is "police-recorded crime"? ~~ Crimes that the police know about and write down.
+What is a "victim survey"? ~~ People are asked about crimes that they've suffered.
+What is a "self-report study"? ~~ People are asked about crimes that they've committed.
+What is the name of the large victim survey in England and Wales? ~~ The Crime Survey for England and Wales.
+What is a "moral panic"? ~~ An exaggerated public reaction to a group or a type of behaviour.
+Who are "folk devils"? ~~ Groups that are seen as a threat to society.
+Which sociologist studied Mods and Rockers? ~~ Stanley Cohen.
+What does "reporting" a crime mean? ~~ Telling the police about it.
+What does "recording" a crime mean? ~~ The police write it down in the official figures.
+What is "deviancy amplification"? ~~ Media and police reaction makes deviance grow.
+What is "scapegoating"? ~~ Blaming a group for problems that it hasn't caused.
+What does "sensationalise" mean? ~~ To report something in an exaggerated and shocking way.
+Which crime is usually reported to the police because of insurance? ~~ Car theft.
+Which crime is often not reported because victims are afraid or ashamed? ~~ Domestic violence.
+What is meant by "invisible" crime? ~~ Crime that is hidden and rarely noticed.
+What do "news values" influence? ~~ Which stories the media choose.
+What is a "crime rate"? ~~ The number of crimes for a certain number of people.
+Which source is collected by asking a large sample of households? ~~ A victim survey.
+Why are official crime statistics "socially constructed", according to some sociologists? ~~ They depend on the decisions of victims and police.
+Why does the Crime Survey find more crime than the police record? ~~ It includes crimes that weren't reported.
+Which crimes are missing from most victim surveys? ~~ Murder and crimes without a direct victim.
+Why might people lie in a self-report study? ~~ They're afraid of trouble or want to impress others.
+
+## 5.1
+What did Davis and Moore say? ~~ Inequality is necessary: high rewards attract talented people to important jobs.
+What did Marx say about class? ~~ There are two main classes: owners and workers, who are exploited.
+What did Weber say about stratification? ~~ It depends on class, status and party (power).
+What did Walby say? ~~ Patriarchy has six structures: paid work, housework, culture, sexuality, violence and the state.
+What did Devine find? ~~ Well-paid car workers in Luton hadn't become middle-class. They still felt working-class.
+What is the difference between wealth and income? ~~ Wealth is what you own. Income is what you receive regularly.
+What is meant by a closed society? ~~ A society in which people stay in the position that they were born into. For example, a caste system.
+What is meant by feudalism? ~~ A system in the Middle Ages based on land. With king, lords and peasants who owed duties.
+What is "social stratification"? ~~ The way in which society is divided into layers.
+What is a "social class"? ~~ A group of people with a similar economic position.
+Which two sociologists said that stratification is necessary and useful? ~~ Davis and Moore.
+What do Davis and Moore say about high rewards? ~~ They attract the most talented people to the most important jobs.
+What is "slavery"? ~~ A system in which some people are owned by others.
+What is a "caste" system? ~~ People are born into fixed layers linked to religion.
+What was the "feudal" system? ~~ Land and duties linked the king, lords and peasants.
+What is an "open" society? ~~ One in which people can move up or down.
+What is a "closed" society? ~~ One in which people stay in the layer in which they were born.
+What is "wealth"? ~~ Things that a person owns, such as property and savings.
+What is "income"? ~~ Money that a person receives regularly, such as wages.
+What are the "means of production"? ~~ Factories, land and machines used to make goods.
+What did Weber add to class in his theory? ~~ Status and party (power).
+Which sociologist wrote about six structures of patriarchy? ~~ Sylvia Walby.
+What is the NS-SEC? ~~ The official way of classifying people by their job.
+What is "social mobility"? ~~ Movement up or down between social classes.
+What is the "middle class" usually linked with? ~~ Non-manual jobs such as teaching or management.
+What is the "working class" usually linked with? ~~ Manual and routine jobs.
+What does "social inequality" mean? ~~ Resources and chances are shared unequally.
+How can Davis and Moore be criticised? ~~ Some very important jobs, such as nursing, are badly paid.
+How does a caste system differ from a class system? ~~ In a class system, people can change their position.
+What did Devine find when she went back to study car workers in Luton? ~~ They still felt working-class and shared some old values.
+
+## 5.2
+What are life chances? ~~ Your chances of getting good things in life, such as health, education and a good job.
+What is the difference between prejudice and discrimination? ~~ Prejudice is an attitude. Discrimination is an action.
+What is the glass ceiling? ~~ An invisible barrier that keeps women from top jobs.
+What is the difference between the medical and social models of disability? ~~ Medical: the body is the problem. Social: barriers in society are the problem.
+What did the Equality Act 2010 do? ~~ It protects people from discrimination because of features such as age, sex, race and disability.
+How does class affect health? ~~ Poorer people have shorter lives and more illness on average.
+What is meant by the social model of disability? ~~ The idea that society disables people. Through barriers such as stairs and attitudes.
+What are "life chances"? ~~ A person's chances of getting good things such as health and education.
+What is "prejudice"? ~~ A negative opinion of a group without good reason.
+What is "discrimination"? ~~ Unfair treatment of people because of their group.
+What does "sexism" mean? ~~ Prejudice or discrimination because of sex.
+What does "ageism" mean? ~~ Prejudice or discrimination because of age.
+What does "homophobia" mean? ~~ Prejudice against gay people.
+What is the "gender pay gap"? ~~ The difference between men's and women's average pay.
+What is the "glass ceiling"? ~~ An invisible barrier that keeps women from top jobs.
+Which law of 2010 protects people from discrimination in Great Britain? ~~ The Equality Act.
+What is a "protected characteristic"? ~~ A feature such as age, sex or race that the law protects.
+What does the "medical model" of disability say? ~~ The problem is the person's body or mind.
+What does the "social model" of disability say? ~~ Society disables people through barriers.
+What was the "old boys' network"? ~~ Men from the same schools who help each other to get top jobs.
+What does "life expectancy" compare? ~~ How long people live on average.
+What does "ethnic minority" mean? ~~ A group with a different culture from most of the population.
+What is a "stereotype"? ~~ A fixed, simple idea about a whole group of people.
+What is "unemployment"? ~~ Being without a job but looking for one.
+Which group is at higher risk of ageism at work? ~~ Workers over 50.
+What was the "Black Report" of 1980 about? ~~ Health inequalities between classes.
+What does "marginalised" mean? ~~ Pushed to the edge of society.
+Why do women earn less than men on average? ~~ More work part time and in low-paid sectors.
+Why might a career break for children affect a woman's income later? ~~ She may miss promotions while others move ahead.
+How might low income harm health? ~~ Damp housing and less healthy food.
+
+## 5.3
+What is the difference between absolute and relative poverty? ~~ Absolute: you lack basic needs. Relative: you're poor compared with others in your society.
+What did Townsend do? ~~ He measured relative deprivation with an index of things that most people have.
+What did Murray say about the underclass? ~~ Benefits have created a group that doesn't want to work and lacks traditional values.
+What is the cycle of deprivation? ~~ Poverty is passed on from parents to children.
+What is the poverty trap? ~~ If you earn more, you lose benefits, so you're hardly better off.
+What do Marxists say about poverty? ~~ Capitalism causes it, because owners profit from low wages.
+What is meant by absolute poverty? ~~ When people don't have enough for basic needs. Such as food, clean water and shelter.
+What is meant by relative poverty? ~~ When people are poor in comparison with others in their society. For example, below 60% of the median income.
+What is meant by a means-tested benefit? ~~ A benefit that is paid only to people whose income or savings are below a limit.
+What is "absolute" poverty? ~~ Not having enough for basic needs such as food and shelter.
+What is "relative" poverty? ~~ Being poor in comparison with others in your society.
+Which sociologist is known for his work on relative deprivation? ~~ Peter Townsend.
+What did Townsend use to measure poverty? ~~ A deprivation index.
+Which measure of poverty is often used in the UK? ~~ Less than 60% of the median income.
+Which sociologist wrote about an "underclass"? ~~ Charles Murray.
+What is an "underclass"? ~~ A group below the working class that depends on benefits.
+What is the "culture of poverty"? ~~ Values passed on among the poor that keep them poor.
+What is the "cycle of deprivation"? ~~ Poverty is passed on from parents to children.
+What is the "poverty trap"? ~~ People who earn more lose benefits and are no better off.
+What is the "welfare state"? ~~ A system in which the state provides health care, benefits and more.
+Which report of 1942 led to the modern welfare state? ~~ The Beveridge Report.
+What is "social exclusion"? ~~ Being shut out of what most people in society can do.
+What is a "means-tested" benefit? ~~ One that people get only if their income is low enough.
+What is a "universal" benefit or service? ~~ One that everyone can have, whatever their income.
+What is a "food bank"? ~~ A place that gives food to people in need.
+What does "dependency culture" mean? ~~ People come to rely on benefits instead of work.
+What does "subjective" poverty mean? ~~ People feel poor in comparison with others.
+What is "globalisation"? ~~ The world becomes more closely linked.
+Which group is at higher risk of poverty? ~~ Lone-parent families.
+Why did Townsend think that poverty must be measured in relation to society? ~~ People need to take part in the normal life of their society.
+
+## 5.4
+What is the difference between power and authority? ~~ Power: you can make others obey. Authority: they accept it as right.
+What are Weber's three types of authority? ~~ Traditional, charismatic and rational-legal.
+What is coercion? ~~ Making people obey by force or threats.
+What do pluralists say about power? ~~ It's shared between many groups that compete.
+What do Marxists say about power? ~~ It belongs to the ruling class, who own the wealth.
+What is the difference between a pressure group and a political party? ~~ A pressure group wants to influence the government. A party wants to be the government.
+What is meant by charismatic authority? ~~ Authority based on a leader's special personality. For example, Martin Luther King.
+What is meant by rational-legal authority? ~~ Authority based on rules and on a position. For example, a police officer.
+What is "power"? ~~ The ability to get others to do what you want.
+What is "authority"? ~~ Power that people accept as right.
+What is "coercion"? ~~ Getting people to obey by force or threats.
+Which sociologist described three types of authority? ~~ Max Weber.
+What is "traditional" authority based on? ~~ Customs that have existed for a long time.
+What is "charismatic" authority based on? ~~ A person's special qualities.
+What is "rational-legal" authority based on? ~~ Rules and laws linked to a position.
+What is a "democracy"? ~~ A system in which people choose their leaders by voting.
+What is a "dictatorship"? ~~ One person or party rules without free elections.
+What is a "pressure group"? ~~ A group that tries to influence those in power.
+What is a "political party"? ~~ An organisation that wants to win elections and govern.
+What is a "trade union"? ~~ An organisation that protects workers' interests.
+What is the "state"? ~~ The institutions that rule a country.
+What is "social control" by the state? ~~ Using laws, police and courts to keep order.
+What does "turnout" mean? ~~ The share of voters who vote.
+What is "power" within a family often shown by? ~~ Who makes the important decisions.
+What does "patriarchal power" mean? ~~ Men have power over women.
+What does "elite" mean? ~~ A small group with a lot of power.
+What happens to a teacher's rational-legal authority when the teacher leaves the job? ~~ It ends, because it belongs to the position.
+How do pluralists see power in Britain? ~~ It's shared between many groups.
+How do Marxists see power in Britain? ~~ It belongs to those who own wealth.
+How do feminists see power in Britain? ~~ Men still hold most of it.
+
+## 6.1
+What is the difference between an aim and a hypothesis? ~~ An aim says what you want to find out. A hypothesis is a statement that you test.
+What is a sampling frame? ~~ A list from which the sample is chosen, such as a school register.
+What are the main types of sample? ~~ Random, systematic, stratified, quota and snowball.
+What are the main ethical rules in research? ~~ Informed consent, no harm, confidentiality, no deception, right to withdraw.
+What is a pilot study for? ~~ To test the method on a small scale and correct problems.
+What is a gatekeeper? ~~ Someone who controls access to a group, such as a head teacher.
+What is meant by a representative sample? ~~ A sample with the same features as the target population. So that findings can be generalised.
+What is meant by a stratified sample? ~~ A sample in which each group has the same share as in the population. For example, by age or gender.
+What is a "hypothesis"? ~~ A statement that research can test.
+What is the "aim" of a study? ~~ What the researcher wants to find out.
+What is a "pilot study"? ~~ A small trial run before the main research.
+What is a "sample"? ~~ The smaller group of people who are studied.
+What is the "target population"? ~~ The whole group that the researcher wants to know about.
+What is a "sampling frame"? ~~ A list from which a sample is chosen.
+What is a "random" sample? ~~ Everyone in the sampling frame has an equal chance of being chosen.
+What is a "systematic" sample? ~~ Every nth name on a list is chosen.
+What is a "stratified" sample? ~~ The population is divided into groups, and people are chosen from each in proportion.
+What is a "quota" sample? ~~ The researcher finds a set number of people of each type.
+What is a "snowball" sample? ~~ One person puts the researcher in touch with others.
+What does "representative" mean? ~~ The sample is like the target population.
+What does "generalise" mean in research? ~~ To apply the findings to the whole target population.
+What is "informed consent"? ~~ People agree to take part after they've been told about the study.
+What does "confidentiality" mean? ~~ Personal information is kept private.
+What does "anonymity" mean? ~~ People's names aren't given.
+What are "ethical" issues in research? ~~ Questions of right and wrong.
+What are "practical" issues in research? ~~ Things such as time, cost and access.
+What does "deception" mean in research? ~~ Misleading people about the study.
+What is a "gatekeeper"? ~~ A person who controls access to a group.
+Why might a random sample not be representative? ~~ By chance, it may include too many people of one type.
+What is a benefit of a pilot study? ~~ Unclear questions can be changed before the main study.
+
+## 6.2
+What is the difference between reliability and validity? ~~ Reliable: you'd get similar results again. Valid: it gives a true picture.
+What is the difference between quantitative and qualitative data? ~~ Quantitative: numbers. Qualitative: words, feelings and meanings.
+What is the difference between overt and covert observation? ~~ Overt: people know about it. Covert: they don't.
+What is the observer effect? ~~ People change their behaviour because they know that they're being watched.
+What is triangulation? ~~ Using two or more methods to check the results.
+What is a leading question? ~~ One that pushes people towards a certain answer.
+What is meant by qualitative data? ~~ Data in the form of words. That show feelings, meanings or opinions in depth.
+What is meant by participant observation? ~~ A method in which the researcher joins a group. And takes part in its activities.
+What is meant by quantitative data? ~~ Data in the form of numbers. For example, percentages.
+What is meant by reliability? ~~ Research is reliable if it can be repeated. And gives similar results.
+What is meant by validity? ~~ Research is valid if it gives a true picture of what it studies.
+What is meant by covert observation? ~~ Observation in which people don't know that they're being studied.
+What is meant by a longitudinal study? ~~ Research that follows the same group of people over many years.
+What is "primary" data? ~~ Data that researchers collect themselves.
+What is "quantitative" data? ~~ Data in the form of numbers.
+What is "qualitative" data? ~~ Data in the form of words and descriptions.
+What does "reliable" mean in research? ~~ If it's repeated, the results will be similar.
+What does "valid" mean in research? ~~ The results give a true picture of what is studied.
+What is a "questionnaire"? ~~ A list of written questions for people to answer.
+What is a "closed" question? ~~ One with a fixed choice of answers.
+What is an "open" question? ~~ One that people answer in their own words.
+What is a "structured" interview? ~~ One with a fixed list of questions in a fixed order.
+What is an "unstructured" interview? ~~ One that is like a conversation, with few fixed questions.
+What is a "semi-structured" interview? ~~ One with set questions that also allows follow-up questions.
+What is a "focus group" or group interview? ~~ Several people discuss a topic together.
+What is "participant" observation? ~~ The researcher joins in with the group.
+What is "non-participant" observation? ~~ The researcher watches without joining in.
+What is "covert" observation? ~~ People don't know that they're being studied.
+What is "overt" observation? ~~ People know that they're being studied.
+What is the "observer effect"? ~~ People change their behaviour because they're being watched.
+
+## 6.3
+What is the difference between primary and secondary data? ~~ Primary: you collect it yourself. Secondary: it already exists.
+What are the advantages of official statistics? ~~ Cheap, large-scale, regular, and they show trends.
+What are the disadvantages of official statistics? ~~ They miss unreported cases, use the state's definitions and give no reasons.
+What is content analysis? ~~ Counting how often words or images appear in the media.
+What is the difference between correlation and cause? ~~ Correlation: two things change together. Cause: one makes the other happen.
+What is the census? ~~ A government survey of all households every ten years.
+What is meant by secondary data? ~~ Data that already exists. It was collected by someone else, for example official statistics.
+What is "secondary" data? ~~ Data that already exists and was collected by others.
+What are "official statistics"? ~~ Figures collected by the government.
+What is the "census"? ~~ A survey of all households in the country every ten years.
+What is "content analysis"? ~~ Counting how often something appears in the media.
+What is a "trend"? ~~ The general direction in which figures change over time.
+What is a "percentage"? ~~ A part out of 100.
+Which chart best shows change over many years? ~~ A line graph.
+Which chart best shows how a whole is divided into parts? ~~ A pie chart.
+Who is responsible for many official statistics in the UK? ~~ The Office for National Statistics.
+What does "correlation" mean? ~~ Two things change together.
+What does "causation" mean? ~~ One thing makes another happen.
+What does "bias" mean? ~~ A one-sided view.
+What are "historical documents"? ~~ Records from the past, such as letters.
+What does "average" (mean) refer to? ~~ The total divided by the number of items.
+What is the "source" of a table? ~~ Where the data comes from.
+Why do sociologists use official statistics? ~~ They're cheap, cover many people and show trends.
+What is a disadvantage of official statistics? ~~ They may be defined in a way that doesn't suit the study.
+What is a strength of diaries as a source? ~~ They show a person's thoughts at the time.
+What is a weakness of diaries as a source? ~~ The writer may exaggerate or leave things out.
+Why should a researcher ask who wrote a document and why? ~~ The writer may have wanted to influence people.
+How could a sociologist study gender roles in adverts? ~~ By content analysis.
+What should you look at first in a table? ~~ The title, the units and the date.
+Why are statistics on domestic violence likely to be too low? ~~ Many victims don't report it.
