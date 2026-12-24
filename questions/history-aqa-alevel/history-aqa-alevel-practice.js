@@ -4754,6 +4754,756 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "2C.1": {
+  "name": "Reformation in Europe: The Condition of the Church, c1500–17",
+  "questions": [
+   {
+    "q": "Outline two reasons why the clergy were criticised.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ignorance\nMorals\nAbsence\nWealth\nTithes\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two sacraments of the Catholic Church and their purpose.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Baptism\nMass\nPenance\nMarriage\nLast rites\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two sources of papal income.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Annates\nTaxes\nOffices\nIndulgences\nPapal States\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of Christian humanism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Greek\nBible\nEducation\nInner faith\nReform\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three popes of the period and their reputations.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Alexander VI\nJulius II\nLeo X\nFamily\nWar\nArt\nDebt\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three attempts at reform before 1517.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Ximénez\nSavonarola\nLateran Council\nStrict orders\nColet\nBrethren of the Common Life\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the Church affected daily life.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Mass\nFeast days\nSchools\nCharity\nCourts\nMarriage\nBurial\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the printing press mattered to the Church by 1517.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bibles\nDevotional books\nSatire\nSpeed\nIndulgence forms\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why many monasteries had lost respect.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Wealth\nFew monks\nStrictness lost\nFriars\nSatire\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why rulers wanted control over the Church in their lands.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Money\nPosts\nLoyalty\nCourts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why belief in purgatory was so important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Masses\nIndulgences\nFear\nGifts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The political role of the papacy was the main cause of its unpopularity by 1517.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: war, land\nAgainst: money, clergy, morals\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Humanism did more than corruption to weaken the Church by 1517.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Humanism: texts, satire\nCorruption: anger\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Popular piety was as strong as ever in 1517.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: gifts, pilgrimages\nAgainst: anticlericalism, heresy\nRegion\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Financial demands were the most damaging of all the Church's faults.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: indulgences, annates\nAgainst: morals, absence\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Church showed no wish to reform itself before 1517.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Lateran, popes\nAgainst: Ximénez, orders, Colet\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Parish clergy were less to blame than popes and bishops for the problems of the Church.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: poverty, example\nAgainst: morals, ignorance\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Few people in 1517 expected a great change in the Church.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: loyalty, failed reform\nAgainst: criticism, prophecy, humanists\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a list of complaints by German estates, 1510 (adapted). \"The better benefices are given to Romans who have never seen our land and do not speak our tongue.\"\nSource B: From a letter by a bishop in southern France, 1505. \"I have ninety parishes. In thirty the priest does not live there, and in ten I do not know who he is. I have written to Rome about it three times.\"\nSource C: From the will of a widow in Rouen, 1512. \"I leave my best coat to our priest, who came in the plague year when my own brother did not.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying criticism of the clergy..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: political list, aims to keep money in Germany\nB: honest report from inside\nShows that some bishops tried\nC: personal\nReminds us that many priests were respected\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a report by the Venetian ambassador on Julius II, 1510 (adapted). \"The Pope wants to be the lord and master of the game of the world. He has the strength of a giant, and all he has been thinking of overnight has to be done at once.\"\nSource B: From the play \"Julius Excluded\", printed in 1517 and often said to be by Erasmus (adapted). \"Peter: I see a man who wants to be thought next to Christ, and drunk with wine and power. Julius: Open the gates, or I shall break them down.\"\nSource C: From the diary of a Roman stonemason, 1507. \"The old church is coming down. The Holy Father came in boots to look at the hole. He pays on Saturdays, which the last one did not.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the papacy in the early sixteenth century..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: sharp observer from a rival state\nAdmiration and alarm\nB: bitter satire after the pope's death\nC: worker's view\nShows building and wages, not faith\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2C.2": {
+  "name": "Reformation in Europe: The Challenge of Luther, 1517–21",
+  "questions": [
+   {
+    "q": "Outline two reasons why Luther became a friar and a professor.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Storm\nFear for soul\nOrder\nStaupitz\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two arguments in the Ninety-Five Theses.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "True repentance\nPope's limits\nMoney\nPoor\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which the Church tried to silence Luther.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Order\nCajetan\nMiltitz\nEck\nBull\nWorms\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two works by Luther in 1520 and their message.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Christian Nobility\nBabylonian Captivity\nFreedom of a Christian\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three people who helped or opposed Luther.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Frederick\nStaupitz\nSpalatin\nHutten\nTetzel\nEck\nCajetan\nAleander\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three weaknesses of the Emperor's position.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Elected\nNo army\nPrinces\nMany lands\nDiet\nFrance\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons for German anger against Rome.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Annates\nOffices\nIndulgences\nCourts\nNational pride\nGravamina\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the election of 1519 affected Luther's case.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Pope needs Frederick\nDelay\nCharles's promises\nHearing\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Luther burned the papal bull.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Defiance\nAntichrist\nSupport\nNo return\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why humanists at first welcomed Luther.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bible\nAttack on abuses\nEducation\nShared enemies\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the pamphlets of 1520 were so radical.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sacraments\nPrinces to reform\nPriesthood\nGerman\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The structure of the Holy Roman Empire was the main reason for Luther's survival by 1521.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Frederick, weak emperor\nAgainst: support, print, rulers' hesitation\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Luther was a reluctant rebel in the years 1517 to 1521.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1517 aims, offers of silence\nAgainst: 1520 works, burning\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Leipzig debate was the turning point in Luther's break with Rome.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Hus, councils\nAgainst: 1517, 1520\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Indulgences were only the occasion and not the cause of Luther's protest.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: theology, earlier lectures\nAgainst: Tetzel, pastoral anger\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Without the printing press there would have been no Reformation by 1521.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: numbers\nAgainst: sermons, princes, ideas\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Pope Leo X was more to blame than Luther for the split in the Church.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: money, delay, harsh bull\nAgainst: Luther's beliefs\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Diet of Worms was a victory for Luther.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: stand, fame, alive\nAgainst: outlaw, edict\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the instructions of Albrecht of Mainz to indulgence sellers, 1517 (adapted). \"The first grace is the complete forgiveness of all sins, and nothing greater than this can be named.\"\nSource B: From Luther's letter to Albrecht, 31 October 1517 (adapted). \"The poor souls believe that when they have bought indulgence letters they are sure of their salvation. I could no longer keep silent.\"\nSource C: From the words of a Jüterbog butcher, noted by a town clerk, 1518. \"I paid a quarter florin for my mother. Now the friar says I have bought paper. If he is right, who will give me back the quarter?\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the indulgence controversy..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official text, promises much\nDoes not mention his debts\nB: respectful private letter\nShows pastoral motive\nC: ordinary buyer\nShows confusion and money\nWritten down by another\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From the bull \"Exsurge Domine\", June 1520 (adapted). \"Arise, O Lord, and judge your own cause. A wild boar from the forest seeks to destroy your vineyard.\"\nSource B: From Luther's appeal to the German nobility, 1520 (adapted). \"The Romanists have very cleverly built three walls around themselves, so that no one has been able to reform them.\"\nSource C: From a letter by Erasmus, 1520 (adapted). \"I fear for the unfortunate Luther, so strong is the feeling against him. Would that he had followed my advice and avoided those violent writings.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Luther's quarrel with Rome in 1520..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: strong language of an authority under attack\nAllows 60 days\nB: aims to win lay rulers\nAttacks power, not only abuses\nC: moderate\nShows humanists drawing back\nPrivate\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2C.3": {
+  "name": "Reformation in Europe: The Protestant Challenge, 1521–31",
+  "questions": [
+   {
+    "q": "Outline two events in Wittenberg while Luther was at the Wartburg.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Karlstadt\nMass in German\nImages\nProphets\nMonks leave\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the Peasants' War.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nPrinces\nLuther's image\nCatholics blame reform\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two main points of the Augsburg Confession.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Faith\nSacraments\nMarriage of priests\nModerate tone\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two differences between Lutheran and Zwinglian belief.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Eucharist\nImages\nMusic\nState\nLaw\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leading reformers of the 1520s and their importance.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Luther\nMelanchthon\nZwingli\nBucer\nOecolampadius\nMüntzer\nKarlstadt\nGrebel\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages in the growth of organised Lutheranism.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "New Testament\nGerman Mass\nVisitations\nCatechisms\nPrinces\nProtest\nConfession\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why cities adopted reform.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Preachers\nPrint\nCouncils\nGuilds\nAnticlerical\nControl\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Luther opposed Karlstadt's changes.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Order\nWeak consciences\nForce\nAuthority\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why some princes became Protestant in the 1520s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Belief\nLand\nControl\nOrder\nEmperor away\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Second Kappel War went badly for Zurich.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Blockade\nFew allies\nCatholic cantons\nZwingli's death\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Anabaptists were persecuted.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Baptism\nOaths\nPeasants' War\nLaw of 1529\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Luther lost control of the Reformation in the years 1521 to 1531.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: radicals, Zwingli, princes\nAgainst: Bible, catechism, Confession\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Religion was the main cause of the Peasants' War.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Articles, Müntzer\nAgainst: rents, earlier risings\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Zwingli was a more thorough reformer than Luther.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: images, Mass, city\nAgainst: Luther's originality and reach\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The support of princes was more important than popular support by 1531.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Saxony, Hesse, Speyer\nAgainst: cities, print\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Imperial Knights' revolt achieved nothing.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: defeat\nAgainst: showed links, princes stronger\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Protestants were their own worst enemies in the years 1521 to 1531.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Marburg, radicals\nAgainst: Charles, Catholics\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The absence of Charles V was the main reason for the spread of Protestantism by 1531.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Edict, Speyer\nAgainst: ideas, princes, cities\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From Zwingli's sermon on fasting, 1522 (adapted). \"If you will fast, do so. If you do not wish to eat meat, eat it not. But leave Christians a free choice in the matter.\"\nSource B: From an order of the Zurich council, June 1524 (adapted). \"Images and idols shall be done away with decently, so that place may be given to the Word of God. Whoever gave one may take it home.\"\nSource C: From the chronicle of a nun near Zurich, 1524. \"They took Saint Anne on a cart. The carter lifted his hat to her when he thought that we could not see.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Reformation in Zurich..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: defends freedom by Scripture\nMild in tone\nB: official\nShows careful control by the council\nC: Catholic witness\nShows old feelings survived\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a record of the debate at Marburg (adapted). \"Luther: This is my body. Here it is written. Zwingli: The soul is fed by the Spirit and not by the flesh.\"\nSource B: From a letter by Philip of Hesse before the meeting, 1529 (adapted). \"The Papists agree among themselves to keep the truth down. We must try to bring Luther and Zwingli together, or we shall be picked off one by one.\"\nSource C: From a letter by Melanchthon, October 1529 (adapted). \"They asked us to call them brothers. See their foolishness: they condemn us and yet desire to be held as brothers.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Marburg meeting of 1529..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: notes by those present\nShows the key issue\nVersions differ\nB: prince's political aim\nC: shows personal distance\nPartial\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2C.4": {
+  "name": "Reformation in Europe: The Expansion of the Reformation, 1531–41",
+  "questions": [
+   {
+    "q": "Outline two terms of the Peace of Nuremberg, 1532.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Truce\nNo attacks\nUntil a council\nHelp against Turks\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two problems that faced Charles V in the 1530s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "France\nTurks\nMoney\nPrinces\nTunis\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the fall of Münster.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Executions\nPersecution\nMennonites\nDamage to reform\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which Lutheran worship reached ordinary people.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "German Bible\nHymns\nCatechism\nSermons\nSchools\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why princes joined the Schmalkaldic League.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Belief\nDefence\nLand\nRivalry\nIndependence\nMoney\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three attempts to restore religious unity by 1541.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Augsburg\nCouncil planned\nMantua\nHagenau\nWorms talks\nRegensburg\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leaders of this period and what they did.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Philip\nJohn Frederick\nBucer\nBugenhagen\nJan van Leiden\nContarini\nCharles V\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the restoration of Duke Ulrich to Württemberg mattered.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Philip\nSouthern foothold\nHabsburg loss\nFrench money\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Philip of Hesse's bigamy damaged the Protestant cause.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Law\nCharles\nLuther's advice\nLeague\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why popes delayed calling a general council.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear of councils\nFrance\nWar\nPlace\nLutheran demands\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Protestant leaders condemned the Anabaptists.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Order\nBaptism\nReputation\nState Church\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Lutheranism spread because it suited rulers.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: land, power\nAgainst: belief, cities, risk\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Anabaptists were a danger to society.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Münster\nAgainst: peaceful majority, small\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The failure at Regensburg was certain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Mass, Luther, Pope\nAgainst: Contarini, Bucer, agreement on faith\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Turks did more than anyone else to save the Reformation in the years 1531 to 1541.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Nuremberg, money\nAgainst: France, League\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Protestant movement was stronger in 1541 than in 1531.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: numbers, League, Denmark\nAgainst: Philip, divisions\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Münster was a turning point in the history of the Reformation.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: radicals change, fear\nAgainst: Lutheran growth continued\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Charles V missed his chance to defeat Protestantism in the 1530s.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: League young\nAgainst: wars, no Catholic support\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a letter by Cardinal Contarini, May 1541 (adapted). \"God be praised, the Catholic and Protestant theologians agreed yesterday on the article of justification, faith and works.\"\nSource B: From a letter by Luther to his Elector, May 1541 (adapted). \"It is a patched-up thing. They have taken new cloth and sewn it on an old coat, and the tear will be made worse.\"\nSource C: From the instructions of the Pope's advisers, June 1541 (adapted). \"His Holiness can neither approve nor tolerate what has been agreed, lest the faithful be confused.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Diet of Regensburg..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: hopeful insider\nJoy came before the harder topics\nB: absent but powerful\nShows distrust\nC: official refusal\nShows that Rome did not back its own cardinal\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From the Danish church order of 1537 (adapted). \"Our people shall hear the Gospel purely preached, and children shall be taught, and the poor shall have bread from the goods of the Church.\"\nSource B: From a letter by a councillor of King Christian III, 1536. \"We have arrested the bishops in one night, and their castles are ours. Our debts to the soldiers can now be paid.\"\nSource C: From a complaint by a Danish monk, 1537. \"They say that we are free to go. I am seventy. Where does a man of seventy go to be free?\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the spread of the Reformation to Denmark..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official ideals\nWritten by Lutherans\nB: frank about money and force\nShows mixed motives\nC: a loser's view\nShows human cost\nOne case\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2C.5": {
+  "name": "Reformation in Europe: The Second Wave of Protestant Reform, 1541–64",
+  "questions": [
+   {
+    "q": "Outline two reasons why Calvin came to Geneva.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "War\nRoad to Strasbourg\nFarel\nCall of God\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two roles of the four offices in Calvin's Church.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Pastors\nTeachers\nElders\nDeacons\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two opponents of Calvin and their reasons.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Perrin\nAmeaux\nBolsec\nServetus\nDiscipline\nRefugees\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the Battle of Mühlberg.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Prisoners\nInterim\nFear\nMaurice elector\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events in Calvin's career.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Conversion\nInstitutes\nGeneva\nStrasbourg\nReturn\nServetus\n1555\nAcademy\nDeath\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events that led from war to peace in Germany, 1546 to 1555.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Luther dies\nWar\nMühlberg\nInterim\nMaurice\nPassau\nAugsburg\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three methods by which Calvinism spread.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Books\nPastors\nAcademy\nRefugees\nNobles\nSynods\nLetters\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the teaching of predestination was so powerful.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Comfort\nCourage\nCalling\nLogic\nPersecution\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Calvin accepted the execution of Servetus.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Heresy\nLaw\nReputation\nCity\nAge\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Scotland became Protestant in 1560.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Nobles\nKnox\nFrance\nEngland\nWeak Church\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Peace of Augsburg did not bring full toleration.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Princes\nCalvinists\nBishops' lands\nSubjects\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Calvin ruled Geneva as a dictator.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Consistory, exiles\nAgainst: council, no office, opposition\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Calvinism spread mainly because of its organisation.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: synods, elders\nAgainst: ideas, nobles, politics\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Peace of Augsburg was a victory for the princes.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: choice, land\nAgainst: faith, Emperor's defeat, cities\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Charles V came close to destroying German Protestantism in 1547.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Mühlberg\nAgainst: princes, Pope, belief\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Nobles were more important than pastors in the spread of Calvinism to France and Scotland.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: protection, armies\nAgainst: preaching, print\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Geneva was a model Christian community by 1564.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Knox, poor relief\nAgainst: control, Servetus, exiles\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Protestantism was weaker in 1564 than it had been in 1541.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: divisions, Catholic reform\nAgainst: Augsburg, Calvinism, Scotland\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the text of the Peace, September 1555 (adapted). \"His Imperial Majesty and we shall not make war upon any estate of the Empire on account of the Augsburg Confession, but shall let them enjoy their religious belief in peace.\"\nSource B: From a letter by Charles V to his brother, 1555 (adapted). \"I will not take part in this. My conscience will not allow me to agree to what may injure our ancient faith.\"\nSource C: From the diary of a shoemaker at Augsburg, 1555. \"The bells rang in both churches. My neighbour is a Papist, and we carried his table in from the street together before the rain.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Peace of Augsburg..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: exact legal text\nCareful, limited to two faiths\nB: private\nShows defeat of his life's aim\nC: local view of living side by side\nOne city with two faiths\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a report by a Venetian ambassador, 1561 (adapted). \"There is not one province in this kingdom that is free from the infection. Unless it please God to provide a remedy, religion will be ruined here.\"\nSource B: From a letter by Calvin to French Protestants, 1561 (adapted). \"Do not let your zeal lead you to break down images or take churches by force. God has never commanded it.\"\nSource C: From the notes of a pastor sent to Languedoc, 1561. \"I preached in a barn to six hundred. Nine asked to be elders, and four of those had swords.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Calvinism in France..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: Catholic outsider\nAlarm, but skilled observer\nB: shows that he feared disorder, and that it was happening\nC: working notes\nShows growth and danger of war\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2C.6": {
+  "name": "Reformation in Europe: The Catholic Reformation, 1531–64",
+  "questions": [
+   {
+    "q": "Outline two abuses listed in the Consilium of 1537.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Offices\nAbsence\nIgnorant priests\nPope's power\nMonasteries\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two orders made at Trent to improve the clergy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Residence\nVisits\nSeminaries\nPreaching\nMorals\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two methods used to stop the spread of heresy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Inquisition\nIndex\nSpies\nTrials\nExile\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two places where Jesuits worked by 1564.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Rome\nPortugal\nIndia\nJapan\nGermany\nBrazil\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three popes of the period and their attitude to reform.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Clement VII\nPaul III\nJulius III\nPaul IV\nPius IV\nDelay\nSeverity\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three obstacles to Catholic reform.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Money\nRulers\nWar\nPopes' families\nFear of councils\nBishops\nDistance\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the Catholic Church had changed by 1564.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Doctrine\nClergy\nOrders\nSchools\nIndex\nPapal power\nMissions\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Clement VII failed to deal with the Protestant challenge.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Politics\nSack of Rome\nFear of council\nHenry VIII\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Capuchins won popular support.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Poverty\nPreaching\nPlague\nExample\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Paul IV was unpopular by 1559.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Inquisition\nMorone\nWar with Spain\nFamily\nJews in ghetto\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Pius IV was able to finish the Council.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Morone\nRulers\nCalvinism in France\nCompromise\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The papacy led the Catholic Reformation.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Paul III, Pius IV\nAgainst: orders, Spain, bishops, Clement\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Catholic Reformation was mainly a reaction to Protestantism.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Trent, Inquisition\nAgainst: Ximénez, orders\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Repression was more effective than reform in the years 1542 to 1564.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Italy, Spain\nAgainst: Jesuits, Trent\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Jesuits were the most important of the new religious orders.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: schools, missions\nAgainst: Capuchins, Ursulines\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Council of Trent came too late.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Germany, England lost\nAgainst: Poland, France, south\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Paul III was a great reforming pope.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Trent, Jesuits\nAgainst: family, delay\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Catholic Church was stronger in 1564 than it had been in 1517.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: clear, orders\nAgainst: lost lands\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the decree on justification, 1547 (adapted). \"If any one says that by faith alone the ungodly are justified, let him be anathema.\"\nSource B: From a letter by a French bishop at Trent, 1562 (adapted). \"The Holy Spirit is said to come here from Rome in a post bag, and when the rivers are high it is delayed.\"\nSource C: From the visitation book of a parish near Verona, 1564. \"The new bishop asked the priest for the Ten Commandments. He knew seven. He has been given until Easter.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Council of Trent..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official\nShows clear rejection of Luther\nB: joke by a critic of papal control\nInsider\nC: local record\nShows how much was still to do, and that it had begun\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From the \"Consilium\" of 1537 (adapted). \"Another abuse that must be corrected is the granting of bishoprics, not that Christ's flock may be well cared for, but to provide a living.\"\nSource B: From a speech by Cardinal Pole at the opening of Trent, 1546 (adapted). \"We ourselves are largely responsible for the misfortune that has occurred, the rise of heresy and the collapse of Christian morality, because we have failed to cultivate the field that was entrusted to us.\"\nSource C: From a letter by a papal secretary to one of the Pope’s grandsons, a cardinal at fourteen. \"Study your Latin, and do not hunt in Lent. People are watching.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the need for reform..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: secret report, leaked\nHonest\nLuther printed it with mockery\nB: public confession of fault\nShows sincere reformers\nC: affectionate and revealing\nShows old habits beside reform\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
  "2D.1": {
   "name": "Religious Conflict: The Church in c1529",
   "questions": [
@@ -13751,6 +14501,756 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
     "marks": 30,
     "command": "Assess the value of the sources",
     "markScheme": "A: public promise\nShows caution\nB: private\nShows spin and control\nC: shows real spending gains\nOne school\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2F.1": {
+  "name": "The Sun King: The Regency, 1643–61",
+  "questions": [
+   {
+    "q": "Outline two problems that faced Anne of Austria in 1643.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "War\nDebt\nChild king\nNobles\nWill of Louis XIII\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two powers of the Parlement of Paris.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Highest court\nRegister laws\nRemonstrate\nPolice Paris\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two taxes paid by the French people.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Taille\nGabelle\nAides\nTithe to Church\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two events of the first Fronde.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Saint-Louis\nBroussel\nBarricades\nFlight\nPeace of Rueil\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three people involved in the Frondes.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Anne\nMazarin\nBroussel\nCondé\nTurenne\nRetz\nOrléans\nLouis\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three weaknesses of the French state in 1661.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Debt\nPrivilege\nTax farming\nProvinces\nNobles\nPoverty\nLaw differs\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three achievements of Richelieu and Mazarin in foreign affairs.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Entry to war 1635\nRocroi\nWestphalia\nDunes\nPyrenees\nLeague of the Rhine\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why taxes caused so much anger in the 1640s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War\nPrivilege\nTax farmers\nHarvests\nSoldiers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Spain was unable to defeat France.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cost\nRevolts\nDunes\nPopulation\nEngland\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Mazarin was able to return to power in 1653.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Anne\nDivision\nCondé\nTired people\nKing's majority\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the marriage treaty of 1660 stored up trouble.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Dowry\nClaim\nSpanish succession\nAmbition\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Frondes strengthened the French monarchy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: fear of disorder, Louis's lessons\nAgainst: cost, provinces, debts\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Parlement of Paris was a greater threat than the princes in the years 1648 to 1653.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Parlement: law, taxes\nPrinces: armies, Spain\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Mazarin served France better abroad than at home.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Abroad: treaties\nHome: Frondes, finance\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The legacy of Richelieu was the main problem for the regency.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: war, taxes, intendants\nAgainst: Mazarin, minority\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"France was the dominant power in Europe by 1661.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: treaties, population\nAgainst: finances, Dutch trade, Habsburgs\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The French monarchy was never in real danger between 1643 and 1661.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: loyalty to king\nAgainst: flight, Condé, Spain\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Louis XIV inherited a strong position in 1661.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: peace, ministers\nAgainst: debt, privilege, poverty\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a letter by Mazarin to Anne of Austria from exile, 1651 (adapted). \"I would give my life to be near you, if only to serve the king. Trust no one who offers to make peace with the prince at your cost.\"\nSource B: From a declaration of the Parlement of Paris, January 1649 (adapted). \"Cardinal Mazarin is known to be the author of all the disorders of the state. He shall leave the court this day and the kingdom within eight.\"\nSource C: From the diary of a Paris draper, February 1653. \"The Cardinal came in by the same gate at which they had sworn to hang him. I counted those who cheered. I had seen most of them before.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Cardinal Mazarin..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: private\nShows trust and political advice\nSelf-interest\nB: official enemy\nShows claims of judges to political power\nC: dry eyewitness\nShows how opinion changed\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a report by a priest working for Vincent de Paul in Picardy, 1651 (adapted). \"The poor eat roots and the bark of trees. We have buried in one ditch those whom nobody was left to name.\"\nSource B: From a letter by a royal intendant, 1650 (adapted). \"The tax rolls are in order, but there is no one to pay them. Those who have, say they are noble. Those who are not noble have nothing.\"\nSource C: From a Venetian ambassador's report, 1653 (adapted). \"This kingdom is like a strong man after a fever. He can hardly stand, and yet his neighbours are wise to be polite.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the condition of France around 1650..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: eyewitness in the war zone\nAims to raise money for relief\nOne region\nB: official who explains his own failure, but reveals privilege\nC: neutral and shrewd\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2F.2": {
+  "name": "The Sun King: Absolutism at Home, 1661–85",
+  "questions": [
+   {
+    "q": "Outline two ministers of Louis XIV and their roles.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Colbert\nLe Tellier\nLouvois\nLionne\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the image of the Sun King.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Medals\nPaintings\nBallet\nVersailles\nApollo\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why Louis disliked Paris.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Frondes\nCrowds\nParlement\nHunting\nSpace\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the Revocation of the Edict of Nantes.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Exiles\nSkills lost\nForeign anger\nSecret worship\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three writers, artists or institutions supported by the Crown.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Molière\nRacine\nLully\nLe Brun\nLe Nôtre\nAcademies\nGobelins\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three limits on royal power in France.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Estates\nPrivilege\nLaw\nOffices\nDistance\nChurch\nMoney\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three religious problems that faced Louis XIV by 1685.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Régale\nFour Articles\nInnocent XI\nJansenists\nPeace of 1668\nHuguenots\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why intendants were so useful to the Crown.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Removable\nInformation\nTaxes\nJustice\nLocal elites\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Louis quarrelled with the papacy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Régale\nFour Articles\nBishops\nEmbassy\nPride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Colbert wanted a strong navy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trade\nDutch\nColonies\nPrestige\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why many nobles accepted Louis XIV's rule.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Pensions\nArmy\nPrivilege\nOrder\nGlory\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Versailles was the key to Louis XIV's control of France.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: nobles, image\nAgainst: intendants, army, provinces, date 1682\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Colbert's economic policies were a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: companies, tolls\nAgainst: revenue, navy, industry\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Louis XIV's religious policies weakened France in the years 1661 to 1685.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Huguenots, Pope\nAgainst: unity, support\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Fear of a new Fronde explains Louis XIV's policies at home.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: nobles, Parlement, Paris\nAgainst: glory, faith, war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The nobility lost its power in the reign of Louis XIV up to 1685.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: councils, court\nAgainst: land, army, privilege\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Royal patronage of the arts was nothing more than propaganda.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: image\nAgainst: taste, science, lasting value\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Louis XIV owed his success at home to his ministers.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Colbert, Louvois\nAgainst: king's work, legacy of Mazarin, elites\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the Edict of Fontainebleau, October 1685 (adapted). \"The better and the greater part of our subjects of the so-called Reformed religion have embraced the Catholic. The execution of the Edict of Nantes is therefore useless.\"\nSource B: From a secret memorandum by Vauban, 1689 (adapted). \"It has caused the desertion of eighty or a hundred thousand persons, the ruin of our trade, and has swelled the enemy fleets with nine thousand sailors, the best in the kingdom.\"\nSource C: From a letter by a Huguenot weaver in London, 1686. \"We carried the pattern books inside the cradle. The officer at the gate rocked it, and wished the child good health.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Revocation of the Edict of Nantes..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official excuse\nClaim was false\nB: loyal marshal with no reason to help Protestants\nFigures are guesses\nC: personal\nShows skills taken abroad\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a memorandum by Colbert to the king, 1670 (adapted). \"It is only the abundance of money in a state that makes the difference in its greatness and power.\"\nSource B: From a petition by merchants of Nantes, 1668 (adapted). \"Sire, we are asked to buy shares in a company that sails where we have no wish to go. Leave us to our own ships and we shall bring you customs enough.\"\nSource C: From a report by an English visitor to Lyon, 1677 (adapted). \"The silks are the finest I have seen, and every length is measured by an officer. The weaver told me that he had two masters, and that one of them had never thrown a shuttle.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Colbert's policies..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: clear statement of mercantilism\nAims to persuade a king who loved glory\nB: shows lack of interest from merchants\nC: outsider\nShows quality and tight control\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2F.3": {
+  "name": "The Sun King: Louis XIV and Europe, 1661–85",
+  "questions": [
+   {
+    "q": "Outline two results of the War of Devolution.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lille\nFranche-Comté returned\nTriple Alliance\nSecret treaty\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of the Treaty of Dover.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "War on Dutch\nMoney\nShips\nCatholic promise\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two places taken under the policy of Reunions.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Strasbourg\nCasale\nLuxembourg\nSaar lands\nMontbéliard\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons for the decline of Spain.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Wars\nDebt\nWeak king\nPortugal\nSilver\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three people who served Louis XIV's foreign policy.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Louvois\nLe Tellier\nLionne\nVauban\nTurenne\nCondé\nLuxembourg\nDuquesne\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three rivals or allies of France between 1661 and 1685.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Spain\nDutch\nEngland\nEmperor\nSweden\nBrandenburg\nTurks\nSavoy\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages of the Dutch War.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Dover\nInvasion\nFloods\nCoalition\nEngland leaves\nTurenne\nFranche-Comté\nNijmegen\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Charles II was willing to help Louis XIV.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Money\nDutch trade\nReligion\nParliament\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Vauban was so valuable to Louis XIV.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sieges\nForts\nBorders\nFewer deaths\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Colbert and Louvois disagreed about war.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cost\nTrade\nArmy\nRivalry\nFavour\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Emperor Leopold I was slow to oppose France.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Turks\nMoney\nPrinces\nSecret treaty of 1668\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The search for glory was the main reason for Louis XIV's wars before 1685.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: memoirs, 1672\nAgainst: borders, Spanish claim\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Dutch War was a mistake.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: coalition, cost, William\nAgainst: Franche-Comté, prestige\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The weakness of other states explains French success up to 1684.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Spain, Turks, Charles II\nAgainst: army, diplomacy\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Louvois was more important than Louis XIV in the making of foreign policy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: army, Reunions\nAgainst: king decided\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"French diplomacy was more effective than French arms in the years 1661 to 1685.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Dover, Sweden, Ratisbon\nAgainst: sieges, army\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Reunions were the most aggressive part of Louis XIV's policy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: peace-time, Strasbourg\nAgainst: 1672\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"France was secure within its borders by 1685.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: forts, land\nAgainst: truce, enemies\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From an order of the court at Metz, 1680 (adapted). \"The said places, having in former times depended upon the bishopric of Metz, are declared to belong to the king, and the inhabitants shall take the oath.\"\nSource B: From a pamphlet by the German scholar Leibniz, 1684 (adapted). \"The Most Christian King need not trouble himself with treaties. Whatever suits him is just, and it is only out of kindness that he gives us reasons.\"\nSource C: From the account book of a Strasbourg innkeeper, October 1681. \"For the welcome of the king, 12 candles in the windows, by order. For the welcome of his grenadiers, 9 beds, by order.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the policy of Reunions..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: legal form for a use of force\nB: clever satire aimed at German opinion\nShows anger of the educated\nC: private\nShows that joy was commanded\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a letter by Louvois to an intendant, 1673 (adapted). \"Every captain who shows false soldiers on the day of review shall be dismissed. The king pays for men, and he will count them.\"\nSource B: From a report by the ambassador of Brandenburg, 1680 (adapted). \"Their magazines are filled in winter, so that they take the field while we are still looking for hay. This is worth more to them than twenty thousand men.\"\nSource C: From a letter by a parish priest in Champagne, 1677 (adapted). \"The regiment stayed nine days. They paid for the bread as the rules command. For the hens and for the girls there is no rule.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the French army..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: minister's order\nShows abuses as well as reform\nB: well-informed rival\nExplains French success\nC: local view\nShows limits of discipline\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2F.4": {
+  "name": "The Sun King: Challenges at Home, 1685–1715",
+  "questions": [
+   {
+    "q": "Outline two ways in which Madame de Maintenon influenced the court.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Piety\nSaint-Cyr\nFriends\nKing's company\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the winter of 1709.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Crops\nPrices\nDeaths\nRiots\nTax falls\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two parts of the Gallican view of the Church.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "King's rights\nBishops\nCouncils\nLimits on Pope\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two strengths of Louis XIV's personal rule after 1685.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Work\nAuthority\nExperience\nLoyalty\nArmy\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three critics of Louis XIV and what they wanted.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Fénelon\nVauban\nBoisguilbert\nJansenists\nHuguenot exiles\nSaint-Simon\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three social groups in France and their burdens or privileges.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Clergy\nNobles\nJudges\nMerchants\nTownspeople\nPeasants\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three economic problems after the death of Colbert.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Deficit\nCoinage\nTrade\nHarvests\nTaxes\nDebt\nHuguenots\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the capitation and the dixième did not solve the Crown's problems.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Exemptions\nCost\nResistance\nInterest\nTemporary\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Revocation did not end Protestantism in France.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Secret worship\nCévennes\nPastors\nConscience\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Louis XIV made peace with the papacy in 1693.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War\nBishops\nJansenists\nNew Pope\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why some regions were harder to govern than others.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Estates\nDistance\nPrivilege\nReligion\nRecent conquest\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Louis XIV's personal rule became less effective after 1685.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: age, ministers, news\nAgainst: survival, new taxes\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Madame de Maintenon had a harmful influence on Louis XIV.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: rigid piety, favourites\nAgainst: limited power\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Religious policy was Louis XIV's greatest failure at home in the years 1685 to 1715.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Huguenots, Unigenitus\nAgainst: finance, famine\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Popular discontent never seriously threatened the monarchy in the years 1685 to 1715.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: army, no leaders\nAgainst: Camisards, 1709\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The death of Colbert was a disaster for the French economy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: skill, balance\nAgainst: war, his own limits, Desmarets\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The nobility suffered as much as the peasants in the later years of Louis XIV.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: taxes, war deaths\nAgainst: hunger, privilege\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Absolutism was a myth in the years 1685 to 1715.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: privilege, resistance\nAgainst: new taxes, no Estates, obedience\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From Vauban's \"Royal Tithe\", 1707 (adapted). \"Nearly a tenth part of the people is reduced to beggary, and of the other nine parts, five are in no condition to give alms, because they are very nearly reduced to the same state.\"\nSource B: From the declaration that set up the capitation, January 1695 (adapted). \"We have no doubt that the most distinguished of our subjects will wish to be the first to give an example of zeal for the good of the state.\"\nSource C: From a letter by a duchess to her steward, 1695. \"We are placed in the first class, which is an honour, and must pay two thousand livres, which is not. Write to someone.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying taxation in the reign of Louis XIV..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: based on wide travel and counting\nLoyal critic\nFigures are estimates\nB: official hope\nShows new idea of taxing nobles\nC: private and witty\nShows how the privileged avoided payment\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a letter by Marshal Villars from the Cévennes, 1704 (adapted). \"I have seen things that I should never have believed: a whole town where all the women and girls, without exception, appeared possessed by the devil. They trembled and prophesied in the streets.\"\nSource B: From the words of a Camisard prisoner before the judges at Nîmes, 1703 (adapted). \"You ask who our chief is. We had none who was not first a shepherd. You took our pastors, and so God spoke to the children.\"\nSource C: From a report by an intendant, 1698 (adapted). \"They come to Mass as I order. They stand near the door and leave with their mouths shut.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying religious conflict in France after 1685..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: general who is baffled\nHostile but seeks to understand\nB: defiant\nRecorded by enemies\nExplains effect of persecution\nC: official admits that conversion is false\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2F.5": {
+  "name": "The Sun King: Challenges in Europe, 1685–97",
+  "questions": [
+   {
+    "q": "Outline two reasons why Louis XIV supported James II.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Catholic\nCousin\nDistract William\nIreland\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two French victories in the war.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Fleurus\nBeachy Head\nSteenkirk\nNeerwinden\nNamur\nMarsaglia\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the war on ordinary French people.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Taxes\nMilitia\nFamine\nTrade\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why William III was a determined enemy of Louis XIV.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "1672\nDutch safety\nReligion\nOrange seized\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why Louis XIV was isolated by 1689.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Reunions\nVienna\nRevocation\nPope\nCologne\nPalatinate\nEnglish change\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three strengths of the two sides in the Nine Years War.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "French army\nSingle command\nForts\nAllied money\nNavies\nNumbers\nWilliam\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three results of the Nine Years War.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Ryswick\nWilliam\nDebt\nFamine\nBarrier\nSpain question\nEnglish finance\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Emperor was in a stronger position after 1683.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Vienna\nHungary\nPrestige\nGerman princes\nArmy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the French navy lost its importance after 1692.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "La Hogue\nCost\nArmy first\nPrivateers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the war in Ireland was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "James\nWilliam's throne\nFrench troops\nBoyne\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the war spread overseas.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Colonies\nTrade\nFur\nCaribbean\nIndia\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"William III was the main reason why Louis XIV was contained by 1697.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: alliance, England\nAgainst: Emperor, cost, famine\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The destruction of the Palatinate was Louis XIV's greatest mistake.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: hatred, unity\nAgainst: Revocation, 1688, Dutch War\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Religion was the main reason why Europe united against Louis XIV.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Revocation, William\nAgainst: Catholic Emperor and Spain, land\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Nine Years War was a defeat for France.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: land returned, William\nAgainst: battles, Strasbourg\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Money decided the result of the Nine Years War.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Bank, famine\nAgainst: generals, forts, alliances\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"France was weaker in 1697 than in 1685.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: debt, land, enemies\nAgainst: army, Strasbourg, Spain\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Louis XIV fought the Nine Years War for defensive reasons.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: forts, Emperor\nAgainst: Cologne, methods\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a letter by Marshal Luxembourg to the king after Neerwinden, July 1693 (adapted). \"Your enemies have done wonders, your troops still better. As for me, Sire, I have no other merit than to have carried out your orders.\"\nSource B: From a report by an English agent at Namur, September 1695 (adapted). \"The town is ours at a cost of eighteen thousand men. It is the first place that a French Marshal has been made to give up in this king's time.\"\nSource C: From the diary of a miller in Flanders, 1694. \"French in April, English in June, French in August. All three times it was the same mill, and each time the last bag.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the course of the Nine Years War..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: victory report with courtly praise\nHides heavy losses\nB: shows pride at a rare success and its price\nC: ordinary view of armies\nShows that borders hardly moved\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a letter by Louis XIV to his ambassador, 1698 (adapted). \"I sacrificed the advantages I had gained in the war to the public tranquillity.\"\nSource B: From a letter by Vauban, 1697 (adapted). \"If we give back Strasbourg and Luxembourg, we shall give our enemies the door and the key. Such a peace would dishonour the king and the whole nation.\"\nSource C: From the notebook of a Rotterdam merchant, October 1697. \"Bells all day. Sold forty barrels of herring for France before supper, the first since the year eighty-eight.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Peace of Ryswick..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: puts a good face on concessions\nHides thoughts of Spain\nB: private worry of an expert\nStrasbourg was in fact kept\nC: shows value of trade to the Dutch\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2F.6": {
+  "name": "The Sun King: France Defeated, 1697–1715",
+  "questions": [
+   {
+    "q": "Outline two claimants to the Spanish throne.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Joseph Ferdinand\nArchduke Charles\nPhilip of Anjou\nLinks by marriage\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two areas where the War of the Spanish Succession was fought.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Netherlands\nGermany\nItaly\nSpain\nSea\nAmerica\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why the allies won so many battles between 1704 and 1709.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Marlborough\nEugene\nMoney\nPoor French generals\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two gains made by Britain at Utrecht.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Gibraltar\nMinorca\nAsiento\nNewfoundland\nProtestant succession\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leading figures in the War of the Spanish Succession.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Louis\nPhilip\nMarlborough\nEugene\nVillars\nVendôme\nHeinsius\nAnne\nCharles\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events between 1697 and 1715.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Partition\nWill\nAlliance\nBlenheim\nRamillies\n1709\nDenain\nUtrecht\nDeaths\n1715\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the balance of power had changed by 1715.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Britain\nAustria\nDutch decline\nSpain\nFrance contained\nSavoy\nPrussia\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Partition Treaties failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Emperor\nSpanish pride\nDeath of Joseph Ferdinand\nWill\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Philip V kept his throne.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Castile\nBerwick and Vendôme\nAlmanza\n1711\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the British left the war.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Tories\nCost\nEmperor Charles\nTrade\nMarlborough\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Duke of Orléans was able to set aside Louis XIV's will.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Parlement\nRights\nNobles\nMaine unpopular\nFirst prince\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Louis XIV was right to accept the will of Charles II of Spain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: alternative, dynasty\nAgainst: war, treaty\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Marlborough was the main reason for France's defeats.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Blenheim, Ramillies\nAgainst: Eugene, money, French generals, famine\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Treaty of Utrecht was a success for Louis XIV.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Philip, borders\nAgainst: colonies, separate crowns, Britain\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The War of the Spanish Succession was the greatest mistake of Louis XIV's reign.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: cost\nAgainst: Dutch War, Revocation, will\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"France was still the greatest power in Europe in 1715.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: people, army, culture\nAgainst: debt, Britain, Austria\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Absolutism died with Louis XIV.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: will, Parlement, councils\nAgainst: system, regent's return to it\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The cost of Louis XIV's wars outweighed the gains.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: debt, famine\nAgainst: borders, Spain, security\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From Louis XIV's words when he presented his grandson at Versailles, November 1700 (adapted). \"Gentlemen, here is the King of Spain. His birth called him to this crown, as did the late King by his will. The whole nation wished it and earnestly asked me for it.\"\nSource B: From a letter by William III to the Dutch leader Heinsius, November 1700 (adapted). \"We must confess that we are fooled. If one's word is not to be kept, it is easy to cheat any man. The blindness of the people here is incredible.\"\nSource C: From a pamphlet sold in London, 1701. \"When a French captain holds the gate of Ostend, the price of a Norwich blanket is decided at Versailles.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the causes of the War of the Spanish Succession..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public show\nStresses law and consent\nB: private anger\nShows that England was not yet ready for war\nC: shows trade fears that changed opinion\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From the allied peace terms, May 1709 (adapted). \"The Most Christian King shall take suitable measures together with the allies to ensure that his grandson leaves the lands of Spain within two months.\"\nSource B: From a letter by Marshal Villars to the king after Malplaquet, September 1709 (adapted). \"If God grants us the favour of losing another such battle, Your Majesty may count on his enemies being destroyed.\"\nSource C: From a letter by a cavalry officer, summer 1709. \"The men sold their coats for bread in June. In July they were read the king's letter, and I heard no more about coats.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying France in 1709..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: harsh demand\nExplains why talks broke down\nB: boast with truth in it\nThe allies lost about twice as many\nC: private\nShows suffering and effect of royal appeal\nOne unit\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
    }
   ]
  },

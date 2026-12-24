@@ -1,0 +1,47 @@
+# The challenge of Luther, 1517-21
+## green
+@history-edexcel-alevel/2B.1.1.green 1,2,5,7,10
+@history-edexcel-alevel/2B.1.2.green 1-9,12-15
+@history-edexcel-alevel/2B.1.3.green 1,2
+## amber
+@history-edexcel-alevel/2B.1.1.amber 1,2,11-13
+@history-edexcel-alevel/2B.1.2.amber 1-12,15,16
+@history-edexcel-alevel/2B.1.3.amber 1
+## red
+@history-edexcel-alevel/2B.1.1.red 1,10
+@history-edexcel-alevel/2B.1.2.red 1-5,7,9
+@history-edexcel-alevel/2B.1.3.red 9
+## w-green
+O4 | features of the Holy Roman Empire. | Emperor; Seven electors; Diet; Princes; Free cities
+O4 | beliefs that Luther had formed by 1520. | Faith alone; Scripture; Priesthood of all; Two or three sacraments
+O4 | ways in which Luther's ideas spread. | Print; Sermons; Woodcuts; Students; Humanists
+O6 | events from the Theses to the Diet of Worms. | October 1517; Heidelberg; Augsburg; Leipzig; Pamphlets; Bull; Burning; Worms
+## w-amber
+P10 | Explain why Luther attacked indulgences in 1517. | Tetzel; Faith; False comfort; Money; Pastoral duty
+P10 | Explain why the Leipzig debate was so important. | Eck; Hus; Councils; Scripture; Publicity
+P10 | Explain why Frederick the Wise protected Luther. | University; Justice; Rivalry; Elector; Spalatin
+P10 | Explain why the Edict of Worms was hard to enforce. | Charles leaves; Princes; Popularity; Wartburg; Drafted late
+## w-red
+E25 | Luther's challenge succeeded in the years 1517 to 1521 because of the weakness of his opponents. | For: slow pope, busy emperor, Eck; Against: ideas, print, Frederick, German anger; Judgement: his enemies gave him time, but it was his writing that filled it
+V30 | Luther at the Diet of Worms. ~ From Luther's answer at Worms, April 1521 (adapted). "Unless I am convinced by the testimony of the Scriptures or by clear reason, I am bound by the Scriptures I have quoted. I cannot and I will not retract anything." ~ From the statement of Charles V, April 1521 (adapted). "A single friar who goes counter to all Christianity for a thousand years must be wrong. I regret that I have delayed so long to act against this Luther." ~ From a report by the papal envoy Aleander, February 1521 (adapted). "Nine tenths of the people are shouting Luther, and the other tenth shouts Death to the Pope." | A: central statement; printed by his supporters at once; B: sincere and in his own hand; shows gulf between them; C: hostile witness, so his evidence of support is strong; may exaggerate to get help; Judge each
+## practice
+O4 | reasons why Luther became a friar and a professor. | Storm; Fear for soul; Order; Staupitz
+O4 | arguments in the Ninety-Five Theses. | True repentance; Pope's limits; Money; Poor
+O4 | ways in which the Church tried to silence Luther. | Order; Cajetan; Miltitz; Eck; Bull; Worms
+O4 | works by Luther in 1520 and their message. | Christian Nobility; Babylonian Captivity; Freedom of a Christian
+O6 | people who helped or opposed Luther. | Frederick; Staupitz; Spalatin; Hutten; Tetzel; Eck; Cajetan; Aleander
+O6 | weaknesses of the Emperor's position. | Elected; No army; Princes; Many lands; Diet; France
+O6 | reasons for German anger against Rome. | Annates; Offices; Indulgences; Courts; National pride; Gravamina
+P10 | Explain why the election of 1519 affected Luther's case. | Pope needs Frederick; Delay; Charles's promises; Hearing
+P10 | Explain why Luther burned the papal bull. | Defiance; Antichrist; Support; No return
+P10 | Explain why humanists at first welcomed Luther. | Bible; Attack on abuses; Education; Shared enemies
+P10 | Explain why the pamphlets of 1520 were so radical. | Sacraments; Princes to reform; Priesthood; German
+E25 | The structure of the Holy Roman Empire was the main reason for Luther's survival by 1521. | For: Frederick, weak emperor; Against: support, print, rulers' hesitation; Judgement
+E25 | Luther was a reluctant rebel in the years 1517 to 1521. | For: 1517 aims, offers of silence; Against: 1520 works, burning; Judgement
+E25 | The Leipzig debate was the turning point in Luther's break with Rome. | For: Hus, councils; Against: 1517, 1520; Judgement
+E25 | Indulgences were only the occasion and not the cause of Luther's protest. | For: theology, earlier lectures; Against: Tetzel, pastoral anger; Judgement
+E25 | Without the printing press there would have been no Reformation by 1521. | For: numbers; Against: sermons, princes, ideas; Judgement
+E25 | Pope Leo X was more to blame than Luther for the split in the Church. | For: money, delay, harsh bull; Against: Luther's beliefs; Judgement
+E25 | The Diet of Worms was a victory for Luther. | For: stand, fame, alive; Against: outlaw, edict; Judgement
+V30 | the indulgence controversy. ~ From the instructions of Albrecht of Mainz to indulgence sellers, 1517 (adapted). "The first grace is the complete forgiveness of all sins, and nothing greater than this can be named." ~ From Luther's letter to Albrecht, 31 October 1517 (adapted). "The poor souls believe that when they have bought indulgence letters they are sure of their salvation. I could no longer keep silent." ~ From the words of a Jüterbog butcher, noted by a town clerk, 1518. "I paid a quarter florin for my mother. Now the friar says I have bought paper. If he is right, who will give me back the quarter?" | A: official text, promises much; does not mention his debts; B: respectful private letter; shows pastoral motive; C: ordinary buyer; shows confusion and money; written down by another; Judge each
+V30 | Luther's quarrel with Rome in 1520. ~ From the bull "Exsurge Domine", June 1520 (adapted). "Arise, O Lord, and judge your own cause. A wild boar from the forest seeks to destroy your vineyard." ~ From Luther's appeal to the German nobility, 1520 (adapted). "The Romanists have very cleverly built three walls around themselves, so that no one has been able to reform them." ~ From a letter by Erasmus, 1520 (adapted). "I fear for the unfortunate Luther, so strong is the feeling against him. Would that he had followed my advice and avoided those violent writings." | A: strong language of an authority under attack; allows 60 days; B: aims to win lay rulers; attacks power, not only abuses; C: moderate; shows humanists drawing back; private; Judge each

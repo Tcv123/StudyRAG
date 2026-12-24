@@ -1,0 +1,71 @@
+# The condition of the Church, c1500-17
+## green
+@history-edexcel-alevel/2B.1.1.green 9,11-18,20
+What was the Papal States? | The lands in Italy ruled by the Pope | The countries that were still Catholic | The group of cardinals who chose a Pope | The monasteries that owned land in Germany
+Which "warrior pope" led troops and began the new St Peter's in 1506? | Julius II | Leo X | Alexander VI | Clement VII
+Which Pope was a member of the Borgia family? | Alexander VI | Julius II | Leo X | Paul III
+How many sacraments did the Catholic Church teach? | Seven | Three | Two | Ten
+What does "transubstantiation" mean? | The bread and wine become the body and blood of Christ | The soul moves from purgatory to heaven after prayer | The Pope passes his powers to the bishops of a country | The Bible is changed from Latin into another language
+Which Church council met in Rome from 1512 to 1517? | The Fifth Lateran Council | The Council of Trent | The Council of Constance | The Diet of Worms
+Which French humanist wrote on the letters of St Paul? | Jacques Lefèvre d'Étaples | François Rabelais | Jean Calvin | Guillaume Farel
+Which Spanish cardinal organised a Bible in several languages at Alcalá? | Ximénez de Cisneros | Tomás de Torquemada | Gasparo Contarini | Adrian of Utrecht
+What was the Devotio Moderna? | A movement that stressed inner prayer and simple living | A new tax that was paid to Rome by all of the bishops | A set of rules for painters who worked in churches | A group of radicals who wanted to abolish the Pope
+Which friar was burned at Florence in 1498 after attacking corruption? | Savonarola | Tetzel | Cajetan | Staupitz
+## amber
+@history-edexcel-alevel/2B.1.1.amber 8-10,16,17,19,20
+What powers did the Church have in everyday life? | It ran courts, schools and hospitals, and marked birth, marriage and death | It ran only the army and the prisons, and had no part in family life | It had no property or courts, and depended on the king for each decision | It ran only the universities, and ordinary people never saw a priest
+How could the Church influence kings? | It could excommunicate them, and its bishops often served as ministers | It could remove them by a vote, and its bishops commanded the armies | It could tax them without limit, and its priests chose each new king | It could not, since churchmen were not allowed to enter a royal court
+Why did kings of France and Spain have less reason to attack Rome? | They already controlled most senior Church posts in their own lands | They had already closed all of the monasteries in their own lands | They had been promised the throne of the Holy Roman Empire by the Pope | They had never allowed the Pope to be mentioned in any of their churches
+What did the Concordat of Bologna of 1516 give the king of France? | The right to choose bishops and abbots | The right to choose the next Pope | The right to print the Bible in French | The right to end the payment of tithes
+How did the papacy raise money? | Through taxes on clergy, sale of offices, fees and indulgences | Through a tax paid by each king and a share of gold from America | Through trade with the Turks and rents from houses in England | Through gifts only, since it was not allowed to charge any fees
+What does the term "nepotism" describe? | Giving Church posts to relatives | Selling Church posts for money | Holding several posts at one time | Living away from the parish
+Why did people go on pilgrimages? | To seek forgiveness, healing or help from the saints | To escape from paying their tithes to the local priest | To hear new ideas that had been banned by the bishops | To take part in elections for the leader of the Church
+What does the growth of confraternities show? | Lay people were eager to take part in prayer and charity | Lay people had given up on the Church and stayed at home | Priests had lost control of the Mass to the town councils | Kings had taken over the running of all the monasteries
+What did humanists mean by "ad fontes"? | Going back to the original sources | Going forward to new inventions | Going to Rome for an answer | Going against the teaching of Christ
+Why was Erasmus's New Testament of 1516 important? | Its Greek text and new Latin version showed errors in the Church's Bible | Its German text and pictures were bought by almost every peasant family | It left out the letters of St Paul, which had been banned by the Pope | It was the first Bible ever to be printed and was paid for by Leo X
+Why did the Fifth Lateran Council disappoint reformers? | It passed decrees against abuses, but little was done to enforce them | It closed all the monasteries, but refused to replace them with schools | It agreed with Luther, but the Emperor would not accept its decision | It was never able to meet, because of a war between France and Spain
+Why did many priests lack training? | There were no seminaries, and pay in poor parishes was very low | There were too many seminaries, and each of them taught new ideas | They were not allowed to read, and only monks could learn Latin | They were chosen by lot from the villagers at the start of a year
+How did lay people see monks and friars? | Views were mixed, with respect for strict orders and mockery of lazy ones | Views were all hostile, and most monasteries had been burned down by 1500 | Views were all favourable, and nobody had ever written against them | They were hardly known, since they lived only in Italy and in Spain
+## red
+@history-edexcel-alevel/2B.1.1.red 6,7,9
+How strong was the Catholic Church in 1500? | Strong in the loyalty of most people, but exposed by its wealth and politics | Weak in every way, since most people had already joined other Churches | Strong in every way, since nobody had ever spoken against its leaders | Weak in numbers, since it had lost all of Italy and Spain to the Turks
+Were abuses in the Church new in 1500? | No, but educated lay people expected more and print spread the complaints | Yes, they had begun with Leo X, and had never been known in earlier times | No, but they had all been ended before Luther became a friar in 1505 | Yes, they were invented by Protestant writers long after Luther's death
+Which best explains why reform from within was so slow? | Those who had the power to reform the Church gained most from things as they were | Those who had the power to reform the Church had never been told about its problems | Kings had banned all changes, and the Pope was not allowed to speak to the bishops | There was no demand for reform, since everybody was content with the parish clergy
+How did the political role of the papacy harm its spiritual role? | Popes who fought wars and ruled land looked like any other Italian prince | Popes who refused to rule land lost the respect of all the other princes | Popes spent so long in prayer that the Papal States fell into rebellion | Popes gave up their wealth, and so could not pay for any new churches
+What does the strength of popular piety around 1500 suggest? | The Reformation grew out of intense religion and not out of indifference | The Reformation succeeded because most people did not believe in God | The Reformation was caused by a sudden collapse in church attendance | The Reformation was planned by town councils that had closed churches
+Which statement about Christian humanists is best supported? | They criticised the Church but mostly wanted to renew it, not to divide it | They wanted to destroy the Church and to replace it with classical religion | They defended every practice of the Church and praised the sale of pardons | They had no contact with the Church, since they studied only Greek science
+How useful are works of satire such as "In Praise of Folly" as evidence? | They show what educated critics found absurd, but they exaggerate for effect | They give exact figures on how many of the clergy broke their promises | They show the official view of the papacy on the need for great changes | They are of no use, since jokes can tell a historian nothing about beliefs
+## w-green
+O4 | abuses in the Church around 1500. | Simony; Pluralism; Nepotism; Absence; Indulgences
+O4 | signs of strong popular piety. | Pilgrimages; Relics; Confraternities; Masses for the dead; Church building
+O4 | ways in which the papacy acted as a political power. | Papal States; Wars; Treaties; Courts; Taxes
+O6 | humanist scholars or ideas and their influence. | Erasmus; Lefèvre; Ximénez; Valla; Greek and Hebrew; Education; Satire
+## w-amber
+P10 | Explain why the Church was so powerful in 1500. | Salvation; Land; Courts; Education; Kings
+P10 | Explain why the popes of this period were criticised. | War; Wealth; Families; Morals; Money
+P10 | Explain why humanism was a challenge to the Church. | Texts; Satire; Education; Inner faith; Print
+P10 | Explain why anticlerical feeling was common. | Tithes; Courts; Morals; Privilege; Absence
+## w-red
+E25 | The Catholic Church was in serious need of reform by 1517. | For: abuses, worldly popes, training; Against: piety, reform movements, loyalty; Judgement: it needed reform and many members said so, but it was not on the point of collapse
+V30 | the condition of the Church before the Reformation. ~ From "In Praise of Folly" by Erasmus, 1511 (adapted). "The popes neglect Christ and leave his work to Peter and Paul, who have time to spare. As for splendour and pleasure, they take care of that themselves." ~ From a sermon by John Colet to the clergy in London, 1512 (adapted). "The need is not for new laws and constitutions, but for the keeping of those we already have. Reform must begin with you, the bishops." ~ From the accounts of a confraternity in a Flemish town, 1509. "Paid for forty candles, for bread to the poor, and for a new robe for Our Lady. Eleven brothers joined. None left but by death." | A: satire by a priest who stayed Catholic; exaggerates to shock; B: insider speaks to insiders; shows wish for reform within; C: ordinary record with no case to argue; shows active piety; one town; Judge each
+## practice
+O4 | reasons why the clergy were criticised. | Ignorance; Morals; Absence; Wealth; Tithes
+O4 | sacraments of the Catholic Church and their purpose. | Baptism; Mass; Penance; Marriage; Last rites
+O4 | sources of papal income. | Annates; Taxes; Offices; Indulgences; Papal States
+O4 | features of Christian humanism. | Greek; Bible; Education; Inner faith; Reform
+O6 | popes of the period and their reputations. | Alexander VI; Julius II; Leo X; Family; War; Art; Debt
+O6 | attempts at reform before 1517. | Ximénez; Savonarola; Lateran Council; Strict orders; Colet; Brethren of the Common Life
+O6 | ways in which the Church affected daily life. | Mass; Feast days; Schools; Charity; Courts; Marriage; Burial
+P10 | Explain why the printing press mattered to the Church by 1517. | Bibles; Devotional books; Satire; Speed; Indulgence forms
+P10 | Explain why many monasteries had lost respect. | Wealth; Few monks; Strictness lost; Friars; Satire
+P10 | Explain why rulers wanted control over the Church in their lands. | Money; Posts; Loyalty; Courts
+P10 | Explain why belief in purgatory was so important. | Masses; Indulgences; Fear; Gifts
+E25 | The political role of the papacy was the main cause of its unpopularity by 1517. | For: war, land; Against: money, clergy, morals; Judgement
+E25 | Humanism did more than corruption to weaken the Church by 1517. | Humanism: texts, satire; Corruption: anger; Judgement
+E25 | Popular piety was as strong as ever in 1517. | For: gifts, pilgrimages; Against: anticlericalism, heresy; region; Judgement
+E25 | Financial demands were the most damaging of all the Church's faults. | For: indulgences, annates; Against: morals, absence; Judgement
+E25 | The Church showed no wish to reform itself before 1517. | For: Lateran, popes; Against: Ximénez, orders, Colet; Judgement
+E25 | Parish clergy were less to blame than popes and bishops for the problems of the Church. | For: poverty, example; Against: morals, ignorance; Judgement
+E25 | Few people in 1517 expected a great change in the Church. | For: loyalty, failed reform; Against: criticism, prophecy, humanists; Judgement
+V30 | criticism of the clergy. ~ From a list of complaints by German estates, 1510 (adapted). "The better benefices are given to Romans who have never seen our land and do not speak our tongue." ~ From a letter by a bishop in southern France, 1505. "I have ninety parishes. In thirty the priest does not live there, and in ten I do not know who he is. I have written to Rome about it three times." ~ From the will of a widow in Rouen, 1512. "I leave my best coat to our priest, who came in the plague year when my own brother did not." | A: political list, aims to keep money in Germany; B: honest report from inside; shows that some bishops tried; C: personal; reminds us that many priests were respected; Judge each
+V30 | the papacy in the early sixteenth century. ~ From a report by the Venetian ambassador on Julius II, 1510 (adapted). "The Pope wants to be the lord and master of the game of the world. He has the strength of a giant, and all he has been thinking of overnight has to be done at once." ~ From the play "Julius Excluded", printed in 1517 and often said to be by Erasmus (adapted). "Peter: I see a man who wants to be thought next to Christ, and drunk with wine and power. Julius: Open the gates, or I shall break them down." ~ From the diary of a Roman stonemason, 1507. "The old church is coming down. The Holy Father came in boots to look at the hole. He pays on Saturdays, which the last one did not." | A: sharp observer from a rival state; admiration and alarm; B: bitter satire after the pope's death; C: worker's view; shows building and wages, not faith; Judge each

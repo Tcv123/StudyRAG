@@ -1,0 +1,61 @@
+# The Protestant challenge, 1521-31
+## green
+@history-edexcel-alevel/2B.1.3.green 3-10,12,13,18,19
+@history-edexcel-alevel/2B.1.4.green 1,2
+Which Swiss city was reformed by Huldrych Zwingli? | Zurich | Geneva | Lucerne | Fribourg
+What event in Zurich in 1522 broke the rules of Lent? | The affair of the sausages | The affair of the placards | The burning of the bull | The breaking of the bells
+At which battle was Zwingli killed in October 1531? | Kappel | Mohács | Mühlberg | Pavia
+Which reformer led the Reformation in Strasbourg? | Martin Bucer | John Calvin | Johann Eck | Conrad Grebel
+Who reformed Basel from the 1520s? | Johannes Oecolampadius | Thomas Müntzer | Philip Melanchthon | Heinrich Bullinger
+Which group broke with Zwingli in 1525 and baptised adults? | The Swiss Brethren | The Jesuits | The Imperial Knights | The Zwickau printers
+## amber
+@history-edexcel-alevel/2B.1.3.amber 3-10,13,14,16,17
+@history-edexcel-alevel/2B.1.4.amber 1,2
+Why did Zwingli support the eating of sausages in Lent? | He said that only rules found in the Bible had to be obeyed | He said that the Pope had given Zurich a special permission | He said that poor people needed meat to work for the city | He said that fasting should be moved to a later month
+How were religious changes decided in Zurich? | The city council held public debates and then ordered reform | The Pope held a council there and then approved each change | The peasants seized the city and then forced it to reform | The bishop called an election and then accepted the result
+How did worship in Zurich differ from worship in Wittenberg? | Images, organs and singing were removed, and services were very plain | Images, organs and singing were added, and services were in Latin | It was almost the same as the Catholic Mass, with only German prayers | It took place only at night, and only the council were allowed to attend
+Why did Anabaptists reject infant baptism? | They thought that only a believer could choose to be baptised | They thought that baptism should be given only by the Pope | They thought that children were free of the need for any faith | They thought that water had no place in a Christian service
+How did the Zurich council treat Anabaptists? | It drowned Felix Manz in 1527 and drove others out | It gave them their own church and a seat on the council | It asked them to lead the army against the Catholics | It ignored them, as they were too few to cause concern
+Why did Switzerland split into two camps? | The rural forest cantons stayed Catholic and feared Zurich's power | The rural forest cantons turned Lutheran and feared the Emperor | All of the cities stayed Catholic and all of the villages rebelled | The French king had taken half of the cantons under his own rule
+## red
+@history-edexcel-alevel/2B.1.3.red 2-5
+How did the Peasants' War change the Reformation? | It became more dependent on princes and city councils | It became a movement of the poor led by village pastors | It returned to the Catholic Church in most of Germany | It ended completely in Saxony, but spread through Bavaria
+Which best explains the differences between Luther and Zwingli? | Zwingli was a humanist in a city republic and read the Bible in a stricter way | Zwingli was a prince who wanted land and cared little about the Bible at all | Zwingli was a loyal Catholic who had tried to bring Luther back to Rome | Zwingli was a peasant leader who wanted all property to be shared by force
+Why did division among Protestants matter by 1531? | It prevented a common front against the Emperor and the Catholics | It persuaded the Pope to accept Lutheranism as part of his Church | It ended the Reformation in Switzerland and in all German cities | It had no effect, since each group kept its views completely secret
+Why were radical reformers feared by both Catholics and Protestants? | They seemed to reject the link between Church, state and social order | They were backed by a large Turkish army that was marching on Vienna | They wanted to restore the power of the Pope over every king in Europe | They had taken control of the Diet and had voted to abolish the Empire
+How should the Augsburg Confession be judged? | As a moderate statement that failed to reunite the Church but defined Lutheranism | As an extreme attack that the Emperor accepted and made law throughout Germany | As a Catholic document that forced the Lutherans to give up their main beliefs | As a peace treaty that ended the wars of religion in Germany for thirty years
+Which statement about the Protestant movement in 1531 is best supported? | It was established in many cities and states, but was divided and under threat | It was confined to Wittenberg, but was united and protected by the Emperor | It had won over the whole of Germany, and it had no serious enemies left | It had been destroyed in the Peasants' War, and it survived only in Zurich
+## w-green
+O4 | demands in the Twelve Articles. | Choose pastor; Tithe; Serfdom; Rents; Woods
+O4 | beliefs of the Anabaptists. | Adult baptism; Separate Church; No oaths; Peace; Scripture
+O4 | changes made in Zurich under Zwingli. | Fasting; Images; Mass ended; Monasteries; Marriage court
+O6 | groups that challenged authority in the years 1521 to 1531. | Knights; Peasants; Karlstadt; Müntzer; Anabaptists; Princes; Swiss cities
+## w-amber
+P10 | Explain why the Imperial Knights revolted in 1522. | Decline; Princes; Luther; Sickingen; Church land
+P10 | Explain why the peasants revolted in 1524 to 1525. | Rents; Serfdom; Gospel; Courts; Weak emperor
+P10 | Explain why Luther and Zwingli could not agree at Marburg. | Eucharist; Scripture; Temper; Politics
+P10 | Explain why the Reformation succeeded in Zurich. | Council; Zwingli; Preaching; Mercenaries; Independence from bishop
+## w-red
+E25 | The Peasants' War was the most serious threat to the Reformation in the years 1521 to 1531. | For: disorder, Luther's name; Against: Charles, divisions, radicals, Edict; Judgement: it cost Luther much popular support, but it persuaded princes to take over, which saved the movement
+V30 | the Peasants' War. ~ From the Twelve Articles, March 1525 (adapted). "It has been the custom for men to hold us as their own property. This is pitiable, seeing that Christ has redeemed and bought us all with his precious blood." ~ From Luther's "Against the Robbing and Murdering Hordes of Peasants", May 1525 (adapted). "Let everyone who can, smite, slay and stab, secretly or openly, remembering that nothing can be more poisonous than a rebel." ~ From the tax roll of a village in Thuringia, autumn 1525. "Hans Wirt, dead. Klaus Wirt, dead. Their mother, one cow, fined six florins for her sons." | A: moderate list for wide support; mixes faith and grievance; B: written in anger as violence spread; did him lasting harm; C: plain official record; shows cost and revenge; one village; Judge each
+## practice
+O4 | events in Wittenberg while Luther was at the Wartburg. | Karlstadt; Mass in German; Images; Prophets; Monks leave
+O4 | results of the Peasants' War. | Deaths; Princes; Luther's image; Catholics blame reform
+O4 | main points of the Augsburg Confession. | Faith; Sacraments; Marriage of priests; Moderate tone
+O4 | differences between Lutheran and Zwinglian belief. | Eucharist; Images; Music; State; Law
+O6 | leading reformers of the 1520s and their importance. | Luther; Melanchthon; Zwingli; Bucer; Oecolampadius; Müntzer; Karlstadt; Grebel
+O6 | stages in the growth of organised Lutheranism. | New Testament; German Mass; Visitations; Catechisms; Princes; Protest; Confession
+O6 | reasons why cities adopted reform. | Preachers; Print; Councils; Guilds; Anticlerical; Control
+P10 | Explain why Luther opposed Karlstadt's changes. | Order; Weak consciences; Force; Authority
+P10 | Explain why some princes became Protestant in the 1520s. | Belief; Land; Control; Order; Emperor away
+P10 | Explain why the Second Kappel War went badly for Zurich. | Blockade; Few allies; Catholic cantons; Zwingli's death
+P10 | Explain why Anabaptists were persecuted. | Baptism; Oaths; Peasants' War; Law of 1529
+E25 | Luther lost control of the Reformation in the years 1521 to 1531. | For: radicals, Zwingli, princes; Against: Bible, catechism, Confession; Judgement
+E25 | Religion was the main cause of the Peasants' War. | For: Articles, Müntzer; Against: rents, earlier risings; Judgement
+E25 | Zwingli was a more thorough reformer than Luther. | For: images, Mass, city; Against: Luther's originality and reach; Judgement
+E25 | The support of princes was more important than popular support by 1531. | For: Saxony, Hesse, Speyer; Against: cities, print; Judgement
+E25 | The Imperial Knights' revolt achieved nothing. | For: defeat; Against: showed links, princes stronger; Judgement
+E25 | Protestants were their own worst enemies in the years 1521 to 1531. | For: Marburg, radicals; Against: Charles, Catholics; Judgement
+E25 | The absence of Charles V was the main reason for the spread of Protestantism by 1531. | For: Edict, Speyer; Against: ideas, princes, cities; Judgement
+V30 | the Reformation in Zurich. ~ From Zwingli's sermon on fasting, 1522 (adapted). "If you will fast, do so. If you do not wish to eat meat, eat it not. But leave Christians a free choice in the matter." ~ From an order of the Zurich council, June 1524 (adapted). "Images and idols shall be done away with decently, so that place may be given to the Word of God. Whoever gave one may take it home." ~ From the chronicle of a nun near Zurich, 1524. "They took Saint Anne on a cart. The carter lifted his hat to her when he thought that we could not see." | A: defends freedom by Scripture; mild in tone; B: official; shows careful control by the council; C: Catholic witness; shows old feelings survived; Judge each
+V30 | the Marburg meeting of 1529. ~ From a record of the debate at Marburg (adapted). "Luther: This is my body. Here it is written. Zwingli: The soul is fed by the Spirit and not by the flesh." ~ From a letter by Philip of Hesse before the meeting, 1529 (adapted). "The Papists agree among themselves to keep the truth down. We must try to bring Luther and Zwingli together, or we shall be picked off one by one." ~ From a letter by Melanchthon, October 1529 (adapted). "They asked us to call them brothers. See their foolishness: they condemn us and yet desire to be held as brothers." | A: notes by those present; shows the key issue; versions differ; B: prince's political aim; C: shows personal distance; partial; Judge each
