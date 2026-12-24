@@ -1,0 +1,20 @@
+# Edward IV: first rule and the crisis of 1469-71
+## green
+@history-aqa-alevel/2B.3.green 1-20
+## amber
+@history-aqa-alevel/2B.3.amber 1-20
+## red
+@history-aqa-alevel/2B.3.red 1-10
+## w-green
+@history-aqa-alevel/2B.3.w-green 1-4
+## w-amber
+@history-aqa-alevel/2B.3.w-amber 1-4
+## w-red
+@history-aqa-alevel/2B.3.w-red 1
+@history-aqa-alevel/2B.3.practice 13
+## practice
+@history-aqa-alevel/2B.3.practice 1-12
+@history-aqa-alevel/2B.3.practice 14-18
+E25 | Warwick was the main cause of instability in England in the years 1461 to 1471. | For: 1469, 1470, Clarence; Against: marriage, Lancastrians, Louis XI, Edward's errors; Judgement
+E25 | Edward IV learned nothing from the crisis of 1469. | For: freed enemies, Montagu, 1470; Against: Losecoat Field, return in 1471; Judgement
+P10 | Explain why Clarence rejoined Edward IV in 1471. | No gain; Family; Prince of Wales; Distrust; Edward's approach

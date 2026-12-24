@@ -1,0 +1,15 @@
+# Henry VII's foreign policy, 1485-1509
+## green
+@history-ocr-alevel/Y106.2.green 1-20
+## amber
+@history-ocr-alevel/Y106.2.amber 1-20
+## red
+@history-ocr-alevel/Y106.2.red 1-10
+## w-green
+@history-ocr-alevel/Y106.2.w-green 1-4
+## w-amber
+@history-ocr-alevel/Y106.2.w-amber 1-4
+## w-red
+@history-ocr-alevel/Y106.2.w-red 1-2
+## practice
+@history-ocr-alevel/Y106.2.practice 1-20

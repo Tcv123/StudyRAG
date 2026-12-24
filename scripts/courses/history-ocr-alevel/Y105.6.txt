@@ -1,0 +1,15 @@
+# Henry VII's rule in England, 1485-1509
+## green
+@history-ocr-alevel/Y106.1.green 1-20
+## amber
+@history-ocr-alevel/Y106.1.amber 1-20
+## red
+@history-ocr-alevel/Y106.1.red 1-10
+## w-green
+@history-ocr-alevel/Y106.1.w-green 1-4
+## w-amber
+@history-ocr-alevel/Y106.1.w-amber 1-4
+## w-red
+@history-ocr-alevel/Y106.1.w-red 1-2
+## practice
+@history-ocr-alevel/Y106.1.practice 1-20
