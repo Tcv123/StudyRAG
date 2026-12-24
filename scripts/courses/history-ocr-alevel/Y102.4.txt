@@ -1,0 +1,63 @@
+# William I's government and administration, 1066-1087
+## green
+@history-edexcel-gcse/B1.3.green 3,4,5,6,7,8,9,10,11,12,13,17
+What was a writ? | A short sealed letter giving a royal order | A long poem in praise of a dead king | A wooden tally used to record a debt | A list of the knights owed by a baron
+What was the geld? | A land tax taken over from the English kings | A gift paid to the king's eldest son | A fine for hunting in the royal forest | A payment made to the Pope every year
+Which language did writs come to use after about 1070? | Latin | French | Danish | Greek
+At which court did the great men meet the king for advice? | The Great Council | The hundred court | The borough court | The manor court
+Which three towns saw the king wear his crown at the great feasts? | Winchester, Westminster and Gloucester | York, Durham and Lincoln | Exeter, Bristol and Hereford | Dover, Canterbury and Rochester
+What was a sheriff? | The king's main officer in a shire | The head of a cathedral school | The leader of a company of archers | A noble who guarded the queen
+On what day did landholders swear loyalty to William at Salisbury in 1086? | 1 August | 25 December | 14 October | 6 January
+Which abbey in Normandy had been Lanfranc's home? | Bec | Cluny | Citeaux | Jumièges
+## amber
+@history-edexcel-gcse/B1.3.amber 1-14,18
+Why did William keep so much of the English system of government? | It was efficient, and it supported his claim to be the lawful heir of Edward | It was new, and it had been designed by Norman clerks sent over in 1050 | It was weak, and it allowed each of the barons to rule in his own way | It was cheap, and it did not need any officials, courts or records
+Why did William refuse to swear loyalty to Pope Gregory VII? | No earlier English king had done so, and he would not accept a superior | He had not been asked to do so until after the death of Lanfranc | He believed that the Pope was a supporter of the Danish king | He had promised loyalty to the Archbishop of York in his place
+What rules did William set for the Church? | No pope could be recognised, and no papal letter received, without his leave | No bishop could be chosen, and no church built, without the leave of the Pope | No priest could own a house, and no monk could leave his abbey, without payment | No council could be held, and no law made, without the consent of the peasants
+How did towns change after 1066? | Castles destroyed many houses, but new markets and boroughs also grew up | All of the towns were closed, and their people were moved to the countryside | Nothing changed, since the Normans had never entered any of the towns | The towns were given to the Danes, who ruled them by the law of the north
+How did village life change? | Many free peasants lost status, though farming itself changed little | All peasants became free, and they were given their own land to farm | Most of the villages were rebuilt in stone and had their own castles | Farming was ended, and the land was turned over to the royal forest
+## red
+Was there more continuity or more change in government after 1066? | The machinery was mostly English, but the men who ran it and the ties of land were new | Everything was new, since the Normans had abolished shires, hundreds, writs and the geld | Everything was the same, since the same English earls and bishops held office until 1087 | There was no government, since William had left each village to manage its own affairs
+Did the Normans bring feudalism to England? | English lords already had followers who owed service, but fixed quotas of knights for land were new | They did not, since land had been free of any kind of duty until the reign of Henry the Second | They did, since no English lord had ever expected any service from the men who held his land | They did not, since knights had been brought to England by the Danish kings before the year 1035
+What was the main purpose of the Domesday survey? | It probably had several aims, including tax, defence and the settling of disputes about land | It was only a list of churches, and was made for the Pope when he was choosing new bishops | It was only a guide for travellers, and was made by monks who wished to visit holy places | It was made to help the English to recover their land when the king had returned to Normandy
+How useful is Domesday Book to historians? | It is uniquely detailed on land and wealth, but leaves out some places and most ordinary people | It is of little use, since it had been written three hundred years after the death of William | It is a complete census, since it gives the name, age and work of every person in the country | It is useful only for Normandy, since it does not mention any place on the English side of the sea
+How far did Lanfranc change the English Church? | He reorganised it and put Normans in charge, but moved with care on married priests | He separated it from Rome, and made the king its head in place of the Pope in 1070 | He changed very little, because most bishops were still English when William had died | He destroyed it, because he had closed the monasteries and had sold off their land
+Why was control of the Church so valuable to William? | Bishops held much land, supplied knights and could write, and they shaped opinion | Bishops had the right to choose the king, and could remove him if he went to war | Bishops commanded the fleet, and only they could give an order for it to sail | Bishops owned all of the castles, and could close them against the king's men
+Were Norman barons a support or a threat to the Crown? | Mostly a support, since they needed the king for protection, but some rebelled when he was weak | Always a threat, since each of them had tried to become king during William's own lifetime | Always a support, since no baron had ever rebelled against William, Rufus or Henry the First | Neither, since the barons had returned to Normandy in 1067 and had never come back to England
+What did the oath at Salisbury show? | That William expected loyalty from important landholders, and not only from his tenants-in-chief | That William had given up his crown, and that the landholders had chosen Rufus as the new king | That the English had recovered their land, and that they no longer owed any service for holding it | That the barons were stronger than the king, and that he had to promise to obey their council
+How did the Conquest affect women, language and culture at the top of society? | French became the speech of the elite, and English lost its place in writing for a long time | English became the speech of the elite, and French was forbidden in court and in church | Danish became the speech of the elite, and Latin was used only by merchants and peasants | Nothing changed, since the Normans had already spoken English before they left Normandy
+Which overall judgement on William's government is best supported? | He was a conservative ruler who used old methods with new men and with unusual force | He was a radical ruler who had wished to sweep away everything that he found in England | He was a lazy ruler who had left everything to Lanfranc and spent his time in hunting | He was a gentle ruler who had always asked for the consent of the English to his plans
+## w-green
+O4 | features of English government that William kept. | Shires; Hundreds; Sheriffs; Writs; Geld; Coins
+O4 | changes made to the English Church by Lanfranc. | Bishops; Councils; Courts; Cathedrals; Canterbury
+O4 | reasons for the Domesday survey. | Tax; Danes; Disputes; Service; Power
+O6 | parts of the Norman system of landholding. | King; Tenants-in-chief; Knights; Homage; Relief; Wardship; Forfeit
+## w-amber
+P10 | Explain why William kept many Anglo-Saxon institutions. | Efficient; Lawful heir; Few clerks; Money; Stability
+P10 | Explain why the Domesday survey was carried out. | 1085; Geld; Land claims; Knights; Record
+P10 | Explain why William replaced English bishops. | Stigand; Loyalty; Reform; Land; Lanfranc
+P10 | Explain why sheriffs were important to William. | Tax; Courts; Castles; Writs; Loyalty
+## w-red
+E25 | There was more change than continuity in the government of England in the years 1066 to 1087. | For: men, land, forest, Church; Against: shires, writs, geld, law; Judgement
+E25 | William's control of the Church was the most important feature of his government. | For: bishops, Lanfranc, reform; Against: land, sheriffs, Domesday, castles; Judgement
+## practice
+O4 | features of the royal forest. | Hunting; Law; Courts; Fines; Hatred
+O4 | effects of the Norman Conquest on towns. | Houses lost; Castles; Markets; Settlers; Cathedrals
+O4 | duties of a tenant-in-chief. | Knights; Castle guard; Relief; Advice; Loyalty
+O6 | people who helped William to govern. | Lanfranc; Odo; FitzOsbern; Geoffrey; Sheriffs; Clerks; Rufus
+P10 | Explain why the relations of William with the papacy became difficult. | Gregory; Fealty; Letters; Independence; Bishops
+P10 | Explain why the murdrum fine was brought in. | Killings; Protection; Community; Fear; Money
+P10 | Explain why earls had less power after 1066. | Fewer; Smaller; Sheriffs; 1075; Castles
+P10 | Explain why cathedrals were moved to towns. | Council; Control; People; Prestige; Reform
+P10 | Explain why landholders swore an oath at Salisbury in 1086. | Danes; Loyalty; Survey; Robert; Taxes
+E25 | The Domesday Book is the greatest achievement of William's reign. | For: detail, reach; Against: conquest, Church; Judgement
+E25 | Norman England was governed by English methods. | For: writs, courts; Against: tenure, men; Judgement
+E25 | The Church in England needed the reforms of Lanfranc. | For: Stigand, marriage; Against: English learning, saints; Judgement
+E25 | The Norman Conquest changed the lives of the rich more than those of the poor. | For: land; Against: status, tax, forest; Judgement
+E25 | Knight service was the most important change that the Normans made. | For: army, land; Against: continuity, Church; Judgement
+E25 | William governed England mainly for the benefit of Normandy. | For: money, absence; Against: peace, law; Judgement
+E25 | Lanfranc was the most important of William's servants. | For: regent, reform; Against: FitzOsbern, Odo; Judgement
+E25 | Government in the years 1066 to 1087 depended on the presence of the king. | For: 1075, crown-wearing; Against: writs, regents; Judgement
+E25 | William's relations with his barons were a success. | For: service; Against: 1075, Odo, Robert; Judgement
+E25 | The wealth of England was the main reason for the strength of William's government. | For: geld; Against: force, loyalty; Judgement
+E25 | The changes made to military organisation were greater than the changes made to law. | For: knights, castles; Against: forest, murdrum; Judgement
