@@ -1,0 +1,70 @@
+# The impact of Ottoman expansion on European rulers, 1453-1606
+## green
+@Y207.3.green 6,10-15,17,18
+Which king of France began the alliance with the sultan? | Francis I | Henry IV | Louis XI | Charles IX
+Which king of Spain faced the Morisco revolt while the Ottomans attacked Cyprus? | Philip II | Philip III | Ferdinand | Charles V
+Which Italian republic had most trade with the Ottomans? | Venice | Florence | Siena | Lucca
+Which pope helped to form the Holy League of 1571? | Pius V | Leo X | Paul IV | Clement VII
+Where did Spain suffer a heavy defeat to the Ottomans in 1560? | Djerba | Tunis | Lepanto | Malta
+What did Venice do in 1573? | It made a separate peace and gave up Cyprus | It captured Istanbul with help from Spain | It joined the Ottoman Empire as a vassal state | It sold its fleet to the Pope and ended trade
+Who were the Barbary corsairs? | Muslim sea raiders based in North Africa | Christian knights who were based in Malta | Venetian sailors who guarded the Adriatic | Greek pirates who worked for the Pope
+Which Moorish city in southern Spain had fallen to Ferdinand and Isabella in 1492? | Granada | Seville | Barcelona | Valencia
+Which pope tried to lead a crusade in 1464 but died at Ancona? | Pius II | Leo X | Julius II | Paul III
+What was the Imperial tax to pay for war against the Ottomans called? | The Turkish Aid | The Peter's Pence | The Common Penny of Rome | The Danegeld
+What ended open war between Spain and the Ottomans around 1580? | A truce | A royal marriage | A total victory | A papal order
+## amber
+@Y207.3.amber 6-8,10-12,17,19
+Why was Spain so worried by the Ottomans before 1571? | Its coasts, North African bases, grain routes and Italian lands were all exposed | Its colonies in America had been attacked by the sultan's fleet from Algiers | Its capital had been occupied, and its king was held in the city of Tunis | Its merchants had lost the wool trade, and its people had become Muslims
+How were the Moriscos linked with the Ottoman threat? | They were feared as a fifth column that might help an invasion | They served as officers in the Spanish fleet that defeated the corsairs | They had asked for help from Persia against the sultan in Istanbul | They were the chief merchants in the trade between Spain and Venice
+How much help did the Morisco rebels receive? | Some men and weapons came from Algiers, but no large Ottoman army | A great Ottoman army landed and held Granada for more than ten years | No help or messages at all, since the sultan had never heard of them | Help came from Venice, which wanted to weaken the Spanish fleet
+What did France gain from links with the sultan? | Pressure on the Habsburgs and privileges in trade | A share of Hungary and the city of Vienna | Help with converting the Huguenots at home | Control of Egypt and of the route to India
+Why did Venice usually prefer peace with the sultan? | It depended on eastern trade and grain and its colonies were hard to defend | It had no fleet and no colonies and took no interest in eastern trade | It had been promised the Papal States as a reward for staying neutral | It shared a religion with the sultan and disliked all Christian states
+What did Venice lose over the period? | Many bases in Greece and the Aegean and then Cyprus | The city itself, which was occupied from 1540 to 1573 | All of its trade, which passed to the Portuguese in 1500 | Its lands in northern Italy, which were given to France
+How did the Ottoman threat affect relations between Emperor and princes? | The princes voted money and men only in return for concessions | The princes gave up their powers and accepted direct rule | The princes joined the sultan and declared war on the Emperor | The princes ignored it, since they never met to discuss taxes
+How did the Austrian Habsburgs defend themselves after 1541? | They paid tribute, built forts and settled soldiers on a military frontier | They moved their capital to Prague and left Austria without any troops | They handed Hungary to Venice and paid for a fleet on the Danube | They made a full alliance with the sultan against the king of Poland
+Why did calls for a crusade have so little effect? | Rulers put their own rivalries and costs before common action | Popes had forbidden all war against Muslims since the year 1453 | The Ottomans had offered to become Christians if left in peace | No one in western Europe had learned of the fall of Constantinople
+How did Portugal's interests clash with those of the Ottomans? | Both wanted to control trade between the Indian Ocean, the Gulf and the Red Sea | Both wanted to control the slave trade from West Africa to the coast of Brazil | Both wanted to control the fishing grounds in the waters near Newfoundland | Both wanted to control the Baltic ports that supplied timber for their ships
+How did the Ottomans affect Protestants? | Habsburg need for help against the Turks won them time and concessions | Habsburg victory over the Turks left an army free to crush them in 1530 | The sultan sent them soldiers and priests and paid for their universities | The sultan invaded their lands and forced them to return to the Pope
+What happened after 1580 in the Mediterranean? | Both great powers turned to other wars, though piracy went on | Both great powers fought more large battles in each of the years | Spain captured Istanbul, and the Ottoman navy was closed down | Venice became the master of the sea and ended all piracy there
+## red
+@Y207.3.red 1-3,8
+Which European ruler was most affected by Ottoman expansion? | The Austrian Habsburgs, who shared a land border, lost most of Hungary and lived with constant threat | The king of England, who had to give up his claim to France and pay a yearly sum to the sultan | The king of France, who lost his Mediterranean ports and had to accept an Ottoman garrison in Paris | The king of Portugal, who had to leave the Indian Ocean and hand over Goa and Hormuz to the sultan
+How serious was the threat to Spain? | It was serious in the 1550s and 1560s, but an invasion of Spain itself was never very likely | It was never serious, since no Ottoman ship had ever sailed west of the island of Crete | It was fatal, since Spain had lost all of its lands in Italy and Africa to the Ottoman fleet | It grew each year, and was much greater in 1600 than it had been at any earlier time
+Did the Franco-Ottoman alliance achieve much? | It worried the Habsburgs and helped French trade, but joint campaigns were few and disappointing | It destroyed the Habsburgs, since the allies had captured both Vienna and Madrid in 1543 | It achieved nothing, since the French king and the sultan had never exchanged any letters | It was a success only for Venice, since France had agreed to give it back the island of Cyprus
+How far did European rulers see the struggle as a holy war? | They used the language of crusade, but policy was usually guided by interest, trade and rivalry | They all put faith first, and every Christian state had taken part in each war against the sultan | They never mentioned religion, and spoke only of trade when they called their people to arms | They saw it as a war between Muslims, and had therefore stayed neutral throughout the period
+Did Lepanto end the Ottoman threat to Europe? | It ended the sense that they could not be beaten, but the fleet was rebuilt and Cyprus stayed Ottoman | It ended it for good, since the Ottomans never again had any ships, soldiers or lands in Europe | It made it worse, since the Ottomans had won the battle and gone on to capture Rome and Naples | It had no effect, since the news of the battle had been hidden from the people of both sides
+Which overall judgement on the impact is best supported? | The Ottomans shaped European politics by land and sea, but rulers' own rivalries decided how far | The Ottomans had no effect on European politics, since they had no contact with any Christian state | The Ottomans united Europe in one state, and rulers' own rivalries had ended by the year 1500 | The Ottomans controlled European politics, and each ruler had been chosen by the sultan himself
+## w-green
+O4 | ways in which the Ottomans threatened Spain. | Corsairs; Africa; Italy; Moriscos; Grain
+O4 | results of the Franco-Ottoman alliance. | Toulon; Trade; Habsburgs; Shock; Nice
+O4 | effects of the Ottoman advance on Venice. | Bases; Cyprus; Tribute; Trade; Peace
+O6 | rulers who had to respond to Ottoman expansion. | Charles V; Ferdinand I; Philip II; Francis I; Pius V; Doge of Venice; Louis II
+## w-amber
+P10 | Explain why the Ottomans were a threat to the Austrian Habsburgs. | Hungary; Vienna; Border; Tribute; Rebels
+P10 | Explain why France made an alliance with the Ottomans. | Pavia; Encirclement; Italy; Trade; Fleet
+P10 | Explain why European rulers failed to unite against the Ottomans. | Rivalry; Religion; Trade; Cost; Distance
+P10 | Explain why Venice fought and traded with the Ottomans. | Colonies; Spices; Grain; Cyprus; League
+## w-red
+E25 | The Austrian Habsburgs were more seriously affected by Ottoman expansion than any other European rulers in the years 1453 to 1606. | For: Hungary, Vienna, tribute; Against: Spain, Venice, Hungary itself, papacy; Judgement across the period
+E25 | Ottoman expansion did more to divide than to unite the rulers of Europe in the years 1453 to 1606. | Divide: France, Venice, Protestants; Unite: Holy Leagues, taxes; Judgement across the period
+## practice
+O4 | features of the Habsburg defence against the Ottomans. | Forts; Tax; Tribute; Settlers; Garrisons
+O4 | actions of Charles V against the Ottomans. | Vienna 1532; Tunis; Algiers; Doria; Knights
+O4 | reactions of the papacy to Ottoman expansion. | Crusade; Money; League; Indulgences; Fear
+O4 | effects of Barbary raids on Spain and Italy. | Captives; Watchtowers; Ransom; Trade; Fear
+O6 | places fought over in the Mediterranean. | Rhodes; Tunis; Algiers; Preveza; Malta; Djerba; Cyprus; Lepanto; Tripoli
+P10 | Explain why the Habsburgs paid tribute to the sultan from 1547. | Hungary; Germany; Money; Time; Weakness
+P10 | Explain why the Ottoman threat helped Lutheran princes. | Tax; Truces; Charles; 1532; Bargains
+P10 | Explain why the siege of Malta mattered to Europe. | Position; Knights; Spain; Morale; Limits
+P10 | Explain why Portugal and the Ottomans came into conflict. | Spices; Red Sea; Hormuz; Gujarat; Pilgrims
+P10 | Explain why Spain made peace with the Ottomans after 1577. | Netherlands; Debt; Portugal; Persia; Stalemate
+E25 | The Ottoman threat to Spain was exaggerated. | For: distance; Against: Djerba, Moriscos; Judgement
+E25 | France gained more than any other power from Ottoman expansion. | For: Habsburgs; Against: Protestants, limits; Judgement
+E25 | Venice was the main victim of Ottoman expansion. | For: Cyprus; Against: trade continues, Hungary; Judgement
+E25 | The Ottomans had a greater effect on Germany than on the Mediterranean. | For: Reformation; Against: Spain, Venice; Judgement
+E25 | Religion had little influence on relations between European rulers and the sultans. | For: France, Venice; Against: League, crusade; Judgement
+E25 | Charles V failed in his struggle with the Ottomans. | For: Algiers, Hungary; Against: Vienna, Tunis; Judgement
+E25 | The Battle of Mohács had a greater effect on Europe than the fall of Constantinople. | For: Habsburgs; Against: shock, capital; Judgement
+E25 | The Mediterranean was more important than Hungary in the struggle between the Ottomans and Europe. | For: Spain, Venice; Against: Vienna; Judgement
+E25 | By 1606 the Ottomans were no longer a danger to European rulers. | For: 1606, 1580; Against: Hungary, corsairs; Judgement
+E25 | European rulers feared the Ottomans more than they needed to. | For: limits; Against: losses; Judgement

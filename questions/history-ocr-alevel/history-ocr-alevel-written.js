@@ -15994,6 +15994,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y309.1": {
+  "green": [
+   {
+    "q": "Outline two features of Ottoman central government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sultan\n• Divan\n• Grand Vezir\n• Palace school\n• Scribes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the janissary corps.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Devshirme\n• Pay\n• Firearms\n• Discipline\n• Barracks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two sources of Ottoman state income.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Land\n• Poll tax\n• Customs\n• Tribute\n• Booty",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three Ottoman sultans between 1453 and 1606.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Mehmed II\n• Bayezid II\n• Selim I\n• Suleiman I\n• Selim II\n• Murad III\n• Mehmed III\n• Ahmed I",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the devshirme system strengthened the sultans.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loyalty\n• Merit\n• Army\n• Ministers\n• No nobles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why disputed successions were a danger to the empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Brothers\n• War\n• Janissaries\n• Foreign help\n• Cem",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Grand Vezir became more important after 1566.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Selim II\n• Sokollu\n• War\n• Palace\n• Seal",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Ottoman state faced financial problems by the 1590s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Silver\n• Troops\n• Timars\n• Unrest",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The abilities of the sultans were the main reason for the strength of the Ottoman state in the years 1453 to 1606.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Mehmed II, Selim I, Suleiman\n• Against: devshirme, army, ministers, law, finance\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Ottoman system of government was stronger in 1606 than in 1453.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: institutions, law, income\n• Against: faction, inflation, unrest\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y309.2": {
+  "green": [
+   {
+    "q": "Outline two motives for Ottoman expansion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Faith\n• Booty\n• Timars\n• Glory\n• Security",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two conquests of Selim I.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Chaldiran\n• Syria\n• Egypt\n• Holy cities\n• Eastern Anatolia",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two limits to Ottoman expansion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Distance\n• Winter\n• Persia\n• Forts\n• Cost",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three conquests or victories between 1453 and 1606.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Constantinople\n• Serbia\n• Egypt\n• Belgrade\n• Rhodes\n• Mohács\n• Baghdad\n• Cyprus\n• Tunis",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Ottomans were able to conquer so much of the Balkans.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Divisions\n• Army\n• Vassals\n• Guns\n• Help",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the conquest of Egypt in 1517 was so important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Income\n• Grain\n• Mecca\n• Trade\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Ottomans failed to take Vienna in 1529.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rain\n• Guns\n• Season\n• Garrison\n• Distance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why war with Persia limited expansion in Europe.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Two fronts\n• Faith\n• Cost\n• Distance\n• Time",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religion was the main reason for Ottoman expansion in the years 1453 to 1606.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: holy war, Safavids, prestige\n• Against: land, income, dynasty, trade, chances\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The weakness of their enemies was the main reason for Ottoman military success in the years 1453 to 1606.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Byzantium, Mamluks, Hungary\n• Against: army, sultans, resources\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y309.3": {
+  "green": [
+   {
+    "q": "Outline two features of the timar system.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sipahi\n• Tax\n• Service\n• State land\n• Order",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two rights and duties of non-Muslims in the empire.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Worship\n• Poll tax\n• Own law\n• Dress\n• Limits",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two stages in the Ottoman method of conquest.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Raid\n• Tribute\n• Vassal\n• Survey\n• Annex",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three peoples or communities in the Ottoman Empire.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Turks\n• Greeks\n• Serbs\n• Bosnians\n• Arabs\n• Jews\n• Armenians\n• Albanians\n• Kurds",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Ottomans allowed different religions.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tax\n• Order\n• Law\n• Trade\n• Orthodox",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why vassal states were useful to the sultans.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tribute\n• Troops\n• Buffer\n• Cost\n• Local rule",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the timar system was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cavalry\n• Order\n• Tax\n• Farming\n• Cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why some subject peoples resented Ottoman rule.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Boys\n• Tax\n• Slavery\n• Status\n• Faith",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religious toleration was the main reason for the stability of Ottoman rule in the years 1453 to 1606.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Orthodox, Jews\n• Against: army, timars, vassals, law\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Ottoman conquest brought more benefits than burdens to the peoples of the empire in the years 1453 to 1606.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Benefits: order, tolerance, trade\n• Burdens: devshirme, slavery, tax\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y309.4": {
+  "green": [
+   {
+    "q": "Outline two ways in which the Ottomans threatened Spain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Corsairs\n• Africa\n• Italy\n• Moriscos\n• Grain",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Franco-Ottoman alliance.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Toulon\n• Trade\n• Habsburgs\n• Shock\n• Nice",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the Ottoman advance on Venice.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bases\n• Cyprus\n• Tribute\n• Trade\n• Peace",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three rulers who had to respond to Ottoman expansion.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Charles V\n• Ferdinand I\n• Philip II\n• Francis I\n• Pius V\n• Doge of Venice\n• Louis II",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Ottomans were a threat to the Austrian Habsburgs.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hungary\n• Vienna\n• Border\n• Tribute\n• Rebels",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why France made an alliance with the Ottomans.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pavia\n• Encirclement\n• Italy\n• Trade\n• Fleet",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why European rulers failed to unite against the Ottomans.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rivalry\n• Religion\n• Trade\n• Cost\n• Distance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Venice fought and traded with the Ottomans.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Colonies\n• Spices\n• Grain\n• Cyprus\n• League",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Austrian Habsburgs were more seriously affected by Ottoman expansion than any other European rulers in the years 1453 to 1606.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Hungary, Vienna, tribute\n• Against: Spain, Venice, Hungary itself, papacy\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Ottoman expansion did more to divide than to unite the rulers of Europe in the years 1453 to 1606.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Divide: France, Venice, Protestants\n• Unite: Holy Leagues, taxes\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y309.5": {
+  "green": [
+   {
+    "q": "Outline two weaknesses of Constantinople in 1453.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Population\n• Money\n• Land\n• Division\n• Few men",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two strengths of the Ottoman forces in 1453.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Guns\n• Numbers\n• Janissaries\n• Fleet\n• Mehmed",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two consequences of the fall for the Ottomans.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Capital\n• Straits\n• Prestige\n• Trade\n• Expansion",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the siege of Constantinople.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1452 castle\n• April\n• Chain\n• Sea fight\n• Ships overland\n• Final council\n• 29 May\n• Looting",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Mehmed II wanted to capture Constantinople.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prophecy\n• Straits\n• Prestige\n• Security\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why western rulers gave so little help to the city.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Union\n• Wars\n• Varna\n• Trade\n• Distance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the city held out for more than seven weeks.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Walls\n• Giustiniani\n• Chain\n• Repairs\n• Faith",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the fall of the city shocked Europe.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rome\n• Christian\n• Symbol\n• Fear\n• Stories",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Constantinople fell because of one man. For fifty years sultans had looked at its walls and turned away. Mehmed was twenty-one, and had been laughed at as a boy who had lost his throne. He cast guns that no one else had dared to cast and carried ships over a hill. When his old Grand Vezir begged him to go home, he ordered one more assault.\nPassage B: By 1453 there was little left to conquer. The heir of Rome ruled fields and ruins inside walls built for ten times as many people. He had pawned his treasure and quarrelled with his own Church, and he had fewer than eight thousand men to guard some fourteen miles of wall. Any sultan with patience and cannon would have taken it.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of why Constantinople fell",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Mehmed's leadership\n• Support: Rumeli Hisari, guns, ships, final council\n• Passage B: Byzantine weakness\n• Support: numbers, union, lost lands\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The fall of Constantinople was more important for the Ottomans than for the rulers of western Europe.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Ottomans: capital, straits, prestige\n• Europe: shock, trade, crusade, scholars\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y309.6": {
+  "green": [
+   {
+    "q": "Outline two weaknesses of Hungary in 1526.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Young king\n• Nobles\n• Money\n• Peasants\n• Belgrade",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two strengths of the Ottoman army at Mohács.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Janissaries\n• Guns\n• Numbers\n• Command\n• Cavalry",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the battle for Hungary.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• King dead\n• Two kings\n• Raids\n• Slavery\n• Division",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people involved in the events of 1526.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Suleiman\n• Ibrahim\n• Louis II\n• Tomori\n• Zápolya\n• Ferdinand\n• Mary\n• Francis I",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Suleiman I invaded Hungary in 1526.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Belgrade\n• Glory\n• France\n• Weakness\n• Habsburgs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Hungary received so little help.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Charles\n• Princes\n• Pope\n• Time\n• Nobles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Hungarian cavalry charge failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Guns\n• Janissaries\n• Numbers\n• Trap\n• Ground",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Hungary was divided into three parts by 1541.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Election\n• Zápolya\n• Ferdinand\n• Buda\n• Transylvania",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Hungary defeated itself. After the death of Matthias its great lords pulled down everything that he had built. They sent his army away to save their taxes, chained the peasants to the land and spent the king's money as if it were their own. When the Turk came, half the kingdom's soldiers were still on the road and the rest would not wait for them.\nPassage B: No kingdom of that size could have stopped Suleiman. His income was many times that of Louis. His guns, his infantry and his supply trains had no equal in Europe. Rhodes and Belgrade had already fallen. If every Hungarian noble had been a hero and a friend of the king, the battle might have lasted until evening.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the causes of the Hungarian defeat",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: internal weakness\n• Support: Black Army, Dózsa, Zápolya's absence\n• Passage B: Ottoman superiority\n• Support: numbers, guns, resources\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The Battle of Mohács was more important for the Habsburgs than for the Ottomans.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Habsburgs: Bohemia, Hungary, Vienna, Germany\n• Ottomans: prestige, vassal, new war\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y309.7": {
+  "green": [
+   {
+    "q": "Outline two reasons why the Holy League was formed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cyprus\n• Pius V\n• Corsairs\n• Venice\n• Spain",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two advantages of the League's fleet at Lepanto.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Guns\n• Galleasses\n• Infantry\n• Armour\n• Command",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two consequences of the battle for the Ottomans.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ships\n• Skilled men\n• Prestige\n• Rebuilding\n• Tunis",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events between 1565 and 1574.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Malta\n• Suleiman dies\n• Granada\n• Cyprus\n• League\n• Famagusta\n• Lepanto\n• Peace\n• Tunis",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Ottomans invaded Cyprus in 1570.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Selim\n• Egypt route\n• Pirates\n• Wealth\n• Venice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Holy League won the Battle of Lepanto.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Guns\n• Galleasses\n• Soldiers\n• Tired enemy\n• Don John",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Holy League broke up.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Aims\n• Venice\n• Pius V dies\n• Cost\n• Netherlands",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Ottomans were able to rebuild their fleet so quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Arsenal\n• Timber\n• Money\n• Sokollu\n• Organisation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Before Lepanto Christians believed that the Turk could not be beaten at sea. After it they knew that he could. The best sailors and archers of the empire lay at the bottom of the gulf, and new ships of green wood could not bring them back. The Ottomans never again sent out a fleet to seek a great battle with Spain. The spell had been broken.\nPassage B: Ask what changed. Cyprus was Turkish before the battle and after it. Within eight months a new fleet was at sea. Within two years Venice had paid for peace, and within three Tunis had fallen and Spain had lost its fortress there. If a visitor had judged by the treaties, he would have thought that the sultan had won.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the significance of the Battle of Lepanto",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: turning point\n• Support: lost men, morale, truce by 1580\n• Passage B: little effect\n• Support: Cyprus, rebuilding, 1573, 1574\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The Ottoman defeat at Lepanto was mainly the result of Ottoman weaknesses.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: tired crews, few guns, decision to fight\n• Against: galleasses, infantry, Don John, League\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y310.1": {
   "green": [
    {

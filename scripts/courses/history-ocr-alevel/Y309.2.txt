@@ -1,0 +1,83 @@
+# Ottoman imperial expansion, 1453-1606
+## green
+@Y207.3.green 2,3,8,14
+Which city did Mehmed II rename as his capital after 1453? | Constantinople | Belgrade | Cairo | Athens
+Which kingdom, with its capital at Smederevo, fell to Mehmed II in 1459? | Serbia | Poland | Hungary | Naples
+Which Italian town was seized by the Ottomans in 1480? | Otranto | Genoa | Venice | Trieste
+At which battle of 1514 did Selim I defeat the Safavids? | Chaldiran | Mohács | Lepanto | Marj Dabiq
+Which dynasty ruled Egypt and Syria before 1517? | The Mamluks | The Safavids | The Mughals | The Byzantines
+Which Shi'a empire was the Ottomans' great rival in the east? | The Safavids | The Mamluks | The Mughals | The Habsburgs
+Which city in Iraq did Suleiman take in 1534? | Baghdad | Cairo | Damascus | Mecca
+Which island withstood a great Ottoman siege in 1565? | Malta | Cyprus | Rhodes | Crete
+Which island did the Ottomans take from Venice in 1570 to 1571? | Cyprus | Crete | Malta | Sicily
+Where did Suleiman I die in 1566? | Outside Szigetvár in Hungary | At the siege of Vienna in Austria | In the harbour of Lepanto | In the city of Baghdad
+Which long war with Austria lasted from 1593 to 1606? | The Long (or Thirteen Years) War | The War of the Holy League | The Livonian War | The Cretan War
+Which treaty ended that war in 1606? | Zsitvatorok | Westphalia | Cateau-Cambrésis | Karlowitz
+Which city was lost for good by Spain and the Knights in North Africa in 1574? | Tunis | Algiers | Alexandria | Oran
+Which European power tried to block the spice trade through the Red Sea? | Portugal | Poland | Denmark | France
+Which honour came to the sultan with the conquest of Egypt in 1517? | The guardianship of Mecca and Medina | The right to be crowned as Holy Roman Emperor | The leadership of the Orthodox Church | The control of the trade with America
+Which wide river did the Ottomans use to supply their armies in Hungary? | The Danube | The Rhine | The Nile | The Volga
+## amber
+@Y207.3.amber 4,15,16
+What reasons did the sultans have for expansion? | Holy war, glory, booty, new land for soldiers, security and trade | A lack of soldiers, love of peace and a wish to give up trade | Orders from the Pope and the need for land in the Americas | Fear of Venice and a treaty that forced them to fight Spain
+How did conquest support the Ottoman system? | New land supplied timars, taxes, slaves and rewards for the army | New land was given back to its rulers, who then left the empire | New land had to be bought, so that taxes were raised at home | New land was left empty, so that armies could train there
+How did geography help expansion? | The empire sat between Europe and Asia, with access to several seas and rivers | The empire was an island, with no land borders and no dangerous neighbours | The empire lay in the far west, with easy routes to India and to America | The empire was very small, so that armies could reach each border in a day
+What part did artillery play in Ottoman success? | Large guns helped to take walled cities and to win battles in the field | Large guns were never used, since they had been forbidden by holy law | Large guns were kept only on ships, since the roads were too poor | Large guns were bought too late, since most cities had fallen by then
+Why did the Balkans fall so quickly? | Their states were small, divided and unable to rely on western help | Their states were united, rich and defended by a large papal army | Their peoples had all become Muslims before the first attack came | Their rulers had moved to Hungary and had left the land empty
+What stopped Mehmed II from holding Otranto? | He died in 1481, and a succession struggle followed | He was captured by the Pope and held for ransom | He gave it to Venice in return for a peace treaty | He lost his fleet in a storm on the way to Spain
+Why did Selim I turn east and south? | He feared Safavid influence in Anatolia and saw the Mamluks as rivals | He had been defeated at Vienna and had lost control of the Danube | He wished to reach India by land and to capture the city of Delhi | He had made an alliance with Persia and wished to visit the Shah
+What did the conquest of Egypt bring? | Great income, prestige in Islam and control of key trade routes | Heavy losses, a long revolt and an end to trade with Venice | A new religion, a new language and a new capital in Cairo | A border with Portugal, peace with Persia and a fleet of galleons
+Why did Vienna mark a limit? | Distance, weather and the short campaign season made supply too hard | The Emperor's army was three times larger than the one led by the sultan | The janissaries had refused to cross into any land north of Belgrade | The sultan had promised France that he would not attack the Habsburgs
+How did the Ottomans become a great sea power? | They built up arsenals and used skilled corsairs such as Barbarossa | They bought the whole of the Venetian fleet and hired its admirals | They copied Spanish galleons and sailed them across the Atlantic | They captured Genoa and used its shipyards to build all their ships
+How did the Ottomans react to the Portuguese in the Indian Ocean? | They sent fleets from Suez and took Aden, but could not drive them out | They made an alliance with them and shared the profits of the pepper trade | They ignored them, since no Ottoman fleet had ever sailed in the Red Sea | They defeated them, and took over Goa, Hormuz and the Spice Islands
+Did the Ottomans destroy Europe's eastern trade? | No, trade was taxed and went on, and spices still reached Venice through the Levant | Yes, all trade was banned, and no spices reached Europe by land after the year 1453 | No, trade was handed to the Pope, who sold licences to merchants from every nation | Yes, all ports were closed, and Venice had to buy its goods from Mexico and Peru
+Why were wars with Persia so costly? | Mountains, distance and burned land made it hard to supply large armies | Persian guns, ships and forts were far better than those of the Ottomans | The Safavids had formed a union with Spain, which paid for all of their armies | The janissaries had been defeated at Chaldiran and could never be replaced
+What did the Long War of 1593 to 1606 show? | The Ottomans could still win battles, but not decisive victory over the Habsburgs | The Ottomans had become too weak to fight and had to leave the whole of Hungary | The Ottomans had become so strong that the Emperor had to give up Vienna | The Ottomans had given up firearms and relied only on their light cavalry
+Why was the treaty of 1606 significant? | The sultan treated the Emperor as an equal, and the yearly tribute ended | The sultan gave up Hungary, and the Emperor received the city of Belgrade | The sultan became a vassal, and the Emperor was given control of Istanbul | The sultan gained Vienna, and the Emperor paid a tribute twice as large
+How did enemies' divisions help the Ottomans? | Rivalry between France and the Habsburgs, and between faiths, prevented joint action | Rivalry between France and the Habsburgs led both of them to pay for Ottoman armies | Catholics and Protestants united against each other's enemies in Persia and in Egypt | Venice and Spain joined as a single state, which had no interest in the Mediterranean
+Why did expansion slow after 1566? | Natural limits had been reached, enemies were better defended and wars cost more | The empire had no soldiers left, and all of its ships had been lost in one battle | The sultans had decided to give up war and to live in peace with every neighbour | The population had moved to North Africa, and the Balkans had been left without farms
+## red
+@Y207.3.red 4
+What was the most important reason for Ottoman expansion? | The need for land and rewards drove it on, while faith and dynastic glory gave it a purpose | The wish to spread Islam by force was the only motive, and land, tax and trade had no part in it | The fear of invasion from Spain was the only motive, and no sultan had wished to conquer any land | The search for trade was the only motive, and armies had been used just to protect merchants
+Which sultan contributed most to expansion? | Selim I added the most territory in the shortest time, though Mehmed II and Suleiman have strong claims | Bayezid II, since he had conquered Egypt, Syria, Hungary and Constantinople within his first ten years | Selim II, since he had led the army in person into Austria, Persia and southern Italy each summer | Mehmed III, since his only campaign had taken Vienna and had brought the Habsburg family to an end
+How far did enemy weakness explain Ottoman success? | It opened the way in Byzantium, Egypt and Hungary, but Ottoman organisation turned chances into conquest | It explains everything, since the Ottoman army had been smaller, poorer and less skilled than its enemies | It explains nothing, since each enemy had been united, rich and well defended when the attacks had begun | It explains only failures, since the Ottomans had always lost against enemies who were weak and divided
+Was the capture of Constantinople the key turning point? | It gave a capital and imperial status, though Egypt brought more wealth and Mohács opened central Europe | It had no importance, since the city had been empty and the sultans had refused to live in it or rebuild it | It was the last conquest, since the empire had stopped growing in 1453 and had then begun to shrink | It was the first conquest, since the Ottomans had held no land in Europe or in Anatolia before that date
+Where were the limits of Ottoman power most clearly shown? | At Vienna and in Persia, where distance and supply beat the army more than enemy strength did | At Belgrade and Rhodes, where the Ottomans had failed to take any place defended by Christians | At Cairo and Damascus, where the Mamluks had defeated Selim I and had driven him back to Istanbul | At Istanbul, where the sultans had faced a siege by the Habsburgs in each decade of the period
+How did expansion affect the balance of power in Europe? | It tied down the Habsburgs, helped France and Protestants and shaped war in the Mediterranean | It united all of Europe, since the Christian powers had stopped fighting each other after 1453 | It had no effect, since European rulers had never taken the Ottomans into account in any war | It helped only Spain, since the Ottomans had been allies of the Habsburgs from 1520 to 1606
+Was the Ottoman Empire still expanding by 1606? | It had made gains against Persia and in Hungary, but the great age of conquest was over | It was growing faster than ever, since it had taken the whole of Austria in the Long War | It had lost most of its land, since Egypt, Syria and Greece had been given up by 1590 | It had never expanded, since its borders in 1606 were the same as those in 1453
+How important was the navy to the growth of the empire? | It won islands and coasts and protected trade, but the army on land gained most of the empire | It won all of the empire, since the army had been used only to guard the palace and the treasury | It won nothing, since each Ottoman fleet had been destroyed before it had left the Dardanelles | It mattered only in the Atlantic, since the Mediterranean had been left to Venice and to Spain
+Which overall judgement on expansion is best supported? | A strong state exploited weak and divided enemies until distance, cost and tougher rivals slowed it down | A weak state was forced to expand by its enemies until it was too large and broke up in the year 1606 | A trading state expanded only by treaty until it met with the opposition of the Pope and the Venetians | A religious state expanded only by conversion until its armies were defeated in their first real battle
+## w-green
+O4 | motives for Ottoman expansion. | Faith; Booty; Timars; Glory; Security
+O4 | conquests of Selim I. | Chaldiran; Syria; Egypt; Holy cities; Eastern Anatolia
+O4 | limits to Ottoman expansion. | Distance; Winter; Persia; Forts; Cost
+O6 | conquests or victories between 1453 and 1606. | Constantinople; Serbia; Egypt; Belgrade; Rhodes; Mohács; Baghdad; Cyprus; Tunis
+## w-amber
+P10 | Explain why the Ottomans were able to conquer so much of the Balkans. | Divisions; Army; Vassals; Guns; Help
+P10 | Explain why the conquest of Egypt in 1517 was so important. | Income; Grain; Mecca; Trade; Prestige
+P10 | Explain why the Ottomans failed to take Vienna in 1529. | Rain; Guns; Season; Garrison; Distance
+P10 | Explain why war with Persia limited expansion in Europe. | Two fronts; Faith; Cost; Distance; Time
+## w-red
+E25 | Religion was the main reason for Ottoman expansion in the years 1453 to 1606. | For: holy war, Safavids, prestige; Against: land, income, dynasty, trade, chances; Judgement across the period
+E25 | The weakness of their enemies was the main reason for Ottoman military success in the years 1453 to 1606. | For: Byzantium, Mamluks, Hungary; Against: army, sultans, resources; Judgement across the period
+## practice
+O4 | strengths of the Ottoman army. | Janissaries; Sipahis; Guns; Supply; Command
+O4 | features of Ottoman sea power. | Galleys; Arsenal; Corsairs; Bases; Admirals
+O4 | gains made by Mehmed II after 1453. | Serbia; Greece; Bosnia; Trebizond; Crimea
+O4 | results of the Long War, 1593 to 1606. | Eger; Tribute ends; Cost; Unrest; Stalemate
+O6 | enemies of the Ottomans. | Byzantium; Hungary; Venice; Mamluks; Safavids; Spain; Austria; Portugal; Knights
+P10 | Explain why Bayezid II was a less aggressive sultan. | Cem; Money; Peace; Character; Venice
+P10 | Explain why Rhodes was attacked in 1522. | Knights; Trade; Pilgrims; Prestige; Belgrade
+P10 | Explain why the Ottomans wanted control of the Levant trade routes. | Customs; Spices; Egypt; Portugal; Venice
+P10 | Explain why Selim I attacked the Safavids. | Shi'a; Anatolia; Revolt; Throne; Border
+P10 | Explain why expansion slowed in the later sixteenth century. | Forts; Cost; Distance; Sultans; Persia
+E25 | The reign of Selim I was the most important in the expansion of the Ottoman Empire. | For: Egypt; Against: 1453, Suleiman; Judgement
+E25 | The Ottomans were more successful on land than at sea. | For: Hungary, Egypt; Against: Preveza, Cyprus; Judgement
+E25 | Economic motives were more important than religious motives in Ottoman expansion. | For: tax, trade; Against: faith, glory; Judgement
+E25 | Suleiman I achieved less by conquest than his reputation suggests. | For: Vienna, Malta; Against: Belgrade, Baghdad; Judgement
+E25 | Artillery was the most important reason for Ottoman victories. | For: 1453, Mohács; Against: discipline, numbers; Judgement
+E25 | The Habsburgs were the most serious obstacle to Ottoman expansion. | For: Vienna, 1593; Against: Persia, distance; Judgement
+E25 | The Ottomans had reached the natural limits of expansion by 1566. | For: Vienna, Malta; Against: Cyprus, Caucasus; Judgement
+E25 | Ottoman expansion did serious harm to the trade of Europe. | For: Venice; Against: Levant goes on; Judgement
+E25 | The Portuguese were a greater threat to Ottoman interests than the Venetians. | For: Red Sea; Against: Cyprus; Judgement
+E25 | Ottoman expansion was more a matter of opportunity than of planning. | For: Hungary; Against: 1453; Judgement
