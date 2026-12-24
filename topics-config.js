@@ -4358,7 +4358,7 @@
       emoji: '📜',
       page: 'diagnostics/history-aqa-alevel-diagnostic.html',
       examinedTotal: 10,
-      /* One breadth study and one depth study, so 10 of these 140 topics are examined.
+      /* One breadth study and one depth study, so 10 of these 150 topics are examined.
          AQA has more options than these; they are added when their content is built. */
       optionGroups: [
         {
@@ -4366,6 +4366,7 @@
           label: 'Component 1: breadth study',
           prompt: 'Which breadth study are you taking for Component 1?',
           choices: [
+            { value: '1A', label: '1A The Age of the Crusades, c1071–1204', prefix: '1A.' },
             { value: '1C', label: '1C The Tudors, 1485–1603', prefix: '1C.' },
             { value: '1D', label: '1D Stuart Britain, 1603–1702', prefix: '1D.' },
             { value: '1F', label: '1F Industrialisation and the People: Britain, c1783–1885', prefix: '1F.' },
@@ -4381,6 +4382,7 @@
           label: 'Component 2: depth study',
           prompt: 'Which depth study are you taking for Component 2?',
           choices: [
+            { value: '2A', label: '2A Royal Authority and the Angevin Kings, 1154–1216', prefix: '2A.' },
             { value: '2B', label: '2B The Wars of the Roses, 1450–1499', prefix: '2B.' },
             { value: '2C', label: '2C The Reformation in Europe, c1500–1564', prefix: '2C.' },
             { value: '2D', label: '2D Religious Conflict and the Church in England, c1529–c1570', prefix: '2D.' },
@@ -4403,6 +4405,10 @@
         },
       ],
       topics: [
+        { id: '1A.1', name: 'The Crusades: The First Crusade, c1071–99', sub: 'Clermont, Antioch, Jerusalem, the new states' },
+        { id: '1A.2', name: 'The Crusades: The Crusader States and the Second Crusade, c1099–1149', sub: 'Zengi, the military orders, the Second Crusade' },
+        { id: '1A.3', name: 'The Crusades: The Muslim Counter-Crusade, 1149–87', sub: 'Nur ad-Din, Baldwin IV, Hattin' },
+        { id: '1A.4', name: 'The Crusades: The Third and Fourth Crusades, 1187–1204', sub: 'The Third Crusade, Innocent III, Constantinople' },
         { id: '1C.1', name: 'Tudors: Henry VII, 1485–1509', sub: 'Bosworth, pretenders, nobles, finance' },
         { id: '1C.2', name: 'Tudors: Henry VIII, 1509–47', sub: 'Wolsey, the break with Rome, Cromwell, war' },
         { id: '1C.3', name: 'Tudors: Mid-Tudor Crisis, 1547–63', sub: 'Somerset, Northumberland, Mary I, the 1559 settlement' },
@@ -4435,6 +4441,12 @@
         { id: '1L.2', name: 'Quest for Stability: Germany: Empire to Democracy, 1914–29', sub: 'War, revolution, Weimar' },
         { id: '1L.3', name: 'Quest for Stability: Germany: The Nazi Experiment, 1929–49', sub: 'Depression, Hitler, the Nazi state, defeat' },
         { id: '1L.4', name: 'Quest for Stability: Germany: Division to Unity, 1949–91', sub: 'FRG, GDR, protest, reunification' },
+        { id: '2A.1', name: 'The Angevin Kings: The Restoration of Royal Authority, 1154–66', sub: 'Castles, Exchequer, Clarendon, Louis VII' },
+        { id: '2A.2', name: 'The Angevin Kings: The Crisis of Royal Authority, 1166–74', sub: 'Becket, Ireland, the Great Rebellion' },
+        { id: '2A.3', name: 'The Angevin Kings: The Struggle for Royal Authority, 1174–89', sub: 'Common law, towns, Philip II, the last campaign' },
+        { id: '2A.4', name: 'The Angevin Kings: Richard I, 1189–99', sub: 'Crusade, ransom, Hubert Walter, war in France' },
+        { id: '2A.5', name: 'The Angevin Kings: King John, 1199–1214', sub: 'Normandy lost, the Interdict, royal finance' },
+        { id: '2A.6', name: 'The Angevin Kings: The End of John’s Reign, 1214–16', sub: 'Bouvines, Magna Carta, civil war' },
         { id: '2B.1', name: 'Wars of the Roses: Origins of the Conflict, 1450–59', sub: 'Henry VI, Cade, York and Somerset' },
         { id: '2B.2', name: 'Wars of the Roses: War of the Barons, 1459–61', sub: 'Act of Accord, Wakefield, Towton' },
         { id: '2B.3', name: 'Wars of the Roses: Triumph of the Yorkists, 1461–71', sub: 'Warwick, Woodvilles, Barnet, Tewkesbury' },

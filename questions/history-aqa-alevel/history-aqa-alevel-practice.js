@@ -4898,7 +4898,7 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
     "q": "Outline two results of the attacks on Jewish communities in 1190.",
     "marks": 4,
     "command": "Outline",
-    "markScheme": "Deaths\nRecords burned\nFines\nArchae\nTotal 4\nThis is a recall check: the real papers set essays"
+    "markScheme": "Deaths\nRecords burned\nFines\nOfficial record of loans\nTotal 4\nThis is a recall check: the real papers set essays"
    },
    {
     "q": "Outline two terms or results of the truce of January 1199.",
