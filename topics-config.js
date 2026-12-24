@@ -5012,7 +5012,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 187 topics are examined.
+      /* One option from each of three papers, so 16 of these 194 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -5067,6 +5067,7 @@
             { value: '35.2', label: '35.2 The British Experience of Warfare, c1790–1918', prefix: '35.2.' },
             { value: '36.1', label: '36.1 Protest, Agitation and Parliamentary Reform in Britain c1780–1928', prefix: '36.1.' },
             { value: '36.2', label: '36.2 Ireland and the Union, c1774–1923', prefix: '36.2.' },
+            { value: '37.1', label: '37.1 The Changing Nature of Warfare, 1859–1991', prefix: '37.1.' },
             { value: '37.2', label: '37.2 Germany, 1871–1990: United, Divided and Reunited', prefix: '37.2.' },
             { value: '38.1', label: '38.1 The Making of Modern Russia, 1855–1991', prefix: '38.1.' },
             { value: '39.1', label: '39.1 Civil Rights and Race Relations in the USA 1850–2009', prefix: '39.1.' },
@@ -5240,6 +5241,13 @@
         { id: '36.2.5', name: 'Ireland and the Union: The Irish Famine, 1843–51', sub: 'Blight, Peel, Russell, evictions and emigration' },
         { id: '36.2.6', name: 'Ireland and the Union: The Land Issue, 1870–82', sub: 'Gladstone’s Land Acts, Davitt, Parnell and Kilmainham' },
         { id: '36.2.7', name: 'Ireland and the Union: Union Militancy, 1907–14', sub: 'Larkin, Connolly, Murphy and the Dublin lockout' },
+        { id: '37.1.1', name: 'Changing Warfare: Reporting and Portraying War', sub: 'Telegraph, photographs, film, radio, television and memory' },
+        { id: '37.1.2', name: 'Changing Warfare: Influencing the Public', sub: 'Gettysburg, the Hun, Pearl Harbor, conscription and protest' },
+        { id: '37.1.3', name: 'Changing Warfare: Fire and Steam Power, 1859–70', sub: 'Railways, rifles, Krupp, Grant and Moltke' },
+        { id: '37.1.4', name: 'Changing Warfare: Defence, c1900–16', sub: 'Smokeless powder, Schlieffen, Joffre and Verdun' },
+        { id: '37.1.5', name: 'Changing Warfare: Mobile Warfare, 1917–40', sub: 'Cambrai, Amiens, Gamelin, Guderian and Rommel' },
+        { id: '37.1.6', name: 'Changing Warfare: Sea Warfare, 1917–45', sub: 'U-boats, Dönitz, Enigma, Pearl Harbor and Midway' },
+        { id: '37.1.7', name: 'Changing Warfare: Air and Nuclear Warfare, 1943–91', sub: 'Harris, LeMay, Hiroshima, Vietnam and the Gulf' },
         { id: '37.2.1', name: 'Germany 1871–1990: Social Change', sub: 'Social classes, welfare and the lives of women' },
         { id: '37.2.2', name: 'Germany 1871–1990: Economic Change', sub: 'Industry, farming, tariffs, the Nazi economy and the miracle' },
         { id: '37.2.3', name: 'Germany 1871–1990: Ruling the Second Reich, 1871–79', sub: 'The constitution, the parties, the Kulturkampf and tariffs' },
