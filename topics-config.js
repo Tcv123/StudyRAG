@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 245 topics are examined.
+      /* One unit from each of three groups, so 18 of these 249 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4636,6 +4636,7 @@
             { value: 'Y201', label: 'Y201 The Rise of Islam c.550–750', prefix: 'Y201.' },
             { value: 'Y202', label: 'Y202 Charlemagne 768–814', prefix: 'Y202.' },
             { value: 'Y203', label: 'Y203 The Crusades and the Crusader States 1095–1192', prefix: 'Y203.' },
+            { value: 'Y204', label: 'Y204 Genghis Khan and the Explosion from the Steppes c.1167–1405', prefix: 'Y204.' },
             { value: 'Y206', label: 'Y206 Spain 1469–1556', prefix: 'Y206.' },
             { value: 'Y207', label: 'Y207 The German Reformation and the Rule of Charles V 1500–1559', prefix: 'Y207.' },
             { value: 'Y208', label: 'Y208 Philip II 1556–1598', prefix: 'Y208.' },
@@ -4775,6 +4776,10 @@
         { id: 'Y203.2', name: 'The Crusades: The Crusader States in the 12th Century', sub: 'Kings, castles, Military Orders, succession' },
         { id: 'Y203.3', name: 'The Crusades: The Second Crusade', sub: 'Edessa, Bernard, Damascus' },
         { id: 'Y203.4', name: 'The Crusades: The Third Crusade', sub: 'Saladin, Hattin, Richard I, Acre' },
+        { id: 'Y204.1', name: 'Genghis Khan and the Mongols c.1167–1405: Genghis Khan and the creation of the Mongol Empire, c.1167–1264', sub: 'Steppe tribes, tactics, conquest and civil war' },
+        { id: 'Y204.2', name: 'Genghis Khan and the Mongols c.1167–1405: The reign of Khubilai Khan, 1264–94', sub: 'The Song, government, religion, Dadu and failure overseas' },
+        { id: 'Y204.3', name: 'Genghis Khan and the Mongols c.1167–1405: The khanates, 1294–1405', sub: 'Ghazan, Uzbeg, the fall of the Yuan and Tamerlane' },
+        { id: 'Y204.4', name: 'Genghis Khan and the Mongols c.1167–1405: The impact of the Mongols and contact between East and West', sub: 'The Silk Road, travellers, science, religion and plague' },
         { id: 'Y206.1', name: 'Spain 1469–1556: Isabella and Ferdinand: Government', sub: 'Civil war, nobles, Castile and Aragon' },
         { id: 'Y206.2', name: 'Spain 1469–1556: Isabella and Ferdinand: Religion', sub: 'Granada, the Inquisition, Cisneros' },
         { id: 'Y206.3', name: 'Spain 1469–1556: Charles I: Government and Religion', sub: 'Comuneros, councils, Erasmians' },
