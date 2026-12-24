@@ -2254,6 +2254,1756 @@ const HISTORY_OCR_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "Y108.1": {
+  "name": "Early Stuarts: James I and Parliament",
+  "questions": [
+   {
+    "q": "Outline two aims of James I when he came to England.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Union\nPeace\nReligious calm\nIncome\nRespect for his authority\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of the peace with Spain in 1604.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "War costs ended\nTrade grew\nSpanish ambassador's influence\nPuritan suspicion\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three ways in which kings raised money in the years 1603 to 1629.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Crown lands\nCustoms\nImpositions\nSale of titles\nMonopolies\nForced Loan\nParliamentary taxes\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Spanish match was unpopular.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Catholic\nMemory of the Armada\nPalatinate\nFreedom for Catholics\nCost to policy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Thirty Years War affected English politics.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Palatinate\nJames's daughter\nCalls for war\nNeed for taxes\nProtestant feeling\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"James I was a successful king.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: peace, Church, Scotland\nAgainst: debts, favourites\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Parliament was mainly to blame for the failure of royal finances.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: refused reform\nAgainst: royal spending\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two actions of Salisbury to improve royal finances.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Book of Rates\nImpositions\nLand survey\nGreat Contract\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two favourites of James I and why they were disliked.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Carr: scandal\nVilliers: patronage\nScots at court\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three ways in which the Commons tried to defend their privileges.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Apology\nGoodwin case\nImpositions debate\nImpeachment\nProtestation\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the union with Scotland was opposed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trade\nLaw\nScottish courtiers\nName of Britain\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why impeachment was used again in the 1620s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bacon\nCranfield\nMonopolies\nFactions\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why James I made peace with Spain in 1604.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cost\nBelief in peace\nTrade\nDutch\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why James I was often short of money.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Debt\nGifts\nFamily\nInflation\nFixed rents\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"James I handled his Parliaments with skill.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: dropped union, gave way on monopolies\nAgainst: 1610, 1614, 1621\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The failure of the Great Contract was the turning point of the reign of James I.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: finances never reformed\nAgainst: 1618, 1621\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Favourites did more harm than anything else to James I's relations with Parliament.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Carr, Buckingham\nAgainst: money, prerogative\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Foreign policy was the main cause of tension between James I and Parliament.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1621, Spanish match\nAgainst: finance before 1618, union\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Parliament became more powerful in the reign of James I.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: impeachment, 1624 grant controlled\nAgainst: king called and closed it\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"There was no serious constitutional conflict in the reign of James I.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: compromise, 1624\nAgainst: Apology, impositions, Protestation\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y108.2": {
+  "name": "Early Stuarts: James I and Religion",
+  "questions": [
+   {
+    "q": "Outline two groups with different religious views in England by 1629.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Puritans\nArminians\nMainstream Protestants\nCatholics\nSeparatists\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three events that increased fear of Catholics between 1603 and 1629.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Gunpowder Plot\nSpanish match\nThirty Years War\nHenrietta Maria\nArminians\nLoss of La Rochelle\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two actions taken against Catholics after 1605.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Oath\nFines\nBarred from professions\nKept from London\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two ways in which James I showed moderation in religion.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Abbot\nQuiet recusants\nFew ministers removed\nBible\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why Puritans disliked the Book of Sports.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Sunday\nRead in church\nGames\nDisorder\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three events in religious history between 1603 and 1625.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Millenary Petition\nHampton Court\nCanons\nPlot\nBible\nAbbot\nBook of Sports\nSpanish match\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three reasons why Catholics were feared.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Armada\nPlot\nJesuits\nSpain\nPope\nThirty Years War\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Catholics were disappointed by James I.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Promises\nFines\nPriests expelled\nSpain\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the King James Version of the Bible was produced.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Hampton Court\nNotes in the Geneva Bible\nUnity\nScholarship\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Gunpowder Plot failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Monteagle letter\nDelay\nSearch\nFew supporters\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Arminian ideas alarmed many Protestants.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Free will\nCeremony\nRome\nClergy's power\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why James I was more lenient to Catholics after 1618.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Spanish match\nPeace\nPalatinate\nGondomar\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Gunpowder Plot changed little for Catholics in England.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: lenient enforcement, small numbers\nAgainst: Oath, public hatred\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Hampton Court Conference was a failure.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: few reforms\nAgainst: Bible, calm\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Puritans were never a serious threat to James I.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: moderate, conformed\nAgainst: Commons, pulpits, 1620s\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Foreign policy did more than anything else to create religious tension in the reign of James I.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: match, Palatinate\nAgainst: Plot, Canons\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"James I aimed at unity in the Church and achieved it.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: broad Church\nAgainst: Separatists, recusants, Arminians\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The bishops gained more than anyone else from the religious policies of James I.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: support of king, Scotland\nAgainst: Puritan preaching, lay control\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"James I left a dangerous religious situation to his son.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Arminians, match, war\nAgainst: calm parishes, Charles's own choices\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Religion caused James I fewer problems than money did.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: finance every session\nAgainst: Plot, 1621\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y108.3": {
+  "name": "Early Stuarts: Charles I, 1625–40",
+  "questions": [
+   {
+    "q": "Outline two complaints made by Parliament in 1626.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Buckingham's offices\nLost ships\nCadiz\nSale of honours\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two events of 2 March 1629.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Speaker held\nThree Resolutions\nDoor locked\nArrests\nDissolution\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three ways in which the king raised money between 1625 and 1629.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Two subsidies\nTonnage and poundage\nForced Loan\nSale of land\nCrown jewels\nFive subsidies of 1628\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Charles accepted the Petition of Right in June 1628.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Five subsidies\nWar\nLords' support\nSecond answer\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the murder of Buckingham was welcomed by many people.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Failures\nFavourite\nCorruption\nHope of reform\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Religion was the most serious source of tension between king and Parliament by 1629.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Arminians, resolutions, queen\nAgainst: loan, prison, war\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Foreign policy did more damage to Charles I than anything else in the years 1625 to 1629.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: cost, shame, soldiers\nAgainst: religion, loan as method\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two actions of Wentworth in Ireland.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Land claims\nHigher customs\nIrish Parliament managed\nLaudian Church\nArmy\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three reasons why Ship Money was important.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "High yield\nAll counties\nNo Parliament\nYearly\nHampden\nRefusals in 1639\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three groups who disliked royal policy in the 1630s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Puritans\nGentry\nTaxpayers\nScots\nIrish Catholics\nLawyers\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three people who were linked with the king's government.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Laud\nWentworth\nWeston\nJuxon\nCottington\nHenrietta Maria\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Hampden's Case was so important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Principle\nPublicity\nSeven to five\nRefusal\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the new prayer book caused a revolt in Scotland.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "National Church\nNo consent\nLooked Catholic\nNobles' fears\nEdinburgh crowd\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles dissolved the Short Parliament.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Grievances first\nPym\nNeed for speed\nHope of Irish army\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Laud did more than any other person to destroy royal authority in the 1630s.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: altars, Scotland, clergy in office\nAgainst: king's own policy, Wentworth, money\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Financial problems were the main reason for the end of the Personal Rule.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: war cost, refusal\nAgainst: religion in Scotland, distrust\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Most English people accepted the Personal Rule.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 90 per cent of Ship Money paid at first, order\nAgainst: Hampden, emigration, 1640\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Scottish rebellion was caused by the king's own mistakes.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prayer book, no consent\nAgainst: older fears, nobles' interests\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Wentworth's rule in Ireland was a success for the king.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: income, order, army\nAgainst: united enemies, 1641\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Charles I was a worse king than his father in his dealings with Parliament.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: four years of crisis, eleven years without\nAgainst: war, Buckingham, inherited debts\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y108.4": {
+  "name": "Early Stuarts: Charles I and Parliament’s Victory, 1640–46",
+  "questions": [
+   {
+    "q": "Outline two effects of the Irish Rebellion.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Pamphlets\nArmy question\nRemonstrance\nRefugees\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why some members moved to the king's side.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Prayer Book\nBishops\nCrowds\nPym's methods\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three leading figures of the crisis of 1640 to 1642.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Charles\nPym\nStrafford\nHyde\nBedford\nHenrietta Maria\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three events of 1641 that increased distrust.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Army Plot\nStrafford's death\nKing in Scotland\nThe Incident\nIreland\nRemonstrance\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Long Parliament was so united when it first met.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Shared grievances\nScots\nMinisters\nShip Money\nLaud\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Grand Remonstrance was so controversial.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Appeal to people\nList of faults\nNarrow vote\nSwords drawn\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Without the Irish Rebellion there would have been no civil war in England.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: army, fear, timing\nAgainst: distrust, bishops\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"By September 1641 a peaceful settlement was still possible.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: reforms, king's party, Scots gone\nAgainst: distrust, bishops\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Civil War was a war of religion.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: bishops, Puritans, Ireland\nAgainst: militia, law, trust\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Long Parliament went too far in the years 1640 to 1642.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: militia, propositions, attainder\nAgainst: king's plots, real grievances\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The fall of Strafford was a disaster for the king.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: lost able servant, guilt, showed weakness\nAgainst: removed a hated figure, moderates\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two terms of the Solemn League and Covenant.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Scottish army\nChurch reform\nPayment\nJoint committee\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why the king chose Oxford as his base.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Near London\nRiver and walls\nUniversity\nRoyalist area\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three leaders on both sides of the war.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Rupert\nNewcastle\nHopton\nEssex\nManchester\nFairfax\nCromwell\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Scottish alliance was important to Parliament.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Marston Moor\nNorth\nNumbers\nReligion as price\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Cromwell rose to importance during the war.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Eastern Association\nCavalry\nMarston Moor\nSelf-Denying exception\nFaith\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Parliament was divided by 1646.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Presbyterians\nIndependents\nArmy\nScots\nTerms for the king\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Scots were more important than the New Model Army in the defeat of the king.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Scots: 1644, north\nArmy: Naseby, west\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The creation of the New Model Army was the turning point of the war.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Naseby, unity\nAgainst: Marston Moor, London in 1642\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Pym was the man who saved Parliament in the years 1642 to 1643.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: excise, assessment, Scots\nAgainst: London, Essex, royal errors\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y108.5": {
+  "name": "Early Stuarts: The Execution of Charles I, 1646–49",
+  "questions": [
+   {
+    "q": "Outline two terms of the Newcastle Propositions.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Militia for 20 years\nPresbyterian Church\nRoyalists punished\nCovenant\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two complaints of the soldiers in 1647.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Back pay\nProtection from the law\nIreland\nInsults\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of the king's flight in November 1647.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Carisbrooke\nEngagement\nArmy united\nTrust gone\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three attempts to reach a settlement with the king.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Newcastle\nHeads of Proposals\nFour Bills\nNewport\nInformal talks\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three leading figures of the years 1646 to 1649.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Charles\nHolles\nCromwell\nIreton\nFairfax\nLilburne\nRainsborough\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Scots gave up the king in January 1647.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Refused Covenant\nMoney\nWish to go home\nParliament's promise\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Putney Debates took place.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Leveller ideas\nNew agitators\nDistrust of Cromwell\nFuture of the king\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Second Civil War was short.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No joint plan\nNew Model\nPreston\nColchester\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Cromwell came to support the trial of the king.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Preston\nBelief in God's will\nNewport\nIreton\nKing's deceit\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The New Model Army was the most important political force in the years 1646 to 1649.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: seizure, London, purge\nAgainst: king, Scots, Parliament's errors\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Parliament threw away its victory in the years 1646 to 1648.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: army pay, divisions, Holles\nAgainst: king's refusals, Scots\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Levellers were never a serious threat.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: small, crushed\nAgainst: Putney, petitions, army\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Second Civil War made the execution of the king certain.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: man of blood\nAgainst: most members still talked, purge needed\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source A: From the words of Colonel Rainsborough at Putney, October 1647 (adapted). \"I think that the poorest he that is in England has a life to live, as the greatest he.\"\nSource B: From a letter by a trooper to his brother, November 1647. \"They talked for three days of votes and birthrights. We should like to know of our forty weeks' pay, but it was fine to hear.\"\nSource C: From a declaration by the army, June 1647 (adapted). \"We were not a mere mercenary army, hired to serve any arbitrary power of a state, but called to the defence of our own and the people's just rights.\"\nSource D: From a petition of a regiment to its general, spring 1647. \"That our arrears be paid before we are sent home. That no man be brought to law for a horse that he took in time of war.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the soldiers of the New Model Army were more interested in pay than in politics.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: claims a vote for all, an officer with unusual views\nB: pay first, but moved by the debate\nC: strong statement of political purpose, written by leaders for the public\nD: practical demands of ordinary men\nJudge: pay began the movement, politics grew from it\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From the diary of a clergyman in Essex, February 1649 (adapted). \"The death of the king is very sadly laid to heart by many. My tears are not restrained at the passages about his death.\"\nSource B: From a petition from the county of Kent, May 1648 (adapted). \"That our king may be admitted in safety and honour to treat with Parliament. That the army be disbanded, and that we be taxed only by law.\"\nSource C: From a petition sent to Parliament by a group of London sects, January 1649. \"Let no man's greatness save him. Much blood has cried from the ground these seven years, and it will not be silent for a crown.\"\nSource D: From the account of a man who stood near the scaffold, written later (adapted). \"At the moment when the blow was given there was such a dismal groan among the people as I never heard before.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that there was little public support for the trial and execution of the king.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: Puritan who had backed Parliament, so strong evidence\nB: earlier, wants a treaty\nC: some did support it, a small group\nD: eyewitness, but written later when royalist views were safe\nJudge: support was narrow, fear kept many silent\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From the reply of Henry Ireton at Putney (adapted). \"No person has a right to a share in the affairs of the kingdom that has not a permanent fixed interest in this kingdom.\"\nSource B: From the words of Colonel Rainsborough at Putney, October 1647 (adapted). \"Every man that is to live under a government ought first by his own consent to put himself under that government.\"\nSource C: From a report to a general on the meeting at Ware, November 1647. \"Some wore the paper in their hats. The general rode in among them, and the papers came out again. One man was shot. The rest cheered.\"\nSource D: From a newsletter sent from London, 1648. \"Their petition has forty thousand names, so they say. The shops were open as usual while it was carried in.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the Levellers were a real danger to the leaders of the army.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: shows alarm of the generals about property\nB: shows force of the ideas among some officers\nC: shows how quickly discipline returned\nD: numbers claimed, but little effect\nJudge: ideas were alarming, power was small\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"Oliver Cromwell was the person most responsible for the execution of the king.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: army leader, signed, pressed others\nAgainst: Ireton, Charles, slow to decide\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Divisions among his enemies gave Charles I his best chance of recovery.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Presbyterians, Independents, Scots, army\nAgainst: his own mistakes\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"A settlement with the king was never possible after 1646.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: his character, divided victors\nAgainst: Heads of Proposals, Newport\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The events of December 1648 and January 1649 were a military takeover.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: purge, guards\nAgainst: claims of law, Rump, civilians\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y108.6": {
+  "name": "Early Stuarts: The Commonwealth and Protectorate, 1649–58",
+  "questions": [
+   {
+    "q": "Outline two aims of the Barebones Parliament.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Godly reform\nLaw reform\nTithes\nMarriage law\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of the Instrument of Government.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lord Protector\nCouncil\nParliament every three years\nFreedom for most Protestants\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why Cromwell went to Ireland.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Royalists\nRevenge for 1641\nPay for investors\nSecurity\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three religious policies between 1649 and 1658.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "No compulsory church\nTriers\nToleration\nJews\nNayler\nBlasphemy Act\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Barebones Parliament failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Radicals\nTithes\nInexperience\nModerates resigned\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the conquest of Ireland was so bitter.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Drogheda\nMemories of 1641\nLand\nHunger\nReligion\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Cromwell was a military dictator.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: army, Major-Generals, closures\nAgainst: Parliaments, refused crown, toleration\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Rump was a more successful government than the Protectorate.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Rump: conquest, navy\nProtectorate: stability, toleration\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Oliver Cromwell failed to achieve his aims in the years 1653 to 1658.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Aims: settlement, godly reform, toleration\nFor: no lasting system\nAgainst: peace, toleration, respect abroad\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline three constitutional experiments between 1649 and 1658.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Rump\nBarebones\nInstrument\nMajor-Generals\nHumble Petition\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Cromwell closed the Rump in April 1653.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Slow reform\nElections\nArmy\nCorruption claims\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Protectorate Parliaments were so difficult.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Exclusions\nConstitution\nArmy\nToleration\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Source A: From instructions given to the Major-Generals, October 1655 (adapted). \"They shall encourage godliness and virtue, and discourage all profaneness and ungodliness. No horse races, cock fights or stage plays shall be permitted.\"\nSource B: From a speech by a country gentleman in Parliament, winter 1656 to 1657. \"I would know by what law a man may take a tenth of my rents because my brother fought for the late king. I am told it is by the sword.\"\nSource C: From a letter by one of the Major-Generals to London, early 1656. \"The honest people are much encouraged. The alehouses are fewer by a half. But they are thin on the ground, the honest people.\"\nSource D: From the accounts of a village constable, 1656. \"Paid for a messenger to the Major-General, 8 pence. Paid the fiddler not to play, 4 pence. Paid the fiddler, 6 pence.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the rule of the Major-Generals was hated.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: official aims, shows moral purpose\nB: gentry anger about law and tax\nC: supporter admits few allies\nD: village obeyed and avoided at the same time\nJudge: disliked by the gentry above all, uneven in effect\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From the Humble Petition and Advice, 1657 (adapted). \"Such as profess faith in God shall be protected, so that this liberty be not extended to popery or prelacy.\"\nSource B: From a Quaker's account of prison, 1656. \"They asked me to take off my hat to the judge. I said that I had it on for the cold and off for the Lord. I had five months to think of a better answer.\"\nSource C: From a letter by a Jewish merchant in London, 1657. \"We have a house for prayer and a field for our dead. Nothing is written down. I would sooner have it so than have it written badly.\"\nSource D: From the diary of an Anglican gentleman, Christmas Day 1657 (adapted). \"The chapel was surrounded with soldiers, and all of us were taken prisoner by them for keeping the day.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the government of the 1650s allowed real religious freedom.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: legal freedom with clear limits\nB: Quakers punished for disorder more than belief\nC: quiet toleration without law\nD: royalist eyewitness, Anglicans punished\nJudge: wider than before or after, but not equal\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From a petition of army officers to Parliament, May 1657 (adapted). \"They had hazarded their lives against monarchy, and were still ready to do so. Some men were trying to bring the nation again under their old servitude.\"\nSource B: From a speech by Cromwell, April 1657 (adapted). \"I would not seek to set up that which Providence has destroyed and laid in the dust, and I would not build Jericho again.\"\nSource C: From a letter by a lawyer in Parliament, May 1657. \"We offered it because the law knows what a king may do, and does not know what a Protector may do. He understood us perfectly, and that was the trouble.\"\nSource D: From a London newsletter, May 1657. \"The great officers met him in the park and told him that they would lay down their commissions. He went home and sent for his chaplain.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that Cromwell refused the crown because of pressure from the army.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: strong military pressure\nB: his own religious reason, given to supporters\nC: explains the offer and his fear of limits\nD: links both\nJudge: army made it dangerous, belief made refusal honest\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The Protectorate was a failure by the time of Cromwell's death.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: debt, Parliaments, no agreed system\nAgainst: order, foreign success, toleration\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Parliaments rather than Cromwell were to blame for the failure to find a settlement in the 1650s.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: attacked constitution\nAgainst: exclusions, dissolutions\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two successes of English foreign policy in the 1650s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Dutch war\nJamaica\nDunkirk\nNavy\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why royalist plots failed in the 1650s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Spies\nPoor planning\nPenruddock\nFear of war\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Commonwealth of 1649 to 1653 achieved more than the Protectorate.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Ireland, Scotland, navy, trade\nAgainst: toleration, reform, order after 1653\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y108.7": {
+  "name": "Early Stuarts: The Restoration, 1658–60",
+  "questions": [
+   {
+    "q": "Outline two groups that opposed Richard Cromwell.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Officers\nRepublicans\nRoyalists\nSects\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why the Rump was recalled in May 1659.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Legal\nRepublican\nNo other plan\nPay\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two events that helped Monck in the winter of 1659 to 1660.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lambert's men desert\nLondon refuses tax\nFairfax\nNavy\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three governments of England between September 1658 and May 1660.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Richard\nOfficers\nRump\nCommittee of Safety\nRump\nLong Parliament\nConvention\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three reasons why the republic collapsed.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Oliver's death\nDebt\nArmy split\nNo agreed system\nTrade\nMonck\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three people who shaped the Restoration.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Monck\nHyde\nCharles\nLambert\nRichard\nBooth\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Monck marched to London.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Civil rule\nLambert\nOrder\nPay\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Declaration of Breda was so effective.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mercy\nVague\nSoldiers\nParliament decides\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why royalist plots had failed before 1660.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Spies\nQuarrels\nNo foreign army\nFear of war\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Parliament did not impose strict terms on Charles II.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Speed\nFear of disorder\nTrust in Breda\nRoyalist mood\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The mistakes of the army leaders did more than anything else to bring back the king.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Richard's fall, 1659\nAgainst: Monck, opinion, Hyde\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Richard Cromwell was to blame for the fall of the Protectorate.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: weak, no control\nAgainst: debt, officers, system\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Charles II owed his throne to luck.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: army splits, Monck\nAgainst: patience, Hyde, Breda\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Restoration was a return to the world of 1640.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: king, Lords, bishops\nAgainst: 1641 laws, dissent, memory of 1649\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Fear of disorder was the main reason for the Restoration.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1659, sects, trade\nAgainst: loyalty, Monck\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source A: From a letter by General Monck to Parliament, winter 1659 to 1660 (adapted). \"I call God to witness that the asserting of a commonwealth is the only intent of my heart.\"\nSource B: From the diary of a young London official, February 1660 (adapted). \"It was strange how the bonfires were in every street, and all along burning, roasting and drinking for rumps.\"\nSource C: From a letter by a royalist agent in London to the exiled court, March 1660. \"He will not speak of it. When I spoke of it he looked out of the window. But he did not send for the guard, and I count that as a great deal.\"\nSource D: From the memoirs of a republican officer, written in exile. \"We were undone by our own quarrels before ever he crossed the river. He had only to walk.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that George Monck was the man who brought back the king.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: public denial, probably meant to hide his aims\nB: shows a popular mood that he could use\nC: hints at his real plan\nD: bitter, but blames division\nJudge: he chose the moment, others made it possible\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From the memoirs of a republican officer, written in exile. \"We were undone by our own quarrels before ever he crossed the river. He had only to walk.\"\nSource B: From a petition of London apprentices, winter 1659 to 1660. \"Trade is dead and our masters' shops are shut. We ask for a free Parliament, and we do not care who is offended by it.\"\nSource C: From a report on the army's pay, early 1659. \"The soldiers in England are owed above 300,000 pounds. There is no present means by which it can be found.\"\nSource D: From a sermon by a Presbyterian minister, spring 1660. \"We have had a Protector, and a Rump, and a Committee, and a Rump again. A house that changes its master every quarter day will soon have no roof.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the republic collapsed because of divisions within the army.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: insider, supports the view\nB: economic distress and wish for legal rule\nC: debt lay behind the quarrels\nD: no settled system\nJudge: army divisions were the immediate cause, debt and lack of consent the deeper one\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From the Declaration of Breda, April 1660 (adapted). \"We do declare a liberty to tender consciences, and that no man shall be disquieted for differences of opinion in matter of religion which do not disturb the peace of the kingdom.\"\nSource B: From a letter by a Quaker, May 1660. \"The words are good words. I have had good words from Oliver also, and from his gaoler.\"\nSource C: From a letter by a royalist landowner, June 1660. \"I sold two farms to pay the fines that they laid upon me. I read the paper three times and I do not find my farms in it.\"\nSource D: From a speech in the Convention Parliament, May 1660. \"He leaves all to us. What prince ever trusted a Parliament so much, or asked it to do so much of his work?\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the Declaration of Breda satisfied almost everyone.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: broad promises, left to Parliament\nB: doubt from past experience\nC: royalist losses not restored\nD: praise with a hint of the problem\nJudge: it won goodwill because it was vague, and disappointment came later\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From a report by the French ambassador, May 1659 (adapted). \"The army rules, but it does not know what to do with its power. Nobody here speaks yet of the king, except in a whisper.\"\nSource B: From a letter by a royalist agent, September 1659. \"Booth is taken, in a woman's dress. Our friends say next year. They said it last year.\"\nSource C: From the memoirs of a republican officer, written in exile. \"In May we had the good old cause again in our hands. We had it for five months.\"\nSource D: From a letter by a Kentish squire, January 1660. \"In the summer I thought we should have Lambert for a king. Now I do not think so.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that Richard Cromwell's fall made the return of the king certain.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: power vacuum, but no royalist revival yet\nB: royalists still weak in 1659\nC: republicans had a second chance and wasted it\nD: outcome open until winter\nJudge: it opened the door, but events of the winter decided it\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Explain why Booth's rising of 1659 failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Poor planning\nLambert\nFew supporters\nSpies\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ]
+ },
+ "Y110.1": {
+  "name": "Pitt to Peel: Pitt the Younger, 1783–1801",
+  "questions": [
+   {
+    "q": "Outline two features of the political system in 1783.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Small electorate\nRotten boroughs\nPatronage\nKing\nLanded elite\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three pressures on the government between 1789 and 1812.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "French Revolution\nWar\nRadicals\nBad harvests\nNaval mutinies\nIreland\nLuddites\nDebt\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the unreformed system lasted so long.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Patronage\nProperty\nWar\nFear\nLack of united pressure\nProsperity of the elite\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The French Revolution did more harm than good to the cause of reform in Britain in the years 1789 to 1812.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Harm: repression, fear\nGood: Paine, societies\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The power of the Crown declined significantly in the years 1783 to 1812.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Cabinet, fewer posts, King's illness\nAgainst: 1783, 1801, 1807\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The ruling elite was never seriously threatened in the years 1783 to 1812.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: divided radicals, loyalism\nAgainst: 1797, 1798, 1812\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two actions by Pitt to improve administration.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Useless posts lapse\nAudit\nConsolidated Fund\nCustoms\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two radical societies or writers of the 1790s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "London Corresponding Society\nPaine\nSheffield\nFriends of the People\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons for Pitt's resignation in 1801.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Catholic emancipation\nKing\nWar weariness\nHealth\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three effects of the French Revolution on British politics.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Whig split\nRadical clubs\nLoyalism\nWar\nLaws\nReform delayed\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why George III supported Pitt.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fox\nIndia Bill\nLoyalty\nStability\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the national finances recovered between 1783 and 1793.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Smuggling\nTaxes\nSinking Fund\nTrade\nEden Treaty\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Whigs split in the years 1790 to 1794.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Burke\nFox\nReform\nWar\nPortland\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"George III was the main reason for Pitt's long period in power.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1783, 1784, patronage\n1801 shows need\nAgainst: finance, divided Whigs\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Pitt's repression of the radicals was justified.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: France, Ireland, mutinies\nAgainst: acquittals, moderate aims\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Pitt's main achievement was in finance.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: debt, trade\nAgainst: survival in war, India, Union\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Whigs were responsible for their own weakness in the years 1783 to 1801.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: coalition with North, Regency Crisis, split\nAgainst: king, Pitt's skill\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Popular support for radical reform was weak in the 1790s.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: loyalism\nAgainst: Paine's sales, open-air meetings\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Pitt gave up his principles in order to stay in power.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: reform, slave trade, Catholics delayed\nAgainst: resigned in 1801, war\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Ireland was the most serious problem that Pitt faced.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1798, Union, resignation\nAgainst: France, finance\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y110.2": {
+  "name": "Pitt to Peel: Lord Liverpool and the Tories, 1812–30",
+  "questions": [
+   {
+    "q": "Outline two results of the Peterloo Massacre.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Up to 18 dead\nPublic anger\nSix Acts\nHunt imprisoned\nLong memory\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the Corn Law of 1815.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Dear bread\nRiots\nLandowners helped\nEmployers angry\nClass feeling\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of Catholic emancipation.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Catholic Members\nIrish vote narrowed\nTory split\nExample of change\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Luddites broke machines.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Falling wages\nStatus\nWar and prices\nUnions banned\nFailed petitions\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Social and economic distress was the main cause of radical protest in the years 1812 to 1832.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1812, 1816, 1819, 1830\nAgainst: ideas, leaders, politics\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Irish question was the most serious problem for British governments in the years 1812 to 1832.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: O'Connell, Tory split\nAgainst: distress, reform\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Radical movements achieved very little in the years 1812 to 1832.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: repression\nAgainst: press, 1824, 1832\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two reforms made by Peel at the Home Office.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Fewer capital crimes\nGaols Act\nJury law\nPolice\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two economic changes made by Robinson and Huskisson.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lower duties\nReciprocity\nNavigation Acts\nSliding scale\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three events that divided the Tories between 1827 and 1830.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Liverpool's stroke\nCanning\nGoderich\nTest Acts\nClare\nEmancipation\nReform speech\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the government survived the unrest of 1815 to 1820.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Laws\nSpies\nDivided radicals\nRecovery\nLoyal magistrates\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Six Acts were passed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Peterloo\nFear\nPress\nDrilling\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Combination Acts were repealed in 1824.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Place\nHume\nFree market ideas\nSecret unions\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Metropolitan Police was set up in 1829.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Crime\nGrowth of London\nWeak watch\nPeel\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Lord Liverpool's government had two distinct phases, before and after 1822.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ministers, tone\nAgainst: earlier plans, no change on reform\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Robert Peel was the most important reformer in the Tory governments of 1822 to 1830.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: law, police\nAgainst: Huskisson, Canning, Wellington\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Catholic emancipation destroyed the Tory government.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Ultras\nAgainst: Huskisson's exit, reform, distress\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic recovery was the main reason for the survival of the Tories in the 1820s.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: jobs, prices\nAgainst: Liverpool, weak Whigs\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Fear of revolution explains most of the actions of Tory governments in the years 1812 to 1830.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Six Acts, emancipation\nAgainst: trade, law reform\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Radical protest was more of a nuisance than a threat in the years 1812 to 1822.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: divided, spies\nAgainst: numbers, Cato Street\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y110.3": {
+  "name": "Pitt to Peel: British Foreign Policy, 1783–1830",
+  "questions": [
+   {
+    "q": "Outline two weaknesses in Pitt's war strategy.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Scattered attacks\nWest Indies losses\nUnreliable allies\nSmall army\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two principles in Castlereagh's State Paper of 1820.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "No interference\nAlliance limited to France\nPublic opinion\nCase by case\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the Continental System.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Trade falls\nSmuggling\nOrders in Council\nWar with the USA\nRussia\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two terms of the Vienna Settlement that pleased Britain.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Netherlands\nPrussia on the Rhine\nColonies\nBalance\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three congresses or meetings between 1814 and 1825.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Vienna\nAix-la-Chapelle\nTroppau\nLaibach\nVerona\nSt Petersburg\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three ways in which the navy helped to win the war.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Blockade\nTrafalgar\nSupply of Peninsula\nColonies\nTrade\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Peace of Amiens did not last.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Malta\nNapoleon in Italy\nTrade\nDistrust\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Trafalgar did not end the war.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Austerlitz\nLand power\nAllies beaten\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Castlereagh wanted a moderate peace with France.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Stability\nBalance\nLouis XVIII\nRevenge\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain recognised the new states of South America.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trade\nFrance\nUSA\nSpain weak\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Canning was popular with the public.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Speeches\nGreece\nLiberty\nTrade\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Pitt was a poor war leader.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: coalitions fail, West Indies\nAgainst: navy, taxes, unity\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The navy did more than the army to defeat Napoleon.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: blockade, Trafalgar\nAgainst: Peninsula, Waterloo\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Castlereagh's foreign policy was a success.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Vienna, peace\nAgainst: congresses fail, unpopular\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Britain followed its own interests in the years 1815 to 1830 and not any principle.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: trade, bases\nAgainst: non-intervention, slave trade\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Vienna Settlement was the greatest achievement of British foreign policy in the years 1783 to 1830.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: peace\nAgainst: Trafalgar, trade\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Canning's foreign policy was a break with the past.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: style, South America\nAgainst: 1820 paper\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Fear of Russia replaced fear of France in British policy by 1830.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Greece, Navarino\nAgainst: Spain 1823, Belgium\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"British foreign policy was more successful in peace than in war in the years 1783 to 1830.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Peace: Triple Alliance, Vienna, Canning\nWar: Trafalgar, Waterloo\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Explain why the Congress System ran into difficulty by 1822.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Troppau\nRevolutions\nAims\nBritain\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ]
+ },
+ "Y110.4": {
+  "name": "Pitt to Peel: Parliamentary Reform, 1785–1832",
+  "questions": [
+   {
+    "q": "Outline two results of the Peterloo Massacre.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Up to 18 dead\nPublic anger\nSix Acts\nHunt imprisoned\nLong memory\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the unreformed system lasted so long.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Patronage\nProperty\nWar\nFear\nLack of united pressure\nProsperity of the elite\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why William Pitt gave up parliamentary reform.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Defeat in 1785\nKing\nOwn supporters\nFrench Revolution\nWar\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The 1832 Reform Act was a victory for the middle class.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: £10 vote, new towns\nAgainst: landed power, 1846 needed a new campaign\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The impact of the French Revolution on demands for reform in Britain was entirely negative.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: repression, fear\nAgainst: Paine, new societies, working-class politics\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two results of the 1832 Act for the parties.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Registration\nClubs\nWhig majority\nTamworth\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two arguments in favour of parliamentary reform.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "New towns\nCorruption\nCost\nUnfair taxes\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three attempts to reform Parliament before 1830.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Pitt, 1785\nGrey, 1797\nBurdett\nRussell\nGrampound\nPetitions\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three groups with different views on reform in 1830 to 1832.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Whigs\nTories\nUltras\nMiddle class\nRadicals\nKing\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Whigs introduced a Reform Bill in 1831.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Distress\nFear\nParty gain\nPrinciple\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Lords rejected the Bill in October 1831.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Property\nChurch\nFear of change\nPatronage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why many radicals were disappointed by the 1832 Act.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "£10\nNo ballot\nWomen\nWorkers excluded\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Great Reform Act was a conservative measure.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Grey's aim, landlords, £50 tenants\nAgainst: seats, towns, precedent\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Tories were responsible for bringing about reform.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1829 split, Wellington's speech\nAgainst: Whigs, unions\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The French Revolution delayed parliamentary reform by forty years.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1790s, war\nAgainst: patronage, king\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic distress was the main cause of the reform crisis of 1830 to 1832.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Swing, unemployment\nAgainst: political events\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Peterloo did little to advance the cause of reform.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Six Acts\nAgainst: symbol, Whig interest\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Great Reform Act changed very little.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: voters, landowners\nAgainst: seats, parties\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The role of the king was decisive in the reform crisis.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: dissolution 1831, peers\nAgainst: Commons, unions\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Britain was close to revolution in the years 1830 to 1832.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bristol, unions, run on banks\nAgainst: order kept, middle-class leaders\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y110.5": {
+  "name": "Pitt to Peel: Peel and the Conservative Party, 1832–46",
+  "questions": [
+   {
+    "q": "Outline two reasons for the Conservative defeat in 1832.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Reform\nDivisions\nNew boroughs\nWellington\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two measures taken by Peel in the budget of 1842.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Income tax\nLower duties\nSliding scale\nExports freed\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two problems that faced Peel in 1841.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deficit\nSlump\nChartists\nIreland\nDivided party\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three events that damaged Peel's relations with his party.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Factory Bill\nSugar\nMaynooth\nIncome tax\nCorn\nManner\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three steps towards the repeal of the Corn Laws.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1828\n1842\nLeague\n1845 budget\nFamine\nResignation\nVote\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Peel's first government of 1834 to 1835 was short.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Minority\nKing's choice\nWhig alliance\nElection\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Maynooth Grant was so controversial.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Catholic\nPublic money\nChurch\n1829\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Anti-Corn Law League had more success than the Chartists.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Single aim\nMoney\nVoters\nLinks in Parliament\nPeel agreed\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The years 1832 to 1846 saw the creation of modern political parties.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Tamworth, registration, clubs\nAgainst: 1846, loose discipline\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Peel was the main reason for the Conservative victory of 1841.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Tamworth, image\nAgainst: Whig failure, organisation, land and Church\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Anti-Corn Law League was the main reason for the repeal of the Corn Laws.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: money, argument\nAgainst: Peel, famine\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Peel's economic policies were his greatest success.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: surplus, trade\nAgainst: party split, Bank Act limits\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Conservative Party of 1841 was bound to split.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: land against trade, Maynooth\nAgainst: Peel's manner, famine\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Peel was a great Prime Minister but a poor party leader.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: budgets, repeal, 1846\nAgainst: 1834 to 1841\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source A: From the Tamworth Manifesto, December 1834 (adapted). \"I consider the Reform Bill a final and irrevocable settlement. I will support a careful review of institutions, undertaken in a friendly temper.\"\nSource B: From a Conservative election poster, a county town, 1841. \"Vote for the Church, the Queen and the British loaf. No Popery, no Poor Law spies, no foreign corn.\"\nSource C: From a letter by a party agent, August 1841. \"We have three hundred new names on the list, and they have lost ninety of theirs, who had moved house and forgot to say so. That is how a battle is won.\"\nSource D: From a Whig newspaper, July 1841. \"The country has not chosen Sir Robert. It has grown tired of us, and he was standing nearest to the door.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the Conservative victory of 1841 was won by Peel's moderation.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: moderate message to the nation, seven years earlier\nB: shows old Tory feeling at local level\nC: organisation and registration\nD: hostile, but points to Whig failure\nJudge: moderation made the party possible, land and Church brought the votes\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From a letter by Peel to a colleague, October 1845 (adapted). \"The accounts of the potato crop in Ireland are very alarming. The remedy is the removal of all impediments to the import of all kinds of human food.\"\nSource B: From a speech by a League supporter in Manchester, 1846. \"I have been told that it was the famine. But famine did not teach him. He had learned the lesson before, and only wanted the courage to say it.\"\nSource C: From a memorandum by a landowner in the House of Lords, December 1845. \"If Ireland starves for want of potatoes, she will not be saved by wheat that she cannot buy. We are asked to give up our law for a reason that is not the reason.\"\nSource D: From the diary of a Treasury clerk, November 1845. \"The duty on corn could be stopped by an order in ten minutes. Sir Robert says that once stopped it could never be put back. He did not say it sadly.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the famine in Ireland forced Peel to repeal the Corn Laws.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: private and at the time, shows urgency\nB: League supporter, claims earlier change of mind\nC: opponent, questions the link\nD: suggests that he welcomed the chance\nJudge: famine set the date, conviction set the policy\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From Peel's speech in the Commons, June 1846 (adapted). \"The name which ought to be associated with the success of these measures is the name of Richard Cobden.\"\nSource B: From a report by the League's council, 1843. \"Nine million tracts have been sent out, weighing more than one hundred tons. There is not a voter in the kingdom who can say that he has not been told.\"\nSource C: From a letter by a Conservative Member, 1844. \"Nobody in the House minds them. They shout at us in Manchester and we vote in Westminster. It is a fair division of labour.\"\nSource D: From the diary of a junior minister, 1845. \"He read Mr Cobden's speech twice, and crushed his notes in his hand, and told the man beside him to answer it, because he could not.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the Anti-Corn Law League had little influence on Peel.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: generous public praise at the moment of victory\nB: shows scale, boasts of its own work\nC: confident before the crisis\nD: suggests that arguments struck home\nJudge: it shaped the argument and opinion, though it did not control votes\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Outline two arguments used by the Anti-Corn Law League.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cheap bread\nExports\nPeace\nUnfair to industry\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the sugar duties caused a crisis in 1844.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Slavery\nRevolt\nThreat to resign\nPride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Peel's fall in 1846 was his own fault.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: manner, speed, Irish bill\nAgainst: famine, Protectionists, Disraeli\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y110.6": {
+  "name": "Pitt to Peel: Peel and Social Reform, 1832–46",
+  "questions": [
+   {
+    "q": "Outline two groups who supported factory reform.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Tory radicals\nEvangelicals\nWorkers\nSome mill owners\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of Chadwick's report of 1842.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Public debate\nHealth of Towns group\nCommission\nNo law until 1848\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two actions taken by Peel over the Irish famine.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Maize\nPublic works\nRelief Commission\nCorn Laws\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three arguments used against the new Poor Law.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Cruel\nUnchristian\nSplits families\nTreats poverty as crime\nWrong for the North\nCentral control\nLowers wages\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three pressure groups or movements active between 1832 and 1846.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Chartists\nLeague\nTen-Hour Movement\nAnti-Poor Law\nAnti-slavery\nRepeal Association in Ireland\nUnions\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the 1833 Factory Act was limited in its effect.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Few inspectors\nTextiles only\nAges hard to prove\nLow fines\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the northern towns opposed the new Poor Law.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Slumps\nShort relief\nSeparation\nLocal pride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Peel opposed the ten-hour day.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trade\nWages\nFree market\nForeign rivals\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The cost of poor relief was the main reason for the reform of the Poor Law in 1834.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: seven million pounds a year\nAgainst: ideas, Swing, politics\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The new Poor Law was more cruel in theory than in practice.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: outdoor relief, local kindness\nAgainst: Andover, separation, fear\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Opposition to the new Poor Law achieved very little.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Act stayed\nAgainst: delay in the North, relief outside, 1847\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Factory Act of 1833 was the turning point in the regulation of work.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: inspectors\nAgainst: earlier Acts of 1802 and 1819, 1847, 1864\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Whigs did more than Peel to improve the lives of the poor in the years 1832 to 1846.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Whigs: 1833, but 1834\nPeel: 1842, 1844, cheaper food\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Lord Ashley was the most important social reformer of the years 1832 to 1846.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: mines, factories\nAgainst: Chadwick, Oastler, Sadler\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source A: From the report of the commission on mines, 1842 (adapted). \"In great numbers of pits men work naked, assisted by females of all ages, from girls of six years old to women of twenty-one.\"\nSource B: From a speech by a mill owner in the Commons, 1844. \"I yield to none in tenderness for the child. But the profit is made in the last hour, and if you take away that hour you will be tender to an empty mill.\"\nSource C: From a letter by Richard Oastler to a newspaper, 1830 (adapted). \"Thousands of our fellow creatures are this very moment existing in a state of slavery more horrid than are the victims of that hellish system, colonial slavery.\"\nSource D: From a note by a government minister, 1833. \"If we do not bring in a bill of our own, we shall have to swallow Lord Ashley's. Ours is the smaller spoon.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that laws on factories and mines were passed because of humanitarian feeling.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: official and shocking, moved public opinion\nB: shows economic resistance\nC: passionate campaigner, comparison chosen for effect\nD: political calculation\nJudge: feeling made reform possible, politics decided its shape\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From a report by a factory inspector, 1836. \"I have four counties and two assistants. When I enter by the gate, the children go out by the window. I have learned to come by the window.\"\nSource B: From the accounts of a Lancashire mill, 1835. \"For a room and a stove and a woman to teach letters to forty children, 11 pounds 4 shillings. For slates broken, 9 shillings.\"\nSource C: From a letter by a short time committee, Bradford, 1834. \"They have given two hours of school to the child of ten, and thirteen hours of work to the child of fourteen.\"\nSource D: From a table of court cases, 1834 to 1836. \"Mill owners charged with breaking the Act: 1,000 and more. Usual fine: under 2 pounds.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the 1833 Factory Act made little difference.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: honest on limits, but shows real effort\nB: some owners obeyed\nC: campaigners stress gaps\nD: enforcement existed, penalties were weak\nJudge: small at first, but inspection set a new principle\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From a speech by a Methodist minister at a meeting near Leeds, 1838. \"Whom God has joined together, the three gentlemen of London have put asunder, and charged it to the rates.\"\nSource B: From a report by an assistant commissioner in the North, 1837. \"The guardians themselves will not meet. The chairman tells me that he has a cold. He has had it since January.\"\nSource C: From a handbill, Huddersfield, 1837. \"Working men! Will you be parted from your wives, dressed like felons and fed like dogs, because you have no work?\"\nSource D: From The Times, 1837 (adapted). \"The country will not long endure a law that treats poverty as a crime.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that opposition to the new Poor Law came mainly from working people.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: religious leaders took part\nB: local officials resisted\nC: aimed at workers and their fears\nD: national newspaper, Tory opposition\nJudge: workers gave numbers, but others gave leadership and delay\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From an order of the Treasury, December 1845 (adapted). \"One hundred thousand pounds to be laid out in the purchase of Indian corn, the matter to be kept secret until the arrival of the ships.\"\nSource B: From a letter by a priest in County Clare, April 1846. \"The yellow meal is hard and the people do not know how to cook it, but they are alive, and I did not think in November that I should write that.\"\nSource C: From an Irish newspaper, 1846. \"The corn of Ireland goes down the river to England under guard, and the corn of America comes up it. A child could tell you what is wrong, if you could find one strong enough.\"\nSource D: From a letter by a relief officer, July 1846. \"We are told that the depots will close. The new potatoes look well. I pray that they are well.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that Peel's government did all that could be expected to help Ireland in 1845 to 1846.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: quick and practical, but small\nB: local witness, relief worked in the first year\nC: angry, points to exports\nD: relief seen as temporary\nJudge: effective in the first season, limited by belief in the market\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Explain why the Mines Act of 1842 passed so quickly.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Drawings\nMorality\nAshley\nFew defenders\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Irish famine was handled better by Peel than any other problem he faced.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: maize, works, few deaths\nAgainst: small scale, repeal split\nBudgets a greater success\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y110.7": {
+  "name": "Pitt to Peel: Peel and Pressure Groups, 1832–48",
+  "questions": [
+   {
+    "q": "Outline two reasons why Chartists were divided.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Force\nLeaders\nRegion\nTeetotal and Christian Chartists\nLand Plan\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of the Newport Rising.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nFrost transported\nArrests\nMoral force gains\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why people joined trade unions in the early 1830s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Wages\nOwen\n1824\nDisappointment of 1832\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three pressure groups of the years 1832 to 1848 and what they wanted.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Chartists\nLeague\nShort Time Committees\nAnti-Poor Law\nGNCTU\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three methods used by the Chartists.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Petitions\nConvention\nNewspaper\nStrikes\nRising\nLand\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the petition of 1842 failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Parliament\nProperty\nFear\nNumbers doubted\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Newport Rising failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Troops\nRain and delay\nNo other risings\nArms\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Anti-Poor Law movement helped Chartism to grow.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "North\nLeaders\nMeetings\nAnger\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Chartism achieved nothing of importance.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no point won by 1870\nAgainst: political education, later laws, attention to distress\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The years 1829 to 1834 were a complete failure for trade unionism.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Doherty, GNCTU, Tolpuddle\nAgainst: experience, sympathy, scale\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Poor leadership was the main reason for the failure of Chartism.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: O'Connor, divisions\nAgainst: government, Parliament, middle class\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Governments dealt with pressure groups skilfully in the years 1832 to 1848.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Napier, 1848\nAgainst: Tolpuddle, Newport\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic recovery did more than government action to defeat Chartism.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1843 to 1846\nAgainst: arrests, troops\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Working people gained nothing from protest in the years 1832 to 1848.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Charter rejected, GNCTU\nAgainst: Ten Hours, pardon for Tolpuddle, Poor Law slowed\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Chartists were ahead of their time.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: five points later won\nAgainst: based on older radical demands\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Tolpuddle Martyrs were treated unjustly because the government was afraid.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Swing, GNCTU\nAgainst: law on oaths\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source A: From a report by a magistrate in Monmouthshire, November 1839. \"They came down the hill in the rain, some thousands, with pikes and mandrels, singing. When the soldiers fired through the shutters they stopped singing.\"\nSource B: From the diary of a general in the northern command, 1839 (adapted). \"The Duke of Portland tells me there is no doubt of an intended rising. Poor people, they will suffer. They have set all England against them, and their physical force. Fools.\"\nSource C: From the rules of a Chartist association, 1840. \"Every member shall be sober, shall pay one penny a week, and shall prove by his conduct that he is fit for the vote that he asks.\"\nSource D: From a letter by a London shopkeeper, 11 April 1848. \"I was sworn in as a constable and given a stick. It rained. By four o'clock I had sold umbrellas to both sides.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the Chartists were a danger to public order.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: official and shaken, real violence\nB: professional view, danger exists but would fail\nC: peaceful and respectable side\nD: mild and comic, shows how calm 1848 was\nJudge: dangerous at moments and places, mostly orderly\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From a list of prisoners held for Chartist offences, 1840. \"Weaver, two years. Shoemaker, eighteen months. Editor, eighteen months. Weaver, one year, has five children.\"\nSource B: From a letter by a Chartist lecturer, 1843. \"Bread is down and the mills are full. I spoke at Stockport to eleven people and a dog. Last year they stood in the street to hear.\"\nSource C: From a speech by a former Chartist, 1850. \"We had one cause and nine captains, and each captain had a newspaper, or wanted one.\"\nSource D: From a speech by a Member of Parliament in the debate of 1842. \"Give the vote to those who own nothing, and you will find very soon that nobody owns anything.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that government repression was the main reason for the failure of Chartism.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: shows scale of arrests\nB: better trade reduced support\nC: divisions, with hindsight\nD: refusal of the propertied classes\nJudge: repression removed leaders, but Parliament would not move and support rose and fell with trade\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Source A: From \"the document\", used by masters in Derby, 1833 to 1834 (adapted). \"We do hereby declare that we are not in any way connected with the General Trades Union, and that we will not contribute to its support.\"\nSource B: From the accounts of a lodge of a general union, 1834. \"Received in pence, 3 pounds. Paid to the tailors on strike, 3 pounds. Owed to the tailors, 11 pounds.\"\nSource C: From George Loveless's account of his trial, 1837 (adapted). \"We have injured no man's reputation, character, person or property. We were uniting together to preserve ourselves, our wives and our children from utter degradation and starvation.\"\nSource D: From a letter by a building worker, 1835. \"The masons would not sit with the labourers and the labourers would not wait for the masons. We were a grand union of men who did not like one another.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that trade unions were weak in the early 1830s because employers were hostile.",
+    "marks": 30,
+    "command": "How far do the sources support the view?",
+    "markScheme": "A: clear proof of pressure by employers\nB: lack of money\nC: hostile courts and state\nD: divisions between trades\nJudge: employers mattered, but funds and unity were just as weak\n\nLevel 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "Explain why the middle classes gave little support to Chartism.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "1832\nFear\nLeague\nProperty\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ]
+ },
  "Y112.1": {
   "name": "Britain 1900–1951: Political Issues, c1900–14",
   "questions": [

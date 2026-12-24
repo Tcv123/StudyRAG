@@ -55,7 +55,7 @@ const levels = {
     'copies or rewords parts of the passages.'], 'All 30 marks are for AO3. Judge the argument, not who might have written it.'),
 };
 const LETTERS = 'ABCD';
-const zone = id => (/^(EQ|Y1(05|12|13)\.[123]$)/.test(id) ? 'enquiry' : /^Y3/.test(id) ? (/\.[1-4]$/.test(id) ? 'theme' : 'depth') : 'period');
+const zone = id => (/^(EQ|Y1(05|12|13)\.[123]$|Y1(08|10)\.[567]$)/.test(id) ? 'enquiry' : /^Y3/.test(id) ? (/\.[1-4]$/.test(id) ? 'theme' : 'depth') : 'period');
 function practice(c, id) {
   if (c.length !== 3) return c;
   const [code, text, points] = c;
@@ -92,6 +92,8 @@ module.exports = {
     ...list('Y106', 'Early Tudors', ['Henry VII’s Government', 'Henry VII’s Foreign Policy', 'Henry VIII and Wolsey', 'Henry VIII after 1529']),
     ...list('Y107', 'Later Tudors', ['Elizabeth and Religion', 'Monarchy, Government and Parliament', 'Finance, Trade and Social Policy', 'The Later Years, 1588–1603']),
     ...list('EQ', 'Mid Tudor Crises', ['The Stability of the Monarchy', 'Religious Changes', 'Rebellion and Unrest']),
+    ...list('Y108', 'Early Stuarts', ['James I and Parliament', 'James I and Religion', 'Charles I, 1625–40', 'Charles I and Parliament’s Victory, 1640–46', 'The Execution of Charles I, 1646–49', 'The Commonwealth and Protectorate, 1649–58', 'The Restoration, 1658–60']),
+    ...list('Y110', 'Pitt to Peel', ['Pitt the Younger, 1783–1801', 'Lord Liverpool and the Tories, 1812–30', 'British Foreign Policy, 1783–1830', 'Parliamentary Reform, 1785–1832', 'Peel and the Conservative Party, 1832–46', 'Peel and Social Reform, 1832–46', 'Peel and Pressure Groups, 1832–48']),
     ...list('Y112', 'Britain 1900–1951', ['Political Issues, c1900–14', 'Social Issues, 1900–18', 'Britain at War, 1914–18', 'British Politics, 1918–29', 'British Domestic Politics, 1929–39', 'Economic Issues, 1918–39', 'Domestic Politics, 1940–51']),
     ...list('Y113', 'Britain 1930–1997', ['Churchill’s View of Events, 1929–40', 'Churchill as Wartime Prime Minister', 'Churchill and International Diplomacy, 1939–51', 'Conservative Domination, 1951–64', 'Labour and Conservative Governments, 1964–79', 'Thatcher and the End of Consensus, 1979–97', 'Britain’s Position in the World, 1951–97']),
     ...list('Y203', 'The Crusades', ['The First Crusade', 'The Crusader States in the 12th Century', 'The Second Crusade', 'The Third Crusade']),

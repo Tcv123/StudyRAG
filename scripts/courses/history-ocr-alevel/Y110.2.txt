@@ -1,0 +1,51 @@
+# Lord Liverpool and the Tories 1812-1830
+## green
+@history-aqa-alevel/1F.2.green 2,6-10,12-18
+Which meeting of December 1816 ended with an attempt to seize the Tower of London? | Spa Fields | Peterloo | Kennington Common | Pentrich
+What did the marchers from Manchester carry in March 1817, which gave them their name? | Blankets | Banners of bread | Lanterns | Bibles
+Which government spy encouraged the Pentrich rising of 1817? | "Oliver" | "Castle" | "Swing" | "Ludd"
+Who was Home Secretary from 1812 to 1822? | Lord Sidmouth | Robert Peel | George Canning | William Huskisson
+Whose trial in 1820 made George IV very unpopular? | Queen Caroline | Henry Hunt | Lord Castlereagh | Daniel O'Connell
+Who became Prime Minister in April 1827 but died in August? | George Canning | Lord Goderich | The Duke of Wellington | Robert Peel
+Which Tory group opposed all concessions on religion and reform? | The Ultras | The Canningites | The Peelites | The Whigs
+## amber
+@history-aqa-alevel/1F.2.amber 1,2,7-9,11-17
+Why was income tax ended in 1816? | Members of Parliament voted it away against the wishes of the government | Ministers wanted to help the poor and replaced it with a tax on great houses | The king demanded it in return for his support in the coming general election | The war debt had been paid, so the government had no further need for money
+What was the effect of ending income tax? | More money had to be raised from duties on goods that the poor bought | More money had to be raised from the owners of land and of factories | The government had to close the navy and sell its ships to merchants | The government had to pay back the tax that it had collected since 1799
+Why did Peterloo become such a powerful symbol? | A peaceful crowd was attacked, and the government thanked the magistrates | A violent crowd was defeated, and the government thanked the soldiers' wives | A peaceful crowd was ignored, and the government refused to report the event | A violent crowd was pardoned, and the government dismissed the magistrates
+What did Huskisson do to help trade? | He cut duties and relaxed the Navigation Acts | He raised duties and banned the export of cotton | He closed the ports and set wages in the mills | He ended the Bank and printed paper money
+What was the sliding scale of 1828? | Duty on foreign corn fell as the price of British corn rose | Duty on foreign corn rose as the price of British corn rose | Wages in the mills fell as the price of bread went down | Rents on farms rose as the number of tenants went down
+Why did the Tories break up after February 1827? | Liverpool had held together men who disagreed about Catholics and reform | Liverpool had left a will that named two different men as his successor | The Whigs had won a general election and offered posts to half the party | The king had banned the party and had closed its clubs in the counties
+What was the effect of the Combination Act of 1825? | Unions stayed legal, but their right to put pressure on others was limited | Unions were banned again, and their leaders were sent to Australia | Unions were given the right to strike without giving any notice | Unions were joined together, and their funds were run by the state
+Why did Wellington's opposition to reform in 1830 matter? | It united his enemies and led to the fall of his government | It pleased the Whigs and led to a new coalition with them | It won back the Ultras and gave him a large new majority | It calmed the towns and put an end to the Swing riots
+## red
+@history-aqa-alevel/1F.2.red 6-10
+Was the government of 1815 to 1821 simply repressive? | It used harsh laws for short periods, but it lacked police and feared a real revolution | It used the army to rule every county, and it had stopped all elections from taking place | It never used force, since each of the protests had ended before any soldiers could arrive | It used no new laws, since the measures of the 1790s had never been removed from the books
+Why did radical protest fade after 1821? | Trade recovered, food was cheaper and radical leaders were divided or in prison | The vote had been granted, trade was poor and radical leaders had joined the Cabinet | The army had killed most of the protesters, and food prices had doubled since 1819 | The king had died, and all public meetings had been banned until the end of the decade
+How important was Liverpool himself? | He was a patient manager who kept able rivals working together for years | He was a brilliant speaker who won over the crowds by travelling the country | He was a weak figurehead who left all of the decisions to the royal family | He was a radical thinker who planned the reforms of the next two decades
+Did Catholic emancipation show strength or weakness? | Both, since it avoided civil war in Ireland but split the governing party | Strength only, since the Tories united behind it and won the next election | Weakness only, since it led to civil war in Ireland within a few weeks | Neither, since the law had been passed by the Whigs before Wellington took office
+Which best explains the reforms of the 1820s? | Able ministers, better trade and a calmer country made change safer | New ministers with radical beliefs had replaced all those of 1812 | Pressure from working men's unions had left the government no choice | Defeat in war had shown that the old system could no longer survive
+## w-green
+@history-aqa-alevel/1F.2.w-green 1,2,4
+O6 | ministers of the years 1812 to 1830 and what they did. | Sidmouth; Castlereagh; Peel; Huskisson; Canning; Wellington
+## w-amber
+@history-aqa-alevel/1F.2.w-amber 2,3
+@history-aqa-alevel/1F.2.practice 8,10
+## w-red
+@history-aqa-alevel/1F.2.practice 12
+E25 | The years 1815 to 1821 were the most dangerous for the government in the period 1812 to 1830. | For: Peterloo, Cato Street, distress; Against: Ireland 1828, Tory split; Judgement: disorder was wider then, but the crisis of 1828 to 1830 did more to destroy a government
+## practice
+@history-aqa-alevel/1F.2.practice 1,2,4,9,13,15,16
+O4 | reforms made by Peel at the Home Office. | Fewer capital crimes; Gaols Act; Jury law; Police
+O4 | economic changes made by Robinson and Huskisson. | Lower duties; Reciprocity; Navigation Acts; Sliding scale
+O6 | events that divided the Tories between 1827 and 1830. | Liverpool's stroke; Canning; Goderich; Test Acts; Clare; Emancipation; Reform speech
+P10 | Explain why the government survived the unrest of 1815 to 1820. | Laws; Spies; Divided radicals; Recovery; Loyal magistrates
+P10 | Explain why the Six Acts were passed. | Peterloo; Fear; Press; Drilling
+P10 | Explain why the Combination Acts were repealed in 1824. | Place; Hume; Free market ideas; Secret unions
+P10 | Explain why the Metropolitan Police was set up in 1829. | Crime; Growth of London; Weak watch; Peel
+E25 | Lord Liverpool's government had two distinct phases, before and after 1822. | For: ministers, tone; Against: earlier plans, no change on reform; Judgement
+E25 | Robert Peel was the most important reformer in the Tory governments of 1822 to 1830. | For: law, police; Against: Huskisson, Canning, Wellington; Judgement
+E25 | Catholic emancipation destroyed the Tory government. | For: Ultras; Against: Huskisson's exit, reform, distress; Judgement
+E25 | Economic recovery was the main reason for the survival of the Tories in the 1820s. | For: jobs, prices; Against: Liverpool, weak Whigs; Judgement
+E25 | Fear of revolution explains most of the actions of Tory governments in the years 1812 to 1830. | For: Six Acts, emancipation; Against: trade, law reform; Judgement
+E25 | Radical protest was more of a nuisance than a threat in the years 1812 to 1822. | For: divided, spies; Against: numbers, Cato Street; Judgement

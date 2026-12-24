@@ -1,0 +1,55 @@
+# Pitt the Younger 1783-1801
+## green
+@history-aqa-alevel/1F.1.green 5-7,11-18,20
+Which two former enemies formed the coalition that George III dismissed in 1783? | Charles James Fox and Lord North | William Pitt and Edmund Burke | Lord Grenville and Henry Addington | Lord Rockingham and Lord Shelburne
+Which law of 1784 gave the government more control over the East India Company? | Pitt's India Act | The Regulating Act | The Quebec Act | The Navigation Act
+Who wrote "Reflections on the Revolution in France"? | Edmund Burke | Thomas Paine | Charles James Fox | John Thelwall
+What crisis began when George III fell ill in 1788? | The Regency Crisis | The Wilkes affair | The Gordon Riots | The Nootka Sound crisis
+Which leading Whig joined Pitt's government in 1794? | The Duke of Portland | Charles James Fox | Charles Grey | Richard Sheridan
+Where did sailors of the Channel fleet mutiny in April 1797? | Spithead | Trafalgar | Portsmouth Down | Plymouth Hoe
+Who became Prime Minister when Pitt resigned in 1801? | Henry Addington | Lord Grenville | Spencer Perceval | Charles James Fox
+Who was secretary of the London Corresponding Society, tried for treason in 1794? | Thomas Hardy | Thomas Paine | John Cartwright | Francis Place
+## amber
+@history-aqa-alevel/1F.1.amber 3,4,9-15,17-19
+Why was the election of 1784 so important? | It gave Pitt a secure majority and showed the value of royal support | It gave Fox a secure majority and ended the power of the king for good | It gave the vote to working men and brought radicals into the Cabinet | It gave Ireland its own Members and forced Pitt to give up his reforms
+What did Pitt do about smuggling? | He cut the duty on tea and widened the power of customs officers to search ships | He banned all trade with France and closed every small harbour on the south coast | He raised the duty on tea and used the money to build a fleet of customs boats | He gave smugglers a pardon and employed them to guard the ports of the country
+What administrative reforms did Pitt make? | He let useless posts lapse and improved the way that accounts were checked | He dismissed all officials and replaced them with members of the army | He chose officials by examination and gave each one a pension for life | He moved the Treasury to Manchester and closed the old Exchequer
+Why was the Sinking Fund successful before 1793? | Yearly surpluses were used to pay off part of the national debt | Yearly loans were used to pay for a larger navy and new forts | Gold from India was used to pay for schools in each county | Land taken from the Church was sold to pay off royal debts
+Why did the Whigs split between 1790 and 1794? | Fox welcomed the Revolution, while Burke and Portland feared it | Fox wanted war with France, while Burke and Portland wanted peace | Fox had joined Pitt's Cabinet, while Burke led the opposition | Fox supported the slave trade, while Burke wanted it ended
+How did loyalist groups help the government in the 1790s? | They spread patriotic pamphlets and put pressure on local radicals | They collected taxes for the king and built new barracks in London | They elected new Members and voted for reform of the Commons | They wrote to French leaders and asked them to end the war early
+Why was habeas corpus suspended in 1794? | So that suspected radicals could be held without trial | So that French prisoners could be sent home without delay | So that soldiers could be tried by courts in the counties | So that debtors could be released to join the British navy
+Why were the naval mutinies of 1797 so alarming? | Britain relied on the fleet to prevent invasion | Britain relied on the fleet to collect its taxes | Britain had no army left at all to defend London | Britain had just given its best ships to Ireland
+## red
+@history-aqa-alevel/1F.1.red 2-4,6,8
+Why was Pitt able to dominate politics until 1801? | He had the king's trust, skill in finance and a divided opposition | He had a large party of his own, organised in every constituency | He had the support of radical clubs and of the London newspapers | He had defeated France so completely that no one dared oppose him
+How far did the French Revolution change Pitt's policies? | It ended his interest in reform and turned the government towards repression | It made him a radical and persuaded him to give votes to more working men | It had no effect, since he had opposed every type of reform since 1783 | It made him leave office, since he had once supported the revolutionaries
+Which is the best judgement on Pitt's financial policy? | It restored confidence and income in peacetime, though war undid much of the work | It ruined the country, since the debt had doubled by the time that war broke out | It was an instant success in war, since no loans were needed until the year 1801 | It was entirely the work of others, since Pitt left the Treasury to Lord North
+Did repression defeat the radicals of the 1790s? | It helped, but loyalism, war and the limits of radical support mattered too | It was the only reason, since almost all of the population had been radical | It failed, since the radical societies had taken control of London by 1799 | It played no part, since not one of the new laws was ever used in a court
+What do the acquittals of Hardy and others in 1794 suggest? | Juries still acted independently, so the state's power had limits | Judges were secretly radical, so the laws could never be enforced | The government had chosen the jury, so the result was a surprise | There had been no trials, so the story was made up by the press
+## w-green
+@history-aqa-alevel/1F.1.w-green 2,4
+O4 | reasons for Pitt's victory in the election of 1784. | Royal support; Fox-North coalition disliked; India Bill; Patronage
+O6 | successes and problems of Pitt between 1783 and 1801. | Finance; India; Trade; Reform defeated; Radicals; Mutinies; Ireland
+## w-amber
+@history-aqa-alevel/1F.1.w-amber 1
+@history-aqa-alevel/1F.1.practice 9,10
+P10 | Explain why the government feared radicals in the 1790s. | France; Paine; Corresponding Societies; Hunger; Ireland
+## w-red
+E25 | Pitt the Younger was a successful peacetime Prime Minister. | For: finance, trade, India, administration; Against: reform defeated, slave trade not ended, relied on king; Judgement: he did not remake the system, but he made it solvent and trusted again within ten years
+E25 | The threat from radicals in the years 1789 to 1801 was exaggerated by Pitt's government. | For: small societies, moderate aims, loyalism; Against: Ireland, mutinies, arms, French help; Judgement
+## practice
+@history-aqa-alevel/1F.1.practice 1,6,8,12,14,16
+O4 | actions by Pitt to improve administration. | Useless posts lapse; Audit; Consolidated Fund; Customs
+O4 | radical societies or writers of the 1790s. | London Corresponding Society; Paine; Sheffield; Friends of the People
+O4 | reasons for Pitt's resignation in 1801. | Catholic emancipation; King; War weariness; Health
+O6 | effects of the French Revolution on British politics. | Whig split; Radical clubs; Loyalism; War; Laws; Reform delayed
+P10 | Explain why George III supported Pitt. | Fox; India Bill; Loyalty; Stability
+P10 | Explain why the national finances recovered between 1783 and 1793. | Smuggling; Taxes; Sinking Fund; Trade; Eden Treaty
+P10 | Explain why the Whigs split in the years 1790 to 1794. | Burke; Fox; Reform; War; Portland
+E25 | George III was the main reason for Pitt's long period in power. | For: 1783, 1784, patronage; 1801 shows need; Against: finance, divided Whigs; Judgement
+E25 | Pitt's repression of the radicals was justified. | For: France, Ireland, mutinies; Against: acquittals, moderate aims; Judgement
+E25 | Pitt's main achievement was in finance. | For: debt, trade; Against: survival in war, India, Union; Judgement
+E25 | The Whigs were responsible for their own weakness in the years 1783 to 1801. | For: coalition with North, Regency Crisis, split; Against: king, Pitt's skill; Judgement
+E25 | Popular support for radical reform was weak in the 1790s. | For: loyalism; Against: Paine's sales, open-air meetings; Judgement
+E25 | Pitt gave up his principles in order to stay in power. | For: reform, slave trade, Catholics delayed; Against: resigned in 1801, war; Judgement
+E25 | Ireland was the most serious problem that Pitt faced. | For: 1798, Union, resignation; Against: France, finance; Judgement
