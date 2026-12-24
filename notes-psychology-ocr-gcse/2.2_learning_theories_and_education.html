@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.2 — Learning Theories and Education</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Learning Theories and Education</h1>
+<p class="spec-ref">OCR GCSE Psychology (J203) &mdash; Component 01, Section B: Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why do some pupils <strong>give up</strong> while others keep trying? And which ways of learning really <strong>work</strong>? This topic covers the ideas of <strong>Carol Dweck</strong> and <strong>Daniel Willingham</strong>.</p>
+
+<h2>1. Dweck's mindset theory</h2>
+
+<div class="definition">
+    Your <strong>mindset</strong> is what you believe about your own <strong>ability</strong>.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Two mindsets" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pg_mind" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<rect x="10" y="10" width="333" height="85" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="176.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Fixed mindset</text><text x="176.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">“I’m just not clever.”</text><text x="176.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Gives up</text><rect x="357" y="10" width="333" height="85" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="523.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Growth mindset</text><text x="523.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">“I can’t do it yet.”</text><text x="523.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Tries again</text>
+</svg></div>
+
+<table>
+    <tr><th></th><th>Fixed mindset</th><th>Growth mindset</th></tr>
+    <tr><td><strong>Ability</strong></td><td>You're <strong>born</strong> with it</td><td>It <strong>grows</strong> with effort and practice</td></tr>
+    <tr><td><strong>Hard tasks</strong></td><td><strong>Avoided</strong>, as they might show weakness</td><td>Seen as a <strong>chance</strong> to learn</td></tr>
+    <tr><td><strong>Mistakes</strong></td><td>Proof that "I'm <strong>not clever</strong>"</td><td>Useful <strong>information</strong></td></tr>
+    <tr><td><strong>Effort</strong></td><td>Only people without talent need it</td><td>The way to <strong>improve</strong></td></tr>
+</table>
+
+<p>Someone with a growth mindset doesn't say "I can't do it". They say "I can't do it <strong>yet</strong>".</p>
+
+<p>Mindset isn't fixed for life. <strong>Teachers</strong> and <strong>parents</strong> can help to change it.</p>
+
+<h3>Which kind of praise?</h3>
+
+<table>
+    <tr><th>Type</th><th>Example</th><th>Likely effect</th></tr>
+    <tr><td><strong>Person</strong> praise</td><td>"You're so <strong>clever</strong>!"</td><td>May lead to a <strong>fixed</strong> mindset. The child avoids tasks that could go wrong.</td></tr>
+    <tr><td><strong>Process</strong> praise</td><td>"You tried a <strong>new method</strong>!"</td><td>May lead to a <strong>growth</strong> mindset. The child can <strong>control</strong> effort.</td></tr>
+</table>
+
+<h3>Evaluation</h3>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Studies found <strong>better results</strong> when pupils were taught that ability can grow</td><td>Large studies often find only <strong>small</strong> effects</td></tr>
+    <tr><td><strong>Practical</strong>: teachers can change how they give praise and feedback</td><td>Pupils may work only to be <strong>praised</strong></td></tr>
+    <tr><td>Gives <strong>hope</strong> to pupils who struggle</td><td>It may <strong>blame</strong> the pupil and ignore poor teaching or problems at home</td></tr>
+</table>
+
+<h2>2. Willingham's learning theory</h2>
+
+<p>Willingham says that schools should use ideas with <strong>scientific evidence</strong>.</p>
+
+<table>
+    <tr><th>Idea</th><th>Why it helps</th></tr>
+    <tr><td><strong>Facts come first</strong></td><td>You need <strong>knowledge</strong> before you can think well. New ideas can be linked to what you know.</td></tr>
+    <tr><td><strong>Practice</strong> matters</td><td>Skills become <strong>automatic</strong>. This leaves space in <strong>working memory</strong>.</td></tr>
+    <tr><td>Keep practising <strong>after</strong> you get it right</td><td>You <strong>forget</strong> more slowly</td></tr>
+    <tr><td>Give problems that are <strong>hard but possible</strong></td><td>Solving them feels good, so we want to go on</td></tr>
+    <tr><td>Think about <strong>meaning</strong></td><td>We remember what we <strong>think</strong> about</td></tr>
+</table>
+
+<h3>What about learning styles?</h3>
+
+<p>Some people say that each pupil learns best in <strong>one</strong> way, for example with pictures or with words. Willingham <strong>doesn't agree</strong>. Pupils may <strong>like</strong> one way more, but there's no good evidence that they <strong>learn</strong> more if teaching matches it. It's better to choose the method that suits the <strong>topic</strong>. A map is a good way to learn geography for <strong>everyone</strong>.</p>
+
+<h3>Evaluation</h3>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Based on many <strong>scientific studies</strong></td><td>Says less about <strong>differences</strong> between pupils</td></tr>
+    <tr><td>Useful for <strong>everyday</strong> teaching and revision</td><td>Many of the studies were in <strong>laboratories</strong></td></tr>
+    <tr><td>Shows pupils how to <strong>improve</strong></td><td>Learning facts may be <strong>boring</strong> if it isn't done well</td></tr>
+</table>
+
+<h2>3. Core study: Blackwell, Trzesniewski and Dweck (2007)</h2>
+
+<p><strong>Aim:</strong> to find out whether <strong>mindset</strong> affects progress in <strong>maths</strong>.</p>
+
+<p><strong>Study 1:</strong> 373 pupils in New York, aged about 12 to 13, answered questions about mindset. Their maths results were followed for <strong>two years</strong>. Pupils with a <strong>growth</strong> mindset improved. Those with a <strong>fixed</strong> mindset stayed about the same.</p>
+
+<p><strong>Study 2:</strong> 91 pupils at another school with lower results took part. Both groups learnt study skills. The <strong>experimental</strong> group also learnt that the <strong>brain can grow</strong>. Their maths marks stopped falling and began to <strong>improve</strong>. The control group's marks went on falling.</p>
+
+<p><strong>Conclusion:</strong> mindset affects progress, and it can be <strong>changed</strong>.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td><strong>Longitudinal</strong>, so real change could be seen</td><td>Only <strong>one city</strong> and one <strong>subject</strong></td></tr>
+    <tr><td>A <strong>control group</strong> in the second study</td><td>Pupils may have given answers that they thought were <strong>wanted</strong></td></tr>
+</table>
+
+<h2>4. How this has changed education</h2>
+
+<p>Both theories show the importance of <strong>nurture</strong>. Schools can use readiness for the next step (Piaget), praise for effort (Dweck), and facts with practice (Willingham).</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 3-mark application question.</p>
+
+<p><em>After a poor mark in art, Ben says, "I'm just not an artist," and stops trying. Explain Ben's behaviour and how his teacher could help.</em></p>
+
+<div class="answer">
+    <p>Ben has a fixed mindset. He believes that people are born with artistic ability, so he thinks that a poor mark shows that he has none. This is why he gives up. His teacher could praise what he does, for example the way he used shading, and not his talent. She could also tell him that he can't do it yet, and show him how to improve. This could help him to develop a growth mindset.</p>
+</div>
+
+<h3>Planning the long answer</h3>
+
+<p><strong>Question type:</strong> 13-mark essay.</p>
+
+<p><em>Dweck's mindset theory.</em></p>
+
+<div class="answer">
+    <p>One strength is that the theory is useful. Teachers can praise effort and show pupils that mistakes help them to learn. Studies also found that pupils with a growth mindset made better progress. However, we can't always be sure that the mindset caused the progress. Good marks might lead to a growth mindset. The theory may also ignore other causes of failure, such as poor teaching. Willingham adds that effort isn't enough without knowledge and practice. Overall, mindset can help, but it's only one part of success.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Saying that a growth mindset means <strong>thinking positively</strong>. It's a belief that ability can <strong>develop</strong>.</li>
+    <li>Writing that Willingham <strong>supports</strong> learning styles. He argues against them.</li>
+    <li>Saying that all praise is <strong>good</strong>. The type of praise matters.</li>
+    <li>Forgetting that a <strong>link</strong> between mindset and marks doesn't prove the cause.</li>
+</ul>
+
+<div class="exam-tip">In a scenario question, quote a few of the person's words, such as "I'm just not an artist", as evidence of the mindset.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe the two mindsets and how each reacts to failure?</li>
+    <li>Can you explain the difference between person and process praise?</li>
+    <li>Can you give three of Willingham's ideas?</li>
+    <li>Can you explain why learning styles are criticised?</li>
+    <li>Can you give a strength and a weakness of each theory?</li>
+</ul>
+
+</div>
+</body>
+</html>

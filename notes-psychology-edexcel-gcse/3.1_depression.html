@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.1 — Depression</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Depression</h1>
+<p class="spec-ref">Edexcel GCSE Psychology (1PS0) &mdash; Paper 1, Topic 3: Psychological problems</p>
+
+<h2>What this topic covers</h2>
+
+<p>Many people have a <strong>mental health</strong> problem at some time in their lives. This topic looks at how these problems affect people, and at <strong>depression</strong>: its symptoms, causes and treatments.</p>
+
+<div class="exam-tip">If this topic is close to something that you or a friend are going through, talk to someone you trust, such as a parent, a teacher or your GP. Help is available, and it works for many people.</div>
+
+<h2>1. Mental health</h2>
+
+<p>Good mental health is more than not being <strong>ill</strong>. Someone with good mental health can usually cope with everyday <strong>stress</strong>, get on with others and enjoy life.</p>
+
+<h3>Effects of mental health problems</h3>
+
+<table>
+    <tr><th>On the person</th><th>On society</th></tr>
+    <tr><td><strong>Relationships</strong> may suffer, as the person withdraws</td><td>More need for <strong>social care</strong> and health services</td></tr>
+    <tr><td><strong>Daily life</strong> is harder: washing, eating, going to school</td><td>Cost to the <strong>economy</strong>, as people can't work</td></tr>
+    <tr><td><strong>Physical health</strong> may get worse, for example through poor sleep</td><td>A few problems are linked with <strong>crime</strong>, but most people with a mental illness are not dangerous</td></tr>
+</table>
+
+<h3>Change over time and between cultures</h3>
+
+<ul>
+    <li>About <strong>one in four</strong> adults has a mental health problem in any year.</li>
+    <li><strong>More</strong> people seem to have problems today. One reason may be modern life, such as loneliness and pressure. Another is that people are more willing to <strong>talk</strong>.</li>
+    <li><strong>Cultures</strong> differ in what they see as an illness.</li>
+</ul>
+
+<div class="definition">
+    <strong>Stigma</strong> means negative attitudes towards people because of something such as a mental illness. It can stop people from asking for <strong>help</strong>.
+</div>
+
+<h2>2. What is depression?</h2>
+
+<p>Everyone feels <strong>sad</strong> at times. Depression is different. It lasts, and it makes <strong>normal life</strong> difficult.</p>
+
+<table>
+    <tr><th>Type</th><th>Mood</th></tr>
+    <tr><td><strong>Unipolar</strong></td><td><strong>Low</strong> mood, without extreme highs</td></tr>
+    <tr><td><strong>Bipolar</strong></td><td><strong>Low</strong> mood at some times and <strong>mania</strong> at others: too much energy, little sleep, risky decisions</td></tr>
+</table>
+
+<h3>Diagnosis</h3>
+
+<p>Doctors use lists of symptoms, such as the <strong>ICD</strong> (International Classification of Diseases).</p>
+
+<table>
+    <tr><th>Key symptoms</th><th>Other symptoms</th></tr>
+    <tr><td><strong>Low mood</strong></td><td>Changes in <strong>sleep</strong> or appetite</td></tr>
+    <tr><td><strong>Loss of interest</strong> in things that were fun</td><td>Poor <strong>concentration</strong></td></tr>
+    <tr><td><strong>Low energy</strong></td><td>Low confidence, <strong>guilt</strong>, no hope for the future</td></tr>
+</table>
+
+<p>The symptoms must be there most of the day, nearly every day, for at least <strong>two weeks</strong>.</p>
+
+<h2>3. Why do people become depressed?</h2>
+
+<h3>Biological explanation: nature</h3>
+
+<ul>
+    <li><strong>Neurotransmitters</strong>: a low level of <strong>serotonin</strong> may lead to low mood, poor sleep and poor concentration.</li>
+    <li><strong>Genes</strong>: depression runs in <strong>families</strong>. Identical twins are more likely to share it than non-identical twins.</li>
+</ul>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td><strong>Drugs</strong> that raise serotonin help many people</td><td>Low serotonin may be an <strong>effect</strong> and not the cause</td></tr>
+    <tr><td><strong>Twin</strong> studies support a role for genes</td><td>Identical twins don't always <strong>both</strong> have it, so experience must matter</td></tr>
+</table>
+
+<h3>Psychological explanation: nurture</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="How thoughts affect behaviour" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pg_cbt" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Event</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">What</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">happens</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Thoughts</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">How we</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">explain it</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_cbt)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Feelings</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">How it makes</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">us feel</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_cbt)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Behaviour</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">What we</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">do</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_cbt)"/>
+</svg></div>
+
+<p>What matters isn't only what <strong>happens</strong> to us. It's how we <strong>think</strong> about it. Depressed people may have <strong>faulty thinking</strong>: they notice only the bad things and expect the worst.</p>
+
+<ul>
+    <li><strong>Early learning</strong>: a child who is often criticised may learn to think badly of themselves.</li>
+    <li><strong>Risk factors</strong>: a family history, stress, loneliness and other illnesses all make depression more likely.</li>
+</ul>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Leads to a useful treatment: <strong>CBT</strong></td><td>Negative thoughts may be a <strong>result</strong> of depression</td></tr>
+    <tr><td>Explains why people react <strong>differently</strong> to the same event</td><td>Some people have real <strong>problems</strong>. Their thinking isn't wrong.</td></tr>
+</table>
+
+<h2>4. Treatments</h2>
+
+<table>
+    <tr><th></th><th>Antidepressants</th><th>CBT</th></tr>
+    <tr><td><strong>How it works</strong></td><td><strong>SSRIs</strong> block <strong>reuptake</strong>, so more serotonin stays in the synapse</td><td>A therapist helps the person to <strong>notice</strong>, challenge and replace negative thoughts, and to do more</td></tr>
+    <tr><td><strong>Strengths</strong></td><td><strong>Easy</strong> to take; can help within weeks</td><td>Teaches <strong>skills</strong> that last; no side effects from drugs</td></tr>
+    <tr><td><strong>Weaknesses</strong></td><td><strong>Side effects</strong>, such as nausea; symptoms may return</td><td>Takes <strong>time</strong> and effort; hard for people with very low energy</td></tr>
+    <tr><td><strong>Approach</strong></td><td><strong>Reductionist</strong>: only brain chemistry</td><td>More <strong>holistic</strong>: the person's thoughts and life</td></tr>
+</table>
+
+<p>Many people are given <strong>both</strong>.</p>
+
+<h3>Key study: Caspi and colleagues (2003)</h3>
+
+<p><strong>Aim:</strong> to find out if a <strong>gene</strong> affects whether <strong>stress</strong> leads to depression.</p>
+
+<p><strong>Method:</strong> 847 people aged 26 in New Zealand were tested for the <strong>5-HTT</strong> gene, which affects serotonin. There are <strong>short</strong> and <strong>long</strong> versions of it. They also reported stressful <strong>life events</strong> and symptoms of depression.</p>
+
+<p><strong>Results:</strong> people with at least one <strong>short</strong> version were more likely to become depressed after <strong>stress</strong>. Without stress, the gene made little difference.</p>
+
+<p><strong>Conclusion:</strong> genes and experience work <strong>together</strong>.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td><strong>Large</strong> sample</td><td>Life events were <strong>self-reported</strong></td></tr>
+    <tr><td>Looks at nature <strong>and</strong> nurture</td><td>Some later studies didn't find the <strong>same</strong> result</td></tr>
+</table>
+
+<h3>Debate: nature and nurture</h3>
+
+<p>Few psychologists believe that depression comes from genes <strong>or</strong> experience alone. Genes may make a person more <strong>vulnerable</strong>, and stress may then set it off.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark scenario question.</p>
+
+<p><em>Erin didn't get a part in the play. She thinks, "I'm useless," and stops going to drama club. Explain how CBT could help.</em></p>
+
+<div class="answer">
+    <p>A CBT therapist would first help Erin to notice the thought "I'm useless". Then the therapist would ask for evidence. Erin might remember that she had good parts in other plays. She could replace the thought with a more realistic one, such as "I didn't get this part, but I can try again." The therapist might also ask her to go back to the club as homework. This would change her behaviour and improve her mood.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Saying that depression is just feeling <strong>sad</strong>.</li>
+    <li>Writing that SSRIs <strong>contain</strong> serotonin. They keep more of it in the synapse.</li>
+    <li>Mixing up <strong>unipolar</strong> ("one": low mood) and <strong>bipolar</strong> ("two": low and high).</li>
+    <li>Describing CBT only as "<strong>talking</strong>". Say what is done with the thoughts.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain unipolar and bipolar depression?</li>
+    <li>Can you give a biological and a psychological explanation?</li>
+    <li>Can you compare antidepressants with CBT?</li>
+    <li>Can you describe the study in this topic?</li>
+    <li>Can you explain how mental health problems affect people and society?</li>
+</ul>
+
+</div>
+</body>
+</html>

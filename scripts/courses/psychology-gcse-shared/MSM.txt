@@ -1,0 +1,105 @@
+# Memory processes, multi-store model, forgetting, amnesia (a p o)
+## green
+What is "encoding"? | Changing information into a form that can be stored | Keeping information in the memory over a long time | Getting information back out of the memory again | Losing information because it has not been used
+What is "storage" in memory? | Keeping information in the memory | Changing information into a new form | Bringing information back to mind | Paying attention to information
+What is "retrieval"? | Getting information back out of memory | Putting information into the memory | Keeping two memories apart | Forgetting information on purpose
+How many stores are there in the multi-store model? | Three | Two | Four | Five
+Which store receives information from the senses first? | The sensory store | The short-term store | The long-term store | The semantic store
+About how many items can short-term memory hold? | 5 to 9 | 1 to 2 | 15 to 20 | More than 50
+What does "capacity" mean in memory? | How much a store can hold | How long a store can last | How quickly we forget things | How clearly we can think
+What does "duration" mean in memory? | How long information lasts in a store | How much information fits in a store | How information is changed to be stored | How information is found again later
+How long can information last in long-term memory? | Up to a lifetime | Up to 30 seconds | Up to one day | Up to one year
+How does information move from short-term to long-term memory in the model? | Through rehearsal | Through sleep | Through emotion | Through the senses
+How does information move from the sensory store to short-term memory? | By paying attention to it | By repeating it for an hour | By writing it down on paper | By linking it with a smell
+How long does short-term memory last without rehearsal? | Up to about 30 seconds | Up to about 30 minutes | Up to about a day | Up to about a year
+What is "rehearsal"? | Repeating information to keep it in mind | Finding a memory that had been lost | Acting out a story in front of others | Mixing up two memories that are alike
+How is information mainly encoded in short-term memory? | By sound | By smell | By touch | By taste
+How is information mainly encoded in long-term memory? | By meaning | By colour | By size | By sound
+What is "amnesia"? | Loss of memory | Loss of sight | Loss of balance | Loss of speech
+[a] What is "episodic" memory? | Memory of events in your life | Memory of facts about the world | Memory of how to do something | Memory of sounds and of smells
+[a] What is "semantic" memory? | Memory of facts and meanings | Memory of events in your life | Memory of how to do something | Memory of people that you've met
+[a] What is "procedural" memory? | Memory of how to do something | Memory of facts and meanings | Memory of events in your life | Memory of words that you've heard
+[a] What is the "primacy effect"? | Remembering the first items in a list best | Remembering the last items in a list best | Remembering the middle items in a list best | Remembering none of the items in a list
+[po] What is "anterograde" amnesia? | Being unable to make new memories | Being unable to recall old memories | Being unable to recognise a face | Being unable to speak or to write
+[po] What is "retrograde" amnesia? | Losing memories from before the damage | Losing the power to make new memories | Losing the skill of riding a bicycle | Losing memories from while asleep
+[po] What is a common cause of amnesia? | Brain damage | A lack of exercise | A broken arm | Too much sleep
+[po] What does "attention" do in the multi-store model? | Passes information to short-term memory | Removes information from long-term memory | Turns facts into skills | Keeps information for a lifetime
+## amber
+Jay hears a phone number and says it again and again until he can dial it. What is he using? | Rehearsal to keep it in short-term memory | Retrieval to take it from long-term memory | Interference to stop himself from forgetting | Encoding to change it into a picture
+Mia can't recall a shopping list of 15 items. What does the multi-store model say? | It is more than short-term memory can hold | It is more than long-term memory can hold | She kept the list in her sensory store | She changed the list into meaning
+Which is a strength of the multi-store model? | Studies show that short-term and long-term memory differ | Studies show that all memories are kept in a single store | It explains why emotional events are remembered best | It explains how smells help us to remember
+Which is a weakness of the multi-store model? | It is too simple, as there are different kinds of long-term memory | It is too complicated, as it says that there are twenty different stores | It ignores the difference between short-term and long-term memory | It has never been tested in any kind of experiment
+Why might the model be wrong about rehearsal? | We often remember things that we've never repeated | We always repeat something before we remember it | We can't remember anything that we've repeated | We never repeat things in everyday life
+Which case fits the idea of separate stores? | A patient who can hold a short list but can't form new memories | A patient who can see clearly but can't move one arm at all | A student who forgets a friend's birthday every year | A student who remembers a song better than a poem
+What is happening when you forget a word that is "on the tip of your tongue"? | It is stored, but you can't retrieve it | It was never encoded in the first place | It has been lost from the sensory store | It is too long for short-term memory
+Which activity mostly uses encoding by meaning? | Learning why a war began | Saying a number to yourself | Copying a shape on paper | Listening for a telephone
+A teacher gives a class facts in small groups of four. Why might this help? | It keeps within the limit of short-term memory | It keeps within the limit of long-term memory | It stops the class from having to rehearse | It means that no attention is needed
+You didn't notice what a passer-by was wearing. Why can't you recall it? | You didn't pay attention, so it left the sensory store | You paid attention, so it went into long-term memory | You rehearsed it too often, so it was then lost | You encoded it by meaning, so it can't be found
+What does "reductionist" mean when used about the multi-store model? | It explains something complex in very simple parts | It explains something simple in a complicated way | It looks at the whole person and their situation | It says that memory can't be studied by science
+Why are laboratory studies of memory often criticised? | The tasks aren't like the way we use memory in real life | The tasks are too much like the way we use memory in real life | The researcher has no control over what happens in them | The researcher can't measure how much has been remembered
+Which statement about long-term memory is right? | Its capacity seems to have no limit | Its capacity is about seven items | Its duration is about 30 seconds | Its contents are lost during sleep
+Revision that spreads over several weeks usually works better than one long session. What does it give? | More rehearsal and more chances to retrieve | Less rehearsal and fewer chances to retrieve | A larger short-term memory for each session | A longer sensory memory for each session
+Which of these shows retrieval? | Writing an answer in an exam | Reading a chapter for the first time | Hearing a new word in a lesson | Looking at a map on the wall
+What would the model predict if rehearsal is prevented? | The information will soon be lost from short-term memory | The information will soon be moved to long-term memory | The information will stay in short-term memory all day | The information will be encoded by smell instead
+Which of these is an example of a sensory memory? | The brief trace of a bright light after you look away | The name of your first teacher at primary school | The way to tie your shoelaces when you're in a hurry | The number that you've just repeated to a friend
+[a] What did Murdock (1962) find when people recalled lists of words? | They recalled the first and the last words best | They recalled the middle words best | They recalled every word equally well | They recalled only the longest words
+[a] Why are the last words in a list recalled well? | They're still in short-term memory | They've been repeated many times | They're always easier to spell | They've reached long-term memory
+[a] Which type of memory lets you ride a bike without thinking? | Procedural | Episodic | Semantic | Sensory
+[p] What did Peterson and Peterson (1959) ask people to do between hearing and recalling letters? | Count backwards in threes or fours | Repeat the letters out loud | Write the letters on a card | Close their eyes and sleep
+[p] What did Peterson and Peterson find? | Hardly any letters were recalled after 18 seconds | Nearly all the letters were recalled after 18 seconds | Letters were recalled better after a longer delay | Letters were recalled only when they made a word
+[p] Why were the letters in the study trigrams such as XQF? | They have no meaning that would help recall | They're the easiest letters to remember | They're found in many English words | They look like numbers when written
+[o] What was damaged in Clive Wearing's brain? | The hippocampus and areas near it | The cerebellum and the spinal cord | The occipital lobe and both eyes | The ears and the auditory nerve
+[o] What could Clive Wearing still do? | Play the piano | Remember his morning | Recall new faces | Follow a long film
+[o] What is "displacement"? | New information pushes old information out of short-term memory | Old information pushes new information out of long-term memory | Information fades away because it is never used | Information can't be found because a cue is missing
+## red
+A patient can still play the piano, but doesn't remember having lessons. What does this suggest about the multi-store model? | Long-term memory isn't a single store | Short-term memory isn't really limited | Sensory memory can last for many years | Rehearsal always leads to remembering
+Peterson and Peterson used nonsense letters. How does this affect what we can conclude? | It gives good control, but tells us less about everyday memory | It gives poor control, but tells us more about everyday memory | It proves that meaning has no effect on what we remember | It proves that short-term memory lasts for a whole lifetime
+Which finding would be the biggest problem for the multi-store model? | Events are remembered for years without being rehearsed | Lists of twenty words are too long to be recalled at once | Numbers are forgotten when a person is interrupted | Things that we don't notice are never remembered
+Why does one unusual brain-damaged patient not prove a theory of memory? | One person may not be typical of others | One person can't be tested more than once | Brain damage has no effect on memory at all | Doctors aren't allowed to publish such cases
+Two groups learn a list. Group A recalls at once and group B counts backwards first. Which result supports a separate short-term store? | Group B recalls fewer of the last words | Group B recalls fewer of the first words | Group A recalls none of the last words | Group A and group B recall the same words
+How could a researcher test the capacity of short-term memory? | Give longer and longer lists of digits until recall fails | Give the same list of digits at the same time each day | Ask people which digits they like the best | Ask people to recall digits after one year
+"Memory is like a computer." What is the main weakness of this comparison? | Human memories change and are affected by feelings | Computers can't store any kind of information | Human memories are exact copies of what happened | Computers never have to be told what to store
+Which statement best links the model to revision? | Go over notes actively and test yourself, as attention and rehearsal are needed | Read notes once quickly, as sensory memory has a very long duration | Learn long lists at one time, as short-term memory has no limit | Avoid repeating notes, as rehearsal removes them from memory
+A holistic psychologist would criticise the model because it... | ignores the person's feelings, interests and situation | includes too much about feelings, interests and situations | says that memory is part of the whole personality | says that memory depends on how motivated we are
+A man remembers his childhood but nothing since his accident. What does he have? | Anterograde amnesia | Retrograde amnesia | A sensory memory loss | A normal short-term loss
+## w-green
+D | encoding | changing information into a form that memory can store; for example turning a sight into a sound or a meaning
+D | capacity | how much information a memory store can hold; for example, short-term memory holds about 5 to 9 items
+K | the multi-store model of memory | sensory store holds information briefly; attention passes it to short-term memory; 5 to 9 items for up to 30 seconds; rehearsal moves it to long-term memory; retrieval brings it back
+X | one difference between short-term and long-term memory | short-term memory holds only a few items; long-term memory has no known limit (or duration, or coding)
+## w-amber
+A | Leila looks up a six-digit code. Her brother asks her a question while she is walking to the door, and she forgets the code. ~ why Leila forgot the code, using the multi-store model. | the code was in short-term memory; this lasts up to about 30 seconds without rehearsal; the question stopped her from rehearsing; new information also pushed it out, so it never reached long-term memory
+A | Omar reads his history notes once the night before a test. Priya goes over hers every few days and tests herself. ~ why Priya is likely to remember more. | rehearsal moves information to long-term memory; Priya rehearses many times; she also practises retrieval; Omar's notes may stay in short-term memory only briefly
+X | one weakness of the multi-store model | it treats long-term memory as one store; but we have different kinds, such as skills, facts and events
+C2 | In a memory test, a student recalled 12 words from a list of 20. Calculate the percentage of words recalled. | 12 ÷ 20 = 0.6; 0.6 × 100 = 60%
+## w-red
+E | the multi-store model of memory | three stores with capacity, duration and coding; attention and rehearsal; Support: lists, amnesia; Peterson or Murdock; Against: too simple, kinds of long-term memory, memories without rehearsal; artificial tasks; reductionist; Conclusion: useful starting point
+E | the view that we have separate short-term and long-term memory stores | Different capacity, duration, coding; evidence from lists and interference tasks; amnesia cases; Against: single cases, artificial tasks; more than one long-term store; Conclusion: strong support, but model needs more detail
+## practice
+D | storage | keeping information in memory; so that it can be used later
+D | retrieval | getting information back out of memory; for example, recalling an answer in a test
+D | rehearsal | repeating information; which keeps it in short-term memory and helps to move it to long-term memory
+D | duration | how long information lasts in a memory store; for example up to 30 seconds in short-term memory
+D | amnesia | loss of memory; often caused by brain damage
+X | one strength of the multi-store model | research supports separate stores; for example, patients with amnesia may lose one kind of memory only
+X | why attention is important in the multi-store model | the sensory store lasts only a very short time; without attention, information is lost
+X | how short-term memory is encoded | mainly by sound; for example, we say a number to ourselves
+X | one way in which laboratory studies of memory lack ecological validity | tasks such as lists of letters aren't like everyday life; so people may remember differently outside the laboratory
+K | short-term memory | capacity 5 to 9 items; lasts up to about 30 seconds; mainly coded by sound; rehearsal keeps information there
+K | long-term memory | no known limit; can last a lifetime; mainly coded by meaning; information arrives through rehearsal and is retrieved when needed
+A | A waiter remembers an order for three people but makes mistakes with an order for ten. ~ this difference, using the idea of capacity. | short-term memory holds 5 to 9 items; three orders fit within it; ten orders are too many, so some are lost
+A | Tom was looking at his phone when the teacher gave the homework, and he can't remember it. ~ why he can't remember it. | the words reached his sensory store; he didn't pay attention; so they weren't passed to short-term memory and were lost in a moment
+A | Sam still knows the words of a song that he sang every week at primary school. ~ how this is possible. | the song was rehearsed many times; so it moved to long-term memory; which can last a lifetime
+A | An advert for a taxi firm repeats its phone number six times. ~ why the firm does this. | repetition acts as rehearsal; it helps the number to move from short-term to long-term memory; so people may remember it when they need a taxi
+C2 | A group recalled these numbers of words: 6, 8, 7, 9, 5. Calculate the mean. | 6 + 8 + 7 + 9 + 5 = 35; 35 ÷ 5 = 7
+C2 | In one group, 9 out of 12 people recalled the first word on a list. Write this as a fraction in its simplest form and as a percentage. | 9/12 = 3/4; 75%
+C2 | One person recalled 18 letters out of 24. Give the ratio of letters recalled to letters forgotten in its simplest form. | 18 : 6; 3 : 1
+E | the use of laboratory experiments to study memory | control, standardised, cause and effect, can be repeated; Against: artificial lists, demand characteristics, low ecological validity; Conclusion: useful together with real-life cases
+E | the claim that repeating information is the best way to remember it | Multi-store model: rehearsal; support from lists; Against: meaning matters, emotional events remembered without repetition; Conclusion: helps, but meaning and self-testing help more
+## cards
+What are the three processes of memory? ~~ Encoding, storage and retrieval.
+What are the three stores in the multi-store model? ~~ Sensory, short-term and long-term.
+What is the capacity and duration of short-term memory? ~~ 5 to 9 items, for up to about 30 seconds.
+How does information reach long-term memory in the multi-store model? ~~ Through rehearsal.
+What is a weakness of the multi-store model? ~~ It is too simple. For example, there are different kinds of long-term memory.
+What is the difference between anterograde and retrograde amnesia? ~~ Anterograde: can't make new memories. Retrograde: can't recall memories from before the damage.

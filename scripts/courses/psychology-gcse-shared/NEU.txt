@@ -1,0 +1,102 @@
+# Nervous system, neurons, synapses, fight or flight, James-Lange, Hebb (a p)
+## green
+What are the two parts of the central nervous system? | The brain and the spinal cord | The brain and the heart | The eyes and the ears | The spinal cord and the muscles
+What does "CNS" stand for? | Central nervous system | Common neuron system | Central neural synapse | Complete nerve signal
+What is a "neuron"? | A nerve cell that carries messages | A chemical that travels in the blood | A gap between two parts of the brain | A muscle that moves an arm or a leg
+What does a sensory neuron do? | Carries messages from the senses to the CNS | Carries messages from the CNS to the muscles | Connects neurons inside the brain only | Carries oxygen from the lungs to the brain
+What does a motor neuron do? | Carries messages from the CNS to the muscles | Carries messages from the senses to the CNS | Connects neurons inside the CNS only | Carries food from the stomach to the brain
+What does a relay neuron do? | Connects sensory and motor neurons | Sends messages directly to a muscle | Detects light in the back of the eye | Produces hormones in the bloodstream
+What is a "synapse"? | A tiny gap between two neurons | A long part of a neuron | A type of brain scan | A layer around the brain
+What are "neurotransmitters"? | Chemicals that carry messages across a synapse | Cells that carry messages down the spinal cord | Machines that show which brain areas are active | Muscles that react when we are frightened
+What does the axon do? | Carries the electrical signal along the neuron | Receives signals from the nearby neurons | Holds the nucleus of the cell | Destroys chemicals in the gap
+What do dendrites do? | Receive signals from other neurons | Carry the signal away from the cell body | Cover the neuron in a layer of fat | Send blood to all parts of the brain
+What is the myelin sheath? | A fatty layer that helps signals to travel faster | A gap that slows down signals between neurons | A chemical that makes us feel sleepy | A part of the brain that controls movement
+What happens in the "fight or flight" response? | The body prepares to face danger or to run away | The body slows down and prepares to go to sleep | The body starts to digest food more quickly | The body forgets everything about the danger
+Which hormone is released in the fight or flight response? | Adrenaline | Insulin | Melatonin | Oestrogen
+What happens to the heart in the fight or flight response? | It beats faster | It beats more slowly | It stops for a moment | It doesn't change
+What happens to digestion in the fight or flight response? | It slows down | It speeds up | It doubles | It doesn't change
+What does "excitation" at a synapse do? | Makes the next neuron more likely to fire | Makes the next neuron less likely to fire | Destroys the next neuron in the chain | Turns the next neuron into a muscle
+What does "inhibition" at a synapse do? | Makes the next neuron less likely to fire | Makes the next neuron more likely to fire | Makes the gap between neurons disappear | Makes the signal travel in both directions
+What is "reuptake"? | Neurotransmitters are taken back into the first neuron | Neurotransmitters are sent out through the skin | New neurons grow in place of the old ones | Signals are sent back to the sense organs
+Where are neurotransmitters released from? | The end of the first neuron | The middle of the spinal cord | The outside of the muscle | The surface of the skin
+What kind of signal travels along a neuron? | An electrical one | A magnetic one | A sound | A light
+[a] What does the autonomic nervous system control? | Automatic functions such as heartbeat | Movements that we choose to make | The language that we speak | The memories that we store
+[a] Which part of the nervous system is active in the fight or flight response? | Sympathetic | Parasympathetic | Somatic | Synaptic
+[p] What are "receptors" on a neuron? | Places where neurotransmitters fit | Gaps where the signals are lost | Muscles that move the neuron | Cells that detect only light
+[p] What does the spinal cord do? | Passes messages between the brain and the body | Stores our long-term memories of events | Pumps blood around the brain | Decides what we should do next
+## amber
+You touch a hot pan. Which neuron sends the first message to the spinal cord? | A sensory neuron | A motor neuron | A relay neuron | A muscle neuron
+Your hand pulls away from the pan. Which neuron sends the message to the muscle? | A motor neuron | A sensory neuron | A relay neuron | A memory neuron
+Why can a signal cross a synapse in one direction only? | Receptors are only on the next neuron | Receptors are on both of the neurons | Chemicals move only downwards | Signals are too heavy to come back
+Before a race, your mouth goes dry and your heart pounds. What is happening? | Fight or flight | Reuptake | Inhibition | Sleep
+Why does your breathing become faster when you're frightened? | To get more oxygen to the muscles | To help the stomach to digest food | To make the pupils become smaller | To slow the blood in your legs
+What would happen if the myelin sheath were damaged? | Signals would travel more slowly | Signals would travel much faster | Signals would turn into hormones | Signals would cross without chemicals
+A drug blocks receptors on the next neuron. What happens? | The message has less effect | The message has more effect | The message moves backwards | The message becomes electrical
+A drug stops reuptake of serotonin. What happens in the synapse? | More serotonin stays in the gap | Less serotonin stays in the gap | Serotonin becomes adrenaline | Serotonin leaves the brain at once
+Which order is right for a reflex? | Sensory neuron, relay neuron, motor neuron | Motor neuron, relay neuron, sensory neuron | Relay neuron, sensory neuron, motor neuron | Sensory neuron, motor neuron, relay neuron
+Which order shows how a message crosses a synapse? | Signal arrives, chemical is released, chemical binds to receptors | Chemical binds to receptors, signal arrives, chemical is released | Chemical is released, reuptake happens, signal arrives at the end | Signal arrives, chemical binds to receptors, chemical is released
+Why might fight or flight be less helpful in modern life? | Many of our worries can't be solved by fighting or running | We never meet any danger that needs a quick reaction | Our bodies no longer release any adrenaline when afraid | We're now able to choose how fast our hearts will beat
+Why was fight or flight useful to our ancestors? | It helped them to survive attacks | It helped them to sleep longer | It helped them to learn to speak | It helped them to digest meals
+What is the job of the CNS when you hear your name? | To make sense of the sound and decide how to respond | To make the sound louder so that the ear can detect it | To send the sound straight to the muscles in the leg | To store the sound in the myelin sheath of a neuron
+Which body change helps you to see danger better? | Pupils become larger | Pupils become smaller | The eyes close | The eyes water
+If a next neuron receives more inhibition than excitation, what will it do? | It won't fire | It will fire faster | It will fire twice | It will turn into a sensory neuron
+Which statement compares the two types of signal? | It's electrical along a neuron and chemical across a synapse | It's chemical along a neuron and electrical across a synapse | It's electrical in the brain and chemical in the spinal cord | It's chemical in the brain and electrical in the muscles
+Which neuron is found only in the CNS? | A relay neuron | A sensory neuron | A motor neuron | None of them
+[a] According to the James-Lange theory, what comes first? | A change in the body | A feeling of fear | A happy thought | A clear memory
+[a] "I'm trembling, so I must be afraid." Which theory is this? | The James-Lange theory | Hebb's theory | Piaget's theory | Gregory's theory
+[a] What does Hebb's theory say about learning? | Neurons that are active together form stronger connections | Neurons that are active together destroy one another | Neurons never change once a person has been born | Neurons change only when a person is asleep
+[p] What does the CNS receive information from? | The senses, by way of sensory nerves | The muscles, by way of motor nerves only | The blood, by way of the myelin | The skin, by way of the hair only
+[p] Low levels of which neurotransmitter have been linked with depression? | Serotonin | Adrenaline | Melatonin | Myelin
+[p] Some neurotransmitter is left in the gap after a message. What can happen to it? | It's broken down or taken back | It's sent to the heart to be used | It changes into a new neuron | It stays there for the rest of life
+## red
+A person has normal feeling in the hand but can't move it. Which neurons are probably damaged? | Motor neurons | Sensory neurons | Relay neurons in the eye | Neurons in the ear
+A person can move a hand but can't feel heat in it. Which neurons are probably damaged? | Sensory neurons | Motor neurons | Neurons to the heart | Neurons to the stomach
+A chemical increases excitation at many synapses. Which effect would you expect? | The person becomes more alert | The person becomes much sleepier | The person loses the myelin sheath | The person has no more synapses
+Why is it an advantage that a reflex doesn't have to wait for the brain? | It makes the reaction faster | It makes the reaction stronger | It makes the reaction painless | It makes the reaction easier to stop
+The same physical changes happen in fear and in excitement. What does this suggest? | We also use the situation to work out what we feel | We never feel any difference between these two emotions | The body doesn't change at all when we feel emotion | Adrenaline is released only when there's real danger
+Why is explaining behaviour only by neurotransmitters called reductionist? | It leaves out thoughts, experience and the situation | It includes too many different causes of behaviour | It says that there's no chemical activity in the brain | It looks at the person as a whole within a society
+Stress lasts for months. Why can fight or flight then become harmful? | The body stays on alert and doesn't recover | The body stops producing adrenaline for ever | The heart becomes too slow to pump any blood | The muscles no longer receive any messages
+Two neurons are linked by a synapse and not joined. What is one advantage? | Signals can be made stronger, weaker or stopped | Signals can move back to where they came from | Signals never need any chemicals to be passed on | Signals always arrive at the same time everywhere
+Why does the body slow down digestion in an emergency? | To send energy and blood to the muscles | To stop the brain from thinking about food | To make the stomach ready for a big meal | To save energy for sleep on the next night
+What would be the best evidence that a neurotransmitter affects mood? | Changing its level in some people but not others changes their mood | People with a low mood say that they've heard of the chemical | One person with a low mood has a low level of it on one day | The chemical is found in the brains of most animals
+## w-green
+D | a synapse | the small gap between two neurons; chemicals carry the message across it
+D | a motor neuron | a nerve cell that carries messages from the central nervous system; to the muscles
+K | how a message is passed across a synapse | electrical signal reaches the end of the neuron; neurotransmitter is released; crosses the gap; fits receptors on the next neuron; excites or inhibits it; the rest is taken back (reuptake)
+X | the difference between excitation and inhibition | excitation makes the next neuron more likely to fire; inhibition makes it less likely
+## w-amber
+A | Yusuf hears footsteps behind him on a dark street. His heart races, and he starts to sweat. ~ what is happening in Yusuf's body. | brain detects danger; adrenaline released; fight or flight; heart beats faster to send blood and oxygen to the muscles; sweat cools him
+A | Mia steps on a pin and lifts her foot at once. ~ how three types of neuron are involved. | sensory neuron carries the pain signal to the spinal cord; relay neuron passes it on; motor neuron sends it to the leg muscle
+X | why the fight or flight response may be a problem today | many modern worries, such as exams, can't be fought or run from; so the body stays under stress
+C2 | A person's heart rate rose from 70 to 105 beats a minute. Calculate the percentage increase. | 35 ÷ 70 × 100 = 50%
+## w-red
+E | the use of brain chemistry to explain behaviour | neurotransmitters, drugs, scientific evidence; Against: reductionist, cause or effect, thoughts and situation; Conclusion
+E | the view that the fight or flight response is still useful today | real danger, sport, quick action; Against: long-term stress, health; Conclusion
+## practice
+D | a sensory neuron | a nerve cell that carries messages from the senses; to the central nervous system
+D | a relay neuron | a nerve cell in the central nervous system; that connects sensory and motor neurons
+D | a neurotransmitter | a chemical that carries messages; across the synapse from one neuron to the next
+D | reuptake | the first neuron takes back neurotransmitter; that is left in the gap
+X | one job of the central nervous system | the brain receives information and makes decisions; the spinal cord passes messages to and from the body
+X | why the pupils become larger in the fight or flight response | more light enters the eye; so the person can see the danger better
+X | how the myelin sheath helps a neuron | it protects the axon; and makes signals travel faster
+X | why messages cross a synapse in one direction only | neurotransmitters are released from the first neuron; receptors are on the next one
+K | the fight or flight response | brain notices danger; adrenaline; heart and breathing faster; blood to muscles; digestion slows; body returns to normal later
+K | the structure of a neuron | cell body with nucleus; dendrites receive signals; axon carries the signal; myelin sheath; terminals at the end
+K | the differences between the three types of neuron | sensory: from senses to CNS; relay: in the CNS, links; motor: from CNS to muscles; length or position
+A | A goalkeeper sees the ball and jumps. ~ how the nervous system makes this possible. | sensory neurons carry information from the eyes; the brain makes a decision; motor neurons carry messages to the muscles
+A | Beth feels sick and shaky before she gives a talk. ~ why, using the fight or flight response. | body sees the talk as a threat; adrenaline; digestion slows, so she feels sick; muscles tense, so she shakes
+A | A dentist injects a drug that stops sensory neurons from sending signals. ~ why the patient feels no pain. | pain signals can't travel to the brain; without them the brain isn't aware of the pain; motor neurons may also be affected
+A | A new medicine keeps more serotonin in the synapse. ~ how it could work. | it blocks reuptake; more serotonin stays in the gap; so more reaches the receptors
+C2 | A signal travels 1.2 metres in 0.02 seconds. Calculate its speed in metres per second. | 1.2 ÷ 0.02; 60 m/s
+C2 | Reaction times were 0.31, 0.27, 0.35 and 0.27 seconds. Calculate the mean. | 1.20 ÷ 4; 0.30 seconds
+C2 | A synapse is about 0.00002 mm wide. Write this in standard form. | 2 × 10⁻⁵ mm (1 mark for 2, 1 for the power)
+E | the use of drugs that affect neurotransmitters to treat psychological problems | change serotonin; quick, evidence; Against: side effects, cause not treated; therapy; Conclusion
+E | biological explanations of emotion | adrenaline, fight or flight; Support: measurable; Against: same changes in different emotions, thoughts, situation; Conclusion
+## cards
+What are the three types of neuron? ~~ Sensory (senses to CNS), relay (inside the CNS), motor (CNS to muscles).
+What makes up the central nervous system? ~~ The brain and the spinal cord.
+How does a message cross a synapse? ~~ Neurotransmitters are released, cross the gap and fit receptors on the next neuron.
+What is the difference between excitation and inhibition? ~~ Excitation makes the next neuron more likely to fire. Inhibition makes it less likely.
+What happens to the body in the fight or flight response? ~~ Adrenaline is released, the heart and breathing speed up, and digestion slows down.
+What is reuptake? ~~ Left-over neurotransmitter is taken back into the first neuron.

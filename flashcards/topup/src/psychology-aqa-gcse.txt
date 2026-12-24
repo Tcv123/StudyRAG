@@ -1,0 +1,547 @@
+deck: Psychology|AQA|gcse
+# AQA GCSE Psychology (8182).
+# Made by scripts/build-course.js from scripts/courses/psychology-aqa-gcse/.
+
+## 1.1
+What are the three processes of memory? ~~ Encoding, storage and retrieval.
+What are the three stores in the multi-store model? ~~ Sensory, short-term and long-term.
+What is the capacity and duration of short-term memory? ~~ 5 to 9 items, for up to about 30 seconds.
+How does information reach long-term memory in the multi-store model? ~~ Through rehearsal.
+What is a weakness of the multi-store model? ~~ It is too simple. For example, there are different kinds of long-term memory.
+What is the difference between anterograde and retrograde amnesia? ~~ Anterograde: can't make new memories. Retrograde: can't recall memories from before the damage.
+What is "episodic" memory? ~~ Memory of events in your life.
+What is "semantic" memory? ~~ Memory of facts and meanings.
+What is "procedural" memory? ~~ Memory of how to do something.
+What is the "primacy effect"? ~~ Remembering the first items in a list best.
+What is "encoding"? ~~ Changing information into a form that can be stored.
+What is "storage" in memory? ~~ Keeping information in the memory.
+What is "retrieval"? ~~ Getting information back out of memory.
+How many stores are there in the multi-store model? ~~ Three.
+Which store receives information from the senses first? ~~ The sensory store.
+What does "capacity" mean in memory? ~~ How much a store can hold.
+What does "duration" mean in memory? ~~ How long information lasts in a store.
+How long can information last in long-term memory? ~~ Up to a lifetime.
+How does information move from short-term to long-term memory in the model? ~~ Through rehearsal.
+How does information move from the sensory store to short-term memory? ~~ By paying attention to it.
+How long does short-term memory last without rehearsal? ~~ Up to about 30 seconds.
+What is "rehearsal"? ~~ Repeating information to keep it in mind.
+How is information mainly encoded in short-term memory? ~~ By sound.
+How is information mainly encoded in long-term memory? ~~ By meaning.
+What is "amnesia"? ~~ Loss of memory.
+What did Murdock (1962) find when people recalled lists of words? ~~ They recalled the first and the last words best.
+Why are the last words in a list recalled well? ~~ They're still in short-term memory.
+Which type of memory lets you ride a bike without thinking? ~~ Procedural.
+Which is a strength of the multi-store model? ~~ Studies show that short-term and long-term memory differ.
+Which is a weakness of the multi-store model? ~~ It is too simple, as there are different kinds of long-term memory.
+
+## 1.2
+What is a schema? ~~ A mental framework of what we know and expect, built from experience.
+What did Bartlett find in the War of the Ghosts study? ~~ People made the story shorter and changed it to fit their own culture.
+What did Bartlett conclude about memory? ~~ It is active and reconstructed. It isn't an exact copy.
+Why are leading questions a problem? ~~ They suggest an answer and can change what a witness remembers.
+What is a weakness of Bartlett's study? ~~ It wasn't standardised, and he judged the changes himself.
+What is a false memory? ~~ A memory of something that didn't happen, or didn't happen in that way.
+What is meant by distortion of memory? ~~ A memory is changed. So it's no longer an accurate record.
+Who carried out the "War of the Ghosts" study? ~~ Bartlett.
+What is "reconstructive memory"? ~~ Building a memory from parts and what we know.
+What is a "schema"? ~~ A mental framework of what we know.
+Where do our schemas come from? ~~ Past experience.
+What was the "War of the Ghosts"? ~~ A Native American folk story.
+Who were the participants in Bartlett's study? ~~ British people.
+What did participants in Bartlett's study have to do? ~~ Read a story and retell it later.
+What happened to the story each time it was retold? ~~ It became shorter and more familiar.
+What is a "leading question"? ~~ A question that hints at an answer.
+What is a "false memory"? ~~ Remembering something that didn't happen.
+What might affect the accuracy of a memory? ~~ What we expect to have happened.
+Which kind of person might recall an event with their own schemas? ~~ Everyone.
+What does "distortion" of a memory mean? ~~ It is changed so that it's no longer accurate.
+Which word describes Bartlett's view of memory? ~~ Active.
+What kind of data did Bartlett mainly collect? ~~ Qualitative.
+What do we use to fill gaps in a memory? ~~ Our schemas and expectations.
+What does "accuracy" of memory mean? ~~ How close it is to what really happened.
+What did Bartlett mean by "effort after meaning"? ~~ We try to make sense of things by fitting them to what we know.
+What is "interference"? ~~ Similar memories get in the way of each other.
+Why did Bartlett use a story from another culture? ~~ It didn't fit the schemas of the participants.
+What is a strength of the theory of reconstructive memory? ~~ It explains why witnesses can make honest mistakes.
+What is another weakness of Bartlett's study? ~~ He judged himself how much the stories had changed.
+Which is a strength of Bartlett's method? ~~ Remembering a story is closer to real life than learning letters.
+
+## 2.1
+What is the difference between sensation and perception? ~~ Sensation detects information. Perception makes sense of it.
+Name four monocular depth cues. ~~ Occlusion, relative size, height in plane and linear perspective.
+What is retinal disparity? ~~ Each eye gets a slightly different image. The brain compares them to judge depth.
+What is size constancy? ~~ We see an object as the same size, although its distance changes.
+What causes the Ponzo illusion? ~~ Sloping lines act as a depth cue, so the upper line seems further away and longer.
+What is an ambiguous figure? Give an example. ~~ A picture with more than one meaning, such as Rubin's vase or the Necker cube.
+What is meant by a monocular depth cue? ~~ Information about distance that needs only one eye. For example, occlusion or relative size.
+What is meant by a binocular depth cue? ~~ Information about distance that needs both eyes. For example, retinal disparity.
+What is "convergence"? ~~ The eyes turn inwards to look at a near object.
+What is "colour constancy"? ~~ We see a colour as the same when the light changes.
+What is "sensation"? ~~ The detection of information by the senses.
+What is "perception"? ~~ How the brain organises and makes sense of information.
+What is a "monocular" depth cue? ~~ A cue that needs only one eye.
+What is a "binocular" depth cue? ~~ A cue that needs both eyes.
+What is "linear perspective"? ~~ Parallel lines seem to meet in the distance.
+What is "occlusion"? ~~ One object covers part of another, so it seems nearer.
+What is "relative size"? ~~ Smaller objects seem to be further away.
+What is "height in plane"? ~~ Objects higher up in the scene seem further away.
+What is a "visual illusion"? ~~ Seeing something in a way that doesn't match reality.
+What is "size constancy"? ~~ We see an object as the same size although its distance changes.
+Which illusion has two lines with arrowheads or fins at the ends? ~~ Müller-Lyer.
+Which illusion has two equal lines between two lines that meet at the top? ~~ Ponzo.
+What do people see in Rubin's vase? ~~ A vase or two faces.
+What does an "ambiguous figure" have? ~~ More than one possible meaning.
+What is an example of a "fiction" illusion? ~~ The Kanizsa triangle.
+What did Gilchrist and Nesberg (1952) study? ~~ Whether hunger affects how bright pictures of food look.
+Which two are binocular cues? ~~ Retinal disparity and convergence.
+What do your eye muscles tell the brain in convergence? ~~ How hard the eyes are working to look at a near object.
+Which cue would NOT help you to see depth in a painting? ~~ Retinal disparity.
+Why does the upper line in the Ponzo illusion look longer? ~~ The brain thinks that it is further away.
+
+## 2.2
+What does Gibson's direct theory say? ~~ The scene gives us enough information to see. We don't need past experience.
+What does Gregory's constructivist theory say? ~~ The brain uses past experience to make a best guess about what we see.
+What is motion parallax? ~~ When we move, near objects seem to pass faster than far ones.
+Which four factors affect perceptual set? ~~ Culture, emotion, motivation and expectation.
+What did Bruner and Minturn find? ~~ People saw an unclear figure as B after letters and as 13 after numbers.
+What is the main weakness of Gibson's theory? ~~ It can't easily explain visual illusions.
+What is meant by expectation, as a factor in perceptual set? ~~ We see what we think will be there. Because of past experience or context.
+What is meant by direct perception? ~~ Seeing without having to use past experience. Because the information from the scene is enough.
+What did Gibson call his theory of perception? ~~ The direct theory.
+What did Gregory call his theory of perception? ~~ The constructivist theory.
+What is an "inference" in perception? ~~ A best guess about what we're seeing.
+What is "motion parallax"? ~~ Near things seem to pass faster than far things.
+What does "nature" mean in the nature and nurture debate? ~~ What we are born with.
+What does "nurture" mean in the nature and nurture debate? ~~ The effect of experience and environment.
+Which side of the debate does Gibson's theory support? ~~ Nature.
+Which side of the debate does Gregory's theory support? ~~ Nurture.
+What is "perceptual set"? ~~ Being ready to see things in a certain way.
+What is "motivation" as a factor in perceptual set? ~~ What we want or need affects what we see.
+What did Bruner and Minturn (1955) study? ~~ How expectation affects perception.
+What could the figure in Bruner and Minturn's study be read as? ~~ B or 13.
+Which factor in perceptual set is about where and how we grew up? ~~ Culture.
+Which factor in perceptual set is about how we feel? ~~ Emotion.
+Which word describes information that is rich enough to use without guessing? ~~ Direct.
+What happened in Gilchrist and Nesberg's study? ~~ People went without food for 20 hours and then adjusted pictures.
+Why did Gilchrist and Nesberg use a control group? ~~ To check that changes were caused by hunger.
+What is a weakness of Gibson's theory? ~~ It can't easily explain why we see illusions.
+What is a weakness of Gregory's theory? ~~ It can't easily explain why people from all cultures see much alike.
+Which is a strength of Gibson's theory? ~~ It was based on real situations, such as landing planes.
+Which is a strength of Gregory's theory? ~~ It explains why illusions trick us.
+Why is Bruner and Minturn's task artificial? ~~ We rarely see an unclear figure for a moment with no context.
+
+## 3.1
+What are Piaget's four stages, in order? ~~ Sensorimotor, pre-operational, concrete operational, formal operational.
+What is object permanence? ~~ Knowing that something still exists when you can't see it.
+What is conservation? ~~ Knowing that the amount stays the same when the appearance changes.
+What is the difference between assimilation and accommodation? ~~ Assimilation adds to a schema. Accommodation changes it or makes a new one.
+What is the main criticism of Piaget's theory? ~~ His tasks were confusing, so he underestimated what children can do.
+What does the brain stem do? ~~ It controls automatic functions, such as breathing and heartbeat.
+Which part of the brain develops first in the womb? ~~ The brain stem.
+What does the thalamus do? ~~ Passes on information from the senses.
+How many stages are there in Piaget's theory? ~~ Four.
+Which is Piaget's first stage? ~~ Sensorimotor.
+What is "object permanence"? ~~ Knowing that something still exists when it can't be seen.
+What is "egocentrism" in Piaget's theory? ~~ Seeing the world only from your own point of view.
+What is "conservation"? ~~ Knowing that amount stays the same when appearance changes.
+What is "assimilation"? ~~ Fitting new information into an existing schema.
+What is "accommodation"? ~~ Changing a schema, or making a new one, to fit new information.
+What is a "schema"? ~~ A mental framework of knowledge.
+What does "nature" mean in development? ~~ The influence of the genes we inherit.
+What does "nurture" mean in development? ~~ The influence of the environment.
+Which part of the brain controls breathing and heartbeat? ~~ The brain stem.
+Which part of the brain helps with balance and coordination? ~~ The cerebellum.
+What did McGarrigle and Donaldson (1974) use in their study? ~~ A "naughty teddy".
+What did the "naughty teddy" study show? ~~ Many children can conserve when the change seems to be an accident.
+What did Hughes (1975) find with the policeman doll? ~~ Most young children could take another person's view.
+What is a weakness of Piaget's theory? ~~ Children may be able to do things earlier than he said.
+Why might Piaget have underestimated children? ~~ His tasks and questions may have confused them.
+What is a strength of Piaget's theory? ~~ It changed the way in which children are taught.
+How might a teacher of six-year-olds use Piaget's ideas? ~~ Let them learn by handling objects.
+How might a teacher of 13-year-olds use Piaget's ideas? ~~ Ask them to think about "what if" questions.
+Which statement about Piaget's stages is right? ~~ Everyone goes through them in the same order.
+Why did Piaget's sample limit his theory? ~~ He often studied his own children and others from similar families.
+
+## 3.2
+What is the difference between a fixed and a growth mindset? ~~ Fixed: ability can't change. Growth: ability improves with effort and good methods.
+What kind of praise does Dweck recommend? ~~ Process praise: praise for effort and strategies, not for being clever.
+What are Willingham's main ideas? ~~ Learn facts, practise until skills are automatic, and don't rely on learning styles.
+Why does practice help, according to Willingham? ~~ The skill becomes automatic, so it takes up less space in working memory.
+What is a weakness of mindset theory? ~~ It may ignore other causes, such as teaching or home life, and effects can be small.
+What does the evidence say about matching learning styles? ~~ There's no good evidence that it helps pupils to learn more.
+What is meant by process praise? ~~ Praise for what a person does, such as effort or strategy. For example, "You found a good method".
+What is meant by person praise? ~~ Praise for what a person is. For example, "You're so clever".
+What is meant by a learning style? ~~ The idea that each person learns best in one way. Such as with words or pictures.
+What is "self-efficacy"? ~~ Belief in your own ability to succeed at a task.
+What is a "verbaliser"? ~~ Someone who prefers to learn with words.
+What is a "visualiser"? ~~ Someone who prefers to learn with pictures.
+Who developed the idea of growth and fixed mindsets? ~~ Carol Dweck.
+What does someone with a "growth mindset" believe? ~~ Ability can be improved with effort.
+What does someone with a "fixed mindset" believe? ~~ Ability is something we're born with and can't change.
+How is someone with a growth mindset likely to react to failure? ~~ Try again in a different way.
+How is someone with a fixed mindset likely to react to a hard task? ~~ Avoid it or give up.
+What does Willingham say makes learning new things easier? ~~ Knowing some facts already.
+What does Willingham say is needed to master a skill? ~~ Practice.
+What does Willingham say about "learning styles"? ~~ There's no good evidence that matching them helps learning.
+What does Dweck say teachers should praise? ~~ Effort.
+What kind of praise says "You're so clever"? ~~ Person praise.
+What kind of praise says "You worked really hard on that"? ~~ Process praise.
+What does "motivation" mean? ~~ The drive to do something.
+Which phrase shows a growth mindset? ~~ "I can't do it yet".
+Which phrase shows a fixed mindset? ~~ "I'll never be good at languages".
+Why does Willingham say that practice should continue after you've got something right? ~~ So that it becomes automatic.
+What does Willingham use to support his theory of learning? ~~ Evidence from scientific studies.
+What might a teacher with a growth mindset say about a low mark? ~~ "Let's see what you could do differently".
+What did studies find about teaching in a pupil's preferred learning style? ~~ It made no real difference to how much they learnt.
+
+## 4.1
+What is the difference between the IV and the DV? ~~ The IV is changed by the researcher. The DV is measured.
+What are the three experimental designs? ~~ Independent groups, repeated measures and matched pairs.
+What is the main problem with repeated measures, and how is it solved? ~~ Order effects. Counterbalancing spreads them equally.
+What is the difference between random and opportunity sampling? ~~ Random: everyone has an equal chance. Opportunity: people who are available.
+Which ethical issues must a researcher consider? ~~ Consent, deception, confidentiality, right to withdraw and protection from harm.
+Why does a researcher control extraneous variables? ~~ They could affect the DV, so it wouldn't be clear that the IV caused the result.
+What is "counterbalancing"? ~~ Changing the order of the conditions between participants.
+What is "systematic" sampling? ~~ Choosing every nth person on a list.
+What is a "hypothesis"? ~~ A testable statement about what will be found.
+What is an "independent variable"? ~~ The variable that the researcher changes.
+What is a "dependent variable"? ~~ The variable that is measured.
+What is a "null hypothesis"? ~~ It predicts no difference or relationship.
+What is an "extraneous variable"? ~~ Something other than the IV that could affect the DV.
+What is a "target population"? ~~ The group of people that the researcher wants to study.
+What is a "sample"? ~~ The people who take part in a study.
+What is "random" sampling? ~~ Everyone has an equal chance of being chosen.
+What is "opportunity" sampling? ~~ Using people who are available at the time.
+What is "stratified" sampling? ~~ Choosing people in the same proportions as in the population.
+What does "representative" mean when talking about a sample? ~~ It is like the target population.
+What is an "independent groups" design? ~~ Different people take part in each condition.
+What is a "repeated measures" design? ~~ The same people take part in every condition.
+What is a "matched pairs" design? ~~ Different people who are alike are put in different conditions.
+What is "informed consent"? ~~ Agreeing to take part after being told about the study.
+What is a "debrief"? ~~ Telling participants about the study afterwards.
+What does the "right to withdraw" mean? ~~ Participants can leave the study at any time.
+What is "confidentiality"? ~~ Keeping participants' personal information private.
+Who writes the ethical guidelines that psychologists in Britain follow? ~~ The British Psychological Society.
+Which is a null hypothesis? ~~ There will be no difference in marks with or without music.
+Which problem is likely in a repeated measures design? ~~ People may do better or worse in the second condition because of the first.
+Which design removes differences between people as a problem? ~~ Repeated measures.
+
+## 4.2
+What are the three types of experiment? ~~ Laboratory, field and natural.
+Why can't a correlation prove a cause? ~~ Another factor could explain the link, or the cause could work the other way round.
+What is the difference between open and closed questions? ~~ Open: own words, qualitative data. Closed: fixed choices, easy to count.
+What is the difference between overt and covert observation? ~~ Overt: people know that they're being watched. Covert: they don't.
+What is the main strength and weakness of a case study? ~~ Strength: rich detail. Weakness: it can't be generalised.
+What is the main strength and weakness of a laboratory experiment? ~~ Strength: control. Weakness: artificial, so people may not behave naturally.
+What is meant by an open question? ~~ A question that people answer in their own words. It gives qualitative data.
+What is meant by a structured interview? ~~ An interview with fixed questions. Everyone is asked the same ones in the same order.
+What is "inter-observer reliability"? ~~ How far two observers agree about what they saw.
+Where does a "laboratory experiment" take place? ~~ In a controlled setting.
+Where does a "field experiment" take place? ~~ In a natural, everyday setting.
+What is a "natural experiment"? ~~ One in which the IV changes without the researcher.
+What is a "case study"? ~~ A detailed study of one person or a small group.
+What is an "interview"? ~~ Asking a person questions face to face or by phone.
+What is a "questionnaire"? ~~ A set of written questions.
+What is a "closed" question? ~~ One with a fixed choice of answers.
+What is an "open" question? ~~ One that people can answer in their own words.
+What is an "observation"? ~~ Watching and recording behaviour.
+What is a "correlation"? ~~ A relationship between two variables.
+What is a "positive" correlation? ~~ As one variable goes up, so does the other.
+What is a "negative" correlation? ~~ As one variable goes up, the other goes down.
+What is a "structured" interview? ~~ The questions are fixed in advance.
+What is an "unstructured" interview? ~~ It is like a conversation, with no fixed questions.
+What is a "covert" observation? ~~ People don't know that they're being watched.
+What is an "overt" observation? ~~ People know that they're being watched.
+What is the main strength of a laboratory experiment? ~~ Good control of variables.
+What is a strength of a questionnaire? ~~ Many people can answer it quickly.
+Which graph is used to show a correlation? ~~ A scatter diagram.
+What is an advantage of a field experiment over a laboratory experiment? ~~ Behaviour is more natural.
+Which method would best show how often pupils really wash their hands? ~~ An observation.
+
+## 4.3
+How do you find the mean, median and mode? ~~ Mean: total ÷ number. Median: middle value in order. Mode: most common value.
+When is the median better than the mean? ~~ When there are extreme scores.
+What is the difference between reliability and validity? ~~ Reliability is consistency. Validity is measuring what you claim to measure.
+What is the difference between a bar chart and a histogram? ~~ A bar chart has gaps and shows categories. A histogram has no gaps and shows continuous data.
+How do you work out a percentage change? ~~ Change ÷ original × 100.
+What is the difference between primary and secondary data? ~~ Primary is collected first-hand. Secondary already exists.
+What is meant by quantitative data? ~~ Data in the form of numbers. For example, test scores.
+What is meant by qualitative data? ~~ Data in the form of words. It describes thoughts, feelings or behaviour.
+What is meant by secondary data? ~~ Data that has already been collected by someone else. Such as official statistics.
+What is meant by the mode? ~~ The value that occurs most often. There can be more than one.
+What is "quantitative" data? ~~ Data in the form of numbers.
+What is "qualitative" data? ~~ Data in the form of words and descriptions.
+What is "primary" data? ~~ Data collected first-hand for this study.
+What is "secondary" data? ~~ Data that someone else has already collected.
+How do you find the mean? ~~ Add all the values and divide by how many there are.
+How do you find the median? ~~ Put the values in order and take the middle one.
+What is the mode? ~~ The most common value.
+How do you find the range? ~~ Take the smallest value away from the largest.
+What does the range tell us? ~~ How spread out the values are.
+Which chart has gaps between the bars? ~~ A bar chart.
+Which graph has no gaps between the bars? ~~ A histogram.
+What is a scatter diagram used for? ~~ Showing a correlation.
+What does "reliability" mean? ~~ How consistent the results are.
+What does "validity" mean? ~~ Whether a study measures what it claims to measure.
+What is 0.25 as a percentage? ~~ 25%.
+What is 3/4 as a decimal? ~~ 0.75.
+What is 4.768 rounded to one decimal place? ~~ 4.8.
+What is 0.0052 in standard form? ~~ 5.2 × 10⁻³.
+What is a "frequency table"? ~~ A table that shows how often each value occurs.
+Why is a histogram used for reaction times? ~~ Time is continuous data.
+
+## 5.1
+What is the difference between conformity and obedience? ~~ Conformity: going along with a group. Obedience: following an order from authority.
+What did Asch find? ~~ People gave the same wrong answer as the group on about a third of the key trials.
+Which social factors affect conformity? ~~ Group size, anonymity and the difficulty of the task.
+What did Milgram find? ~~ 65% of people gave what they believed were shocks up to 450 volts.
+Which social factors make obedience more likely? ~~ A close authority figure, a uniform, a distant victim and others who obey.
+What is an authoritarian personality? ~~ Someone who obeys those with power and looks down on those with less.
+What is meant by an authoritarian personality? ~~ Someone who respects and obeys those with more power. And is hostile to those with less.
+What is meant by a confederate? ~~ An actor who works for the researcher. The real participants don't know this.
+What is an "agentic state"? ~~ Feeling that you're acting for someone else, who is responsible.
+What is an "autonomous state"? ~~ Feeling responsible for your own actions.
+What is "conformity"? ~~ Changing behaviour or views to fit in with a group.
+What is "obedience"? ~~ Following an order from a person in authority.
+Who studied conformity by asking people to compare the length of lines? ~~ Asch.
+Who studied obedience by asking people to give electric shocks? ~~ Milgram.
+What is "majority influence"? ~~ A large group affects how others behave.
+What is an "authority figure"? ~~ Someone who seems to have the right to give orders.
+How many of Milgram's participants went to the highest shock level in the first study? ~~ 65%.
+How strong was the highest shock on Milgram's machine? ~~ 450 volts.
+What does "anonymity" mean? ~~ Other people don't know who you are.
+What is a "social" factor in behaviour? ~~ Something in the situation or the people around you.
+What is a "dispositional" factor in behaviour? ~~ Something about the person, such as personality.
+How many people did Asch find were needed for a strong effect? ~~ A group of about three.
+Which personality is linked to high obedience? ~~ Authoritarian.
+What was Adorno's explanation of obedience? ~~ Strict parents help to form an authoritarian personality.
+What is the "F-scale"? ~~ A questionnaire about authoritarian attitudes.
+Which sentence shows the agentic state? ~~ "I was only following orders".
+Why did conformity rise when the lines were nearly the same length? ~~ People were less sure, so they looked to others.
+What is a weakness of Asch's study? ~~ The task wasn't like conformity in everyday life.
+Why might Asch's results be different today? ~~ People in 1950s America may have been more likely to conform.
+Which ethical issue is the strongest criticism of Milgram's study? ~~ People were deceived and became very upset.
+
+## 5.2
+What is deindividuation? ~~ Losing your sense of being an individual in a group, so you feel less responsible.
+How does anonymity affect crowds? ~~ People can't be identified, so they may feel less responsible for what they do.
+What is social loafing? ~~ Putting in less effort in a group than you would alone.
+Which dispositional factor helps people to resist a crowd? ~~ Morality: strong beliefs about right and wrong.
+What is a weakness of deindividuation theory? ~~ Many crowds are peaceful, because people follow the group's norms.
+What is the difference between prosocial and antisocial behaviour? ~~ Prosocial helps others. Antisocial harms or upsets them.
+What is meant by prosocial behaviour? ~~ Behaviour that helps others. For example, picking up a bag for a stranger.
+What is meant by antisocial behaviour? ~~ Behaviour that harms or upsets others. For example, damaging property.
+What is meant by social loafing? ~~ Putting in less effort when working in a group. Because responsibility is shared.
+What is a "bystander"? ~~ Someone who sees an event but isn't directly involved.
+What is "bystander intervention"? ~~ When someone who sees an emergency helps.
+Who carried out the study of helping on the New York subway? ~~ Piliavin and colleagues.
+What is "deindividuation"? ~~ Losing your sense of being an individual in a crowd.
+What is "prosocial" behaviour? ~~ Behaviour that helps other people.
+What is "antisocial" behaviour? ~~ Behaviour that harms or upsets others.
+What is "collective behaviour"? ~~ The way people act when they're in a group.
+What does "anonymous" mean? ~~ Not known or identified.
+What is "culture"? ~~ The shared ideas, values and customs of a group.
+Which word describes a violent disturbance by a crowd? ~~ A riot.
+What are "morals"? ~~ Beliefs about right and wrong.
+What does a person feel less of when they're deindividuated? ~~ Responsibility for their actions.
+What is a "social norm"? ~~ A rule about how people are expected to behave.
+Why might people in a uniform feel deindividuated? ~~ They look the same as everybody else in the group.
+What surprised the researchers in Piliavin's study? ~~ Large groups didn't help less than small groups.
+How could a teacher reduce social loafing? ~~ Give each student a clear task that will be marked.
+Why are crowds not always antisocial? ~~ People may follow the peaceful norms of the group.
+Which is a weakness of deindividuation as an explanation? ~~ Many crowds are peaceful.
+Who is more likely to resist a crowd's antisocial behaviour? ~~ Someone with strong moral beliefs.
+Which method did researchers mostly use to study a riot after it had happened? ~~ Interviews with people who had been there.
+Why may interviews with rioters be unreliable? ~~ They may not admit what they did.
+
+## 6.1
+What did Piaget say about language and thought? ~~ Thought comes first. Children need to understand an idea before they can use the words.
+What does the Sapir-Whorf hypothesis say? ~~ Language affects the way we think.
+What are the four main functions of animal communication? ~~ Survival, territory, reproduction and food.
+What can human language do that animal communication can't? ~~ Create endless new messages, and talk about the past, the future and plans.
+What did von Frisch discover about bees? ~~ They dance to tell others where food is.
+What is a weakness of cross-cultural studies of language? ~~ Cultures differ in other ways too, so language may not be the cause.
+What is meant by the Sapir-Whorf hypothesis? ~~ The idea that language affects how we think. The strong version says that it controls thought.
+What is meant by territory? ~~ An area that an animal defends against others. For example, by leaving a scent.
+What is meant by the weak version of the Sapir-Whorf hypothesis? ~~ Language influences thought. But doesn't completely control it.
+What is meant by an alarm call? ~~ A sound that warns others of danger. It helps the group to survive.
+What is the "round dance" of bees used for? ~~ To show that food is close to the hive.
+What is the "waggle dance" of bees used for? ~~ To show the direction and distance of food.
+What does "communication" mean? ~~ Passing information from one to another.
+What is a "communication system"? ~~ A way of sending and receiving signals.
+Which animals use a dance to show where food is? ~~ Honeybees.
+Why do animals communicate? ~~ To survive, find mates, food and territory.
+What does a dog do when it "marks its territory"? ~~ Leaves a scent to warn others.
+What is an example of an animal's "mating display"? ~~ A peacock opening its tail.
+What do many animals do to warn others of danger? ~~ Give an alarm call.
+What can humans do with language that animals can't? ~~ Plan future events and discuss them.
+What does "weak" version of the Sapir-Whorf idea say? ~~ Language influences how we think.
+What does "strong" version of the Sapir-Whorf idea say? ~~ Language determines what we're able to think.
+Which is an example of verbal communication? ~~ Speaking on the phone.
+What does "language" mean? ~~ A system of words and rules for sharing meaning.
+Which people were studied for the words they use for colours? ~~ People from different cultures.
+Why might a language have many words for snow? ~~ Snow matters in the daily life of its speakers.
+What would show that thought is possible without words? ~~ A baby solves a simple problem.
+What did von Frisch conclude? ~~ Bees use movements to tell others about food.
+Why is it difficult to test the Sapir-Whorf hypothesis? ~~ People who speak different languages also have different cultures.
+Which is a criticism of the strong version of Sapir-Whorf? ~~ People can think about things that they have no word for.
+
+## 6.2
+What is non-verbal communication? ~~ Passing on information without words, such as with eye contact or posture.
+What are three functions of eye contact? ~~ Regulating conversation, showing attraction and expressing emotion.
+What is postural echo, and what does it show? ~~ Copying another person's posture. It usually shows that people like each other.
+Which three factors affect personal space? ~~ Culture, status and gender.
+What did Darwin say about non-verbal behaviour? ~~ It evolved, because it helped animals and people to survive.
+What evidence suggests that expressions are innate? ~~ Babies and people blind from birth make the same expressions as others.
+What is meant by innate behaviour? ~~ Behaviour that we're born with. So it doesn't need to be learnt.
+What does "pupil dilation" mean? ~~ The pupils of the eyes become larger.
+What are "emoticons"? ~~ Faces made of symbols, used in messages.
+What is "non-verbal communication"? ~~ Passing on information without words.
+What is "verbal communication"? ~~ Communication with words.
+What is "personal space"? ~~ The area around us that we like to keep clear.
+What is an "open posture"? ~~ Arms and legs aren't crossed.
+What is a "closed posture"? ~~ Arms or legs are crossed.
+What is "postural echo"? ~~ Copying the way another person sits or stands.
+What is "touch" an example of? ~~ Non-verbal communication.
+What does eye contact often help people to do in a conversation? ~~ Know when it's their turn to speak.
+What does postural echo usually show? ~~ That people like each other.
+Who suggested that some non-verbal behaviour has evolved? ~~ Darwin.
+What does "innate" mean? ~~ Present from birth.
+What does "evolved" mean? ~~ Developed over many generations because it helped survival.
+Which facial expression do newborn babies who can't see also make? ~~ A smile.
+Which factor can affect how much personal space we want? ~~ Culture.
+What is a "gesture"? ~~ A movement of the hands or body that has a meaning.
+What does "status" mean? ~~ A person's position or importance in a group.
+What did Yuki find about Japanese participants? ~~ They judged emotion mainly from the eyes.
+What did Yuki find about American participants? ~~ They judged emotion mainly from the mouth.
+Why do larger pupils make a face seem more attractive? ~~ They can be a sign of interest.
+Which finding supports the view that expressions are innate? ~~ People blind from birth smile and frown like others do.
+Which finding supports the view that non-verbal behaviour is learnt? ~~ Different cultures use different gestures and distances.
+
+## 7.1
+What are the three types of neuron? ~~ Sensory (senses to CNS), relay (inside the CNS), motor (CNS to muscles).
+What makes up the central nervous system? ~~ The brain and the spinal cord.
+How does a message cross a synapse? ~~ Neurotransmitters are released, cross the gap and fit receptors on the next neuron.
+What is the difference between excitation and inhibition? ~~ Excitation makes the next neuron more likely to fire. Inhibition makes it less likely.
+What happens to the body in the fight or flight response? ~~ Adrenaline is released, the heart and breathing speed up, and digestion slows down.
+What is reuptake? ~~ Left-over neurotransmitter is taken back into the first neuron.
+What is meant by a motor neuron? ~~ A nerve cell that carries messages from the central nervous system. To the muscles.
+What is meant by a sensory neuron? ~~ A nerve cell that carries messages from the senses. To the central nervous system.
+What is meant by a relay neuron? ~~ A nerve cell in the central nervous system. That connects sensory and motor neurons.
+What is meant by a neurotransmitter? ~~ A chemical that carries messages. Across the synapse from one neuron to the next.
+What does the autonomic nervous system control? ~~ Automatic functions such as heartbeat.
+Which part of the nervous system is active in the fight or flight response? ~~ Sympathetic.
+What are the two parts of the central nervous system? ~~ The brain and the spinal cord.
+What does "CNS" stand for? ~~ Central nervous system.
+What is a "neuron"? ~~ A nerve cell that carries messages.
+What does a sensory neuron do? ~~ Carries messages from the senses to the CNS.
+What does a motor neuron do? ~~ Carries messages from the CNS to the muscles.
+What does a relay neuron do? ~~ Connects sensory and motor neurons.
+What is a "synapse"? ~~ A tiny gap between two neurons.
+What are "neurotransmitters"? ~~ Chemicals that carry messages across a synapse.
+What does the axon do? ~~ Carries the electrical signal along the neuron.
+What do dendrites do? ~~ Receive signals from other neurons.
+What is the myelin sheath? ~~ A fatty layer that helps signals to travel faster.
+What happens in the "fight or flight" response? ~~ The body prepares to face danger or to run away.
+Which hormone is released in the fight or flight response? ~~ Adrenaline.
+What happens to the heart in the fight or flight response? ~~ It beats faster.
+What happens to digestion in the fight or flight response? ~~ It slows down.
+What does "excitation" at a synapse do? ~~ Makes the next neuron more likely to fire.
+What does "inhibition" at a synapse do? ~~ Makes the next neuron less likely to fire.
+What is "reuptake"? ~~ Neurotransmitters are taken back into the first neuron.
+
+## 7.2
+What are the four lobes of the brain and their main jobs? ~~ Frontal: planning, movement. Parietal: touch. Temporal: hearing. Occipital: vision.
+What does the cerebellum do? ~~ It controls balance and coordination.
+What is localisation of function? ~~ The idea that certain areas of the brain have certain jobs.
+Which side of the body does each hemisphere control? ~~ The opposite side.
+What is a stroke? ~~ The blood supply to part of the brain is cut off, so brain cells die.
+What is a weakness of case studies of brain damage? ~~ Each injury is different, and we may not know what the person was like before.
+What is meant by the cerebellum? ~~ A part of the brain at the back and below the cortex. It controls balance and coordination.
+What is meant by the frontal lobe? ~~ The front part of the brain. Which controls planning, decisions and movement.
+What is meant by the occipital lobe? ~~ The area at the back of the brain. Which processes what we see.
+What is meant by Broca's area? ~~ An area in the left frontal lobe. Which controls speech production.
+What does an fMRI scan show? ~~ Which brain areas are active, using blood oxygen.
+What is injected before a PET scan? ~~ A radioactive substance.
+What is the frontal lobe mainly responsible for? ~~ Planning, decisions and movement.
+What is the occipital lobe mainly responsible for? ~~ Vision.
+What is the temporal lobe mainly responsible for? ~~ Hearing and understanding language.
+What is the parietal lobe mainly responsible for? ~~ Touch and other body senses.
+Where in the brain is the occipital lobe? ~~ At the back.
+Where in the brain is the frontal lobe? ~~ At the front.
+What does "localisation of function" mean? ~~ Certain areas of the brain have certain jobs.
+What is a "stroke"? ~~ The blood supply to part of the brain is cut off.
+What is "neurological damage"? ~~ Damage to the brain or nervous system.
+Which side of the body does the left motor area control? ~~ The right side.
+Where are the main language areas in most people? ~~ In the left hemisphere.
+What does Broca's area control? ~~ Producing speech.
+What happens to a person with damage to Broca's area? ~~ They find it hard to speak.
+What might damage to the visual area cause? ~~ Problems with sight.
+What might damage to the motor area cause? ~~ Difficulty in moving.
+What is the outer layer of the brain called? ~~ The cortex.
+What did Tulving's "gold" study compare? ~~ Episodic and semantic memory.
+What did Penfield do to patients during operations? ~~ Stimulated parts of the brain with a weak electric current.
+
+## 8.1
+What is the difference between unipolar and bipolar depression? ~~ Unipolar: low mood only. Bipolar: low mood and periods of mania.
+What does the biological explanation of depression say? ~~ Genes and a low level of serotonin can lead to depression.
+What does the psychological explanation of depression say? ~~ Negative, unrealistic thinking leads to low mood.
+How do SSRIs work? ~~ They block the reuptake of serotonin, so more stays in the synapse.
+How does CBT work? ~~ It helps people to notice, challenge and replace negative thoughts, and to change what they do.
+What is a strength and a weakness of CBT? ~~ Strength: skills last. Weakness: it needs time and effort.
+What is meant by unipolar depression? ~~ A mental illness with low mood and loss of energy or interest. Without periods of mania.
+What is meant by bipolar depression? ~~ A mental illness in which a person has periods of low mood. And periods of extremely high mood (mania).
+What is meant by cognitive behaviour therapy? ~~ A talking therapy. That helps people to change negative thoughts and behaviour.
+What is meant by an antidepressant? ~~ A medicine used to treat depression. Often by changing the level of serotonin.
+What is a "negative schema"? ~~ A mental framework that makes us see ourselves badly.
+What are "attributions"? ~~ The reasons we give for what happens to us.
+What is "unipolar" depression? ~~ Low mood without periods of extreme high mood.
+What is "bipolar" depression? ~~ Periods of low mood and periods of extreme high mood.
+What is "mania"? ~~ A period of extremely high mood and energy.
+What does "CBT" stand for? ~~ Cognitive behaviour therapy.
+What does CBT try to change? ~~ Negative thoughts and behaviour.
+What are "antidepressants"? ~~ Medicines that are used to treat depression.
+What do SSRIs do? ~~ Keep more serotonin in the synapse.
+Which neurotransmitter is most often linked with depression? ~~ Serotonin.
+What does the "nature" explanation of depression focus on? ~~ Biology, such as genes and brain chemistry.
+What does the "nurture" explanation of depression focus on? ~~ Experiences, such as how we've learnt to think.
+What does "diagnosis" mean? ~~ Deciding which illness a person has.
+What does the "ICD" help doctors to do? ~~ Diagnose illnesses using lists of symptoms.
+What does "stigma" mean? ~~ Negative attitudes towards people with a problem.
+What is a "symptom"? ~~ A sign that someone may have an illness.
+What does "genetic" mean? ~~ Passed on through genes.
+What does "faulty thinking" mean in explanations of depression? ~~ Seeing things in an unrealistic, negative way.
+What did Wiles and colleagues (2013) find? ~~ Adding CBT to the usual treatment helped more people.
+Which model describes mental health as more than not being ill? ~~ Jahoda's features of positive mental health.
+
+## 8.2
+What is addiction? ~~ A strong need to keep using something or doing something, although it causes harm.
+What is the difference between tolerance and withdrawal? ~~ Tolerance: needing more for the same effect. Withdrawal: unpleasant symptoms when you stop.
+What is the biological explanation of addiction? ~~ Some people inherit genes that give them a greater risk.
+How can other people lead someone to addiction? ~~ Through peer influence and role models: we copy them and want to fit in.
+How does CBT help people with an addiction? ~~ It finds triggers and thoughts, and teaches ways to cope with them.
+Why do some people relapse? ~~ Triggers, such as places or friends, bring back the craving.
+What does "aversion therapy" do? ~~ Links the substance with something unpleasant.
+What are "12-step" programmes? ~~ Self-help groups in which people support each other.
+What is "addiction"? ~~ A strong need to keep doing something in spite of harm.
+What is "dependence"? ~~ Needing a substance in order to feel normal.
+What is "withdrawal"? ~~ Unpleasant symptoms when a person stops using a substance.
+What is "tolerance"? ~~ Needing more of a substance to get the same effect.
+What can people be addicted to? ~~ Substances and behaviours.
+What does "misuse" of a substance mean? ~~ Using it in a harmful way or not following the rules.
+What does "peer influence" mean? ~~ The effect of people of your own age.
+What does "genetic vulnerability" mean? ~~ Inheriting a greater risk of a problem.
+Which treatment tries to change the thoughts that lead to addiction? ~~ CBT.
+What is a "trigger"? ~~ Something that makes a person want the drug.
+What does "reinforcement" mean? ~~ Something that makes a behaviour more likely.
+Which factor in addiction belongs to "nature"? ~~ Genes.
+Which factor in addiction belongs to "nurture"? ~~ Friends who use the substance.
+Who are likely to share the most genes? ~~ Identical twins.
+What is a "craving"? ~~ A very strong wish for something.
+How may addiction affect a person's money? ~~ They may spend too much on the substance.
+What does "relapse" mean in addiction? ~~ Going back to the addiction after stopping.
+What did Kaij (1960) study? ~~ Alcohol misuse in pairs of twins.
+What is a criticism of aversion therapy? ~~ It is unpleasant, and the effects may not last.
+What is an advantage of self-help groups? ~~ They're free, and members understand each other.
+When Bo stops smoking, he feels irritable and can't sleep. What is this? ~~ Withdrawal.
+Why can't genes be the whole explanation for addiction? ~~ Many people with the same genes don't become addicted.

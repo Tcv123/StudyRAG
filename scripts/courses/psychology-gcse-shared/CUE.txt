@@ -1,0 +1,102 @@
+# Sensation, depth cues, constancies, illusions (a p)
+## green
+What is "sensation"? | The detection of information by the senses | The meaning that the brain gives to information | The storage of information in long-term memory | The feeling of being excited or frightened
+What is "perception"? | How the brain organises and makes sense of information | How light enters the eye and reaches the back of it | How the body reacts when it senses a danger | How information is stored in short-term memory
+What is a "monocular" depth cue? | A cue that needs only one eye | A cue that needs both eyes | A cue that works only in the dark | A cue that comes from sound
+What is a "binocular" depth cue? | A cue that needs both eyes | A cue that needs only one eye | A cue that is seen in paintings | A cue that comes from touch
+Which of these is a binocular depth cue? | Retinal disparity | Linear perspective | Occlusion | Relative size
+Which of these is a monocular depth cue? | Occlusion | Convergence | Retinal disparity | Eye contact
+What is "linear perspective"? | Parallel lines seem to meet in the distance | Near objects seem to be smaller than far ones | Each of our eyes gets a different picture | One object covers part of another object
+What is "occlusion"? | One object covers part of another, so it seems nearer | One object is brighter than another, so it seems nearer | Both eyes turn inwards when we look at an object | Parallel lines come together as they go into the distance
+What is "relative size"? | Smaller objects seem to be further away | Smaller objects seem to be nearer to us | Smaller objects seem to move more quickly | Smaller objects seem to be brighter
+What is "height in plane"? | Objects higher up in the scene seem further away | Objects higher up in the scene seem much nearer | Tall objects always seem to be close to us | Short objects always seem to be moving
+What is a "visual illusion"? | Seeing something in a way that doesn't match reality | Seeing something that is too small for others to see | Losing the sight in one eye after an accident at work | Dreaming about something that happened on the same day
+What is "size constancy"? | We see an object as the same size although its distance changes | We see an object as smaller whenever it moves further away | We see all objects as if they were exactly the same size | We see an object as larger when its colour is bright
+Which illusion has two lines with arrowheads or fins at the ends? | Müller-Lyer | Ponzo | Rubin's vase | Necker cube
+Which illusion has two equal lines between two lines that meet at the top? | Ponzo | Müller-Lyer | Kanizsa triangle | Rubin's vase
+What do people see in Rubin's vase? | A vase or two faces | A cube from two angles | A triangle with no edges | A room with a giant in it
+What does an "ambiguous figure" have? | More than one possible meaning | No meaning for anyone | Only one correct meaning | A meaning that is written below it
+What is an example of a "fiction" illusion? | The Kanizsa triangle | The Müller-Lyer lines | The Ponzo lines | The Ames Room
+In the Kanizsa triangle, what do people see? | A triangle that isn't really drawn | A triangle that turns into a face | A triangle that seems to be moving | A triangle that is much too large
+Where are the images that reach our eyes formed? | On the retina | On the eyelid | In the ear | In the spinal cord
+[a] What is "convergence"? | The eyes turn inwards to look at a near object | The eyes close when there is a very bright light | One eye sees much further than the other eye | Two parallel lines seem to meet far away
+[a] What is "colour constancy"? | We see a colour as the same when the light changes | We see every object as if it had the same colour | We see colours more clearly in a very dark room | We see bright colours as being much further away
+[p] What is a "texture gradient"? | Surfaces look finer and less detailed further away | Surfaces look rougher when they are far from us | Surfaces feel smooth to touch when they are warm | Surfaces change colour when the light goes out
+[p] What is "stereopsis"? | Using two slightly different images to see depth | Using one eye to see a picture that has no depth | Seeing an object in the same colour in any light | Hearing a sound and knowing where it comes from
+[p] What is "shape constancy"? | We see an object as the same shape from any angle | We see an object as a new shape from every angle | We see all of the objects around us as round | We see shapes only when both eyes are open
+## amber
+Railway lines seem to meet far away. Which cue is this? | Linear perspective | Retinal disparity | Occlusion | Convergence
+In a photo, a tree hides part of a house. Which cue tells you that the tree is nearer? | Occlusion | Height in plane | Linear perspective | Convergence
+Hold a finger near your nose and close one eye, then the other. The finger seems to jump. What does this show? | Retinal disparity | Size constancy | Linear perspective | Relative size
+A friend walks away from you. She doesn't seem to shrink. What explains this? | Size constancy | Colour constancy | An ambiguous figure | Occlusion
+Which cue would NOT help you to see depth in a painting? | Retinal disparity | Relative size | Occlusion | Height in plane
+Why does the upper line in the Ponzo illusion look longer? | The brain thinks that it is further away | The brain thinks that it is much nearer | It really is longer when it's measured | It is drawn in a brighter colour
+How do some psychologists explain the Müller-Lyer illusion? | The fins look like the corners of rooms or buildings | The fins look like the arrows that are used on roads | The lines are drawn at different distances from us | The lines are really different when they're measured
+Why does the Ames Room trick people? | They think that it is a normal, rectangular room | They think that everyone in the room is the same age | They can see clearly that its floor and walls slope | They look at it with both eyes from every side
+Which type of illusion is the Necker cube? | Ambiguous figure | Fiction | Size constancy | Distance cue
+Why do illusions interest psychologists? | They show how the brain interprets information | They show that the eyes are damaged by light | They show that everyone sees the world exactly as it is | They show that memory has three different stores
+How is sensation different from perception? | Sensation detects information; perception gives it meaning | Sensation gives information meaning; perception detects it | Sensation happens in the brain; perception happens in the eye | Sensation needs past experience; perception needs only light
+Why does having two eyes help us to judge distance? | Each eye gets a slightly different view, which the brain compares | Each eye gets exactly the same view, which the brain then ignores | One eye sees colour while the other eye sees only the movement | One eye looks at near objects while the other looks at far ones
+A driver sees two cars. One looks higher up in her view and smaller. What will she think? | It is further away | It is nearer to her | It is moving faster | It is a toy car
+A white shirt looks white in red evening light. What is this? | Colour constancy | Size constancy | Retinal disparity | A fiction illusion
+You look at a door as it opens. The image on your eye becomes narrower, but you still see a rectangle. What is this? | Shape constancy | Colour constancy | Relative size | Convergence
+You see one object as a duck, then as a rabbit. What has changed? | The brain's interpretation | The image on the page | The light in the room | The size of the retina
+Which statement about the constancies is right? | They keep our view of the world stable | They make the world seem to change all the time | They work only when we look at pictures | They stop us from making any mistakes
+[a] What did Gilchrist and Nesberg (1952) study? | Whether hunger affects how bright pictures of food look | Whether age affects how large pictures of food look | Whether sleep affects how many pictures people recall | Whether praise affects how carefully people draw
+[a] Which two are binocular cues? | Retinal disparity and convergence | Relative size and occlusion | Linear perspective and convergence | Height in plane and retinal disparity
+[a] What do your eye muscles tell the brain in convergence? | How hard the eyes are working to look at a near object | How bright the light is in the room where you are | How many objects there are in the whole scene | How old the object is that you are looking at
+[p] What did Haber and Levin (2001) find about judging size? | People judged familiar objects of a fixed size best | People judged objects with no fixed size the best | People judged every object equally badly | People judged objects only by their colour
+[p] Which cue is at work when pebbles near you look clear, but those far away look like a smooth surface? | Texture gradient | Occlusion | Stereopsis | Convergence
+[p] What does stereopsis depend on? | The difference between the two eyes' images | The size of the object that is nearest to us | The brightness of the light in the room | The colour of the object and of its background
+## red
+A person who has lost the sight of one eye can still drive safely. What does this suggest? | Monocular cues give a lot of information about depth | Binocular cues give no information about depth at all | Depth is judged from sound and not from sight | Depth can't be judged without two working eyes
+Knowing that the Müller-Lyer lines are equal doesn't stop the illusion. What does this suggest? | Some perception is automatic and not under our control | All perception depends on what we've learnt at school | The lines must be measured wrongly by most people | The eyes send no information about length to the brain
+People from places with few square buildings are often less affected by the Müller-Lyer illusion. What does this support? | Experience affects perception | Perception is fixed at birth | Illusions are caused by poor sight | Everyone sees in the same way
+In a film set, small models are placed high up in the background. Why do they look like distant full-size houses? | Relative size and height in plane both suggest distance | Retinal disparity and convergence both suggest distance | Colour constancy and occlusion make them look nearer | Shape constancy and stereopsis make them look flat
+Why might laboratory studies of illusions tell us little about everyday seeing? | We usually move around and see real objects from many angles | We usually see flat drawings from one place without moving | We usually have less light in everyday life than in a study | We usually look at objects with only one eye at a time
+Which finding best supports the idea that size constancy helps to cause the Ponzo illusion? | The illusion is weaker when the sloping lines are taken away | The illusion is stronger when the sloping lines are taken away | The illusion stays the same if both lines are drawn in red | The illusion stays the same if it's shown to a different person
+A painter wants a road to look as if it goes far into the distance. Which set of cues would work? | Converging lines, smaller cars and cars higher up | Converging eyes, larger cars and cars lower down | Parallel lines, equal cars and cars at one height | Retinal disparity, bright cars and no overlapping
+How are ambiguous figures and fictions different? | Ambiguous figures can be seen in two ways; fictions make us see what isn't there | Ambiguous figures make us see what isn't there; fictions can be seen in two ways | Ambiguous figures are always in colour; fictions are always in black and white | Ambiguous figures need both eyes to work; fictions can be seen with one eye only
+What would happen to size constancy if all the cues to distance were removed? | We'd judge size more from the size of the image on the retina | We'd judge size perfectly, as we wouldn't have distractions | We'd no longer be able to see any objects in front of us | We'd see every object as larger than it had been before
+Why is "seeing is believing" a poor guide? | The brain interprets what we see and may be wrong | The eye takes a perfect picture of everything we see | The brain has no part in the way we see things | The eye can see only things that we have seen before
+## w-green
+D | perception | how the brain organises and interprets information from the senses; so that it has meaning
+D | a monocular depth cue | information about distance that needs only one eye; for example, occlusion or relative size
+K | two monocular depth cues | occlusion: a nearer object covers part of a further one; relative size: smaller objects seem further away; also height in plane and linear perspective
+X | the difference between sensation and perception | sensation is detecting information through the senses; perception is making sense of it in the brain
+## w-amber
+A | Zara takes a photograph of a long, straight road. In the photo, the sides of the road seem to meet, and a lorry covers part of a bridge. ~ how Zara can judge depth from the photo. | linear perspective: lines come together in the distance; occlusion: the lorry covers the bridge, so it is nearer; both are monocular cues, so they work in a flat picture
+A | Callum sees two lines of equal length between two railway lines in a drawing. He is sure that the upper one is longer. ~ why Callum is wrong. | this is the Ponzo illusion; the sloping lines are a depth cue; the upper line seems further away; size constancy makes the brain see it as longer
+X | how retinal disparity helps us to see depth | each eye gets a slightly different image; the brain compares them: the bigger the difference, the nearer the object
+C2 | 24 of 32 people said that the upper line in the Ponzo illusion was longer. Calculate the percentage. | 24 ÷ 32 = 0.75; 75%
+## w-red
+E | the idea that visual illusions tell us how perception works | show brain interprets; depth cues and constancy; ambiguous figures; Against: artificial, flat drawings; explanations disagree; culture; Conclusion: useful but not the whole picture
+E | the importance of binocular depth cues in judging distance | retinal disparity, convergence or stereopsis; best at near distances; Against: monocular cues work in pictures and for people with one eye; Conclusion: both, depends on distance
+## practice
+D | sensation | the detection of information by the sense organs; for example, light entering the eye
+D | a binocular depth cue | information about distance that needs both eyes; for example, retinal disparity
+D | occlusion | when one object covers part of another; the one that is covered seems further away
+D | size constancy | seeing an object as the same size; even when its image on the retina changes with distance
+D | an ambiguous figure | a picture that can be seen in more than one way; for example, Rubin's vase
+X | how relative size shows depth in a picture | smaller objects make a smaller image; so the brain judges that they're further away
+X | how height in plane shows depth | objects higher up in the scene seem further away; those lower down seem nearer
+X | why retinal disparity can't show depth in a photograph | a photograph is flat; so both eyes receive the same information about the objects in it
+X | what the Kanizsa triangle shows about perception | people see a triangle that isn't drawn; so the brain fills in missing information
+K | the Müller-Lyer illusion and one explanation of it | two lines of equal length have fins that point in or out; the line with outward fins looks longer; it looks like the inside corner of a room; the brain sees it as further away and so as longer
+K | the Ames Room illusion | the room looks normal through a peephole; really its floor and walls slope; one person is further away; people assume that it's rectangular; so one person seems to be a giant
+A | A child draws a picture in which all the houses are the same size and on the same line. ~ how the child could add depth. | draw some houses smaller (relative size); draw them higher up (height in plane); let one cover another (occlusion)
+A | Ella watches a bus drive away. Its image on her retina becomes tiny, but she doesn't think that the bus is shrinking. ~ why. | this is size constancy; the brain uses distance cues; it allows for the distance, so the bus seems the same size
+A | Ravi sees two faces in a drawing. His sister sees a vase. ~ why they see different things. | it's an ambiguous figure (Rubin's vase); the image has two meanings; the brain can choose only one at a time; each focuses on a different part
+A | A pilot who can use only one eye lands a plane safely. ~ how the pilot judges distance. | monocular cues; for example, the sides of the runway come together (linear perspective); size of buildings; height in plane
+C2 | People guessed that a 10 cm line was 12 cm, 11 cm, 13 cm and 12 cm long. Calculate the mean guess. | 12 + 11 + 13 + 12 = 48; 48 ÷ 4 = 12 cm
+C2 | A 20 cm line was judged to be 25 cm long. Calculate the percentage increase. | 25 − 20 = 5; 5 ÷ 20 × 100 = 25%
+C2 | 45 people looked at Rubin's vase. 27 saw the vase first. Give the ratio of vase to faces in its simplest form. | 45 − 27 = 18; 27 : 18 = 3 : 2
+E | the explanation of visual illusions as mistakes in size constancy | Ponzo and Müller-Lyer; depth cues are misread; Support: culture findings; Against: effect stays with other shapes; doesn't explain ambiguous figures or fictions; Conclusion: explains some
+E | the view that monocular cues are enough to see depth | many cues, art, people with one eye; Against: binocular cues more exact for near objects; Conclusion: enough for many tasks, but both is best
+## cards
+What is the difference between sensation and perception? ~~ Sensation detects information. Perception makes sense of it.
+Name four monocular depth cues. ~~ Occlusion, relative size, height in plane and linear perspective.
+What is retinal disparity? ~~ Each eye gets a slightly different image. The brain compares them to judge depth.
+What is size constancy? ~~ We see an object as the same size, although its distance changes.
+What causes the Ponzo illusion? ~~ Sloping lines act as a depth cue, so the upper line seems further away and longer.
+What is an ambiguous figure? Give an example. ~~ A picture with more than one meaning, such as Rubin's vase or the Necker cube.

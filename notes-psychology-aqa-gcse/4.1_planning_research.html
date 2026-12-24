@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.1 — Planning Research</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Planning Research</h1>
+<p class="spec-ref">AQA GCSE Psychology (8182) &mdash; Paper 1: Research methods (also tested on Paper 2)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Psychologists test ideas with <strong>research</strong>. This topic shows how to <strong>plan</strong> a study: what to predict, who to test, how to be fair and how to treat people well.</p>
+
+<p>Research methods are tested on <strong>both</strong> papers, and they bring in many marks. You may be asked to <strong>design</strong> a study of your own.</p>
+
+<h2>1. Aims and hypotheses</h2>
+
+<ul>
+    <li>The <strong>aim</strong> says what the study is trying to <strong>find out</strong>.</li>
+    <li>The <strong>hypothesis</strong> is a <strong>testable</strong> statement that predicts the result.</li>
+</ul>
+
+<table>
+    <tr><th>Type</th><th>What it predicts</th><th>Example</th></tr>
+    <tr><td><strong>Alternative</strong></td><td>There <strong>will be</strong> a difference or relationship</td><td>People recall more words in silence than with music</td></tr>
+    <tr><td><strong>Null</strong></td><td>There will be <strong>no</strong> difference or relationship</td><td>There will be no difference in the number of words recalled in silence and with music</td></tr>
+</table>
+
+<div class="exam-tip">A good hypothesis names <strong>both</strong> conditions of the IV and says exactly how the DV is <strong>measured</strong>.</div>
+
+<h2>2. Variables</h2>
+
+<table>
+    <tr><th>Variable</th><th>Meaning</th><th>In a study of music and memory</th></tr>
+    <tr><td><strong>Independent (IV)</strong></td><td>What the researcher <strong>changes</strong></td><td>Music or silence</td></tr>
+    <tr><td><strong>Dependent (DV)</strong></td><td>What is <strong>measured</strong></td><td>Number of words recalled out of 20</td></tr>
+    <tr><td><strong>Extraneous</strong></td><td>Anything <strong>else</strong> that could affect the DV</td><td>Noise outside, tiredness, time of day</td></tr>
+</table>
+
+<p>If extraneous variables aren't <strong>controlled</strong>, we can't be sure that the IV caused the result. Researchers use:</p>
+
+<ul>
+    <li><strong>standardised procedures</strong>: the same instructions, place and time for everyone</li>
+    <li><strong>random allocation</strong>: chance decides who goes into which group.</li>
+</ul>
+
+<h2>3. Sampling</h2>
+
+<p>The <strong>target population</strong> is the group that you want to study. The <strong>sample</strong> is the group of people who <strong>take part</strong>.</p>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Random</strong></td><td>Everyone has an <strong>equal chance</strong>: names from a hat or a computer</td><td><strong>No bias</strong> by the researcher</td><td>Takes time and needs a full list</td></tr>
+    <tr><td><strong>Opportunity</strong></td><td>People who are <strong>available</strong></td><td><strong>Quick</strong> and easy</td><td>May not be <strong>representative</strong></td></tr>
+    <tr><td><strong>Stratified</strong></td><td>Same <strong>proportions</strong> as the population</td><td>Very <strong>representative</strong></td><td>Takes a lot of <strong>time</strong></td></tr>
+    <tr><td><strong>Systematic</strong></td><td>Every <strong>nth</strong> person on a list</td><td><strong>No choice</strong> by the researcher</td><td>Could still be unusual by chance</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Generalising</strong> means saying that the results are true for people outside the sample. We can do this only if the sample is <strong>representative</strong>.
+</div>
+
+<h3>Working out a stratified sample</h3>
+
+<p>A school has 120 pupils in Year 10 and 80 in Year 11. You need a sample of <strong>20</strong>.</p>
+
+<ol>
+    <li>Total: 120 + 80 = <strong>200</strong></li>
+    <li>Year 10: 120 ÷ 200 = <strong>0.6</strong>, and 0.6 × 20 = <strong>12</strong></li>
+    <li>Year 11: 80 ÷ 200 = <strong>0.4</strong>, and 0.4 × 20 = <strong>8</strong></li>
+</ol>
+
+<h2>4. Experimental designs</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Three experimental designs" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pg_des" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Independent groups</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Different people</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">in each condition</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Repeated measures</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">The same people</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">in each condition</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Matched pairs</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Different people,</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">paired as alike</text>
+</svg></div>
+
+<table>
+    <tr><th>Design</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Independent groups</strong></td><td>No <strong>order effects</strong></td><td><strong>Differences</strong> between the people may affect the result</td></tr>
+    <tr><td><strong>Repeated measures</strong></td><td>No differences between people; <strong>fewer</strong> people needed</td><td><strong>Order effects</strong>: people may get tired, bored or better with practice</td></tr>
+    <tr><td><strong>Matched pairs</strong></td><td>No order effects and <strong>fewer</strong> differences</td><td>Finding pairs takes <strong>time</strong>, and they're never exactly alike</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Counterbalancing</strong>: half of the people do condition A first, and half do condition B first. This <strong>spreads</strong> order effects equally.
+</div>
+
+<h2>5. Ethics</h2>
+
+<p>The <strong>British Psychological Society</strong> (BPS) publishes guidelines for researchers.</p>
+
+<table>
+    <tr><th>Issue</th><th>What it means</th><th>How to deal with it</th></tr>
+    <tr><td><strong>Informed consent</strong></td><td>People agree <strong>after</strong> they know what will happen</td><td>Consent form; <strong>parents</strong> agree for under-16s</td></tr>
+    <tr><td><strong>Deception</strong></td><td>People are <strong>misled</strong></td><td>Avoid it if you can; <strong>debrief</strong> afterwards</td></tr>
+    <tr><td><strong>Right to withdraw</strong></td><td>People can <strong>leave</strong> at any time</td><td>Tell them at the start, and remind them</td></tr>
+    <tr><td><strong>Confidentiality</strong></td><td>Personal details are kept <strong>private</strong></td><td>Use <strong>numbers</strong> and not names</td></tr>
+    <tr><td><strong>Protection from harm</strong></td><td>People shouldn't be <strong>upset</strong> or hurt</td><td>Stop the study if there's distress; offer <strong>support</strong></td></tr>
+</table>
+
+<p>A <strong>debrief</strong> tells people the true aim after the study and lets them ask questions. It doesn't replace <strong>consent</strong>.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark application question.</p>
+
+<p><em>The same ten people learn one list in silence and then another list with music. They do worse with music. Explain one problem with this design and how to solve it.</em></p>
+
+<div class="answer">
+    <p>This is a repeated measures design, so there may be order effects. Everyone did the silent condition first. They may have done worse with music because they were tired or bored by then, and not because of the music. The researcher could use counterbalancing. Five people would start with silence, and the other five with music. Any order effects would then be spread equally over both conditions.</p>
+</div>
+
+<h3>Planning a study of your own</h3>
+
+<p>If you're asked to <strong>design</strong> a study, cover these points:</p>
+
+<ol>
+    <li>A <strong>hypothesis</strong> with the IV and the DV.</li>
+    <li>The <strong>sample</strong>: who, how many and how they're chosen.</li>
+    <li>The <strong>design</strong> and why it suits the study.</li>
+    <li>The <strong>procedure</strong>, step by step, so that someone else could repeat it.</li>
+    <li><strong>Controls</strong> for extraneous variables.</li>
+    <li><strong>Ethics</strong>: consent, right to withdraw and a debrief.</li>
+    <li>How the <strong>results</strong> will be shown, for example as means in a bar chart.</li>
+</ol>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Swapping the <strong>IV</strong> and the <strong>DV</strong>. The researcher changes the IV and <strong>measures</strong> the DV.</li>
+    <li>Saying that random sampling means asking people <strong>in the street</strong>. That's <strong>opportunity</strong> sampling.</li>
+    <li>Mixing up <strong>sampling</strong> (who takes part) and <strong>design</strong> (who does which condition).</li>
+    <li>Writing that counterbalancing <strong>removes</strong> order effects. It only balances them.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you write a hypothesis and a null hypothesis for the same study?</li>
+    <li>Can you identify the IV, the DV and one extraneous variable?</li>
+    <li>Can you explain each sampling method with a strength and a weakness?</li>
+    <li>Can you compare the three designs?</li>
+    <li>Can you name five ethical issues and say how to deal with each?</li>
+</ul>
+
+</div>
+</body>
+</html>

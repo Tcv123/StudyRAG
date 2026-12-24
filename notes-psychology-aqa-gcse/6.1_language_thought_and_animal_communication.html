@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 6.1 — Language, Thought and Animal Communication</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.1 Language, Thought and Animal Communication</h1>
+<p class="spec-ref">AQA GCSE Psychology (8182) &mdash; Paper 2: Language, thought and communication</p>
+
+<h2>What this topic covers</h2>
+
+<p>Do we need <strong>words</strong> in order to think? Or do we have to <strong>think</strong> before we can use words? And do <strong>animals</strong> have a language?</p>
+
+<h2>1. Which comes first?</h2>
+
+<table>
+    <tr><th></th><th>Piaget</th><th>Sapir and Whorf</th></tr>
+    <tr><td><strong>Main idea</strong></td><td><strong>Thought</strong> comes first</td><td><strong>Language</strong> affects thought</td></tr>
+    <tr><td><strong>Children</strong></td><td>They need to <strong>understand</strong> an idea before the word means anything</td><td>The words that they learn <strong>shape</strong> how they see the world</td></tr>
+    <tr><td><strong>Everyone the same?</strong></td><td>Yes. All children go through the same <strong>stages</strong>.</td><td>No. People with different <strong>languages</strong> may think differently.</td></tr>
+</table>
+
+<h3>Piaget: thought before language</h3>
+
+<p>Piaget said that children first develop <strong>schemas</strong>, and words come later. A child may <strong>say</strong> a word without understanding it. A baby can look for a hidden toy before it can <strong>say</strong> "toy".</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Babies can solve simple <strong>problems</strong> before they can speak</td><td>We can't <strong>ask</strong> babies what they think</td></tr>
+    <tr><td>Early words are often about things that the child already <strong>knows</strong></td><td>Studies suggest that language can <strong>change</strong> thinking</td></tr>
+</table>
+
+<h3>The Sapir-Whorf hypothesis: language affects thought</h3>
+
+<table>
+    <tr><th>Version</th><th>What it says</th></tr>
+    <tr><td><strong>Strong</strong></td><td>Language <strong>controls</strong> thought. Without the word, you can't have the idea.</td></tr>
+    <tr><td><strong>Weak</strong></td><td>Language <strong>influences</strong> thought. It makes some ideas easier.</td></tr>
+</table>
+
+<p>Some examples that are used as evidence:</p>
+
+<ul>
+    <li><strong>Colour:</strong> some languages have one word where English has two. Their speakers may find it harder to <strong>remember</strong> which shade they saw.</li>
+    <li><strong>Numbers:</strong> people whose language has few number words may find it hard to remember exact <strong>amounts</strong>.</li>
+    <li><strong>Grammar:</strong> if a language gives objects a <strong>gender</strong>, speakers may describe them in different ways.</li>
+</ul>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Studies of <strong>colour memory</strong> support the weak version</td><td>People can think about things that they have <strong>no word</strong> for</td></tr>
+    <tr><td>Explains some differences between <strong>cultures</strong></td><td><strong>Culture</strong> may cause the differences, and not language</td></tr>
+    <tr><td></td><td>Some famous <strong>examples</strong> were exaggerated. English has many ways to describe snow too.</td></tr>
+</table>
+
+<p>Today, most psychologists reject the <strong>strong</strong> version, but many accept the <strong>weak</strong> one.</p>
+
+<h3>Two studies of language and culture</h3>
+
+<ul>
+    <li><strong>Colour</strong>: Brown and Lenneberg studied the <strong>Zuni</strong> people of North America. Their language used one word for yellow and orange. They made <strong>more mistakes</strong> than English speakers when they had to recognise these colours.</li>
+    <li><strong>Events</strong>: Whorf said that the <strong>Hopi</strong> language doesn't separate past, present and future, so its speakers think about time differently. Later researchers found that the Hopi <strong>do</strong> have ways to talk about time.</li>
+</ul>
+
+<h2>2. Animal communication</h2>
+
+<h3>Why do animals communicate?</h3>
+
+<table>
+    <tr><th>Purpose</th><th>Example</th></tr>
+    <tr><td><strong>Survival</strong></td><td>An <strong>alarm call</strong> warns the group. A cat makes itself look bigger.</td></tr>
+    <tr><td><strong>Territory</strong></td><td>Dogs leave a <strong>scent</strong>. Birds sing to keep rivals away.</td></tr>
+    <tr><td><strong>Reproduction</strong></td><td>A peacock shows its <strong>tail</strong> to attract a mate</td></tr>
+    <tr><td><strong>Food</strong></td><td><strong>Bees</strong> dance to show where food is</td></tr>
+</table>
+
+<h3>Key study: von Frisch's bees (1950)</h3>
+
+<p><strong>Aim:</strong> to find out how honeybees tell each other where <strong>food</strong> is.</p>
+
+<p><strong>Method:</strong> he put sugar water at different <strong>distances</strong> from a hive. He marked bees with <strong>paint</strong> and watched them through a <strong>glass</strong> wall. He made thousands of observations.</p>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>If the food was <strong>near</strong> (up to about 100 metres), bees danced in circles: the <strong>round dance</strong>.</li>
+    <li>If it was <strong>further away</strong>, they did the <strong>waggle dance</strong>, in a figure of eight. The <strong>angle</strong> showed the direction of the food compared with the sun. The <strong>speed</strong> showed the distance.</li>
+</ul>
+
+<p><strong>Conclusion:</strong> bees use <strong>movements</strong> to pass on information.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>A huge step forward in the study of <strong>animals</strong></td><td>He paid little attention to <strong>sound</strong>. Bees also need the sounds of the dance.</td></tr>
+    <tr><td>Done partly in <strong>natural</strong> conditions</td><td>A glass hive may have changed the bees' <strong>behaviour</strong></td></tr>
+</table>
+
+<h3>How is human language different?</h3>
+
+<table>
+    <tr><th>Animal communication</th><th>Human language</th></tr>
+    <tr><td>A <strong>limited</strong> number of messages</td><td><strong>Endless</strong> messages</td></tr>
+    <tr><td>About what is happening <strong>now</strong></td><td>About the past, the <strong>future</strong> and plans</td></tr>
+    <tr><td>Mostly <strong>inborn</strong></td><td>Mostly <strong>learnt</strong></td></tr>
+    <tr><td>About survival and mating</td><td>About <strong>ideas</strong>, jokes, stories and rules</td></tr>
+</table>
+
+<p>Some apes have been taught <strong>signs</strong>. They can ask for food, but they rarely make new sentences. So most psychologists don't call this a <strong>language</strong>.</p>
+
+<h2>3. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark application question.</p>
+
+<p><em>A dog barks when a stranger comes to the gate. Its owner phones her sister to plan a party for next month. Explain two differences between these forms of communication.</em></p>
+
+<div class="answer">
+    <p>First, the dog is reacting to something that is there at that moment, while the owner is talking about a party in the future. Humans can plan and discuss things that haven't happened yet. Second, the bark has a very limited message, such as "danger". The owner can combine words into new sentences to talk about food, guests and music.</p>
+</div>
+
+<h3>Planning the long answer</h3>
+
+<div class="answer">
+    <p>Explain the idea first. Next, use a study or an example as evidence. Then say why the evidence may be weak, for example because culture could explain the difference. Compare with the other view. Finish with a judgement, such as: the weak version is more likely than the strong one.</p>
+</div>
+
+<h2>4. Common mistakes</h2>
+
+<ul>
+    <li>Swapping the views: <strong>Piaget</strong> = thought first.</li>
+    <li>Saying that Sapir-Whorf means that people <strong>can't see</strong> a colour without a word for it. The effect is on memory and thinking.</li>
+    <li>Calling animal signals a <strong>language</strong> without explaining the difference.</li>
+    <li>Forgetting the word "<strong>hypothesis</strong>": the idea is still debated.</li>
+</ul>
+
+<div class="exam-tip">Say which version of the Sapir-Whorf hypothesis you mean. This shows that you know the detail.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you compare Piaget's view with the Sapir-Whorf hypothesis?</li>
+    <li>Can you explain the strong and the weak version?</li>
+    <li>Can you give a strength and a weakness of each view?</li>
+    <li>Can you name four purposes of animal communication?</li>
+    <li>Can you give three things that only human language can do?</li>
+</ul>
+
+</div>
+</body>
+</html>

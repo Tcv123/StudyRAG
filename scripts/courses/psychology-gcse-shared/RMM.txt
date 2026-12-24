@@ -1,0 +1,104 @@
+# Experiments, interviews, questionnaires, observations, case studies, correlations (a p o)
+## green
+Where does a "laboratory experiment" take place? | In a controlled setting | In a natural setting | Only in a hospital | Only on the internet
+Where does a "field experiment" take place? | In a natural, everyday setting | In a controlled laboratory | Only on a sports field | In a researcher's office
+What is a "natural experiment"? | One in which the IV changes without the researcher | One in which the researcher controls every variable | One that studies only plants and wild animals | One in which there is no DV to be measured
+What is a "case study"? | A detailed study of one person or a small group | A quick study of a very large number of people | A study in which two groups are compared once | A study of cases that were in a court of law
+What is an "interview"? | Asking a person questions face to face or by phone | Watching people without speaking to them at all | Giving a written list of questions to many people | Measuring how two variables are linked in a graph
+What is a "questionnaire"? | A set of written questions | A record of brain activity | A spoken conversation | A list of behaviours to tick
+What is a "closed" question? | One with a fixed choice of answers | One that people can answer in their own words | One that people don't have to answer | One that suggests a certain answer
+What is an "open" question? | One that people can answer in their own words | One with a fixed choice of answers | One that can be answered with yes or no | One that has only one right answer
+What is an "observation"? | Watching and recording behaviour | Asking people about their feelings | Changing a variable to see its effect | Reading reports by other researchers
+What is a "correlation"? | A relationship between two variables | A difference between two groups | A cause that has been proved | A mistake in the results
+What is a "positive" correlation? | As one variable goes up, so does the other | As one variable goes up, the other goes down | The two variables aren't linked in any way | The two variables always have the same value
+What is a "negative" correlation? | As one variable goes up, the other goes down | As one variable goes up, so does the other | The two variables aren't linked in any way | The study did not go well for the researcher
+What is a "structured" interview? | The questions are fixed in advance | The questions depend on the answers | The interview has no questions | The person asks all the questions
+What is an "unstructured" interview? | It is like a conversation, with no fixed questions | It has a fixed list of questions in a fixed order | It is a written form with boxes that people tick | It is a study of behaviour in which no one speaks
+What is a "covert" observation? | People don't know that they're being watched | People know that they're being watched | The researcher watches a film of animals | The researcher asks people what they did
+What is an "overt" observation? | People know that they're being watched | People don't know that they're being watched | The researcher is hidden behind a wall | The researcher studies only one person
+What is the main strength of a laboratory experiment? | Good control of variables | Very natural behaviour | It costs nothing to do | It needs no participants
+What is a strength of a questionnaire? | Many people can answer it quickly | It always gives honest answers | It shows real behaviour | It proves cause and effect
+Which graph is used to show a correlation? | A scatter diagram | A bar chart | A histogram | A pie chart
+What is a "longitudinal" study? | One that follows the same people over a long time | One that compares different ages at the same time | One that takes place over a very long distance | One that has a very long list of questions
+[a] What is "inter-observer reliability"? | How far two observers agree about what they saw | How far the observers like the people they watch | How many observers there are in the whole study | How long the observers can watch without a break
+[o] What is "inter-rater reliability"? | How far two raters agree about what they saw | How far the raters like the people they watch | How many raters there are in the whole study | How long the raters can watch without a break
+[po] What is a "cross-sectional" study? | One that compares groups, such as ages, at one time | One that follows the same people for many years | One that studies only one person in great detail | One that takes place at a crossroads in a town
+[po] What is a "semi-structured" interview? | Some questions are fixed, but others can be added | All of the questions are fixed and can't be changed | There are no questions, only a natural conversation | Half of the people are asked questions in writing
+## amber
+Which method would best show how often pupils really wash their hands? | An observation | A questionnaire | An interview | A case study
+A researcher drops a pile of books in a real shop to see who helps. Which method is this? | Field experiment | Laboratory experiment | Case study | Correlation
+A town gets television for the first time. Researchers compare children's behaviour before and after. Which method is this? | Natural experiment | Laboratory experiment | Questionnaire | Case study
+Which method suits a study of one man with rare brain damage? | Case study | Questionnaire | Field experiment | Correlation
+Ice cream sales and drownings both rise in summer. What does this show? | A correlation doesn't prove a cause | Ice cream causes people to drown | Drownings make people buy ice cream | A correlation is always a mistake
+What is the main weakness of a laboratory experiment? | People may behave differently from everyday life | The researcher can't control any of the variables | It can never be repeated by anyone else | It can't show whether the IV has an effect
+Why might people give false answers in a questionnaire? | They want to look good to others | They can't be seen by the researcher | They have too much time to think | They always know the true aim
+What is an advantage of an interview over a questionnaire? | The interviewer can explain questions and ask for more detail | The interviewer can reach thousands of people in a single day | The interviewer has no effect on the answers that people give | The interviewer doesn't need to spend any time with people
+What is an advantage of a covert observation? | People behave naturally | People have given consent | People can explain what they do | People can choose to leave
+What is the main ethical problem with a covert observation? | People haven't agreed to take part | People are paid too much money | People have to answer private questions | People are told the aim too early
+Why do observers use behaviour categories? | So that they record the same things in the same way | So that the people know how they should behave | So that they don't need to watch the people | So that they can change the IV more easily
+"Do you agree that smoking is disgusting?" What is wrong with this question? | It leads people to a certain answer | It can't be answered with a yes or a no | It gives people too many possible answers | It asks for too much personal detail
+Which question gives qualitative data? | "How did you feel before the exam?" | "How many hours did you sleep?" | "Do you smoke? Yes or no?" | "How old are you?"
+What is a weakness of a case study? | The results may not apply to other people | It gives too little detail about the person | It can be used only with large groups | It takes less time than other methods
+Which method can show cause and effect best? | Laboratory experiment | Case study | Correlation | Questionnaire
+Two observers count smiles. One counts 40, and the other counts 12. What is the problem? | The observers don't agree, so the data isn't reliable | The people being watched must have changed their minds | The study has used too many categories of behaviour | The observers have made the children smile too often
+A study finds a strong link between hours of gaming and tiredness. What would be a fair conclusion? | They're related, but we can't say which one causes the other | Gaming is the only reason that people feel tired during the day | Tired people never play any games in the evening or at night | There is no link at all between gaming and being tired
+Why might a natural experiment be the only choice? | It would be wrong or impossible to change the IV | It would be much too easy to control the variables | It would be better not to measure any DV | It would be unfair to study people at home
+[a] What is an advantage of a field experiment over a laboratory experiment? | Behaviour is more natural | Variables are easier to control | It is easier to repeat exactly | People always know the aim
+[a] A psychologist uses a brain scan as part of a study. Why? | To see which areas of the brain are active | To see how honest a person's answers are | To see how a person behaves in a crowd | To see how two observers have scored
+[p] What is "ethnography" most like? | Living with a group to understand its way of life | Asking a group to complete a short online survey | Testing a group in a laboratory with strict rules | Comparing two groups with a statistical test
+[o] What is a "participant" observation? | The researcher joins in with the group | The researcher watches from outside the group | The group watches the researcher at work | The group fills in a form about itself
+[o] What is a "rating scale"? | A question answered with a number, such as 1 to 5 | A machine that shows how much a person weighs | A question that a person answers with a long story | A list of the people who will be taking part
+[o] Which data is "secondary data"? | Data that someone else had already collected | Data that the researcher has just collected | Data that comes from the second condition | Data that is less important than other data
+[p] What is an advantage of using both an interview and an observation? | The findings from one can be checked against the other | The study will need only half the time to be completed | The people will not notice that they're being studied | The study will no longer have any ethical issues
+## red
+A field experiment and a laboratory experiment give different results. Which explanation is most likely? | People acted differently because one setting was more natural | People in the laboratory were always telling the truth | The field experiment had better control of all the variables | The laboratory experiment had no independent variable
+A correlation is found between height and reading skill in children aged 5 to 11. What is the best explanation? | Age affects both of them | Reading makes children grow | Tall children buy more books | Height is a measure of memory
+Why would a researcher use a pilot study? | To find problems with the method before the main study | To make sure that the results will support the hypothesis | To train people so that they can fly to the main study | To replace the main study if there isn't enough time
+What makes a good set of behaviour categories? | They are clear and don't overlap | They are vague and cover everything | They are chosen after the observation | They are known to the people watched
+A shopkeeper watches customers on CCTV for a study. When is this easiest to defend? | When it's a public place where people expect to be seen | When people are in a changing room and don't know about it | When people have said that they don't want to be filmed | When the film will be put on the internet with their names
+A psychologist wants detail and also results from many people. What is the best plan? | Give many people a questionnaire and interview some of them | Give one person a questionnaire and don't interview anybody | Do one long case study and say that it is true for everyone | Do a covert observation and guess what the people think
+Which is the best reason to doubt a study that relied on parents' memories of their child's early life? | Memories change, so the data may not be accurate | Parents can't be asked to take part in a study | Children never tell parents how they feel | Memories can be measured only in a laboratory
+A longitudinal study loses half its people over 10 years. Why does this matter? | Those who are left may be different from those who left | Those who are left will have become exactly the same | The study will now have too many people to be tested | The study will have to be called a laboratory study
+Why is the correlation between two co-variables not enough to say "A causes B"? | B might cause A, or something else might cause both | A and B can't be measured at the same time | A and B must always go up at the same speed | A correlation can be found only in a laboratory
+A researcher joins a gang in order to study it. What is the main risk to the quality of the data? | The researcher may become too close to the group to be fair | The researcher may have too little contact with the group | The researcher may see only behaviour that isn't natural | The researcher may collect only numbers and no detail
+## w-green
+D | a field experiment | an experiment in a natural setting; in which the researcher changes the IV
+D | a case study | a detailed study of one person or a small group; often using several methods
+K | the difference between a laboratory experiment and a field experiment | controlled or natural setting; both change the IV; more control in the laboratory; more natural behaviour in the field
+X | one weakness of using a questionnaire | people may not tell the truth; because they want to look good
+## w-amber
+A | A researcher hides in a café and counts how often people look at their phones. ~ one strength and one weakness of this method. | covert observation; strength: people behave naturally; weakness: they haven't given consent; also observer may miss behaviour
+A | A newspaper says, "Coffee makes students clever", because a study found a positive correlation between cups of coffee and marks. ~ why the headline may be wrong. | a correlation shows only a relationship; marks could cause coffee drinking; or a third factor such as time spent studying; an experiment is needed
+X | one strength of a laboratory experiment | extraneous variables can be controlled; so the researcher can say that the IV caused the change in the DV
+C2 | Two observers watched 50 actions and agreed about 43 of them. Calculate the percentage agreement. | 43 ÷ 50 × 100; 86%
+## w-red
+E | the use of laboratory experiments in psychology | control, cause and effect, repeat; Against: artificial, demand characteristics; field and natural experiments; examples; Conclusion
+E | the use of case studies in psychology | detail, rare cases, new ideas; Against: can't generalise, bias of researcher, memory, before illness; examples; Conclusion
+## practice
+D | a correlation | a relationship between two variables; as one changes, the other changes too
+D | a natural experiment | the IV changes without the researcher; for example, a new law or an event
+D | an open question | a question that people answer in their own words; it gives qualitative data
+D | a structured interview | an interview with fixed questions; everyone is asked the same ones in the same order
+X | one strength of an interview | the interviewer can ask for more detail; so the data is richer
+X | one weakness of an overt observation | people know that they're being watched; so they may change their behaviour
+X | why observers use behaviour categories | so that everyone records the same behaviour; which makes the data more reliable
+X | why a correlation can't show cause and effect | no variable is changed by the researcher; so another factor could explain the link
+K | how a researcher could observe helping behaviour in a playground | decide on categories; two observers; overt or covert; time or event sampling; tally chart; compare observers; consent from school and parents
+K | the strengths and weaknesses of a questionnaire | many people, quick, easy to compare; dishonest answers, misunderstood questions, low return
+K | the difference between a positive and a negative correlation | both rise together; one rises as the other falls; an example of each; scatter diagram slopes
+A | A researcher wants to know how teenagers feel after moving to a new country. ~ which method would be suitable. | an unstructured interview; detailed answers in their own words; can build trust and ask more
+A | A psychologist asks volunteers in a laboratory to give electric shocks to a doll. ~ why the results may not tell us much about real violence. | artificial task and setting; people know that they're in a study; demand characteristics; low ecological validity
+A | A headteacher compares exam results before and after a school moves to a later start time. ~ what type of experiment this is and one problem with it. | natural experiment; the IV wasn't changed by the researcher; other things may have changed too, such as teachers or pupils
+A | A researcher follows 200 babies until they're 18. ~ one strength and one weakness of this method. | longitudinal; shows changes in the same people; expensive and people drop out
+C2 | 200 questionnaires were sent, and 64 came back. Calculate the percentage that came back. | 64 ÷ 200 = 0.32; 32%
+C2 | An observer counted 24 helpful acts in 40 minutes. Calculate the mean number of acts for every 10 minutes. | 24 ÷ 4; 6
+C2 | Of 80 answers, 3/5 were "yes". Calculate the number of "yes" answers. | 80 × 3/5; 48
+E | the use of questionnaires to study behaviour | many people, cheap; Against: dishonest, what people say isn't what they do; compare observation; Conclusion
+E | the use of field experiments in psychology | natural, real behaviour; Against: less control, consent; examples; Conclusion
+## cards
+What are the three types of experiment? ~~ Laboratory, field and natural.
+Why can't a correlation prove a cause? ~~ Another factor could explain the link, or the cause could work the other way round.
+What is the difference between open and closed questions? ~~ Open: own words, qualitative data. Closed: fixed choices, easy to count.
+What is the difference between overt and covert observation? ~~ Overt: people know that they're being watched. Covert: they don't.
+What is the main strength and weakness of a case study? ~~ Strength: rich detail. Weakness: it can't be generalised.
+What is the main strength and weakness of a laboratory experiment? ~~ Strength: control. Weakness: artificial, so people may not behave naturally.

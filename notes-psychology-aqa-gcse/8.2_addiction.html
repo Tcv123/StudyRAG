@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 8.2 — Addiction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>8.2 Addiction</h1>
+<p class="spec-ref">AQA GCSE Psychology (8182) &mdash; Paper 2: Psychological problems</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why can some people stop after one drink or one game, while others <strong>can't</strong>? This topic explains what addiction is, why it starts and how it's treated.</p>
+
+<div class="exam-tip">If you're worried about your own or someone else's use of a substance or an activity, talk to a trusted adult, your GP or a support service such as FRANK.</div>
+
+<h2>1. What is addiction?</h2>
+
+<div class="definition">
+    <strong>Addiction</strong> is a strong need to keep using a substance or doing an activity, although it causes <strong>harm</strong>.
+</div>
+
+<p>People can be addicted to <strong>substances</strong>, such as nicotine and alcohol, and to <strong>activities</strong>, such as gambling.</p>
+
+<table>
+    <tr><th>Word</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Dependence</strong></td><td><strong>Needing</strong> something to feel normal or to cope</td><td>A smoker needs a cigarette to get through the morning</td></tr>
+    <tr><td><strong>Tolerance</strong></td><td>Needing <strong>more</strong> to get the same effect</td><td>One drink used to be enough. Now it's four.</td></tr>
+    <tr><td><strong>Withdrawal</strong></td><td><strong>Unpleasant</strong> symptoms after stopping</td><td>Shaking, bad temper, poor sleep</td></tr>
+    <tr><td><strong>Relapse</strong></td><td><strong>Going back</strong> to the addiction</td><td>Gambling again after a year</td></tr>
+    <tr><td><strong>Misuse</strong></td><td>Using something in a <strong>harmful</strong> way</td><td>Taking more of a medicine than the doctor said</td></tr>
+</table>
+
+<p><strong>Use or addiction?</strong> Someone may <strong>misuse</strong> a substance without being addicted. <strong>Griffiths</strong> suggested that addiction has six parts: it becomes the most <strong>important</strong> thing in life, it changes <strong>mood</strong>, and there's <strong>tolerance</strong>, <strong>withdrawal</strong>, <strong>conflict</strong> with others and <strong>relapse</strong>.</p>
+
+<p>Doctors diagnose it with a list of symptoms, such as the <strong>ICD</strong>. They look for things such as a strong desire, difficulty in controlling use, and use in spite of harm.</p>
+
+<h3>Effects</h3>
+
+<table>
+    <tr><th>On the person</th><th>On society</th></tr>
+    <tr><td>Poorer <strong>health</strong></td><td>Cost of <strong>health care</strong></td></tr>
+    <tr><td>Damaged <strong>relationships</strong></td><td><strong>Crime</strong>, for example to pay for drugs</td></tr>
+    <tr><td>Problems with <strong>money</strong>, school or work</td><td>People can't <strong>work</strong>, and families need support</td></tr>
+</table>
+
+<h2>2. Why do people become addicted?</h2>
+
+<h3>Biological explanation: nature</h3>
+
+<p>Some people inherit a <strong>genetic vulnerability</strong>. This means a greater <strong>risk</strong>. It doesn't mean that they'll certainly become addicted.</p>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Identical <strong>twins</strong> share addictions more often than non-identical twins</td><td>Many people with a family history <strong>never</strong> become addicted</td></tr>
+    <tr><td>Explains why addiction runs in <strong>families</strong></td><td>Families also share the same <strong>environment</strong></td></tr>
+</table>
+
+<h3>Psychological explanation: nurture</h3>
+
+<p><strong>Peer influence</strong> is the effect of people of our own age.</p>
+
+<ul>
+    <li><strong>Social learning</strong>: we copy people whom we <strong>admire</strong>.</li>
+    <li><strong>Social norms</strong>: if "everybody does it", it seems normal. We often think that <strong>more</strong> people smoke or drink than really do.</li>
+    <li><strong>Social identity</strong>: we want to <strong>belong</strong> to the group.</li>
+</ul>
+
+<table>
+    <tr><th>For</th><th>Against</th></tr>
+    <tr><td>Studies find <strong>links</strong> between a teenager's habits and those of friends</td><td>People may <strong>choose</strong> friends who already behave as they do</td></tr>
+    <tr><td>Leads to useful <strong>prevention</strong> programmes</td><td>Doesn't explain why only <strong>some</strong> people in a group become addicted</td></tr>
+</table>
+
+<h3>Key study: Kaij (1960)</h3>
+
+<p><strong>Aim:</strong> to find out if alcohol misuse has a <strong>genetic</strong> cause.</p>
+
+<p><strong>Method:</strong> male <strong>twins</strong> in Sweden were found through official records. At least one twin in each pair had been reported for <strong>drinking</strong> problems. They and their families were interviewed.</p>
+
+<p><strong>Results:</strong> <strong>61 per cent</strong> of identical twins shared the problem, compared with <strong>39 per cent</strong> of non-identical twins.</p>
+
+<p><strong>Conclusion:</strong> genes play a <strong>part</strong>, but they aren't the only cause, as the figure isn't 100 per cent.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Later studies also support a role for <strong>genes</strong></td><td>Used <strong>public</strong> records, so people who drank secretly weren't counted</td></tr>
+    <tr><td>Compared <strong>two</strong> types of twins</td><td>Only <strong>men</strong>, in one country</td></tr>
+</table>
+
+<h2>3. Treatments</h2>
+
+<h3>Cognitive behaviour therapy (CBT)</h3>
+
+<ol>
+    <li>Find the <strong>triggers</strong>: places, people and feelings that lead to the habit.</li>
+    <li><strong>Challenge</strong> the thoughts, such as "I'll win it all back today".</li>
+    <li>Learn new ways to <strong>cope</strong>, such as ringing a friend or leaving the room.</li>
+    <li><strong>Practise</strong> saying no.</li>
+    <li>Plan what to do if there's a <strong>relapse</strong>.</li>
+</ol>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Teaches <strong>skills</strong> for the future</td><td>Takes time, and many people <strong>drop out</strong></td></tr>
+    <tr><td>Deals with the <strong>reasons</strong> for the habit</td><td>May not be enough for strong <strong>physical</strong> dependence</td></tr>
+</table>
+
+<h3>Aversion therapy</h3>
+
+<p>The person learns to link the substance with something <strong>unpleasant</strong>. For example, someone takes a drug that makes them <strong>sick</strong> when they drink alcohol. After a while, alcohol itself makes them feel sick.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Can work <strong>quickly</strong></td><td>It's <strong>unpleasant</strong>, so people stop the treatment</td></tr>
+    <tr><td>Can be used <strong>together</strong> with CBT</td><td>The effect may not <strong>last</strong>, and the reasons aren't treated</td></tr>
+</table>
+
+<h3>Self-management: 12-step groups</h3>
+
+<p>In groups such as <strong>Alcoholics Anonymous</strong>, people admit the problem, support each other and follow <strong>12 steps</strong> without a therapist. Many of the steps mention a "<strong>higher power</strong>".</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td><strong>Free</strong>, and support continues for years</td><td>The spiritual part doesn't suit <strong>everyone</strong></td></tr>
+    <tr><td><strong>Holistic</strong>: looks at the whole person</td><td>Many people <strong>leave</strong>, so it's hard to measure success</td></tr>
+</table>
+
+<h2>4. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark application question.</p>
+
+<p><em>Lee is trying to stop gambling. He always starts when he's bored and passes the betting shop. Explain how CBT could help him.</em></p>
+
+<div class="answer">
+    <p>CBT would help Lee to identify his triggers, which are boredom and passing the shop. The therapist would also challenge thoughts such as "I'm sure to win today". Then Lee would learn new ways to cope. He could walk home by another road and plan something to do when he's bored, such as going to the gym. This would make it less likely that he'll gamble.</p>
+</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>tolerance</strong> (needing more) and <strong>withdrawal</strong> (feeling bad without it).</li>
+    <li>Saying that genes <strong>cause</strong> addiction. They raise the <strong>risk</strong>.</li>
+    <li>Forgetting that addiction can be to an <strong>activity</strong>.</li>
+    <li>Describing CBT for <strong>depression</strong> when the question is about addiction. Use triggers and cravings.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define addiction, dependence, tolerance and withdrawal?</li>
+    <li>Can you give a biological and a psychological explanation?</li>
+    <li>Can you explain why twin studies are useful and what is wrong with them?</li>
+    <li>Can you describe how CBT treats an addiction?</li>
+    <li>Can you compare two treatments?</li>
+</ul>
+
+</div>
+</body>
+</html>

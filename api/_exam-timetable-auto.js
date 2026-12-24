@@ -96,6 +96,7 @@ const SPECS = [
   aqa('German',              'AQA', 'gcse', [['Listening', '8662/LF', '8662/LH'], ['Reading', '8662/RF', '8662/RH'], ['Writing', '8662/WF', '8662/WH']]),
   aqa('Spanish',             'AQA', 'gcse', [['Listening', '8692/LF', '8692/LH'], ['Reading', '8692/RF', '8692/RH'], ['Writing', '8692/WF', '8692/WH']]),
   aqa('Business Studies',    'AQA', 'gcse', [['Paper 1 — Operations and HRM', '8132/1'], ['Paper 2 — Marketing and Finance', '8132/2']]),
+  aqa('Psychology',          'AQA', 'gcse', [['Paper 1 — Cognition and Behaviour', '8182/1'], ['Paper 2 — Social Context and Behaviour', '8182/2']]),
 
   /* ── OCR A-level ── */
   ocr('Psychology',          'OCR', 'alevel', [['Component 1 — Research Methods', 'H567/01'], ['Component 2 — Psychological Themes through Core Studies', 'H567/02'], ['Component 3 — Applied Psychology', 'H567/03']]),
@@ -144,6 +145,7 @@ const SPECS = [
   ocr('Computer Science',    'OCR', 'gcse', [['Paper 1 — Computer Systems', 'J277/01'], ['Paper 2 — Computational Thinking, Algorithms & Programming', 'J277/02']]),
   ocr('Economics',           'OCR', 'gcse', [['Paper 1 — Introduction to Economics', 'J205/01'], ['Paper 2 — National & International Economics', 'J205/02']]),
   ocr('Business Studies',    'OCR', 'gcse', [['Paper 1 — Business Activity, Marketing and People', 'J204/01'], ['Paper 2 — Operations, Finance and Influences on Business', 'J204/02']]),
+  ocr('Psychology',          'OCR', 'gcse', [['Component 01 — Studies and Applications in Psychology 1', 'J203/01'], ['Component 02 — Studies and Applications in Psychology 2', 'J203/02']]),
   ocr('English Language',    'OCR', 'gcse', [['Paper 1 — Communicating Information and Ideas', 'J351/01'], ['Paper 2 — Exploring Effects and Impact', 'J351/02']]),
   ocr('English Literature',  'OCR', 'gcse', [['Paper 1 — Exploring Modern and Literary Heritage Texts', 'J352/01'], ['Paper 2 — Exploring Poetry and Shakespeare', 'J352/02']]),
   ocr('Religious Studies',   'OCR', 'gcse', [['Papers 01 to 05 — Beliefs, Teachings and Practices (two religions, 1h each)', 'J625/01', 'J625/02', 'J625/03', 'J625/04', 'J625/05', { duration: '2h' }], ['Papers 06 to 10 — Religion, Philosophy and Ethics in the Modern World', 'J625/06', 'J625/07', 'J625/08', 'J625/09', 'J625/10']]),
@@ -238,6 +240,7 @@ const SPECS = [
   edexcel('German',              'Edexcel',       'gcse', [['Paper 2 — Listening', '1GN1/2F', '1GN1/2H'], ['Paper 3 — Reading', '1GN1/3F', '1GN1/3H'], ['Paper 4 — Writing', '1GN1/4F', '1GN1/4H']]),
   edexcel('Spanish',             'Edexcel',       'gcse', [['Paper 2 — Listening', '1SP1/2F', '1SP1/2H'], ['Paper 3 — Reading', '1SP1/3F', '1SP1/3H'], ['Paper 4 — Writing', '1SP1/4F', '1SP1/4H']]),
   edexcel('Business Studies',    'Edexcel',       'gcse', [['Paper 1 — Investigating Small Business', '1BS0/01'], ['Paper 2 — Building a Business', '1BS0/02']]),
+  edexcel('Psychology',          'Edexcel',       'gcse', [['Paper 1 — Development, Memory, Problems, Brain, Social Influence', '1PS0/01'], ['Paper 2 — Options and Research Methods', '1PS0/02']]),
   edexcel('Biology',             'Edexcel IGCSE', 'gcse', [['Paper 1 (1B)', '4BI1/1B'], ['Paper 2 (2B)', '4BI1/2B']]),
   edexcel('Mathematics',         'Edexcel IGCSE', 'gcse', [['Paper 1 (1F or 1H)', '4MA1/1F', '4MA1/1H'], ['Paper 2 (2F or 2H)', '4MA1/2F', '4MA1/2H']]),
   edexcel('English Language',    'Edexcel IGCSE', 'gcse', [['Paper 1 — Non-fiction Texts and Transactional Writing', '4EA1/01'], ['Paper 2 — Poetry and Prose Texts and Imaginative Writing', '4EA1/02']]),

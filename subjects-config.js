@@ -50,7 +50,7 @@
     'English Literature':  ['AQA', 'AQA A', 'AQA B', 'Edexcel', 'Edexcel IGCSE', 'OCR', 'Eduqas'],
     // Add a board here only when its content is built.
     'History':             ['AQA', 'Edexcel', 'OCR', 'OCR A', 'OCR B', 'Eduqas'],
-    // Add a board here only when its content is built.
+    // GCSE: AQA is 8182, Edexcel is 1PS0, OCR is J203.
     'Psychology':          ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'Sociology':           ['AQA', 'OCR', 'Eduqas'],
     // A-level only: AQA is 7162, OCR is H418, Eduqas is A150.
@@ -101,6 +101,8 @@
     'English Literature': ['AQA A', 'AQA B'],
     // The old A-level courses, last sat in summer 2027.
     'Business Studies': ['AQA 2027', 'OCR 2027'],
+    // Eduqas has no GCSE Psychology.
+    'Psychology': ['Eduqas'],
   };
 
   // Subjects that are visible at A-Level / AS but not yet ready — render
@@ -110,7 +112,7 @@
   // GCSE subjects that are listed but have no notes or diagnostics yet.
   // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,
   // Computer Science, English Language, English Literature, History,
-  // Religious Studies, French, German, Spanish, Business Studies.
+  // Religious Studies, French, German, Spanish, Business Studies, Psychology.
   const comingSoonGcse = [];
 
   // Despite the name (kept for existing callers), this checks the list for
@@ -139,6 +141,7 @@
     'German',
     'Spanish',
     'Business Studies',
+    'Psychology',
   ];
 
   // Subjects that only have GCSE content — hidden at AS / A-Level.

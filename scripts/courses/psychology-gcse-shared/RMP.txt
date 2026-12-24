@@ -1,0 +1,103 @@
+# Hypotheses, variables, sampling, designs, ethics (a p o)
+## green
+What is a "hypothesis"? | A testable statement about what will be found | A summary of what has already been found | A list of all the people who take part | A rule about how to treat participants
+What is an "independent variable"? | The variable that the researcher changes | The variable that the researcher measures | A variable that nobody has thought about | The variable that always stays the same
+What is a "dependent variable"? | The variable that is measured | The variable that is changed | The variable that is kept secret | The variable that is chosen by chance
+What is a "null hypothesis"? | It predicts no difference or relationship | It predicts that there will be a difference | It predicts which group will do better | It predicts that the study will be stopped
+What is an "extraneous variable"? | Something other than the IV that could affect the DV | The variable that the researcher wants to measure | The total number of people who took part in the study | A variable that has no effect on anything in the study
+What is a "target population"? | The group of people that the researcher wants to study | The people who are chosen to take part in the study | The number of people who drop out of the study | The people who carry out the study and write it up
+What is a "sample"? | The people who take part in a study | Everybody who lives in the country | The results at the end of a study | The place where a study happens
+What is "random" sampling? | Everyone has an equal chance of being chosen | Whoever is nearby at the time is chosen | Every tenth person on a list is chosen | People choose to take part after seeing an advert
+What is "opportunity" sampling? | Using people who are available at the time | Choosing names out of a hat or by computer | Choosing every fifth person on a list | Choosing the same proportions as in the population
+What is "stratified" sampling? | Choosing people in the same proportions as in the population | Choosing whoever is easiest to find on the day | Choosing people who replied to an advert | Choosing every fourth person from a register
+What does "representative" mean when talking about a sample? | It is like the target population | It is as small as possible | It includes only volunteers | It is chosen by its members
+What is an "independent groups" design? | Different people take part in each condition | The same people take part in every condition | People are matched in pairs who are alike | People choose the condition that they want
+What is a "repeated measures" design? | The same people take part in every condition | Different people take part in each condition | People are matched in pairs who are alike | The study is carried out again in another year
+What is a "matched pairs" design? | Different people who are alike are put in different conditions | The same people do all of the conditions one after another | People work together in teams of two on the same task | People are put into groups by chance with no matching
+What is "informed consent"? | Agreeing to take part after being told about the study | Being told the aim only when the study has finished | Taking part because a teacher says that you have to | Signing a form that you haven't been able to read
+What is a "debrief"? | Telling participants about the study afterwards | Telling participants what to say in the study | Choosing the participants for the study | Paying the participants before the study
+What does the "right to withdraw" mean? | Participants can leave the study at any time | Researchers can stop paying the participants | Participants can change the results of others | Researchers can remove any results they dislike
+What is "confidentiality"? | Keeping participants' personal information private | Being sure that the results of the study are right | Telling the newspapers who took part in the study | Asking participants not to talk to the researcher
+What is "deception"? | Misleading participants about the study | Paying participants too much money | Measuring something more than once | Making a mistake with a calculation
+What are "standardised procedures"? | Every participant has the same instructions and conditions | Every participant has different instructions to follow | Participants write their own instructions for the study | Instructions are given only to the people who ask for them
+[apo] What is "counterbalancing"? | Changing the order of the conditions between participants | Making sure that each group has the same number of people | Using weights to keep the equipment steady in a test | Asking the same person to do one condition twice
+[p] What is a "volunteer" sample? | People choose to take part, for example after an advert | People are chosen by a computer from a full list | People are chosen as they're the nearest to the door | People are chosen in proportion to their age group
+[o] What is a "self-selected" sample? | People choose to take part, for example after an advert | People are chosen by a computer from a full list | People are chosen as they're the nearest to the door | People are chosen in proportion to their age group
+[a] What is "systematic" sampling? | Choosing every nth person on a list | Choosing people who are nearby | Choosing people who volunteer | Choosing people in proportion
+## amber
+"Students who sleep for 8 hours will recall more words than those who sleep for 4 hours." What is the IV? | Hours of sleep | Number of words recalled | Age of the students | Length of the word list
+"Students who sleep for 8 hours will recall more words than those who sleep for 4 hours." What is the DV? | Number of words recalled | Hours of sleep | Age of the students | Time of day
+Which is a null hypothesis? | There will be no difference in marks with or without music | Marks will be higher with music than they are without it | Marks will be lower with music than they are without it | There will be a difference in marks with or without music
+A researcher asks the first 20 people who leave a library. Which method of sampling is this? | Opportunity | Random | Stratified | Matched
+A school has 60% girls and 40% boys. A sample of 10 has 6 girls and 4 boys. Which method is this? | Stratified | Opportunity | Volunteer | Independent
+Which problem is likely in a repeated measures design? | People may do better or worse in the second condition because of the first | People in one group may be much older than those in the other group | It is very difficult to find people who are alike enough to be matched | It needs twice as many participants as an independent groups design
+Which design removes differences between people as a problem? | Repeated measures | Independent groups | Stratified | Opportunity
+How can a researcher deal with order effects? | Half do condition A first, and half do condition B first | All of them do condition A first and then condition B | All of them do both conditions at exactly the same time | Half of them do no condition and write about it
+In a memory test, one group is in a noisy room. The other is in a quiet room. The noise wasn't planned. What is the noise? | An extraneous variable | A dependent variable | A standardised instruction | A null hypothesis
+A researcher tells people that a study is about reading, but it's really about helping. Which ethical issue is this? | Deception | Confidentiality | Debriefing | Random sampling
+What must a researcher do before studying children under 16? | Get consent from a parent or guardian | Get consent from the oldest child only | Tell the children that they can't leave | Hide the study from the children's school
+Why should names be left out of a report? | To protect the participants' privacy | To make the sample more random | To make the report much shorter | To hide the mistakes that were made
+What is an advantage of random sampling? | It avoids bias by the researcher in choosing people | It is always the quickest way of finding people | It makes sure that every group is represented | It needs no list of the target population
+What is a disadvantage of opportunity sampling? | The sample may not represent the target population | It takes much longer than any other method | It needs a list of everyone in the population | It gives the researcher no choice of people
+What is an advantage of an independent groups design? | There are no order effects | There are no differences between people | It needs fewer people | Each person does both tasks
+Why use a matched pairs design for a study of a new reading method? | To compare pupils with a similar level of reading | To let each pupil try both of the methods in turn | To make sure that the pupils know each other well | To use the smallest number of pupils possible
+Which is a clear, testable hypothesis? | People recall more words in silence than with loud music | Music is probably not very good for some people | Memory is an interesting part of psychology | Loud music should not be played in schools
+Why does a researcher write standardised instructions? | So that everyone is treated in the same way | So that everyone gets the same results | So that everyone knows the aim | So that everyone has to stay
+[a] Who writes the ethical guidelines that psychologists in Britain follow? | The British Psychological Society | The National Health Service | The Bank of England | The Houses of Parliament
+[a] A researcher picks every 5th name on a register. Which method is this? | Systematic | Random | Opportunity | Stratified
+[po] "Pupils who eat breakfast will score higher than pupils who don't." What kind of hypothesis is this? | Directional | Null | Non-directional | Extraneous
+[po] "There will be a difference in scores between pupils who eat breakfast and those who don't." What kind of hypothesis is this? | Non-directional | Directional | Null | Extraneous
+[p] Which variable type is "tiredness of the participant"? | Participant variable | Situational variable | Independent variable | Dependent variable
+[o] What are "co-variables"? | The two things that are measured in a correlation | The two groups that are compared in an experiment | The two researchers who watch the same behaviour | The two questions that come first in an interview
+## red
+A researcher finds that group A recalled more, but group A was tested in the morning and group B at night. What can be concluded? | Time of day might explain the difference, so the cause isn't clear | Group A certainly has better memories than the people in group B | The IV definitely caused the difference, so nothing else matters | The null hypothesis has been shown to be true in every situation
+A target population has 200 pupils: 120 in Year 10 and 80 in Year 11. How many Year 10 pupils should be in a stratified sample of 20? | 12 | 10 | 8 | 15
+Which change would improve a study of 10 psychology students for a claim about "all teenagers"? | A larger random sample from different schools | The same 10 students tested for a second time | A smaller sample from the same classroom | Ten psychology teachers from the same school
+A study needs people not to know its true aim. What is the most ethical solution? | Tell them as much as possible, then debrief them fully afterwards | Tell them nothing before or after, so that no one is ever upset | Tell them the true aim and ask them to try to forget about it | Tell them that they can't leave until they've guessed the aim
+Why is it hard to have both strict control and natural behaviour? | Control often means an artificial setting that changes behaviour | Control always means that no people can be used in the study | Natural behaviour can be studied only by breaking the law | Natural behaviour is the same in every setting that we choose
+Counterbalancing doesn't remove order effects. What does it do? | It spreads them equally over the conditions | It makes them larger in the first condition | It takes away the need for a second condition | It turns them into a dependent variable
+Which hypothesis is operationalised best? | Pupils who've slept for 8 hours will recall more of 20 words than pupils who've slept for 5 | Pupils who've slept well will be better at remembering things than pupils who are tired | Pupils who sleep for a longer time will usually have a better memory in many situations | Pupils who sleep will do well in tests, and pupils who don't will feel bad about it
+A volunteer sample is used for a study of shyness. What is the main problem? | Shy people may be less likely to take part | Shy people may be more likely to take part | Volunteers can't give consent to a study | Volunteers never follow the instructions
+A study causes mild stress but may help to treat phobias. What should an ethics committee weigh up? | The possible harm against the possible benefits | The cost of the study against the cost of a holiday | The number of men against the number of women | The researcher's salary against the size of the sample
+Matching pairs on age and IQ doesn't solve every problem. Why? | People can still differ in other ways that matter | People in pairs always become close friends | People in pairs have to do both conditions | People can't be matched on age or on IQ
+## w-green
+D | a hypothesis | a testable statement; it predicts what the researcher expects to find
+D | an extraneous variable | something other than the independent variable that could affect the dependent variable; for example noise
+K | how a researcher could choose a random sample of 20 students from a school | get a list of all the students; give each one a number; put the numbers in a hat or use a random number generator; pick 20
+X | one advantage of a repeated measures design | the same people are in both conditions; so differences between people can't affect the results
+## w-amber
+A | A researcher tests whether music affects learning. The same ten people learn one list in silence and then another list with music. They do worse with music. ~ one problem with this design and how to solve it. | order effects; they may be tired or bored by the second list; use counterbalancing: half start with music and half with silence
+A | A student asks her friends to take part in a study about lying. She doesn't tell them the aim, and she puts their names in her report. ~ two ethical issues in this study and how to deal with them. | consent or deception: tell them as much as possible and debrief them; confidentiality: use numbers in place of names
+X | why the results of a study with an opportunity sample may be hard to generalise | the people who were nearby may be similar to each other; so they may not represent the target population
+C2 | A company has 150 women and 100 men. A stratified sample of 25 is needed. Calculate how many women should be in the sample. | 150 ÷ 250 = 0.6; 0.6 × 25 = 15
+## w-red
+E | the use of deception in psychological research | needed to avoid demand characteristics; useful findings; Against: no informed consent, distress, trust; solutions: debrief, right to withdraw, ethics committee; Conclusion
+E | the use of an independent groups design in memory research | no order effects, less chance of guessing the aim; Against: participant variables, more people; solutions: random allocation, matched pairs; Conclusion
+## practice
+D | an independent variable | the variable that the researcher changes; to see its effect on the dependent variable
+D | a dependent variable | the variable that is measured; to see the effect of the independent variable
+D | a null hypothesis | a prediction that there will be no difference or relationship; any difference is due to chance
+D | a target population | the group of people that a researcher wants to draw conclusions about; the sample is chosen from it
+X | one advantage of random sampling | everyone has an equal chance of being chosen; so the researcher can't be biased
+X | one disadvantage of a matched pairs design | it takes time to find people who are alike; and they can't be matched on everything
+X | why participants should be debriefed | so that they know the true aim; and can leave feeling no worse than when they came
+X | why standardised procedures are used | everyone is treated in the same way; so differences in results are more likely to come from the IV
+K | how a researcher could deal with ethical issues in a study with teenagers | informed consent, with parents for under-16s; right to withdraw; confidentiality; protection from harm; debrief
+K | how a researcher could choose a stratified sample | find the groups in the population; work out the proportions; use the same proportions in the sample; choose randomly within each group
+K | the difference between an independent groups design and a repeated measures design | different people or the same people; participant variables or order effects; number needed; examples
+A | A researcher wants to know if chewing gum improves concentration. Group 1 chews gum in a test, and group 2 doesn't. ~ how the researcher could write a suitable hypothesis. | name both conditions; name the measured DV, such as marks out of 20; e.g. "People who chew gum will score higher in a test out of 20 than people who don't"
+A | Priya puts up a poster to find people for a study on exercise. Only sports club members reply. ~ why this is a problem. | volunteer sample; sporty people are more interested; not representative; results can't be generalised to everyone
+A | A researcher compares the reading of a class of 7-year-olds before and after a new course. ~ which experimental design this is and one strength of it. | repeated measures; same children; so no participant variables between conditions
+A | In an experiment on reaction times, some people are tested in a hot room and some in a cool one by accident. ~ how this could affect the study. | temperature is an extraneous variable; it could change reaction times; so we don't know if the IV caused the result; keep the temperature the same
+C2 | There are 48 people for an independent groups design with 3 conditions. Calculate how many people are in each condition if the groups are equal. | 48 ÷ 3 = 16
+C2 | A school has 900 students. A researcher wants a 5% sample. Calculate the size of the sample. | 0.05 × 900 = 45
+C2 | A sample has 14 men and 21 women. Give the ratio of men to women in its simplest form. | 14 : 21 = 2 : 3
+E | the use of volunteer samples in psychology | easy, consent, motivated people; Against: not representative, volunteer bias; other methods; Conclusion
+E | the importance of ethical guidelines in psychology | protect people, trust; examples from classic studies; Against: may limit research; costs and benefits; Conclusion
+## cards
+What is the difference between the IV and the DV? ~~ The IV is changed by the researcher. The DV is measured.
+What are the three experimental designs? ~~ Independent groups, repeated measures and matched pairs.
+What is the main problem with repeated measures, and how is it solved? ~~ Order effects. Counterbalancing spreads them equally.
+What is the difference between random and opportunity sampling? ~~ Random: everyone has an equal chance. Opportunity: people who are available.
+Which ethical issues must a researcher consider? ~~ Consent, deception, confidentiality, right to withdraw and protection from harm.
+Why does a researcher control extraneous variables? ~~ They could affect the DV, so it wouldn't be clear that the IV caused the result.

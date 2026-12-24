@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 11.3 — Data, Graphs and Maths</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>11.3 Data, Graphs and Maths</h1>
+<p class="spec-ref">Edexcel GCSE Psychology (1PS0) &mdash; Paper 2, Topic 11: Research methods</p>
+
+<h2>What this topic covers</h2>
+
+<p>After a study, you have <strong>data</strong>. This topic shows how to describe it with <strong>numbers</strong> and <strong>graphs</strong>, and how to decide whether the results can be <strong>trusted</strong>.</p>
+
+<p>At least 10 per cent of the marks in the whole course test <strong>maths</strong>. You may use a <strong>calculator</strong>.</p>
+
+<h2>1. Types of data</h2>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Quantitative</strong></td><td><strong>Numbers</strong></td><td>Easy to <strong>compare</strong> and to put in graphs</td><td>Little <strong>detail</strong> about reasons</td></tr>
+    <tr><td><strong>Qualitative</strong></td><td><strong>Words</strong> and descriptions</td><td>Rich <strong>detail</strong></td><td>Hard to compare; the researcher has to <strong>interpret</strong> it</td></tr>
+    <tr><td><strong>Primary</strong></td><td>Collected <strong>first-hand</strong></td><td>Fits the <strong>aim</strong> exactly</td><td>Takes <strong>time</strong></td></tr>
+    <tr><td><strong>Secondary</strong></td><td><strong>Already</strong> collected by someone else</td><td><strong>Quick</strong> and cheap</td><td>May not fit the aim or may be <strong>out of date</strong></td></tr>
+</table>
+
+<h2>2. Averages and range</h2>
+
+<p>Take these scores: <strong>4, 7, 5, 9, 5</strong></p>
+
+<table>
+    <tr><th>Measure</th><th>How to find it</th><th>Here</th></tr>
+    <tr><td><strong>Mean</strong></td><td><strong>Add</strong> them all, then <strong>divide</strong> by how many there are</td><td>30 ÷ 5 = <strong>6</strong></td></tr>
+    <tr><td><strong>Median</strong></td><td>Put them <strong>in order</strong> and take the <strong>middle</strong> one</td><td>4, 5, <strong>5</strong>, 7, 9</td></tr>
+    <tr><td><strong>Mode</strong></td><td>The <strong>most common</strong> value</td><td><strong>5</strong></td></tr>
+    <tr><td><strong>Range</strong></td><td><strong>Largest</strong> minus <strong>smallest</strong></td><td>9 − 4 = <strong>5</strong></td></tr>
+</table>
+
+<p>If there's an <strong>even</strong> number of scores, the median is <strong>halfway</strong> between the two in the middle. For 2, 4, 8 and 10, it's (4 + 8) ÷ 2 = <strong>6</strong>.</p>
+
+<table>
+    <tr><th></th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Mean</strong></td><td>Uses <strong>all</strong> the scores</td><td>One <strong>extreme</strong> score can change it a lot</td></tr>
+    <tr><td><strong>Median</strong></td><td>Not affected by <strong>extreme</strong> scores</td><td>Doesn't use all the <strong>values</strong></td></tr>
+    <tr><td><strong>Mode</strong></td><td>Works for <strong>categories</strong>, such as favourite colours</td><td>There may be <strong>no</strong> mode or several</td></tr>
+    <tr><td><strong>Range</strong></td><td><strong>Easy</strong> to work out</td><td>One extreme score changes it</td></tr>
+</table>
+
+<h2>3. Other calculations</h2>
+
+<table>
+    <tr><th>You need ...</th><th>Do this</th><th>Example</th></tr>
+    <tr><td>a <strong>percentage</strong></td><td>part ÷ whole × 100</td><td>18 out of 24 = <strong>75%</strong></td></tr>
+    <tr><td>a <strong>percentage change</strong></td><td>change ÷ <strong>original</strong> × 100</td><td>40 to 46: 6 ÷ 40 × 100 = <strong>15%</strong></td></tr>
+    <tr><td>a <strong>ratio</strong></td><td>divide both sides by the same number</td><td>12 : 20 = <strong>3 : 5</strong></td></tr>
+    <tr><td>a <strong>fraction</strong></td><td>divide top and bottom by the same number</td><td>45/60 = <strong>3/4</strong></td></tr>
+    <tr><td><strong>standard form</strong></td><td>a number from 1 up to 10 × a power of 10</td><td>1,250 = <strong>1.25 × 10³</strong></td></tr>
+    <tr><td><strong>decimal places</strong></td><td>look at the next digit: 5 or more rounds up</td><td>4.768 = <strong>4.8</strong> to 1 d.p.</td></tr>
+    <tr><td><strong>significant figures</strong></td><td>count from the first digit that isn't zero</td><td>0.0476 = <strong>0.048</strong> to 2 s.f.</td></tr>
+</table>
+
+<p>To <strong>estimate</strong>, round the numbers first: 19.8% of 503 is about 20% of 500, which is <strong>100</strong>.</p>
+
+<h2>4. Tables and graphs</h2>
+
+<table>
+    <tr><th>Graph</th><th>Use it for</th><th>Remember</th></tr>
+    <tr><td><strong>Bar chart</strong></td><td>Separate <strong>categories</strong>, such as two groups</td><td>Leave <strong>gaps</strong> between the bars</td></tr>
+    <tr><td><strong>Histogram</strong></td><td><strong>Continuous</strong> data, such as time or height</td><td><strong>No gaps</strong></td></tr>
+    <tr><td><strong>Scatter diagram</strong></td><td>A <strong>correlation</strong></td><td>One point for each person</td></tr>
+    <tr><td><strong>Pie chart</strong></td><td><strong>Parts</strong> of a whole</td><td>Angle = part ÷ whole × 360°</td></tr>
+</table>
+
+<p>A <strong>frequency table</strong> shows how <strong>often</strong> each value occurs.</p>
+
+<div class="exam-tip">Every graph needs a <strong>title</strong>, a <strong>label</strong> on each axis (with units) and a sensible <strong>scale</strong>. These are easy marks.</div>
+
+<h3>Normal distribution</h3>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 460 220" style="width:100%;max-width:460px;height:auto" role="img" aria-label="A normal distribution" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<path d="M40,40 V170 H420" fill="none" stroke="#1f2937" stroke-width="1.5"/><path d="M50,168 C130,165 160,50 230,50 S330,165 410,168" fill="none" stroke="#c2410c" stroke-width="3"/><path d="M230,50 V170" stroke="#6b7280" stroke-dasharray="5 4"/><text x="230" y="195" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Mean, median and mode</text><text x="230" y="35" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Same shape on both sides</text>
+</svg></div>
+
+<p>When many people are measured, for example for height or IQ, the results often form a <strong>bell</strong> shape. Most people are near the <strong>middle</strong>, and few are at the ends. The mean, median and mode are all <strong>the same</strong>.</p>
+
+<h2>5. Can we trust the results?</h2>
+
+<h3>Reliability</h3>
+
+<div class="definition">
+    <strong>Reliability</strong> means <strong>consistency</strong>. If you repeat the study, do you get similar results?
+</div>
+
+<p>To improve it:</p>
+
+<ul>
+    <li>use <strong>standardised</strong> procedures</li>
+    <li>use <strong>two</strong> observers and compare them</li>
+    <li>test people <strong>twice</strong> with the same measure.</li>
+</ul>
+
+<h3>Validity</h3>
+
+<div class="definition">
+    <strong>Validity</strong> means whether a study really <strong>measures</strong> what it claims to measure.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Question to ask</th></tr>
+    <tr><td><strong>Ecological</strong> validity</td><td>Is the study like <strong>real life</strong>?</td></tr>
+</table>
+
+<p>These things can make results <strong>less</strong> valid:</p>
+
+<table>
+    <tr><th>Problem</th><th>What it is</th></tr>
+    <tr><td><strong>Demand characteristics</strong></td><td>People <strong>guess</strong> the aim and change their behaviour</td></tr>
+    <tr><td><strong>Social desirability</strong></td><td>People give answers that make them <strong>look good</strong></td></tr>
+    <tr><td><strong>Researcher bias</strong></td><td>The researcher <strong>expects</strong> a result and so notices it more</td></tr>
+    <tr><td><strong>Artificial tasks</strong></td><td>Tasks that people would never do in real life</td></tr>
+</table>
+
+<p>A clock that is always ten minutes fast is <strong>reliable</strong> but not <strong>valid</strong>. It's always wrong by the same amount.</p>
+
+<p><strong>Objectivity</strong> means that personal opinions don't affect the results. <strong>Subjectivity</strong> is the opposite. Numbers from a machine are more objective than one person's view of what a patient has said.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark scenario question.</p>
+
+<p><em>Nine people solve a puzzle. Eight take between 20 and 30 seconds, and one takes 300. Explain which average the researcher should use.</em></p>
+
+<div class="answer">
+    <p>The researcher should use the median. The time of 300 seconds is an extreme score. If it's included in the mean, the mean will be much higher than the time that most people took. The median is the middle time when the times are in order, so one very slow person doesn't affect it. It will show the typical time better.</p>
+</div>
+
+<h3>Drawing a conclusion from results</h3>
+
+<table>
+    <tr><th></th><th>Silence</th><th>Music</th></tr>
+    <tr><td>Mean words recalled</td><td>15.2</td><td>11.4</td></tr>
+    <tr><td>Range</td><td>4</td><td>11</td></tr>
+</table>
+
+<div class="answer">
+    <p>On average, people recalled more words in silence than with music. The range shows that scores with music were more spread out. This may mean that music disturbed some people much more than others.</p>
+</div>
+
+<p>A good conclusion <strong>quotes</strong> the figures and says what they <strong>mean</strong>.</p>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Forgetting to put the scores <strong>in order</strong> before finding the median.</li>
+    <li>Dividing by the <strong>new</strong> value in a percentage change. Use the <strong>original</strong>.</li>
+    <li>Mixing up <strong>reliability</strong> and <strong>validity</strong>.</li>
+    <li>Giving an answer without <strong>working</strong>. You can get marks for the method.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you find the mean, median, mode and range of 3, 8, 6, 8 and 10?</li>
+    <li>Can you say when to use the median and not the mean?</li>
+    <li>Can you choose the right graph for a set of data?</li>
+    <li>Can you work out a percentage increase?</li>
+    <li>Can you explain the difference between reliability and validity?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 2.2 — Reconstructive Memory</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Reconstructive Memory</h1>
+<p class="spec-ref">Edexcel GCSE Psychology (1PS0) &mdash; Paper 1, Topic 2: Memory</p>
+
+<h2>What this topic covers</h2>
+
+<p>Is memory like a <strong>video recording</strong>? Most psychologists say no. This topic explains why we often remember things <strong>differently</strong> from the way they happened.</p>
+
+<h2>1. Reconstructive memory</h2>
+
+<p><strong>Sir Frederic Bartlett</strong> said that remembering is <strong>active</strong>. We don't play back an exact copy. We <strong>rebuild</strong> the memory from the parts that we have, and we fill the <strong>gaps</strong> with what we know and expect.</p>
+
+<div class="definition">
+    A <strong>schema</strong> is a mental framework of what we know about something. It's built from <strong>experience</strong>.
+</div>
+
+<p>You have a schema for a <strong>restaurant</strong>. You expect tables, a menu and a bill. If someone tells you about a meal out, you may later "remember" a menu, although nobody had mentioned one.</p>
+
+<table>
+    <tr><th>What schemas do</th><th>Example</th></tr>
+    <tr><td>Help us to <strong>understand</strong> quickly</td><td>You know what to do in a new café</td></tr>
+    <tr><td><strong>Fill in</strong> missing details</td><td>You "remember" that the robber wore a mask</td></tr>
+    <tr><td>Make us <strong>leave out</strong> things that don't fit</td><td>You forget a strange detail in a story</td></tr>
+    <tr><td><strong>Change</strong> details so that they fit</td><td>A canoe becomes a boat</td></tr>
+</table>
+
+<h2>2. Key study: The War of the Ghosts (1932)</h2>
+
+<p><strong>Aim:</strong> to find out how memory changes when people recall an <strong>unfamiliar</strong> story, and how schemas affect it.</p>
+
+<p><strong>Method</strong></p>
+
+<ul>
+    <li>The participants were <strong>British</strong>.</li>
+    <li>They read a <strong>Native American</strong> folk story twice. It had unusual names and strange events.</li>
+    <li>After about 15 minutes, they wrote down what they remembered. Some were asked again after days, months or even <strong>years</strong> (<strong>serial reproduction</strong> was also used, in which one person passes the story to the next).</li>
+</ul>
+
+<p><strong>Results</strong></p>
+
+<ul>
+    <li>The story became <strong>shorter</strong>.</li>
+    <li>Strange details were <strong>left out</strong>.</li>
+    <li>Details were changed to fit <strong>British</strong> culture: "canoes" became "boats", and hunting seals became fishing.</li>
+    <li>The <strong>order</strong> was changed so that the story made more sense.</li>
+</ul>
+
+<p><strong>Conclusion:</strong> memory is <strong>reconstructed</strong>. We use our schemas to make a story more <strong>familiar</strong>.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Remembering a <strong>story</strong> is closer to real life than learning letters</td><td>The method wasn't <strong>standardised</strong>. People had different lengths of time before recall.</td></tr>
+    <tr><td>Rich, <strong>qualitative</strong> detail</td><td>Bartlett <strong>himself</strong> judged how much had changed, so this may be <strong>biased</strong></td></tr>
+    <tr><td>Later studies also found effects of <strong>schemas</strong></td><td>The story was very <strong>strange</strong>. We may recall everyday events better.</td></tr>
+</table>
+
+<h2>3. What makes a memory less accurate?</h2>
+
+<table>
+    <tr><th>Factor</th><th>How it affects memory</th></tr>
+    <tr><td><strong>Leading questions</strong></td><td>"Did you see <strong>the</strong> knife?" suggests that there was one</td></tr>
+    <tr><td><strong>Talking to others</strong></td><td>We add details that we <strong>heard</strong> and didn't see</td></tr>
+    <tr><td><strong>Expectations</strong></td><td>We remember what <strong>usually</strong> happens</td></tr>
+    <tr><td><strong>Time</strong></td><td>More gaps to fill</td></tr>
+</table>
+
+<h2>4. Evaluation of the theory</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Explains why <strong>honest</strong> witnesses make mistakes</td><td>Some memories are very <strong>accurate</strong></td></tr>
+    <tr><td>Used in <strong>real life</strong>: police now avoid leading questions</td><td>We can't <strong>see</strong> or measure a schema</td></tr>
+    <tr><td>Takes in culture and experience, so it's <strong>holistic</strong></td><td>It doesn't say exactly <strong>how</strong> memories are stored</td></tr>
+</table>
+
+<h3>Reductionist or holistic?</h3>
+
+<p>The multi-store model breaks memory into <strong>parts</strong>, so it is <strong>reductionist</strong>. Bartlett's theory looks at how a person's <strong>whole</strong> experience shapes their memory, so it is more <strong>holistic</strong>. A holistic theory is closer to real life, but it's harder to <strong>test</strong>.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark scenario question.</p>
+
+<p><em>Two people see a man run out of a shop. One remembers that he was carrying stolen goods. He was really carrying his own coat. Explain this mistake.</em></p>
+
+<div class="answer">
+    <p>The witness has a schema of a thief, built from films and news stories. In this schema, a person who runs out of a shop is carrying stolen goods. When the witness rebuilt the memory, there was a gap, because the man had been seen only for a moment. The schema filled this gap. The witness isn't lying. The memory has been changed to fit what they expected.</p>
+</div>
+
+<h3>Planning the long answer</h3>
+
+<p><strong>Question type:</strong> 9-mark "assess" question.</p>
+
+<p><em>The theory of reconstructive memory.</em></p>
+
+<div class="answer">
+    <p>Bartlett said that memory is active. We rebuild events from the parts that we remember, and our schemas fill the gaps. His War of the Ghosts study supports this, because British participants changed a Native American story to make it fit their own culture. However, this study had weak control. People recalled the story after different lengths of time, so we can't be sure what caused the changes. The theory is still very useful. It explains why honest witnesses make mistakes, and it has led the police to ask open questions. Overall, it explains errors in memory well, but it doesn't explain why some memories are very accurate.</p>
+</div>
+
+<p>Each point says <strong>what</strong> the evidence shows and <strong>why</strong> it matters. The answer finishes with a clear <strong>judgement</strong>, and this judgement looks at both sides.</p>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Saying that people who reconstruct memories are <strong>lying</strong>. They believe what they say.</li>
+    <li>Writing that Bartlett's participants were <strong>Native Americans</strong>. They were British.</li>
+    <li>Saying that schemas only cause <strong>mistakes</strong>. They also help us to understand and remember.</li>
+    <li>Giving the results of Bartlett's study without the <strong>conclusion</strong>.</li>
+</ul>
+
+<div class="exam-tip">In a question on a study, use four headings in your head: aim, method, results and conclusion.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define a schema and give an example?</li>
+    <li>Can you describe the method and results of the War of the Ghosts?</li>
+    <li>Can you give two strengths and two weaknesses of the study?</li>
+    <li>Can you explain why leading questions are a problem?</li>
+    <li>Can you compare this theory with the multi-store model?</li>
+</ul>
+
+</div>
+</body>
+</html>

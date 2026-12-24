@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 6.1 — Sleep and Insomnia</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.1 Sleep and Insomnia</h1>
+<p class="spec-ref">OCR GCSE Psychology (J203) &mdash; Component 02, Section C: Sleep and dreaming</p>
+
+<h2>What this topic covers</h2>
+
+<p>We spend about a <strong>third</strong> of our lives asleep. This topic explains what happens during sleep, what controls it and why some people sleep <strong>badly</strong>.</p>
+
+<h2>1. Why do we sleep?</h2>
+
+<ul>
+    <li>To save <strong>energy</strong> and rest.</li>
+    <li>To <strong>repair</strong> the body and to grow.</li>
+    <li>To sort and keep <strong>memories</strong>.</li>
+    <li>To help the <strong>brain</strong> to develop, especially in children and teenagers.</li>
+</ul>
+
+<p>Babies sleep for about <strong>16 hours</strong> a day, teenagers need about <strong>8 to 10</strong>, and most adults need about <strong>7 to 9</strong>.</p>
+
+<h2>2. The stages of sleep</h2>
+
+<table>
+    <tr><th>Stage</th><th>What happens</th></tr>
+    <tr><td><strong>1</strong></td><td><strong>Light</strong> sleep. You wake easily.</td></tr>
+    <tr><td><strong>2</strong></td><td>Heart rate and temperature <strong>fall</strong></td></tr>
+    <tr><td><strong>3 and 4</strong></td><td><strong>Deep</strong> sleep. You're hard to wake. The body repairs itself.</td></tr>
+    <tr><td><strong>REM</strong></td><td><strong>Rapid eye movement</strong>. The brain is very active, the muscles are almost completely <strong>relaxed</strong>, and we have our most vivid <strong>dreams</strong>.</td></tr>
+</table>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 680 200" style="width:100%;max-width:680px;height:auto" role="img" aria-label="The stages of sleep through one night" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="80" y="84" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Stage 1</text><path d="M90,80 H650" stroke="#e5e7eb"/><text x="80" y="109" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Stage 2</text><path d="M90,105 H650" stroke="#e5e7eb"/><text x="80" y="134" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Stage 3</text><path d="M90,130 H650" stroke="#e5e7eb"/><text x="80" y="159" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Stage 4</text><path d="M90,155 H650" stroke="#e5e7eb"/><text x="80" y="34" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Awake</text><path d="M90,30 H650" stroke="#e5e7eb"/><text x="80" y="59" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">REM</text><path d="M90,55 H650" stroke="#e5e7eb"/><path d="M90.0,30 L109.5,30 L109.5,80 L122.6,80 L122.6,105 L155.1,105 L155.1,130 L181.2,130 L181.2,155 L220.2,155 L220.2,130 L233.3,130 L233.3,105 L252.8,105 L252.8,55 L272.3,55 L272.3,105 L311.4,105 L311.4,130 L337.4,130 L337.4,155 L363.5,155 L363.5,105 L383.0,105 L383.0,55 L415.6,55 L415.6,105 L467.7,105 L467.7,130 L480.7,130 L480.7,105 L500.2,105 L500.2,55 L545.8,55 L545.8,105 L584.9,105 L584.9,55 L637.0,55 L637.0,30 L650.0,30" fill="none" stroke="#c2410c" stroke-width="2.5"/><text x="370" y="190" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Hours of sleep (about 90 minutes for each cycle)</text>
+</svg></div>
+
+<ul>
+    <li>One cycle lasts about <strong>90 minutes</strong>, and there are about five in a night.</li>
+    <li><strong>Deep</strong> sleep is mostly in the <strong>first</strong> part of the night.</li>
+    <li><strong>REM</strong> periods get <strong>longer</strong> towards the morning.</li>
+</ul>
+
+<p>Because the muscles are relaxed in REM sleep, we don't <strong>act out</strong> our dreams.</p>
+
+<h2>3. Bodily rhythms</h2>
+
+<table>
+    <tr><th>Rhythm</th><th>Length</th><th>Example</th></tr>
+    <tr><td><strong>Circadian</strong></td><td>About <strong>24 hours</strong></td><td>Sleeping and waking</td></tr>
+    <tr><td><strong>Ultradian</strong></td><td><strong>Less</strong> than 24 hours</td><td>The 90-minute sleep cycle</td></tr>
+</table>
+
+<h3>What controls them?</h3>
+
+<table>
+    <tr><th></th><th>Endogenous pacemakers</th><th>Exogenous zeitgebers</th></tr>
+    <tr><td><strong>Meaning</strong></td><td>Body clocks <strong>inside</strong> us</td><td>Cues from <strong>outside</strong></td></tr>
+    <tr><td><strong>Example</strong></td><td>A clock in the <strong>hypothalamus</strong></td><td><strong>Light</strong>, mealtimes, alarm clocks</td></tr>
+</table>
+
+<p>The two work <strong>together</strong>. The inner clock keeps going by itself, and <strong>light</strong> sets it to exactly 24 hours.</p>
+
+<div class="definition">
+    <strong>Melatonin</strong> is a hormone that makes us feel <strong>sleepy</strong>. The <strong>pineal gland</strong> releases it when it gets <strong>dark</strong>.
+</div>
+
+<ol>
+    <li>It gets dark, and the eyes send this information to the <strong>hypothalamus</strong>.</li>
+    <li>The hypothalamus sends a signal to the <strong>pineal gland</strong>.</li>
+    <li>The gland releases more <strong>melatonin</strong>.</li>
+    <li>We feel sleepy. In the morning, <strong>light</strong> stops it.</li>
+</ol>
+
+<h3>When the clock is wrong</h3>
+
+<ul>
+    <li><strong>Jet lag</strong>: the body clock is still in the <strong>old</strong> time zone.</li>
+    <li><strong>Shift work</strong>: people have to sleep when it's <strong>light</strong>.</li>
+    <li><strong>Screens</strong>: their light in the evening can <strong>reduce</strong> melatonin.</li>
+</ul>
+
+<h2>4. Sleep disorders</h2>
+
+<h3>Insomnia</h3>
+
+<div class="definition">
+    <strong>Insomnia</strong> is difficulty in <strong>falling</strong> asleep or <strong>staying</strong> asleep.
+</div>
+
+<table>
+    <tr><th>Causes</th><th>Effects</th></tr>
+    <tr><td><strong>Stress</strong> and worry</td><td>Tiredness in the <strong>daytime</strong></td></tr>
+    <tr><td>Light, noise, heat</td><td>Poor <strong>concentration</strong></td></tr>
+    <tr><td><strong>Caffeine</strong>, alcohol</td><td>Low <strong>mood</strong>, bad temper</td></tr>
+    <tr><td>Irregular <strong>bedtimes</strong></td><td>More <strong>accidents</strong></td></tr>
+</table>
+
+<p>Worrying about not sleeping makes the body <strong>alert</strong>, so it gets even harder to sleep.</p>
+
+<h3>Treatments for insomnia</h3>
+
+<table>
+    <tr><th>Treatment</th><th>How it works</th><th>Weakness</th></tr>
+    <tr><td><strong>Relaxation</strong> techniques</td><td>Breathing slowly and relaxing the muscles <strong>calm</strong> the body</td><td>Needs <strong>practice</strong></td></tr>
+    <tr><td><strong>Sleep hygiene</strong></td><td>Regular bedtime, dark and quiet room, no screens or coffee late</td><td>Takes time to work</td></tr>
+    <tr><td><strong>Medicine</strong></td><td>Makes people sleepy <strong>quickly</strong></td><td>People may come to <strong>depend</strong> on it; the cause remains</td></tr>
+</table>
+
+<p><strong>Neuropsychology</strong> has shown that damage to the <strong>hypothalamus</strong> can cause sleep problems. This helps scientists to develop better treatments.</p>
+
+<h2>5. How do we study sleep?</h2>
+
+<table>
+    <tr><th>Method</th><th>Strength</th><th>Weakness</th></tr>
+    <tr><td><strong>Brain waves</strong> (EEG) in a sleep laboratory</td><td><strong>Objective</strong> and exact</td><td>People may not sleep as they do <strong>at home</strong></td></tr>
+    <tr><td><strong>Sleep diary</strong></td><td>Natural and <strong>cheap</strong></td><td>People may not <strong>remember</strong> correctly</td></tr>
+    <tr><td><strong>Case study</strong>, such as a stay in a cave</td><td>Great <strong>detail</strong></td><td>Can't be <strong>generalised</strong></td></tr>
+</table>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 3-mark application question.</p>
+
+<p><em>Grace has exams soon. She worries in bed, checks her phone and drinks cola in the evening. She can't fall asleep. Explain why.</em></p>
+
+<div class="answer">
+    <p>Grace may have insomnia for several reasons. She's worried about her exams, and stress makes the body alert. The light from her phone tells her brain that it's still day, so the pineal gland releases less melatonin and she doesn't feel sleepy. The cola contains caffeine, which also keeps her awake.</p>
+</div>
+
+<h3>Planning the long answer</h3>
+
+<p><strong>Question type:</strong> 13-mark essay.</p>
+
+<p><em>The role of the body clock in sleep.</em></p>
+
+<div class="answer">
+    <p>We have a body clock in the hypothalamus, which works with the pineal gland to release melatonin when it gets dark. Evidence comes from people who lived without daylight. They still slept and woke in a pattern, so there must be an inner clock. However, their days became longer than 24 hours. This shows that outside cues, especially light, are needed as well. Other things also affect sleep. Someone with exam stress may lie awake although their melatonin is high. Overall, the inner clock is essential, but it can't explain sleep without light, habits and mood.</p>
+</div>
+
+<p>In the OCR essay, link to <strong>another area</strong> too. For example, the evidence from one person in a cave raises questions from <strong>research methods</strong> about generalising. You could also link sleep problems to <strong>depression</strong>, in which people often sleep badly.</p>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying that the brain <strong>rests</strong> in REM sleep. It's very <strong>active</strong>.</li>
+    <li>Mixing up <strong>endogenous</strong> (inside) and <strong>exogenous</strong> (outside).</li>
+    <li>Thinking that melatonin goes up in the <strong>light</strong>. It rises in the <strong>dark</strong>.</li>
+    <li>Mixing up <strong>circadian</strong> (24 hours) and <strong>ultradian</strong> (shorter).</li>
+</ul>
+
+<div class="exam-tip">Remember: <strong>endo</strong> means inside, and <strong>exo</strong> means outside, as in "exit".</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe the stages of sleep?</li>
+    <li>Can you explain how light and melatonin control sleep?</li>
+    <li>Can you explain jet lag using the body clock?</li>
+    <li>Can you give three causes of insomnia?</li>
+    <li>Can you compare two ways of studying sleep?</li>
+</ul>
+
+</div>
+</body>
+</html>

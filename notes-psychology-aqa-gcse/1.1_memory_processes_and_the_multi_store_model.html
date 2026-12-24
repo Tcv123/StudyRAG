@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.1 — Memory Processes and the Multi-Store Model</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Memory Processes and the Multi-Store Model</h1>
+<p class="spec-ref">AQA GCSE Psychology (8182) &mdash; Paper 1: Memory</p>
+
+<h2>What this topic covers</h2>
+
+<p>How do we take in information, <strong>keep</strong> it and <strong>find</strong> it again? This topic explains the three processes of memory and the best-known model of how memory works.</p>
+
+<h2>1. Encoding, storage and retrieval</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The three processes of memory" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pg_proc" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Encoding</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Changing</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">information</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Storage</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Keeping</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">information</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_proc)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Retrieval</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Getting it</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">back</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_proc)"/>
+</svg></div>
+
+<table>
+    <tr><th>Process</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Encoding</strong></td><td><strong>Changing</strong> information into a form that memory can store</td><td>You turn a phone number into sounds in your head</td></tr>
+    <tr><td><strong>Storage</strong></td><td><strong>Keeping</strong> the information</td><td>The number stays in your memory</td></tr>
+    <tr><td><strong>Retrieval</strong></td><td><strong>Getting it back</strong> when you need it</td><td>You recall the number to make a call</td></tr>
+</table>
+
+<p>If you can't remember something, there may be a problem with <strong>any</strong> of the three. Perhaps you never encoded it. Perhaps it was lost from storage. Or perhaps it's still there, but you can't <strong>retrieve</strong> it.</p>
+
+<h3>Three types of long-term memory</h3>
+
+<table>
+    <tr><th>Type</th><th>Memory of ...</th><th>Example</th></tr>
+    <tr><td><strong>Episodic</strong></td><td><strong>events</strong> in your life</td><td>Your last birthday</td></tr>
+    <tr><td><strong>Semantic</strong></td><td><strong>facts</strong> and meanings</td><td>Paris is the capital of France</td></tr>
+    <tr><td><strong>Procedural</strong></td><td><strong>how to do</strong> things</td><td>Riding a bike</td></tr>
+</table>
+
+<p>Episodic and semantic memories have to be recalled on purpose. Procedural memories are used <strong>without thinking</strong>.</p>
+
+<h2>2. The multi-store model</h2>
+
+<p><strong>Atkinson and Shiffrin</strong> suggested this model in <strong>1968</strong>. It says that memory has <strong>three separate stores</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The multi-store model of memory" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pg_msm" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sensory</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Less than</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">a few seconds</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Short-term</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">5 to 9 items</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">up to 30 seconds</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_msm)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Long-term</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">No known limit</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">up to a lifetime</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_msm)"/>
+</svg></div>
+
+<table>
+    <tr><th>Store</th><th><strong>Capacity</strong> (how much?)</th><th><strong>Duration</strong> (how long?)</th><th><strong>Coding</strong> (in what form?)</th></tr>
+    <tr><td><strong>Sensory</strong></td><td>Very large</td><td>Less than a few seconds</td><td>By the <strong>senses</strong></td></tr>
+    <tr><td><strong>Short-term</strong></td><td><strong>5 to 9</strong> items</td><td>Up to about <strong>30 seconds</strong></td><td>Mainly by <strong>sound</strong></td></tr>
+    <tr><td><strong>Long-term</strong></td><td>No known <strong>limit</strong></td><td>Up to a <strong>lifetime</strong></td><td>Mainly by <strong>meaning</strong></td></tr>
+</table>
+
+<h3>How information moves</h3>
+
+<ol>
+    <li>Information from the world reaches the <strong>sensory store</strong>.</li>
+    <li>If you pay <strong>attention</strong>, it goes to <strong>short-term memory</strong>. If not, it's lost.</li>
+    <li>If you <strong>rehearse</strong> (repeat) it, it stays there and can pass to <strong>long-term memory</strong>.</li>
+    <li>When you need it, you <strong>retrieve</strong> it. It goes back into short-term memory.</li>
+</ol>
+
+<div class="definition">
+    <strong>Rehearsal</strong> means repeating information, aloud or in your head.
+</div>
+
+<h3>Evaluation</h3>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Studies show that the two main stores <strong>differ</strong> in capacity and duration</td><td>It's too <strong>simple</strong>. There is more than one kind of long-term memory.</td></tr>
+    <tr><td>People with <strong>amnesia</strong> may lose one kind of memory but not another</td><td>We remember many things that we have never <strong>rehearsed</strong>, such as a shocking event</td></tr>
+    <tr><td>It helps in real life, for example with <strong>revision</strong></td><td>Many of the studies used <strong>artificial</strong> tasks, such as lists of letters</td></tr>
+    <tr><td></td><td>It's <strong>reductionist</strong>: it breaks memory into simple parts and leaves out feelings and interests</td></tr>
+</table>
+
+<h2>3. Key study: Murdock's serial position curve (1962)</h2>
+
+<p><strong>Aim:</strong> to find out whether the <strong>position</strong> of a word in a list affects how well it is recalled.</p>
+
+<p><strong>Method:</strong> people heard lists of words, one word every one or two seconds. Straight after each list, they wrote down as many words as they could, in any order.</p>
+
+<p><strong>Results:</strong> they recalled the <strong>first</strong> few and the <strong>last</strong> few words best. The words in the <strong>middle</strong> were recalled least.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 520 230" style="width:100%;max-width:520px;height:auto" role="img" aria-label="The serial position curve" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<path d="M70,40 V180 H470" fill="none" stroke="#1f2937" stroke-width="1.5"/><path d="M80,75 C120,95 150,140 210,145 S330,145 360,120 S430,60 460,50" fill="none" stroke="#c2410c" stroke-width="3"/><text x="115" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Primacy effect</text><text x="270" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Middle words forgotten</text><text x="400" y="45" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Recency effect</text><text x="270" y="210" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Position of word in the list</text><g transform="rotate(-90 40 110)"><text x="40" y="110" text-anchor="middle" font-size="13" font-weight="400" fill="#1f2937">Words recalled</text></g>
+</svg></div>
+
+<ul>
+    <li><strong>Primacy effect</strong>: the first words have been <strong>rehearsed</strong>, so they're in long-term memory.</li>
+    <li><strong>Recency effect</strong>: the last words are still in <strong>short-term</strong> memory.</li>
+</ul>
+
+<p><strong>Conclusion:</strong> this supports the idea of <strong>separate</strong> short-term and long-term stores.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Carried out in a laboratory with good <strong>control</strong></td><td>Learning lists of words isn't like <strong>real life</strong></td></tr>
+    <tr><td>Other studies have found the <strong>same</strong> pattern</td><td>It tests only one kind of memory</td></tr>
+</table>
+
+<h2>4. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark application question.</p>
+
+<p><em>Leila looks up a six-digit code. Her brother asks her a question on the way to the door, and she forgets it. Explain why.</em></p>
+
+<div class="answer">
+    <p>The code was in Leila's short-term memory, which holds only 5 to 9 items for up to about 30 seconds. To keep it there, she needed to rehearse it. When her brother asked her a question, she had to pay attention to him, so she stopped rehearsing. The code was lost before it could reach her long-term memory.</p>
+</div>
+
+<h3>Planning the long answer</h3>
+
+<p><strong>Question type:</strong> 9-mark "describe and evaluate" question.</p>
+
+<p><em>The multi-store model.</em></p>
+
+<div class="answer">
+    <p>The multi-store model says that memory has three separate stores, which differ in capacity, duration and coding. One strength is that research supports the idea of separate stores. When people can't rehearse, information is lost from short-term memory within seconds, while long-term memories may last for a lifetime. However, the model is too simple. It treats long-term memory as one store, but some people with amnesia can still play an instrument although they can't remember events. This suggests that skills and events are stored in different ways. Overall, the model is a useful starting point, because it explains why attention and rehearsal matter, but it doesn't explain everything about memory.</p>
+</div>
+
+<p>Notice how each point is <strong>explained</strong> and backed up by <strong>evidence</strong>, and how the last sentence gives a <strong>judgement</strong>.</p>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>capacity</strong> (how much) and <strong>duration</strong> (how long).</li>
+    <li>Saying that short-term memory lasts for a few <strong>days</strong>. In psychology, it lasts for seconds.</li>
+    <li>Forgetting to say <strong>how</strong> information moves: attention first, then rehearsal.</li>
+    <li>In a scenario question, describing the model without using the <strong>person's</strong> situation.</li>
+</ul>
+
+<div class="exam-tip">When you compare the stores, use the same three headings each time: capacity, duration and coding.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define encoding, storage and retrieval?</li>
+    <li>Can you give the capacity, duration and coding of each store?</li>
+    <li>Can you explain how information moves between the stores?</li>
+    <li>Can you describe one study that supports the model?</li>
+    <li>Can you give two weaknesses of the model?</li>
+</ul>
+
+</div>
+</body>
+</html>

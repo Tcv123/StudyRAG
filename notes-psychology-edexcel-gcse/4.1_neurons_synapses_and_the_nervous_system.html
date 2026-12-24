@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 4.1 — Neurons, Synapses and the Nervous System</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Neurons, Synapses and the Nervous System</h1>
+<p class="spec-ref">Edexcel GCSE Psychology (1PS0) &mdash; Paper 1, Topic 4: The brain and neuropsychology</p>
+
+<h2>What this topic covers</h2>
+
+<p>Every thought, feeling and movement depends on messages in your <strong>nervous system</strong>. This topic explains how these messages travel and what happens in your body when you're <strong>frightened</strong>.</p>
+
+<h2>1. The nervous system</h2>
+
+<table>
+    <tr><th>Part</th><th>What it does</th></tr>
+    <tr><td><strong>Brain</strong></td><td><strong>Receives</strong> information, makes sense of it and decides what to do</td></tr>
+    <tr><td><strong>Spinal cord</strong></td><td><strong>Passes</strong> messages between the brain and the body, and controls some reflexes</td></tr>
+    <tr><td><strong>Sensory nerves</strong></td><td>Carry messages <strong>to</strong> the CNS</td></tr>
+    <tr><td><strong>Motor nerves</strong></td><td>Carry messages <strong>from</strong> the CNS</td></tr>
+</table>
+
+<p>The brain and the spinal cord together are the <strong>central nervous system</strong> (CNS).</p>
+
+<h2>2. Neurons</h2>
+
+<div class="definition">
+    A <strong>neuron</strong> is a nerve cell. It carries messages as <strong>electrical</strong> signals.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Three types of neuron" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pg_neu" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sensory</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">From senses</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">to the CNS</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Relay</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Inside</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the CNS</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_neu)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Motor</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">From the CNS</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">to muscles</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_neu)"/>
+</svg></div>
+
+<table>
+    <tr><th>Type</th><th>Job</th><th>Where</th></tr>
+    <tr><td><strong>Sensory</strong></td><td>From the <strong>senses</strong> to the CNS</td><td>Mostly outside the CNS</td></tr>
+    <tr><td><strong>Relay</strong></td><td><strong>Connects</strong> sensory and motor neurons</td><td>Inside the CNS</td></tr>
+    <tr><td><strong>Motor</strong></td><td>From the CNS to the <strong>muscles</strong></td><td>Starts in the CNS and goes out to the muscles</td></tr>
+</table>
+
+<p><strong>An example:</strong> you touch a hot pan. A <strong>sensory</strong> neuron sends a message to the spinal cord. A <strong>relay</strong> neuron passes it on. A <strong>motor</strong> neuron tells your arm to pull away. This is a <strong>reflex</strong>. It's fast, because it doesn't wait for the brain.</p>
+
+<h3>Parts of a neuron</h3>
+
+<table>
+    <tr><th>Part</th><th>Job</th></tr>
+    <tr><td><strong>Cell body</strong></td><td>Contains the <strong>nucleus</strong></td></tr>
+    <tr><td><strong>Dendrites</strong></td><td><strong>Receive</strong> signals from other neurons</td></tr>
+    <tr><td><strong>Axon</strong></td><td><strong>Carries</strong> the signal along the neuron</td></tr>
+    <tr><td><strong>Myelin sheath</strong></td><td>Fatty layer that <strong>protects</strong> the axon and makes signals <strong>faster</strong></td></tr>
+    <tr><td><strong>Terminals</strong></td><td>The <strong>ends</strong>, where chemicals are released</td></tr>
+</table>
+
+<h2>3. Across the synapse</h2>
+
+<p>Neurons don't quite touch. The tiny gap between them is called a <strong>synapse</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="How a message crosses a synapse" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pg_syn" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Signal arrives</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">at the end of</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the first neuron</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Release</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Neurotransmitters</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">cross the gap</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_syn)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Receptors</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">They fit the</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">next neuron</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_syn)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Reuptake</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Left-over chemical</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">is taken back</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#9a3412" stroke-width="2" marker-end="url(#pg_syn)"/>
+</svg></div>
+
+<ol>
+    <li>An <strong>electrical</strong> signal reaches the end of the first neuron.</li>
+    <li><strong>Neurotransmitters</strong> are released into the gap.</li>
+    <li>They cross and fit into <strong>receptors</strong> on the next neuron.</li>
+    <li>The next neuron is <strong>excited</strong> or <strong>inhibited</strong>.</li>
+    <li>What's left over is taken back by the first neuron (<strong>reuptake</strong>) or broken down.</li>
+</ol>
+
+<table>
+    <tr><th></th><th>Effect on the next neuron</th><th>Example</th></tr>
+    <tr><td><strong>Excitation</strong></td><td><strong>More</strong> likely to fire</td><td>Adrenaline makes us alert</td></tr>
+    <tr><td><strong>Inhibition</strong></td><td><strong>Less</strong> likely to fire</td><td>Serotonin usually calms</td></tr>
+</table>
+
+<p>The next neuron <strong>adds up</strong> all the messages that it receives. If there's enough excitation, it fires.</p>
+
+<div class="exam-tip">The signal is <strong>electrical</strong> along the neuron and <strong>chemical</strong> across the synapse. Questions often test this.</div>
+
+<h3>Neurotransmitters and behaviour</h3>
+
+<p>Too much or too little of a neurotransmitter can affect behaviour. A <strong>low</strong> level of <strong>serotonin</strong> has been linked with depression. Some antidepressants (<strong>SSRIs</strong>) block <strong>reuptake</strong>, so more serotonin stays in the synapse.</p>
+
+<table>
+    <tr><th>For this kind of explanation</th><th>Against</th></tr>
+    <tr><td>Leads to <strong>treatments</strong></td><td>Doesn't show whether the chemical is the <strong>cause</strong> or an effect</td></tr>
+    <tr><td>Can be <strong>measured</strong> scientifically</td><td><strong>Reductionist</strong>: ignores thoughts and life events</td></tr>
+</table>
+
+<h2>4. The fight or flight response</h2>
+
+<p>When you're in danger, your body gets ready to <strong>fight</strong> or to <strong>run away</strong>. You don't choose this. It happens <strong>automatically</strong>.</p>
+
+<ol>
+    <li>The brain (the <strong>hypothalamus</strong>) notices a threat.</li>
+    <li>Nerves carry the message to the <strong>adrenal glands</strong>.</li>
+    <li><strong>Adrenaline</strong> is released into the blood.</li>
+    <li>The body <strong>changes</strong>.</li>
+    <li>When the danger has gone, the body slowly goes back to <strong>normal</strong>.</li>
+</ol>
+
+<table>
+    <tr><th>Change</th><th>Why it helps</th></tr>
+    <tr><td><strong>Heart</strong> beats faster</td><td>More blood and oxygen for the <strong>muscles</strong></td></tr>
+    <tr><td><strong>Breathing</strong> gets faster</td><td>More <strong>oxygen</strong></td></tr>
+    <tr><td><strong>Pupils</strong> get larger</td><td>You <strong>see</strong> more</td></tr>
+    <tr><td><strong>Digestion</strong> slows down</td><td>Energy goes to the muscles. Your mouth feels <strong>dry</strong>.</td></tr>
+    <tr><td>You <strong>sweat</strong></td><td>Keeps the body <strong>cool</strong></td></tr>
+</table>
+
+<p>It helped our ancestors to <strong>survive</strong>. Today, many of our worries, such as exams or money, can't be solved by running away. If the stress goes on for a long time, it can harm our <strong>health</strong>.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark scenario question.</p>
+
+<p><em>Yusuf hears footsteps behind him on a dark street. His heart races, and he starts to sweat. Explain what is happening in his body.</em></p>
+
+<div class="answer">
+    <p>Yusuf's brain has noticed a possible threat, so his body goes into the fight or flight response. Adrenaline is released into his blood. This makes his heart beat faster, so more blood and oxygen reach his muscles, and he's ready to run or to defend himself. He sweats, because this will keep his body cool if he has to run.</p>
+</div>
+
+<h3>Planning the long answer</h3>
+
+<p><strong>Question type:</strong> 9-mark "assess" question.</p>
+
+<p><em>The use of neurotransmitters to explain behaviour.</em></p>
+
+<div class="answer">
+    <p>Explaining behaviour by neurotransmitters is scientific, because their levels and effects can be measured. It has also led to treatments. For example, SSRIs keep serotonin in the synapse, and this helps some people with depression. However, we can't be sure that a low level of serotonin causes the low mood. It might be the other way round. The explanation is also reductionist, because it leaves out thoughts and life events. Overall, it's useful, but it can't explain behaviour on its own.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Swapping <strong>sensory</strong> and <strong>motor</strong> neurons. Sensory goes <strong>to</strong> the CNS.</li>
+    <li>Saying that the electrical signal <strong>jumps</strong> across the synapse. Chemicals cross it.</li>
+    <li>Writing that <strong>digestion</strong> speeds up in fight or flight. It slows down.</li>
+    <li>Listing body changes without saying <strong>why</strong> they help.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name the parts of the central nervous system?</li>
+    <li>Can you describe the three types of neuron and use an example?</li>
+    <li>Can you explain how a message crosses a synapse in five steps?</li>
+    <li>Can you explain excitation and inhibition?</li>
+    <li>Can you describe the fight or flight response and four changes in the body?</li>
+</ul>
+
+</div>
+</body>
+</html>

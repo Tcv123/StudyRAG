@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 8.1 — Depth Cues, Constancies and Illusions</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>8.1 Depth Cues, Constancies and Illusions</h1>
+<p class="spec-ref">Edexcel GCSE Psychology (1PS0) &mdash; Paper 2, Topic 8: Perception (option)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Your eyes send <strong>flat</strong> images to your brain. So how do you see a world with <strong>depth</strong>, and why can a simple drawing <strong>trick</strong> you?</p>
+
+<h2>1. Sensation and perception</h2>
+
+<table>
+    <tr><th></th><th>Sensation</th><th>Perception</th></tr>
+    <tr><td><strong>What is it?</strong></td><td><strong>Detecting</strong> information</td><td><strong>Making sense</strong> of information</td></tr>
+    <tr><td><strong>Where?</strong></td><td>In the <strong>sense organs</strong>, such as the eyes</td><td>In the <strong>brain</strong></td></tr>
+    <tr><td><strong>Example</strong></td><td>Light from a dog reaches your eye</td><td>You see that it is a dog and that it's friendly</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Perception</strong> is how the brain organises and interprets information from the senses.
+</div>
+
+<h2>2. Depth cues</h2>
+
+<p>A <strong>depth cue</strong> is information that helps us to judge how <strong>far away</strong> something is.</p>
+
+<h3>Monocular cues: one eye is enough</h3>
+
+<p>These cues also work in <strong>pictures</strong>, which are flat.</p>
+
+<table>
+    <tr><th>Cue</th><th>How it works</th><th>Example</th></tr>
+    <tr><td><strong>Occlusion</strong></td><td>An object that <strong>covers</strong> part of another seems nearer</td><td>A tree in front of a house</td></tr>
+    <tr><td><strong>Relative size</strong></td><td><strong>Smaller</strong> objects seem further away</td><td>Small cars far along a road</td></tr>
+    <tr><td><strong>Height in plane</strong></td><td>Objects <strong>higher up</strong> in the scene seem further away</td><td>Boats near the horizon</td></tr>
+    <tr><td><strong>Linear perspective</strong></td><td><strong>Parallel lines</strong> seem to meet in the distance</td><td>Railway lines</td></tr>
+    <tr><td><strong>Texture gradient</strong></td><td>Surfaces show <strong>less detail</strong> further away</td><td>Pebbles on a beach</td></tr>
+</table>
+
+<h3>Binocular cues: both eyes are needed</h3>
+
+<ul>
+    <li><strong>Retinal disparity</strong>: your eyes are a few centimetres apart, so each gets a slightly <strong>different</strong> image. The brain <strong>compares</strong> them. A big difference means that the object is <strong>near</strong>.</li>
+    <li><strong>Stereopsis</strong>: the brain <strong>joins</strong> the two different images into one picture with depth.</li>
+</ul>
+
+<div class="exam-tip">"Mono" means one and "bi" means two. In a question about a photograph or a painting, use only <strong>monocular</strong> cues.</div>
+
+<h2>3. Constancies</h2>
+
+<p>The image on your retina changes all the time, but the world seems to stay the <strong>same</strong>.</p>
+
+<table>
+    <tr><th>Constancy</th><th>What it means</th><th>Example</th></tr>
+    <tr><td><strong>Size</strong></td><td>An object seems the same <strong>size</strong> at any distance</td><td>A friend walking away doesn't seem to shrink</td></tr>
+    <tr><td><strong>Colour</strong></td><td>An object seems the same <strong>colour</strong> in different light</td><td>A white shirt looks white at sunset</td></tr>
+    <tr><td><strong>Shape</strong></td><td>An object seems the same <strong>shape</strong> from any angle</td><td>An open door still looks like a rectangle</td></tr>
+</table>
+
+<p>The brain uses <strong>cues</strong> and <strong>past experience</strong> to correct the image. Usually this helps us. Sometimes it leads to <strong>illusions</strong>.</p>
+
+<h2>4. Visual illusions</h2>
+
+<div class="definition">
+    A <strong>visual illusion</strong> is when what we see doesn't match what is really there.
+</div>
+
+<table>
+    <tr><th>Illusion</th><th>What we see</th><th>Explanation</th></tr>
+    <tr><td><strong>Ponzo</strong></td><td>Of two equal lines, the <strong>upper</strong> one looks longer</td><td>Sloping lines suggest <strong>distance</strong>, so the brain "corrects" the size</td></tr>
+    <tr><td><strong>Müller-Lyer</strong></td><td>The line with <strong>outward</strong> fins looks longer</td><td>The fins look like the inside <strong>corner</strong> of a room, which is further away</td></tr>
+    <tr><td><strong>Ames Room</strong></td><td>One person looks like a <strong>giant</strong></td><td>The room slopes, but we <strong>expect</strong> a normal one</td></tr>
+    <tr><td><strong>Rubin's vase</strong></td><td>A vase <strong>or</strong> two faces</td><td><strong>Ambiguous</strong>: the picture has two meanings</td></tr>
+    <tr><td><strong>Necker cube</strong></td><td>A cube that seems to <strong>flip</strong></td><td><strong>Ambiguous</strong>: both views fit equally well</td></tr>
+    <tr><td><strong>Kanizsa triangle</strong></td><td>A triangle that <strong>isn't drawn</strong></td><td><strong>Fiction</strong>: the brain fills in missing edges</td></tr>
+</table>
+
+<p>The first three are <strong>distortions</strong>: they make us misjudge size or length. The others are <strong>ambiguous figures</strong> or <strong>fictions</strong>.</p>
+
+<h3>What do illusions tell us?</h3>
+
+<table>
+    <tr><th>They suggest that ...</th><th>But remember ...</th></tr>
+    <tr><td>the brain <strong>interprets</strong> what the eyes send</td><td>many illusions are <strong>flat drawings</strong>, not real scenes</td></tr>
+    <tr><td><strong>experience</strong> may matter, as people from some cultures are less affected by the Müller-Lyer lines</td><td>the same illusion can have more than one <strong>explanation</strong></td></tr>
+    <tr><td>some perception is <strong>automatic</strong>: knowing the trick doesn't stop it</td><td>in everyday life, we can <strong>move</strong> and look again</td></tr>
+</table>
+
+<h2>5. Key study: Haber and Levin (2001)</h2>
+
+<p><strong>Aim:</strong> to find out whether we judge size from <strong>distance</strong> or from what we already <strong>know</strong> about objects.</p>
+
+<p><strong>Method:</strong> 109 male college students were driven to a grassy field. They looked at objects at different distances and estimated how <strong>far</strong> and how <strong>large</strong> they were. Some objects were always about the <strong>same size</strong> in real life, such as a bowling pin. Some could be of <strong>different sizes</strong>, such as a Christmas tree. Others were cardboard <strong>shapes</strong>.</p>
+
+<p><strong>Results:</strong> estimates of size were <strong>best</strong> for familiar objects of a fixed size. They were less accurate for objects that come in different sizes and for the shapes. Estimates of distance were good for all of them.</p>
+
+<p><strong>Conclusion:</strong> we judge size from our <strong>knowledge</strong> of familiar objects, and not only from distance.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>A <strong>real field</strong>, so it's closer to everyday life</td><td>All of them were <strong>male</strong> students</td></tr>
+    <tr><td>A <strong>standardised</strong> list of objects</td><td>Good eyesight was needed, so the results may not fit others</td></tr>
+</table>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark scenario question.</p>
+
+<p><em>Zara takes a photo of a long, straight road. The sides seem to meet, and a lorry covers part of a bridge. Explain how she can judge depth from the photo.</em></p>
+
+<div class="answer">
+    <p>A photo is flat, so Zara has to use monocular depth cues. One is linear perspective. The sides of the road are parallel, but they seem to come together, and this tells her that the road goes into the distance. Another is occlusion. The lorry covers part of the bridge, so she can tell that the lorry is nearer to the camera than the bridge.</p>
+</div>
+
+<h3>Planning the long answer</h3>
+
+<p><strong>Question type:</strong> 9-mark "assess" question.</p>
+
+<p><em>The idea that visual illusions tell us how perception works.</em></p>
+
+<div class="answer">
+    <p>Illusions show that the brain does more than receive information. In the Ponzo illusion, two equal lines look different, because the brain uses the sloping lines as a depth cue. This supports the view that we interpret what we see. However, most illusions are flat drawings, and people look at them without moving. In everyday life, we have many more cues, so we make fewer mistakes. Overall, illusions are useful for showing how the brain interprets cues, but they don't show how well perception usually works.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Using <strong>retinal disparity</strong> to explain depth in a picture.</li>
+    <li>Saying that objects <strong>lower</strong> in the scene are further away. It's the opposite.</li>
+    <li>Mixing up <strong>size constancy</strong> (it seems the same size) and <strong>relative size</strong> (smaller means further away).</li>
+    <li><strong>Naming</strong> a cue without saying how it shows depth.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between sensation and perception?</li>
+    <li>Can you name four monocular cues and give an example of each?</li>
+    <li>Can you explain how two eyes help us to see depth?</li>
+    <li>Can you explain the Ponzo and Müller-Lyer illusions?</li>
+    <li>Can you say what an ambiguous figure and a fiction are?</li>
+</ul>
+
+</div>
+</body>
+</html>

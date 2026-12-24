@@ -1,0 +1,104 @@
+# Data, averages, graphs, maths, reliability, validity (a p o)
+## green
+What is "quantitative" data? | Data in the form of numbers | Data in the form of words | Data that is out of date | Data that is always wrong
+What is "qualitative" data? | Data in the form of words and descriptions | Data in the form of numbers and scores | Data that comes from a calculator | Data that is shown in a bar chart
+What is "primary" data? | Data collected first-hand for this study | Data that someone else has collected | Data that is the most important of all | Data collected from primary schools
+What is "secondary" data? | Data that someone else has already collected | Data collected first-hand for this study | Data that comes from the second group | Data that is less reliable than a guess
+How do you find the mean? | Add all the values and divide by how many there are | Put the values in order and take the middle one | Find the value that comes up the most often | Take the smallest value away from the largest
+How do you find the median? | Put the values in order and take the middle one | Add all the values and divide by how many there are | Find the value that comes up the most often | Take the smallest value away from the largest
+What is the mode? | The most common value | The middle value | The largest value | The sum of the values
+How do you find the range? | Take the smallest value away from the largest | Add the smallest value to the largest | Divide the largest value by the smallest | Take the middle value away from the mean
+What does the range tell us? | How spread out the values are | Which value is the most common | What the typical value is | How many values there are
+Which chart has gaps between the bars? | A bar chart | A histogram | A line graph | A scatter diagram
+Which graph has no gaps between the bars? | A histogram | A bar chart | A pie chart | A scatter diagram
+What is a scatter diagram used for? | Showing a correlation | Showing the mode | Comparing two means | Listing the raw data
+In a normal distribution, where are the mean, median and mode? | All at the centre | All at the left end | All at the right end | Far apart from each other
+What does "reliability" mean? | How consistent the results are | How true the results are | How interesting the results are | How large the sample is
+What does "validity" mean? | Whether a study measures what it claims to measure | Whether a study gives the same results each time | Whether a study has enough people taking part | Whether a study has been paid for and published
+What is 0.25 as a percentage? | 25% | 2.5% | 0.25% | 250%
+What is 3/4 as a decimal? | 0.75 | 0.34 | 3.4 | 0.43
+What is 4.768 rounded to one decimal place? | 4.8 | 4.7 | 4.77 | 5.0
+What is 0.0052 in standard form? | 5.2 × 10⁻³ | 5.2 × 10³ | 52 × 10⁻³ | 5.2 × 10⁻²
+What is a "frequency table"? | A table that shows how often each value occurs | A table that lists the names of the participants | A table that shows the aims of several studies | A table that shows the order of the conditions
+[p] What does "objectivity" mean? | Not being influenced by personal opinions | Being influenced by personal opinions | Wanting to find a certain result | Agreeing with the participants
+[o] What are "demand characteristics"? | Clues that help people to guess the aim of a study | Rules that people have to follow in any study | Orders that the researcher gives in a loud voice | Questions that people ask after a study is over
+[o] What is the "modal class"? | The group with the highest frequency | The group that did the best | The middle group in the table | The group with the lowest mean
+[p] What does a pie chart or bar chart need? | A title and clear labels | At least five different colours | A line of best fit | A standard form number
+## amber
+Find the mean of 4, 6, 7, 3 and 10. | 6 | 7 | 5 | 30
+Find the median of 9, 3, 7, 5 and 12. | 7 | 5 | 9 | 7.2
+Find the median of 2, 4, 8 and 10. | 6 | 4 | 8 | 5
+Find the mode of 5, 8, 5, 9, 8, 5 and 2. | 5 | 8 | 6 | 9
+Find the range of 14, 6, 21, 9 and 11. | 15 | 21 | 12.2 | 5
+Which average is affected most by one extreme score? | The mean | The mode | The median | All the same
+Scores are 5, 6, 5, 7, 6 and 48. Which average shows the typical score best? | The median | The mean | The range | The total
+18 out of 24 people helped. What percentage is this? | 75% | 18% | 60% | 72%
+A group has 12 men and 20 women. What is the ratio in its simplest form? | 3 : 5 | 12 : 20 | 5 : 3 | 6 : 10
+Which graph should show the mean scores of two separate groups? | A bar chart | A scatter diagram | A histogram | A line of best fit
+A study is repeated in the same way and gives the same results. What does this show? | It is reliable | It is certainly valid | It is unethical | It is biased
+A test of "intelligence" really measures how fast people read. What is wrong with it? | It isn't valid | It isn't confidential | It isn't quantitative | It isn't random
+On a scatter diagram, the points go down from left to right. What does this show? | A negative correlation | A positive correlation | No correlation | A normal distribution
+Mean scores: silence 15.2, music 11.4. What can we say? | People scored higher on average in silence | Every person scored higher in silence | Music caused people to lose their hearing | People scored the same in both conditions
+Two groups have the same mean, but group A has a range of 4 and group B a range of 18. What does this show? | Group B's scores are more spread out | Group B's scores are higher overall | Group A had more people in it | Group A's scores are less reliable
+What is 67.4 to two significant figures? | 67 | 67.4 | 70 | 6.7
+About what is 19.8% of 503? | 100 | 50 | 200 | 10
+What is an advantage of quantitative data? | It is easy to compare and put in graphs | It shows in detail how a person feels | It lets people use their own words | It can't be affected by any mistakes
+What is an advantage of qualitative data? | It gives rich detail about thoughts and feelings | It can quickly be turned into a mean | It is easy to compare between large groups | It is never affected by the researcher
+Which number is the largest? | 4.1 × 10³ | 9.9 × 10² | 5.0 × 10⁻² | 3.8 × 10³
+[a] Why is a histogram used for reaction times? | Time is continuous data | Time is data in categories | Time can't be measured exactly | Time has no units
+[po] What does "ecological validity" mean? | How far a study is like real life | How far a study helps the environment | How far a study gives the same results | How far a study uses a large sample
+[o] What does "population validity" mean? | How far the results apply to the target population | How far the study took place in a natural setting | How far the results are the same on another day | How far the researcher agrees with the results
+[p] What does it mean if a frequency table shows "5" next to the score "8"? | Five people scored 8 | Eight people scored 5 | The mean score is 5 | The range of scores is 8
+## red
+The mean of five scores is 8. Four of the scores are 6, 9, 7 and 10. What is the fifth? | 8 | 7 | 9 | 40
+A test gives the same score every time, but it doesn't measure memory. What is true? | It's reliable but not valid | It's valid but not reliable | It's both reliable and valid | It's neither reliable nor valid
+A mean rises from 12 to 15. What is the percentage increase? | 25% | 20% | 3% | 15%
+Scores are bunched at the high end with a few very low ones. What happens to the mean? | It is pulled below the median | It is pulled above the median | It is the same as the mode | It can't be worked out
+In a pie chart, 15 of 60 people chose "stress". What angle should that slice have? | 90° | 15° | 60° | 25°
+The y axis of a bar chart starts at 90 and not at 0. What is the effect? | Small differences look much larger | Large differences look much smaller | The bars show the median | The bars show a correlation
+"9 out of 10 people improved." Only 10 people were tested. Why should we be careful? | One person would change the result a lot | Ten people can't give a percentage | The result must have been made up | The result has no numbers in it
+Which step would improve the validity of a study of stress? | Use more than one measure, such as pulse and a questionnaire | Use the same questionnaire again on the same day | Use a smaller group of people who know the researcher | Use a different number of questions for each person
+A researcher expects boys to be louder and records more noise from them. What is this? | Researcher bias | A random sample | A repeated measure | A null hypothesis
+0.4 of a sample of 250 were male. A quarter of the males smoked. How many males smoked? | 25 | 100 | 40 | 62
+## w-green
+D | quantitative data | data in the form of numbers; for example, test scores
+D | reliability | consistency; if the study is repeated, the results are similar
+K | how to find the median of an even number of scores | put the scores in order; find the two middle ones; add them; divide by two
+X | one disadvantage of using the mean | an extreme score affects it; so it may not show the typical score
+## w-amber
+A | A researcher records how many seconds nine people take to solve a puzzle. Eight take between 20 and 30 seconds. One takes 300. ~ which average the researcher should use. | the median; 300 is an extreme score; it would raise the mean a lot; so the mean wouldn't show the typical time
+A | A student asks people to count how many times they've lied this week. She says that her results show how honest people are. ~ one problem with the validity of this study. | people may lie or forget; because they want to look good; so it doesn't measure honesty itself
+X | why a bar chart is suitable for comparing the mean scores of two groups | the groups are separate categories; so each one has its own bar and they're easy to compare
+C2 | Scores in condition A: 8, 12, 9, 11, 10. Calculate the mean and the range. | 50 ÷ 5 = 10; 12 − 8 = 4
+## w-red
+E | the use of quantitative data in psychology | easy to compare, objective, graphs, reliable; Against: little detail, reasons missing; qualitative; use both; Conclusion
+E | the importance of validity in psychological research | meaning; ecological validity; demand characteristics, social desirability; reliability isn't enough; ways to improve; Conclusion
+## practice
+D | qualitative data | data in the form of words; it describes thoughts, feelings or behaviour
+D | validity | whether a study measures what it claims to; and whether the results apply to real life
+D | secondary data | data that has already been collected by someone else; such as official statistics
+D | the mode | the value that occurs most often; there can be more than one
+X | one advantage of the median | extreme scores don't affect it; so it can show the typical score better
+X | one weakness of the range | it uses only the highest and the lowest score; so one extreme score can change it
+X | why a study should be repeated | to see whether the results are consistent; this shows that they're reliable
+X | one strength of secondary data | it already exists; so it saves time and money
+K | the features of a normal distribution | bell-shaped curve; symmetrical; mean, median and mode are the same and at the centre; most scores are near the middle and few at the ends
+K | how to draw a bar chart of the mean scores of two groups | title; label both axes; scale starting at zero; two bars of equal width with a gap; heights show the means
+K | the difference between reliability and validity | consistency; accuracy or measuring what is claimed; a study can be reliable but not valid; example
+A | A teacher finds that Class A has a mean of 60 with a range of 10 and Class B a mean of 60 with a range of 50. ~ what this shows. | same average; Class B's marks are more spread out; Class A's pupils are at a similar level
+A | A psychologist plots hours of sleep against mistakes in a test. The points slope down to the right. ~ what the graph shows and what can't be concluded. | negative correlation; more sleep goes with fewer mistakes; doesn't prove that sleep is the cause
+A | A researcher interviews ten nurses about stress and writes down what they say. ~ which type of data this is and one strength of it. | qualitative and primary; it's detailed, so it shows how they feel and why
+A | People in a study guess that it's about helping and act more kindly than usual. ~ how this affects the study. | demand characteristics; behaviour isn't natural; so the results aren't valid
+C2 | Of 120 people, 45 failed to help. Calculate the percentage who helped. | 120 − 45 = 75; 75 ÷ 120 × 100 = 62.5%
+C2 | Reaction times in seconds: 0.42, 0.38, 0.51, 0.45. Calculate the mean to two decimal places. | 1.76 ÷ 4 = 0.44
+C2 | A score increased from 25 to 32. Calculate the percentage increase. | 7 ÷ 25 × 100 = 28%
+C2 | Write 1,250 participants in standard form. | 1.25 × 10³ (1 mark for 1.25, 1 for the correct power)
+E | the use of the mean to describe results | uses all the scores, precise; Against: extreme scores, may not be a real value; compare median and mode; Conclusion
+E | the usefulness of qualitative data in studies of mental health | detail, meaning; Against: hard to compare, bias in interpreting; use with numbers; Conclusion
+## cards
+How do you find the mean, median and mode? ~~ Mean: total ÷ number. Median: middle value in order. Mode: most common value.
+When is the median better than the mean? ~~ When there are extreme scores.
+What is the difference between reliability and validity? ~~ Reliability is consistency. Validity is measuring what you claim to measure.
+What is the difference between a bar chart and a histogram? ~~ A bar chart has gaps and shows categories. A histogram has no gaps and shows continuous data.
+How do you work out a percentage change? ~~ Change ÷ original × 100.
+What is the difference between primary and secondary data? ~~ Primary is collected first-hand. Secondary already exists.

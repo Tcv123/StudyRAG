@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 6.2 — Punishment and Rehabilitation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.2 Punishment and Rehabilitation</h1>
+<p class="spec-ref">Edexcel GCSE Psychology (1PS0) &mdash; Paper 2, Topic 6: Criminal psychology (option)</p>
+
+<h2>What this topic covers</h2>
+
+<p>What should happen to people who break the <strong>law</strong>? Should they be <strong>punished</strong>, or helped to <strong>change</strong>? This topic looks at how psychologists try to stop people from <strong>reoffending</strong>.</p>
+
+<div class="definition">
+    <strong>Reoffending</strong> means committing another crime after being punished.
+</div>
+
+<h2>1. Why do we punish people?</h2>
+
+<table>
+    <tr><th>Aim</th><th>Meaning</th></tr>
+    <tr><td><strong>Protection</strong></td><td>Keeping dangerous people <strong>away</strong> from the public</td></tr>
+    <tr><td><strong>Retribution</strong></td><td>Making offenders <strong>suffer</strong> for what they did</td></tr>
+    <tr><td><strong>Deterrence</strong></td><td>Putting people <strong>off</strong> crime</td></tr>
+    <tr><td><strong>Rehabilitation</strong></td><td>Helping offenders to <strong>change</strong></td></tr>
+</table>
+
+<p>Deterrence works in two ways:</p>
+
+<ul>
+    <li><strong>Individual</strong>: the offender doesn't want to be punished <strong>again</strong>.</li>
+    <li><strong>General</strong>: <strong>other</strong> people see the punishment and don't want the same.</li>
+</ul>
+
+<p>This fits learning theory: an <strong>unpleasant</strong> result makes behaviour less likely.</p>
+
+<h2>2. Punishments</h2>
+
+<h3>Prison</h3>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Keeps the public <strong>safe</strong> for a time</td><td>Many people <strong>reoffend</strong> after release</td></tr>
+    <tr><td>May <strong>deter</strong> people</td><td>Prisoners may <strong>learn</strong> about crime from each other</td></tr>
+    <tr><td>Offers a chance for <strong>education</strong> and treatment</td><td>People lose their <strong>job</strong>, home and family links</td></tr>
+</table>
+
+<h3>Community sentences</h3>
+
+<p>The offender stays at <strong>home</strong> but has to follow rules or do <strong>unpaid work</strong>, such as cleaning a park.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Offenders keep their <strong>job</strong> and family</td><td>May seem too <strong>soft</strong> to be a deterrent</td></tr>
+    <tr><td><strong>Cheaper</strong> than prison</td><td>The public is less <strong>protected</strong></td></tr>
+    <tr><td>The <strong>community</strong> gets something back</td><td>Some offenders don't <strong>finish</strong> the work</td></tr>
+</table>
+
+<h3>Restorative justice</h3>
+
+<p>The offender and the victim <strong>communicate</strong>, with the help of a trained person. This may be a meeting or a letter. The victim explains the <strong>harm</strong>. The offender may <strong>apologise</strong> or repair the damage. Both must <strong>agree</strong> to take part.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Victims can ask <strong>questions</strong> and feel heard</td><td>Works only if both are <strong>willing</strong></td></tr>
+    <tr><td>Offenders see the <strong>effect</strong> of what they did</td><td>Offenders may <strong>pretend</strong> to be sorry</td></tr>
+    <tr><td>Some studies found less <strong>reoffending</strong></td><td>It isn't suitable for <strong>every</strong> crime</td></tr>
+</table>
+
+<h2>3. Helping offenders to change</h2>
+
+<h3>Anger management</h3>
+
+<p>Many violent crimes happen when people lose their <strong>temper</strong>. These programmes are based on <strong>CBT</strong>.</p>
+
+<ol>
+    <li><strong>Understand</strong>: what are my <strong>triggers</strong>? What do I think and feel?</li>
+    <li><strong>Learn skills</strong>: breathing slowly, counting to ten, walking away.</li>
+    <li><strong>Practise</strong>: play out difficult situations in <strong>role play</strong> and get feedback.</li>
+</ol>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Deals with the <strong>cause</strong> of the behaviour</td><td>Doesn't help with <strong>planned</strong> crimes</td></tr>
+    <tr><td>The skills can <strong>last</strong> after prison</td><td>Needs <strong>motivation</strong> and trained staff</td></tr>
+</table>
+
+<h3>Token economies</h3>
+
+<p>A token economy uses <strong>operant conditioning</strong>. Prisoners earn <strong>tokens</strong> for good behaviour, such as following rules. They can <strong>exchange</strong> them for rewards, such as sweets or a longer visit.</p>
+
+<ul>
+    <li>The token is a <strong>secondary</strong> reinforcer. It has no value of its own.</li>
+    <li>The reward is the <strong>primary</strong> reinforcer.</li>
+</ul>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Easy to run, and the prison becomes <strong>calmer</strong></td><td>The behaviour may stop when the <strong>rewards</strong> stop</td></tr>
+    <tr><td>Clear <strong>rules</strong> for everybody</td><td>Staff must be <strong>fair</strong> and consistent</td></tr>
+    <tr><td>Rewards work faster than long <strong>therapy</strong></td><td>Doesn't deal with the <strong>reasons</strong> for crime</td></tr>
+</table>
+
+<h3>Education and work</h3>
+
+<p>Many prisoners left school early. <strong>Education</strong> and job training give them a better chance to earn money honestly. A <strong>job</strong> also gives structure and a new identity.</p>
+
+<h2>4. Does it work?</h2>
+
+<p>It's hard to <strong>measure</strong>. Think about these points:</p>
+
+<ul>
+    <li><strong>Reoffending rates</strong> are useful, but not every crime is <strong>reported</strong>.</li>
+    <li>People who <strong>choose</strong> a programme may already want to change.</li>
+    <li>Prisons hold <strong>different</strong> kinds of offender, so comparing them may not be fair.</li>
+    <li>Results after one year may look different after <strong>five</strong>.</li>
+</ul>
+
+<p>A <strong>combination</strong> is often best: protection of the public and real help to change.</p>
+
+<h2>5. Comparing the methods</h2>
+
+<table>
+    <tr><th>Method</th><th>Punishes?</th><th>Helps to change?</th><th>Protects the public?</th></tr>
+    <tr><td><strong>Prison</strong></td><td>Yes</td><td>Only with education or treatment</td><td>Yes, during the sentence</td></tr>
+    <tr><td><strong>Community sentence</strong></td><td>Yes</td><td>Often</td><td>Not directly</td></tr>
+    <tr><td><strong>Restorative justice</strong></td><td>A little</td><td>Yes</td><td>Not directly</td></tr>
+    <tr><td><strong>Anger management</strong></td><td>No</td><td>Yes</td><td>In the long term</td></tr>
+</table>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark scenario question.</p>
+
+<p><em>Ash damaged a neighbour's car. He agrees to meet her, hears how she couldn't get to work, and offers to help to repair the car. Explain how this could stop him from offending again.</em></p>
+
+<div class="answer">
+    <p>This is restorative justice. Ash hears directly from the person whom he harmed. He may not have thought about her before. Now he knows that she couldn't get to work, so he may feel sorry and take responsibility. By helping to repair the car, he makes up for some of the harm. If he remembers how his neighbour felt, he's less likely to damage someone's property again.</p>
+</div>
+
+<h3>Planning the long answer</h3>
+
+<p><strong>Question type:</strong> 9-mark "assess" question.</p>
+
+<p><em>The use of prison to reduce crime.</em></p>
+
+<div class="answer">
+    <p>Prison keeps the public safe while the offender is inside. It may also deter people, because losing your freedom is unpleasant. However, many people reoffend after their release. One reason is that they've lost their job and home. Social learning theory gives another reason: they may learn from other prisoners. A community sentence avoids these problems, but it protects the public less. Overall, prison is needed for dangerous people, but it works best when it includes education and treatment.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>retribution</strong> (making them suffer) and <strong>rehabilitation</strong> (helping them to change).</li>
+    <li>Saying that restorative justice always <strong>replaces</strong> prison. It's often used together with another sentence.</li>
+    <li>Writing "prison doesn't work" without <strong>evidence</strong> or a reason.</li>
+    <li>Forgetting to <strong>link</strong> a method to a theory of crime.</li>
+</ul>
+
+<div class="exam-tip">When you evaluate a punishment, look at three people: the <strong>offender</strong>, the <strong>victim</strong> and the <strong>public</strong>.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain four aims of punishment?</li>
+    <li>Can you give a strength and a weakness of prison and of community sentences?</li>
+    <li>Can you explain how restorative justice works?</li>
+    <li>Can you describe one programme that helps offenders to change?</li>
+    <li>Can you explain why success is hard to measure?</li>
+</ul>
+
+</div>
+</body>
+</html>

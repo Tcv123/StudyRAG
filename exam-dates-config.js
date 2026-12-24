@@ -535,6 +535,21 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Philosophy of Religion', date: '2027-06-08', time: 'AM', duration: '2h' },
     { paper: 'Component 3 — Religion and Ethics', date: '2027-06-16', time: 'AM', duration: '2h' },
   ],
+  // AQA 8182, from the final summer 2027 timetable.
+  'Psychology_AQA|gcse': [
+    { paper: 'Paper 1 — Cognition and Behaviour', date: '2027-05-10', time: 'PM', duration: '1h 45m' },
+    { paper: 'Paper 2 — Social Context and Behaviour', date: '2027-05-17', time: 'PM', duration: '1h 45m' },
+  ],
+  // Edexcel 1PS0, from the final summer 2027 timetable.
+  'Psychology_Edexcel|gcse': [
+    { paper: 'Paper 1 — Development, Memory, Problems, Brain, Social Influence', date: '2027-05-10', time: 'PM', duration: '1h 45m' },
+    { paper: 'Paper 2 — Options and Research Methods', date: '2027-05-17', time: 'PM', duration: '1h 20m' },
+  ],
+  // OCR J203, from the final summer 2027 timetable.
+  'Psychology_OCR|gcse': [
+    { paper: 'Component 01 — Studies and Applications in Psychology 1', date: '2027-05-10', time: 'PM', duration: '1h 30m' },
+    { paper: 'Component 02 — Studies and Applications in Psychology 2', date: '2027-05-17', time: 'PM', duration: '1h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

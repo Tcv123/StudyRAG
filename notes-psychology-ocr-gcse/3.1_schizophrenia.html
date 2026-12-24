@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.1 — Schizophrenia</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Schizophrenia</h1>
+<p class="spec-ref">OCR GCSE Psychology (J203) &mdash; Component 01, Section C: Psychological problems</p>
+
+<h2>What this topic covers</h2>
+
+<p><strong>Schizophrenia</strong> is a serious mental illness that affects about <strong>1 in 100</strong> people at some time in their lives. This topic covers its symptoms, explanations and treatments, and one core study.</p>
+
+<div class="exam-tip">If something in this topic worries you, for yourself or for someone you know, talk to a trusted adult or a GP. Early help makes a real difference.</div>
+
+<h2>1. What is schizophrenia?</h2>
+
+<div class="definition">
+    A person with schizophrenia has times when they <strong>lose touch with reality</strong>.
+</div>
+
+<p>It does <strong>not</strong> mean having a "split personality". Most people with schizophrenia are <strong>not dangerous</strong>. These wrong ideas lead to <strong>stigma</strong>.</p>
+
+<h3>Symptoms</h3>
+
+<p>Doctors use the <strong>ICD</strong> (International Classification of Diseases) to make a diagnosis.</p>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Examples</th></tr>
+    <tr><td><strong>Positive</strong></td><td>Something <strong>extra</strong></td><td><strong>Hallucinations</strong>: hearing or seeing things that aren't there. <strong>Delusions</strong>: strong false beliefs.</td></tr>
+    <tr><td><strong>Negative</strong></td><td>Something <strong>lost</strong></td><td>Little <strong>motivation</strong>, little <strong>emotion</strong>, little speech, staying away from people</td></tr>
+</table>
+
+<p>Others are <strong>disorganised speech</strong>, which jumps between ideas, and <strong>thought insertion</strong>. This is the belief that someone is putting thoughts into your head.</p>
+
+<p>"Positive" doesn't mean "good". It means <strong>added</strong>.</p>
+
+<h3>How common is it?</h3>
+
+<p>It affects men and women. It often begins between the late <strong>teens</strong> and the early <strong>thirties</strong>, and usually a little earlier in men. It's found all over the <strong>world</strong>, but it's diagnosed more often in <strong>cities</strong> and among people with low incomes.</p>
+
+<h2>2. Biological explanation</h2>
+
+<h3>The dopamine hypothesis</h3>
+
+<p><strong>Dopamine</strong> is a neurotransmitter. The theory says that people with schizophrenia have <strong>too much dopamine activity</strong> in parts of the brain. Too many messages are sent, and this can lead to hallucinations and delusions.</p>
+
+<h3>Brain structure</h3>
+
+<ul>
+    <li>Some patients have larger <strong>ventricles</strong>. These are spaces filled with fluid, so there's less brain <strong>tissue</strong>.</li>
+    <li>Some have less activity in the <strong>frontal lobes</strong>, which we need for planning.</li>
+    <li>Some have a smaller <strong>hippocampus</strong>, which we need for memory.</li>
+</ul>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Drugs that <strong>block</strong> dopamine reduce symptoms in many people</td><td>They don't help <strong>everyone</strong></td></tr>
+    <tr><td>Drugs that <strong>raise</strong> dopamine can cause similar symptoms</td><td>Is it a <strong>cause</strong> or an effect of the illness?</td></tr>
+    <tr><td><strong>Scans</strong> give scientific evidence</td><td><strong>Reductionist</strong>: leaves out stress and society</td></tr>
+</table>
+
+<h2>3. Psychological explanation: social drift</h2>
+
+<p>Schizophrenia is more common among people with <strong>low incomes</strong>. The <strong>social drift</strong> theory explains this link.</p>
+
+<ol>
+    <li>The symptoms make it hard to <strong>study</strong> and to keep a <strong>job</strong>.</li>
+    <li>The person loses <strong>income</strong> and friends.</li>
+    <li>They move to a <strong>poorer</strong> area and "drift" down in society.</li>
+    <li>They feel <strong>rejected</strong>, and this can make the illness worse.</li>
+</ol>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Looks at the <strong>whole</strong> situation of the person</td><td>Doesn't explain what <strong>starts</strong> the illness</td></tr>
+    <tr><td>Some studies found that patients had lower jobs than their <strong>parents</strong></td><td>Poverty may come <strong>first</strong>, and its stress may help to cause the illness</td></tr>
+    <tr><td>Shows that patients need <strong>support</strong> with work and housing</td><td>We only see a <strong>link</strong>, so the cause isn't certain</td></tr>
+</table>
+
+<h2>4. Core study: Daniel, Weinberger, Jones and colleagues (1991)</h2>
+
+<p><strong>Aim:</strong> to find out how <strong>amphetamine</strong> affects brain activity in patients with schizophrenia. This drug raises the activity of <strong>dopamine</strong>.</p>
+
+<p><strong>Method</strong></p>
+
+<ul>
+    <li><strong>Ten</strong> patients who were having treatment in hospital took part.</li>
+    <li>They did a <strong>card-sorting</strong> task, which needs planning and flexible thinking. They also did a simple task for comparison.</li>
+    <li>On one day they had <strong>amphetamine</strong> and on another a <strong>placebo</strong>, which has no active ingredient. Patients didn't know which was which. This is a <strong>repeated measures</strong> design.</li>
+    <li>A <strong>SPECT scan</strong> measured the blood flow in the brain.</li>
+</ul>
+
+<p><strong>Results:</strong> with amphetamine, there was more activity in the <strong>prefrontal</strong> area during the card task. Some patients also <strong>did better</strong> at the task. With the placebo, this increase wasn't seen.</p>
+
+<p><strong>Conclusion:</strong> dopamine affects how well the <strong>frontal lobes</strong> work in schizophrenia. The illness isn't just a matter of "too much dopamine" everywhere.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Good <strong>control</strong>: the same people in both conditions, with a placebo</td><td>Only <strong>ten</strong> patients, so it's hard to generalise</td></tr>
+    <tr><td><strong>Scientific</strong> measurement of the brain</td><td>Sorting cards in a scanner isn't like <strong>everyday life</strong></td></tr>
+    <tr><td>Patients didn't know which <strong>drug</strong> they had</td><td><strong>Ethics</strong>: giving a strong drug to people who are ill</td></tr>
+</table>
+
+<h2>5. Treatments</h2>
+
+<table>
+    <tr><th></th><th>Antipsychotic drugs</th><th>Psychotherapy</th></tr>
+    <tr><td><strong>How it works</strong></td><td>Many <strong>block</strong> dopamine receptors</td><td><strong>Talking</strong> with a therapist to understand and cope with experiences</td></tr>
+    <tr><td><strong>Strengths</strong></td><td>Can reduce voices and delusions <strong>quickly</strong></td><td>Helps with daily life and <strong>relationships</strong></td></tr>
+    <tr><td><strong>Weaknesses</strong></td><td><strong>Side effects</strong>, such as shaking or weight gain. They help less with negative symptoms.</td><td>Takes time, and it's hard if the person doesn't <strong>trust</strong> others</td></tr>
+</table>
+
+<p>Many patients have <strong>both</strong>. Drugs can calm the symptoms, so that the person is able to talk about them.</p>
+
+<h3>Neuropsychology and new treatments</h3>
+
+<ul>
+    <li><strong>Neuropsychological tests</strong> measure skills such as memory, attention and planning. They show where a person needs help.</li>
+    <li><strong>Brain imaging</strong> shows which areas are more or less active. Scientists can use this to develop better <strong>drugs</strong>.</li>
+</ul>
+
+<h2>6. Links to other topics</h2>
+
+<p>The long essay in this section asks you to use <strong>another area</strong> of psychology. These links may help:</p>
+
+<table>
+    <tr><th>Area</th><th>Link</th></tr>
+    <tr><td><strong>Research methods</strong></td><td>Small samples, placebos and control in the 1991 study</td></tr>
+    <tr><td><strong>Depression</strong></td><td>Another illness explained by neurotransmitters, but with <strong>serotonin</strong></td></tr>
+    <tr><td><strong>Criminal psychology</strong></td><td>Some people wrongly link mental illness with <strong>crime</strong></td></tr>
+    <tr><td><strong>Memory</strong></td><td>The hippocampus is important in both</td></tr>
+</table>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 3-mark application question.</p>
+
+<p><em>Leroy was an engineer. After he became ill with schizophrenia, he couldn't concentrate and lost his job. He now lives in a cheap room in a poor area. Explain his situation using the social drift theory.</em></p>
+
+<div class="answer">
+    <p>The social drift theory says that schizophrenia makes people move down in society. Leroy's symptoms made it hard to concentrate, so he couldn't keep his job as an engineer. Without this income, he had to move to a poorer area. This shows that the illness came first and that his lower position in society was a result of it.</p>
+</div>
+
+<h3>Planning the long essay</h3>
+
+<div class="answer">
+    <p>Explain the dopamine hypothesis. Use the 1991 study as evidence and evaluate its small sample, which links to research methods. Compare it with social drift. Then bring in another area, for example the serotonin explanation of depression, which has the same weakness: we can't be sure whether the chemical is a cause or an effect. End with a judgement.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Writing that schizophrenia means a <strong>split personality</strong>.</li>
+    <li>Mixing up <strong>hallucinations</strong> (senses) and <strong>delusions</strong> (beliefs).</li>
+    <li>Thinking that <strong>positive</strong> symptoms are good.</li>
+    <li>Saying that social drift <strong>causes</strong> schizophrenia. It explains what happens <strong>after</strong> it begins.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give two positive and two negative symptoms?</li>
+    <li>Can you explain the dopamine hypothesis with a strength and a weakness?</li>
+    <li>Can you explain social drift in four steps?</li>
+    <li>Can you describe the core study?</li>
+    <li>Can you compare drugs with psychotherapy?</li>
+</ul>
+
+</div>
+</body>
+</html>

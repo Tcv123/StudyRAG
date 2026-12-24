@@ -1,0 +1,483 @@
+deck: Psychology|OCR|gcse
+# OCR GCSE Psychology (J203).
+# Made by scripts/build-course.js from scripts/courses/psychology-ocr-gcse/.
+
+## 1.1
+How does social learning theory explain crime? ~~ People observe a role model, see them rewarded and copy them.
+What is vicarious reinforcement? ~~ Seeing someone else being rewarded, which makes you more likely to copy them.
+What are Eysenck's three personality dimensions? ~~ Extraversion, neuroticism and psychoticism.
+Why might an extravert be more likely to break the law? ~~ They look for excitement and take more risks.
+What is a weakness of social learning theory? ~~ Many people see crime but don't copy it.
+What is a weakness of Eysenck's theory? ~~ It relies on questionnaires and can't explain all crime.
+What is an "acquisitive" crime? ~~ One in which someone gets goods or money.
+Which is an example of "anti-social behaviour"? ~~ Being loud and threatening in the street.
+What does it mean to say that crime is a "social construct"? ~~ Societies decide what counts as a crime.
+What is a "crime"? ~~ An act that breaks the law.
+What is "social learning"? ~~ Learning by watching and copying others.
+What is a "role model"? ~~ Someone we look up to and may copy.
+What is "vicarious reinforcement"? ~~ Seeing someone else being rewarded.
+What does "identification" mean in social learning? ~~ Wanting to be like someone.
+What does "extraversion" mean? ~~ Being outgoing and seeking excitement.
+What does "neuroticism" mean? ~~ Having unstable emotions and being easily upset.
+What does "psychoticism" mean in Eysenck's theory? ~~ Being cold, aggressive and lacking concern for others.
+Whose theory links personality with crime? ~~ Eysenck's.
+What does "reinforcement" do? ~~ Makes behaviour more likely to be repeated.
+What does "punishment" do, according to learning theory? ~~ Makes behaviour less likely to be repeated.
+What does "imitation" mean? ~~ Copying someone's behaviour.
+Which theory of crime is on the "nurture" side? ~~ Social learning theory.
+Which part of Eysenck's theory is on the "nature" side? ~~ Personality is linked to the nervous system we inherit.
+What is "delinquency"? ~~ Minor crime or bad behaviour by young people.
+What did Eysenck use to measure personality? ~~ A questionnaire.
+What did Cooper and Mackie (1986) study? ~~ The effect of video games on children's play.
+What did Cooper and Mackie find? ~~ Girls played more aggressively after an aggressive game.
+What did Heaven (1996) find? ~~ Psychoticism was the best predictor of delinquency.
+Why might extraverts be more likely to break the law, according to Eysenck? ~~ They need more excitement, so they take risks.
+Why might people high in neuroticism break the law, according to Eysenck? ~~ They react strongly and may act without thinking.
+
+## 1.2
+What is the difference between punishment and rehabilitation? ~~ Punishment makes offenders pay for a crime. Rehabilitation helps them to change.
+What happens in restorative justice? ~~ The offender and the victim communicate about the harm, with a trained person.
+What is a strength and a weakness of prison? ~~ Strength: protects the public. Weakness: many people reoffend.
+What is a strength and a weakness of community sentences? ~~ Strength: offenders keep their job and family. Weakness: they may seem too soft.
+What do people learn in anger management? ~~ To recognise triggers, to calm down and to practise new reactions.
+Why might harsher punishment not reduce crime? ~~ Many people act without thinking, or they expect not to be caught.
+What is "crime prevention"? ~~ Stopping crime before it happens.
+What is "rehabilitation"? ~~ Helping offenders to change so that they don't reoffend.
+What does "reoffending" mean? ~~ Committing another crime after being punished.
+What is a "community sentence"? ~~ Unpaid work or other rules while living at home.
+What is "restorative justice"? ~~ Offenders and victims communicate about the harm done.
+What is a "deterrent"? ~~ Something that puts people off committing a crime.
+What does prison take away from a person? ~~ Freedom.
+What is a "fine"? ~~ Money that an offender has to pay.
+Which punishment protects the public by keeping offenders away from them? ~~ Prison.
+What does "retribution" mean? ~~ Making offenders suffer for what they've done.
+What does an "anger management" programme teach? ~~ How to recognise and control anger.
+How might education in prison help? ~~ It may help prisoners to get a job when they leave.
+Who meets in a restorative justice meeting? ~~ The offender and the victim, with a trained person.
+What is a "victim"? ~~ Someone who has been harmed by a crime.
+What does "general deterrence" mean? ~~ Others are put off crime when they see the punishment.
+What does "individual deterrence" mean? ~~ The offender is put off crime by the punishment.
+What does "prosocial behaviour" mean? ~~ Behaviour that helps others.
+What is a weakness of fines? ~~ A rich person may hardly notice one.
+How could prison increase the risk of crime? ~~ It may cut links with family and work.
+What do changes to the environment, such as better street lighting, aim to do? ~~ Make crime harder to commit without being seen.
+Which is a strength of prison? ~~ The public is protected while the offender is inside.
+Which is a weakness of prison? ~~ Many people reoffend after their release.
+Which is a strength of community sentences? ~~ Offenders can keep their job and family links.
+Which is a weakness of community sentences? ~~ Some people see them as a soft punishment.
+
+## 2.1
+What are Piaget's four stages, in order? ~~ Sensorimotor, pre-operational, concrete operational, formal operational.
+What is object permanence? ~~ Knowing that something still exists when you can't see it.
+What is conservation? ~~ Knowing that the amount stays the same when the appearance changes.
+What is the difference between assimilation and accommodation? ~~ Assimilation adds to a schema. Accommodation changes it or makes a new one.
+What is the main criticism of Piaget's theory? ~~ His tasks were confusing, so he underestimated what children can do.
+What does the brain stem do? ~~ It controls automatic functions, such as breathing and heartbeat.
+What does "IQ" stand for? ~~ Intelligence quotient.
+What does "pre-natal" mean? ~~ Before birth.
+How many stages are there in Piaget's theory? ~~ Four.
+Which is Piaget's first stage? ~~ Sensorimotor.
+What is "object permanence"? ~~ Knowing that something still exists when it can't be seen.
+What is "egocentrism" in Piaget's theory? ~~ Seeing the world only from your own point of view.
+What is "conservation"? ~~ Knowing that amount stays the same when appearance changes.
+What is "assimilation"? ~~ Fitting new information into an existing schema.
+What is "accommodation"? ~~ Changing a schema, or making a new one, to fit new information.
+What is a "schema"? ~~ A mental framework of knowledge.
+What does "nature" mean in development? ~~ The influence of the genes we inherit.
+What does "nurture" mean in development? ~~ The influence of the environment.
+Which part of the brain controls breathing and heartbeat? ~~ The brain stem.
+Which part of the brain helps with balance and coordination? ~~ The cerebellum.
+Which skill does a child lack in the pre-operational stage? ~~ Conservation.
+What did younger children say in the 1952 study when one row was spread out? ~~ That the longer row had more.
+What does reductionism mean as a criticism of Piaget's theory? ~~ It puts complex development into a few simple stages.
+What is a weakness of Piaget's theory? ~~ Children may be able to do things earlier than he said.
+Why might Piaget have underestimated children? ~~ His tasks and questions may have confused them.
+What is a strength of Piaget's theory? ~~ It changed the way in which children are taught.
+How might a teacher of six-year-olds use Piaget's ideas? ~~ Let them learn by handling objects.
+How might a teacher of 13-year-olds use Piaget's ideas? ~~ Ask them to think about "what if" questions.
+Which statement about Piaget's stages is right? ~~ Everyone goes through them in the same order.
+Why did Piaget's sample limit his theory? ~~ He often studied his own children and others from similar families.
+
+## 2.2
+What is the difference between a fixed and a growth mindset? ~~ Fixed: ability can't change. Growth: ability improves with effort and good methods.
+What kind of praise does Dweck recommend? ~~ Process praise: praise for effort and strategies, not for being clever.
+What are Willingham's main ideas? ~~ Learn facts, practise until skills are automatic, and don't rely on learning styles.
+Why does practice help, according to Willingham? ~~ The skill becomes automatic, so it takes up less space in working memory.
+What is a weakness of mindset theory? ~~ It may ignore other causes, such as teaching or home life, and effects can be small.
+What does the evidence say about matching learning styles? ~~ There's no good evidence that it helps pupils to learn more.
+What is meant by process praise? ~~ Praise for what a person does, such as effort or strategy. For example, "You found a good method".
+What is meant by person praise? ~~ Praise for what a person is. For example, "You're so clever".
+What is meant by a learning style? ~~ The idea that each person learns best in one way. Such as with words or pictures.
+Which school subject did Blackwell and colleagues (2007) use to measure progress? ~~ Maths.
+Who developed the idea of growth and fixed mindsets? ~~ Carol Dweck.
+What does someone with a "growth mindset" believe? ~~ Ability can be improved with effort.
+What does someone with a "fixed mindset" believe? ~~ Ability is something we're born with and can't change.
+How is someone with a growth mindset likely to react to failure? ~~ Try again in a different way.
+How is someone with a fixed mindset likely to react to a hard task? ~~ Avoid it or give up.
+What does Willingham say makes learning new things easier? ~~ Knowing some facts already.
+What does Willingham say is needed to master a skill? ~~ Practice.
+What does Willingham say about "learning styles"? ~~ There's no good evidence that matching them helps learning.
+What does Dweck say teachers should praise? ~~ Effort.
+What kind of praise says "You're so clever"? ~~ Person praise.
+What kind of praise says "You worked really hard on that"? ~~ Process praise.
+What does "motivation" mean? ~~ The drive to do something.
+Which phrase shows a growth mindset? ~~ "I can't do it yet".
+Which phrase shows a fixed mindset? ~~ "I'll never be good at languages".
+Why does Willingham say that practice should continue after you've got something right? ~~ So that it becomes automatic.
+What does Willingham use to support his theory of learning? ~~ Evidence from scientific studies.
+What might a teacher with a growth mindset say about a low mark? ~~ "Let's see what you could do differently".
+What does a fixed mindset make people worry about? ~~ Looking stupid.
+What did Blackwell and colleagues find over two years? ~~ Pupils with a growth mindset improved more in maths.
+What is a weakness of Blackwell's study? ~~ It looked at only one subject and at schools in one city.
+
+## 3.1
+What is the difference between a hallucination and a delusion? ~~ Hallucination: sensing something that isn't there. Delusion: a false belief.
+What is the difference between positive and negative symptoms? ~~ Positive: something extra. Negative: a normal function is lost.
+What does the dopamine hypothesis say? ~~ Too much dopamine activity leads to symptoms of schizophrenia.
+What does the social drift theory say? ~~ The illness makes work difficult, so people move down in society.
+What did Daniel, Weinberger and Jones find? ~~ Amphetamine increased activity in the prefrontal area while patients did a planning task.
+How do antipsychotic drugs work? ~~ They block dopamine receptors.
+What is meant by a positive symptom? ~~ An extra experience that healthy people don't have. Such as hearing voices.
+What is meant by a negative symptom? ~~ The loss of a normal function. Such as motivation or emotion.
+What is meant by a placebo? ~~ A treatment with no active ingredient. Used for comparison.
+What is schizophrenia? ~~ A mental illness in which a person loses touch with reality.
+What is a "hallucination"? ~~ Seeing or hearing something that isn't there.
+What is a "delusion"? ~~ A strong belief that has no basis in reality.
+What is a "positive" symptom of schizophrenia? ~~ Something extra, such as hearing voices.
+What is a "negative" symptom of schizophrenia? ~~ The loss of a normal function, such as motivation.
+Which neurotransmitter is linked with schizophrenia? ~~ Dopamine.
+What are "antipsychotics"? ~~ Medicines used to treat schizophrenia.
+What does the "social drift" theory say? ~~ People with schizophrenia move down in society.
+What do doctors use to diagnose schizophrenia? ~~ A list of symptoms such as the ICD.
+What does "thought insertion" mean? ~~ Believing that someone is putting thoughts into your head.
+What is "disorganised speech"? ~~ Speech that jumps between ideas and is hard to follow.
+What are "ventricles"? ~~ Spaces in the brain filled with fluid.
+Which brain difference has been found in some people with schizophrenia? ~~ Larger ventricles.
+What do many antipsychotic drugs do? ~~ Block dopamine receptors.
+What does "psychotherapy" involve? ~~ Talking with a trained therapist.
+Which word describes a person's place in society, such as their job and income? ~~ Social class.
+Why might large ventricles not be the cause of schizophrenia? ~~ They might be a result of the illness or its treatment.
+What is another explanation for the link between poverty and schizophrenia? ~~ The stress of poverty may help to cause the illness.
+Which is a strength of the social drift theory? ~~ It takes a person's situation into account.
+Which is a weakness of the social drift theory? ~~ It doesn't explain what starts the illness.
+What is a weakness of antipsychotic drugs? ~~ They can have side effects, such as shaking.
+
+## 3.2
+What is the difference between unipolar and bipolar depression? ~~ Unipolar: low mood only. Bipolar: low mood and periods of mania.
+What does the biological explanation of depression say? ~~ Genes and a low level of serotonin can lead to depression.
+What does the psychological explanation of depression say? ~~ Negative, unrealistic thinking leads to low mood.
+How do SSRIs work? ~~ They block the reuptake of serotonin, so more stays in the synapse.
+How does CBT work? ~~ It helps people to notice, challenge and replace negative thoughts, and to change what they do.
+What is a strength and a weakness of CBT? ~~ Strength: skills last. Weakness: it needs time and effort.
+What is meant by unipolar depression? ~~ A mental illness with low mood and loss of energy or interest. Without periods of mania.
+What is meant by bipolar depression? ~~ A mental illness in which a person has periods of low mood. And periods of extremely high mood (mania).
+What is meant by cognitive behaviour therapy? ~~ A talking therapy. That helps people to change negative thoughts and behaviour.
+What is meant by an antidepressant? ~~ A medicine used to treat depression. Often by changing the level of serotonin.
+What does "ABC" stand for in Ellis's model? ~~ Activating event, beliefs, consequences.
+What is "unipolar" depression? ~~ Low mood without periods of extreme high mood.
+What is "bipolar" depression? ~~ Periods of low mood and periods of extreme high mood.
+What is "mania"? ~~ A period of extremely high mood and energy.
+What does "CBT" stand for? ~~ Cognitive behaviour therapy.
+What does CBT try to change? ~~ Negative thoughts and behaviour.
+What are "antidepressants"? ~~ Medicines that are used to treat depression.
+What do SSRIs do? ~~ Keep more serotonin in the synapse.
+Which neurotransmitter is most often linked with depression? ~~ Serotonin.
+What does the "nature" explanation of depression focus on? ~~ Biology, such as genes and brain chemistry.
+What does the "nurture" explanation of depression focus on? ~~ Experiences, such as how we've learnt to think.
+What does "diagnosis" mean? ~~ Deciding which illness a person has.
+What does the "ICD" help doctors to do? ~~ Diagnose illnesses using lists of symptoms.
+What does "stigma" mean? ~~ Negative attitudes towards people with a problem.
+What is a "symptom"? ~~ A sign that someone may have an illness.
+What does "genetic" mean? ~~ Passed on through genes.
+What does "faulty thinking" mean in explanations of depression? ~~ Seeing things in an unrealistic, negative way.
+How does mental illness affect society? ~~ More pressure on health and social care.
+What does the "social rank" theory say about depression? ~~ A low mood helped people to give up and avoid more conflict.
+What did Tandoc and colleagues (2015) find? ~~ Facebook use was linked with depression when it caused envy.
+
+## 4.1
+What is the difference between conformity and obedience? ~~ Conformity: going along with a group. Obedience: following an order from authority.
+What did Asch find? ~~ People gave the same wrong answer as the group on about a third of the key trials.
+Which social factors affect conformity? ~~ Group size, anonymity and the difficulty of the task.
+What did Milgram find? ~~ 65% of people gave what they believed were shocks up to 450 volts.
+Which social factors make obedience more likely? ~~ A close authority figure, a uniform, a distant victim and others who obey.
+What is an authoritarian personality? ~~ Someone who obeys those with power and looks down on those with less.
+What is meant by an authoritarian personality? ~~ Someone who respects and obeys those with more power. And is hostile to those with less.
+What is meant by a confederate? ~~ An actor who works for the researcher. The real participants don't know this.
+What did Bickman (1974) study? ~~ The effect of uniform on obedience.
+What is "conformity"? ~~ Changing behaviour or views to fit in with a group.
+What is "obedience"? ~~ Following an order from a person in authority.
+Who studied conformity by asking people to compare the length of lines? ~~ Asch.
+Who studied obedience by asking people to give electric shocks? ~~ Milgram.
+What is "majority influence"? ~~ A large group affects how others behave.
+What is an "authority figure"? ~~ Someone who seems to have the right to give orders.
+How many of Milgram's participants went to the highest shock level in the first study? ~~ 65%.
+How strong was the highest shock on Milgram's machine? ~~ 450 volts.
+What does "anonymity" mean? ~~ Other people don't know who you are.
+What is a "social" factor in behaviour? ~~ Something in the situation or the people around you.
+What is a "dispositional" factor in behaviour? ~~ Something about the person, such as personality.
+How many people did Asch find were needed for a strong effect? ~~ A group of about three.
+Which personality is linked to high obedience? ~~ Authoritarian.
+What is an authoritarian person like? ~~ Respects authority and looks down on those with less power.
+What did Bickman find? ~~ People obeyed a guard more often than a civilian.
+What is "minority influence"? ~~ A small group changes the views of a larger group.
+Why did conformity rise when the lines were nearly the same length? ~~ People were less sure, so they looked to others.
+What is a weakness of Asch's study? ~~ The task wasn't like conformity in everyday life.
+Why might Asch's results be different today? ~~ People in 1950s America may have been more likely to conform.
+Which ethical issue is the strongest criticism of Milgram's study? ~~ People were deceived and became very upset.
+Which is a strength of studies of obedience? ~~ They help us to understand why ordinary people follow harmful orders.
+
+## 4.2
+What is deindividuation? ~~ Losing your sense of being an individual in a group, so you feel less responsible.
+How does anonymity affect crowds? ~~ People can't be identified, so they may feel less responsible for what they do.
+What is social loafing? ~~ Putting in less effort in a group than you would alone.
+Which dispositional factor helps people to resist a crowd? ~~ Morality: strong beliefs about right and wrong.
+What is a weakness of deindividuation theory? ~~ Many crowds are peaceful, because people follow the group's norms.
+What is the difference between prosocial and antisocial behaviour? ~~ Prosocial helps others. Antisocial harms or upsets them.
+What is meant by prosocial behaviour? ~~ Behaviour that helps others. For example, picking up a bag for a stranger.
+What is meant by antisocial behaviour? ~~ Behaviour that harms or upsets others. For example, damaging property.
+What is meant by social loafing? ~~ Putting in less effort when working in a group. Because responsibility is shared.
+What is a "locus of control"? ~~ How far people feel in control of what happens to them.
+What are "pro-social" and "anti-social" behaviour examples of? ~~ Collective behaviour.
+What is "deindividuation"? ~~ Losing your sense of being an individual in a crowd.
+What is "prosocial" behaviour? ~~ Behaviour that helps other people.
+What is "antisocial" behaviour? ~~ Behaviour that harms or upsets others.
+What is "collective behaviour"? ~~ The way people act when they're in a group.
+What does "anonymous" mean? ~~ Not known or identified.
+What is "culture"? ~~ The shared ideas, values and customs of a group.
+Which word describes a violent disturbance by a crowd? ~~ A riot.
+What are "morals"? ~~ Beliefs about right and wrong.
+What does a person feel less of when they're deindividuated? ~~ Responsibility for their actions.
+What is a "social norm"? ~~ A rule about how people are expected to behave.
+Why might people in a uniform feel deindividuated? ~~ They look the same as everybody else in the group.
+What do we call working less hard in a group than alone? ~~ Social loafing.
+What did the NatCen study of the 2011 riots try to find out? ~~ Why young people did or didn't get involved.
+What did the study in Tottenham use to collect data? ~~ Interviews with people from the area.
+How could a teacher reduce social loafing? ~~ Give each student a clear task that will be marked.
+Why are crowds not always antisocial? ~~ People may follow the peaceful norms of the group.
+Which is a weakness of deindividuation as an explanation? ~~ Many crowds are peaceful.
+Who is more likely to resist a crowd's antisocial behaviour? ~~ Someone with strong moral beliefs.
+Which method did researchers mostly use to study a riot after it had happened? ~~ Interviews with people who had been there.
+
+## 5.1
+What are the three processes of memory? ~~ Encoding, storage and retrieval.
+What are the three stores in the multi-store model? ~~ Sensory, short-term and long-term.
+What is the capacity and duration of short-term memory? ~~ 5 to 9 items, for up to about 30 seconds.
+How does information reach long-term memory in the multi-store model? ~~ Through rehearsal.
+What is a weakness of the multi-store model? ~~ It is too simple. For example, there are different kinds of long-term memory.
+What is the difference between anterograde and retrograde amnesia? ~~ Anterograde: can't make new memories. Retrograde: can't recall memories from before the damage.
+What is "anterograde" amnesia? ~~ Being unable to make new memories.
+What is "retrograde" amnesia? ~~ Losing memories from before the damage.
+What is a common cause of amnesia? ~~ Brain damage.
+What does "attention" do in the multi-store model? ~~ Passes information to short-term memory.
+What is "encoding"? ~~ Changing information into a form that can be stored.
+What is "storage" in memory? ~~ Keeping information in the memory.
+What is "retrieval"? ~~ Getting information back out of memory.
+How many stores are there in the multi-store model? ~~ Three.
+Which store receives information from the senses first? ~~ The sensory store.
+What does "capacity" mean in memory? ~~ How much a store can hold.
+What does "duration" mean in memory? ~~ How long information lasts in a store.
+How long can information last in long-term memory? ~~ Up to a lifetime.
+How does information move from short-term to long-term memory in the model? ~~ Through rehearsal.
+How does information move from the sensory store to short-term memory? ~~ By paying attention to it.
+How long does short-term memory last without rehearsal? ~~ Up to about 30 seconds.
+What is "rehearsal"? ~~ Repeating information to keep it in mind.
+How is information mainly encoded in short-term memory? ~~ By sound.
+How is information mainly encoded in long-term memory? ~~ By meaning.
+What is "amnesia"? ~~ Loss of memory.
+What was damaged in Clive Wearing's brain? ~~ The hippocampus and areas near it.
+What could Clive Wearing still do? ~~ Play the piano.
+What is "displacement"? ~~ New information pushes old information out of short-term memory.
+Which is a strength of the multi-store model? ~~ Studies show that short-term and long-term memory differ.
+Which is a weakness of the multi-store model? ~~ It is too simple, as there are different kinds of long-term memory.
+
+## 5.2
+What is a schema? ~~ A mental framework of what we know and expect, built from experience.
+What did Bartlett find in the War of the Ghosts study? ~~ People made the story shorter and changed it to fit their own culture.
+What did Bartlett conclude about memory? ~~ It is active and reconstructed. It isn't an exact copy.
+Why are leading questions a problem? ~~ They suggest an answer and can change what a witness remembers.
+What is a weakness of Bartlett's study? ~~ It wasn't standardised, and he judged the changes himself.
+What is a false memory? ~~ A memory of something that didn't happen, or didn't happen in that way.
+What is meant by distortion of memory? ~~ A memory is changed. So it's no longer an accurate record.
+Who carried out the "War of the Ghosts" study? ~~ Bartlett.
+What is "reconstructive memory"? ~~ Building a memory from parts and what we know.
+What is a "schema"? ~~ A mental framework of what we know.
+Where do our schemas come from? ~~ Past experience.
+What was the "War of the Ghosts"? ~~ A Native American folk story.
+Who were the participants in Bartlett's study? ~~ British people.
+What did participants in Bartlett's study have to do? ~~ Read a story and retell it later.
+What happened to the story each time it was retold? ~~ It became shorter and more familiar.
+What is a "leading question"? ~~ A question that hints at an answer.
+What is a "false memory"? ~~ Remembering something that didn't happen.
+What might affect the accuracy of a memory? ~~ What we expect to have happened.
+Which kind of person might recall an event with their own schemas? ~~ Everyone.
+What does "distortion" of a memory mean? ~~ It is changed so that it's no longer accurate.
+Which word describes Bartlett's view of memory? ~~ Active.
+What kind of data did Bartlett mainly collect? ~~ Qualitative.
+What do we use to fill gaps in a memory? ~~ Our schemas and expectations.
+What does "accuracy" of memory mean? ~~ How close it is to what really happened.
+Why did Bartlett's participants find the story hard to recall exactly? ~~ It had unusual words and events from another culture.
+What does "unfamiliar" material show about schemas? ~~ We make it more familiar when we recall it.
+Which change would you expect in the tenth retelling of a strange story? ~~ It has fewer details and makes more sense to the teller.
+What did Braun, Ellis and Loftus (2002) show people? ~~ An advert about a visit to Disney.
+Why was seeing Bugs Bunny at Disney an impossible memory? ~~ He isn't a Disney character.
+What is "confabulation"? ~~ Filling gaps in memory with made-up details, without meaning to lie.
+
+## 6.1
+What is the difference between a circadian and an ultradian rhythm? ~~ Circadian: about 24 hours. Ultradian: less than 24 hours, such as the 90-minute sleep cycle.
+What happens in REM sleep? ~~ The eyes move quickly, the brain is active, the muscles relax, and we dream.
+How does melatonin work? ~~ The pineal gland releases it in the dark, and it makes us feel sleepy.
+What is the difference between a pacemaker and a zeitgeber? ~~ A pacemaker is a clock inside us. A zeitgeber is a cue from outside, such as light.
+What is insomnia, and what can cause it? ~~ Difficulty in sleeping. Causes include stress, light, caffeine and noise.
+What helps people with insomnia? ~~ Regular bedtimes, a dark room, no screens or caffeine late in the day, and relaxation.
+What is meant by REM sleep? ~~ A stage of sleep in which the eyes move quickly and the brain is active. Most vivid dreams happen then.
+What is meant by melatonin? ~~ A hormone released by the pineal gland. That makes us feel sleepy.
+What is "sleep hygiene"? ~~ Good habits that help you to sleep.
+What is a "circadian rhythm"? ~~ A cycle that lasts about 24 hours.
+What is an "ultradian rhythm"? ~~ A cycle that lasts for less than 24 hours.
+What does "REM" stand for? ~~ Rapid eye movement.
+Which hormone makes us feel sleepy? ~~ Melatonin.
+Which gland releases melatonin? ~~ The pineal gland.
+What happens to melatonin when it gets dark? ~~ It increases.
+What is "insomnia"? ~~ Difficulty in falling asleep or staying asleep.
+What is an "exogenous zeitgeber"? ~~ A cue from outside that sets the body clock.
+Which is the most important cue from outside for the body clock? ~~ Light.
+What is an "endogenous pacemaker"? ~~ A body clock inside us.
+What happens to the muscles in REM sleep? ~~ They're almost completely relaxed.
+What happens to the brain in REM sleep? ~~ It is very active.
+Which stage of sleep is the deepest? ~~ Stage 4.
+What happens in stage 1 of sleep? ~~ We're only just asleep and wake easily.
+What can blue light from a screen do in the evening? ~~ Reduce melatonin.
+What is "jet lag"? ~~ The body clock doesn't match the new time zone.
+Which part of the brain contains the main body clock? ~~ The hypothalamus.
+What does the hypothalamus do in sleep? ~~ Helps to control when we sleep and wake.
+Which is a function of sleep for teenagers? ~~ It supports growth and brain development.
+What does a neuropsychologist study in people with sleep problems? ~~ How the brain and its damage affect sleep.
+How does REM sleep change through the night? ~~ The periods get longer.
+
+## 6.2
+What is the difference between manifest and latent content? ~~ Manifest: what you remember from the dream. Latent: its hidden meaning.
+What does Freud say that dreams show? ~~ Unconscious wishes, which dreamwork disguises.
+What does activation-synthesis say about dreams? ~~ The brain stem sends random signals in REM sleep, and the cortex turns them into a story.
+What is the main weakness of Freud's theory of dreams? ~~ It can't be tested, because hidden wishes can't be measured.
+What is the main strength of activation-synthesis? ~~ Scientific evidence shows that the brain is active in REM sleep.
+What is the main weakness of activation-synthesis? ~~ Many dreams make sense and fit our daily lives, so they don't seem random.
+What is meant by the unconscious mind? ~~ The part of the mind that we aren't aware of. It contains hidden wishes and fears.
+What is meant by wish fulfilment? ~~ The idea that a dream lets us have what we want. Often in a disguised form.
+What is meant by a symbol in a dream? ~~ An image that stands for something else. Such as an idea or a person.
+What did Freud's patient, the "Wolfman", dream about? ~~ White wolves in a tree outside his window.
+What did Williams and colleagues (1992) compare? ~~ Dreams and daytime fantasies.
+Who said that dreams show our unconscious wishes? ~~ Freud.
+What is the "unconscious" mind? ~~ The part of the mind that we aren't aware of.
+What is the "manifest content" of a dream? ~~ What you remember seeing in the dream.
+What is the "latent content" of a dream? ~~ The hidden meaning of the dream.
+What is "dreamwork"? ~~ Turning hidden wishes into images that are safe.
+Why do we disguise our wishes in dreams, according to Freud? ~~ They would upset us if we knew about them.
+Who suggested the activation-synthesis theory? ~~ Hobson and McCarley.
+What does "synthesis" mean in this theory? ~~ The brain puts signals together into a story.
+What does "activation" mean in this theory? ~~ Neurons in the brain start firing.
+Which theory of dreaming is biological? ~~ Activation-synthesis.
+Which theory says that dreams have a hidden meaning? ~~ Freud's theory.
+What is a "symbol" in a dream? ~~ An image that stands for something else.
+What did Freud call dreams, because they lead to the unconscious? ~~ The royal road.
+What is a "case study"? ~~ A detailed study of one person or a small group.
+What did Freud ask patients to do with their dreams? ~~ Talk about them so that he could find the meaning.
+Which part of the brain sends the signals in activation-synthesis? ~~ The brain stem (pons).
+How did Freud explain the Wolfman's dream? ~~ As a hidden fear linked to his childhood and his father.
+What did Williams and colleagues find? ~~ Dreams were more bizarre than fantasies.
+How do the findings of Williams and colleagues support activation-synthesis? ~~ Strange dreams fit the idea of random signals.
+
+## 7.1
+What is the difference between the IV and the DV? ~~ The IV is changed by the researcher. The DV is measured.
+What are the three experimental designs? ~~ Independent groups, repeated measures and matched pairs.
+What is the main problem with repeated measures, and how is it solved? ~~ Order effects. Counterbalancing spreads them equally.
+What is the difference between random and opportunity sampling? ~~ Random: everyone has an equal chance. Opportunity: people who are available.
+Which ethical issues must a researcher consider? ~~ Consent, deception, confidentiality, right to withdraw and protection from harm.
+Why does a researcher control extraneous variables? ~~ They could affect the DV, so it wouldn't be clear that the IV caused the result.
+What is "counterbalancing"? ~~ Changing the order of the conditions between participants.
+What is a "self-selected" sample? ~~ People choose to take part, for example after an advert.
+What is a "hypothesis"? ~~ A testable statement about what will be found.
+What is an "independent variable"? ~~ The variable that the researcher changes.
+What is a "dependent variable"? ~~ The variable that is measured.
+What is a "null hypothesis"? ~~ It predicts no difference or relationship.
+What is an "extraneous variable"? ~~ Something other than the IV that could affect the DV.
+What is a "target population"? ~~ The group of people that the researcher wants to study.
+What is a "sample"? ~~ The people who take part in a study.
+What is "random" sampling? ~~ Everyone has an equal chance of being chosen.
+What is "opportunity" sampling? ~~ Using people who are available at the time.
+What is "stratified" sampling? ~~ Choosing people in the same proportions as in the population.
+What does "representative" mean when talking about a sample? ~~ It is like the target population.
+What is an "independent groups" design? ~~ Different people take part in each condition.
+What is a "repeated measures" design? ~~ The same people take part in every condition.
+What is a "matched pairs" design? ~~ Different people who are alike are put in different conditions.
+What is "informed consent"? ~~ Agreeing to take part after being told about the study.
+What is a "debrief"? ~~ Telling participants about the study afterwards.
+What does the "right to withdraw" mean? ~~ Participants can leave the study at any time.
+What is "confidentiality"? ~~ Keeping participants' personal information private.
+What are "co-variables"? ~~ The two things that are measured in a correlation.
+Which is a null hypothesis? ~~ There will be no difference in marks with or without music.
+Which problem is likely in a repeated measures design? ~~ People may do better or worse in the second condition because of the first.
+Which design removes differences between people as a problem? ~~ Repeated measures.
+
+## 7.2
+What are the three types of experiment? ~~ Laboratory, field and natural.
+Why can't a correlation prove a cause? ~~ Another factor could explain the link, or the cause could work the other way round.
+What is the difference between open and closed questions? ~~ Open: own words, qualitative data. Closed: fixed choices, easy to count.
+What is the difference between overt and covert observation? ~~ Overt: people know that they're being watched. Covert: they don't.
+What is the main strength and weakness of a case study? ~~ Strength: rich detail. Weakness: it can't be generalised.
+What is the main strength and weakness of a laboratory experiment? ~~ Strength: control. Weakness: artificial, so people may not behave naturally.
+What is meant by an open question? ~~ A question that people answer in their own words. It gives qualitative data.
+What is meant by a structured interview? ~~ An interview with fixed questions. Everyone is asked the same ones in the same order.
+What is "inter-rater reliability"? ~~ How far two raters agree about what they saw.
+What is a "cross-sectional" study? ~~ One that compares groups, such as ages, at one time.
+What is a "semi-structured" interview? ~~ Some questions are fixed, but others can be added.
+Where does a "laboratory experiment" take place? ~~ In a controlled setting.
+Where does a "field experiment" take place? ~~ In a natural, everyday setting.
+What is a "natural experiment"? ~~ One in which the IV changes without the researcher.
+What is a "case study"? ~~ A detailed study of one person or a small group.
+What is an "interview"? ~~ Asking a person questions face to face or by phone.
+What is a "questionnaire"? ~~ A set of written questions.
+What is a "closed" question? ~~ One with a fixed choice of answers.
+What is an "open" question? ~~ One that people can answer in their own words.
+What is an "observation"? ~~ Watching and recording behaviour.
+What is a "correlation"? ~~ A relationship between two variables.
+What is a "positive" correlation? ~~ As one variable goes up, so does the other.
+What is a "negative" correlation? ~~ As one variable goes up, the other goes down.
+What is a "structured" interview? ~~ The questions are fixed in advance.
+What is an "unstructured" interview? ~~ It is like a conversation, with no fixed questions.
+What is a "covert" observation? ~~ People don't know that they're being watched.
+What is an "overt" observation? ~~ People know that they're being watched.
+What is the main strength of a laboratory experiment? ~~ Good control of variables.
+What is a "participant" observation? ~~ The researcher joins in with the group.
+What is a "rating scale"? ~~ A question answered with a number, such as 1 to 5.
+
+## 7.3
+How do you find the mean, median and mode? ~~ Mean: total ÷ number. Median: middle value in order. Mode: most common value.
+When is the median better than the mean? ~~ When there are extreme scores.
+What is the difference between reliability and validity? ~~ Reliability is consistency. Validity is measuring what you claim to measure.
+What is the difference between a bar chart and a histogram? ~~ A bar chart has gaps and shows categories. A histogram has no gaps and shows continuous data.
+How do you work out a percentage change? ~~ Change ÷ original × 100.
+What is the difference between primary and secondary data? ~~ Primary is collected first-hand. Secondary already exists.
+What is meant by quantitative data? ~~ Data in the form of numbers. For example, test scores.
+What is meant by qualitative data? ~~ Data in the form of words. It describes thoughts, feelings or behaviour.
+What is meant by secondary data? ~~ Data that has already been collected by someone else. Such as official statistics.
+What is meant by the mode? ~~ The value that occurs most often. There can be more than one.
+What are "demand characteristics"? ~~ Clues that help people to guess the aim of a study.
+What is the "modal class"? ~~ The group with the highest frequency.
+What is "quantitative" data? ~~ Data in the form of numbers.
+What is "qualitative" data? ~~ Data in the form of words and descriptions.
+What is "primary" data? ~~ Data collected first-hand for this study.
+What is "secondary" data? ~~ Data that someone else has already collected.
+How do you find the mean? ~~ Add all the values and divide by how many there are.
+How do you find the median? ~~ Put the values in order and take the middle one.
+What is the mode? ~~ The most common value.
+How do you find the range? ~~ Take the smallest value away from the largest.
+What does the range tell us? ~~ How spread out the values are.
+Which chart has gaps between the bars? ~~ A bar chart.
+Which graph has no gaps between the bars? ~~ A histogram.
+What is a scatter diagram used for? ~~ Showing a correlation.
+What does "reliability" mean? ~~ How consistent the results are.
+What does "validity" mean? ~~ Whether a study measures what it claims to measure.
+What is 0.25 as a percentage? ~~ 25%.
+What is 3/4 as a decimal? ~~ 0.75.
+What is 4.768 rounded to one decimal place? ~~ 4.8.
+What does "ecological validity" mean? ~~ How far a study is like real life.

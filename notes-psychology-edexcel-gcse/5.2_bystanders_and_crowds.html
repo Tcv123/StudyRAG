@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 5.2 — Bystanders and Crowds</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.2 Bystanders and Crowds</h1>
+<p class="spec-ref">Edexcel GCSE Psychology (1PS0) &mdash; Paper 1, Topic 5: Social influence</p>
+
+<h2>What this topic covers</h2>
+
+<p>When do people <strong>help</strong> a stranger, and when do they walk past? And why do people sometimes act so differently in a <strong>crowd</strong>?</p>
+
+<table>
+    <tr><th>Word</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Prosocial</strong> behaviour</td><td>Helps others</td><td>A crowd frees someone who is trapped</td></tr>
+    <tr><td><strong>Antisocial</strong> behaviour</td><td>Harms or upsets others</td><td>Breaking windows and looting</td></tr>
+    <tr><td><strong>Collective</strong> behaviour</td><td>How people act <strong>together</strong></td><td>A protest, a match, a concert</td></tr>
+</table>
+
+<h2>1. Bystander behaviour</h2>
+
+<div class="definition">
+    A <strong>bystander</strong> is someone who sees an event but isn't directly involved. <strong>Bystander intervention</strong> is when they help.
+</div>
+
+<table>
+    <tr><th>Factor</th><th>Effect on helping</th></tr>
+    <tr><td><strong>Social: presence of others</strong></td><td>Other people may <strong>reduce</strong> helping, because everyone thinks that someone else will act (<strong>diffusion of responsibility</strong>)</td></tr>
+    <tr><td><strong>Social: cost of helping</strong></td><td>Danger, embarrassment or lost <strong>time</strong> makes help less likely. A cost of <strong>not</strong> helping, such as guilt, makes it more likely.</td></tr>
+    <tr><td><strong>Dispositional: similarity to the victim</strong></td><td>We help people who seem <strong>like us</strong></td></tr>
+    <tr><td><strong>Dispositional: expertise</strong></td><td>People who know <strong>what to do</strong>, such as nurses, help more</td></tr>
+    <tr><td><strong>Social: noticing others' reactions</strong></td><td>If nobody looks worried, we think that nothing is wrong</td></tr>
+</table>
+
+<h3>Key study: Piliavin, Rodin and Piliavin (1969)</h3>
+
+<p><strong>Aim:</strong> to find out what affects helping in a <strong>natural</strong> setting.</p>
+
+<p><strong>Method:</strong> a <strong>field experiment</strong> on the New York <strong>subway</strong>. An actor collapsed on a moving train. Sometimes he had a <strong>walking stick</strong>. Sometimes he smelled of <strong>alcohol</strong> and carried a bottle. Observers recorded who helped, and how quickly. There were 103 trials.</p>
+
+<p><strong>Results:</strong> the man with the stick was helped in <strong>95 per cent</strong> of trials, and usually quickly. The one who seemed drunk was helped in <strong>50 per cent</strong>. Men helped more often than women. A <strong>larger</strong> group didn't mean less help.</p>
+
+<p><strong>Conclusion:</strong> the <strong>appearance</strong> of the victim matters. People weigh up the <strong>costs</strong> of helping and of not helping.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>A <strong>real</strong> place, so people behaved naturally</td><td>People didn't give <strong>consent</strong> and may have been upset</td></tr>
+    <tr><td>A <strong>large</strong> number of people, about 4,450</td><td>Hard to control: some people may have seen it <strong>more than once</strong></td></tr>
+</table>
+
+<h2>2. Why does a crowd change us?</h2>
+
+<h3>Deindividuation</h3>
+
+<div class="definition">
+    <strong>Deindividuation</strong> means losing your sense of being an <strong>individual</strong> in a group.
+</div>
+
+<p>You feel <strong>anonymous</strong>, and you feel less <strong>responsible</strong> for what you do. So you may do things that you'd never do <strong>alone</strong>.</p>
+
+<table>
+    <tr><th>What increases it</th><th>Why</th></tr>
+    <tr><td><strong>Large</strong> crowds</td><td>You're only one of many</td></tr>
+    <tr><td><strong>Masks</strong>, costumes, uniforms</td><td>You look the <strong>same</strong> as others</td></tr>
+    <tr><td><strong>Darkness</strong></td><td>Nobody can <strong>recognise</strong> you</td></tr>
+    <tr><td>False names <strong>online</strong></td><td>Nobody knows who wrote the message</td></tr>
+</table>
+
+<p>It can lead to <strong>antisocial</strong> behaviour, but not always. In one study, people dressed as <strong>nurses</strong> gave weaker electric shocks than others. They followed the <strong>norms</strong> of the role.</p>
+
+<h3>Social loafing</h3>
+
+<div class="definition">
+    <strong>Social loafing</strong> means putting in <strong>less effort</strong> in a group than you would alone.
+</div>
+
+<p>In one study, people shouted and clapped <strong>less loudly</strong> each when they thought that others were doing it too. We do this because responsibility is <strong>shared</strong>, and nobody can see who did what.</p>
+
+<h3>Culture</h3>
+
+<table>
+    <tr><th>Culture</th><th>What matters most</th><th>Effect</th></tr>
+    <tr><td><strong>Individualistic</strong>, such as the USA or the UK</td><td><strong>Personal</strong> goals</td><td>More social loafing</td></tr>
+    <tr><td><strong>Collectivist</strong>, such as China</td><td>The <strong>group</strong></td><td>People may work <strong>harder</strong> for the group</td></tr>
+</table>
+
+<h3>Personality and morality</h3>
+
+<p>Not everyone in a crowd does the same thing. People with strong <strong>moral</strong> beliefs are more likely to walk away from violence. Research on personality is <strong>mixed</strong>.</p>
+
+<h2>3. Peaceful and violent crowds</h2>
+
+<table>
+    <tr><th>Peaceful</th><th>Violent</th></tr>
+    <tr><td>The <strong>norms</strong> are friendly, as at a concert</td><td>The norms seem to <strong>allow</strong> damage</td></tr>
+    <tr><td>People feel <strong>responsible</strong> for each other</td><td>People feel <strong>anonymous</strong></td></tr>
+    <tr><td>Clear, fair <strong>rules</strong></td><td>Anger or a feeling of <strong>injustice</strong></td></tr>
+</table>
+
+<p>Someone with their own strong views may resist. Others take part, because they're afraid of being <strong>rejected</strong>.</p>
+
+<h2>4. Evaluation of social explanations</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Studies in <strong>real</strong> places support them</td><td>They don't explain why some people in the crowd <strong>don't</strong> join in</td></tr>
+    <tr><td>Useful for <strong>police</strong> and organisers: cameras, lights, small groups</td><td>Many crowds are <strong>peaceful</strong>, so deindividuation can't be the whole story</td></tr>
+    <tr><td>Explain behaviour <strong>online</strong> as well</td><td>People in crowds may make <strong>choices</strong> and not lose control</td></tr>
+</table>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 4-mark scenario question.</p>
+
+<p><em>Dan wears his team's colours like thousands of other fans. When some of them throw bottles, he joins in. At home, he's quiet. Explain Dan's behaviour.</em></p>
+
+<div class="answer">
+    <p>Dan's behaviour can be explained by deindividuation. He's in a large crowd, and he's dressed like everyone else, so he feels anonymous. This makes him feel less responsible for his actions. He also follows the norms of the people around him, who are throwing bottles. At home, people know who he is, so he feels responsible and behaves as he usually does.</p>
+</div>
+
+<h3>Planning the long answer</h3>
+
+<div class="answer">
+    <p>Start by explaining the idea. Then give a study or example that supports it. Next, give a reason to doubt it, for example that many crowds are peaceful. Finally, decide how far the idea explains crowd behaviour and say why.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Writing that crowds <strong>always</strong> become violent.</li>
+    <li>Confusing <strong>deindividuation</strong> (losing your sense of self) with <strong>conformity</strong> (going along with a group).</li>
+    <li>Saying that Piliavin found that <strong>more</strong> people means <strong>less</strong> help. That study didn't find this.</li>
+    <li>Leaving out <strong>dispositional</strong> factors, such as morality.</li>
+</ul>
+
+<div class="exam-tip">For each factor, say whether it's <strong>social</strong> (in the situation) or <strong>dispositional</strong> (in the person).</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define deindividuation and social loafing?</li>
+    <li>Can you explain how culture and morality affect groups?</li>
+    <li>Can you describe the study in this topic, with its method and results?</li>
+    <li>Can you explain why some crowds are peaceful?</li>
+    <li>Can you suggest two ways to prevent trouble at a large event?</li>
+</ul>
+
+</div>
+</body>
+</html>

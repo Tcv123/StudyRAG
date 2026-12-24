@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 4.1 — Conformity and Obedience</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #c2410c; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #9a3412; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ffedd5; }
+        h3 { font-size: 1.15rem; color: #7c2d12; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #fff7ed; color: #9a3412; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #fff7ed; border-left: 4px solid #c2410c; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Conformity and Obedience</h1>
+<p class="spec-ref">OCR GCSE Psychology (J203) &mdash; Component 02, Section A: Social influence</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why do we go along with a <strong>group</strong>, even when we think it's wrong? And why do ordinary people follow <strong>orders</strong> that could hurt someone?</p>
+
+<table>
+    <tr><th></th><th>Conformity</th><th>Obedience</th></tr>
+    <tr><td><strong>Who has the influence?</strong></td><td>A <strong>group</strong> of equals</td><td>A person with <strong>authority</strong></td></tr>
+    <tr><td><strong>How?</strong></td><td>Pressure to <strong>fit in</strong></td><td>A <strong>direct order</strong></td></tr>
+    <tr><td><strong>Example</strong></td><td>Wearing what your friends wear</td><td>Stopping when a police officer tells you to</td></tr>
+</table>
+
+<h2>1. Conformity</h2>
+
+<div class="definition">
+    <strong>Conformity</strong> means changing your behaviour or views to <strong>fit in</strong> with a group.
+</div>
+
+<p>There are two main reasons. We want to be <strong>liked</strong>, or we think that the group may be <strong>right</strong>.</p>
+
+<h3>Asch's study of lines (1951 to 1956)</h3>
+
+<p><strong>Aim:</strong> to find out if people would go along with a group that is clearly <strong>wrong</strong>.</p>
+
+<p><strong>Method:</strong> a participant sat with a group of others, who were all <strong>confederates</strong> (actors). They had to say which of three lines was the same length as another line. On <strong>12 of the 18</strong> trials, the confederates all gave the <strong>same wrong</strong> answer.</p>
+
+<p><strong>Results:</strong> on these trials, people agreed with the wrong answer about a <strong>third</strong> of the time. About <strong>three quarters</strong> did so at least once. A <strong>quarter</strong> never did.</p>
+
+<p><strong>Conclusion:</strong> the pressure of a group can make people conform, even when the answer is <strong>obvious</strong>.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Good <strong>control</strong>, with clear right and wrong answers</td><td>Judging lines is an <strong>artificial</strong> task</td></tr>
+    <tr><td>Led to a lot of later <strong>research</strong></td><td>Only <strong>men</strong> in 1950s America</td></tr>
+    <tr><td></td><td>People were <strong>deceived</strong> and may have felt embarrassed</td></tr>
+</table>
+
+<h3>Factors that affect conformity</h3>
+
+<table>
+    <tr><th>Factor</th><th>Effect</th></tr>
+    <tr><td><strong>Social: group size</strong></td><td>More people, more conformity. After about <strong>three</strong>, extra people make little difference.</td></tr>
+    <tr><td><strong>Social: anonymity</strong></td><td>If answers are <strong>private</strong>, people conform <strong>less</strong></td></tr>
+    <tr><td><strong>Social: task difficulty</strong></td><td><strong>Harder</strong> tasks lead to <strong>more</strong> conformity, because people aren't sure</td></tr>
+    <tr><td><strong>Dispositional: personality</strong></td><td>People who feel <strong>in control</strong> of their lives conform less</td></tr>
+    <tr><td><strong>Dispositional: expertise</strong></td><td>People who <strong>know</strong> a lot about the subject conform less</td></tr>
+</table>
+
+<h2>2. Obedience</h2>
+
+<div class="definition">
+    <strong>Obedience</strong> means following an <strong>order</strong> from someone who has, or seems to have, <strong>authority</strong>.
+</div>
+
+<h3>Milgram's study (1963)</h3>
+
+<p><strong>Method:</strong> 40 American men thought that they were helping with a study of <strong>learning</strong>. Each was a "teacher". When a "learner" in the next room made a mistake, the teacher had to give him an electric <strong>shock</strong>. The shocks rose from 15 to <strong>450 volts</strong>. The learner was an <strong>actor</strong>, and the shocks were <strong>fake</strong>. If the teacher wanted to stop, a man in a <strong>grey laboratory coat</strong> told him to go on.</p>
+
+<p><strong>Results:</strong> everyone went to at least <strong>300 volts</strong>. <strong>65 per cent</strong> went to 450 volts. Many of them sweated, trembled and asked to stop.</p>
+
+<p><strong>Conclusion:</strong> ordinary people may harm someone if a person in <strong>authority</strong> tells them to.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="What affects obedience" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="pg_obey" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#9a3412"/></marker></defs>
+<rect x="10" y="10" width="333" height="85" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="176.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Social factors</text><text x="176.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Authority, uniform,</text><text x="176.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">closeness, culture</text><rect x="357" y="10" width="333" height="85" rx="8" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/><text x="523.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Dispositional factors</text><text x="523.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Personality,</text><text x="523.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">upbringing</text>
+</svg></div>
+
+<h3>Factors that affect obedience</h3>
+
+<table>
+    <tr><th>Factor</th><th>Effect</th></tr>
+    <tr><td><strong>Social: authority</strong></td><td>A <strong>uniform</strong> or an important place makes orders seem right</td></tr>
+    <tr><td><strong>Social: proximity</strong></td><td>People obey <strong>more</strong> if the person giving orders is <strong>near</strong>, and <strong>less</strong> if the victim is near</td></tr>
+    <tr><td><strong>Social: other people</strong></td><td>If others <strong>refuse</strong>, it's easier to refuse too</td></tr>
+    <tr><td><strong>Social: culture</strong></td><td>Some cultures put more value on <strong>respect</strong> for authority</td></tr>
+    <tr><td><strong>Dispositional: personality</strong></td><td>People with an <strong>authoritarian</strong> personality are more likely to obey</td></tr>
+</table>
+
+<h3>Core study: Bickman (1974)</h3>
+
+<p><strong>Aim:</strong> to find out if a <strong>uniform</strong> affects obedience in everyday life.</p>
+
+<p><strong>Method:</strong> a <strong>field experiment</strong> in Brooklyn, New York. An actor was dressed as a <strong>civilian</strong>, a <strong>milkman</strong> or a <strong>guard</strong>. He gave people in the street one of three orders: pick up a bag, give a stranger a <strong>coin</strong> for a parking meter, or stand on the other side of a bus stop. There were 153 people.</p>
+
+<p><strong>Results:</strong> people obeyed the <strong>guard</strong> most. In one of the situations, <strong>89 per cent</strong> obeyed him and only 33 per cent obeyed the civilian. The milkman's results were nearer to those of the civilian.</p>
+
+<p><strong>Conclusion:</strong> people obey more when a uniform suggests <strong>authority</strong>.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>A <strong>natural</strong> setting, so behaviour was real</td><td>People didn't give <strong>consent</strong></td></tr>
+    <tr><td>The orders were <strong>standardised</strong></td><td>Only one <strong>city</strong>, and the actors were all men</td></tr>
+</table>
+
+<h3>Other explanations in the course</h3>
+
+<table>
+    <tr><th>Explanation</th><th>Idea</th></tr>
+    <tr><td><strong>Self-esteem</strong></td><td>People with <strong>low</strong> self-esteem conform more</td></tr>
+    <tr><td><strong>Locus of control</strong></td><td>People with an <strong>internal</strong> locus feel in control and resist more</td></tr>
+    <tr><td><strong>Morality</strong></td><td>People with strong ideas of right and wrong resist more</td></tr>
+    <tr><td><strong>The brain</strong></td><td>High activity in the <strong>hippocampus</strong> and low activity in the <strong>prefrontal cortex</strong> have been linked with more conformity</td></tr>
+</table>
+
+<h3>Changing attitudes: minority and majority influence</h3>
+
+<p>A <strong>small</strong> group can change what most people think if it's <strong>consistent</strong>, committed and calm. This is <strong>minority influence</strong>. Campaigns against <strong>stigma</strong> in mental health began in this way. Once most people agree, <strong>majority</strong> influence helps to spread the new view.</p>
+
+<h2>3. Situation or personality?</h2>
+
+<p>Both matter. The studies show that the <strong>situation</strong> is powerful. But not everyone obeyed or conformed, so <strong>personality</strong> makes a difference too.</p>
+
+<h2>4. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 3-mark application question.</p>
+
+<p><em>Meera thinks that the answer to a hard question is B. Five classmates say C, so she says C too. Explain her behaviour.</em></p>
+
+<div class="answer">
+    <p>Meera is conforming. One factor is group size. Five people all give the same answer, and Asch found that a majority of three or more has a strong effect. Another factor is the difficulty of the task. The question is hard, so Meera isn't sure and thinks that the others may be right. She also has to answer out loud, so they could judge her.</p>
+</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Using <strong>obey</strong> when you mean <strong>conform</strong>. Is there an order?</li>
+    <li>Saying that the learner in Milgram's study was <strong>really</strong> hurt.</li>
+    <li>Describing a study when the question asks for a <strong>factor</strong>.</li>
+    <li>Giving only the 65 per cent and forgetting that 35 per cent <strong>refused</strong> to go to the end.</li>
+</ul>
+
+<div class="exam-tip">When you evaluate these studies, choose from: ethics, realism, sample, and use in real life. Always explain <strong>why</strong> the point matters.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between conformity and obedience?</li>
+    <li>Can you give three social factors that affect conformity?</li>
+    <li>Can you describe one study of obedience with its results?</li>
+    <li>Can you explain what an authoritarian personality is?</li>
+    <li>Can you give two ethical criticisms of this research?</li>
+</ul>
+
+</div>
+</body>
+</html>
