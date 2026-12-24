@@ -5099,7 +5099,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-aqa-a-alevel-diagnostic.html',
       examinedTotal: 14,
-      /* Students study one route through these 32 topics: about 14 are examined.
+      /* Students study one route through these 38 topics: about 14 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5139,8 +5139,8 @@
           label: 'Paper 2: Texts in shared contexts',
           prompt: 'Which Paper 2 option are you taking?',
           choices: [
-            { value: '2A', label: '2A WW1 and its aftermath', hides: ['HMT.', 'SCD.', 'FEM.'] },
-            { value: '2B', label: '2B Modern times, 1945 to the present', hides: ['JNE.'] },
+            { value: '2A', label: '2A WW1 and its aftermath', hides: ['HMT.', 'SCD.', 'FEM.', 'SKI.', 'PLA.'] },
+            { value: '2B', label: '2B Modern times, 1945 to the present', hides: ['JNE.', 'WAR.'] },
           ],
         },
       ],
@@ -5169,12 +5169,18 @@
         { id: 'ATO.2', name: 'Atonement: Themes, Context and Critics', sub: 'Guilt, storytelling, class, war' },
         { id: 'JNE.1', name: 'Journey’s End: Plot, Characters and Structure', sub: 'Act by act, Stanhope, Osborne, Raleigh' },
         { id: 'JNE.2', name: 'Journey’s End: Themes, Context and Critics', sub: 'War, duty, fear, class, critics' },
+        { id: 'WAR.1', name: 'First World War Poetry: Up the Line to Death', sub: 'Owen, Brooke, Rosenberg, Sassoon' },
+        { id: 'WAR.2', name: 'First World War Poetry: Scars Upon My Heart and Critics', sub: 'Brittain, Pope, Mew, home and front' },
         { id: 'HMT.1', name: 'The Handmaid’s Tale: Plot, Characters and Structure', sub: 'Offred, Serena, the Commander, Moira' },
         { id: 'HMT.2', name: 'The Handmaid’s Tale: Themes, Context and Critics', sub: 'Control, language, resistance, critics' },
         { id: 'SCD.1', name: 'A Streetcar Named Desire: Plot, Characters and Structure', sub: 'Scene by scene, Blanche, Stanley, Stella' },
         { id: 'SCD.2', name: 'A Streetcar Named Desire: Themes, Context and Critics', sub: 'Desire, class, the South, critics' },
         { id: 'FEM.1', name: 'Feminine Gospels: The Key Poems', sub: 'The Long Queen, Beautiful, Tall and more' },
         { id: 'FEM.2', name: 'Feminine Gospels: Themes, Methods and Critics', sub: 'Women, history, myth, critics' },
+        { id: 'SKI.1', name: 'Skirrid Hill: The Key Poems', sub: 'Mametz Wood, Winter Swans and more' },
+        { id: 'SKI.2', name: 'Skirrid Hill: Themes, Methods and Critics', sub: 'Separation, fathers, Wales, comparing' },
+        { id: 'PLA.1', name: 'Sylvia Plath: The Key Poems', sub: 'Daddy, Tulips, Mirror, Ariel and more' },
+        { id: 'PLA.2', name: 'Sylvia Plath: Themes, Methods and Critics', sub: 'Identity, rebirth, voices, critics' },
         { id: 'UN.1', name: 'Unseen Texts: Unseen Poetry', sub: 'Reading, analysing, comparing poems' },
         { id: 'UN.2', name: 'Unseen Texts: Unseen Prose', sub: 'Reading and analysing an extract' },
       ],
@@ -5184,7 +5190,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-edexcel-alevel-diagnostic.html',
       examinedTotal: 14,
-      /* Students study one route through these 50 topics: about 14 are examined.
+      /* Students study one route through these 52 topics: about 14 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5231,6 +5237,7 @@
             { value: 'DON', label: 'John Donne', prefix: 'DON.' },
             { value: 'KEA', label: 'John Keats', prefix: 'KEA.' },
             { value: 'ROS', label: 'Christina Rossetti', prefix: 'ROS.' },
+            { value: 'TSE', label: 'T. S. Eliot', prefix: 'TSE.' },
           ],
         },
       ],
@@ -5283,6 +5290,8 @@
         { id: 'KEA.2', name: 'John Keats: Themes, Methods and Critics', sub: 'Love, death, the senses, critics' },
         { id: 'ROS.1', name: 'Christina Rossetti: The Key Poems', sub: 'Goblin Market, the sonnets, the hymns' },
         { id: 'ROS.2', name: 'Christina Rossetti: Themes, Methods and Critics', sub: 'Faith, desire, loss, critics' },
+        { id: 'TSE.1', name: 'T. S. Eliot: The Key Poems', sub: 'Prufrock, The Waste Land, the Magi' },
+        { id: 'TSE.2', name: 'T. S. Eliot: Themes, Methods and Critics', sub: 'Faith, the city, allusion, critics' },
         { id: 'UN.1', name: 'Unseen Texts: Unseen Poetry', sub: 'Reading, analysing, comparing poems' },
         { id: 'UN.2', name: 'Unseen Texts: Unseen Prose', sub: 'Reading and analysing an extract' },
       ],
@@ -5390,7 +5399,7 @@
       emoji: '📖',
       page: 'diagnostics/english-literature-eduqas-alevel-diagnostic.html',
       examinedTotal: 14,
-      /* Students study one route through these 30 topics: about 14 are examined.
+      /* Students study one route through these 40 topics: about 14 are examined.
          A choice names one text (prefix) or the texts it hides. */
       optionGroups: [
         {
@@ -5403,6 +5412,17 @@
             { value: 'BLA', label: 'William Blake', prefix: 'BLA.' },
             { value: 'ROS', label: 'Christina Rossetti', prefix: 'ROS.' },
             { value: 'MER', label: 'The Merchant’s Tale', prefix: 'MER.' },
+          ],
+        },
+        {
+          key: 'elqm',
+          label: 'Component 1: Poetry post-1900',
+          prompt: 'Which poets are you studying?',
+          choices: [
+            { value: 'LD', label: 'Philip Larkin and Carol Ann Duffy', hides: ['HAR.', 'TSE.', 'HUG.', 'PLA.', 'SKI.'] },
+            { value: 'HE', label: 'Thomas Hardy and T. S. Eliot', hides: ['LAR.', 'DMT.', 'HUG.', 'PLA.', 'SKI.'] },
+            { value: 'HP', label: 'Ted Hughes and Sylvia Plath', hides: ['LAR.', 'DMT.', 'HAR.', 'TSE.', 'SKI.'] },
+            { value: 'HS', label: 'Seamus Heaney and Owen Sheers', hides: ['LAR.', 'DMT.', 'HAR.', 'TSE.', 'HUG.', 'PLA.'] },
           ],
         },
         {
@@ -5441,6 +5461,16 @@
         { id: 'LAR.2', name: 'The Whitsun Weddings: Themes, Methods and Critics', sub: 'Time, love, class, England, critics' },
         { id: 'DMT.1', name: 'Mean Time: The Key Poems', sub: 'Duffy’s key poems, one by one' },
         { id: 'DMT.2', name: 'Mean Time: Themes, Methods and Critics', sub: 'Memory, time, love, voices, critics' },
+        { id: 'HAR.1', name: 'Thomas Hardy: The Key Poems', sub: 'The Voice, Darkling Thrush, Afterwards' },
+        { id: 'HAR.2', name: 'Thomas Hardy: Themes, Methods and Critics', sub: 'Time, memory, ghosts, critics' },
+        { id: 'TSE.1', name: 'T. S. Eliot: The Key Poems', sub: 'Prufrock, The Waste Land, the Magi' },
+        { id: 'TSE.2', name: 'T. S. Eliot: Themes, Methods and Critics', sub: 'Faith, the city, allusion, critics' },
+        { id: 'HUG.1', name: 'Ted Hughes: The Key Poems', sub: 'Hawk Roosting, Pike, Wind and more' },
+        { id: 'HUG.2', name: 'Ted Hughes: Themes, Methods and Critics', sub: 'Instinct, war, myth, critics' },
+        { id: 'PLA.1', name: 'Sylvia Plath: The Key Poems', sub: 'Daddy, Tulips, Mirror, Ariel and more' },
+        { id: 'PLA.2', name: 'Sylvia Plath: Themes, Methods and Critics', sub: 'Identity, rebirth, voices, critics' },
+        { id: 'SKI.1', name: 'Skirrid Hill: The Key Poems', sub: 'Mametz Wood, Winter Swans and more' },
+        { id: 'SKI.2', name: 'Skirrid Hill: Themes, Methods and Critics', sub: 'Separation, fathers, Wales, comparing' },
         { id: 'LEA.1', name: 'King Lear: Plot, Characters and Structure', sub: 'Act by act, Lear, Cordelia, Gloucester' },
         { id: 'LEA.2', name: 'King Lear: Themes, Context and Critics', sub: 'Power, madness, justice, critics' },
         { id: 'HAM.1', name: 'Hamlet: Plot, Characters and Structure', sub: 'Act by act, Hamlet, Claudius, Ophelia' },

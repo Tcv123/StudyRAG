@@ -415,6 +415,10 @@ const EXAM_DATES = {
     { paper: 'Component 3 — Requirements for Life', date: '2027-06-18', time: 'AM', duration: '2h' },
   ],
   // AQA A-level English Literature A 7712, from AQA's June 2027 key dates.
+  // Edexcel 9ET0, from Pearson's final June 2027 GCE timetable.
+  // OCR H472, from OCR's final June 2027 timetable.
+  // Eduqas A720, from the Eduqas June 2027 timetable.
+  // AQA A-level English Literature A 7712, from AQA's June 2027 key dates.
   'English Literature_AQA A|alevel': [
     { paper: 'Paper 1 — Love through the Ages', date: '2027-05-13', time: 'AM', duration: '3h' },
     { paper: 'Paper 2 — Texts in Shared Contexts', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
