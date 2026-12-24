@@ -24436,6 +24436,2042 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "REL.1": {
+  "name": "The Reluctant Fundamentalist: Plot, Characters and Structure",
+  "green": [
+   {
+    "q": "Who wrote The Reluctant Fundamentalist?",
+    "options": [
+     "Mohsin Hamid",
+     "Khaled Hosseini",
+     "Kamila Shamsie",
+     "Monica Ali"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year was it published?",
+    "options": [
+     "1997",
+     "2001",
+     "2017",
+     "2007"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the narrator's name?",
+    "options": [
+     "Juan-Bautista",
+     "Hamid",
+     "Changez",
+     "Wainwright"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "To whom does he tell his story?",
+    "options": [
+     "His younger brother",
+     "An unnamed American",
+     "Erica's mother",
+     "A police officer"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where are the two men sitting?",
+    "options": [
+     "At a café in Lahore",
+     "On a train to New York",
+     "In a bar in Manila",
+     "In an office in London"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which university did he attend?",
+    "options": [
+     "Oxford",
+     "Harvard",
+     "Lahore",
+     "Princeton"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the firm Underwood Samson do?",
+    "options": [
+     "It sells weapons",
+     "It publishes novels",
+     "It values companies",
+     "It builds hotels"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who is the boss who interviews him?",
+    "options": [
+     "Chris",
+     "Jim",
+     "Wainwright",
+     "Juan-Bautista"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the name of the woman he loves?",
+    "options": [
+     "Erica",
+     "Daisy",
+     "Samantha",
+     "Isabella"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is Chris?",
+    "options": [
+     "Changez's rival at work",
+     "Erica's older brother",
+     "The waiter in the café",
+     "Erica's boyfriend, who has died"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where does Changez first get to know Erica?",
+    "options": [
+     "At a party in Lahore",
+     "In a hospital",
+     "On holiday in Greece",
+     "At his first interview"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which city is he working when the towers fall?",
+    "options": [
+     "Paris",
+     "Manila",
+     "Lahore",
+     "Boston"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is his first reaction to the attack?",
+    "options": [
+     "He smiles",
+     "He weeps",
+     "He faints",
+     "He prays"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he grow after a visit home?",
+    "options": [
+     "A garden",
+     "His hair very long",
+     "His fingernails",
+     "A beard"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "To which South American city is he sent?",
+    "options": [
+     "Lima",
+     "Buenos Aires",
+     "Valparaíso",
+     "Rio de Janeiro"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What kind of business does he go there to value?",
+    "options": [
+     "A football club",
+     "A publishing house",
+     "A wine shop",
+     "A copper mine"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Juan-Bautista?",
+    "options": [
+     "The head of the publishing house",
+     "The poet whose home is visited",
+     "The brother of Jim",
+     "The American in the café"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What becomes of Erica?",
+    "options": [
+     "She marries Wainwright",
+     "She moves to Pakistan",
+     "She becomes a famous actor",
+     "She disappears from a clinic"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What work does Changez do back in Lahore?",
+    "options": [
+     "He runs the café",
+     "He sells rugs",
+     "He lectures at a university",
+     "He drives a taxi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the novel end?",
+    "options": [
+     "With Changez's arrest at the airport",
+     "With an uncertain moment outside the stranger's hotel",
+     "With a letter from Erica",
+     "With a wedding in Lahore"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How is the novel narrated?",
+    "options": [
+     "As one side of a conversation, in which we never directly hear the American's words",
+     "As a conversation between two men, in which each of them has an equal share",
+     "As a diary, in which Changez writes down what he has done during each day",
+     "As a police report, in which an unnamed officer describes what Changez had said"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do we learn about Changez's family?",
+    "options": [
+     "They are poor farmers, but they have won enough money to pay for his studies",
+     "They are recent migrants from America, and have become rich by selling land",
+     "They are leaders of the government, and have sent him abroad for his safety",
+     "They have a respected name, but their wealth has been shrinking for generations"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why does Jim feel close to Changez?",
+    "options": [
+     "He, too, had been born in Lahore, and remembers the streets of the old city",
+     "He, too, is in love with Erica, and admires the way in which he treats her",
+     "He, too, had been poor among the rich at Princeton, and recognises his hunger",
+     "He, too, wishes to leave the company, and hopes that they will do so together"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the company's guiding principle?",
+    "options": [
+     "Focus on the family, by which it means loyalty to every one of its workers",
+     "Focus on the fundamentals, by which it means financial facts and efficiency",
+     "Focus on the future, by which it means the protection of the natural world",
+     "Focus on the faithful, by which it means customers who share its religion"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does he change his behaviour in Manila?",
+    "options": [
+     "He tries to act and speak more like an American, and is ashamed of it",
+     "He tries to act and speak more like a Filipino, and is proud of it",
+     "He refuses to work with the Americans, and is sent home at once",
+     "He begins to wear Pakistani clothes, and is praised for it by Jim"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happens in the Manila traffic?",
+    "options": [
+     "A jeepney driver offers him a lift, and he realises that he has forgotten his passport",
+     "His car is hit by a lorry, and he has to spend several weeks in a hospital",
+     "His colleague is robbed, and he is accused of having helped the thieves",
+     "A jeepney driver looks at him with hostility, and he sees himself as an outsider's servant"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does he explain his smile at the fall of the towers?",
+    "options": [
+     "He had known about the attack beforehand, and was relieved to see that the plan had been successful",
+     "He believed that he was watching a film, and was embarrassed when his colleagues explained the truth",
+     "He was caught up in the symbolism of America being brought to its knees, and was troubled by his reaction",
+     "He was thinking about Erica at that moment, and had not noticed what was being shown on the screen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How is he treated when he flies back to New York?",
+    "options": [
+     "He is welcomed as a hero by a crowd",
+     "He is separated from his team and questioned",
+     "He is refused entry and sent back to Manila",
+     "He is asked to help to translate for the police"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What prevents Erica from loving Changez fully?",
+    "options": [
+     "She is trapped in grief and in an idealised memory of Chris",
+     "She is afraid that her parents would refuse to meet him",
+     "She is planning to marry a man whom she met in Greece",
+     "She is angry that he had smiled at the fall of the towers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does he suggest when they try to make love?",
+    "options": [
+     "That she should come to live in Lahore",
+     "That she should burn all of Chris's letters",
+     "That she should tell him the whole truth",
+     "That she should pretend that he is Chris"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Erica's novel contribute to the story?",
+    "options": [
+     "It is about a man who leaves Pakistan, and may be read as a cruel portrait of Changez",
+     "It is never mentioned after the first chapter, and is found to have been written by Chris",
+     "It is about a girl surviving alone on an island, and may be read as a trace of her inner state",
+     "It becomes a great success, and allows her to pay for treatment in a private hospital"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does his visit to Pakistan unsettle him?",
+    "options": [
+     "He finds that his family has moved away, and has to spend his holiday alone in a hotel",
+     "He sees his home with American eyes, is ashamed of this, and fears that war is coming",
+     "He discovers that his brother has been arrested, and is asked to give evidence in court",
+     "He finds that everyone has forgotten him, and decides never to return to the country"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does his beard mean to others at the office?",
+    "options": [
+     "It makes colleagues uneasy, though he cannot fully say why he keeps it",
+     "It makes colleagues envious, though he had grown it as a joke",
+     "It is required by the company, though he finds it uncomfortable",
+     "It is copied by the others, though Jim asks them to shave"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Juan-Bautista tell him about the janissaries?",
+    "options": [
+     "They were Roman merchants who had grown rich by selling land to people who did not own any",
+     "They were Chilean poets who had refused to write in the language of the Spanish conquerors",
+     "They were American soldiers who had left the army and gone to live in the countries they attacked",
+     "They were Christian boys taken by the Ottomans and trained to fight against their own people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does this story affect Changez?",
+    "options": [
+     "He sees himself as a modern merchant, free to sell his skills to whichever side pays more",
+     "He is amused by it, and repeats it to Jim as an example of how not to run a company",
+     "He sees himself as a modern janissary, serving an empire that threatens his own home",
+     "He is offended by it, and finishes his work quickly so that he can return to New York"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does he do after this conversation?",
+    "options": [
+     "He completes the project, and is promised a share in the company",
+     "He abandons the project, and loses his job and his right to remain",
+     "He writes to Erica, and asks her to come and join him in Chile",
+     "He reports the publisher, and has the business closed down at once"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happens to the American's behaviour during the evening?",
+    "options": [
+     "He seems tense and watchful, reaching at times towards something under his jacket",
+     "He seems relaxed and sleepy, asking at times for another song from the musicians",
+     "He grows friendly and open, showing photographs of his family to the waiter",
+     "He grows bored and rude, leaving the table several times to use the telephone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who else seems to be watching the American?",
+    "options": [
+     "Jim, who appears to be sitting at the next table all evening",
+     "Erica, who appears in the crowd and speaks to him by name",
+     "A policeman, who arrests Changez as he is paying the bill",
+     "The waiter, who appears to follow them through the dark"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What has made Changez known to foreign journalists?",
+    "options": [
+     "His prize-winning novel about a holiday spent in the Greek islands",
+     "His sudden success as the owner of a chain of cafés in Lahore",
+     "His outspoken criticism of American policy as a university lecturer",
+     "His marriage to the daughter of a well-known American politician"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What may be the glint of metal at the end?",
+    "options": [
+     "A ring, or only the lens of a camera",
+     "A gun, or only the holder of business cards",
+     "A knife, or only the key to a hotel room",
+     "A medal, or only a button on a coat"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How does the dramatic monologue shape the reader's position?",
+    "options": [
+     "We are placed where the American sits, and have to notice our own suspicion",
+     "We are placed where the waiter stands, and are never told what has been said",
+     "We are placed inside Erica's memory, and have to decide whether she is alive",
+     "We are placed above all of the characters, and are told what each one is thinking"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is ironic about the title?",
+    "options": [
+     "The \"fundamentals\" that Changez comes to accept belong to religion, and he is eager to preach them",
+     "The word refers to Jim, who has become deeply religious after the attack upon New York",
+     "The word refers to Erica, who is reluctant to go back to the church of her childhood",
+     "The \"fundamentals\" that Changez comes to doubt belong to finance, and not to religion"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How may Erica be read as an allegory?",
+    "options": [
+     "Her name lies within \"Africa\", and she turns to a hopeful future that invites Changez to join her",
+     "She stands for Pakistan, and her illness shows how the country had been damaged by its own past",
+     "Her name lies within \"America\", and she turns to a wounded nostalgia that shuts Changez out",
+     "She stands for finance, and her novel shows how companies may be saved by loyalty to their workers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the weakness of reading Erica only as an allegory?",
+    "options": [
+     "It makes her more important than Changez, who then has nothing to do",
+     "It repeats the way in which others fail to see her as a suffering person",
+     "It proves that Hamid had no interest in America or in its politics",
+     "It forgets that she is the narrator, and that the story is her invention"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Hamid use politeness?",
+    "options": [
+     "Excessive courtesy builds tension, since it may be hospitality, irony or threat",
+     "Excessive courtesy removes tension, since it proves that no one is in danger",
+     "Rudeness is used by Changez, since he wishes to make the stranger leave",
+     "Politeness is used only by the waiter, since he has been trained in America"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Hamid leave the ending open?",
+    "options": [
+     "Our guess about who is dangerous is corrected by a final note that explains what had happened",
+     "He had planned a second novel, in which the same evening is described from Jim's point of view",
+     "He had lost the last chapter, and had decided to let the publisher choose how it should end",
+     "Our guess about who is dangerous exposes the assumptions that we have brought to the story"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Changez's story echo \"The Great Gatsby\"?",
+    "options": [
+     "A man refuses to change himself for the rich, and is loved by a woman who has no past",
+     "A poor man becomes a criminal, and is murdered by the husband of the woman he loves",
+     "A man remakes himself among the rich, and loves a woman who is lost in the past",
+     "A rich man gives away his money, and is saved by the friendship of the narrator"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How are time and place arranged?",
+    "options": [
+     "One year in America holds an evening in Lahore, so that the past is never interrupted at all",
+     "One evening in Lahore holds years in America, so that the present keeps interrupting the past",
+     "Each chapter takes place in a different country, so that the reader cannot follow the story",
+     "Each chapter goes further back in time, so that the story ends with the birth of Changez"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How reliable is Changez?",
+    "options": [
+     "He admits that the details may not be exact, and has reasons to shape what we believe",
+     "He gives evidence for everything he says, and has no reason to shape what we believe",
+     "He is shown to be lying in the last chapter, when the American corrects his mistakes",
+     "He forgets the main events of his life, and has to be reminded of them by the waiter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which judgement is best supported?",
+    "options": [
+     "It turns suspicion into a joke, so that the reader is never worried about what will happen",
+     "It takes the side of the American, so that the reader is certain that Changez is guilty",
+     "It takes no interest in politics, so that the reader may enjoy it as a simple love story",
+     "It turns suspicion into its subject and its method, so that reading becomes a test of trust"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "REL.2": {
+  "name": "The Reluctant Fundamentalist: Themes, Context and Critics",
+  "green": [
+   {
+    "q": "What happened on 11 September 2001?",
+    "options": [
+     "War broke out between India and Pakistan",
+     "Hijacked planes were flown into buildings in the United States",
+     "The Berlin Wall was pulled down",
+     "A financial crash closed the banks"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which buildings in New York were destroyed?",
+    "options": [
+     "The Twin Towers of the World Trade Center",
+     "The Empire State Building and its offices",
+     "The Statue of Liberty and its museum",
+     "The Chrysler Building and its station"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country did the United States attack in October 2001?",
+    "options": [
+     "Pakistan",
+     "Iran",
+     "Turkey",
+     "Afghanistan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the American campaign after the attacks called?",
+    "options": [
+     "The Cold War",
+     "The Great Game",
+     "The War on Terror",
+     "The New Deal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which two countries came close to war in 2001 and 2002?",
+    "options": [
+     "Chile and Peru",
+     "India and Pakistan",
+     "Greece and Turkey",
+     "Iran and Iraq"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where was Mohsin Hamid born?",
+    "options": [
+     "Lahore",
+     "London",
+     "Delhi",
+     "New York"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which university did Hamid attend, like his character?",
+    "options": [
+     "Cambridge",
+     "Yale",
+     "Stanford",
+     "Princeton"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What kind of work did Hamid himself once do?",
+    "options": [
+     "Teaching at a school",
+     "Flying aeroplanes",
+     "Management consulting",
+     "Working as a chef"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a fundamentalist, in the usual sense?",
+    "options": [
+     "Someone who works in the building trade",
+     "Someone who holds strictly to basic religious beliefs",
+     "Someone who refuses to believe in anything",
+     "Someone who studies the history of money"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"reluctant\" mean?",
+    "options": [
+     "Unwilling",
+     "Eager",
+     "Violent",
+     "Religious"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is Islamophobia?",
+    "options": [
+     "Love of travel",
+     "Study of Arabic",
+     "Refusal to eat meat",
+     "Fear or hatred of Muslims"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a dramatic monologue?",
+    "options": [
+     "A play with a cast of hundreds",
+     "A quarrel between two characters",
+     "One speaker addressing a silent listener",
+     "A letter that is never sent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is an allegory?",
+    "options": [
+     "A story that is told in the wrong order",
+     "A story whose characters stand for ideas or nations",
+     "A story in which every event is real",
+     "A story that has been written for children"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who directed the 2012 film of the novel?",
+    "options": [
+     "Mira Nair",
+     "Danny Boyle",
+     "Ang Lee",
+     "Deepa Mehta"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which novel by Albert Camus has a similar one-sided conversation in a bar?",
+    "options": [
+     "The Plague",
+     "The Outsider",
+     "The First Man",
+     "The Fall"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"neo-imperialism\" mean?",
+    "options": [
+     "Restoring an old king to his throne",
+     "Building new cities in the desert",
+     "Controlling other countries through money and influence",
+     "Teaching ancient history in schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the janissaries?",
+    "options": [
+     "Merchants from Venice",
+     "Elite soldiers of the Ottoman Empire",
+     "Priests in Ancient Rome",
+     "Sailors from Chile"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "For which prize was the novel shortlisted in 2007?",
+    "options": [
+     "The Man Booker Prize",
+     "The Pulitzer Prize",
+     "The Nobel Prize",
+     "The Carnegie Medal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"nostalgia\" mean?",
+    "options": [
+     "Fear of the future",
+     "Hatred of travel",
+     "Loss of memory",
+     "Longing for the past"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is racial profiling?",
+    "options": [
+     "Drawing portraits of people from different countries",
+     "Employing people who speak many languages",
+     "Suspecting people because of their race or appearance",
+     "Counting how many people live in a city"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "How does the novel redefine \"fundamentalism\"?",
+    "options": [
+     "It applies the word to the poet's faith in beauty, memory and imagination",
+     "It applies the word to the market's faith in profit, efficiency and measurement",
+     "It uses the word only of religion, and describes the training of a preacher",
+     "It avoids the word after the title, and leaves the reader to look up its meaning"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is America's nostalgia, according to Changez?",
+    "options": [
+     "A retreat after the attacks into dreams of past greatness, uniforms and certainty",
+     "A wish after the attacks to learn more about the history of Pakistan and its people",
+     "A longing for the time when the country had been ruled by the king of England",
+     "A sadness about the loss of its forests, animals and first peoples"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Changez's class complicate his position?",
+    "options": [
+     "He is an insider in America but a poor man at home",
+     "He is a servant in both countries and has never been respected",
+     "He is a ruler in both countries and has never been criticised",
+     "He is an outsider in America but a privileged man at home"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novel connect finance with empire?",
+    "options": [
+     "The firm gives money to foreign businesses, and people are taught new skills as a result",
+     "The firm is owned by a foreign king, who uses it to pay for his palace and his army",
+     "The firm judges foreign businesses from above, and people lose their jobs as a result",
+     "The firm refuses to work abroad, because its leaders dislike the idea of empire"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does Hamid make his narrator both charming and unsettling?",
+    "options": [
+     "So that the reader can dislike him from the start without any doubt",
+     "So that the reader has to weigh trust against prejudice at every step",
+     "So that the reader forgets that he is from Pakistan as the story goes on",
+     "So that the reader sees that he is a comic figure and cannot be dangerous"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the effect of not hearing the American?",
+    "options": [
+     "It reverses the usual pattern, in which people like Changez are spoken about and not listened to",
+     "It repeats the usual pattern, in which people like Changez are spoken about and not listened to",
+     "It proves that there is no one there, and that Changez has been talking to himself all evening",
+     "It shows that he does not speak English, and that Changez has to translate for him all evening"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the novel treat Pakistan?",
+    "options": [
+     "As a dangerous, empty and simple place, in line with images of poverty and terror",
+     "As a place that Changez has invented, since the café does not appear on a map",
+     "As a place that Changez dislikes, since he has been forced to go back there",
+     "As a proud, old and complicated place, against images of poverty and terror"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do flags, airports and uniforms function?",
+    "options": [
+     "They show a public mood in which strangers are welcomed with kindness",
+     "They show that Changez had wished to become a soldier or a pilot",
+     "They show a public mood in which belonging is policed by appearance",
+     "They show that the novel takes place during the Second World War"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Hamid use thriller conventions?",
+    "options": [
+     "Car chases, codes and explosions create excitement that ends in an arrest",
+     "Hints, shadows and a possible weapon create suspense that is never resolved",
+     "A detective, a corpse and a set of clues lead to the unmasking of a killer",
+     "A secret plan, a countdown and a rescue lead to a celebration at the hotel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the comparison between Erica's grief and the nation's suggest?",
+    "options": [
+     "Both turn inward to an ideal past, and those who are not part of it are shut out",
+     "Both look outward to a better future, and those who have suffered are healed",
+     "Neither is important to Changez, who is interested only in his salary",
+     "Neither can be explained, since the novel gives no reason for either of them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is Changez's name open to interpretation?",
+    "options": [
+     "It is the Urdu word for a stranger, and may also make English readers think of \"change\" as money",
+     "It is the name of a Muslim saint, and has been given to him because of his strong faith",
+     "It is an invented name, and has been given to him by Jim because it is easy to remember",
+     "It is the Urdu form of Genghis, and may also make English readers think of \"changes\""
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is suggested by his comparison of himself with a janissary?",
+    "options": [
+     "That gifted migrants always become rulers of the empire in which they have settled",
+     "That soldiers are better than bankers, because they are willing to die for their beliefs",
+     "That gifted migrants may be used by an empire against the people from whom they come",
+     "That religion should be taught in schools, because it makes people loyal to the state"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did some early reviewers read the ending?",
+    "options": [
+     "As a mistake by the author, in which the wrong man is accused of the murder",
+     "As a trap for the reader, in which every version depends on what we already fear",
+     "As a happy reunion, in which Changez and Erica meet outside the hotel",
+     "As a clear victory, in which the American is proved to have been right"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the novel compare with \"The Lonely Londoners\" in its use of voice?",
+    "options": [
+     "Hamid's formal, elegant English controls one listener, while Selvon's creolised voice gathers a community",
+     "Hamid's creolised voice gathers a community, while Selvon's formal, elegant English controls one listener",
+     "Both use the plain English of a newspaper report, and neither has a narrator with a personality",
+     "Both use letters sent to the family at home, and neither includes any conversation between friends"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do their attitudes to return differ?",
+    "options": [
+     "Changez remains in America and drifts, while Moses goes back and becomes a teacher",
+     "Both men go back within a year, and are happy to have left the city behind them",
+     "Both men remain in the city, and never think about the countries that they have left",
+     "Changez goes back and defines himself against America, while Moses remains and drifts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What might a feminist critic question?",
+    "options": [
+     "Whether Erica speaks too often, so that Changez has no room to tell his story",
+     "Whether Jim should have been a woman, so that the office would seem more modern",
+     "Whether Erica is allowed to be more than an image of beauty, damage and nation",
+     "Whether the novel should include the American's wife, so that he seems more human"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the word \"value\" come to mean in the novel?",
+    "options": [
+     "Financial worth is shown to be the same as what people and places mean to those who love them",
+     "Financial worth is set against what books, people and places mean to those who love them",
+     "It is used only of Erica's jewellery, which Changez has been asked to sell for her father",
+     "It is used only of food, since prices in Lahore are much lower than they are in New York"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is the setting of Old Anarkali significant?",
+    "options": [
+     "An ancient market, named after a woman said to have been buried alive, adds history and menace",
+     "A modern airport, named after a politician, adds comfort and a sense of progress",
+     "A quiet village, named after a saint, adds peace and a sense of religious duty",
+     "A hotel lobby, named after an American city, adds luxury and a sense of home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Hamid keep us aware of the listener?",
+    "options": [
+     "Through footnotes, in which the American's opinions are printed in small letters",
+     "Through a second narrator, who describes the American at the end of each chapter",
+     "Through a photograph, which Changez asks the waiter to take of them both",
+     "Through questions, reassurances and remarks about the American's looks and movements"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What have critics such as Peter Morey argued?",
+    "options": [
+     "That the novel follows the usual \"Muslim confession\" by making its narrator admit to a real crime",
+     "That the novel should be read as history, since each of its characters had been a real person",
+     "That the novel resists the usual \"Muslim confession\" by making its narrator impossible to pin down",
+     "That the novel has nothing to do with religion or politics, since it is only about a love affair"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How does the form of the novel enact its politics?",
+    "options": [
+     "A balanced, two-sided debate dramatises the success of nations in listening to one another",
+     "An interrupted, one-sided exchange dramatises the failure of nations to listen to one another",
+     "A long, factual report persuades the reader that only experts can understand foreign affairs",
+     "A series of comic songs persuades the reader that politics is not worth taking seriously"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is risky about Changez's confession of pleasure at the attacks?",
+    "options": [
+     "It may confirm a prejudice, but it forces an honest look at how symbols of power are resented",
+     "It may confirm that he is a hero, but it forces the American to share his own feelings of joy",
+     "It proves that he had planned the attacks, but it is treated by the listener as a harmless joke",
+     "It proves that he hates Erica, but it is withdrawn in the next chapter as a mistake in memory"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far is Changez's transformation political and how far personal?",
+    "options": [
+     "It is purely political, since he had never felt any affection for Erica, for Jim or for New York",
+     "It is purely personal, since he had not noticed the war or the way in which he had been treated",
+     "It is neither, since he is exactly the same at the end of the novel as he had been at Princeton",
+     "Lost love, class shame and public events are so entangled that he may use one to explain another"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novel complicate the idea of the American Dream?",
+    "options": [
+     "Merit has no effect for Changez, but good luck brings him everything he could wish",
+     "The Dream is attacked from the first page, since he had never wished to go to America",
+     "Merit opens doors for Changez, but suspicion shows that acceptance can be withdrawn",
+     "The Dream is achieved in the end, since he becomes the owner of Underwood Samson"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why may the reader's suspicion of the waiter be significant?",
+    "options": [
+     "We may be judging by the confession that he has made to Changez, which gives us clear evidence",
+     "We may be judging by size, silence and nationality, with no more evidence than prejudice needs",
+     "We have been told by the American that he is a spy, so that our suspicion is entirely justified",
+     "We have been told by the author that he is harmless, so that our suspicion is entirely unfair"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How could the novel be criticised politically?",
+    "options": [
+     "It may turn America into a set of symbols as simple as those it accuses America of using",
+     "It may give too much time to America's defence, so that Changez's view is never explained",
+     "It may blame Pakistan for everything, so that the American is shown to be without any fault",
+     "It may avoid every difficult subject, so that no reader could ever disagree with any of it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the novel suggest about identity?",
+    "options": [
+     "It is fixed at birth by nation and faith, and may never be changed",
+     "It is decided by an employer, and may be changed by signing a contract",
+     "It is of no interest to Changez, and is mentioned only by the American",
+     "It is made by the looks of others as well as by choice, and may be performed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Hamid use Camus's \"The Fall\" as a model?",
+    "options": [
+     "A silent speaker refuses to answer an unknown listener, and the reader learns nothing about guilt",
+     "A cultured speaker describes a fall from a mountain, and the reader is warned about danger",
+     "A cultured speaker traps an unknown listener, and then the reader, in a story about guilt",
+     "A group of speakers compare their experiences, and the reader is asked to vote for the best"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the effect of ending just before a possible act of violence?",
+    "options": [
+     "The story stops after the danger has passed, and leaves us certain that nobody will be hurt",
+     "The story stops at the point where fear could become fact, and leaves responsibility with us",
+     "The story stops in the middle of the love affair, and leaves us wondering whom Erica will marry",
+     "The story stops at the airport, and leaves us certain that Changez will return to New York"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "The novel asks how stories about \"us\" and \"them\" are made, and catches its readers making one",
+     "The novel proves that \"us\" and \"them\" can never live together, and advises its readers to stay at home",
+     "The novel argues that stories have no effect on politics, and tells its readers to study economics",
+     "The novel explains the causes of the attacks in detail, and gives its readers the names of those to blame"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "LON.1": {
+  "name": "The Lonely Londoners: Plot, Characters and Structure",
+  "green": [
+   {
+    "q": "Who wrote The Lonely Londoners?",
+    "options": [
+     "V. S. Naipaul",
+     "Andrea Levy",
+     "Sam Selvon",
+     "George Lamming"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was it published?",
+    "options": [
+     "1936",
+     "1956",
+     "1976",
+     "1999"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which country was the author born?",
+    "options": [
+     "Trinidad",
+     "Jamaica",
+     "Guyana",
+     "England"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is the central character?",
+    "options": [
+     "Harris",
+     "Big City",
+     "Five Past Twelve",
+     "Moses Aloetta"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where does Moses go at the start of the novel?",
+    "options": [
+     "To the Tower of London",
+     "To Heathrow airport",
+     "To Waterloo station",
+     "To a factory in Leeds"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whom does he meet there?",
+    "options": [
+     "His own mother",
+     "Henry Oliver",
+     "His employer",
+     "A journalist's wife"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What nickname does Moses give to the newcomer?",
+    "options": [
+     "Galahad",
+     "Lancelot",
+     "Captain",
+     "Arthur"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Roughly how long has Moses been in Britain?",
+    "options": [
+     "About two weeks",
+     "About one year",
+     "About fifty years",
+     "About ten years"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which character is Nigerian and always short of money?",
+    "options": [
+     "Bart",
+     "Tolroy",
+     "Cap",
+     "Lewis"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who arrives unexpectedly with his whole family?",
+    "options": [
+     "Galahad",
+     "Tolroy",
+     "Bart",
+     "Harris"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Tolroy's lively aunt?",
+    "options": [
+     "Tanty",
+     "Agnes",
+     "Daisy",
+     "Beatrice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Tanty persuade the local shop to do?",
+    "options": [
+     "Close on Saturdays",
+     "Hire only women",
+     "Sell newspapers",
+     "Give credit to its customers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who is always looking for his lost girlfriend, Beatrice?",
+    "options": [
+     "Cap",
+     "Lewis",
+     "Bart",
+     "Big City"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which character tries to speak and dress like an English gentleman?",
+    "options": [
+     "Moses",
+     "Harris",
+     "Joseph",
+     "Five Past Twelve"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Harris organise?",
+    "options": [
+     "A dance",
+     "A strike",
+     "A football match",
+     "A wedding"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Galahad catch in the park because he is hungry?",
+    "options": [
+     "A duck",
+     "A fish",
+     "A rabbit",
+     "A pigeon"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Cap catch on the roof to eat?",
+    "options": [
+     "Mice",
+     "Swans",
+     "Seagulls",
+     "Sparrows"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where do the men meet on Sunday mornings?",
+    "options": [
+     "In a church hall",
+     "In Moses's room",
+     "In Hyde Park",
+     "At Harris's dance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which season is described in one long, unpunctuated passage?",
+    "options": [
+     "Summer",
+     "Winter",
+     "Autumn",
+     "Spring"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which part of London does Moses live?",
+    "options": [
+     "Brixton",
+     "Hampstead",
+     "Greenwich",
+     "Bayswater"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why does Moses feel uneasy as he goes to meet the boat train?",
+    "options": [
+     "He is afraid that the new arrival has been sent by the police to find out where he has been living",
+     "He has promised to marry a woman on the train, though he already has a wife who lives in London",
+     "He has become a kind of unofficial welfare officer for new arrivals, though he can hardly help himself",
+     "He is hoping to go back home on the same train, though he has not told any of his friends about it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is surprising about Galahad's arrival?",
+    "options": [
+     "He has a job and does not seem to need any help",
+     "He has no luggage and does not seem to feel the cold",
+     "He has a wife and does not seem to know her name",
+     "He has a map and does not seem to trust Moses"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the newspaper reporter treat Tolroy's family at the station?",
+    "options": [
+     "He looks for an easy story about Jamaicans, and Tanty takes over the interview and the photograph",
+     "He offers them work on his newspaper, and Tanty accepts on behalf of the whole of the family",
+     "He refuses to speak to them, and Tanty complains to the manager of the railway in a loud voice",
+     "He mistakes them for famous musicians, and Tanty sings a song for the crowd that has gathered"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Moses teach Galahad about British prejudice?",
+    "options": [
+     "It is always violent and open, so that everyone knows what to expect",
+     "It has been ended by the law, so that everyone may work where they like",
+     "It is found only in the country, so that London is completely safe",
+     "It is often polite and hidden, so that doors are closed with a smile"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happens when Galahad first goes out alone?",
+    "options": [
+     "His fear gives way to delight as he meets a friend from home",
+     "He is robbed at the station and has to walk back in the rain",
+     "His confidence gives way to panic in the strange, crowded city",
+     "He finds a job at once and buys presents for all his friends"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Galahad do when he is alone and thinking about racism?",
+    "options": [
+     "He writes a letter to a newspaper, as if he were a famous lawyer",
+     "He talks to the colour black, as if it were the cause of all his trouble",
+     "He shouts at strangers in the street, as if they had been his enemies",
+     "He paints his room white, as if this might change how he is treated"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is Cap different from the hard-working characters?",
+    "options": [
+     "He charms, borrows and drifts, and lives without a steady job",
+     "He studies, saves and plans, and hopes to become a politician",
+     "He cooks, cleans and sews, and looks after the other men",
+     "He fights, steals and lies, and is finally sent to prison"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Lewis's story show?",
+    "options": [
+     "Kindness and patience towards his wife Agnes, encouraged by Moses's advice",
+     "Ambition and success in business with his wife Agnes, supported by Moses's money",
+     "Illness and poverty after the death of his wife Agnes, relieved by Moses's visits",
+     "Jealousy and violence towards his wife Agnes, encouraged by Moses's teasing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is Bart's search for Beatrice so sad?",
+    "options": [
+     "He walks the vast city looking for a woman who had died on the voyage from the Caribbean",
+     "He has invented her so that his friends will think that he had once been happy",
+     "He walks the vast city looking for a woman whose family had rejected him because of his colour",
+     "He has forgotten her face and has to ask strangers to describe her to him"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Tanty's journey by tube and bus show?",
+    "options": [
+     "An older woman's foolishness as she gets lost and has to be brought home by the police",
+     "An older woman's courage and pride as she claims a part of the city as her own",
+     "A family's wealth, since most people in her street could not afford to travel",
+     "A family's quarrel, since Tolroy had told her that she must never leave the house"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the effect of the shop near the family's home?",
+    "options": [
+     "It becomes a small Caribbean community, with familiar food and shared news",
+     "It becomes a centre of crime, with stolen goods and secret meetings",
+     "It becomes a political office, with speeches and plans for a strike",
+     "It becomes a restaurant for tourists, with high prices and live music"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Galahad feel when he dresses up for his date with Daisy?",
+    "options": [
+     "Like a thief, for whom the names of famous streets are full of danger",
+     "Like a child, for whom the size of the buildings is a source of fear",
+     "Like a ghost, for whom the people in the street do not seem to be real",
+     "Like a king, for whom the names of famous places are full of romance"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Daisy react to his room?",
+    "options": [
+     "She refuses to go in, because she is afraid of the neighbours",
+     "She offers to pay his rent, because she feels sorry for him",
+     "She accepts it cheerfully, although it is a shabby basement",
+     "She laughs at the furniture, and he asks her to leave"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is comic, and also serious, about Harris's dance?",
+    "options": [
+     "His effort to win a prize is overturned by Moses, who is a much better dancer",
+     "His effort to seem respectable is overturned by friends who know exactly who he is",
+     "No one comes to it, and he has to eat all of the food that he had paid for",
+     "The police close it, and he has to explain himself to a judge the next day"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Five Past Twelve?",
+    "options": [
+     "A man given his nickname because he is said to be blacker than midnight",
+     "A man given his nickname because he is always late for work",
+     "A man given his nickname because he sleeps until the afternoon",
+     "A man given his nickname because he had once stolen a clock"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do the \"ballads\" that the men tell each other provide?",
+    "options": [
+     "Money, fame and a career that allow the group to leave London",
+     "News of jobs and houses that is printed in a weekly newspaper",
+     "Lessons in English that help the group to pass an examination",
+     "Laughter, gossip and a shared history that hold the group together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the summer passage change the novel's mood?",
+    "options": [
+     "It is a slow account of illness and hunger, with hope and laughter beneath it",
+     "It is a list of rules for visitors, with a warning about crime at the end",
+     "It is a rush of pleasure, sex and freedom, with sadness and exploitation beneath it",
+     "It is a formal description of the parks, with a history of each statue"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Moses feel as he stands by the Thames at the end?",
+    "options": [
+     "A great happiness, because he has saved enough money to go back to Trinidad",
+     "A great aimlessness beneath the men's laughter, and also the wish to write something",
+     "A great anger, because his friends have all moved away without telling him",
+     "A great fear, because he has seen a man fall into the river from the bridge"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does Moses not go home?",
+    "options": [
+     "He knows that he may never leave, though he dreams of it every year",
+     "He has been told by the government that he is not allowed to leave",
+     "He has already gone back once and found that his family had moved",
+     "He is waiting for Galahad to finish his studies at the university"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do the Sunday gatherings show?",
+    "options": [
+     "A need for religion, as the men sing the same hymns and prayers",
+     "A need for money, as the men play cards for higher and higher sums",
+     "A need for silence, as the men sit together without saying a word",
+     "A need for company, as the men repeat the same questions and stories"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How does the episodic structure suit the novel's subject?",
+    "options": [
+     "Tightly linked events reflect lives that have been planned with great care from the start",
+     "A single mystery reflects the men's wish to discover who has betrayed them to the police",
+     "Loose, drifting stories reflect lives without security, a clear direction or an ending",
+     "A series of letters reflects the distance between the men and the city where they work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is Selvon's narrative language so important?",
+    "options": [
+     "Standard English tells the whole story, so that Caribbean speech can be corrected for the sake of British readers",
+     "A modified Trinidadian English tells the whole story, so that Caribbean speech is not placed below the narrator's",
+     "The narrator changes language in each chapter, so that every group in London is given exactly the same space",
+     "The narrator speaks in rhyme throughout, so that the novel can be sung to the music of a calypso band"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the nickname \"Galahad\" work?",
+    "options": [
+     "It joins the pure knight of the quest with an innocent migrant, both mocking and honouring him",
+     "It shows that he is descended from an English family, whose castle he hopes to find in Cornwall",
+     "It has been given to him by the police, who believe that he is the leader of a dangerous gang",
+     "It is the name of the ship on which he had travelled, and he keeps it as a memory of the voyage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the significance of the name \"Moses\"?",
+    "options": [
+     "He gives the men a set of laws, and punishes those who do not obey them in the proper manner",
+     "He was found by a river as a baby, and has been searching for his parents since he was a child",
+     "He leads the men back to the Caribbean, and is remembered by them as the man who had saved them",
+     "He guides people to a promised land that does not keep its promise, and cannot enter it himself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the pigeon episode combine comedy and criticism?",
+    "options": [
+     "A greedy man breaks the rules of home, and is treated as a hero by people who dislike birds",
+     "A clever man plays a trick on his friends, and is rewarded by a woman who sells food to the birds",
+     "A hungry man acts sensibly by the rules of home, and is treated as a savage by people who pity birds",
+     "A lonely man makes a pet of the bird, and is asked by the police to set it free in the park"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does fog contribute to the opening?",
+    "options": [
+     "It makes the city seem warm and safe, and recalls the weather of the Caribbean in summer",
+     "It makes the city unreal and hard to know, and recalls older literary pictures of London",
+     "It hides a crime that has taken place at the station, and prepares us for a detective story",
+     "It delays the train by several days, and so allows Moses to change his mind about going"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the novel balance community and isolation?",
+    "options": [
+     "The men are together in laughter and storytelling, yet each is alone in fear and memory",
+     "The men are alone in public, yet they are never troubled by fear when they are in their rooms",
+     "The men live together in one house, yet they never speak to one another about their feelings",
+     "The men belong to one family, yet they have been separated by a quarrel about a legacy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is troubling about the treatment of women in the novel?",
+    "options": [
+     "Many are shown as leaders, and the men are given no chance to speak for themselves",
+     "None appears in the novel, and the men never mention those whom they left at home",
+     "All of them are idealised, and the men believe that they are unworthy to speak to them",
+     "Many are seen as conquests and are given little inner life, and violence is told as a joke"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might the ending look towards the novel itself?",
+    "options": [
+     "Galahad finds a book on the Thames, so that the story we have read turns out to be an old legend",
+     "Harris burns his books beside the river, so that the story we have read can never be told again",
+     "Moses wonders if he might write a book, so that his stories may become the one that we are reading",
+     "Tanty reads a book to the children, so that the story we have read will be forgotten by the men"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which judgement is best supported?",
+    "options": [
+     "Comedy hides the truth from us, and makes us believe that the men have never been unhappy",
+     "Comedy lets the men survive the city, and lets us feel the loneliness that they do not name",
+     "Tragedy destroys each of the men, and makes it impossible for us to laugh at any of the scenes",
+     "Anger drives the novel, and makes it clear that the men are planning to take over the city"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "LON.2": {
+  "name": "The Lonely Londoners: Themes, Context and Critics",
+  "green": [
+   {
+    "q": "Which ship brought several hundred Caribbean passengers to Tilbury in June 1948?",
+    "options": [
+     "The Mayflower",
+     "The Lusitania",
+     "The Golden Hind",
+     "The Empire Windrush"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are people who came from the Caribbean between 1948 and 1971 often called?",
+    "options": [
+     "The Lost generation",
+     "The Beat generation",
+     "The Windrush generation",
+     "The Victorians"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which law of 1948 confirmed the right of people in the colonies to live in Britain?",
+    "options": [
+     "The Race Relations Act",
+     "The British Nationality Act",
+     "The Education Act",
+     "The Immigration Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain need workers after 1945?",
+    "options": [
+     "To rebuild after the war and staff its services",
+     "To fight a new war in the Caribbean",
+     "To dig a canal through London",
+     "To replace machines in the home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which new public service recruited many Caribbean nurses?",
+    "options": [
+     "The Royal Mail",
+     "The BBC",
+     "The coastguard",
+     "The National Health Service"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is creole?",
+    "options": [
+     "A kind of song about London",
+     "A dish that is made with rice",
+     "A language formed from the contact of several languages",
+     "A form of public transport"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is calypso?",
+    "options": [
+     "A slow dance from the English court",
+     "Trinidadian music that mixes wit, news and satire",
+     "A play that is performed at Christmas",
+     "A poem that has fourteen lines"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which great modernist novel has a day in London and streams of thought?",
+    "options": [
+     "Mrs Dalloway",
+     "Dracula",
+     "Emma",
+     "Hard Times"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"diaspora\" mean?",
+    "options": [
+     "A group of travelling actors",
+     "A sudden change in the weather",
+     "A government department",
+     "A people scattered from their homeland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is stream of consciousness?",
+    "options": [
+     "Writing that describes a journey by river",
+     "Writing that has been copied from a diary",
+     "Writing that imitates the flow of thought",
+     "Writing that leaves out every verb"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is assimilation?",
+    "options": [
+     "Refusing to speak to strangers",
+     "Becoming like the main group in a society",
+     "Moving from one house to another",
+     "Sending money to one's family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year were there attacks on Black residents in Notting Hill?",
+    "options": [
+     "1958",
+     "1928",
+     "1938",
+     "1998"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the 1962 Commonwealth Immigrants Act do?",
+    "options": [
+     "It gave every migrant a house",
+     "It ended racism at work",
+     "It closed the port of London",
+     "It limited the right to come to Britain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What signs did some landlords put in windows?",
+    "options": [
+     "Notices welcoming new arrivals",
+     "Lists of the city's best jobs",
+     "Notices refusing Black tenants",
+     "Prices for food and heating"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who is the main character of \"Mrs Dalloway\"?",
+    "options": [
+     "Septimus Smith's wife",
+     "Clarissa Dalloway",
+     "Lady Bruton",
+     "Doris Kilman"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which novel by Selvon continues Moses's story?",
+    "options": [
+     "Moses Ascending",
+     "A Brighter Sun",
+     "Small Island",
+     "Voyage in the Dark"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Selvon do in the Second World War?",
+    "options": [
+     "He flew bombers over Germany for the RAF",
+     "He was a prisoner of war in Italy",
+     "He worked as a miner in Wales",
+     "He served in the Royal Naval Reserve in Trinidad"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What work had Selvon done in Trinidad before he left?",
+    "options": [
+     "Medicine",
+     "Farming",
+     "Journalism",
+     "Acting"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did Selvon come to Britain?",
+    "options": [
+     "1930",
+     "1950",
+     "1970",
+     "1948"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"mother country\"?",
+    "options": [
+     "A colonial name for Britain in relation to its colonies",
+     "A country that is governed by a queen",
+     "The land in which one's mother was born",
+     "A nation in which women may vote"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What had many migrants been taught before they came?",
+    "options": [
+     "That Britain was an enemy that they would have to defeat",
+     "That Britain was a poor place that needed their charity",
+     "That Britain was a distant legend that did not really exist",
+     "That Britain was a mother country to which they belonged"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novel show the gap between that idea and reality?",
+    "options": [
+     "Strangers without any rights are treated as citizens and are offered the best of the jobs",
+     "The men had expected hardship and are surprised to be met with great generosity by all",
+     "Citizens with a legal right to be there are treated as strangers and denied rooms and work",
+     "The men had expected snow and are disappointed to find that London is so warm and dry"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Selvon come to choose his narrative language?",
+    "options": [
+     "He tried a Caribbean form, and was told by his publisher that nobody would understand",
+     "He tried standard English, and found that the book came alive only in a Caribbean form",
+     "He wrote in French, and translated the book with the help of friends in London",
+     "He recorded real conversations, and copied them out without changing any words"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the effect of having the narrator speak like the characters?",
+    "options": [
+     "It removes the distance from which a \"correct\" narrator might look down on them",
+     "It adds a distance from which the characters can be judged by a \"correct\" narrator",
+     "It makes it impossible to tell which of the characters is speaking at any moment",
+     "It persuades us that the narrator is a child who does not understand what he sees"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does calypso influence the novel?",
+    "options": [
+     "Through long silences, solemn prayers and descriptions of the sea",
+     "Through strict rhyme, formal verse and stories of ancient kings",
+     "Through sad music, written in the margins of the printed page",
+     "Through witty anecdotes, exaggeration, nicknames and social satire"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How is class treated?",
+    "options": [
+     "The working-class English and the migrants have formed a single political party by the end",
+     "All of the English characters are rich, and none of the migrants ever meets a poor one",
+     "The working-class English and the migrants share streets and hardship, but not always sympathy",
+     "All of the migrants are rich, and they employ poor English people to work in their houses"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the city divide people in the novel?",
+    "options": [
+     "London is one large family, whose people know a great deal about the lives of their neighbours",
+     "London is made of small separate worlds, whose people know little of what happens elsewhere",
+     "London is divided by a wall, and the men need a permit in order to cross from one side to the other",
+     "London is divided by religion, and the men are not allowed to live near a church or a chapel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Harris suggest about identity?",
+    "options": [
+     "Englishness can be performed, but performance does not guarantee acceptance",
+     "Englishness is natural, and Harris had possessed it before he left home",
+     "Identity can never change, and Harris is unable to alter how he speaks",
+     "Identity is of no importance, and Harris never thinks about how he looks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is meant by calling the novel \"colonisation in reverse\"?",
+    "options": [
+     "People from London settle in the colonies and begin to change their laws",
+     "The empire gives back its land and asks its people to forget the past",
+     "The men return to Trinidad and take control of its government and trade",
+     "People from the colonies settle in the imperial capital and begin to change it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whose phrase was \"colonisation in reverse\"?",
+    "options": [
+     "The politician Enoch Powell",
+     "The novelist Joseph Conrad",
+     "The poet Louise Bennett",
+     "The historian Edward Gibbon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the novel use the seasons?",
+    "options": [
+     "Winter brings parties and wealth, summer illness, and the pattern is broken by a marriage",
+     "Winter brings hunger and fear, summer release, and the pattern repeats without progress",
+     "It is always winter in the novel, and none of the men can remember what the sun feels like",
+     "It is always summer in the novel, and the men find that London is no different from Trinidad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Selvon revise modernist pictures of London?",
+    "options": [
+     "He takes fog, fragments and wandering from Eliot and Woolf, and gives them to Black migrants",
+     "He takes castles, knights and magic from Tennyson, and gives them to wealthy English tourists",
+     "He refuses to mention anything that had appeared in the work of an earlier English writer",
+     "He copies whole pages from Dickens, and changes only the names of the streets and the people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the critic Susheila Nasta emphasise?",
+    "options": [
+     "Selvon's careful record of facts, and the lack of any humour in his picture of the city",
+     "Selvon's hatred of London, and his refusal to describe any of its pleasures",
+     "Selvon's interest in politics, and his use of the novel to support one party",
+     "Selvon's reinvention of London through language, and the melancholy beneath the comedy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What might a feminist critic say?",
+    "options": [
+     "The men respect every woman they meet and never boast of their success",
+     "The women control the story and decide how each of the men will be shown",
+     "The men answer their own humiliation by boasting of power over women",
+     "The women are all from Trinidad and refuse to speak to English people"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does food work in the novel?",
+    "options": [
+     "It brings illness and quarrels, and its absence shows how healthy the men have become",
+     "It brings memory and community, and its absence shows how close the men are to hunger",
+     "It is never mentioned, since the author believes that it is not a serious subject",
+     "It is always English, since the men have agreed to forget the cooking of their homes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is the word \"boys\" used?",
+    "options": [
+     "Affectionately, for grown men whom society refuses to treat as adults or equals",
+     "Exactly, for the children who are growing up in the streets of Bayswater",
+     "Insultingly, for the English workers whom Moses has been asked to employ",
+     "Formally, for the members of a club that has been founded by Harris"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How can the novel be compared with \"The Reluctant Fundamentalist\"?",
+    "options": [
+     "Both follow men who are born in a powerful city and learn how pleasant it is to be a tourist",
+     "Both are told by an American stranger who has no interest in the lives of people from abroad",
+     "Both are told by women who have been left at home and who are waiting for letters from abroad",
+     "Both follow men who are drawn to a powerful city and learn how conditional their welcome is"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do the two main characters differ in class?",
+    "options": [
+     "Changez has insecure manual night work, while Moses has elite education and high pay",
+     "Both are students at a famous university, and neither of them has ever needed to work",
+     "Changez has elite education and high pay, while Moses has insecure manual night work",
+     "Both are poor when they arrive, and each becomes the owner of a successful company"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the novel suggest about returning home?",
+    "options": [
+     "Home is remembered with horror, but the men are forced to return by a change in the law",
+     "Home is remembered with longing, but time and poverty make return less and less likely",
+     "Home is close and cheap to reach, and the men visit their families there every summer",
+     "Home is forgotten at once, and the men are surprised when they are asked about it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did critics of the 1950s sometimes underestimate the book?",
+    "options": [
+     "They saw charming, simple comedy and missed the skill of its language and design",
+     "They saw a difficult political essay and missed the comedy of its characters",
+     "They believed that it had been written by an Englishman as a kind of joke",
+     "They believed that it had been translated badly from a much longer book"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "How is the narrative voice a political act?",
+    "options": [
+     "It proves that only standard English is able to describe the city with any accuracy",
+     "It hides the author's origins, so that readers would take the book for an English one",
+     "It mocks the way in which the characters speak, so that readers would learn to avoid it",
+     "It makes a form of English once called broken into the language of a London novel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novel anticipate later ideas of hybridity?",
+    "options": [
+     "Migrants and city remain exactly as they had been, so that nothing new can ever appear",
+     "The migrants forget everything that they had known, and become the same as their neighbours",
+     "Migrants and city change each other, so that new speech, food, music and identities appear",
+     "The city forgets everything that it had been, and becomes the same as the Caribbean"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In what sense is laughter double-edged in the book?",
+    "options": [
+     "It defends the men against the police, but it also gets them into trouble",
+     "It defends the men against pain, but it also helps them to avoid facing it",
+     "It is used only by the English, and it is always directed against the men",
+     "It is used only by the narrator, and the men never understand the jokes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might we read Galahad's quest?",
+    "options": [
+     "As a comic romance in which the grail is a place in the city that he has been taught to love",
+     "As a religious pilgrimage in which the grail is a church that he has been asked to repair",
+     "As a crime story in which the grail is a sum of money that he has stolen from his employer",
+     "As a journey home in which the grail is a farm that his father had promised to leave to him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the lack of a conventional plot say about migration?",
+    "options": [
+     "Arrival always leads to success, so that there is nothing interesting to tell us afterwards",
+     "Migration is too dull a subject for a novel, so that the author has to invent small jokes",
+     "Migration is a simple journey with a beginning and an end, so that no plot is necessary",
+     "Arrival does not lead to a clear success or failure, but to an unfinished state of waiting"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Tanty complicate the picture of a male, rootless community?",
+    "options": [
+     "She breaks up the neighbourhood through gossip, and the men are forced to look for new rooms",
+     "She refuses to leave her house, and the men have to bring her everything that she needs",
+     "She builds a neighbourhood through family, talk and stubborn habit, where the men mostly drift",
+     "She returns to Jamaica at once, and the men are sorry that they had not been kinder to her"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What tension lies in the summer passage's sexual freedom?",
+    "options": [
+     "White desire for Black men has ended racism, and it brings the two groups together",
+     "White desire for Black men may be another form of racism, even as it offers pleasure",
+     "The men are not interested in the women, and the passage describes only the weather",
+     "The women are not interested in the men, and the passage describes only their anger"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Selvon handle anger about racism?",
+    "options": [
+     "It is present in jokes, pauses and small scenes, and its restraint makes it stronger",
+     "It is absent from the novel, and the men agree that they have been treated fairly",
+     "It is given to the narrator alone, and he breaks off the story to make speeches",
+     "It is given to Tanty alone, and the men ask her not to speak to them about it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How might recent events change how we read the novel?",
+    "options": [
+     "The 2012 Olympic Games showed that London had never had any difficulty in welcoming people from abroad",
+     "The return of the ship in 1998 showed that most of the passengers had been unhappy with life at sea",
+     "The sale of the author's house in 2005 showed that he had been a wealthy man when he wrote the book",
+     "The 2018 Windrush scandal showed that people with a right to live here could still be treated as strangers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "Selvon gives a set of rules, a history and a warning to people who were thinking of leaving London",
+     "Selvon gives a complete account of the laws on immigration, and leaves out how people had felt about them",
+     "Selvon gives a voice, a map and a melancholy music to people whom London had preferred not to notice",
+     "Selvon gives a comic picture of foolish people, and suggests that they had only themselves to blame"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "UN.1": {
   "name": "Unseen Texts: Unseen Poetry",
   "green": [

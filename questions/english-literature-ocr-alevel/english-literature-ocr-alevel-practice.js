@@ -6004,6 +6004,506 @@ const ENGLISH_LITERATURE_OCR_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "REL.1": {
+  "name": "The Reluctant Fundamentalist: Plot, Characters and Structure",
+  "questions": [
+   {
+    "q": "Look again at the food that Changez orders for his guest. How does Hamid present hospitality and unease there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Meat\nHands\nTrust\nNational pride\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the view from the top of the firm's New York office. How does Hamid present power there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Height\nLahore\nPride\nOther world\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the flags that appear in New York after the attack. How does Hamid present nationalism there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Size\nNumber\nPast\nExclusion\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the sight of his family's home after America. How does Hamid present shame there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Paint\nWiring\nNew eyes\nRecovery\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the jeepney driver's stare. How does Hamid present class and empire there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Glass\nHostility\nRecognition\nPlay-acting\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Erica's clothes left near the river. How does Hamid present disappearance there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Neat\nRock\nUncertain\nHope\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Read again the holiday in Greece.\n\nDiscuss how Hamid presents belonging among the rich here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Money\nManners\nErica\nRoyal joke\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Changez meets Erica's father.\n\nDiscuss how Hamid presents prejudice in polite form here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Drink\nEconomy\n\"Elites\" remark\nTone\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Jim takes him aside after he fails.\n\nDiscuss how Hamid presents loyalty and work here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Bar\nSympathy\nWar comparison\nLimits\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again the walk back to the hotel.\n\nDiscuss how Hamid presents suspense here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Footsteps\nShadows\nWaiter\nStory ending\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The American is more dangerous than Changez’\n\nHow far do you agree with this view of the listener? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Jacket\nPhone\nScar\nEvidence\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Work is a form of belief in the novel’\n\nHow far do you agree with this view of capitalism? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Fundamentals\nTeamwork\nValue\nRefusal\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Changez never truly loves America’\n\nHow far do you agree with this view of belonging? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "New York\nPrinceton\nErica\nSmile\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Erica and Changez are both destroyed by nostalgia’\n\nHow far do you agree with this view of the past? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Chris\nLahore\nEmpire\nDifference\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Juan-Bautista is the most important minor character’\n\nHow far do you agree with this view of turning points? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Books\nJanissary\nAge\nTiming\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The novel is a thriller without a crime’\n\nHow far do you agree with this view of genre? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Setting\nClues\nWaiting\nPolitics\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Changez's politeness is a weapon’\n\nHow far do you agree with this view of language? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Titles\nIrony\nControl\nHospitality\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore cities. In your answer, compare The Reluctant Fundamentalist with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Freedom\nClass\nLoneliness\nMemory\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore love across borders. In your answer, compare The Reluctant Fundamentalist with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Desire\nDifference\nFamily\nFailure\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore ambition. In your answer, compare The Reluctant Fundamentalist with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Hunger\nReward\nPrice\nRefusal\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   }
+  ]
+ },
+ "REL.2": {
+  "name": "The Reluctant Fundamentalist: Themes, Context and Critics",
+  "questions": [
+   {
+    "q": "Look again at the bats and the darkening sky. How does Hamid present foreboding there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Creatures of night\nCity\nSurvival\nMood\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the stranger's unusual telephone. How does Hamid present secrecy there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Signal\nHourly\nExplanation\nEvidence?\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Erica's body as she becomes ill. How does Hamid present loss there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Thinness\nSkin\nDistance\nLight\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the image of the firm's workers as well-trained soldiers. How does Hamid present conformity there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Suits\nTeam\nGun-like skill\nDiversity\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the students who come to Changez as a teacher. How does Hamid present influence there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Protest\nMentor\nDanger\nDenial\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the poet's house in Chile. How does Hamid present art and value there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Sea\nShip\nSilence\nNeruda\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Read again Changez and Jim at Jim's house.\n\nDiscuss how Hamid presents class and success here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Party\nBeach\nSecret poverty\nGatsby echo\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again the scene in which Changez pretends to be Chris.\n\nDiscuss how Hamid presents identity here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Darkness\nConsent\nLoss of self\nShame\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again the abuse in the car park.\n\nDiscuss how Hamid presents racism here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Threat\nTyre iron\nAnger\nSurprise at self\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Changez's television interview.\n\nDiscuss how Hamid presents speaking out here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Words\nConsequences\nFame\nWatched\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The novel is unfair to America’\n\nHow far do you agree with this view of politics? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Jim\nErica\nGenerosity\nWar\nVoice\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Silence speaks louder than words in the novel’\n\nHow far do you agree with this view of silence? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "American\nErica\nWaiter\nGaps\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Changez's return is a defeat’\n\nHow far do you agree with this view of home? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Job\nLove\nTeaching\nVoice\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The past is the most dangerous place in the novel’\n\nHow far do you agree with this view of nostalgia? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Chris\nEmpire\nLahore\nAmerica\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘It matters that we never learn the truth’\n\nHow far do you agree with this view of ambiguity? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Ending\nEvidence\nPolitics\nPleasure\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Privilege blinds Changez’\n\nHow far do you agree with this view of class? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Servants\nPrinceton\nDriver\nFamily\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The novel could only have been written after 2001’\n\nHow far do you agree with this view of context? Compare The Reluctant Fundamentalist with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Airport\nWar\nMigrants before\nEmpire\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore empire old and new. In your answer, compare The Reluctant Fundamentalist with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Force\nMoney\nCulture\nResistance\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore names and labels. In your answer, compare The Reluctant Fundamentalist with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Self\nStranger\nInsult\nChoice\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore conversation and silence. In your answer, compare The Reluctant Fundamentalist with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Listener\nControl\nGap\nTruth\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   }
+  ]
+ },
+ "LON.1": {
+  "name": "The Lonely Londoners: Plot, Characters and Structure",
+  "questions": [
+   {
+    "q": "Look again at the description of the working-class street and its houses. How does Selvon present poverty there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Damp\nShared life\nTwo worlds\nDetail\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the queue at the employment office. How does Selvon present humiliation there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Records\nMark\nWaiting\nHate without words\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Cap and the seagulls. How does Selvon present hunger and comedy there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Bread\nWindow\nAbsurd\nSurvival\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the long summer sentence. How does Selvon present freedom there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "No stops\nPark\nBodies\nHidden sadness\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the child who points at Galahad in the street. How does Selvon present everyday racism there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Voice\nMother\nPoliteness\nSmile\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the men asking \"what's happening\" on Sundays. How does Selvon present routine there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Repetition\nSmoke\nComfort\nEmptiness\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Read again Tanty and the credit in the shop.\n\nDiscuss how Selvon presents change here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Voice\nHabit\nTrust\nCommunity\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Tolroy's family at Waterloo.\n\nDiscuss how Selvon presents comedy of arrival here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Shock\nCameras\nTanty\nExpense\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Galahad and Daisy's evening.\n\nDiscuss how Selvon presents romance and reality here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Clothes\nPiccadilly\nRoom\nTea\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Bart meets his girlfriend's father.\n\nDiscuss how Selvon presents colour prejudice here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Living room\nChildren\nEviction\nSearch\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Galahad learns nothing from London’\n\nHow far do you agree with this view of Galahad? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Panic\nPigeon\nConfidence\nWinter\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Harris is more tragic than funny’\n\nHow far do you agree with this view of identity? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Accent\nNewspaper\nDance\nLoneliness\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Tanty adapts better than any of the men’\n\nHow far do you agree with this view of Tanty? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Shop\nBus\nVoice\nFamily\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The men are held together by nothing except loneliness’\n\nHow far do you agree with this view of community? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Stories\nFood\nMoney\nSundays\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The novel has no real plot, and does not need one’\n\nHow far do you agree with this view of structure? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Episodes\nSeasons\nBallads\nEnding\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Work gives the men no dignity’\n\nHow far do you agree with this view of work? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Night shift\nOffices\nPay\nPride\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Cap is the freest character in the novel’\n\nHow far do you agree with this view of freedom? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Debt\nWomen\nHotels\nSelfishness\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore the city. In your answer, compare The Lonely Londoners with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Promise\nCrowd\nLoneliness\nMap\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore home and exile. In your answer, compare The Lonely Londoners with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Memory\nFood\nLetters\nReturn\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore friendship among outsiders. In your answer, compare The Lonely Londoners with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Shared jokes\nHelp\nRivalry\nLimits\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   }
+  ]
+ },
+ "LON.2": {
+  "name": "The Lonely Londoners: Themes, Context and Critics",
+  "questions": [
+   {
+    "q": "Look again at the job records marked to show race. How does Selvon present institutional racism there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Official\nSecret\nLetter\nWaste\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the description of a cold English sun. How does Selvon present alienation there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Orange\nNo heat\nSky\nSurprise\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the men listing old friends and events. How does Selvon present memory there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Names\nTrinidad\nLaughter\nTime\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the way Harris handles his newspaper and umbrella. How does Selvon present performance there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Props\nCity\nPride\nFriends' greeting\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the night workers and the sleeping city. How does Selvon present invisible labour there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Factory\nHours\nRooms\nUnseen\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Moses listening to the steamers on the river. How does Selvon present longing there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Sound\nMoney\nLeaving\nStillness\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Read again Moses warns Galahad about English politeness.\n\nDiscuss how Selvon presents hypocrisy here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Restaurant\nAmerica\nSmile\nLesson\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Lewis asks Moses about wives.\n\nDiscuss how Selvon presents jealousy here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Night shift\nJoke\nViolence\nEscape\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Cap borrows, eats and disappears.\n\nDiscuss how Selvon presents survival here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Charm\nLandlords\nWomen\nLuck\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Read again Moses thinks about his years in Britain.\n\nDiscuss how Selvon presents time here and in the novel as a whole. Compare it with your other set text for this section.",
+    "marks": 30,
+    "command": "Explore",
+    "markScheme": "Lessons\nSavings\nAunt\nReturn\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Home is only a dream in the novel’\n\nHow far do you agree with this view of home? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Trinidad\nFood\nReturn\nLondon\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Work matters more than race in shaping the men's lives’\n\nHow far do you agree with this view of class and race? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Pay\nOffice\nNeighbours\nUnion\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The narrator is the most important character in the novel’\n\nHow far do you agree with this view of narration? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Voice\nKnowledge\nSympathy\nHumour\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘Galahad and Moses are the same man at different times’\n\nHow far do you agree with this view of character? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Hope\nTiredness\nSummer\nWinter\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The novel is more modernist than realist’\n\nHow far do you agree with this view of genre? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Fog\nStream\nEpisodes\nDetail\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The Lonely Londoners is a hopeful book’\n\nHow far do you agree with this view of hope? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Shop\nFriendship\nWriting\nDespair\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "‘The novel belongs to its time and not to ours’\n\nHow far do you agree with this view of relevance? Compare The Lonely Londoners with your other set text for this section.",
+    "marks": 30,
+    "command": "Discuss",
+    "markScheme": "Windrush\nWords\nHousing\nWomen\nJudgement\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore speech and identity. In your answer, compare The Lonely Londoners with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Accent\nNaming\nStory\nShame\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore dreams and disappointment. In your answer, compare The Lonely Londoners with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Image\nCost\nAdjustment\nSurvival\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   },
+   {
+    "q": "Consider ways in which writers explore men and power. In your answer, compare The Lonely Londoners with at least one other text that you have studied.",
+    "marks": 30,
+    "command": "Compare",
+    "markScheme": "Work\nPride\nWomen\nViolence\nOther text\n\n26 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n21 to 25 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n16 to 20 marks: a competent, well-structured argument with sound analysis, context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nContext matters most here, then links between texts, argument and different readings."
+   }
+  ]
+ },
  "UN.1": {
   "name": "Unseen Texts: Unseen Poetry",
   "questions": [

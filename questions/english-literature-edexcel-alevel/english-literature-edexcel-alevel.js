@@ -22400,6 +22400,4078 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "HOD.1": {
+  "name": "Heart of Darkness: Plot, Characters and Structure",
+  "green": [
+   {
+    "q": "Who wrote Heart of Darkness?",
+    "options": [
+     "Joseph Conrad",
+     "Rudyard Kipling",
+     "E. M. Forster",
+     "Thomas Hardy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who tells most of the story?",
+    "options": [
+     "Kurtz",
+     "The Manager",
+     "The Accountant",
+     "Marlow"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which boat does he tell it?",
+    "options": [
+     "The Titanic",
+     "The Roi des Belges",
+     "The Nellie",
+     "The Judea"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "On which river is the boat waiting when the story is told?",
+    "options": [
+     "The Congo",
+     "The Thames",
+     "The Nile",
+     "The Seine"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which job does Marlow take in Africa?",
+    "options": [
+     "Captain of a river steamboat",
+     "Doctor at a mission",
+     "Manager of a bank",
+     "Guide to a hunting party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the Company chiefly collecting?",
+    "options": [
+     "Gold",
+     "Cotton",
+     "Coffee",
+     "Ivory"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who helps Marlow to get the job?",
+    "options": [
+     "His brother",
+     "The Intended",
+     "His aunt",
+     "The Director"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are the two women in the Company's office doing?",
+    "options": [
+     "Writing letters",
+     "Knitting black wool",
+     "Counting money",
+     "Drawing maps"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the doctor measure?",
+    "options": [
+     "Marlow's skull",
+     "Marlow's height",
+     "Marlow's pulse",
+     "Marlow's eyes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Marlow find beneath the trees at the first station?",
+    "options": [
+     "A store of ivory",
+     "A herd of elephants",
+     "A buried railway",
+     "Dying African workers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which white man at the first station keeps his clothes perfectly clean?",
+    "options": [
+     "The Manager",
+     "The Brickmaker",
+     "The Chief Accountant",
+     "The Harlequin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Marlow need in order to mend his boat?",
+    "options": [
+     "Ropes",
+     "Rivets",
+     "Coal",
+     "Sails"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Kurtz?",
+    "options": [
+     "An agent who sends back more ivory than all the others",
+     "A doctor who works at the first station",
+     "A soldier who guards the river",
+     "A priest who runs a school"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who are the \"pilgrims\"?",
+    "options": [
+     "African workers who cut wood",
+     "Priests on their way to Rome",
+     "Sailors on the Nellie",
+     "White agents who carry staves"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who dies from a spear during the attack on the boat?",
+    "options": [
+     "The fireman",
+     "The Manager",
+     "The helmsman",
+     "The Russian"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What nickname does Marlow use for the young Russian in patched clothes?",
+    "options": [
+     "The pilgrim",
+     "The harlequin",
+     "The phantom",
+     "The clerk"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is on top of the posts around Kurtz's house?",
+    "options": [
+     "Human heads",
+     "Carved birds",
+     "Lamps",
+     "Flags"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What are Kurtz's last words?",
+    "options": [
+     "\"Exterminate all\"",
+     "\"My Intended\"",
+     "\"Mistah Kurtz\"",
+     "\"The horror! The horror!\""
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who announces Kurtz's death?",
+    "options": [
+     "Marlow's aunt",
+     "The Russian",
+     "The manager's boy",
+     "The Accountant"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which woman does Marlow visit at the end?",
+    "options": [
+     "Kurtz's mother",
+     "Kurtz's Intended",
+     "His own aunt",
+     "The Director's wife"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How is the narrative framed?",
+    "options": [
+     "An unnamed listener reports what Marlow tells his friends on the boat",
+     "Marlow writes a letter that is read out by an unnamed friend years later",
+     "Kurtz keeps a diary that is found and printed by the Company in Brussels",
+     "The Intended questions Marlow, and her brother writes down his replies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Marlow mean when he says that the Thames has \"been one of the dark places of the earth\"?",
+    "options": [
+     "Britain, too, has suffered from fog and storms on its rivers",
+     "Britain, too, had once been owned by a king from the Congo",
+     "Britain, too, was unknown to sailors until the age of steam",
+     "Britain, too, was once a wild frontier to Roman conquerors"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Marlow first long to go to the Congo?",
+    "options": [
+     "As a boy he had been told by his father that a fortune was waiting in the forest",
+     "As a man he had lost his money and was escaping from people whom he owed",
+     "As a boy he had been fascinated by blank spaces and a snaking river on the map",
+     "As a man he had fallen in love with a woman who was living on the coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the French ship firing into the bush suggest?",
+    "options": [
+     "The skill and courage of sailors in a dangerous battle",
+     "The absurd and pointless violence of the colonial project",
+     "The need to frighten wild animals away from the coast",
+     "The celebration of a victory over a rival European power"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Marlow describe the chained men whom he sees at the first station?",
+    "options": [
+     "As starving bodies who have been called criminals by laws that they cannot understand",
+     "As strong soldiers who have been trained by the Company to protect the white agents",
+     "As cheerful workers who are singing while they are building a railway to the coast",
+     "As dangerous prisoners who have attacked the station and are waiting for a trial"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the Manager's only real talent?",
+    "options": [
+     "He always tells the truth, and so is trusted",
+     "He speaks many languages, and so is needed",
+     "He plans with great care, and so never fails",
+     "He never falls ill, and so outlasts everyone else"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why does Marlow look forward to meeting Kurtz?",
+    "options": [
+     "He hopes to find a man with money who will pay for his journey back home",
+     "He has been ordered to arrest him and to bring him back alive for a trial",
+     "He hopes to find a man with ideas and a voice among the hollow agents",
+     "He has known him since childhood and has always admired his paintings"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Kurtz's painting show?",
+    "options": [
+     "A crowned king holding a sword above a line of chained men",
+     "A blindfolded woman carrying a torch against a dark background",
+     "A white ship sailing beneath a clear and brilliant blue sky",
+     "A young bride standing beside a window in an empty house"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does work help Marlow on the river?",
+    "options": [
+     "The practical job of steering keeps him from thinking too much about what lies beneath",
+     "The practical job of steering allows him to forget Kurtz and to dream about England",
+     "The hard job of rowing makes him so tired that he is unable to notice the forest",
+     "The easy job of watching gives him time to write the story that he will tell later"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What surprises Marlow about the hungry cannibals on his crew?",
+    "options": [
+     "They show anger, though they have been well fed by the whites",
+     "They show fear, though they have been given all of the weapons",
+     "They show kindness, though they have never met him before",
+     "They show restraint, though they far outnumber the whites"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is important about the book on seamanship that Marlow finds?",
+    "options": [
+     "It seems a sign of treachery by a rival in the Company",
+     "It gives him the exact instructions for finding Kurtz",
+     "It seems a sign of honest purpose in a senseless place",
+     "It gives him the proof that Kurtz had once been a sailor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Kurtz's people attack the steamer?",
+    "options": [
+     "They had been paid by the Manager to sink the steamer",
+     "They did not want Kurtz to be taken away from them",
+     "They wished to steal the ivory that was kept on the deck",
+     "They believed that the crew had killed the Russian trader"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the Russian speak of Kurtz?",
+    "options": [
+     "With devotion, as a man who has enlarged his mind",
+     "With hatred, as a man who has stolen his ivory",
+     "With boredom, as a man who has repeated himself",
+     "With pity, as a man who has lost his family"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the handwritten note at the end of Kurtz's report reveal?",
+    "options": [
+     "The noble language of civilising has been rewarded with a large prize",
+     "The report had been copied from a book that belonged to the Manager",
+     "The report had been written by the Russian while Kurtz was very ill",
+     "The noble language of civilising has collapsed into a wish to destroy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the magnificent African woman differ from the Intended?",
+    "options": [
+     "She is timid and talkative inside the house, while the Intended is bold and silent by the river",
+     "She knows nothing about Kurtz's life, while the Intended understands everything that he has done",
+     "She is powerful and silent in the open air, while the Intended is pale and trusting in a dark room",
+     "She is glad to see Kurtz leave, while the Intended has come to Africa in order to bring him home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happens when Kurtz leaves the boat at night?",
+    "options": [
+     "Marlow follows him as he runs to the river, and saves him from drowning",
+     "Marlow follows him as he crawls towards the drums, and talks him into returning",
+     "The Manager follows him with a gun, and shoots him beside the fires",
+     "The Russian follows him with a lamp, and helps him to escape by canoe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does Marlow think of the last words of Kurtz as a kind of victory?",
+    "options": [
+     "They are at least a judgement, spoken by a man who has looked at himself",
+     "They are at least a prayer, spoken by a man who has become a Christian",
+     "They are a warning that saves the lives of the men who are on the boat",
+     "They are a joke that proves he had never been afraid of his own death"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Marlow tell the Intended?",
+    "options": [
+     "That the last word Kurtz spoke was a curse",
+     "That Kurtz had died without saying anything",
+     "That Kurtz had asked her to burn his letters",
+     "That the last word Kurtz spoke was her name"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might Marlow lie to her?",
+    "options": [
+     "He has been paid by the Company to say nothing, and he needs the money",
+     "He has fallen in love with her, and he hopes that she will marry him soon",
+     "He finds the truth too dark to tell, though he has said that he hates lies",
+     "He has forgotten the words, and he does not wish to seem to be careless"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the story end?",
+    "options": [
+     "The sun rises over the Thames, and the friends set sail for Africa",
+     "The Thames itself seems to flow into the heart of an immense darkness",
+     "Marlow is accused by his friends, and he jumps from the boat",
+     "The Director offers Marlow a new command on the river Congo"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How do the layers of narration affect our trust in the story?",
+    "options": [
+     "Each teller stands between us and events, so that certainty becomes part of what is questioned",
+     "Each teller confirms the facts of the others, so that we can be certain of every detail",
+     "The narrator corrects each of Marlow's mistakes, so that nothing is left for us to decide",
+     "The narrator is shown to be Kurtz, so that the whole of the story is a kind of confession"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is meant by calling the novella's method \"delayed decoding\"?",
+    "options": [
+     "Marlow gives an explanation first, and only afterwards describes what he has seen",
+     "Marlow uses a secret code, and only the Director is able to work out what he means",
+     "Marlow forgets the order of events, and only the narrator is able to put it right",
+     "Marlow gives a sensation first, and only afterwards understands what has caused it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is Kurtz's voice emphasised more than his appearance?",
+    "options": [
+     "He is unable to see, which has made him depend on sound to find his way",
+     "He has been a famous singer, which is why the people around him obey him",
+     "He is made of eloquence, which can carry great ideas or cover emptiness",
+     "He never appears in the story, which is why Marlow has to imagine him"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the journey up the river work as more than travel?",
+    "options": [
+     "It is felt as a holiday that gives him a rest from the problems of the self",
+     "It is felt as a movement back through time and down into the self",
+     "It is shown to be a dream from which Marlow wakes beside the Thames",
+     "It is shown to be a race that Marlow wins against the other agents"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Conrad use light and dark?",
+    "options": [
+     "He unsettles the usual meanings, since white is linked with bone, ivory and lies",
+     "He keeps to the usual meanings, since white is linked with truth, safety and peace",
+     "He avoids the contrast, since everything in the story takes place at midday",
+     "He reverses the contrast, since Africa is always shown as full of brilliant light"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do the hollow men of the Company suggest about evil?",
+    "options": [
+     "It may be found only in people who have great imagination",
+     "It is always punished by those who are in charge of a firm",
+     "It is always caused by hunger, disease and bad weather",
+     "It may be dull, greedy and bureaucratic as well as grand"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What makes the lie to the Intended so ambiguous?",
+    "options": [
+     "It protects the Company, but it also makes certain that the truth will soon be printed",
+     "It harms her, but it also gives her the courage to travel up the river on her own",
+     "It protects her, but it also protects the comfortable illusions that empire depends on",
+     "It harms Marlow, but it also persuades his friends that he has never been to Africa"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Marlow's own position remain compromised?",
+    "options": [
+     "He sees nothing wrong with empire, yet refuses to work for it and gives up his command",
+     "He sees through the lies of empire, yet works for it and shares many of its assumptions",
+     "He fights against the Company, yet is rewarded with a share of all of the ivory",
+     "He tells the truth to everyone, yet is believed by nobody except for the Manager"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the effect of adjectives such as \"inscrutable\" and \"unspeakable\"?",
+    "options": [
+     "They create mystery and dread, though some critics think that they hide a lack of clear thought",
+     "They create humour and relief, though some critics think that they are too simple for children",
+     "They give exact scientific detail, though some critics think that they make the story too dry",
+     "They give the African characters a voice, though some critics think that they are too polite"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which judgement is best supported?",
+    "options": [
+     "The darkness is found only in the forest, and is left behind when Marlow comes home",
+     "The darkness is found only in Kurtz, and the other Europeans are free from any guilt",
+     "The darkness is found only in the weather, and has no meaning beyond the setting",
+     "The darkness is found in Europe's greed and the human heart as much as in any place"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "HOD.2": {
+  "name": "Heart of Darkness: Themes, Context and Critics",
+  "green": [
+   {
+    "q": "In which country's empire is the story's African setting usually placed?",
+    "options": [
+     "Spain's",
+     "Belgium's",
+     "Italy's",
+     "Russia's"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which king personally owned the Congo Free State?",
+    "options": [
+     "Leopold II",
+     "Napoleon III",
+     "George V",
+     "Wilhelm II"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did Conrad himself work on the Congo?",
+    "options": [
+     "1850",
+     "1914",
+     "1930",
+     "1890"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which country was Conrad born to a Polish family?",
+    "options": [
+     "In what is now Belgium",
+     "In England",
+     "In what is now Ukraine",
+     "In South Africa"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was Conrad's third language, in which he wrote his novels?",
+    "options": [
+     "French",
+     "English",
+     "Polish",
+     "German"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was his job before he became a writer?",
+    "options": [
+     "Sailor",
+     "Teacher",
+     "Lawyer",
+     "Doctor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which magazine was the story first printed?",
+    "options": [
+     "Punch",
+     "The Strand",
+     "The Spectator",
+     "Blackwood's Magazine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is imperialism?",
+    "options": [
+     "Refusing to trade with any other nation",
+     "Giving power to local councils",
+     "Extending a country's power over other lands",
+     "Believing that all wars are wrong"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the \"Scramble for Africa\"?",
+    "options": [
+     "A race between ships to reach the Cape",
+     "The rush by European powers to take African land",
+     "A search for the source of the Nile",
+     "A famous painting of African animals"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which conference of 1884 to 1885 set rules for dividing Africa?",
+    "options": [
+     "The Berlin Conference",
+     "The Paris Peace Conference",
+     "The Yalta Conference",
+     "The London Conference"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Nigerian writer attacked the novella as racist?",
+    "options": [
+     "Wole Soyinka",
+     "Ben Okri",
+     "Buchi Emecheta",
+     "Chinua Achebe"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which novel by the same Nigerian writer tells of colonialism from the other side?",
+    "options": [
+     "Half of a Yellow Sun",
+     "Disgrace",
+     "Things Fall Apart",
+     "Wide Sargasso Sea"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which film of 1979 moved the story to the Vietnam War?",
+    "options": [
+     "Platoon",
+     "Apocalypse Now",
+     "The Deer Hunter",
+     "Full Metal Jacket"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which poet used the words \"Mistah Kurtz\" to introduce \"The Hollow Men\"?",
+    "options": [
+     "T. S. Eliot",
+     "W. H. Auden",
+     "Ezra Pound",
+     "Wilfred Owen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a novella?",
+    "options": [
+     "A novel that has been turned into a play",
+     "A story written for a newspaper every day",
+     "A book of linked poems",
+     "A story longer than a short story but shorter than a novel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is modernism?",
+    "options": [
+     "A belief that new machines will solve every problem",
+     "A fashion for simple stories with happy endings",
+     "A movement that broke with traditional forms and certainties",
+     "A style of painting that copies nature exactly"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does \"ivory\" come from?",
+    "options": [
+     "Rubber trees",
+     "Elephants' tusks",
+     "River shells",
+     "Lions' teeth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"savage\" mean when Victorian writers use it of people?",
+    "options": [
+     "Uncivilised, an insult that shows their prejudice",
+     "Well educated, a compliment that shows their respect",
+     "Extremely hungry, a description of their health",
+     "Highly religious, a description of their belief"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is irony?",
+    "options": [
+     "A comparison that uses the words \"like\" or \"as\"",
+     "A repeated sound at the start of several words",
+     "A speech that is made by one character alone",
+     "A gap between what is said or expected and what is true"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is an unreliable narrator?",
+    "options": [
+     "A narrator who never appears in the story",
+     "A narrator who speaks to us in verse",
+     "A narrator whose account we have reason to question",
+     "A narrator who knows everything about everyone"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What happened in the Congo Free State?",
+    "options": [
+     "Free schools, hospitals and railways were built to share the profits from ivory and rubber",
+     "Forced labour, mutilation and murder were used to increase profits from ivory and rubber",
+     "A local king defeated the Europeans and kept control of the trade in ivory and rubber",
+     "Scientists protected the elephants and put an end to the trade in ivory and rubber"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Europeans justify empire?",
+    "options": [
+     "By claiming a mission to bring trade, Christianity and civilisation",
+     "By claiming a wish to learn science, medicine and law from Africa",
+     "By claiming that Africa had asked for help to defeat a rival empire",
+     "By claiming that nobody at all had ever lived in the lands they took"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the novella treat that justification?",
+    "options": [
+     "It shows fine words leading to honest and useful work",
+     "It shows robbers who are quite open about their purpose",
+     "It shows missionaries who win the love of the people",
+     "It shows fine words covering robbery with violence"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Achebe argue?",
+    "options": [
+     "That Africa is described too kindly and its people are given too many speeches",
+     "That Conrad had never been to Africa and had copied the details from others",
+     "That Africa is used as a backdrop and its people are denied speech and humanity",
+     "That Conrad had written the story in order to support the king of Belgium"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How might a defender of Conrad reply?",
+    "options": [
+     "That the racism was added by a printer, whose changes Conrad had tried to remove",
+     "That the racism belongs partly to Marlow, whose views the frame invites us to question",
+     "That there is no racism in the book, since it contains no African characters at all",
+     "That novels should never be discussed in relation to politics, history or morality"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why may that defence not be enough?",
+    "options": [
+     "The novella offers no other view of Africans to correct what Marlow leaves out",
+     "The novella ends with a long speech in which Marlow is proved to be right",
+     "The novella was written in Polish, and the frame was added by its translator",
+     "The novella has no narrator, and so the opinions can only be those of the author"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Edward Said suggest?",
+    "options": [
+     "Conrad saw that empire was good, but could not persuade others to agree",
+     "Conrad knew nothing of empire, but guessed at its effects with great skill",
+     "Conrad supported the Africans, but was forbidden by law to say so in print",
+     "Conrad saw that empire was theft, but could not imagine a world without it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How can the novella be read psychologically?",
+    "options": [
+     "As a record of an illness, with the doctor as the most important character",
+     "As a story about childhood, with the aunt as Marlow's lost mother",
+     "As a descent into the unconscious, with Kurtz as Marlow's darker double",
+     "As a study of sleep, with the river as a way to forget the past"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the lack of outside restraint do to Kurtz?",
+    "options": [
+     "With no money or food, his body becomes too weak for him to act at all",
+     "With no neighbours or police, his desires meet nothing solid to stop them",
+     "With no books or music, his mind turns to prayer and to the study of plants",
+     "With no enemies or rivals, his character becomes gentle and forgiving"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How are women used in the novella's scheme?",
+    "options": [
+     "They are kept in a world of beautiful illusion that men both need and despise",
+     "They are shown to run the Company while the men obey their instructions",
+     "They are given the truth by Marlow and asked to tell it to the newspapers",
+     "They are missing altogether, and none of the men ever speaks about them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did feminist critics such as Johanna Smith add?",
+    "options": [
+     "That ideas about women are absent, so that the story has nothing to say",
+     "That the Intended is the real narrator, and that Marlow is her invention",
+     "That the African woman is the hero, and that Marlow follows her advice",
+     "That ideas about women and about empire support each other in the story"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novella look forward to modernism?",
+    "options": [
+     "Through certainty, order, a single plot and a clear moral at the end",
+     "Through its interest in machines, sport, cinema and city life",
+     "Through doubt, fragments, layered telling and a refusal to explain",
+     "Through its use of verse, song, dance and masks from ancient drama"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How is the idea of civilisation tested?",
+    "options": [
+     "The least educated man becomes the ruler, while the crew learn to read and write",
+     "The most cultivated man becomes the most brutal, while the crew show self-control",
+     "The Company is reformed by Kurtz, while the crew refuse to give up their old ways",
+     "The doctor cures the agents, while the crew are proved to be the cause of the fever"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does fog work in the novella?",
+    "options": [
+     "It gives physical form to moral confusion and to the difficulty of knowing",
+     "It gives the crew a chance to rest and to repair the damaged steamboat",
+     "It marks the border between two countries that are at war with each other",
+     "It proves that the story takes place during a single winter in London"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the comparison with the Romans in Britain do?",
+    "options": [
+     "It proves that the British empire is the only one in history to have been peaceful and fair",
+     "It shows that Marlow is a historian and that he has little interest in the present day",
+     "It reminds us that the British had once ruled Rome and had lost it through carelessness",
+     "It places the British empire in a long history of conquest and shakes its sense of superiority"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How can the novella be compared with \"The Lonely Londoners\"?",
+    "options": [
+     "One brings Caribbean people to London, and the other sends them home at the end of the story",
+     "Both are told by sailors who are waiting for the tide to turn before they can go home",
+     "One sends a European up an African river, and the other brings colonial citizens to the Thames",
+     "Both are told by colonial officials who have been asked to write a report about London"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do the voices of the two books differ?",
+    "options": [
+     "Conrad's Africans tell the story, while Selvon's characters are described by an English narrator",
+     "Conrad's Africans hardly speak, while Selvon's whole narrative is in Caribbean voices",
+     "Both writers use only standard English, and neither of them is interested in how people talk",
+     "Both writers use only dialogue, and neither of them has a narrator who describes the scene"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"restraint\" mean to Marlow?",
+    "options": [
+     "An inner strength that holds back desire when no one is watching",
+     "A chain that is used to hold prisoners when they are being moved",
+     "A rule that is printed in the Company's book for new agents",
+     "A habit of silence that prevents sailors from telling stories"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is suggested by the description of Kurtz's report as eloquent?",
+    "options": [
+     "Beautiful language always leads people to behave well",
+     "Reports are of no use unless they contain some figures",
+     "Reports should be written only by those who are honest",
+     "Beautiful language may hide or even cause terrible acts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was E. D. Morel known for?",
+    "options": [
+     "Leading the Belgian army during its war in the Congo",
+     "Writing the first review to accuse Conrad of racism",
+     "Leading a campaign against abuses in the Congo",
+     "Owning the steamboat on which Conrad had worked"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How might a postcolonial critic use the silence of African characters?",
+    "options": [
+     "As evidence that Conrad had wished to protect the privacy of the people whom he had met there",
+     "As evidence of how colonial writing makes the colonised into scenery for European self-discovery",
+     "As evidence that the novella had been censored by the Belgian government before it was printed",
+     "As evidence that Marlow was deaf, which explains why he depends so heavily upon what he sees"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Is the novella a critique of empire or a product of it?",
+    "options": [
+     "Both, since it exposes imperial hypocrisy in language that still carries imperial assumptions",
+     "Neither, since it was written before any European country had taken control of land in Africa",
+     "Only a critique, since each of its descriptions of Africans is respectful and detailed",
+     "Only a product, since it never says anything against the behaviour of any European"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the danger of reading the Congo as a symbol of the mind?",
+    "options": [
+     "Real psychology may vanish behind a list of facts about trade",
+     "Readers may forget that Marlow is only a character in a story",
+     "Readers may begin to think that rivers do not really exist",
+     "Real atrocities may vanish behind a European's inner drama"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the frame narrator change?",
+    "options": [
+     "He begins with dark thoughts about England's past, and ends by feeling proud of its explorers",
+     "He begins as Marlow's enemy, and ends by asking whether he may join him on his next voyage",
+     "He begins with proud thoughts of England's explorers, and ends by seeing darkness on the Thames",
+     "He begins as the hero of the story, and ends by handing over his command to the Director"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the novella connect language and power?",
+    "options": [
+     "Names such as \"enemies\", \"criminals\" and \"rebels\" are given only to agents of the Company",
+     "Names such as \"enemies\", \"criminals\" and \"rebels\" turn victims into people who may be killed",
+     "Those who speak the most languages are shown to be the only honest people in the Company",
+     "Those who refuse to speak are shown to have the greatest power over the others in the end"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the idea of Kurtz as a product of \"all Europe\" imply?",
+    "options": [
+     "His crimes express a shared culture and are not merely the madness of one man",
+     "His crimes were approved by a vote in which each European country had taken part",
+     "His parents had moved so often that he did not know where he had been born",
+     "His paintings had been sold in each of the capitals of the European empires"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How might the novella's vagueness be defended?",
+    "options": [
+     "It hides the fact that Conrad had forgotten what he had seen while he was in Africa",
+     "It allows the reader to skip the difficult parts without losing any of the meaning",
+     "It proves that the story had been completed by another writer after Conrad had died",
+     "It imitates an experience that breaks the categories Marlow has for understanding it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do Achebe and Said differ in emphasis?",
+    "options": [
+     "Achebe reads it as aware of its own limits, while Said asks if a dehumanising book can be great art",
+     "Achebe writes only about Conrad's grammar, while Said writes only about his life as a sailor",
+     "Achebe asks if a dehumanising book can be great art, while Said reads it as aware of its own limits",
+     "Achebe praises the novella without question, while Said would like it to be removed from schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the ending in London suggest about knowledge?",
+    "options": [
+     "The truth about empire reaches home, and the public immediately demands that it be brought to an end",
+     "The truth about empire reaches home, but only among a few men who are not sure what to do with it",
+     "The truth about empire is already known, and none of the listeners has any interest in Marlow's story",
+     "The truth about empire is never told, since Marlow falls asleep before he comes to the end of his story"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "It is a great and damaged book, whose power to expose and whose failure to see are both part of its meaning",
+     "It is a perfect book, whose picture of Africa is complete and whose narrator is never wrong about anything",
+     "It is a worthless book, whose only interest is that it was written by a man who had once been a sailor",
+     "It is a simple book, whose adventure story has been spoiled by critics who look for meanings in it"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "LON.1": {
+  "name": "The Lonely Londoners: Plot, Characters and Structure",
+  "green": [
+   {
+    "q": "Who wrote The Lonely Londoners?",
+    "options": [
+     "V. S. Naipaul",
+     "Andrea Levy",
+     "Sam Selvon",
+     "George Lamming"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was it published?",
+    "options": [
+     "1936",
+     "1956",
+     "1976",
+     "1999"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which country was the author born?",
+    "options": [
+     "Trinidad",
+     "Jamaica",
+     "Guyana",
+     "England"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is the central character?",
+    "options": [
+     "Harris",
+     "Big City",
+     "Five Past Twelve",
+     "Moses Aloetta"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where does Moses go at the start of the novel?",
+    "options": [
+     "To the Tower of London",
+     "To Heathrow airport",
+     "To Waterloo station",
+     "To a factory in Leeds"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whom does he meet there?",
+    "options": [
+     "His own mother",
+     "Henry Oliver",
+     "His employer",
+     "A journalist's wife"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What nickname does Moses give to the newcomer?",
+    "options": [
+     "Galahad",
+     "Lancelot",
+     "Captain",
+     "Arthur"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Roughly how long has Moses been in Britain?",
+    "options": [
+     "About two weeks",
+     "About one year",
+     "About fifty years",
+     "About ten years"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which character is Nigerian and always short of money?",
+    "options": [
+     "Bart",
+     "Tolroy",
+     "Cap",
+     "Lewis"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who arrives unexpectedly with his whole family?",
+    "options": [
+     "Galahad",
+     "Tolroy",
+     "Bart",
+     "Harris"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Tolroy's lively aunt?",
+    "options": [
+     "Tanty",
+     "Agnes",
+     "Daisy",
+     "Beatrice"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Tanty persuade the local shop to do?",
+    "options": [
+     "Close on Saturdays",
+     "Hire only women",
+     "Sell newspapers",
+     "Give credit to its customers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who is always looking for his lost girlfriend, Beatrice?",
+    "options": [
+     "Cap",
+     "Lewis",
+     "Bart",
+     "Big City"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which character tries to speak and dress like an English gentleman?",
+    "options": [
+     "Moses",
+     "Harris",
+     "Joseph",
+     "Five Past Twelve"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Harris organise?",
+    "options": [
+     "A dance",
+     "A strike",
+     "A football match",
+     "A wedding"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Galahad catch in the park because he is hungry?",
+    "options": [
+     "A duck",
+     "A fish",
+     "A rabbit",
+     "A pigeon"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Cap catch on the roof to eat?",
+    "options": [
+     "Mice",
+     "Swans",
+     "Seagulls",
+     "Sparrows"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where do the men meet on Sunday mornings?",
+    "options": [
+     "In a church hall",
+     "In Moses's room",
+     "In Hyde Park",
+     "At Harris's dance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which season is described in one long, unpunctuated passage?",
+    "options": [
+     "Summer",
+     "Winter",
+     "Autumn",
+     "Spring"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which part of London does Moses live?",
+    "options": [
+     "Brixton",
+     "Hampstead",
+     "Greenwich",
+     "Bayswater"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why does Moses feel uneasy as he goes to meet the boat train?",
+    "options": [
+     "He is afraid that the new arrival has been sent by the police to find out where he has been living",
+     "He has promised to marry a woman on the train, though he already has a wife who lives in London",
+     "He has become a kind of unofficial welfare officer for new arrivals, though he can hardly help himself",
+     "He is hoping to go back home on the same train, though he has not told any of his friends about it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is surprising about Galahad's arrival?",
+    "options": [
+     "He has a job and does not seem to need any help",
+     "He has no luggage and does not seem to feel the cold",
+     "He has a wife and does not seem to know her name",
+     "He has a map and does not seem to trust Moses"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the newspaper reporter treat Tolroy's family at the station?",
+    "options": [
+     "He looks for an easy story about Jamaicans, and Tanty takes over the interview and the photograph",
+     "He offers them work on his newspaper, and Tanty accepts on behalf of the whole of the family",
+     "He refuses to speak to them, and Tanty complains to the manager of the railway in a loud voice",
+     "He mistakes them for famous musicians, and Tanty sings a song for the crowd that has gathered"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Moses teach Galahad about British prejudice?",
+    "options": [
+     "It is always violent and open, so that everyone knows what to expect",
+     "It has been ended by the law, so that everyone may work where they like",
+     "It is found only in the country, so that London is completely safe",
+     "It is often polite and hidden, so that doors are closed with a smile"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happens when Galahad first goes out alone?",
+    "options": [
+     "His fear gives way to delight as he meets a friend from home",
+     "He is robbed at the station and has to walk back in the rain",
+     "His confidence gives way to panic in the strange, crowded city",
+     "He finds a job at once and buys presents for all his friends"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Galahad do when he is alone and thinking about racism?",
+    "options": [
+     "He writes a letter to a newspaper, as if he were a famous lawyer",
+     "He talks to the colour black, as if it were the cause of all his trouble",
+     "He shouts at strangers in the street, as if they had been his enemies",
+     "He paints his room white, as if this might change how he is treated"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is Cap different from the hard-working characters?",
+    "options": [
+     "He charms, borrows and drifts, and lives without a steady job",
+     "He studies, saves and plans, and hopes to become a politician",
+     "He cooks, cleans and sews, and looks after the other men",
+     "He fights, steals and lies, and is finally sent to prison"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Lewis's story show?",
+    "options": [
+     "Kindness and patience towards his wife Agnes, encouraged by Moses's advice",
+     "Ambition and success in business with his wife Agnes, supported by Moses's money",
+     "Illness and poverty after the death of his wife Agnes, relieved by Moses's visits",
+     "Jealousy and violence towards his wife Agnes, encouraged by Moses's teasing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why is Bart's search for Beatrice so sad?",
+    "options": [
+     "He walks the vast city looking for a woman who had died on the voyage from the Caribbean",
+     "He has invented her so that his friends will think that he had once been happy",
+     "He walks the vast city looking for a woman whose family had rejected him because of his colour",
+     "He has forgotten her face and has to ask strangers to describe her to him"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Tanty's journey by tube and bus show?",
+    "options": [
+     "An older woman's foolishness as she gets lost and has to be brought home by the police",
+     "An older woman's courage and pride as she claims a part of the city as her own",
+     "A family's wealth, since most people in her street could not afford to travel",
+     "A family's quarrel, since Tolroy had told her that she must never leave the house"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the effect of the shop near the family's home?",
+    "options": [
+     "It becomes a small Caribbean community, with familiar food and shared news",
+     "It becomes a centre of crime, with stolen goods and secret meetings",
+     "It becomes a political office, with speeches and plans for a strike",
+     "It becomes a restaurant for tourists, with high prices and live music"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Galahad feel when he dresses up for his date with Daisy?",
+    "options": [
+     "Like a thief, for whom the names of famous streets are full of danger",
+     "Like a child, for whom the size of the buildings is a source of fear",
+     "Like a ghost, for whom the people in the street do not seem to be real",
+     "Like a king, for whom the names of famous places are full of romance"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Daisy react to his room?",
+    "options": [
+     "She refuses to go in, because she is afraid of the neighbours",
+     "She offers to pay his rent, because she feels sorry for him",
+     "She accepts it cheerfully, although it is a shabby basement",
+     "She laughs at the furniture, and he asks her to leave"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is comic, and also serious, about Harris's dance?",
+    "options": [
+     "His effort to win a prize is overturned by Moses, who is a much better dancer",
+     "His effort to seem respectable is overturned by friends who know exactly who he is",
+     "No one comes to it, and he has to eat all of the food that he had paid for",
+     "The police close it, and he has to explain himself to a judge the next day"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Five Past Twelve?",
+    "options": [
+     "A man given his nickname because he is said to be blacker than midnight",
+     "A man given his nickname because he is always late for work",
+     "A man given his nickname because he sleeps until the afternoon",
+     "A man given his nickname because he had once stolen a clock"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do the \"ballads\" that the men tell each other provide?",
+    "options": [
+     "Money, fame and a career that allow the group to leave London",
+     "News of jobs and houses that is printed in a weekly newspaper",
+     "Lessons in English that help the group to pass an examination",
+     "Laughter, gossip and a shared history that hold the group together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the summer passage change the novel's mood?",
+    "options": [
+     "It is a slow account of illness and hunger, with hope and laughter beneath it",
+     "It is a list of rules for visitors, with a warning about crime at the end",
+     "It is a rush of pleasure, sex and freedom, with sadness and exploitation beneath it",
+     "It is a formal description of the parks, with a history of each statue"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Moses feel as he stands by the Thames at the end?",
+    "options": [
+     "A great happiness, because he has saved enough money to go back to Trinidad",
+     "A great aimlessness beneath the men's laughter, and also the wish to write something",
+     "A great anger, because his friends have all moved away without telling him",
+     "A great fear, because he has seen a man fall into the river from the bridge"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does Moses not go home?",
+    "options": [
+     "He knows that he may never leave, though he dreams of it every year",
+     "He has been told by the government that he is not allowed to leave",
+     "He has already gone back once and found that his family had moved",
+     "He is waiting for Galahad to finish his studies at the university"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do the Sunday gatherings show?",
+    "options": [
+     "A need for religion, as the men sing the same hymns and prayers",
+     "A need for money, as the men play cards for higher and higher sums",
+     "A need for silence, as the men sit together without saying a word",
+     "A need for company, as the men repeat the same questions and stories"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How does the episodic structure suit the novel's subject?",
+    "options": [
+     "Tightly linked events reflect lives that have been planned with great care from the start",
+     "A single mystery reflects the men's wish to discover who has betrayed them to the police",
+     "Loose, drifting stories reflect lives without security, a clear direction or an ending",
+     "A series of letters reflects the distance between the men and the city where they work"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why is Selvon's narrative language so important?",
+    "options": [
+     "Standard English tells the whole story, so that Caribbean speech can be corrected for the sake of British readers",
+     "A modified Trinidadian English tells the whole story, so that Caribbean speech is not placed below the narrator's",
+     "The narrator changes language in each chapter, so that every group in London is given exactly the same space",
+     "The narrator speaks in rhyme throughout, so that the novel can be sung to the music of a calypso band"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the nickname \"Galahad\" work?",
+    "options": [
+     "It joins the pure knight of the quest with an innocent migrant, both mocking and honouring him",
+     "It shows that he is descended from an English family, whose castle he hopes to find in Cornwall",
+     "It has been given to him by the police, who believe that he is the leader of a dangerous gang",
+     "It is the name of the ship on which he had travelled, and he keeps it as a memory of the voyage"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the significance of the name \"Moses\"?",
+    "options": [
+     "He gives the men a set of laws, and punishes those who do not obey them in the proper manner",
+     "He was found by a river as a baby, and has been searching for his parents since he was a child",
+     "He leads the men back to the Caribbean, and is remembered by them as the man who had saved them",
+     "He guides people to a promised land that does not keep its promise, and cannot enter it himself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the pigeon episode combine comedy and criticism?",
+    "options": [
+     "A greedy man breaks the rules of home, and is treated as a hero by people who dislike birds",
+     "A clever man plays a trick on his friends, and is rewarded by a woman who sells food to the birds",
+     "A hungry man acts sensibly by the rules of home, and is treated as a savage by people who pity birds",
+     "A lonely man makes a pet of the bird, and is asked by the police to set it free in the park"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does fog contribute to the opening?",
+    "options": [
+     "It makes the city seem warm and safe, and recalls the weather of the Caribbean in summer",
+     "It makes the city unreal and hard to know, and recalls older literary pictures of London",
+     "It hides a crime that has taken place at the station, and prepares us for a detective story",
+     "It delays the train by several days, and so allows Moses to change his mind about going"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the novel balance community and isolation?",
+    "options": [
+     "The men are together in laughter and storytelling, yet each is alone in fear and memory",
+     "The men are alone in public, yet they are never troubled by fear when they are in their rooms",
+     "The men live together in one house, yet they never speak to one another about their feelings",
+     "The men belong to one family, yet they have been separated by a quarrel about a legacy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is troubling about the treatment of women in the novel?",
+    "options": [
+     "Many are shown as leaders, and the men are given no chance to speak for themselves",
+     "None appears in the novel, and the men never mention those whom they left at home",
+     "All of them are idealised, and the men believe that they are unworthy to speak to them",
+     "Many are seen as conquests and are given little inner life, and violence is told as a joke"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might the ending look towards the novel itself?",
+    "options": [
+     "Galahad finds a book on the Thames, so that the story we have read turns out to be an old legend",
+     "Harris burns his books beside the river, so that the story we have read can never be told again",
+     "Moses wonders if he might write a book, so that his stories may become the one that we are reading",
+     "Tanty reads a book to the children, so that the story we have read will be forgotten by the men"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which judgement is best supported?",
+    "options": [
+     "Comedy hides the truth from us, and makes us believe that the men have never been unhappy",
+     "Comedy lets the men survive the city, and lets us feel the loneliness that they do not name",
+     "Tragedy destroys each of the men, and makes it impossible for us to laugh at any of the scenes",
+     "Anger drives the novel, and makes it clear that the men are planning to take over the city"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "LON.2": {
+  "name": "The Lonely Londoners: Themes, Context and Critics",
+  "green": [
+   {
+    "q": "Which ship brought several hundred Caribbean passengers to Tilbury in June 1948?",
+    "options": [
+     "The Mayflower",
+     "The Lusitania",
+     "The Golden Hind",
+     "The Empire Windrush"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What are people who came from the Caribbean between 1948 and 1971 often called?",
+    "options": [
+     "The Lost generation",
+     "The Beat generation",
+     "The Windrush generation",
+     "The Victorians"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which law of 1948 confirmed the right of people in the colonies to live in Britain?",
+    "options": [
+     "The Race Relations Act",
+     "The British Nationality Act",
+     "The Education Act",
+     "The Immigration Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain need workers after 1945?",
+    "options": [
+     "To rebuild after the war and staff its services",
+     "To fight a new war in the Caribbean",
+     "To dig a canal through London",
+     "To replace machines in the home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which new public service recruited many Caribbean nurses?",
+    "options": [
+     "The Royal Mail",
+     "The BBC",
+     "The coastguard",
+     "The National Health Service"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is creole?",
+    "options": [
+     "A kind of song about London",
+     "A dish that is made with rice",
+     "A language formed from the contact of several languages",
+     "A form of public transport"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is calypso?",
+    "options": [
+     "A slow dance from the English court",
+     "Trinidadian music that mixes wit, news and satire",
+     "A play that is performed at Christmas",
+     "A poem that has fourteen lines"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which great modernist novel has a day in London and streams of thought?",
+    "options": [
+     "Mrs Dalloway",
+     "Dracula",
+     "Emma",
+     "Hard Times"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"diaspora\" mean?",
+    "options": [
+     "A group of travelling actors",
+     "A sudden change in the weather",
+     "A government department",
+     "A people scattered from their homeland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is stream of consciousness?",
+    "options": [
+     "Writing that describes a journey by river",
+     "Writing that has been copied from a diary",
+     "Writing that imitates the flow of thought",
+     "Writing that leaves out every verb"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is assimilation?",
+    "options": [
+     "Refusing to speak to strangers",
+     "Becoming like the main group in a society",
+     "Moving from one house to another",
+     "Sending money to one's family"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year were there attacks on Black residents in Notting Hill?",
+    "options": [
+     "1958",
+     "1928",
+     "1938",
+     "1998"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the 1962 Commonwealth Immigrants Act do?",
+    "options": [
+     "It gave every migrant a house",
+     "It ended racism at work",
+     "It closed the port of London",
+     "It limited the right to come to Britain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What signs did some landlords put in windows?",
+    "options": [
+     "Notices welcoming new arrivals",
+     "Lists of the city's best jobs",
+     "Notices refusing Black tenants",
+     "Prices for food and heating"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who is the main character of \"Mrs Dalloway\"?",
+    "options": [
+     "Septimus Smith's wife",
+     "Clarissa Dalloway",
+     "Lady Bruton",
+     "Doris Kilman"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which novel by Selvon continues Moses's story?",
+    "options": [
+     "Moses Ascending",
+     "A Brighter Sun",
+     "Small Island",
+     "Voyage in the Dark"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Selvon do in the Second World War?",
+    "options": [
+     "He flew bombers over Germany for the RAF",
+     "He was a prisoner of war in Italy",
+     "He worked as a miner in Wales",
+     "He served in the Royal Naval Reserve in Trinidad"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What work had Selvon done in Trinidad before he left?",
+    "options": [
+     "Medicine",
+     "Farming",
+     "Journalism",
+     "Acting"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did Selvon come to Britain?",
+    "options": [
+     "1930",
+     "1950",
+     "1970",
+     "1948"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a \"mother country\"?",
+    "options": [
+     "A colonial name for Britain in relation to its colonies",
+     "A country that is governed by a queen",
+     "The land in which one's mother was born",
+     "A nation in which women may vote"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What had many migrants been taught before they came?",
+    "options": [
+     "That Britain was an enemy that they would have to defeat",
+     "That Britain was a poor place that needed their charity",
+     "That Britain was a distant legend that did not really exist",
+     "That Britain was a mother country to which they belonged"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novel show the gap between that idea and reality?",
+    "options": [
+     "Strangers without any rights are treated as citizens and are offered the best of the jobs",
+     "The men had expected hardship and are surprised to be met with great generosity by all",
+     "Citizens with a legal right to be there are treated as strangers and denied rooms and work",
+     "The men had expected snow and are disappointed to find that London is so warm and dry"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Selvon come to choose his narrative language?",
+    "options": [
+     "He tried a Caribbean form, and was told by his publisher that nobody would understand",
+     "He tried standard English, and found that the book came alive only in a Caribbean form",
+     "He wrote in French, and translated the book with the help of friends in London",
+     "He recorded real conversations, and copied them out without changing any words"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the effect of having the narrator speak like the characters?",
+    "options": [
+     "It removes the distance from which a \"correct\" narrator might look down on them",
+     "It adds a distance from which the characters can be judged by a \"correct\" narrator",
+     "It makes it impossible to tell which of the characters is speaking at any moment",
+     "It persuades us that the narrator is a child who does not understand what he sees"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does calypso influence the novel?",
+    "options": [
+     "Through long silences, solemn prayers and descriptions of the sea",
+     "Through strict rhyme, formal verse and stories of ancient kings",
+     "Through sad music, written in the margins of the printed page",
+     "Through witty anecdotes, exaggeration, nicknames and social satire"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How is class treated?",
+    "options": [
+     "The working-class English and the migrants have formed a single political party by the end",
+     "All of the English characters are rich, and none of the migrants ever meets a poor one",
+     "The working-class English and the migrants share streets and hardship, but not always sympathy",
+     "All of the migrants are rich, and they employ poor English people to work in their houses"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the city divide people in the novel?",
+    "options": [
+     "London is one large family, whose people know a great deal about the lives of their neighbours",
+     "London is made of small separate worlds, whose people know little of what happens elsewhere",
+     "London is divided by a wall, and the men need a permit in order to cross from one side to the other",
+     "London is divided by religion, and the men are not allowed to live near a church or a chapel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Harris suggest about identity?",
+    "options": [
+     "Englishness can be performed, but performance does not guarantee acceptance",
+     "Englishness is natural, and Harris had possessed it before he left home",
+     "Identity can never change, and Harris is unable to alter how he speaks",
+     "Identity is of no importance, and Harris never thinks about how he looks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is meant by calling the novel \"colonisation in reverse\"?",
+    "options": [
+     "People from London settle in the colonies and begin to change their laws",
+     "The empire gives back its land and asks its people to forget the past",
+     "The men return to Trinidad and take control of its government and trade",
+     "People from the colonies settle in the imperial capital and begin to change it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whose phrase was \"colonisation in reverse\"?",
+    "options": [
+     "The politician Enoch Powell",
+     "The novelist Joseph Conrad",
+     "The poet Louise Bennett",
+     "The historian Edward Gibbon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the novel use the seasons?",
+    "options": [
+     "Winter brings parties and wealth, summer illness, and the pattern is broken by a marriage",
+     "Winter brings hunger and fear, summer release, and the pattern repeats without progress",
+     "It is always winter in the novel, and none of the men can remember what the sun feels like",
+     "It is always summer in the novel, and the men find that London is no different from Trinidad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Selvon revise modernist pictures of London?",
+    "options": [
+     "He takes fog, fragments and wandering from Eliot and Woolf, and gives them to Black migrants",
+     "He takes castles, knights and magic from Tennyson, and gives them to wealthy English tourists",
+     "He refuses to mention anything that had appeared in the work of an earlier English writer",
+     "He copies whole pages from Dickens, and changes only the names of the streets and the people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the critic Susheila Nasta emphasise?",
+    "options": [
+     "Selvon's careful record of facts, and the lack of any humour in his picture of the city",
+     "Selvon's hatred of London, and his refusal to describe any of its pleasures",
+     "Selvon's interest in politics, and his use of the novel to support one party",
+     "Selvon's reinvention of London through language, and the melancholy beneath the comedy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What might a feminist critic say?",
+    "options": [
+     "The men respect every woman they meet and never boast of their success",
+     "The women control the story and decide how each of the men will be shown",
+     "The men answer their own humiliation by boasting of power over women",
+     "The women are all from Trinidad and refuse to speak to English people"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does food work in the novel?",
+    "options": [
+     "It brings illness and quarrels, and its absence shows how healthy the men have become",
+     "It brings memory and community, and its absence shows how close the men are to hunger",
+     "It is never mentioned, since the author believes that it is not a serious subject",
+     "It is always English, since the men have agreed to forget the cooking of their homes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is the word \"boys\" used?",
+    "options": [
+     "Affectionately, for grown men whom society refuses to treat as adults or equals",
+     "Exactly, for the children who are growing up in the streets of Bayswater",
+     "Insultingly, for the English workers whom Moses has been asked to employ",
+     "Formally, for the members of a club that has been founded by Harris"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How can the novel be compared with \"The Reluctant Fundamentalist\"?",
+    "options": [
+     "Both follow men who are born in a powerful city and learn how pleasant it is to be a tourist",
+     "Both are told by an American stranger who has no interest in the lives of people from abroad",
+     "Both are told by women who have been left at home and who are waiting for letters from abroad",
+     "Both follow men who are drawn to a powerful city and learn how conditional their welcome is"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do the two main characters differ in class?",
+    "options": [
+     "Changez has insecure manual night work, while Moses has elite education and high pay",
+     "Both are students at a famous university, and neither of them has ever needed to work",
+     "Changez has elite education and high pay, while Moses has insecure manual night work",
+     "Both are poor when they arrive, and each becomes the owner of a successful company"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the novel suggest about returning home?",
+    "options": [
+     "Home is remembered with horror, but the men are forced to return by a change in the law",
+     "Home is remembered with longing, but time and poverty make return less and less likely",
+     "Home is close and cheap to reach, and the men visit their families there every summer",
+     "Home is forgotten at once, and the men are surprised when they are asked about it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did critics of the 1950s sometimes underestimate the book?",
+    "options": [
+     "They saw charming, simple comedy and missed the skill of its language and design",
+     "They saw a difficult political essay and missed the comedy of its characters",
+     "They believed that it had been written by an Englishman as a kind of joke",
+     "They believed that it had been translated badly from a much longer book"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "How is the narrative voice a political act?",
+    "options": [
+     "It proves that only standard English is able to describe the city with any accuracy",
+     "It hides the author's origins, so that readers would take the book for an English one",
+     "It mocks the way in which the characters speak, so that readers would learn to avoid it",
+     "It makes a form of English once called broken into the language of a London novel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the novel anticipate later ideas of hybridity?",
+    "options": [
+     "Migrants and city remain exactly as they had been, so that nothing new can ever appear",
+     "The migrants forget everything that they had known, and become the same as their neighbours",
+     "Migrants and city change each other, so that new speech, food, music and identities appear",
+     "The city forgets everything that it had been, and becomes the same as the Caribbean"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In what sense is laughter double-edged in the book?",
+    "options": [
+     "It defends the men against the police, but it also gets them into trouble",
+     "It defends the men against pain, but it also helps them to avoid facing it",
+     "It is used only by the English, and it is always directed against the men",
+     "It is used only by the narrator, and the men never understand the jokes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might we read Galahad's quest?",
+    "options": [
+     "As a comic romance in which the grail is a place in the city that he has been taught to love",
+     "As a religious pilgrimage in which the grail is a church that he has been asked to repair",
+     "As a crime story in which the grail is a sum of money that he has stolen from his employer",
+     "As a journey home in which the grail is a farm that his father had promised to leave to him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the lack of a conventional plot say about migration?",
+    "options": [
+     "Arrival always leads to success, so that there is nothing interesting to tell us afterwards",
+     "Migration is too dull a subject for a novel, so that the author has to invent small jokes",
+     "Migration is a simple journey with a beginning and an end, so that no plot is necessary",
+     "Arrival does not lead to a clear success or failure, but to an unfinished state of waiting"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does Tanty complicate the picture of a male, rootless community?",
+    "options": [
+     "She breaks up the neighbourhood through gossip, and the men are forced to look for new rooms",
+     "She refuses to leave her house, and the men have to bring her everything that she needs",
+     "She builds a neighbourhood through family, talk and stubborn habit, where the men mostly drift",
+     "She returns to Jamaica at once, and the men are sorry that they had not been kinder to her"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What tension lies in the summer passage's sexual freedom?",
+    "options": [
+     "White desire for Black men has ended racism, and it brings the two groups together",
+     "White desire for Black men may be another form of racism, even as it offers pleasure",
+     "The men are not interested in the women, and the passage describes only the weather",
+     "The women are not interested in the men, and the passage describes only their anger"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Selvon handle anger about racism?",
+    "options": [
+     "It is present in jokes, pauses and small scenes, and its restraint makes it stronger",
+     "It is absent from the novel, and the men agree that they have been treated fairly",
+     "It is given to the narrator alone, and he breaks off the story to make speeches",
+     "It is given to Tanty alone, and the men ask her not to speak to them about it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How might recent events change how we read the novel?",
+    "options": [
+     "The 2012 Olympic Games showed that London had never had any difficulty in welcoming people from abroad",
+     "The return of the ship in 1998 showed that most of the passengers had been unhappy with life at sea",
+     "The sale of the author's house in 2005 showed that he had been a wealthy man when he wrote the book",
+     "The 2018 Windrush scandal showed that people with a right to live here could still be treated as strangers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "Selvon gives a set of rules, a history and a warning to people who were thinking of leaving London",
+     "Selvon gives a complete account of the laws on immigration, and leaves out how people had felt about them",
+     "Selvon gives a voice, a map and a melancholy music to people whom London had preferred not to notice",
+     "Selvon gives a comic picture of foolish people, and suggests that they had only themselves to blame"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "LAD.1": {
+  "name": "Lady Audley’s Secret: Plot, Characters and Structure",
+  "green": [
+   {
+    "q": "Who wrote Lady Audley's Secret?",
+    "options": [
+     "Mary Elizabeth Braddon",
+     "Wilkie Collins",
+     "Charlotte Brontë",
+     "George Eliot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year was it published as a book?",
+    "options": [
+     "1812",
+     "1902",
+     "1840",
+     "1862"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the name of the country house?",
+    "options": [
+     "Thornfield Hall",
+     "Mount Stanning",
+     "Audley Court",
+     "Wildernsea"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Lucy's job before she married?",
+    "options": [
+     "Actress",
+     "Governess",
+     "Nurse",
+     "Shop assistant"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whom does she marry at the start of the novel?",
+    "options": [
+     "Sir Michael Audley",
+     "Robert Audley",
+     "Luke Marks",
+     "Sir Harry Towers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is Sir Michael's daughter?",
+    "options": [
+     "Phoebe",
+     "Clara",
+     "Helen",
+     "Alicia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who becomes the detective of the story?",
+    "options": [
+     "Luke Marks",
+     "Dr Mosgrave",
+     "Robert Audley",
+     "Captain Maldon"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is Robert's profession, though he hardly works at it?",
+    "options": [
+     "Doctor",
+     "Barrister",
+     "Clergyman",
+     "Soldier"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Robert's old friend?",
+    "options": [
+     "George Talboys",
+     "Luke Marks",
+     "Harcourt Talboys",
+     "Sir Harry Towers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where has George been for more than three years?",
+    "options": [
+     "India",
+     "Canada",
+     "Russia",
+     "Australia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What news does George read when he comes home?",
+    "options": [
+     "That his father is ill",
+     "That he has lost his money",
+     "That his wife has died",
+     "That his son is missing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Lady Audley before she took a new name?",
+    "options": [
+     "Clara, George's sister",
+     "Helen Talboys, George's wife",
+     "Phoebe, a servant",
+     "Matilda, a stranger"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Lady Audley's maid?",
+    "options": [
+     "Phoebe Marks",
+     "Alicia Audley",
+     "Clara Talboys",
+     "Mrs Plowson"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who blackmails Lady Audley?",
+    "options": [
+     "Dr Mosgrave",
+     "Sir Michael",
+     "Mr Maldon",
+     "Luke Marks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where does George disappear?",
+    "options": [
+     "On the ship to Australia",
+     "In a London hotel",
+     "In the garden near the lime-tree walk",
+     "On the beach at Wildernsea"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Lady Audley set on fire?",
+    "options": [
+     "Audley Court",
+     "The Castle Inn",
+     "Robert's rooms",
+     "The village church"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is George's sister?",
+    "options": [
+     "Clara Talboys",
+     "Alicia Audley",
+     "Phoebe Marks",
+     "Helen Maldon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where is Lady Audley finally sent?",
+    "options": [
+     "To a prison in London",
+     "To a farm in Australia",
+     "To a convent in France",
+     "To a private asylum in Belgium"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What had she pushed George down?",
+    "options": [
+     "A flight of stairs",
+     "A cliff",
+     "An old well",
+     "A mine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whom does Robert marry at the end?",
+    "options": [
+     "Alicia",
+     "Clara",
+     "Phoebe",
+     "Lucy"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "How is Lucy seen by the people around her at first?",
+    "options": [
+     "As a charming, childlike and generous young woman whom everyone loves",
+     "As a cold, clever and ambitious woman whom everyone fears",
+     "As a sad, religious and silent woman whom everyone pities",
+     "As a plain, hard-working and honest woman whom everyone ignores"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does she say when Sir Michael proposes?",
+    "options": [
+     "That she has loved him from the first, and that she cares nothing for money",
+     "That she is already married, and that she must be given time to consider",
+     "That she will marry him later, and that she must first visit her father",
+     "That she cannot pretend to love him, and that she has known only poverty"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What had George done before the story begins?",
+    "options": [
+     "He had been sent to prison for a debt that belonged to his father",
+     "He had sold his wife's jewels to pay for his place in the army",
+     "He had left his wife and baby without warning to look for gold",
+     "He had taken his son abroad without telling his wife the reason"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How had Helen made people believe that she had died?",
+    "options": [
+     "She had left her clothes on a beach and swum out to a boat",
+     "She had paid to have a dying woman buried under her own name",
+     "She had written to a newspaper to say that her ship had been lost",
+     "She had set fire to a house and escaped through a back window"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What do Robert and George discover through a secret passage?",
+    "options": [
+     "A portrait of Lady Audley that reveals something sinister in her",
+     "A box of letters that proves that Sir Michael had known the truth",
+     "A sleeping child who turns out to be George's missing son",
+     "A hidden room in which Phoebe has been keeping stolen jewels"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the portrait affect George?",
+    "options": [
+     "He laughs aloud, since he has never seen a worse painting",
+     "He becomes ill, since he is afraid of the dark passage",
+     "He is delighted, since he has fallen in love with her",
+     "He falls silent, since he has recognised his wife"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What had Phoebe and Luke found in a secret drawer?",
+    "options": [
+     "A pistol and a bag of gold",
+     "A will and a marriage ring",
+     "A baby's shoe and a lock of hair",
+     "A map and a bunch of keys"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What kind of man is Robert when we first meet him?",
+    "options": [
+     "Active, severe and fond of law and argument",
+     "Lazy, good-natured and fond of novels and pipes",
+     "Poor, bitter and fond of cards and drink",
+     "Proud, religious and fond of prayer and charity"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What changes him?",
+    "options": [
+     "The loss of his friend gives him a purpose, and Clara strengthens it",
+     "The loss of his money gives him a purpose, and Alicia encourages it",
+     "The death of his uncle gives him a title, and Lady Audley envies it",
+     "The birth of his son gives him a home, and George comes to share it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does he build his case?",
+    "options": [
+     "He waits for the police to discover a weapon with her name on it",
+     "He forces Luke to confess in front of a judge on the first day",
+     "He relies on a dream in which George tells him what has happened",
+     "He gathers small pieces of circumstantial evidence into a chain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How does the handwriting help?",
+    "options": [
+     "A note written by George matches the writing of Luke Marks",
+     "A letter to Alicia proves that Robert has been telling lies",
+     "A note written by Helen matches the writing of Lady Audley",
+     "A letter to Clara proves that George is living in New York"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the label on a hat box, or bonnet box, reveal?",
+    "options": [
+     "That George had bought a present on the day when he disappeared",
+     "That Lucy Graham and Helen Talboys may have been the same traveller",
+     "That Phoebe had been stealing clothes from the house for years",
+     "That Sir Michael had been married to another woman in France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does Lady Audley burn the inn?",
+    "options": [
+     "She wants to destroy Robert, who knows her secret, and Luke, who is using it",
+     "She wants to destroy the evidence of a will, which would make Alicia rich",
+     "She has been told to do so by Phoebe, who hates the place and her husband",
+     "She does so by accident, when she drops a candle as she is running away"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does she claim when Robert confronts her?",
+    "options": [
+     "That she is innocent, as Phoebe will prove",
+     "That she is ill, as the doctor has told her",
+     "That she is Clara, as her ring will show",
+     "That she is mad, as her mother had been"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Dr Mosgrave conclude?",
+    "options": [
+     "She is completely mad, but she is harmless, and should be sent back to her family",
+     "She is perfectly sane, and innocent, and should receive an apology from Robert",
+     "She is not simply mad, but she is dangerous, and should be shut away quietly",
+     "She is perfectly sane, but guilty, and should be tried in public as an example"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why does Robert not take her to court?",
+    "options": [
+     "He wants to marry her himself when enough time has gone by",
+     "He wants to protect his uncle and the family's name from scandal",
+     "He has found out that the law does not apply to titled ladies",
+     "He has lost all of the evidence in the fire at the inn"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does Luke confess before he dies?",
+    "options": [
+     "That George had climbed out of the well and gone away alive",
+     "That George had been buried by him beneath the lime trees",
+     "That he had pushed George into the well for a sum of money",
+     "That he had been married to Lady Audley before he met Phoebe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is Sir Michael treated in the final chapters?",
+    "options": [
+     "He forgives her at once, and goes with her to live in Belgium",
+     "He refuses to believe Robert, and orders him to leave the house",
+     "He dies of shock, and leaves the whole of his money to George",
+     "He is broken by the truth, and leaves without wishing to see her again"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happens to Lady Audley at the end?",
+    "options": [
+     "She escapes from the asylum, and is seen in London by Alicia",
+     "She is cured in the asylum, and is allowed to return to her son",
+     "She dies in the asylum, and is mentioned briefly in the last chapter",
+     "She marries the doctor of the asylum, and opens a school for girls"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the last chapter arrange the survivors?",
+    "options": [
+     "In a courtroom in London, with speeches, sentences and anger",
+     "In a cottage by the river, with marriages, children and peace",
+     "At a graveside in Belgium, with prayers, tears and forgiveness",
+     "On a ship for Australia, with plans, maps and a chest of gold"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How does Braddon handle the \"secret\" of the title?",
+    "options": [
+     "We guess much of it early, so that suspense lies in how and when it will be proved",
+     "We are told all of it in the first chapter, so that there is no suspense in the novel",
+     "We never learn what it is, so that the title remains a puzzle after the last page",
+     "We learn that there was none, so that Robert's suspicions are shown to be foolish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How do Lady Audley's looks work in the novel?",
+    "options": [
+     "They fit the Victorian idea of a villain, and so allow us to know what she is from the start",
+     "They are never described, and so allow each reader to imagine a different face for her",
+     "They change in each chapter, and so allow her to escape from anyone who pursues her",
+     "They fit the Victorian ideal of a good woman, and so expose how little that ideal can tell us"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the effect of the portrait's Pre-Raphaelite style?",
+    "options": [
+     "Softened detail brings out a sweetness that her words and her actions conceal",
+     "The painting is so badly made that nobody in the novel can tell whom it represents",
+     "Exaggerated detail brings out a wickedness that her manners and her rooms conceal",
+     "The painting is so old that it proves her family had once owned the house and its land"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In what sense is Robert's detection also a story about himself?",
+    "options": [
+     "An honest young man loses his place among responsible husbands by falling in love with a criminal",
+     "An idle young man earns a place among responsible husbands by controlling a disorderly woman",
+     "A famous detective learns that he has been wrong and gives up his career in order to travel",
+     "A poor young man learns that he is a baronet and gives up his friends in order to be accepted"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How may the bond between Robert and George be read?",
+    "options": [
+     "As the strongest feeling in the novel, which marriage to a sister who looks like him makes respectable",
+     "As the weakest feeling in the novel, which is forgotten as soon as Robert has met Lady Audley",
+     "As a business arrangement, which comes to an end when George has paid the money that he owes",
+     "As a family quarrel, which is settled when the two men discover that they are really brothers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might readers sympathise with Lady Audley?",
+    "options": [
+     "She has never done anything wrong, and is accused by a man who wants her money",
+     "She is the only character who tells the truth, and is punished by her own husband",
+     "She gives up her title at once, and spends the rest of her life in helping the poor",
+     "She has been deserted, is poor, and uses the only assets that society allows her"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is suggested by the narrator's phrase \"mad to-day and sane to-morrow\"?",
+    "options": [
+     "The border between sanity and madness is clear, and doctors can always point it out",
+     "Madness is an act that anyone can perform if there is enough money to be gained",
+     "The border between sanity and madness is thin for everyone, and not only for her",
+     "Madness is an illness that lasts for only one day and may be cured by a night's sleep"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the setting of Audley Court contribute?",
+    "options": [
+     "Its noise, crowds and modern machines suggest a new age that has no room for secrets",
+     "Its peace, secret passages and stagnant well suggest buried crime beneath English order",
+     "Its ruins and graves suggest that the family has died out before the story begins",
+     "Its cheerful rooms and gardens suggest that nothing evil could ever take place there"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is uneasy about the happy ending?",
+    "options": [
+     "Order is restored by quietly imprisoning a woman without trial, and the narrator almost apologises for the happiness",
+     "Order is not restored, since Robert has been arrested, and the narrator refuses to say what will become of him",
+     "Order is restored by a public trial, and the narrator regrets that Lady Audley has been treated with such kindness",
+     "Order is not needed, since the crime was a dream, and the narrator explains that everyone had been asleep"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which judgement is best supported?",
+    "options": [
+     "The novel rewards its heroine, but makes her so dull that readers prefer the ordinary people around her",
+     "The novel forgives its heroine, but makes the reader feel that Robert should have been sent to prison",
+     "The novel forgets its heroine, but gives so much space to Alicia that she becomes the centre of the story",
+     "The novel punishes its heroine, but gives her the energy, wit and motive that make her unforgettable"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "LAD.2": {
+  "name": "Lady Audley’s Secret: Themes, Context and Critics",
+  "green": [
+   {
+    "q": "What kind of novel is Lady Audley's Secret?",
+    "options": [
+     "A war novel",
+     "A sensation novel",
+     "A children's story",
+     "A historical romance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which decade were sensation novels at their height?",
+    "options": [
+     "The 1860s",
+     "The 1810s",
+     "The 1900s",
+     "The 1930s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which novel by Wilkie Collins helped to start the fashion?",
+    "options": [
+     "The Time Machine",
+     "Middlemarch",
+     "Emma",
+     "The Woman in White"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is bigamy?",
+    "options": [
+     "Taking another person's money by threats",
+     "Setting fire to a building on purpose",
+     "Marrying someone when you are already married",
+     "Signing a paper in a false name"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is blackmail?",
+    "options": [
+     "Sending a letter without a stamp",
+     "Demanding money to keep a secret",
+     "Marrying for the sake of money",
+     "Lying to a judge in court"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"angel in the house\"?",
+    "options": [
+     "The Victorian ideal of a pure, devoted wife",
+     "A ghost that protects a family",
+     "A painting of Queen Victoria",
+     "A nurse who looks after children"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the Victorian governess?",
+    "options": [
+     "The wife of a governor in a colony",
+     "A lady who gave orders to the servants",
+     "A teacher in a large public school",
+     "An educated woman paid to teach a family's children"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which real case of 1860 put a detective in a country house?",
+    "options": [
+     "The Jack the Ripper murders",
+     "The Gunpowder Plot",
+     "The Road Hill House murder",
+     "The Great Train Robbery"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the name of the detective in that case?",
+    "options": [
+     "Sherlock Holmes",
+     "Jack Whicher",
+     "Robert Peel",
+     "Inspector Bucket"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a serial novel?",
+    "options": [
+     "A novel printed in regular parts",
+     "A novel about repeated murders",
+     "A novel with several authors",
+     "A novel that has no chapters"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the 1857 Matrimonial Causes Act do?",
+    "options": [
+     "It gave all women the vote",
+     "It banned marriage before twenty-one",
+     "It allowed women to become judges",
+     "It made divorce possible through a court"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Under coverture, what happened to a wife's property?",
+    "options": [
+     "It was shared by her children",
+     "It was kept by her father",
+     "It belonged to her husband",
+     "It was given to the Church"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the word \"asylum\" mean in the novel?",
+    "options": [
+     "A home for lost animals",
+     "An institution for the insane",
+     "A school for poor children",
+     "A court for civil cases"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a circulating library, such as Mudie's?",
+    "options": [
+     "A business that lent books to subscribers",
+     "A cart that sold newspapers in villages",
+     "A room in a palace that was kept for writers",
+     "A club in which novels were read aloud"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who were the Pre-Raphaelites?",
+    "options": [
+     "Politicians who opposed the vote",
+     "Doctors who treated the insane",
+     "Detectives who worked in London",
+     "Painters who used intense colour and close detail"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which gold rush of the 1850s explains George's fortune?",
+    "options": [
+     "The Alaskan gold rush",
+     "The Welsh gold rush",
+     "The Australian gold rush",
+     "The South African gold rush"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is a femme fatale?",
+    "options": [
+     "A woman who has been wrongly accused",
+     "A dangerously attractive woman",
+     "A woman who solves crimes",
+     "A woman who refuses to marry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Braddon's own early career?",
+    "options": [
+     "Acting",
+     "Nursing",
+     "Painting",
+     "Teaching"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"transgressive\" mean?",
+    "options": [
+     "Moving slowly",
+     "Copying the past",
+     "Obeying every rule",
+     "Breaking accepted limits"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is circumstantial evidence?",
+    "options": [
+     "A confession that has been signed in front of a witness",
+     "A weapon that is found at the place where a crime was committed",
+     "Facts that point to a conclusion without directly proving it",
+     "A story that has been invented to protect a friend"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did critics fear sensation novels?",
+    "options": [
+     "They thought that long stories of country life would bore readers and damage the book trade",
+     "They thought that thrilling stories of crime at home would excite nerves and corrupt women readers",
+     "They thought that foreign stories of travel would persuade servants to leave their employers",
+     "They thought that religious stories of guilt would frighten children and empty the churches"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was new about where sensation novels placed crime?",
+    "options": [
+     "In the modern, respectable English home and not in a distant castle",
+     "In a distant castle and not in the modern, respectable English home",
+     "In the colonies overseas and not in any part of England",
+     "In the criminal streets of London and not in the country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Braddon draw on the Gothic?",
+    "options": [
+     "Vampires, monsters, magic and a haunted abbey are moved into a futuristic age",
+     "She avoids it entirely, since her readers no longer enjoyed being frightened",
+     "She makes fun of it, since none of the characters is ever in any danger",
+     "Secret passages, a well, a portrait and an imprisoned woman are moved into a railway age"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do trains, telegrams and timetables matter?",
+    "options": [
+     "Modern speed makes both deception and detection impossible",
+     "They show that the novel takes place in a distant future",
+     "Modern speed makes both deception and detection possible",
+     "They show that Robert is too poor to own a carriage"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Lady Audley's rise suggest about class?",
+    "options": [
+     "Rank is always visible, and can never be imitated by an outsider",
+     "Rank may be performed by someone with beauty, manners and nerve",
+     "Rank has no value, and nobody in the novel wishes to possess it",
+     "Rank depends on education, and governesses are all of noble birth"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does marriage look like a market in the novel?",
+    "options": [
+     "Beauty is exchanged for security, and love is openly said to be missing",
+     "Love is exchanged for beauty, and security is openly said to be missing",
+     "Women buy husbands, and men are not allowed to refuse their offers",
+     "Money is of no interest, and couples marry only for the sake of religion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the treatment of madness reveal?",
+    "options": [
+     "A medical label can be used to cure a woman whose family has treated her cruelly",
+     "Doctors always refuse to become involved in the affairs of important families",
+     "Doctors always agree with each other about who is mad and who is not",
+     "A medical label can be used to silence a woman whose crimes would shame a family"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the critic Elaine Showalter say about Lady Audley?",
+    "options": [
+     "Her real secret is that she is a man, and has deceived everybody",
+     "Her real secret is that she loves Robert, and wishes to be caught",
+     "Her real secret is that she is sane, and represents other women",
+     "Her real secret is that she cannot read, and is ashamed of the fact"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Robert's misogyny appear?",
+    "options": [
+     "He refuses to speak to any woman until the final chapter",
+     "He complains at length about women's energy and power over men",
+     "He praises women's intelligence and asks for them to be made judges",
+     "He believes that women are never able to commit a serious crime"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Clara both match and contrast with Lady Audley?",
+    "options": [
+     "Both are strong-willed, but Clara's force is directed towards duty to a man",
+     "Both are weak-willed, but Clara's weakness is excused because she is a servant",
+     "Both are actresses, but Clara's performances are admired by the whole of London",
+     "Both are criminals, but Clara's crime is never discovered by the police"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the narrator's voice contribute?",
+    "options": [
+     "Cold, scientific comment that leaves out every kind of feeling or opinion",
+     "A confession, since the narrator turns out to have helped Lady Audley",
+     "A lament, since the narrator is George's ghost speaking from the well",
+     "Chatty, ironic comment that both guides and teases the reader's moral feelings"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do houses work as symbols?",
+    "options": [
+     "An ugly surface hides treasure, safety and stories that ought to be celebrated",
+     "They show how poor the characters are, and how much they wish for a farm",
+     "A calm surface hides decay, secret spaces and stories that have been buried",
+     "They show that the past has been forgotten, and that everything is newly built"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why might 1860s readers have felt guilty pleasure in Lady Audley?",
+    "options": [
+     "She follows each rule of conduct that respectable women were taught to obey",
+     "She acts out ambition and anger that respectable women were taught to deny",
+     "She is punished on the first page, so that nobody needs to worry about her",
+     "She is so unattractive that nobody could be tempted to behave as she does"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the use of a barrister as detective do?",
+    "options": [
+     "It links family, law and class, and keeps the matter inside the gentry",
+     "It links crime, science and trade, and hands the matter to the police",
+     "It makes the novel a comedy, since barristers were not allowed to marry",
+     "It makes the novel a tragedy, since Robert must accuse his own mother"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the novel treat fatherhood?",
+    "options": [
+     "Kind, wise and present fathers prevent the disasters of their children",
+     "It is not mentioned, since all of the characters had been brought up as orphans",
+     "It is idealised, since Harcourt Talboys welcomes his son home on the first page",
+     "Weak, harsh or absent fathers help to cause the disasters of their children"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How may the novel be compared with \"In Cold Blood\"?",
+    "options": [
+     "Both are true stories in which the names of the criminals have been changed by the law",
+     "Both are told by the criminal, who describes the events while waiting for the death sentence",
+     "Both bring violent crime into places of apparent safety and ask what lies behind a criminal",
+     "Both end with the discovery that no crime has been committed and that everyone is safe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do their forms differ?",
+    "options": [
+     "Braddon claims documentary truth, while Capote uses an ironic narrator and coincidence",
+     "Braddon uses an ironic narrator and coincidence, while Capote claims documentary truth",
+     "Both are written as plays, though Braddon's has many more characters than Capote's",
+     "Both are written as letters, though Capote's are sent by the police to each other"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How do they treat mental illness and guilt?",
+    "options": [
+     "In both, experts' labels sit uneasily beside law, class and the wish to punish",
+     "In both, doctors cure the criminal, who is then allowed to return to the family",
+     "In neither is there a doctor, since the criminals are never caught by the police",
+     "In neither is there any doubt, since the criminals are said to have no feelings"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the detective plot do to private life?",
+    "options": [
+     "Letters, clothes and rooms are ignored, so that privacy is carefully protected",
+     "Private life is shown to be dull, so that Robert soon returns to his law books",
+     "Private life is made public, so that the newspapers print the secret at once",
+     "Letters, clothes and rooms become clues, so that privacy itself looks suspicious"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Henry James recognise in Braddon's work?",
+    "options": [
+     "That she had taken fiction back to the castles of medieval Italy",
+     "That she had written the first novel to be set in the Australian goldfields",
+     "That she had brought the mysterious to our own doors, in modern life",
+     "That she had proved women were unable to write about serious crime"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Does the novel support or undermine Victorian ideas of femininity?",
+    "options": [
+     "It rejects them in its plot, while its heroine's sincere goodness shows that they are natural",
+     "It restores them in its plot, while its heroine's brilliant acting shows that they are a costume",
+     "It never refers to them, since the story deals only with the property of men",
+     "It supports them in every way, since its heroine remains gentle and obedient"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the diagnosis scene expose the link between medicine and power?",
+    "options": [
+     "The doctor revises his view once he has heard about violence and scandal, and offers a discreet solution",
+     "The doctor refuses to change his view when he is offered money, and reports Robert to the police",
+     "The doctor finds that Robert is the one who is mad, and has him taken away to the asylum in Belgium",
+     "The doctor finds nothing wrong with anyone, and advises the whole family to take a holiday by the sea"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How might a Marxist critic read the novel?",
+    "options": [
+     "A rich woman's gift of property and title is accepted, and the ruling family welcomes its workers",
+     "The servants take over the house, and the ruling family is forced to look for work in the town",
+     "Money is shown to have no influence, and the ruling family gives its land to the poor of the village",
+     "A poor woman's attack on property and title is defeated, and the ruling family closes its ranks"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the significance of Lady Audley's many names?",
+    "options": [
+     "Identity for a woman is fixed at birth, and so may never be changed",
+     "She has forgotten who she is, and so cannot be held responsible",
+     "Identity for a woman depends on men and papers, and so may be forged",
+     "She is several different women, and so Robert has accused the wrong one"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the revelation that George is alive change our judgement?",
+    "options": [
+     "She is innocent in every way, and her punishment is immediately cancelled by Robert",
+     "She is guilty in intention but not of murder, while her punishment remains the same",
+     "She is guilty of two murders instead of one, and her punishment is made more severe",
+     "She is proved to have been mad, and her punishment is changed to a course of treatment"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why can the ending be called ideological?",
+    "options": [
+     "It rewards marriage, work and domestic peace, and hides the violence on which that peace depends",
+     "It rewards crime, idleness and ambition, and hides the fact that Lady Audley has escaped",
+     "It punishes the men for their cruelty, and shows the women living together without them",
+     "It refuses to give any rewards, and shows that marriage always leads to crime and madness"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Braddon use irony in calling the novel's peaceful places peaceful?",
+    "options": [
+     "She reminds us of games in quiet country spots, so that the reader is able to feel at ease",
+     "She shows that the town is far more dangerous, so that the reader will choose to live in the country",
+     "She shows that there are no quiet places, since every scene takes place in the middle of a crowd",
+     "She reminds us of murders in quiet country spots, so that beauty itself becomes a warning"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How might the secret be larger than one woman's past?",
+    "options": [
+     "It may be the location of a treasure, or the address of a bank, that Sir Michael has forgotten",
+     "It may be the identity of the narrator, or the name of the painter, that nobody ever finds out",
+     "It may be the anger of women, or the falseness of the respectable home, that no one wants to name",
+     "It may be the date of the wedding, or the age of the bride, that Alicia refuses to tell anyone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is gained by comparing male and female transgression in the novel?",
+    "options": [
+     "George's desertion, Luke's violence and Robert's intrusion are punished more severely than her deceit",
+     "George's desertion, Luke's violence and Robert's intrusion are excused more easily than her deceit",
+     "The men have done nothing wrong, so that the comparison only makes her crimes seem greater",
+     "The women have done nothing wrong, so that the comparison only makes the men's crimes seem greater"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "It thrills readers with rebellion, and then calms them, but the calm is less convincing than the thrill",
+     "It calms readers with duty, and then shocks them, but the shock is less convincing than the calm",
+     "It teaches readers to obey the law, and never allows them to feel any interest in the criminal",
+     "It teaches readers to break the law, and never allows them to feel any sympathy for the victims"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "ICB.1": {
+  "name": "In Cold Blood: Plot, Characters and Structure",
+  "green": [
+   {
+    "q": "Who wrote In Cold Blood?",
+    "options": [
+     "Norman Mailer",
+     "Harper Lee",
+     "Truman Capote",
+     "Raymond Chandler"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year was it published as a book?",
+    "options": [
+     "1936",
+     "1966",
+     "1986",
+     "2006"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which American state do the murders take place?",
+    "options": [
+     "Kansas",
+     "Texas",
+     "Nevada",
+     "California"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the name of the village near the farm?",
+    "options": [
+     "Olathe",
+     "Lansing",
+     "Leavenworth",
+     "Holcomb"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which family is killed?",
+    "options": [
+     "The Smiths",
+     "The Hickocks",
+     "The Clutters",
+     "The Deweys"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which month and year did the murders happen?",
+    "options": [
+     "July 1949",
+     "November 1959",
+     "March 1969",
+     "April 1965"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many members of the family are killed?",
+    "options": [
+     "Four",
+     "Two",
+     "Six",
+     "One"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the father's name?",
+    "options": [
+     "Alvin Dewey",
+     "Floyd Wells",
+     "Walter Hickock",
+     "Herbert Clutter"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is his work?",
+    "options": [
+     "Banking",
+     "Teaching",
+     "Farming",
+     "Law"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who is the sixteen-year-old daughter?",
+    "options": [
+     "Susan",
+     "Nancy",
+     "Beverly",
+     "Bonnie"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is the fifteen-year-old son?",
+    "options": [
+     "Kenyon",
+     "Bobby",
+     "Richard",
+     "Tex"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who are the two killers?",
+    "options": [
+     "Alvin Dewey and Harold Nye",
+     "Floyd Wells and Bobby Rupp",
+     "Lowell Andrews and Tex Smith",
+     "Perry Smith and Dick Hickock"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which detective leads the investigation?",
+    "options": [
+     "Harold Nye",
+     "Clarence Duntz",
+     "Alvin Dewey",
+     "Roy Church"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "For which organisation does he work?",
+    "options": [
+     "The New York Police",
+     "The Kansas Bureau of Investigation",
+     "The United States Army",
+     "Scotland Yard"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What had the killers hoped to find in the house?",
+    "options": [
+     "A safe full of money",
+     "A famous painting",
+     "A list of names",
+     "A hidden gun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "About how much money did they take?",
+    "options": [
+     "Ten thousand dollars",
+     "About a thousand dollars",
+     "Half a million dollars",
+     "Between forty and fifty dollars"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who had told Dick about the farm?",
+    "options": [
+     "Bobby Rupp, a neighbour",
+     "Nancy's teacher",
+     "Floyd Wells, a fellow prisoner",
+     "Perry's sister"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where are the killers arrested?",
+    "options": [
+     "Mexico City",
+     "Las Vegas",
+     "Miami",
+     "New York"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How are they put to death?",
+    "options": [
+     "By hanging",
+     "By electric chair",
+     "By firing squad",
+     "By gas"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which year are they executed?",
+    "options": [
+     "1959",
+     "1960",
+     "1975",
+     "1965"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "How does the book begin?",
+    "options": [
+     "With a detailed account of the shots that killed the family in the night",
+     "With a conversation between the two killers in their prison cells",
+     "With a description of a lonely, ordinary place on the high wheat plains",
+     "With a speech by the detective on the first morning of the trial"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What effect do the first chapters have as they move between the family and the killers?",
+    "options": [
+     "The reader does not know who will die, and the family's last day seems unimportant",
+     "The reader knows what is coming, and the family's last day becomes almost unbearable",
+     "The reader believes that the family is guilty, and is relieved when the car arrives",
+     "The reader learns that the two groups are related, and is surprised by the quarrel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How is Mr Clutter presented?",
+    "options": [
+     "As respected, strict and self-made, a man at the centre of his community",
+     "As feared, dishonest and lonely, a man at the edge of his community",
+     "As poor, unlucky and bitter, a man who has recently lost his land",
+     "As careless, cheerful and weak, a man who is ruled by his children"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is sad about Bonnie Clutter's life?",
+    "options": [
+     "She has lost her sight, and depends upon her children to read to her",
+     "She has never wanted to live in the country, and is planning to leave",
+     "She has quarrelled with her daughters, and has not spoken to them for years",
+     "She has suffered for years from depression, and spends much time in her room"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Nancy's busy last day show?",
+    "options": [
+     "A lazy, selfish girl whose life is empty of any real plans",
+     "A frightened girl who has begun to suspect that she is in danger",
+     "A generous, capable girl whose life is full of plans for others",
+     "A rebellious girl who is about to run away with her boyfriend"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What do we learn about Perry's childhood?",
+    "options": [
+     "Family wealth, kindness at private schools, and a quarrel with a much older brother",
+     "Family breakdown, cruelty in institutions, and the deaths of a mother, brother and sister",
+     "A quiet life on a farm, success at school, and an early marriage to a neighbour",
+     "A life in the theatre, fame as a singer, and an accident that had ended his career"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Perry differ from Dick?",
+    "options": [
+     "He is a dreamer who loves words, songs and maps, while Dick is practical and boastful",
+     "He is practical and boastful, while Dick is a dreamer who loves words, songs and maps",
+     "He is a religious man who prays every night, while Dick believes in nothing at all",
+     "He is a family man who writes to his children, while Dick has never known his parents"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do we learn about Dick's background?",
+    "options": [
+     "He came from a rich but cruel family, and had been wounded in the war in Korea",
+     "He had grown up in an orphanage, and had never been to school",
+     "He had been brought up in Mexico, and had never been in prison before",
+     "He came from a poor but caring family, and had been hurt in a car accident"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What dream returns to Perry throughout his life?",
+    "options": [
+     "A black horse that carries him home and refuses to let him leave",
+     "A white ship that sinks slowly while his family looks on from the shore",
+     "A great yellow bird that comes to rescue him and punish his enemies",
+     "A silent crowd that follows him from one city to the next"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does the town change after the murders?",
+    "options": [
+     "Neighbours leave their doors open, light a fire and share their food",
+     "Neighbours lock their doors, keep the lights on and suspect one another",
+     "Neighbours move away, and the farm is turned into a museum for tourists",
+     "Neighbours refuse to talk to the police, and arrest the killers by themselves"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the case do to Alvin Dewey?",
+    "options": [
+     "He becomes obsessed, loses weight and sleep, and cannot settle to family life",
+     "He becomes famous, gains wealth and power, and decides to stand for election",
+     "He becomes bored, hands over his work and goes away for a long holiday",
+     "He becomes certain of the answer, and never has any doubt about who is guilty"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How is the case solved?",
+    "options": [
+     "A detective finds a letter that Perry had written to Nancy a week before the crime",
+     "A neighbour remembers the number of the car that had been parked outside the farm",
+     "A bank reports that the two men have tried to spend a large number of old coins",
+     "A prisoner who had once worked for Mr Clutter tells the authorities what he had said to Dick"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What physical evidence helps to convict them?",
+    "options": [
+     "A diary in which they had described the crime",
+     "A photograph that had been taken by Kenyon",
+     "Boot prints that match the soles of their footwear",
+     "Fingerprints on a glass in the kitchen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When does the reader learn exactly what had happened in the house?",
+    "options": [
+     "On the first page, through the narrator's own summary",
+     "Late in the book, through Perry's confession in a car",
+     "Never, since neither of the killers agrees to speak",
+     "In the middle, through a letter from Floyd Wells"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What contradictions appear in Perry's behaviour that night?",
+    "options": [
+     "He makes the victims more comfortable, and then kills",
+     "He refuses to go into the house, and then takes the money",
+     "He warns the victims, and then helps them to escape",
+     "He weeps for the victims, and then calls the police"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the trial leave largely unheard?",
+    "options": [
+     "The confession that each man had made to the police",
+     "The names of the four people who had been killed",
+     "The opinion of the citizens of Garden City",
+     "Full evidence from a psychiatrist about the two men's minds"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What rule about insanity limits the psychiatrist's evidence?",
+    "options": [
+     "The Miranda Rule, which gives the accused a right to refuse to answer any questions",
+     "The Homestead Rule, which allows farmers to protect their land with guns",
+     "The M'Naghten Rule, which asks only if the accused knew that what he did was wrong",
+     "The Holcomb Rule, which prevents local people from serving on a jury"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happens during the years on Death Row?",
+    "options": [
+     "Escape and recapture, a second murder, and Dick's marriage to a woman whom he had met",
+     "Appeals and delays, the arrival of other prisoners, and Perry's attempt to starve himself",
+     "Pardon and release, a change of name, and a new life for both of the men in Mexico",
+     "Study and success, a best-selling book, and a friendship with the Clutter daughters"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does Perry behave at the gallows?",
+    "options": [
+     "He offers an apology, while saying that it may be meaningless",
+     "He refuses to walk, while shouting that he is innocent",
+     "He laughs at the crowd, while Dick asks to be forgiven",
+     "He sings a song, while Dick reads aloud from the Bible"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the final scene of the book?",
+    "options": [
+     "Dewey burns the files of the case and gives up his work as a detective",
+     "Perry's father visits the prison and collects his son's guitar and papers",
+     "The narrator returns to the empty farm and is shown around by its new owner",
+     "Dewey meets Nancy's friend Susan at the graves and walks away towards the wheat"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How does the structure turn a known outcome into suspense?",
+    "options": [
+     "The question remains who is guilty, and a false suspect is accused in every chapter",
+     "The outcome is kept secret, and the reader does not learn who has died until the trial",
+     "The question moves from who and whether to how and why, and answers are held back",
+     "The outcome is changed, and the reader discovers that the family has survived"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the effect of the title's double meaning?",
+    "options": [
+     "It describes the weather, but may also describe the feelings of people who live on the plains",
+     "It describes the killings, but may also describe the state's slow and deliberate executions",
+     "It describes the detective, but may also describe the journalist who had paid him for the story",
+     "It describes a disease, but may also describe the medicine that had been given to Bonnie"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is the four-part structure significant?",
+    "options": [
+     "It moves from life and approach, through pursuit and answer, to punishment, giving the shape of tragedy",
+     "It moves from trial to crime to childhood, giving the shape of a journey back to innocence",
+     "It gives one part to each of the victims, so that the killers are kept out of the story",
+     "It gives one part to each season, so that the story ends with the harvest that follows the crime"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does Capote's own absence from the book work?",
+    "options": [
+     "It creates an air of mystery, though he appears by name in the final chapter",
+     "It shows that he had never been to Kansas, though he had spoken to the killers",
+     "It shows that he had no opinion, though he had been asked for one by the police",
+     "It creates an air of objectivity, though his choices shape every scene and sympathy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why does the book spend so long on the family's ordinary habits?",
+    "options": [
+     "Pies, clocks, pets and errands contain clues that allow Dewey to identify the killers",
+     "They show that the family had been careless, and so had been partly to blame for the crime",
+     "Pies, clocks, pets and errands make the victims people, and not merely the reason for a case",
+     "They fill the space that would have been given to the killers if they had agreed to talk"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How do the killers' travels work in the middle of the book?",
+    "options": [
+     "Careful movement, large crimes and great success make a thrilling version of the American road story",
+     "Aimless movement, small crimes and failed dreams make a dark parody of the American road story",
+     "They are described in a few lines, so that attention remains upon the grief of the community",
+     "They are invented by Dewey, so that he is able to explain why the arrest has taken so long"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What moral difficulty does our closeness to Perry create?",
+    "options": [
+     "Understanding his pain may bring compassion without cancelling the horror of what he did",
+     "Understanding his pain proves that he is innocent, so that Dick alone deserves our anger",
+     "His pain is shown to be a lie, so that we feel ashamed of having listened to him",
+     "His pain is kept hidden, so that we are never asked to think about him as a person"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What may be troubling about the peaceful last scene?",
+    "options": [
+     "It offers comfort through a trial that the newspapers later said had been unfair",
+     "It gives the last word to Dick, whose opinion had been left out until that point",
+     "It gives the last word to the killers' families, who had asked not to be mentioned",
+     "It offers comfort through a meeting that Dewey later said had not taken place"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How are the two worlds of the book set against each other?",
+    "options": [
+     "A rich America of cities, banks and theatres meets a poor America of farms, churches and schools",
+     "A modern America of machines meets an ancient America whose people have no knowledge of the law",
+     "A settled America of land, church and family meets a rootless America of prison, poverty and roads",
+     "A peaceful America of the present meets a violent America that had ended with the Civil War"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which judgement is best supported?",
+    "options": [
+     "It makes the victims' lives seem unimportant, and asks us to admire the courage of the killers",
+     "It makes the victims' lives and the killers' damage equally vivid, and leaves us to hold both in mind",
+     "It makes the killers' lives seem unimportant, and gives us only the facts about the evidence",
+     "It makes the community's guilt seem certain, and asks us to blame Holcomb for the crime"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "ICB.2": {
+  "name": "In Cold Blood: Themes, Context and Critics",
+  "green": [
+   {
+    "q": "What did Capote call his new form?",
+    "options": [
+     "The detective play",
+     "The prose poem",
+     "The news report",
+     "The nonfiction novel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which magazine did it first appear?",
+    "options": [
+     "Time",
+     "Life",
+     "The New Yorker",
+     "Punch"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which novelist, a childhood friend, helped Capote with research in Kansas?",
+    "options": [
+     "Toni Morrison",
+     "Harper Lee",
+     "Sylvia Plath",
+     "Carson McCullers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which famous novel had she written?",
+    "options": [
+     "To Kill a Mockingbird",
+     "Beloved",
+     "The Bell Jar",
+     "The Color Purple"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the literary movement that mixed reporting with the methods of fiction?",
+    "options": [
+     "Romanticism",
+     "The Movement",
+     "Naturalism",
+     "New Journalism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is true crime?",
+    "options": [
+     "Crime stories based on dreams",
+     "Reports written by judges",
+     "Writing about real criminal cases",
+     "Stories told by detectives for children"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is capital punishment?",
+    "options": [
+     "A very large fine",
+     "The death penalty",
+     "Prison for life",
+     "Hard labour"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which actor won an Oscar for playing Capote in 2005?",
+    "options": [
+     "Philip Seymour Hoffman",
+     "Tom Hanks",
+     "Robert Blake",
+     "Toby Jones"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an omniscient narrator?",
+    "options": [
+     "One who is a character in the story",
+     "One who tells only lies",
+     "One who speaks to the police",
+     "One who seems to know everything"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which decade was the book published?",
+    "options": [
+     "The 1940s",
+     "The 1980s",
+     "The 1960s",
+     "The 1920s"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is objectivity?",
+    "options": [
+     "Refusing to speak in public",
+     "Keeping personal opinions out",
+     "Telling a story backwards",
+     "Agreeing with everyone"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"motive\" mean?",
+    "options": [
+     "The reason for an act",
+     "The place of a crime",
+     "The name of a witness",
+     "The proof of innocence"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a psychiatrist?",
+    "options": [
+     "A lawyer who defends the poor",
+     "A detective who studies footprints",
+     "A priest who visits prisons",
+     "A doctor who treats mental illness"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is Death Row?",
+    "options": [
+     "A road that leads to a cemetery",
+     "A list of the victims of a crime",
+     "Cells for prisoners who are waiting for execution",
+     "The front bench in a courtroom"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which religious and farming region of the United States contains Kansas?",
+    "options": [
+     "New England",
+     "The Midwest",
+     "The Deep South",
+     "The Pacific coast"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is reconstruction in writing?",
+    "options": [
+     "Rebuilding a scene from evidence and interviews",
+     "Repairing a damaged book",
+     "Changing the ending of a story",
+     "Writing a second edition"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is an appeal?",
+    "options": [
+     "A speech made to a crowd",
+     "A letter to a newspaper",
+     "A confession made in writing",
+     "A request for a higher court to review a case"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"American Dream\" for a man like Mr Clutter?",
+    "options": [
+     "Fame as an actor in Hollywood",
+     "A quiet life without any neighbours",
+     "Prosperity and respect earned through hard work",
+     "Winning a fortune by gambling"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which film version, partly shot at the real locations, came out in 1967?",
+    "options": [
+     "Capote",
+     "In Cold Blood",
+     "Infamous",
+     "Badlands"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"empathy\" mean?",
+    "options": [
+     "Feeling with another person",
+     "Hating another person",
+     "Forgetting a crime",
+     "Proving a fact"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Capote claim about the accuracy of the book?",
+    "options": [
+     "That most of it was invented, although later research has confirmed it",
+     "That he had changed the names, although the families had asked him not to",
+     "That he had copied it from the police, although they had refused to help him",
+     "That every word was true, although later research has questioned this"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did he say that he had recorded interviews?",
+    "options": [
+     "He used a hidden machine, and typed out every word that he had heard",
+     "He asked people to write down their own stories, and corrected the spelling",
+     "He took no notes in front of people, and trusted his trained memory",
+     "He relied on newspapers, and never met any of the people in the case"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which kinds of detail have later been challenged?",
+    "options": [
+     "The names of the victims, the date of the crime, and the state in which it took place",
+     "The final graveyard scene, some of the investigation's timing, and some of Dewey's role",
+     "The fact of the trial, the verdict of the jury, and the punishment that was given",
+     "The existence of Perry and Dick, their car, and the prison where they had met"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why does his relationship with Perry raise ethical questions?",
+    "options": [
+     "He became close to him, but could not finish the book until the executions",
+     "He refused to meet him, but pretended in the book that they had been friends",
+     "He paid for his defence, but was forbidden by the court to mention it in the book",
+     "He had known him since childhood, but had never mentioned this to anyone at all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the book question the death penalty?",
+    "options": [
+     "By printing a long essay against it, signed by the author, in the final part of the book",
+     "By showing that the two men are innocent and that the real killer has not been found",
+     "By comparing it with other punishments in a table that covers fifty American states",
+     "By showing its delays, its inequality and its physical reality without direct comment"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How is class important to the crime?",
+    "options": [
+     "The killers' wealth and education stand against the Clutters' poverty and shame",
+     "Both groups are rich, and the crime is the result of a quarrel about business",
+     "The killers' envy and exclusion stand against the Clutters' security and standing",
+     "Both groups are poor, and the crime is the result of a quarrel about land"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does Capote treat psychiatric explanation?",
+    "options": [
+     "He makes fun of the doctor, so that the reader will agree with the decision of the jury",
+     "He prints what the doctor would have said, so that the reader hears what the jury did not",
+     "He leaves out the doctor completely, so that the reader is unaware that he had existed",
+     "He claims to be a doctor himself, so that the reader will trust his opinion of Perry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Dr Joseph Satten's theory suggest about Perry?",
+    "options": [
+     "That he might kill in a kind of dream state, when a victim became a figure from his past",
+     "That he had planned each detail for many years, and had chosen the family out of jealousy",
+     "That he had been forced by Dick to kill, and had never had any violent feelings of his own",
+     "That he had been cured in prison, and was no longer a danger to himself or to others"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the book suggest about chance?",
+    "options": [
+     "Careful planning and a stolen key are enough to explain why the family was chosen",
+     "Nothing happens by accident, since each event has been arranged by the detective",
+     "The family had been warned several times, and had decided to ignore the danger",
+     "A remark in a prison cell and an unlocked door are enough to join separate lives"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What literary techniques does Capote borrow from fiction?",
+    "options": [
+     "Rhyme, metre, chorus, prologue and epilogue",
+     "Magic, talking animals, prophecy and disguise",
+     "Scenes, dialogue, symbols, shifting viewpoint and suspense",
+     "Footnotes, tables, maps, statistics and an index"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How does he borrow from film?",
+    "options": [
+     "Through stage directions, camera numbers and the names of the actors",
+     "Through cross-cutting, close detail and scenes that end on an image",
+     "Through long speeches made by a presenter who stands beside the victims",
+     "Through songs that are printed at the beginning and end of each chapter"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the setting come to represent?",
+    "options": [
+     "An ideal of small-town safety that is shown to have been fragile",
+     "A city of crime in which a murder is not a surprise to anyone",
+     "A frontier without any laws in which families have to carry guns",
+     "A holiday resort in which strangers are always made welcome"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does the book present masculinity?",
+    "options": [
+     "Through kindness, patience and care, in which each man hopes to be thought gentle",
+     "It avoids the subject, since the most important people in the case were women",
+     "It praises the killers, since they are shown to be braver than the detectives",
+     "Through insult, boasting, shame and violence, in which each man fears being thought weak"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How may the bond between Perry and Dick be described?",
+    "options": [
+     "Lifelong friendship and loyalty, with a shared belief in religion and family",
+     "Complete indifference, with neither man able to remember the other's name",
+     "Mutual need and mutual contempt, with an undertone of attraction and rivalry",
+     "Father and son, with the older man teaching the younger how to earn a living"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Kenneth Tynan accuse Capote of?",
+    "options": [
+     "Failing to do enough to help the police to find the killers of the family",
+     "Failing to do enough to help save the men whose story he was using",
+     "Paying the two men to confess to a crime that they had not committed",
+     "Copying large parts of the book from an article written by Tynan himself"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might a critic defend him?",
+    "options": [
+     "He gave attention to lives that would have been forgotten, and could not have changed the verdict",
+     "He gave money to all of the people in the book, and was able to change the verdict of the court",
+     "He had never claimed that the book was true, and had warned his readers that it was only a novel",
+     "He had asked for his name to be taken off the book, and had refused to accept any payment for it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How may the book be compared with \"Lady Audley's Secret\"?",
+    "options": [
+     "Both show violence among sailors at sea, and both are told by a captain to his friends",
+     "Both show crimes that are solved by the police in one day, and both end with a pardon",
+     "Both show criminals who are never named, and both leave the reader without an answer",
+     "Both show violence breaking into respectable homes, and both withhold and release secrets"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do they differ in what they make of the detective?",
+    "options": [
+     "Robert acts for the public and the law, while Dewey acts from love and family honour",
+     "Both are paid by the victims' families, though only Dewey is successful in the end",
+     "Robert acts from love and family honour, while Dewey acts for the public and the law",
+     "Both are criminals themselves, though only Robert is discovered and sent to prison"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does publication in the mid-1960s add?",
+    "options": [
+     "It appeared during a time of complete calm, when few readers had any interest in crime or in politics",
+     "It appeared among assassinations and social conflict, when confidence in American safety was shaken",
+     "It appeared at the end of the Second World War, when most readers were looking for heroic stories",
+     "It appeared before television, when most readers had no other way of learning about the case"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What has been the book's influence?",
+    "options": [
+     "It became the model for much later true crime in books, film and podcasts",
+     "It ended the interest in true crime for the rest of the twentieth century",
+     "It led to a law that prevents writers from interviewing prisoners",
+     "It has had no influence, since it was not reprinted after 1966"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "How does the idea of a \"nonfiction novel\" create tension?",
+    "options": [
+     "The authority of fact and the freedom of art are the same thing, so that no tension is possible",
+     "The book has no facts in it, so that readers are free to treat all of it as a work of art",
+     "The book has no art in it, so that readers are free to use it as a police record of the case",
+     "The authority of fact and the freedom of art support each other, but may also betray each other"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does Capote's apparent neutrality conceal?",
+    "options": [
+     "A secret code in the chapter titles tells careful readers the name of a third killer",
+     "He had no sympathy for anyone, and hoped that the reader would share his boredom",
+     "Selection, order and image guide our sympathies while the narrator seems to say nothing",
+     "He had been asked by the police to hide the fact that the wrong men had been hanged"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far does the book explain evil?",
+    "options": [
+     "It assembles no causes at all, and says that such questions should not be asked",
+     "It assembles causes with great care, but leaves a gap between cause and act",
+     "It finds a single cause in poverty, and shows that all poor people are dangerous",
+     "It finds a single cause in religion, and shows that the church had been to blame"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How does the book invite comparison with tragedy?",
+    "options": [
+     "An approaching fate, a fall from order, and pity and fear are found in the lives of ordinary people",
+     "A king, a prophecy and a chorus of gods are found in the history of a powerful American family",
+     "A comic misunderstanding and a wedding are found at the end of a story that had begun with murder",
+     "A hero without any fault is rewarded, after great suffering, for the courage that he has shown"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why might the comparison between execution and murder be controversial?",
+    "options": [
+     "It may expose the detective's guilt, or may seem to suggest that nobody had really died",
+     "It is made openly by the judge, who then asks for the sentence to be changed to a fine",
+     "It is made openly by the victims' family, who then ask for the two men to be set free",
+     "It may expose the state's violence, or may seem to equate killers with their victims"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How do silences matter in the book?",
+    "options": [
+     "The killers refuse to speak, and so the whole of the third part consists of a set of empty pages",
+     "The detectives never talk to one another, and so the reader is unable to follow the investigation",
+     "What the victims' surviving relatives felt, and what Capote chose to leave out, remain outside the text",
+     "The victims are never mentioned after the first page, and so the reader soon forgets who they were"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the treatment of Perry's artistic hopes suggest?",
+    "options": [
+     "Talent always leads to success, and Perry had become a famous musician before he was arrested",
+     "Talent without care or opportunity curdles into fantasy and resentment, though this does not excuse him",
+     "Art is dangerous, and people who love songs and poems are more likely than others to commit crimes",
+     "Art is worthless, and Perry would have been a better man if he had never learned to play the guitar"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How might the reader's own curiosity be questioned?",
+    "options": [
+     "We want to know what happened in the house, and the delay makes us notice that we want it",
+     "We do not want to know what happened in the house, and the book respects this by never telling us",
+     "We are told to stop reading by the narrator, and are accused of having taken part in the crime",
+     "We are shown photographs of the scene, and are asked to decide which of the two men had been to blame"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How does \"In Cold Blood\" complicate the usual crime story?",
+    "options": [
+     "Finding the criminals restores order at once, since the last part describes the happiness of the town",
+     "The criminals are never found, since the detective gives up the case and leaves for another state",
+     "The criminals solve the case themselves, since they become detectives while they are on the road",
+     "Finding the criminals does not restore order, since understanding and punishment both feel incomplete"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement is best supported?",
+    "options": [
+     "Its brilliance as storytelling is proved by the fact that it raises no questions about real pain",
+     "Its failure as storytelling is explained by the fact that the author had stuck too closely to the truth",
+     "Its brilliance as storytelling is inseparable from the questions that it raises about using real pain",
+     "Its failure as storytelling is of no importance, since the book was written only for lawyers"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "POD.1": {
   "name": "Poems of the Decade: Agbabi to Feaver",
   "green": [

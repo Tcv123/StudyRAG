@@ -3436,6 +3436,630 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "HOD.1": {
+  "green": [
+   {
+    "q": "\"It was like a weary pilgrimage amongst hints for nightmares\" (Marlow)\n\nHow does Conrad use language here to present the journey?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Simile\n• Pilgrimage\n• Hints\n• Dream",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Exterminate all the brutes!\" (Kurtz)\n\nHow does Conrad use language here to present the collapse of ideals?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Command\n• Contrast with report\n• Handwriting\n• \"Brutes\"",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"He was hollow at the core\" (Marlow)\n\nHow does Conrad use language here to present emptiness?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Echo\n• Sound\n• Kurtz\n• Others too",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"The last word he pronounced was--your name\" (Marlow)\n\nHow does Conrad use language here to present truth and lies?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Pause\n• Irony\n• Pity\n• Darkness",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present colonial cruelty. Start with Heart of Darkness.\nRead again the grove of death.\n\"Black shapes crouched, lay, sat between the trees\"",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Shapes\n• Verbs\n• Railway\n• Biscuit\n• Wool\n• Distance\n• Accountant",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present self-knowledge. Start with Heart of Darkness.\nRead again the death of Kurtz.\n\"Did he live his life again in every detail of desire\"",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Face\n• Question\n• Veil\n• Whisper\n• Manager\n• Ambiguity\n• Boy's line",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Kurtz. Start with Heart of Darkness, and think about the view that “Kurtz is more interesting as a rumour than as a man”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Voice\n• Painting\n• Report\n• Delay\n• Meeting\n• Death\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Marlow. Start with Heart of Darkness, and think about the view that “Marlow is an honest narrator”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Hates lies\n• Limits\n• Irony\n• Racism\n• Intended\n• Frame\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present setting and meaning. Start with Heart of Darkness, and think about the view that “Heart of Darkness is a journey into Europe and not into Africa”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Brussels\n• Thames\n• Company\n• Kurtz\n• Africa\n• Intended\n• Critics\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the journey as a discovery of the self. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Reason\n• Obstacles\n• Guide\n• Knowledge\n• Return\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "HOD.2": {
+  "green": [
+   {
+    "q": "\"All Europe contributed to the making of Kurtz\" (Marlow)\n\nHow does Conrad use language here to present shared guilt?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• \"All\"\n• Making\n• Education\n• Responsibility",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"the philanthropic pretence of the whole concern\" (Marlow)\n\nHow does Conrad use language here to present hypocrisy?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• \"Pretence\"\n• Business\n• Irony\n• Balance",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"It was the farthest point of navigation and the culminating point of my experience\" (Marlow)\n\nHow does Conrad use language here to present inner journey?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Outer and inner\n• Light\n• Obscure\n• Teller",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"seemed to lead into the heart of an immense darkness\" (narrator)\n\nHow does Conrad use language here to present the ending?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Thames\n• Echo of title\n• \"Seemed\"\n• Home",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present race and empire. Start with Heart of Darkness, and think about the view that “Heart of Darkness attacks empire but not racism”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Grove\n• Irony\n• Language\n• Crew\n• Silence\n• Achebe\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present civilisation. Start with Heart of Darkness, and think about the view that “The novella says that civilisation is only a mask”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Accountant\n• Kurtz\n• Restraint\n• Pilgrims\n• Police\n• Intended\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present language and violence. Start with Heart of Darkness.\nRead again Marlow reads Kurtz's report.\n\"a beautiful piece of writing\"",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Society\n• Style\n• Gods\n• Note\n• Lightning\n• Irony\n• Marlow's admiration",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present race and gender. Start with Heart of Darkness.\nRead again the African woman on the bank.\n\"savage and superb, wild-eyed and magnificent\"",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Rhythm\n• Jewels\n• Forest\n• Silence\n• Arms\n• Admiration\n• Stereotype",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present postcolonial readings. Start with Heart of Darkness, and think about the view that “A novel can condemn a crime and still take part in it”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Empire\n• Voice\n• Frame\n• Achebe\n• Said\n• Conrad\n• Reader\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of colonisation and its effects. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Power\n• Language\n• Profit\n• Identity\n• Return\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "LON.1": {
+  "green": [
+   {
+    "q": "Look again at the fog and strange light in the opening. How does Selvon present the unreal city there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Weather\n• Sleepiness\n• Other planet\n• Duty",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Galahad's excitement at the names of London places. How does Selvon present romance of the city there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Repetition\n• Power\n• Letters home\n• Innocence",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Galahad's conversation with the colour black. How does Selvon present racism there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Personification\n• Humour\n• Hurt\n• Displacement",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the sound beneath the laughter at the end. How does Selvon present despair there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• River\n• Faces\n• Aimless\n• Listening",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present arrival. Start with The Lonely Londoners.\nRead again Moses meets Galahad at Waterloo.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Fog\n• Luggage\n• Cold\n• Rum\n• Teacher and pupil\n• Homesickness\n• Reporter",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present performance of Englishness. Start with The Lonely Londoners.\nRead again Harris's dance.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Suit\n• Speech\n• Tanty\n• Five\n• Women\n• Comedy\n• Shame",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Moses. Start with The Lonely Londoners, and think about the view that “Moses is a leader without a destination”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Name\n• Station\n• Advice\n• Weariness\n• Sundays\n• River\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present tone. Start with The Lonely Londoners, and think about the view that “The Lonely Londoners is a comedy with a broken heart”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Pigeon\n• Cap\n• Ballads\n• Bart\n• Lewis\n• Ending\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present setting. Start with The Lonely Londoners, and think about the view that “London is the real central character of the novel”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Names\n• Fog\n• Seasons\n• Work\n• Distance\n• Community\n• Ending\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the experience of arrival. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Expectation\n• Shock\n• Guide\n• Language\n• Change\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "LON.2": {
+  "green": [
+   {
+    "q": "Look again at the narrator's phrase for how little one part of London knows about another. How does Selvon present division there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Little worlds\n• Newspaper\n• Class\n• Distance",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Moses's advice to newcomers. How does Selvon present disillusion there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Weary\n• Practical\n• Humour\n• Care",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Big City's mistakes with words. How does Selvon present language there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Comedy\n• Dream\n• Correction\n• Dignity",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the smell of food in Moses's room. How does Selvon present home there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Peas and rice\n• Memory\n• Sharing\n• Contrast outside",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present racism and method. Start with The Lonely Londoners, and think about the view that “The novel shows racism more powerfully because it does not preach”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Child\n• Office\n• Bart\n• Joke\n• Restraint\n• Black\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present gender. Start with The Lonely Londoners, and think about the view that “The Lonely Londoners excludes women as London excludes the men”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Agnes\n• Daisy\n• Tanty\n• Boasting\n• Summer\n• Beatrice\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present hunger and cultural difference. Start with The Lonely Londoners.\nRead again Galahad catches the pigeon.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Park\n• Old lady\n• Dog\n• Fear\n• Moses's shock\n• Meal\n• Laughter",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present claiming the city. Start with The Lonely Londoners.\nRead again Tanty rides to the centre of London.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Reason\n• Tube\n• Bus\n• Height\n• Fear\n• Pride\n• Audience",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present language and power. Start with The Lonely Londoners, and think about the view that “Selvon remakes both English and London”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Narrator\n• Names\n• Modernism\n• Shop\n• Calypso\n• Limits\n• Ending\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of belonging and rejection. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Law\n• Look\n• Work\n• Performance\n• Community\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "LAD.1": {
+  "green": [
+   {
+    "q": "\"for my lady, in his portrait of her, had something of the aspect of a beautiful fiend\" (narrator)\n\nHow does Braddon use language here to present the portrait?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Oxymoron\n• Crimson\n• Painter sees\n• Appearance",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"poverty, trials, vexations, humiliations, deprivations\" (Lucy)\n\nHow does Braddon use language here to present motive?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• List\n• Past\n• Dash and broken speech\n• Audience",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"I killed him because I AM MAD!\" (Lady Audley)\n\nHow does Braddon use language here to present confession?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Capitals\n• Defence\n• Performance\n• Truth?",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"She is dangerous!\" (Dr Mosgrave)\n\nHow does Braddon use language here to present judgement?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Short\n• Medical voice\n• Not mad\n• Threat to whom",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present detection. Start with Lady Audley’s Secret.\nRead again Robert confronts Lady Audley in the lime-tree walk.\n\"the theory of circumstantial evidence\"",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Setting\n• Legal words\n• Her replies\n• Fear\n• Threat\n• Mask\n• Power shifts",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present crime and determination. Start with Lady Audley’s Secret.\nRead again the burning of the Castle Inn.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Night walk\n• Wind\n• Candle\n• Locked door\n• Phoebe\n• Guilt\n• Return home",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Lady Audley. Start with Lady Audley’s Secret, and think about the view that “Lady Audley is a victim before she is a criminal”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Desertion\n• Poverty\n• Marriage\n• Bigamy\n• Violence\n• Asylum\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Robert. Start with Lady Audley’s Secret, and think about the view that “Robert Audley is not a convincing hero”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Idleness\n• George\n• Clara\n• Duty\n• Misogyny\n• Fate\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present gender and transgression. Start with Lady Audley’s Secret, and think about the view that “The novel is more afraid of clever women than of crime”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Beauty\n• Ambition\n• Law\n• Madness\n• Clara\n• Asylum\n• Ending\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the mask of respectability. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• House\n• Manners\n• Class\n• Clue\n• Exposure\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "LAD.2": {
+  "green": [
+   {
+    "q": "\"mad to-day and sane to-morrow\" (narrator)\n\nHow does Braddon use language here to present the borders of madness?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Balance\n• Everyone\n• Time\n• Warning",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the description of a perfectly peaceful country house in which \"peace seemed to have taken up her abode\" (narrator). How does Braddon present appearance and reality there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Personification\n• \"Seemed\"\n• Well\n• Irony",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"arch-conspirator\" (Robert)\n\nHow does Braddon use language here to present the hunt for a woman?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Label\n• Veil\n• Anger\n• Power",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"the dreadful taint in my blood\" (Lady Audley)\n\nHow does Braddon use language here to present heredity?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Blood\n• Fear\n• Secret\n• Science of the time",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present class and gender. Start with Lady Audley’s Secret, and think about the view that “Lady Audley's real crime is to refuse her place”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Governess\n• Desertion\n• Marriage\n• Acting\n• Bigamy\n• Well\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present madness. Start with Lady Audley’s Secret, and think about the view that “Madness is a convenient answer in Lady Audley's Secret”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Mother\n• Confession\n• Mosgrave\n• Robert\n• Family\n• Asylum\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present medicine and control. Start with Lady Audley’s Secret.\nRead again Dr Mosgrave visits Audley Court.\n\"The lady is not mad; but she has the hereditary taint in her blood\"",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• First view\n• Second view\n• Scandal\n• Private talk\n• Latent danger\n• Letter\n• Ethics",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present imprisonment. Start with Lady Audley’s Secret.\nRead again Lady Audley arrives at the asylum.\n\"you have brought me to my grave\"",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Journey\n• Faded rooms\n• New name\n• Hair\n• Anger\n• Beauty cursed\n• No trial",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present genre and domestic life. Start with Lady Audley’s Secret, and think about the view that “The sensation novel frightens readers because the danger is at home”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Audley Court\n• Trains\n• Marriage\n• Servants\n• Asylum\n• Critics\n• Ending\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of what makes a criminal. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Childhood\n• Poverty\n• Choice\n• Mind\n• Society\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "ICB.1": {
+  "green": [
+   {
+    "q": "Look again at the description of the plains and the grain elevators at the opening. How does Capote present setting there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Distance\n• Sky\n• \"Out there\" feeling\n• Calm",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the repeated phrase that marks a last action of a member of the family. How does Capote present dramatic irony there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Time\n• Ordinary\n• Waiting\n• Pity",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Perry's dream of the yellow bird. How does Capote present escape and revenge there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Childhood\n• Size\n• Religion\n• Violence",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the sound of the wind in the wheat at the end. How does Capote present peace there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Echo of opening\n• Voices\n• Graves\n• Consolation",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present horror. Start with In Cold Blood.\nRead again the two friends of Nancy enter the silent house on Sunday morning.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Church\n• Purse\n• Quiet\n• Stairs\n• Voice of witness\n• Restraint\n• What is not said",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present truth at last. Start with In Cold Blood.\nRead again Perry confesses to Dewey in the car.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Road\n• Flat voice\n• Mattress box\n• Dick\n• Sudden violence\n• Dewey's reaction\n• Motive",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Perry. Start with In Cold Blood, and think about the view that “Perry Smith is presented with too much sympathy”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Childhood\n• Dreams\n• Injury\n• Kindness\n• Killing\n• Capote\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present the Clutters. Start with In Cold Blood, and think about the view that “The murder of the Clutters is an attack on the American Dream”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Farm\n• Self-made\n• Order\n• Community\n• Bonnie\n• Killers' dream\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present motive and meaning. Start with In Cold Blood, and think about the view that “In Cold Blood asks why, and cannot answer”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Money\n• Childhood\n• Dick\n• Psychiatry\n• Chance\n• Dewey\n• Ending\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the criminal mind. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Past\n• Class\n• Voice\n• Expert\n• Choice\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "ICB.2": {
+  "green": [
+   {
+    "q": "Look again at the lack of an \"I\" in the narration. How does Capote present objectivity there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Distance\n• Authority\n• Choice\n• Hidden hand",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the letter from Perry's sister and the comments on it. How does Capote present family and responsibility there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Voice\n• Blame\n• Fear\n• Prison friend",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the psychiatrist's unread evidence. How does Capote present law and mind there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• What if\n• Rule\n• Reader as jury\n• Sympathy",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the plain account of the hangings. How does Capote present capital punishment there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Time\n• Witnesses\n• Sound\n• Restraint",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present the author's role. Start with In Cold Blood, and think about the view that “Capote is on trial in this book as much as the killers”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Claims\n• Perry\n• Ending\n• Silence\n• Money\n• Attention\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present class and society. Start with In Cold Blood, and think about the view that “In Cold Blood shows two Americas that do not know each other”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Farm\n• Prison\n• Road\n• Church\n• Meeting\n• Court\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present justice and vengeance. Start with In Cold Blood.\nRead again the jury considers its verdict.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Forty minutes\n• Farm auction\n• Speech\n• Laughter of killers\n• Doctor\n• Community\n• Speed",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present crime and punishment. Start with In Cold Blood.\nRead again the life on Death Row with other young killers.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Andrews\n• Books\n• Diet\n• Corner\n• Appeals\n• Waiting\n• Dark humour",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present nonfiction and art. Start with In Cold Blood, and think about the view that “The book gives us truth of feeling at the cost of truth of fact”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Claim\n• Scenes\n• Dialogue\n• Graveyard\n• Perry\n• Research\n• Reader\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the ethics of writing about crime. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Victims\n• Pleasure\n• Truth\n• Sympathy\n• Harm\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
  "POD.1": {
   "green": [
    {
