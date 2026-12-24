@@ -55,7 +55,7 @@ const levels = {
     'copies or rewords parts of the passages.'], 'All 30 marks are for AO3. Judge the argument, not who might have written it.'),
 };
 const LETTERS = 'ABCD';
-const zone = id => (/^(EQ|Y1(03|05|09|12|13)\.[123]$|Y1(08|10|11)\.[567]$)/.test(id) ? 'enquiry' : /^Y3/.test(id) ? (/\.[1-4]$/.test(id) ? 'theme' : 'depth') : 'period');
+const zone = id => (/^(EQ|Y1(01|03|04|05|09|12|13)\.[123]$|Y1(08|10|11)\.[567]$)/.test(id) ? 'enquiry' : /^Y3/.test(id) ? (/\.[1-4]$/.test(id) ? 'theme' : 'depth') : 'period');
 function practice(c, id) {
   if (c.length !== 3) return c;
   const [code, text, points] = c;
@@ -89,6 +89,7 @@ module.exports = {
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
     ...list('Y103', 'England 1199–1272', ['John and the Loss of Normandy', 'The Baronial Rebellion of 1215', 'John and the Church', 'The Minority of Henry III, 1216–32', 'Henry III’s Rule, 1232–58', 'Reform and Crisis, 1258–63', 'Simon de Montfort and Recovery, 1263–72']),
+    ...list('Y104', 'England 1377–1455', ['Richard II’s minority and the Peasants’ Revolt, 1377–81', 'Richard II, his favourites and the Lords Appellant, 1381–88', 'Richard II’s personal rule and fall, 1389–99', 'Henry IV, 1399–1413', 'Henry V, 1413–22', 'The English war with France, 1422–53', 'Henry VI: from minority to the brink of civil war, 1422–55']),
     ...list('Y105', 'England 1445–1509', ['The Outbreak of the Wars of the Roses', 'The Early Actions of Richard, Duke of York', 'War and the Defeat of York, 1455–61', 'Edward IV’s First Rule and the Crisis of 1470–71', 'Edward IV and Richard III, 1471–85', 'Henry VII’s Rule in England', 'Henry VII’s Foreign Policy']),
     ...list('Y106', 'Early Tudors', ['Henry VII’s Government', 'Henry VII’s Foreign Policy', 'Henry VIII and Wolsey', 'Henry VIII after 1529']),
     ...list('Y107', 'Later Tudors', ['Elizabeth and Religion', 'Monarchy, Government and Parliament', 'Finance, Trade and Social Policy', 'The Later Years, 1588–1603']),

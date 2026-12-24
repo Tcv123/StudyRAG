@@ -1,0 +1,54 @@
+# Henry VI: minority, rule and the road to civil war, 1422-1455
+## green
+@history-aqa-alevel/2B.1.green 2,3,4,9-12,14,15
+@history-ocr-alevel/Y105.1.green 13,14,15,19
+How old was Henry VI when he became king? | Nine months | Two years | Nine years | Sixteen
+What title was Humphrey, Duke of Gloucester given in 1422? | Protector and Defender of the Realm | Regent and Governor of the King | King of France and Lord of Ireland | Chancellor and Keeper of the Seal
+Which bishop, later a cardinal, was Gloucester's great rival? | Henry Beaufort | Thomas Arundel | John Kemp | Adam Moleyns
+In about which year did Henry VI begin to rule for himself? | 1437 | 1422 | 1429 | 1450
+Which wife of Gloucester was accused of witchcraft in 1441? | Eleanor Cobham | Jacqueline of Hainault | Cecily Neville | Alice Chaucer
+Where did retainers of Gloucester and Beaufort nearly fight in October 1425? | London Bridge | Smithfield | St Albans | Leicester
+Which college at Cambridge did Henry VI found? | King's College | Trinity College | Queen's Hall | Peterhouse
+## amber
+@history-aqa-alevel/2B.1.amber 1,3,4,11,12,14,16
+@history-ocr-alevel/Y105.1.amber 10,16
+How was England governed during the minority of Henry VI? | By a council of lords, with Gloucester as Protector but without full powers | By Gloucester alone, who had been given all of the powers of a king for life | By the queen mother, who had chosen a council of French lords to advise her | By Parliament alone, which had sat without a break until the king was sixteen
+Why did the lords limit Gloucester's powers in 1422? | They feared ambition and wished to rule together in the king's name | They believed that he was dead and had chosen a new heir in his place | They wanted Beaufort to be king and had begun to raise an army for him | They had been told by Henry V to send him to Normandy as a common soldier
+How successful was the minority council? | It kept order, paid for war and handed over power intact, in spite of quarrels | It lost control of the country, and civil war had begun within a year or two | It made Gloucester king for ten years, but gave the throne back in 1437 | It ended the war with France, but lost the support of the nobles by doing so
+How did Henry's personal rule after 1437 differ from the minority? | Decisions fell to those close to a generous and easily led king | Decisions were made by a firm king who took no advice at all | Decisions were left to Parliament, which met in each month | Decisions were made in Paris by the French council of the king
+What was the effect of the fall of Eleanor Cobham in 1441? | It damaged Gloucester's influence at court | It strengthened Gloucester's claim to the crown | It brought York back from his command in France | It ended the friendship of Suffolk and the king
+Why did York feel excluded by 1450? | Suffolk and Somerset had the king's ear, and he was owed large sums | He had been offered every office, but he had refused to come to court | He was in prison in Ireland, and the king had taken away his title | He had been made heir to the throne, but had been told to give it up
+What did York do between 1450 and 1452? | He returned from Ireland, demanded reform and in the end took up arms at Dartford | He stayed in Ireland, wrote in support of Somerset and refused to attend Parliament | He led an army to Normandy, won back Rouen and was made King of France in Paris | He joined Cade's rebels, was captured with them and spent two years in the Tower
+Why did Somerset survive the loss of Normandy? | The king trusted him, and he was close to the royal family | York had defended him, and he had promised to win it back | He had not been in France, and was able to blame Bedford | Parliament had praised him, and had voted him a reward
+Why was the royal recovery of 1452 to 1453 important? | It showed that Henry's government could regain control before his illness | It showed that York had become more powerful than the king himself | It ended the war, because Talbot had won back all of Normandy | It gave the crown to Margaret, who then ruled alone until 1455
+What happened when Henry recovered at the end of 1454? | York lost his office, and Somerset was freed | York was made king, and Somerset was executed | York became Protector for life with Somerset's help | York and Somerset were both sent to govern Calais
+Why had nobles begun to bring armed men to council by 1455? | They no longer trusted the king to protect them or to judge fairly | They had been ordered to do so by a law that had been passed in 1422 | They wished to show their loyalty before leaving for a war in Scotland | They needed guards against Lollards, who had risen again in the Midlands
+## red
+@history-aqa-alevel/2B.1.red 1,3,4
+@history-ocr-alevel/Y105.1.red 5,9
+Was the minority of Henry VI a success? | On the whole yes, since lords cooperated in a hard task, although rivalry between Gloucester and Beaufort was harmful | On the whole no, since the crown had been lost to York before the king was old enough to rule | It was a complete success, since there had been no quarrels at all and all of France was conquered | It cannot be judged, since the council had left no records of its meetings or of its decisions
+What was the main difference between Henry V and Henry VI as kings? | Henry V directed his nobles towards shared aims, while Henry VI gave them little leadership | Henry V had no nobles to deal with, while Henry VI had to face a new and powerful group | Henry V left government to his council, while Henry VI had made each decision on his own | Henry V was rich and lived in peace, while Henry VI was poor because he had won in France
+Were nobles naturally disloyal in the 1450s? | Most tried to avoid open conflict, and it took years of failed government to divide them | All had wanted war since 1422, and they had been looking for a reason to begin it | None was disloyal, since St Albans had been a fight between two groups of merchants | Most had wished to end the monarchy, and to set up a republic governed by the lords
+Which short-term event did most to bring on the fighting of 1455? | The king's recovery and Somerset's return, since they left York facing ruin | The king's marriage of 1445, since it had led to the immediate murder of York | Cade's rebellion, since its leader had taken command of York's army in 1455 | The coronation of 1431, since it had given York a claim to the French throne
+Which overall judgement on the years 1422 to 1455 is best supported? | The Lancastrian crown survived a baby king, but could not survive an adult who did not rule | The Lancastrian crown was lost by a baby king, but was won back by the adult who followed | The Lancastrian crown was never in danger, and the quarrels of 1455 had been quickly settled | The Lancastrian crown fell because Parliament had refused to pay taxes since the year 1422
+## w-green
+O4 | features of the minority government of 1422 to 1437. | Council; Protector; Bedford; Rivalry; Cooperation
+O4 | weaknesses of Henry VI as king. | Generous; Easily led; No war leader; Pious; Illness
+@history-aqa-alevel/2B.1.w-green 2,4
+## w-amber
+P10 | Explain why there was rivalry between Gloucester and Cardinal Beaufort. | Power; War policy; Money; 1425; Personality
+@history-aqa-alevel/2B.1.w-amber 1-3
+## w-red
+E25 | The weakness of Henry VI was the main reason for the political crisis of the years 1450 to 1455. | For: advice, patronage, illness; Against: France, York, Somerset, money; Judgement
+E25 | England was governed more effectively in the years 1422 to 1437 than in the years 1437 to 1455. | For: council, war, order; Against: Gloucester and Beaufort, Orléans; Judgement
+## practice
+@history-aqa-alevel/2B.1.practice 2,3,5,6,9,10,13,17
+@history-ocr-alevel/Y105.1.practice 7,8,15,16
+O4 | actions of the Duke of York between 1450 and 1455. | Return; Demands; Dartford; Protector; St Albans
+O4 | results of the king's illness in 1453. | Protectorate; Somerset arrested; Heir; Margaret; Nevilles
+P10 | Explain why the minority of Henry VI did not lead to civil war. | Council; Bedford; Loyalty; Henry V's memory; Law
+P10 | Explain why the Duke of Gloucester lost influence. | Eleanor; War; Suffolk; King; 1447
+E25 | The quarrels of Gloucester and Beaufort did serious harm in the years 1422 to 1447. | For: 1425, war; Against: council went on; Judgement
+E25 | The Duke of Somerset was more to blame than the Duke of York for the conflict of 1455. | For: Normandy, monopoly; Against: York's arms; Judgement
+E25 | Henry VI's personal rule from 1437 to 1450 was a disaster. | For: grants, France; Against: colleges, peace, support; Judgement
+E25 | The Lancastrian dynasty was doomed from 1422. | For: baby, war; Against: council, loyalty to 1450; Judgement
