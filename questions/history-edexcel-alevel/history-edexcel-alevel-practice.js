@@ -4,6 +4,506 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
+ "2B.2.1": {
+  "name": "The Dutch Revolt: Origins, c1563–67",
+  "questions": [
+   {
+    "q": "Outline two reasons why Philip II wanted new bishoprics.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Too few sees\nFight heresy\nBetter clergy\nRoyal control\nUse of Dutch and French borders\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two powers held by the great nobles.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Stadtholders\nCouncil of State\nArmy units\nPatronage\nGolden Fleece\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two groups that opposed the government in 1566.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Great nobles\nLesser nobles\nCalvinists\nModerate Catholics\nUnemployed workers\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who shaped events in the Netherlands from 1563 to 1567.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Philip II\nMargaret of Parma\nGranvelle\nOrange\nEgmont\nHoorn\nBrederode\nLouis of Nassau\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the provinces of the Netherlands resisted central control.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Privileges\nTaxes\nLocal courts\nLanguages\nRecent union\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Egmont's visit to Spain in 1565 led to disappointment.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Kind words\nNo written promise\nSegovia letters\nHeresy laws kept\nAnger of nobles\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Compromise of the Nobles won so much support.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "About 400 signed\nHeresy laws\nFear of the Inquisition\nBoth faiths\nLeaders\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the troubles of 1566 did not become a full revolt.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Nobles divided\nOrange cautious\nTroops raised\nBeggars beaten\nFear of disorder\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why William of Orange went into exile in 1567.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Alva on the way\nRefused a new oath\nBeggars beaten\nEgmont stayed\nFamily lands in Germany\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Cardinal Granvelle was to blame for the crisis in the Netherlands in the years 1563 to 1567.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: bishops, secret advice, nobles shut out\nAgainst: gone by 1564, Philip's orders, Calvinists\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The great nobles were more interested in power than in religious freedom in the years 1563 to 1567.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Council, patronage, Granvelle\nAgainst: Orange's speech of 1564, moderates\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic problems were the main cause of the disorder of 1566.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prices, cloth trade halted, unemployed\nAgainst: Calvinist preaching, heresy laws, weak government\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Margaret of Parma dealt well with the problems that she faced in the years 1563 to 1567.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Moderation, Accord, order by 1567\nAgainst: concessions, loss of control in August\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Calvinism was the greatest threat to Spanish rule in the Netherlands by 1567.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: organisation, image-breaking, armed men\nAgainst: small numbers, beaten, nobles' anger\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Philip II's absence was the main reason why control was lost in the years 1563 to 1567.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: slow letters, no knowledge\nAgainst: policy itself, Granvelle, Calvinism\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The image-breaking of 1566 weakened the opposition to Philip II.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: nobles returned, Margaret raised troops\nAgainst: showed weak rule, brought Alba, who made it worse\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The crisis of 1563 to 1567 could have been avoided.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: change of heresy laws, visit by Philip\nAgainst: his beliefs, Calvinist growth, nobles' aims\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the petition given to Margaret on 5 April 1566 (adapted). \"We are not in doubt, Madam, that whatever the King commands about the Inquisition is meant well. But we have cause to fear open revolt and a general rebellion that would bring ruin to all the provinces.\"\nSource 2: From a letter by one of Margaret's advisers, April 1566. \"They came two by two, some three hundred of them, and bowed. They call themselves loyal. But when they dine together they shout 'Long live the Beggars', and I do not think that men who drink to such a name have come only to beg.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the aims of the nobles in 1566? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: loyal tone, warning, fear of disorder\nSource 2: suspicion, numbers, group spirit, hostile\nTogether: loyalty in words and pressure in practice\nKnowledge: Compromise, Moderation, exiles\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by Philip II to his ambassador in Rome, August 1566 (adapted). \"You can assure His Holiness that rather than suffer the least harm to religion and the service of God, I would lose all my states and a hundred lives if I had them, for I do not wish to be the ruler of heretics.\"\nSource 2: From the report of an ambassador in Madrid, autumn 1566. \"The King hears all sides and says little. Some urge him to go himself, and others say that the Duke of Alba should go first with an army to clear the road. He puts off his answer, as he always does.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the attitude of Philip II to heresy in the Netherlands? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: firm belief, meant for the Pope\nSource 2: slow, divided council, outsider's view\nTogether: fixed aim but unsure means\nKnowledge: Segovia letters, Alba sent in 1567\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by one of Margaret's secretaries, August 1566. \"Her Highness has neither money nor men that she can trust. She tells us that if the King does not come in person, or allow them some freedom, all will be lost.\"\nSource 2: From a letter by a town magistrate of Ghent, March 1567. \"The Regent's troops have entered the town and the preachers are gone. The council met today as it used to do, and the market was full. One would think that nothing had happened.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the authority of Margaret of Parma as regent? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: despair at the height of the crisis, may exaggerate\nSource 2: control restored, local view six months later\nTogether: change over time\nKnowledge: Accord of August, Valenciennes, Alba not needed\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.2.2": {
+  "name": "The Dutch Revolt: Alva and Orange, 1567–73",
+  "questions": [
+   {
+    "q": "Outline two methods used by the Council of Troubles.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Secret evidence\nSpanish advisers\nDeath\nLoss of property\nIgnored privileges\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why people went into exile after 1567.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Fear of arrest\nReligion\nLost land\nTrade\nLink with Orange\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two actions of William of Orange between 1568 and 1572.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Raised an army\nLetters of marque\nPamphlets\nHuguenot allies\nMoney from exiles\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three towns important in the events of 1572 to 1573.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Brielle\nFlushing\nMons\nMechelen\nNaarden\nHaarlem\nAlkmaar\nDordrecht\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Alva had Egmont and Hoorn executed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Example\nTreason\nRemove leaders\nBattle at Heiligerlee\nLaw ignored\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the massacre of St Bartholomew helped Spain.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Coligny killed\nNo French army\nMons fell\nOrange retreated\nRelief of Philip\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Haarlem's surrender did not end the revolt.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Killings after surrender\nSeven months lost\nMutiny\nAlkmaar\nWater\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Alva was recalled in 1573.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cost\nAlkmaar\nHatred\nMutiny\nRivals at court\nWish for talks\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Duke of Alva's policies were successful in the years 1567 to 1572.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: order, 1568 victories, bishops\nAgainst: taxes, hatred, 1572\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"William of Orange was a poor leader in the years 1567 to 1573.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1568, retreat in 1572\nAgainst: allies, pamphlets, Holland\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The capture of Brielle was the turning point in the Dutch Revolt.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: base, towns, Orange\nAgainst: luck, Alkmaar, taxes, earlier anger\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The rebels owed their success in 1572 to foreign events.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: England, France draws Alva south\nAgainst: Beggars, towns, Tenth Penny\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Taxation did more than terror to turn the Netherlands against Alva.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Taxation: both faiths, trade, 1571\nTerror: Council, Egmont, sacks\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Sea Beggars were more important than William of Orange to the revolt in the years 1568 to 1573.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Beggars: Brielle, ships\nOrange: purpose, politics, money\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Philip II made a serious mistake when he sent Alva to the Netherlands.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: order already restored, cost, hatred\nAgainst: fear of 1566, need for reform\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Spain could still have won the war in 1573.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Haarlem, south firm, army\nAgainst: money, Alkmaar, sea, mutiny\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Without William of Orange the Dutch Revolt would have failed.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: money, unity\nAgainst: went on after 1584\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a pamphlet in support of William of Orange, 1572. \"The Prince comes to drive out the foreign tyrant who has torn up your charters, killed your best men and laid a tax on the bread in your mouths. He seeks nothing for himself. He wishes both religions to live in peace until the States shall decide.\"\nSource 2: From a chronicle by a Catholic of Haarlem, about 1580. \"Some of us let them in because we hated the tenth penny, and some because their friends were on the ships. Before a month was out they had broken the altars, and we saw that we had changed one master for a worse.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the revolt of 1572? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: charters, tax, promise of peace, propaganda\nSource 2: mixed motives, regret, hindsight\nTogether: broad anger, but trouble to come\nKnowledge: Brielle, Dordrecht, priests killed at Gorcum\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by the Duke of Alva to Philip II about Naarden, December 1572 (adapted). \"They cut the throats of the townsmen and soldiers, and not one escaped. It was by God's leave that they were so blind as to try to defend so weak a place.\"\nSource 2: From a letter by a Spanish officer at Haarlem, spring 1573. \"We have lost more men to cold than to shot. They skate across the ice to feed the town, and the women fight on the walls. After Naarden they will not believe any promise that we make them.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the conduct of the war by Alva's army in 1572 to 1573? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: massacre reported with pride, first-hand\nSource 2: hard siege, effect of terror, honest private view\nTogether: terror made towns resist\nKnowledge: seven months, killings after surrender, mutiny\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a report by an English official at Dover, February 1572. \"They have some twenty ships and lie here as if the port were theirs. They rob the Spaniard, the Fleming and at times the Englishman. They say that they serve the Prince of Orange, but he gets few of the prizes.\"\nSource 2: From a song sung by the Beggars, printed about 1572. \"The tenth penny is dead and gone, / The Duke has lost his eyes. / Beat upon the drum, you Beggar men, / For God will give the prize.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the character of the Sea Beggars? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: piracy, little discipline, neutral witness who wanted them gone\nSource 2: faith, hatred of Alva, humour, pride\nTogether: pirates and patriots\nKnowledge: Brielle, \"bril\" also means glasses, Lumey\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.2.3": {
+  "name": "The Dutch Revolt: Spain and the Reconquest, 1573–85",
+  "questions": [
+   {
+    "q": "Outline two reasons why the siege of Leiden failed.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Dykes cut\nSea Beggars' boats\nWind and tide\nHunger endured\nMutiny\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two foreign rulers who were asked for help by the rebels.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Anjou\nElizabeth\nArchduke Matthias\nHenry III of France\nJohn Casimir\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two towns won back by Parma between 1579 and 1585.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Maastricht\nTournai\nYpres\nBruges\nGhent\nBrussels\nAntwerp\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events in the Netherlands from 1573 to 1585.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Leiden\nBreda talks\nSack of Antwerp\nPacification of Ghent\nArras and Utrecht\nAbjuration\nOrange killed\nAntwerp falls\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Philip II put a price on the head of William of Orange in 1580.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Traitor\nSymbol\nGranvelle's advice\nParma's hopes\nRevenge\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Duke of Anjou's rule ended in 1583.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Weak powers\nFrench Fury\nDistrust\nMoney\nCatholic\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the fall of Antwerp in 1585 was so important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trade moved north\nScheldt closed\nProtestant exiles\nEngland's fear\nParma's fame\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Lack of money was the main reason for Spain's difficulties in the Netherlands in the years 1573 to 1585.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: bankruptcy, mutiny, 1576\nAgainst: religion, water, Orange, Philip's refusals\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Sack of Antwerp did more to help the rebels than any other event in the years 1573 to 1585.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Ghent, unity\nAgainst: Leiden, Utrecht, unity soon lost\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Religious extremism was the main reason why the provinces failed to stay united after 1576.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Ghent, image-breaking, Malcontents\nAgainst: class, Parma, geography, Don John\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"William of Orange's policies had failed by the time of his death in 1584.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: south lost, Anjou, no toleration\nAgainst: Holland safe, Utrecht, a cause\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Foreign intervention did the rebels more harm than good in the years 1573 to 1585.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Anjou, Matthias\nAgainst: money, distraction, Nonsuch to come\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Parma's success in the years 1578 to 1585 was due mainly to the divisions of his enemies.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Arras, Ghent, Anjou\nAgainst: siege skill, terms, silver from America, peace with the Turks\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The independence of the northern provinces was assured by 1585.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Abjuration, Utrecht, Holland's wealth\nAgainst: Antwerp, no ruler, Parma's advance\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Explain why the provinces of Holland and Zeeland survived the war of 1573 to 1576.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Leiden\nWater\nSea power\nMutinies\nTrade\nOrange\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Requesens was the most sensible of Philip II's governors.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: pardon, tax ended, talks\nAgainst: no money, no worship allowed, no result\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Spain failed in the Netherlands because of its commitments elsewhere.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Ottomans, England, France\nAgainst: policy, geography, Dutch strength\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an account by George Gascoigne, an Englishman who was there (adapted). \"They neither spared age nor sex, time nor place. They slew great numbers of young children. I set not down the thousand things that I saw with my own eyes. Within three days Antwerp, which was one of the richest towns in Europe, had now no money nor treasure to be found in it.\"\nSource 2: From a letter by a member of the Council of State in Brussels, November 1576. \"Those of us who never thought to sit with the men of Holland have now signed our names beside theirs. It is the soldiers who have made us one people, and may God help us when they are gone.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the effects of the Spanish Fury at Antwerp in 1576? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: eyewitness, horror, published for English readers\nSource 2: political effect, Catholic doubt about the future\nTogether: violence created a fragile unity\nKnowledge: about 8,000 dead, Pacification signed four days later\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From the Act of Abjuration, July 1581 (adapted). \"God did not create the people slaves to their prince, to obey his commands, whether right or wrong, but rather the prince for the sake of the subjects. When he does not behave thus, but oppresses them, then he is no longer a prince but a tyrant.\"\nSource 2: From the ban on William of Orange, issued by Philip II in 1580 (adapted). \"He has been the chief disturber of the public peace. We promise to anyone who will deliver him to us, alive or dead, twenty-five thousand crowns in gold, and to make him noble if he is not so already.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons why Philip II was rejected by the northern provinces? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: theory of resistance, justifies a choice already made\nSource 2: anger, blames one man, drove him to a final break\nTogether: the ban and the Act answer each other\nKnowledge: Anjou, Apology of Orange, murder in 1584\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From the terms that Parma gave to Antwerp, August 1585 (adapted). \"All that has been done during the troubles shall be forgiven and forgotten. Those who do not wish to live as Catholics may stay for four years to settle their business, and then depart with their goods.\"\nSource 2: From a letter by an English agent in Antwerp, spring 1585. \"He has thrown a bridge across the river that every sailor swore could not be built. We sent ships full of powder against it and killed eight hundred of his men, and within the week it was mended. Bread is double and the people cry out for peace.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for Parma's success? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: mild terms, still no toleration\nSource 2: engineering, hunger, enemy's respect\nTogether: skill joined to moderation\nKnowledge: Ghent, Bruges and Brussels already taken, exiles moved to Amsterdam\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.2.4": {
+  "name": "The Dutch Revolt: Securing Independence, 1585–1609",
+  "questions": [
+   {
+    "q": "Outline two towns won by Maurice in the 1590s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Breda\nZutphen\nDeventer\nNijmegen\nGroningen\nGrol\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two terms of the Treaty of Nonsuch.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "About 6,000 troops\nLeicester\nFlushing and Brielle as security\nSeats on the Council\nMoney to be repaid\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which the south became more Catholic after 1585.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Jesuits\nNew churches\nProtestants left\nAlbert and Isabella\nSchools\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people important in the years 1585 to 1609.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Maurice\nOldenbarnevelt\nLeicester\nParma\nAlbert\nIsabella\nSpinola\nPhilip III\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the death of Parma in 1592 harmed Spain.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Skill\nNo equal\nQuarrels among successors\nDutch advance\nUnpaid troops\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Oldenbarnevelt was so important to the new republic.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Holland's vote\nMoney\nDiplomacy\nWork with Maurice\nTruce\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the siege of Ostend lasted so long.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sea supplies\nStrong works\nDutch and English help\nHeavy losses\nPride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Maurice of Nassau was more important than Oldenbarnevelt in securing independence.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Maurice: drill, sieges, Turnhout\nOldenbarnevelt: money, unity, truce\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"English support saved the Dutch Revolt.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1585, Armada, troops\nAgainst: Leicester, small numbers, later Dutch strength\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic strength was the main reason for Dutch success in the years 1585 to 1609.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: taxes, pay, ships, VOC\nAgainst: Spanish errors, Maurice, rivers\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Armada was a turning point in the Dutch Revolt.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Parma's army held back, lost time\nAgainst: France mattered more, 1590s reforms\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The United Provinces was a divided state in the years 1585 to 1609.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: provinces, Calvinists, Maurice and truce\nAgainst: Holland's lead, war effort, success\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Spain had been defeated by 1609.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: truce, bankruptcy, trade in Asia\nAgainst: south kept, Ostend, no full recognition\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The deaths of leading figures shaped the course of the war in the years 1584 to 1598.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Orange, Parma, Philip II\nAgainst: money, trade, strategy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Explain why the United Provinces did not break apart in the years 1585 to 1609.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Common enemy\nHolland's money\nOldenbarnevelt\nMaurice\nLocal rights kept\nTrade\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Religion was no longer important in the Dutch Revolt by 1609.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: trade, politics, magistrates\nAgainst: Catholic south, truce talks, exiles\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Religion was the main reason why the Dutch Revolt lasted so long.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no compromise\nAgainst: money, water, foreign help\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by an Englishman in the Earl of Leicester's household, 1586. \"My lord is made governor and yet can govern nothing. These lawyers and merchants of Holland give him fair words and keep the purse. They trade with the enemy each day and call him a tyrant when he forbids it.\"\nSource 2: From the notes of a member of the States of Holland, 1587. \"The Earl brings his own favourites, listens to the preachers of Utrecht and forbids the trade by which the war is paid. In the autumn he tried to seize our towns. We have had one Anjou, and we do not need another.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the failure of the Earl of Leicester in the Netherlands? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: excuse, conflict over trade, foreign view\nSource 2: fear of a new master, Holland's interests\nTogether: clash of aims on both sides\nKnowledge: title of Governor-General, Zutphen, left in December 1587\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by an adviser of the Archduke Albert in Brussels, 1607. \"The King's soldiers fight like lions and are paid like beggars. We have seen forty years of this war, and each year ends where it began. Let us have rest while we can still ask for it with honour.\"\nSource 2: From a Dutch pamphlet against the truce, 1608. \"The Spaniard asks for peace as the wolf asks for sleep. Give him twelve years and he will fill his chests, and then he will come back. Who will pay our soldiers, when the merchants have grown fat and forgotten the war?\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the truce of 1609? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: exhaustion, money, hope to keep honour\nSource 2: distrust, fear of losing war spirit, supports Maurice\nTogether: pressure for and against\nKnowledge: bankruptcy of 1607, Gibraltar, Oldenbarnevelt\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a report by a Venetian visitor to Amsterdam, about 1609. \"There is hardly a tree in the country and yet they have more ships than all their neighbours. There is no corn, and yet they feed Spain itself. Men from Antwerp stand in the exchange and speak of pepper as if it grew at the city gate.\"\nSource 2: From a letter by a Portuguese captain in the East Indies, 1606. \"The Dutch came with eleven ships, well armed. They buy at a higher price than we do and shoot at those who refuse to sell to them. The sultan now smiles at them as he used to smile at us.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the growth of Dutch trade by 1609? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: ships, grain, southern merchants, outsider impressed\nSource 2: force, rivalry in Asia, enemy's view\nTogether: scale and methods\nKnowledge: VOC 1602, Bank of Amsterdam 1609, Baltic trade\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
  "2A.2.1": {
   "name": "Henry II: Royal Authority Restored, 1154–72",
   "questions": [

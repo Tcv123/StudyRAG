@@ -3,6 +3,10 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E2B21', 'the origins of the revolt', [['1564', 'Granvelle', 'goes'], ['Oct 1565', 'Segovia', 'letters'], ['Apr 1566', 'Petition'], ['Aug 1566', 'Images', 'broken'], ['Mar 1567', 'Order', 'restored']]),
+  line('E2B22', 'Alva and Orange', [['1567', 'Alva', 'arrives'], ['1568', 'Egmont', 'executed'], ['1571', 'Tenth', 'Penny'], ['Apr 1572', 'Brielle'], ['1573', 'Haarlem,', 'Alkmaar']]),
+  line('E2B23', 'division and reconquest', [['1574', 'Leiden', 'saved'], ['1576', 'Antwerp,', 'Ghent'], ['1579', 'Arras and', 'Utrecht'], ['1581', 'Abjuration'], ['1585', 'Antwerp', 'falls']]),
+  line('E2B24', 'winning independence', [['1585', 'Nonsuch'], ['1588', 'Armada'], ['1590', 'Breda'], ['1602', 'VOC'], ['1609', 'Truce']]),
   line('E2A21', 'royal authority, 1154 to 1172', [['1154', 'Henry II', 'crowned'], ['1157', 'Scots give', 'up north'], ['1166', 'Barons’', 'charters'], ['1169', 'Montmirail'], ['1171', 'Ireland']]),
   line('E2A22', 'Henry II’s reforms', [['1158', 'New', 'coinage'], ['1166', 'Clarendon'], ['1170', 'Sheriffs', 'inquest'], ['1176', 'Northampton'], ['1180', 'Short Cross', 'penny']]),
   line('E2A23', 'Henry II and Becket', [['1162', 'Archbishop'], ['1164', 'Clarendon,', 'exile'], ['1170', 'Murder'], ['1172', 'Avranches'], ['1174', 'Penance']]),

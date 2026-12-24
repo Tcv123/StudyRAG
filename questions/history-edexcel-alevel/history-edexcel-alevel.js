@@ -4,6 +4,2042 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_QUESTIONS = {
+ "2B.2.1": {
+  "name": "The Dutch Revolt: Origins, c1563–67",
+  "green": [
+   {
+    "q": "Who governed the Netherlands for Philip from 1559 to 1567?",
+    "options": [
+     "Margaret of Parma",
+     "Mary of Hungary",
+     "Isabella Clara Eugenia",
+     "Joanna of Austria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened in the Netherlands in summer 1566?",
+    "options": [
+     "Spanish soldiers took Antwerp",
+     "William of Orange was murdered",
+     "The north declared independence",
+     "Crowds destroyed images in churches"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How many provinces made up the Netherlands?",
+    "options": [
+     "7",
+     "10",
+     "17",
+     "25"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which cardinal was removed from the Netherlands in 1564 after noble protests?",
+    "options": [
+     "Quiroga",
+     "Granvelle",
+     "Cisneros",
+     "Borromeo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What nickname was given to the lesser nobles who presented a petition in 1566?",
+    "options": [
+     "Beggars",
+     "Calvinists",
+     "Moriscos",
+     "Patriots"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city was the great trading centre of the Netherlands in the 1560s?",
+    "options": [
+     "Utrecht",
+     "Leiden",
+     "Haarlem",
+     "Antwerp"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the States General?",
+    "options": [
+     "A court that tried people for heresy",
+     "A royal army based in Brussels",
+     "A meeting of delegates from the provinces",
+     "A council of Calvinist ministers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Philip II's father, who had joined the 17 provinces under one ruler?",
+    "options": [
+     "Francis I",
+     "Charles V",
+     "Maximilian I",
+     "Ferdinand I"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did Philip II leave the Netherlands for good?",
+    "options": [
+     "1559",
+     "1548",
+     "1567",
+     "1572"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a stadtholder?",
+    "options": [
+     "A merchant who lent money to the Crown",
+     "A preacher who spoke in the open air",
+     "A soldier who guarded a town at night",
+     "A noble who governed a province for the ruler"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Of which two provinces, with Utrecht, was William of Orange stadtholder?",
+    "options": [
+     "Flanders and Brabant",
+     "Artois and Hainaut",
+     "Holland and Zeeland",
+     "Friesland and Limburg"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Order of the Golden Fleece?",
+    "options": [
+     "A guild of wool merchants in Bruges",
+     "An honour given to the greatest nobles",
+     "A group of Calvinist churches",
+     "A tax on cloth sold in Antwerp"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How many new bishoprics did the plan of 1559 to 1561 create?",
+    "options": [
+     "14",
+     "3",
+     "40",
+     "100"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which count carried the nobles' complaints to Philip in Spain in early 1565?",
+    "options": [
+     "Hoorn",
+     "Brederode",
+     "Louis of Nassau",
+     "Egmont"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were \"hedge sermons\"?",
+    "options": [
+     "Prayers said by priests at harvest time",
+     "Speeches made by nobles against taxes",
+     "Open-air meetings held by Calvinist preachers",
+     "Sermons read out by order of the bishops"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which region did the image-breaking of August 1566 begin?",
+    "options": [
+     "Friesland",
+     "West Flanders",
+     "Luxembourg",
+     "Holland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which noble led the armed resistance of the \"Beggars\" in early 1567?",
+    "options": [
+     "Brederode",
+     "Egmont",
+     "Aerschot",
+     "Mansfeld"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which town was besieged and taken by the government in March 1567?",
+    "options": [
+     "Brielle",
+     "Leiden",
+     "Breda",
+     "Valenciennes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whose teaching, based in Geneva, did most of the radical Protestants follow?",
+    "options": [
+     "Martin Luther",
+     "Menno Simons",
+     "John Calvin",
+     "Huldrych Zwingli"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did William of Orange go in April 1567?",
+    "options": [
+     "To the court of Elizabeth in England",
+     "To his family lands in Germany",
+     "To Madrid to beg for a pardon",
+     "To Paris to join the Huguenots"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did opposition grow in the Netherlands in the 1560s?",
+    "options": [
+     "Nobles feared loss of power, and many disliked harsh heresy laws and new bishops",
+     "Nobles wanted to join France, and many disliked the end of the war with England",
+     "Merchants had been banned from trading, and all of the towns had lost their charters",
+     "Peasants had been called to fight the Ottomans, and all of the churches were closed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were the Netherlands governed before the revolt?",
+    "options": [
+     "All the provinces had one law and one assembly, under a king who lived there",
+     "All the provinces were ruled by the Church, under a council of seventeen bishops",
+     "Each province was fully independent, and they met only in time of foreign war",
+     "Each province had its own laws and assembly, under a governor for the ruler"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the plan for new bishops cause anger in 1561?",
+    "options": [
+     "It ended the Catholic religion and seemed to support the followers of Calvin",
+     "It moved all church services to Spain and seemed to insult the Pope in Rome",
+     "It threatened noble and Church interests and seemed to bring in the Inquisition",
+     "It gave the bishops an army of their own and seemed to threaten the English"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the great nobles oppose Granvelle?",
+    "options": [
+     "They felt that he was too friendly to Protestants in the towns",
+     "They felt that he and a small group made decisions without them",
+     "They felt that he had wasted money on a war against France",
+     "They felt that he had tried to make William of Orange a king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Philip decide in his letters from Segovia in October 1565?",
+    "options": [
+     "The heresy laws must be fully enforced",
+     "The heresy laws should be suspended",
+     "The great nobles should run the state",
+     "The new bishops should be withdrawn"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What economic problems helped to cause unrest in 1565 to 1566?",
+    "options": [
+     "Low grain prices, a shortage of workers and the arrival of too much silver",
+     "The loss of Antwerp, the closing of the mines and a tax on English wool",
+     "The end of the cloth trade, a flood in the south and a rise in wages",
+     "High grain prices, unemployment and trouble in trade with England and the Baltic"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Philip II leave the Netherlands in 1559?",
+    "options": [
+     "The nobles had voted to send him away",
+     "He had been beaten in war by the French",
+     "Spain was in debt and he was needed there",
+     "He had fallen ill because of the climate"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the regent's position difficult?",
+    "options": [
+     "Philip had given her full power, but the nobles would not accept a ruler born abroad",
+     "Philip sent orders from Spain and expected her to follow Granvelle",
+     "Philip had banned her from holding any meeting with the great nobles",
+     "Philip had left her with a large Spanish army that she could not pay"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did many provinces value their \"privileges\"?",
+    "options": [
+     "They protected local laws, courts and control of taxes",
+     "They gave each province a seat in the parliament of Spain",
+     "They let every town choose its own religion by a vote",
+     "They freed all nobles from any service in the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did merchants dislike the heresy laws?",
+    "options": [
+     "Harsh laws made them pay for the building of new churches",
+     "Harsh laws closed the port of Antwerp on every holy day",
+     "Harsh laws forced them to swear loyalty to the pope",
+     "Harsh laws could frighten away foreign Protestant traders"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did many moderate Catholics oppose the heresy laws?",
+    "options": [
+     "They thought that heresy was less of a sin than failing to pay taxes",
+     "They wanted the bishops to have the only right to put heretics to death",
+     "They thought that death was too harsh and that the laws broke local rights",
+     "They wished to protect Lutheran princes who had married into their families"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Orange, Egmont and Hoorn stop attending the Council of State in 1563?",
+    "options": [
+     "They were angry that Margaret had married into a French family",
+     "They would not share the blame for decisions made by Granvelle",
+     "They had been offered better posts at the court of the emperor",
+     "They had been ordered to stay away by Philip after a quarrel"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Calvinists enter the southern provinces in the early 1560s?",
+    "options": [
+     "Huguenot refugees and preachers crossed from France",
+     "English soldiers brought their beliefs with them",
+     "German princes sent armies to protect them",
+     "Spanish monks taught their ideas in schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Compromise of 1565 to 1566 ask for?",
+    "options": [
+     "The independence of the 17 provinces from Spain",
+     "The removal of Philip II in favour of Orange",
+     "A new tax to pay for the poor in the towns",
+     "An end to the Inquisition and the heresy laws"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were the petitioners of April 1566 called \"Beggars\"?",
+    "options": [
+     "They had lost all of their lands and begged for food in Brussels",
+     "They had asked the regent for money to pay back their gambling debts",
+     "One of Margaret's advisers is said to have used the word as an insult",
+     "They wore the clothes of the poor as a sign of their Calvinist faith"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the immediate effect of Margaret's \"Moderation\" of April 1566?",
+    "options": [
+     "Catholic nobles left the country and went to Spain",
+     "Exiles returned and Calvinists began to preach in public",
+     "The bishops agreed to give up their new dioceses",
+     "The Inquisition arrested every one of the petitioners"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who took part in the image-breaking of 1566?",
+    "options": [
+     "Small groups, often of craftsmen, who met little resistance",
+     "A large foreign army sent across the border by the Huguenots",
+     "The great nobles, who wished to seize the wealth of the Church",
+     "The whole population of the towns, led by their own magistrates"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Margaret agree to in the Accord of 23 August 1566?",
+    "options": [
+     "Every church that had been damaged should be given to the Calvinists",
+     "The great nobles could choose a new regent to govern in her place",
+     "The States General should meet each year and vote on the heresy laws",
+     "Protestant preaching could go on in places where it already took place"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the image-breaking affect the nobles?",
+    "options": [
+     "It persuaded nearly all of them to become Calvinists themselves",
+     "It led them to demand that the Duke of Alba be sent at once",
+     "It frightened many of them into supporting the government again",
+     "It united them behind Orange in a war for independence"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was order restored by the spring of 1567?",
+    "options": [
+     "Philip came in person and offered a pardon to everyone involved",
+     "Margaret raised troops, and loyal nobles helped to beat the rebels",
+     "Calvinist leaders agreed to stop preaching in return for money",
+     "Alba arrived with an army and won a great battle near Antwerp"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which policy had the best chance of keeping all the provinces loyal?",
+    "options": [
+     "Parma's mixture of force and respect for local rights, if used from the start",
+     "Alba's mixture of executions and heavy taxes, if used for a much longer time",
+     "Granvelle's plan to rule through a small council, if used without the nobles",
+     "Requesens's offer to accept Calvinism in every town, if made in the year 1566"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the main cause of opposition to Philip II by 1564?",
+    "options": [
+     "Most people had become Calvinists and wanted to leave the Church",
+     "Merchants wanted to join England so that they could sell more cloth",
+     "Towns wanted a republic in which every man would have one vote",
+     "Nobles feared that central rule would destroy their share of power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was religion the cause of unrest in the years 1563 to 1567?",
+    "options": [
+     "It was the only cause, since the nobles were all Calvinists by 1563",
+     "It played no part before Alba arrived with the Inquisition from Spain",
+     "It raised the temperature, but political grievances came first",
+     "It mattered only in the north, where no Catholics were left by 1566"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How serious was the crisis of 1566?",
+    "options": [
+     "It ended royal government in the Netherlands for the next ten years",
+     "It looked dramatic, but order was restored without a Spanish army",
+     "It was only a riot in one small town that Philip chose to ignore",
+     "It led at once to the independence of the seven northern provinces"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should we judge Margaret of Parma as regent?",
+    "options": [
+     "She was capable, but her orders came too late from too far away",
+     "She was a Calvinist who secretly worked against her half-brother",
+     "She was a mere figurehead who took no part in events after 1561",
+     "She was a soldier who chose force before she had tried to talk"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do the letters from Segovia show about Philip II?",
+    "options": [
+     "He was willing to accept Calvinists if they paid higher taxes",
+     "He had decided to give up the Netherlands to a member of his family",
+     "He believed that the nobles should decide the heresy laws",
+     "He put the unity of the faith before the advice of his nobles"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Granvelle such a target for the great nobles?",
+    "options": [
+     "He was a Protestant who had been forced on them by the emperor",
+     "He had led the Spanish army that had destroyed their castles",
+     "He stood for a government of officials in place of great families",
+     "He had been chosen by the people of Brussels against their wishes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the harvest and trade crisis of 1565 to 1566 important?",
+    "options": [
+     "It was the main reason why the great nobles signed the petition",
+     "It made poorer people more ready to listen to the preachers",
+     "It ended the wealth of Antwerp for good before the revolt began",
+     "It mattered little, since food prices fell all through these years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How united was the opposition by the end of 1566?",
+    "options": [
+     "Nobles, moderates and Calvinists wanted different things",
+     "Every group agreed on independence under William of Orange",
+     "All of the nobles had joined the Calvinists in arms by then",
+     "Only the towns opposed Philip, since the nobles were loyal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the most important result of the events of 1566?",
+    "options": [
+     "They convinced Philip that he must allow freedom of worship",
+     "They convinced Elizabeth that she must send troops to Holland",
+     "They convinced Orange that he must seize the throne at once",
+     "They convinced Philip that he must send an army under Alba"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "2B.2.2": {
+  "name": "The Dutch Revolt: Alva and Orange, 1567–73",
+  "green": [
+   {
+    "q": "What was the Council of Troubles, set up in 1567?",
+    "options": [
+     "A council that planned the Armada against England",
+     "A court that punished rebels in the Netherlands",
+     "A meeting of bishops that reformed the Church",
+     "A committee that dealt with the royal debt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"Tenth Penny\"?",
+    "options": [
+     "A sales tax proposed by Alba",
+     "A coin made from American silver",
+     "A payment to the Ottoman sultan",
+     "A fine for missing Mass"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which two great nobles were executed in Brussels in June 1568?",
+    "options": [
+     "Orange and Brederode",
+     "Montigny and Bergen",
+     "Nassau and Aerschot",
+     "Egmont and Hoorn"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which month did the Duke of Alva reach Brussels?",
+    "options": [
+     "April 1566",
+     "January 1569",
+     "August 1567",
+     "July 1572"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "About how many soldiers did Alva bring from Italy in 1567?",
+    "options": [
+     "About 500",
+     "About 10,000",
+     "About 80,000",
+     "About 250,000"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What name did many people give to the Council of Troubles?",
+    "options": [
+     "The Council of Blood",
+     "The Council of Beggars",
+     "The Council of Gold",
+     "The Council of State"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "About how many people did the Council of Troubles put to death?",
+    "options": [
+     "About 20",
+     "About 60,000",
+     "About 250,000",
+     "Just over 1,000"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Margaret of Parma do at the end of 1567?",
+    "options": [
+     "She joined the rebels",
+     "She became a nun in Ghent",
+     "She resigned as regent",
+     "She led an army into France"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which battle of May 1568 was the first rebel victory?",
+    "options": [
+     "Jemmingen",
+     "Heiligerlee",
+     "Turnhout",
+     "Nieuwpoort"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which brother of William of Orange won that battle?",
+    "options": [
+     "Louis of Nassau",
+     "John of Nassau",
+     "Maurice of Nassau",
+     "Philip of Nassau"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle in July 1568 did Alva destroy that rebel army?",
+    "options": [
+     "Lepanto",
+     "Gembloux",
+     "Heiligerlee",
+     "Jemmingen"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which other Nassau brother died in the victory of May 1568?",
+    "options": [
+     "John",
+     "Henry",
+     "Adolf",
+     "Maurice"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were letters of marque?",
+    "options": [
+     "Orders to put a heretic on trial",
+     "Papers that let captains attack enemy ships",
+     "Loans made to the king by bankers",
+     "Passes that let refugees go home"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led the Sea Beggars when they took Brielle in 1572?",
+    "options": [
+     "Lumey de la Marck",
+     "Louis of Nassau",
+     "Admiral Coligny",
+     "Francis Drake"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On what date did the Sea Beggars take Brielle?",
+    "options": [
+     "24 August 1572",
+     "3 October 1574",
+     "10 July 1584",
+     "1 April 1572"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which port in Zeeland joined the rebels a few days after Brielle?",
+    "options": [
+     "Antwerp",
+     "Dunkirk",
+     "Flushing",
+     "Amsterdam"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did the towns of Holland meet in July 1572 and recognise Orange?",
+    "options": [
+     "Brussels",
+     "Dordrecht",
+     "Delft",
+     "Mechelen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which southern town did Louis of Nassau seize in May 1572?",
+    "options": [
+     "Mons",
+     "Ghent",
+     "Bruges",
+     "Namur"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which town surrendered in July 1573 after a siege of seven months?",
+    "options": [
+     "Leiden",
+     "Brielle",
+     "Breda",
+     "Haarlem"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which town held out against the Spanish in the autumn of 1573?",
+    "options": [
+     "Naarden",
+     "Zutphen",
+     "Alkmaar",
+     "Haarlem"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the \"Spanish Road\"?",
+    "options": [
+     "The sea route by which silver ships sailed from Panama to Seville",
+     "The land route by which soldiers marched from Italy to the Netherlands",
+     "The main road by which pilgrims walked from France to Santiago",
+     "The trade route by which wool was carried from Burgos to Lisbon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the effect of the Duke of Alba's rule?",
+    "options": [
+     "Executions and tax plans united many different groups against Spain",
+     "Low taxes and mercy won back the loyalty of almost every province",
+     "He lost every battle and was driven out by the English within a year",
+     "He made peace with William of Orange and allowed Calvinist worship"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the capture of Brielle by the Sea Beggars in 1572 do?",
+    "options": [
+     "It gave Spain a base and allowed Alba to starve the northern towns",
+     "It brought France into the war and led to the capture of Amsterdam",
+     "It ended the revolt and led to a peace that lasted for twelve years",
+     "It gave the rebels a base and set off a wider revolt in Holland and Zeeland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Philip send Alba in 1567, even though order had been restored?",
+    "options": [
+     "He wanted to reward the nobles and to announce that the heresy laws had been ended",
+     "He had not been told about the unrest and believed that Alba was going to France",
+     "He wanted to punish the guilty and to make sure that such a revolt could not happen again",
+     "He had promised the provinces a new parliament and needed a general to open it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Alba fail to end the revolt in 1572 to 1573?",
+    "options": [
+     "Mercy at towns such as Naarden and Haarlem made others rebel, and his army deserted him",
+     "Cruelty at towns such as Naarden and Haarlem made others resist, and his money ran out",
+     "He had too few soldiers to attack any town, and he was beaten in a battle by the French",
+     "He had left the country before the revolt began, and there was nobody to lead the army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Alva arrest Egmont and Hoorn in September 1567?",
+    "options": [
+     "To remove the natural leaders of any opposition",
+     "To force them to pay for the damage done in 1566",
+     "To send them to England as part of a treaty",
+     "To save them from Calvinists who wished to kill them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the execution of Egmont and Hoorn shock so many people?",
+    "options": [
+     "They were priests who should have been tried by the Church",
+     "They had been promised a pardon by Queen Elizabeth of England",
+     "They had never held any office under Philip II or his father",
+     "They were Catholic nobles who had served the king well"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Alva do about the new bishoprics?",
+    "options": [
+     "He dropped the plan so as to please the abbots",
+     "He sold the posts to pay for the army",
+     "He put the plan of 1561 into full effect",
+     "He gave the posts to Spanish soldiers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Alva want permanent taxes?",
+    "options": [
+     "So that merchants would be driven away from Antwerp to the ports of Spain",
+     "So that the army would not depend on money from Spain or votes in the States",
+     "So that the poor would be forced to join the army that he was raising",
+     "So that the nobles would give up their lands in return for lower taxes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the Tenth Penny so hated?",
+    "options": [
+     "It taxed each sale, so it could be paid many times on the same goods",
+     "It was collected only from Calvinists as a punishment for their beliefs",
+     "It took a tenth of all the land owned by the great abbeys and churches",
+     "It had to be paid in gold, which only foreign merchants could supply"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Orange's invasion of Brabant in autumn 1568 fail?",
+    "options": [
+     "Alva won a great battle in which Orange himself was taken prisoner",
+     "The German princes refused to let any of his soldiers cross the Rhine",
+     "The Huguenots attacked his army because they were allies of Spain",
+     "Alva avoided battle, no towns rose, and Orange ran out of money"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the revolt seem to be over by the end of 1568?",
+    "options": [
+     "Orange had made a public peace with Alva and gone home to Brussels",
+     "Philip had arrived with a second army and pardoned all the rebels",
+     "The rebel armies had broken up and their leaders were in exile",
+     "Every province had voted to pay the new taxes without complaint"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Orange do between 1569 and 1572 to keep his cause alive?",
+    "options": [
+     "He became a general in the army of the emperor in Hungary",
+     "He gave letters of marque, wrote pamphlets and looked for allies",
+     "He lived quietly on his estates and refused to see any rebels",
+     "He joined Alva's council and tried to soften the new taxes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Elizabeth order the Sea Beggars out of English ports in 1572?",
+    "options": [
+     "She wished to improve relations with Spain and stop their piracy",
+     "She had agreed to send them to France to fight for the Huguenots",
+     "She had found that they were secretly working for the Duke of Alva",
+     "She wanted their ships to be used in the war against the Irish"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the taking of Brielle more than a small raid?",
+    "options": [
+     "It cut Alva off from Spain, and his army surrendered within weeks",
+     "It brought England into the war, and an English army landed there",
+     "It ended the Tenth Penny, and Alva resigned in the same month",
+     "It gave the rebels a base, and other towns then opened their gates"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did events in Paris in August 1572 harm the rebels?",
+    "options": [
+     "The King of France declared war on the rebels and seized Mons",
+     "The Pope ordered all of the French to join the army of Alva",
+     "The massacre of Huguenots ended the hope of help from France",
+     "The Huguenots made peace with Spain and stopped sending money"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Alva do at Mechelen, Zutphen and Naarden in 1572?",
+    "options": [
+     "He gave them new privileges to reward their loyalty",
+     "He let his soldiers sack them as a warning to others",
+     "He built new forts there to guard the Spanish Road",
+     "He offered them freedom of worship if they surrendered"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did terror work in the east but not in Holland and Zeeland?",
+    "options": [
+     "Towns there had water, ships and no reason to expect mercy",
+     "Towns there were too poor to be worth the trouble of a siege",
+     "Towns there had an army that was larger than the one led by Alva",
+     "Towns there had been promised a pardon by Philip in secret"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many towns in Holland open their gates to the rebels in 1572?",
+    "options": [
+     "They had been bought with money sent across the sea by Elizabeth I",
+     "They had already voted in 1571 to become independent of Spain",
+     "They were entirely Calvinist and refused to live with any Catholics",
+     "They hated the taxes and the troops, and a rebel group inside helped"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Alva recalled in 1573?",
+    "options": [
+     "He had been captured by the Sea Beggars at the siege of Alkmaar",
+     "He had made a treaty with Orange without telling Philip about it",
+     "His harsh policy had cost a fortune and had not ended the revolt",
+     "He had asked for freedom of worship to be allowed in Holland"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Who or what was most to blame for the spread of revolt in the Netherlands?",
+    "options": [
+     "William of Orange, who had planned independence since he was a small child",
+     "Philip's distant and rigid policy, which Alba's methods made much worse",
+     "The English queen, who had paid the crowds that attacked the churches in 1566",
+     "Margaret of Parma, who had led the nobles against the king's soldiers in 1567"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What best explains the failure of Orange's invasions of 1568?",
+    "options": [
+     "He had few allies, little money and no rising inside the country",
+     "He faced a Spanish army that was ten times the size of his own",
+     "He was betrayed by the Sea Beggars, who sold his plans to Alva",
+     "He refused to fight on because he had become a loyal Catholic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was Alva's rule a failure?",
+    "options": [
+     "He lost every battle but left the provinces richer than before",
+     "He was a complete success, since the revolt had ended when he left",
+     "He was a failure, since he never collected any new taxes at all",
+     "He won every battle but destroyed support for the king he served"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was 1572 more dangerous for Spain than 1566 or 1568?",
+    "options": [
+     "The rebels now had the open support of the great Catholic nobles",
+     "The rebels now had an army that could beat the Spanish in the field",
+     "The rebels now held towns, ports and a government of their own",
+     "The rebels now controlled all the southern provinces and Brussels"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important were the Sea Beggars to the revolt?",
+    "options": [
+     "Of no importance, since they never held a town for a week",
+     "Vital in 1572, though their violence could harm the cause",
+     "Harmful only, since they fought against Orange all along",
+     "The only reason, since the towns played no part in 1572"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did religion or taxation do more to turn people against Alva by 1572?",
+    "options": [
+     "Taxation united both faiths, while religion gave the revolt its core",
+     "Religion alone, since the Tenth Penny was never talked about",
+     "Taxation alone, since no Calvinists were left in the country by then",
+     "Neither, since most people in the towns supported Alva until 1573"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was William of Orange's greatest achievement by 1573?",
+    "options": [
+     "He beat the Duke of Alva in open battle near the walls of Mons",
+     "He won over the Catholic nobles of the south to his own side",
+     "He persuaded the king of France to declare war against Spain",
+     "He turned separate groups of rebels into a movement with a purpose"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did geography matter to the revolt in Holland and Zeeland?",
+    "options": [
+     "Mountains and forests gave the rebels a place in which to hide",
+     "Long roads let the rebels move their armies faster than Alva",
+     "Rivers, dykes and the sea favoured ships over a land army",
+     "Empty farmland meant that the Spanish army had no one to fight"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far was Philip II to blame for the revolt of 1572?",
+    "options": [
+     "He had ordered Alva to be mild, but his letters were ignored",
+     "He chose Alva and backed his methods until it was too late",
+     "He knew nothing of the new taxes until the revolt had begun",
+     "He had offered freedom of worship, but the rebels refused it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on 1567 to 1573 is best supported?",
+    "options": [
+     "Alva crushed one revolt and by his methods created another",
+     "Orange won the war in 1568 and only had to wait for peace",
+     "Spain had no chance of ever holding any of the 17 provinces",
+     "The revolt was over by 1573, and only a few pirates remained"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "2B.2.3": {
+  "name": "The Dutch Revolt: Spain and the Reconquest, 1573–85",
+  "green": [
+   {
+    "q": "Which city was sacked by unpaid Spanish soldiers in 1576?",
+    "options": [
+     "Brussels",
+     "Amsterdam",
+     "Antwerp",
+     "Bruges"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the leading figure of the Dutch Revolt until 1584?",
+    "options": [
+     "The Count of Egmont",
+     "William of Orange",
+     "Maurice of Nassau",
+     "The Count of Hoorn"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which governor won back much of the southern Netherlands after 1578?",
+    "options": [
+     "The Duke of Parma",
+     "The Duke of Alba",
+     "Don John of Austria",
+     "Luis de Requesens"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who replaced the Duke of Alba as governor in 1573?",
+    "options": [
+     "Parma",
+     "Don John",
+     "Granvelle",
+     "Requesens"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which city was saved in October 1574 when the dykes were cut?",
+    "options": [
+     "Haarlem",
+     "Antwerp",
+     "Leiden",
+     "Alkmaar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who shot William of Orange in 1584?",
+    "options": [
+     "Jacques Clément",
+     "Balthasar Gérard",
+     "François Ravaillac",
+     "Guy Fawkes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which French duke was invited to rule the rebel provinces in 1581?",
+    "options": [
+     "Anjou",
+     "Guise",
+     "Mayenne",
+     "Nevers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Act of Abjuration of 1581?",
+    "options": [
+     "The peace that joined the southern provinces to Spain",
+     "The law that made Calvinism the only faith in the south",
+     "The treaty that brought French soldiers to Antwerp",
+     "The rebels' statement that Philip was no longer their ruler"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which port did Parma recapture after a long siege in August 1585?",
+    "options": [
+     "Amsterdam",
+     "Brielle",
+     "Antwerp",
+     "Flushing"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the king's half-brother, governor from 1576 to 1578?",
+    "options": [
+     "The Duke of Anjou",
+     "Don John of Austria",
+     "The Archduke Albert",
+     "The Duke of Aerschot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which agreement of November 1576 joined the provinces against the Spanish troops?",
+    "options": [
+     "The Pacification of Ghent",
+     "The Union of Arras",
+     "The Treaty of Nonsuch",
+     "The Peace of Augsburg"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which date did the sack of Antwerp begin?",
+    "options": [
+     "1 April 1572",
+     "17 August 1585",
+     "6 January 1579",
+     "4 November 1576"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which union of January 1579 returned the Walloon provinces to Philip?",
+    "options": [
+     "Utrecht",
+     "Ghent",
+     "Arras",
+     "Brussels"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which union of January 1579 became the basis of the Dutch state?",
+    "options": [
+     "Arras",
+     "Utrecht",
+     "Namur",
+     "Tournai"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did Spain declare that it could not pay its debts, in the middle of this war?",
+    "options": [
+     "1575",
+     "1566",
+     "1583",
+     "1590"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle of April 1574 were two Nassau brothers killed?",
+    "options": [
+     "Turnhout",
+     "Gembloux",
+     "Heiligerlee",
+     "Mook"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which university was founded in 1575 to reward a town for its courage?",
+    "options": [
+     "Leuven",
+     "Utrecht",
+     "Leiden",
+     "Groningen"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle of January 1578 did the Spanish defeat the States' army?",
+    "options": [
+     "Mook",
+     "Gembloux",
+     "Zutphen",
+     "Nieuwpoort"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which French duke's attack on Antwerp in January 1583 was called a \"Fury\"?",
+    "options": [
+     "Anjou",
+     "Guise",
+     "Mayenne",
+     "Montmorency"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which town was William of Orange murdered?",
+    "options": [
+     "Antwerp",
+     "Brussels",
+     "Dordrecht",
+     "Delft"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the Pacification of Ghent of 1576?",
+    "options": [
+     "An agreement by the provinces to accept the Inquisition and new bishops",
+     "An agreement by Philip to give the crown of the Netherlands to William",
+     "An agreement by the provinces to act together to remove Spanish soldiers",
+     "An agreement by France and England to divide the Netherlands between them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the southern provinces return to Philip in 1579?",
+    "options": [
+     "Calvinist nobles had been defeated by an army sent by the Pope",
+     "Catholic nobles feared Calvinist radicals and social disorder",
+     "They had been promised independence and a parliament of their own",
+     "They had been conquered by France and wanted Spanish protection"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did William of Orange help the revolt?",
+    "options": [
+     "He raised money and troops, looked for allies and tried to unite different faiths",
+     "He stayed loyal to Philip, led the Spanish army and tried to protect the bishops",
+     "He became king of Holland, made peace with England and drove out the Calvinists",
+     "He led the crowds that broke the images and wrote the main works of Calvinist belief"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What effect did mutinies have on the Spanish army?",
+    "options": [
+     "They made the soldiers richer and helped them to win back the north",
+     "They forced Philip to raise pay and ended all problems after 1576",
+     "They were kept secret and had no influence on the course of the war",
+     "They lost time and trust and turned even loyal provinces against Spain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the difference between the Unions of Arras and Utrecht in 1579?",
+    "options": [
+     "Arras bound the north for war, while Utrecht brought southern Catholic provinces back to Philip",
+     "Arras joined the south to France, while Utrecht joined the north to the kingdom of England",
+     "Arras brought southern Catholic provinces back to Philip, while Utrecht bound the north for war",
+     "Arras gave Calvinists control of the south, while Utrecht gave Catholics control of the north"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Parma so successful between 1579 and 1587?",
+    "options": [
+     "He combined harsh executions with new taxes and refused to talk to any southern nobles",
+     "He combined skilful sieges with generous terms and good relations with southern nobles",
+     "He had the largest fleet in Europe and was able to block every port in the northern provinces",
+     "He had the support of William of Orange and was able to enter most towns without a fight"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What changed after the murder of William of Orange?",
+    "options": [
+     "The rebels lost their leader and turned to England, but they did not give up",
+     "The rebels lost their leader and asked Philip for peace within a few weeks",
+     "The rebels chose his murderer as leader and joined the southern provinces",
+     "The rebels chose Parma as leader and ended the war against the Spanish king"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Requesens offer a pardon and end the Tenth Penny in 1574?",
+    "options": [
+     "He had been ordered to leave the country within three months",
+     "He had already lost control of Brussels and all of the south",
+     "He wanted to please Elizabeth so that she would leave the war",
+     "He hoped to win back moderates whom Alva had driven away"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the talks at Breda in 1575 fail?",
+    "options": [
+     "Orange demanded to be made king of Spain",
+     "The rebels refused to send anyone to speak",
+     "Philip would not allow Protestant worship",
+     "Requesens died on the day that they began"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the bankruptcy of 1575 matter in the Netherlands?",
+    "options": [
+     "Merchants of Antwerp took control of the army",
+     "Troops were not paid, and mutinies followed",
+     "The rebels had lent Philip most of the money",
+     "Spain sold the southern provinces to France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the death of Requesens in March 1576 lead to?",
+    "options": [
+     "A gap in command, when the Council of State could not control the troops",
+     "A peace, since his successor agreed to every one of the rebels' demands",
+     "A great Spanish victory, since the army was now led by a better soldier",
+     "A civil war in Spain, since he had been the heir to Philip II's throne"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the provinces leave unsettled in the Pacification of Ghent?",
+    "options": [
+     "Whether the Spanish troops should leave the country",
+     "Who should be regent after the death of Requesens",
+     "How much each merchant should pay for his freedom",
+     "What should happen about religion in the long run"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Don John lose the trust of the States General in 1577?",
+    "options": [
+     "He refused to sign the agreement called the Perpetual Edict",
+     "He became a Calvinist and married Elizabeth of England",
+     "He seized the castle of Namur after promising peace",
+     "He sent the Spanish troops to attack the town of Delft"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What went wrong with the plan for religious peace in the southern towns?",
+    "options": [
+     "Catholics agreed to it, but Orange would not allow it to be tried",
+     "Calvinists took power in towns such as Ghent and attacked Catholics",
+     "Parma accepted it, but the Pope then forbade him to carry it out",
+     "Spain agreed to it, but the plan was then lost on the way to Brussels"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the \"Malcontents\" turn back towards Spain?",
+    "options": [
+     "They were Catholic nobles who feared Calvinist rule more than Philip",
+     "They were Calvinist preachers who had been driven out of Holland",
+     "They were unpaid Spanish soldiers who wanted to be allowed to go home",
+     "They were merchants who had lost their trade with the Spanish empire"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Treaty of Arras of May 1579 require of Parma?",
+    "options": [
+     "Protestants must be allowed to worship in all of the southern towns",
+     "The Walloon provinces must become part of the kingdom of France",
+     "Parma must hand power over to Orange within the next six months",
+     "Foreign troops must leave, and local privileges must be respected"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Duke of Anjou invited to rule?",
+    "options": [
+     "The rebels thought that he was the only Calvinist prince in Europe",
+     "The rebels wanted a ruler who had never fought in any war before",
+     "The rebels hoped that he would bring French money and troops",
+     "The rebels had been ordered to choose him by the States of Holland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Anjou fail?",
+    "options": [
+     "He was murdered by an agent of Parma before he reached Antwerp",
+     "He had little power or money, and he tried to seize towns by force",
+     "He was beaten in battle by Parma and spent years as his prisoner",
+     "He was called home to be crowned as the next king of France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What argument did the Act of Abjuration use?",
+    "options": [
+     "A ruler who oppresses his people may lawfully be left by them",
+     "A ruler who is a Catholic may never be obeyed by a Protestant",
+     "A ruler who lives abroad loses his crown after twenty years",
+     "A ruler who raises taxes must first be elected by the towns"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Parma capture Antwerp?",
+    "options": [
+     "He stormed the walls at night with the help of traitors inside",
+     "He burned the city with fire ships sent down the river on the tide",
+     "He tricked the city by dressing his soldiers as Dutch merchants",
+     "He blocked the Scheldt with a bridge of boats and starved the city"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "How important was foreign help to the rebels?",
+    "options": [
+     "Decisive at all times, since the rebels had no soldiers, ships or money of their own at all",
+     "Harmful at all times, since every foreign army had changed sides and joined the Spanish",
+     "Useful at key times, but Dutch money, water and leadership mattered more in the long run",
+     "Of no importance, since no foreign ruler had ever sent any soldiers to the Netherlands"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did north and south divide?",
+    "options": [
+     "Language, race and an old hatred had already separated them fully long before 1555",
+     "War, geography and Calvinist control of the north gradually separated them after 1572",
+     "The Pope had divided them by a treaty that gave the north to the king of England",
+     "William of Orange had wanted a division and had sold the southern provinces to Parma"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was the Dutch Revolt a religious war?",
+    "options": [
+     "It began with several grievances, but religion made compromise almost impossible",
+     "It was only about religion, since taxes and local rights had never been mentioned",
+     "It had nothing to do with religion, since both sides were led by Catholic nobles",
+     "It began as a religious war, but by 1579 everyone had agreed on toleration for all"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the main reason why Requesens failed?",
+    "options": [
+     "He was as harsh as Alva and refused all talks with the rebels",
+     "He was beaten in the field by the army of William of Orange",
+     "He was dismissed by Philip after only a few weeks as governor",
+     "He never had the money to pay his army or to make good his offers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was 1576 such an important year?",
+    "options": [
+     "It ended the war, since Philip accepted all of their demands",
+     "It gave the rebels control of the whole country for good",
+     "It united nearly all the provinces against the Spanish army",
+     "It brought an English army into the heart of the south"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the unity of 1576 break down by 1579?",
+    "options": [
+     "Orange betrayed the south by making his own peace with Philip",
+     "Fear of radical Calvinists outweighed fear of Spain in the south",
+     "France invaded the south and forced the provinces to separate",
+     "The northern provinces refused to go on sharing their trade"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What made Parma a better governor than Alva?",
+    "options": [
+     "He combined military skill with generous terms",
+     "He had a larger army than any other governor",
+     "He agreed to allow freedom of worship in towns",
+     "He acted without the knowledge of the king"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was William of Orange by the time of his death?",
+    "options": [
+     "He was the king of a new state that covered all the 17 provinces",
+     "He was forgotten, since he had lost all of his offices by 1579",
+     "He was the leader of the south, which mourned him most of all",
+     "He was still a symbol of unity, but his French policy had failed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which judgement on the Union of Utrecht is best supported?",
+    "options": [
+     "It was a declaration of independence from its very first day",
+     "It was a plan to join the northern provinces to England",
+     "It began as a defence league and grew into the basis of a state",
+     "It was a peace treaty that was signed by both sides in the war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How near was Spain to winning the war by the autumn of 1585?",
+    "options": [
+     "Far off, since Parma had lost all the towns of the south",
+     "Near, since the south was regained and Orange was dead",
+     "Certain to win, since Holland had already surrendered",
+     "It had won, since the northern leaders had fled abroad"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2B.2.4": {
+  "name": "The Dutch Revolt: Securing Independence, 1585–1609",
+  "green": [
+   {
+    "q": "Which son of William of Orange led the Dutch army in the 1590s?",
+    "options": [
+     "Philip William",
+     "Frederick of Saxony",
+     "Louis of Nassau",
+     "Maurice of Nassau"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which statesman of Holland led the politics of the north after 1586?",
+    "options": [
+     "Leicester",
+     "Marnix",
+     "Oldenbarnevelt",
+     "Grotius"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which English earl commanded the troops sent in 1585?",
+    "options": [
+     "Essex",
+     "Leicester",
+     "Warwick",
+     "Sussex"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which treaty of August 1585 brought English help to the Dutch?",
+    "options": [
+     "Nonsuch",
+     "Vervins",
+     "Joinville",
+     "Arras"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which office did Maurice of Nassau hold in Holland and Zeeland from 1585?",
+    "options": [
+     "King",
+     "Regent for Philip",
+     "Grand Inquisitor",
+     "Stadtholder"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which town did Maurice take in 1590 by hiding men in a peat boat?",
+    "options": [
+     "Antwerp",
+     "Brussels",
+     "Breda",
+     "Dunkirk"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle of January 1597 did Maurice destroy a Spanish force?",
+    "options": [
+     "Mook",
+     "Turnhout",
+     "Gembloux",
+     "Jemmingen"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which battle of July 1600 did Maurice win on the beach but gain little?",
+    "options": [
+     "Nieuwpoort",
+     "Heiligerlee",
+     "Turnhout",
+     "Zutphen"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which cousin of Maurice helped him to reform the army?",
+    "options": [
+     "Louis of Nassau",
+     "Philip William",
+     "Justin",
+     "William Louis"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the VOC, founded in 1602?",
+    "options": [
+     "The Dutch army council",
+     "A league of Catholic nobles",
+     "The Dutch East India Company",
+     "A bank in Antwerp"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became king of Spain in 1598?",
+    "options": [
+     "Charles II",
+     "Philip III",
+     "Philip IV",
+     "Ferdinand II"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who ruled the southern Netherlands from 1598?",
+    "options": [
+     "Albert and Isabella",
+     "Philip and Mary",
+     "Anjou and Margaret",
+     "Parma and Aerschot"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Italian general captured Ostend for Spain in 1604?",
+    "options": [
+     "Farnese",
+     "Doria",
+     "Piccolomini",
+     "Spinola"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How long did the siege of Ostend last?",
+    "options": [
+     "Three weeks",
+     "Six months",
+     "Three years",
+     "Ten years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who won the sea battle of Gibraltar for the Dutch in 1607?",
+    "options": [
+     "Drake",
+     "Heemskerk",
+     "Lumey",
+     "Van Tromp"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which city was the truce of 1609 signed?",
+    "options": [
+     "Antwerp",
+     "Madrid",
+     "London",
+     "Delft"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long was the truce of 1609 meant to last?",
+    "options": [
+     "One year",
+     "Fifty years",
+     "For ever",
+     "Twelve years"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty of 1598 ended the war between France and Spain?",
+    "options": [
+     "Nonsuch",
+     "London",
+     "Vervins",
+     "Cateau-Cambrésis"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which treaty of 1604 ended the war between England and Spain?",
+    "options": [
+     "Vervins",
+     "London",
+     "Nonsuch",
+     "Edinburgh"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the northern provinces call themselves?",
+    "options": [
+     "The United Provinces",
+     "The Spanish Netherlands",
+     "The Hanseatic League",
+     "The Swiss Confederation"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was intervention in France a mistake for the war in the Netherlands?",
+    "options": [
+     "It brought the Ottomans into the war and closed the Spanish Road",
+     "It used up the silver fleet and led to the loss of the Philippines",
+     "It made the English change sides and join the southern provinces",
+     "It drew Parma's army south and gave the Dutch time to recover"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why could the northern provinces keep fighting?",
+    "options": [
+     "High mountains, rich silver mines and a large population supported a huge peasant army",
+     "French money, papal support and a Spanish mutiny supplied them with everything they needed",
+     "Water defences, growing trade and strong finances supported a small, well-drilled army",
+     "English rule, German princes and an Ottoman fleet protected them from any kind of attack"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Elizabeth agree to send help in 1585?",
+    "options": [
+     "She had been promised the crown of France in return for it",
+     "Antwerp's fall made her fear a Spanish army facing England",
+     "She wished to make the northern provinces Catholic again",
+     "She had been asked for help by Parma and the southern nobles"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Leicester fail in the Netherlands?",
+    "options": [
+     "He quarrelled with Holland's leaders over trade, power and strategy",
+     "He refused to fight and spent all of his time at court in England",
+     "He was killed at Zutphen soon after he had landed with his army",
+     "He made peace with Parma without telling the States General"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Armada affect the war in the Netherlands?",
+    "options": [
+     "Parma's fleet was sunk, so Spain gave up the southern provinces",
+     "Parma won the sea battle and then went on to capture Holland",
+     "Parma was sent to command the fleet and never came back again",
+     "Parma's army waited on the coast and lost its chance to advance"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Philip order Parma into France in 1590 and 1591?",
+    "options": [
+     "To punish the Catholic League for its alliance with the Dutch",
+     "To collect the taxes that were owed to Spain by the city of Paris",
+     "To stop the Protestant Henry of Navarre from winning the crown",
+     "To open a new road by which soldiers could travel to Italy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Maurice change army drill?",
+    "options": [
+     "Soldiers gave up firearms and trained only with long pikes",
+     "Soldiers practised loading and firing in ranks, one after another",
+     "Soldiers were taught to fight alone and not in any formation",
+     "Soldiers were trained to fight on horseback and not on foot"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did regular pay matter in the Dutch army?",
+    "options": [
+     "It prevented the mutinies that ruined Spanish campaigns",
+     "It let soldiers buy their own ships for trade with Asia",
+     "It meant that no foreign soldiers were ever hired to fight",
+     "It made service so popular that no towns needed any walls"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Maurice use rivers and canals?",
+    "options": [
+     "He flooded his own camp to keep the enemy cavalry away from it",
+     "He carried his whole army to Spain to attack ports on the coast",
+     "He built bridges so that Dutch farmers could sell food to Parma",
+     "He moved heavy guns by boat and surprised towns with quick sieges"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was Oldenbarnevelt's main achievement?",
+    "options": [
+     "He led the army in the field and planned each one of the sieges",
+     "He persuaded the southern provinces to rejoin the north in 1598",
+     "He made the wealth and votes of Holland serve a common policy",
+     "He made Calvinism the only faith that anyone was allowed to hold"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the United Provinces decide to rule without a king?",
+    "options": [
+     "Every royal family in Europe had been banned by the Union of Utrecht",
+     "Anjou and Leicester had failed, and the States could govern themselves",
+     "Maurice had refused the crown three times and then left the country",
+     "The Pope had forbidden any prince to accept power over Protestants"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the fall of Antwerp help the northern economy?",
+    "options": [
+     "Merchants, craftsmen and money moved to Amsterdam and Leiden",
+     "Spanish silver was handed over to Holland as part of the terms",
+     "The Scheldt was opened so that all ships could sail to the north",
+     "Northern farmers were given the land of the southern nobles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the VOC founded?",
+    "options": [
+     "To carry refugees from the south to new farms on the coast of America",
+     "To supply the Spanish army with grain and timber during the truce",
+     "To share the trade of the East Indies with the merchants of Antwerp",
+     "To stop Dutch merchants competing and to attack the Portuguese in Asia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the leaders of Holland limit extreme Calvinism?",
+    "options": [
+     "Preachers were banned from every town and had to live abroad",
+     "Catholics were given half of all the seats in the States General",
+     "Magistrates kept control, and private belief was not questioned",
+     "The Dutch Church was placed under the bishops of the south"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did both sides agree to stop fighting in 1607?",
+    "options": [
+     "Spain had recaptured Holland and had nothing left to win",
+     "Spain was bankrupt again, and both sides were worn out",
+     "The Dutch had lost their fleet and could no longer trade",
+     "The French had invaded both the north and the south"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Spain want in the talks but fail to get?",
+    "options": [
+     "Dutch withdrawal from Asia and freedom of worship for Catholics",
+     "The return of Maurice of Nassau to serve as a Spanish general",
+     "The payment of all the Spanish debts by the merchants of Holland",
+     "The marriage of Isabella to the eldest son of William of Orange"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the truce of 1609 say about the status of the north?",
+    "options": [
+     "Spain accepted that it was free for all time and would never return",
+     "Spain agreed that it was now a part of the kingdom of France",
+     "Spain said that it was still a rebel province to be punished later",
+     "Spain would treat it as if it were free, without a full promise"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Maurice oppose the truce?",
+    "options": [
+     "He wanted to return to private life before the war had finished",
+     "He feared that it would make Holland poorer than the other provinces",
+     "He thought that Spain would use the time to recover its strength",
+     "He had secretly agreed to give the southern provinces to Albert"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did north and south grow further apart after 1585?",
+    "options": [
+     "The south became Calvinist, while the north went back to the old Church",
+     "The south became firmly Catholic, and the north had its own government",
+     "The south won control of the sea, while the north lost all of its trade",
+     "The south joined France, while the north became a part of England"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the war become so expensive for Spain?",
+    "options": [
+     "Troops marched hundreds of miles to fight a long war of sieges",
+     "Troops were paid twice as much as those who served the Dutch",
+     "Troops had to be carried by sea around the coast of Scotland",
+     "Troops were hired only from England, which charged high prices"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Why could Spain not end the Dutch Revolt?",
+    "options": [
+     "The Spanish army was too small to fight, and it had lost every battle against the Dutch",
+     "The Dutch had the full support of the Pope, the Emperor and all the southern provinces",
+     "Philip had no interest in the area, and he never sent any soldiers or money after 1567",
+     "Distance, water, money, rival wars and Philip's refusal to accept heresy all worked against it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the grant of the Netherlands to Isabella and Albert in 1598 show?",
+    "options": [
+     "Philip had accepted that the north was independent, and Spain withdrew all of its soldiers",
+     "Philip had lost interest in the area, and the south was allowed to become part of France",
+     "Philip hoped that rulers of their own would win back the provinces, though Spain kept control",
+     "Philip had been forced by the Dutch to give up the south, and the war came to an end that year"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the main reason why the Dutch survived the years 1585 to 1589?",
+    "options": [
+     "Leicester united the provinces and drove Parma out of Brabant",
+     "Spain turned its best army towards England and then France",
+     "Maurice had already completed all of his reforms by 1585",
+     "The southern provinces rose again in support of the north"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How important was Maurice of Nassau to Dutch success?",
+    "options": [
+     "His army won towns, but Holland's money and politics made it possible",
+     "He did everything himself, since Oldenbarnevelt played no real part",
+     "He was of little use, since he lost each one of his major sieges",
+     "He mattered only after 1600, when he took back the southern provinces"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the truce of 1609 a victory for the Dutch?",
+    "options": [
+     "No, since they had to give up all of their trade with Asia",
+     "No, since they agreed to return to Spanish rule after 1621",
+     "In every way, since they also won all the southern provinces",
+     "In practice yes, though Spain did not give full recognition"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did English help decide the outcome?",
+    "options": [
+     "It was decisive, since English troops won every major battle",
+     "It was useless, since no English soldiers ever left the coast",
+     "It was useful in the crisis of 1585 to 1588 but not decisive later",
+     "It was harmful, since Elizabeth soon changed to Spain's side"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does Nieuwpoort show about the war by 1600?",
+    "options": [
+     "The Dutch army was still too weak to face Spanish troops",
+     "The Dutch could win a battle but could not raise the south",
+     "The south was ready to join the north as soon as it was asked",
+     "The Spanish army had completely fallen apart by that year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did a small republic hold out against a world power?",
+    "options": [
+     "Money from trade, strong defences and an overstretched enemy",
+     "A larger population and an army twice the size of Spain's",
+     "The help of the German emperor and the princes of Italy",
+     "The fact that Spain never took the war there very seriously"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should we judge Philip II's decision to intervene in France?",
+    "options": [
+     "It won him the French crown and so ended the revolt for good",
+     "It had no effect, since Parma never left the Netherlands at all",
+     "It was forced on him by the Dutch, who had invaded France first",
+     "It cost him the best chance to finish the war against the Dutch"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which judgement on Spain's position by 1609 is best supported?",
+    "options": [
+     "Still powerful, and sure to win if the war had lasted a year more",
+     "Completely ruined, with no army left in any part of the Netherlands",
+     "Still powerful, but no longer able to pay for victory in the north",
+     "Completely ruined, since it had lost all of its lands in America"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "2A.2.1": {
   "name": "Henry II: Royal Authority Restored, 1154–72",
   "green": [

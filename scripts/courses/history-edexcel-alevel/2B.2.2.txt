@@ -1,0 +1,82 @@
+# 2B.2.2: Alva and Orange, 1567 to 1573
+## green
+@history-ocr-alevel/Y208.4.green 3,4,10
+In which month did the Duke of Alva reach Brussels? | August 1567 | April 1566 | January 1569 | July 1572
+About how many soldiers did Alva bring from Italy in 1567? | About 10,000 | About 500 | About 80,000 | About 250,000
+What name did many people give to the Council of Troubles? | The Council of Blood | The Council of Beggars | The Council of Gold | The Council of State
+About how many people did the Council of Troubles put to death? | Just over 1,000 | About 20 | About 60,000 | About 250,000
+What did Margaret of Parma do at the end of 1567? | She resigned as regent | She joined the rebels | She became a nun in Ghent | She led an army into France
+Which battle of May 1568 was the first rebel victory? | Heiligerlee | Jemmingen | Turnhout | Nieuwpoort
+Which brother of William of Orange won that battle? | Louis of Nassau | John of Nassau | Maurice of Nassau | Philip of Nassau
+At which battle in July 1568 did Alva destroy that rebel army? | Jemmingen | Lepanto | Gembloux | Heiligerlee
+Which other Nassau brother died in the victory of May 1568? | Adolf | John | Henry | Maurice
+What were letters of marque? | Papers that let captains attack enemy ships | Orders to put a heretic on trial | Loans made to the king by bankers | Passes that let refugees go home
+Who led the Sea Beggars when they took Brielle in 1572? | Lumey de la Marck | Louis of Nassau | Admiral Coligny | Francis Drake
+On what date did the Sea Beggars take Brielle? | 1 April 1572 | 24 August 1572 | 3 October 1574 | 10 July 1584
+Which port in Zeeland joined the rebels a few days after Brielle? | Flushing | Antwerp | Dunkirk | Amsterdam
+Where did the towns of Holland meet in July 1572 and recognise Orange? | Dordrecht | Brussels | Delft | Mechelen
+Which southern town did Louis of Nassau seize in May 1572? | Mons | Ghent | Bruges | Namur
+Which town surrendered in July 1573 after a siege of seven months? | Haarlem | Leiden | Brielle | Breda
+Which town held out against the Spanish in the autumn of 1573? | Alkmaar | Naarden | Zutphen | Haarlem
+## amber
+@history-ocr-alevel/Y208.4.amber 1,3,4,13,14
+Why did Alva arrest Egmont and Hoorn in September 1567? | To remove the natural leaders of any opposition | To force them to pay for the damage done in 1566 | To send them to England as part of a treaty | To save them from Calvinists who wished to kill them
+Why did the execution of Egmont and Hoorn shock so many people? | They were Catholic nobles who had served the king well | They were priests who should have been tried by the Church | They had been promised a pardon by Queen Elizabeth of England | They had never held any office under Philip II or his father
+What did Alva do about the new bishoprics? | He put the plan of 1561 into full effect | He dropped the plan so as to please the abbots | He sold the posts to pay for the army | He gave the posts to Spanish soldiers
+Why did Alva want permanent taxes? | So that the army would not depend on money from Spain or votes in the States | So that merchants would be driven away from Antwerp to the ports of Spain | So that the poor would be forced to join the army that he was raising | So that the nobles would give up their lands in return for lower taxes
+Why was the Tenth Penny so hated? | It taxed each sale, so it could be paid many times on the same goods | It was collected only from Calvinists as a punishment for their beliefs | It took a tenth of all the land owned by the great abbeys and churches | It had to be paid in gold, which only foreign merchants could supply
+Why did Orange's invasion of Brabant in autumn 1568 fail? | Alva avoided battle, no towns rose, and Orange ran out of money | Alva won a great battle in which Orange himself was taken prisoner | The German princes refused to let any of his soldiers cross the Rhine | The Huguenots attacked his army because they were allies of Spain
+Why did the revolt seem to be over by the end of 1568? | The rebel armies had broken up and their leaders were in exile | Orange had made a public peace with Alva and gone home to Brussels | Philip had arrived with a second army and pardoned all the rebels | Every province had voted to pay the new taxes without complaint
+What did Orange do between 1569 and 1572 to keep his cause alive? | He gave letters of marque, wrote pamphlets and looked for allies | He became a general in the army of the emperor in Hungary | He lived quietly on his estates and refused to see any rebels | He joined Alva's council and tried to soften the new taxes
+Why did Elizabeth order the Sea Beggars out of English ports in 1572? | She wished to improve relations with Spain and stop their piracy | She had agreed to send them to France to fight for the Huguenots | She had found that they were secretly working for the Duke of Alva | She wanted their ships to be used in the war against the Irish
+Why was the taking of Brielle more than a small raid? | It gave the rebels a base, and other towns then opened their gates | It cut Alva off from Spain, and his army surrendered within weeks | It brought England into the war, and an English army landed there | It ended the Tenth Penny, and Alva resigned in the same month
+How did events in Paris in August 1572 harm the rebels? | The massacre of Huguenots ended the hope of help from France | The King of France declared war on the rebels and seized Mons | The Pope ordered all of the French to join the army of Alva | The Huguenots made peace with Spain and stopped sending money
+What did Alva do at Mechelen, Zutphen and Naarden in 1572? | He let his soldiers sack them as a warning to others | He gave them new privileges to reward their loyalty | He built new forts there to guard the Spanish Road | He offered them freedom of worship if they surrendered
+Why did terror work in the east but not in Holland and Zeeland? | Towns there had water, ships and no reason to expect mercy | Towns there were too poor to be worth the trouble of a siege | Towns there had an army that was larger than the one led by Alva | Towns there had been promised a pardon by Philip in secret
+Why did many towns in Holland open their gates to the rebels in 1572? | They hated the taxes and the troops, and a rebel group inside helped | They had been bought with money sent across the sea by Elizabeth I | They had already voted in 1571 to become independent of Spain | They were entirely Calvinist and refused to live with any Catholics
+Why was Alva recalled in 1573? | His harsh policy had cost a fortune and had not ended the revolt | He had been captured by the Sea Beggars at the siege of Alkmaar | He had made a treaty with Orange without telling Philip about it | He had asked for freedom of worship to be allowed in Holland
+## red
+@history-ocr-alevel/Y208.4.red 2
+What best explains the failure of Orange's invasions of 1568? | He had few allies, little money and no rising inside the country | He faced a Spanish army that was ten times the size of his own | He was betrayed by the Sea Beggars, who sold his plans to Alva | He refused to fight on because he had become a loyal Catholic
+Was Alva's rule a failure? | He won every battle but destroyed support for the king he served | He lost every battle but left the provinces richer than before | He was a complete success, since the revolt had ended when he left | He was a failure, since he never collected any new taxes at all
+Why was 1572 more dangerous for Spain than 1566 or 1568? | The rebels now held towns, ports and a government of their own | The rebels now had the open support of the great Catholic nobles | The rebels now had an army that could beat the Spanish in the field | The rebels now controlled all the southern provinces and Brussels
+How important were the Sea Beggars to the revolt? | Vital in 1572, though their violence could harm the cause | Of no importance, since they never held a town for a week | Harmful only, since they fought against Orange all along | The only reason, since the towns played no part in 1572
+Did religion or taxation do more to turn people against Alva by 1572? | Taxation united both faiths, while religion gave the revolt its core | Religion alone, since the Tenth Penny was never talked about | Taxation alone, since no Calvinists were left in the country by then | Neither, since most people in the towns supported Alva until 1573
+What was William of Orange's greatest achievement by 1573? | He turned separate groups of rebels into a movement with a purpose | He beat the Duke of Alva in open battle near the walls of Mons | He won over the Catholic nobles of the south to his own side | He persuaded the king of France to declare war against Spain
+Why did geography matter to the revolt in Holland and Zeeland? | Rivers, dykes and the sea favoured ships over a land army | Mountains and forests gave the rebels a place in which to hide | Long roads let the rebels move their armies faster than Alva | Empty farmland meant that the Spanish army had no one to fight
+How far was Philip II to blame for the revolt of 1572? | He chose Alva and backed his methods until it was too late | He had ordered Alva to be mild, but his letters were ignored | He knew nothing of the new taxes until the revolt had begun | He had offered freedom of worship, but the rebels refused it
+Which overall judgement on 1567 to 1573 is best supported? | Alva crushed one revolt and by his methods created another | Orange won the war in 1568 and only had to wait for peace | Spain had no chance of ever holding any of the 17 provinces | The revolt was over by 1573, and only a few pirates remained
+## w-green
+@history-ocr-alevel/Y208.4.w-green 2
+O4 | reasons why the invasions of 1568 failed. | No risings; Little money; Alva avoided battle; Jemmingen; German troops unpaid
+O4 | results of the capture of Brielle. | Flushing joins; Towns of Holland open gates; Orange returns; A base; Alva must fight on two fronts
+O6 | events of the years 1567 to 1573. | Alva arrives; Council of Troubles; Egmont and Hoorn; Heiligerlee; Jemmingen; Tenth Penny; Brielle; Haarlem; Alva recalled
+## w-amber
+@history-ocr-alevel/Y208.4.w-amber 4
+P10 | Explain why the Sea Beggars were able to take Brielle in 1572. | Forced out of England; Garrison away; Surprise; Hatred of Alva; Ships
+P10 | Explain why the Tenth Penny caused such opposition. | Each sale; Trade; Privileges; Permanent; Both faiths; Shops shut
+P10 | Explain why William of Orange succeeded in Holland and Zeeland in 1572. | Beggars; Town exiles; Taxes; Water; Alva at Mons; Dordrecht
+## w-red
+@history-ocr-alevel/Y208.4.practice 20
+S20 | the impact of Alva's rule on the Netherlands. ~ From a letter by the Duke of Alva to Philip II, 1568 (adapted). "I have ordered that on the day after Easter some eight hundred heads shall fall. I do not cease to arrest. It is better to keep by war a kingdom that is poor and even ruined, for God and the King, than to have it whole for the devil and his heretics." ~ From a petition of merchants of Antwerp, 1571. "Since the talk of the tenth penny the foreign traders leave us. Ships lie empty at the quay, and brewers and bakers say that they will sell no more. We are good Catholics and loyal, and we shall be beggars all the same." | Source 1: terror as policy, private letter, proud of numbers; Source 2: trade harmed, loyal Catholics alienated, special pleading; Together: fear and loss of money across both faiths; Knowledge: Council of Troubles, Egmont, 1572; Judgement on the enquiry
+## practice
+O4 | methods used by the Council of Troubles. | Secret evidence; Spanish advisers; Death; Loss of property; Ignored privileges
+O4 | reasons why people went into exile after 1567. | Fear of arrest; Religion; Lost land; Trade; Link with Orange
+O4 | actions of William of Orange between 1568 and 1572. | Raised an army; Letters of marque; Pamphlets; Huguenot allies; Money from exiles
+O6 | towns important in the events of 1572 to 1573. | Brielle; Flushing; Mons; Mechelen; Naarden; Haarlem; Alkmaar; Dordrecht
+P10 | Explain why Alva had Egmont and Hoorn executed. | Example; Treason; Remove leaders; Battle at Heiligerlee; Law ignored
+P10 | Explain why the massacre of St Bartholomew helped Spain. | Coligny killed; No French army; Mons fell; Orange retreated; Relief of Philip
+P10 | Explain why Haarlem's surrender did not end the revolt. | Killings after surrender; Seven months lost; Mutiny; Alkmaar; Water
+P10 | Explain why Alva was recalled in 1573. | Cost; Alkmaar; Hatred; Mutiny; Rivals at court; Wish for talks
+E25 | The Duke of Alva's policies were successful in the years 1567 to 1572. | For: order, 1568 victories, bishops; Against: taxes, hatred, 1572; Judgement
+E25 | William of Orange was a poor leader in the years 1567 to 1573. | For: 1568, retreat in 1572; Against: allies, pamphlets, Holland; Judgement
+E25 | The capture of Brielle was the turning point in the Dutch Revolt. | For: base, towns, Orange; Against: luck, Alkmaar, taxes, earlier anger; Judgement
+E25 | The rebels owed their success in 1572 to foreign events. | For: England, France draws Alva south; Against: Beggars, towns, Tenth Penny; Judgement
+E25 | Taxation did more than terror to turn the Netherlands against Alva. | Taxation: both faiths, trade, 1571; Terror: Council, Egmont, sacks; Judgement
+E25 | The Sea Beggars were more important than William of Orange to the revolt in the years 1568 to 1573. | Beggars: Brielle, ships; Orange: purpose, politics, money; Judgement
+E25 | Philip II made a serious mistake when he sent Alva to the Netherlands. | For: order already restored, cost, hatred; Against: fear of 1566, need for reform; Judgement
+E25 | Spain could still have won the war in 1573. | For: Haarlem, south firm, army; Against: money, Alkmaar, sea, mutiny; Judgement
+@history-ocr-alevel/Y208.4.practice 12
+S20 | the reasons for the revolt of 1572. ~ From a pamphlet in support of William of Orange, 1572. "The Prince comes to drive out the foreign tyrant who has torn up your charters, killed your best men and laid a tax on the bread in your mouths. He seeks nothing for himself. He wishes both religions to live in peace until the States shall decide." ~ From a chronicle by a Catholic of Haarlem, about 1580. "Some of us let them in because we hated the tenth penny, and some because their friends were on the ships. Before a month was out they had broken the altars, and we saw that we had changed one master for a worse." | Source 1: charters, tax, promise of peace, propaganda; Source 2: mixed motives, regret, hindsight; Together: broad anger, but trouble to come; Knowledge: Brielle, Dordrecht, priests killed at Gorcum; Judgement on the enquiry
+S20 | the conduct of the war by Alva's army in 1572 to 1573. ~ From a letter by the Duke of Alva to Philip II about Naarden, December 1572 (adapted). "They cut the throats of the townsmen and soldiers, and not one escaped. It was by God's leave that they were so blind as to try to defend so weak a place." ~ From a letter by a Spanish officer at Haarlem, spring 1573. "We have lost more men to cold than to shot. They skate across the ice to feed the town, and the women fight on the walls. After Naarden they will not believe any promise that we make them." | Source 1: massacre reported with pride, first-hand; Source 2: hard siege, effect of terror, honest private view; Together: terror made towns resist; Knowledge: seven months, killings after surrender, mutiny; Judgement on the enquiry
+S20 | the character of the Sea Beggars. ~ From a report by an English official at Dover, February 1572. "They have some twenty ships and lie here as if the port were theirs. They rob the Spaniard, the Fleming and at times the Englishman. They say that they serve the Prince of Orange, but he gets few of the prizes." ~ From a song sung by the Beggars, printed about 1572. "The tenth penny is dead and gone, / The Duke has lost his eyes. / Beat upon the drum, you Beggar men, / For God will give the prize." | Source 1: piracy, little discipline, neutral witness who wanted them gone; Source 2: faith, hatred of Alva, humour, pride; Together: pirates and patriots; Knowledge: Brielle, "bril" also means glasses, Lumey; Judgement on the enquiry

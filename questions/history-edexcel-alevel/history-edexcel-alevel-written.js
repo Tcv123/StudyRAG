@@ -4,6 +4,318 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "2B.2.1": {
+  "green": [
+   {
+    "q": "Outline two features of the Habsburg Netherlands around 1563.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Seventeen provinces\n• Local laws\n• States General\n• Rich towns\n• Stadtholders\n• Regent in Brussels",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the nobles petitioned Margaret of Parma in 1566.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Heresy laws\n• Inquisition\n• Order\n• Privileges",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two actions of the grandees against Granvelle.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Letters to Philip\n• Left the Council of State\n• League of nobles\n• Mocking clothes\n• Told Margaret of their complaints",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the Netherlands from 1563 to 1567.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Nobles leave the Council\n• Granvelle goes\n• Egmont in Spain\n• Segovia letters\n• Petition\n• Hedge sermons\n• Image-breaking\n• Valenciennes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Netherlands were so hard to control.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Distance\n• Towns\n• Water\n• Mutiny\n• Religion\n• Other wars",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why unrest broke out in the Netherlands in 1566.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Heresy laws\n• Petition\n• Prices\n• Preachers\n• Letters",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the great nobles opposed Cardinal Granvelle.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• New bishops\n• Real power\n• Low birth\n• Philip's agent\n• Loss of patronage",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Calvinism spread in the Netherlands in the 1560s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Huguenots\n• Towns\n• Printing\n• Organisation\n• Hunger\n• Heresy laws eased",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The religious policy of Philip II was the main cause of opposition in the Netherlands in the years 1563 to 1567.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: heresy laws, bishops, Segovia\n• Against: nobles' power, privileges, hunger, Granvelle\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by an official of Margaret of Parma's government, late August 1566. \"These people have thrown down images, altars and holy vessels in more than four hundred churches. Many among them are poor and out of work, and some, I am told, have been paid by the day. The magistrates look on and do nothing.\"\nSource 2: From a pamphlet by a Calvinist writer, 1567. \"It was done not for gain, for gold cups were handed to the officers by weight, but because the people had been taught that God is robbed of his honour when wood and stone are worshipped.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the image-breaking of 1566? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: poverty, payment, weak officials, written for a regent who needed help\n• Source 2: belief, order, a defence for readers\n• Together: motives were mixed and disputed\n• Knowledge: hedge sermons, prices in 1565 to 1566, small groups\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.2.2": {
+  "green": [
+   {
+    "q": "Outline two actions of the Duke of Alba in the Netherlands.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Council of Troubles\n• Egmont and Hoorn\n• Tenth Penny\n• Haarlem",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the invasions of 1568 failed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No risings\n• Little money\n• Alva avoided battle\n• Jemmingen\n• German troops unpaid",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two results of the capture of Brielle.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Flushing joins\n• Towns of Holland open gates\n• Orange returns\n• A base\n• Alva must fight on two fronts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events of the years 1567 to 1573.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Alva arrives\n• Council of Troubles\n• Egmont and Hoorn\n• Heiligerlee\n• Jemmingen\n• Tenth Penny\n• Brielle\n• Haarlem\n• Alva recalled",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the rule of the Duke of Alba made the revolt worse.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Council\n• Executions\n• Tenth Penny\n• Sea Beggars",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Sea Beggars were able to take Brielle in 1572.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Forced out of England\n• Garrison away\n• Surprise\n• Hatred of Alva\n• Ships",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Tenth Penny caused such opposition.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Each sale\n• Trade\n• Privileges\n• Permanent\n• Both faiths\n• Shops shut",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why William of Orange succeeded in Holland and Zeeland in 1572.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Beggars\n• Town exiles\n• Taxes\n• Water\n• Alva at Mons\n• Dordrecht",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The rule of the Duke of Alba was the turning point in the Dutch Revolt.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: executions, tax, 1572\n• Against: 1566, Antwerp 1576\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by the Duke of Alva to Philip II, 1568 (adapted). \"I have ordered that on the day after Easter some eight hundred heads shall fall. I do not cease to arrest. It is better to keep by war a kingdom that is poor and even ruined, for God and the King, than to have it whole for the devil and his heretics.\"\nSource 2: From a petition of merchants of Antwerp, 1571. \"Since the talk of the tenth penny the foreign traders leave us. Ships lie empty at the quay, and brewers and bakers say that they will sell no more. We are good Catholics and loyal, and we shall be beggars all the same.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of Alva's rule on the Netherlands? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: terror as policy, private letter, proud of numbers\n• Source 2: trade harmed, loyal Catholics alienated, special pleading\n• Together: fear and loss of money across both faiths\n• Knowledge: Council of Troubles, Egmont, 1572\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.2.3": {
+  "green": [
+   {
+    "q": "Outline two reasons why the Spanish army mutinied in 1573 to 1576.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No pay\n• Bankruptcy\n• Hard sieges\n• Death of Requesens\n• Long service",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Pacification of Ghent.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Troops to leave\n• Heresy laws suspended\n• Holland and Zeeland keep Calvinism\n• Provinces unite\n• States General to settle religion",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two Parma's methods of reconquest.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Good terms\n• Sieges\n• Noble allies\n• Bribes\n• Food supplies cut",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three agreements made in the Netherlands between 1576 and 1585.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Ghent\n• Perpetual Edict\n• Arras\n• Utrecht\n• Anjou\n• Abjuration\n• Nonsuch",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Duke of Parma was successful in the south.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Skill\n• Terms\n• Catholic nobles\n• Sieges\n• Antwerp",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Sack of Antwerp was so important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mutiny\n• Deaths\n• Trade\n• Ghent\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why William of Orange could not keep all the provinces united.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Calvinists\n• Ghent\n• Catholics\n• Parma\n• Anjou",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the northern provinces rejected Philip II in 1581.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ban on Orange\n• Anjou as ruler\n• War\n• Religion\n• Theory of resistance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Duke of Parma was the most successful of Philip II's governors.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: ten provinces, Antwerp\n• Against: north not won, orders from Spain\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the Union of Arras, January 1579 (adapted). \"We see that by the violence of the sectaries the Catholic faith is being torn from towns where it had always been held. We have joined together to keep our holy religion and the obedience that we owe to His Majesty, as the Pacification of Ghent requires.\"\nSource 2: From the Union of Utrecht, January 1579 (adapted). \"The provinces shall hold together for ever as if they were one province, but each shall keep its own privileges. In matters of religion Holland and Zeeland shall act as they think best, and no one shall be questioned about his faith.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the division of the Netherlands in 1579? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: Catholic fear, loyalty to Philip, public claim to be lawful\n• Source 2: defence, local rights, freedom of conscience\n• Together: religion as the dividing line within three weeks of each other\n• Knowledge: Ghent radicals, Malcontents, Parma\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.2.4": {
+  "green": [
+   {
+    "q": "Outline two strengths of the northern provinces.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Water\n• Trade\n• Towns\n• Maurice\n• Money",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of Maurice of Nassau's military reforms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Drill\n• Volley fire\n• Small units\n• Regular pay\n• Engineers and sieges",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Spain agreed to talks in 1607.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bankruptcy\n• Mutinies\n• Gibraltar\n• Stalemate\n• Albert's wish for peace",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events of the years 1585 to 1609.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Nonsuch\n• Armada\n• Breda\n• Death of Parma\n• Turnhout\n• Nieuwpoort\n• VOC\n• Ostend\n• Truce",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Dutch recovered in the 1590s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• France\n• Maurice\n• Money\n• Oldenbarnevelt\n• Mutinies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the economy of the United Provinces grew so fast.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Amsterdam\n• Southern migrants\n• Baltic grain\n• VOC\n• Shipping\n• Scheldt closed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Spain could not take advantage of Parma's success after 1585.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Armada\n• France\n• Death in 1592\n• Money\n• Mutiny",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why a truce and not a peace was agreed in 1609.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sovereignty\n• Asia\n• Catholics\n• Maurice\n• Need for a rest",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Spain's commitments elsewhere were the main reason why the Dutch secured their independence by 1609.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Armada, France, bankruptcy\n• Against: Maurice, Oldenbarnevelt, trade, defences\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Spanish officer in Brabant, 1594. \"Our men have had no pay for two years and have shut themselves in a town and chosen their own captain. The enemy pays each man every ten days. Count Maurice arrives with his guns by water before we know that he has left The Hague, and a town that we took in a year he takes in a month.\"\nSource 2: From a speech in the States of Holland, 1596. \"Sixty of every hundred guilders that this war costs are paid by our province. Our ships feed half of Europe, and it is the toll upon their cargoes that fills the soldier's purse. Let others praise the sword. I praise the ledger.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for Dutch success in the war after 1585? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: pay, speed, siege skill, admits weakness\n• Source 2: trade and tax, proud of Holland\n• Together: army and money depended on each other\n• Knowledge: Breda, 1597 campaign, Spanish mutinies\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
  "2A.2.1": {
   "green": [
    {

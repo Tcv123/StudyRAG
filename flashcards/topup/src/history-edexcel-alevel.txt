@@ -2,6 +2,134 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 2B.2.1
+Who governed the Netherlands for Philip from 1559 to 1567? ~~ Margaret of Parma.
+What happened in the Netherlands in summer 1566? ~~ Crowds destroyed images in churches.
+How many provinces made up the Netherlands? ~~ 17.
+Which cardinal was removed from the Netherlands in 1564 after noble protests? ~~ Granvelle.
+What nickname was given to the lesser nobles who presented a petition in 1566? ~~ Beggars.
+Which city was the great trading centre of the Netherlands in the 1560s? ~~ Antwerp.
+What was the States General? ~~ A meeting of delegates from the provinces.
+Who was Philip II's father, who had joined the 17 provinces under one ruler? ~~ Charles V.
+What was a stadtholder? ~~ A noble who governed a province for the ruler.
+What was the Order of the Golden Fleece? ~~ An honour given to the greatest nobles.
+How many new bishoprics did the plan of 1559 to 1561 create? ~~ 14.
+Which count carried the nobles' complaints to Philip in Spain in early 1565? ~~ Egmont.
+What were "hedge sermons"? ~~ Open-air meetings held by Calvinist preachers.
+Which noble led the armed resistance of the "Beggars" in early 1567? ~~ Brederode.
+Which town was besieged and taken by the government in March 1567? ~~ Valenciennes.
+Whose teaching, based in Geneva, did most of the radical Protestants follow? ~~ John Calvin.
+Where did William of Orange go in April 1567? ~~ To his family lands in Germany.
+Why did opposition grow in the Netherlands in the 1560s? ~~ Nobles feared loss of power, and many disliked harsh heresy laws and new bishops.
+How were the Netherlands governed before the revolt? ~~ Each province had its own laws and assembly, under a governor for the ruler.
+Why did the plan for new bishops cause anger in 1561? ~~ It threatened noble and Church interests and seemed to bring in the Inquisition.
+Why did the great nobles oppose Granvelle? ~~ They felt that he and a small group made decisions without them.
+What did Philip decide in his letters from Segovia in October 1565? ~~ The heresy laws must be fully enforced.
+What economic problems helped to cause unrest in 1565 to 1566? ~~ High grain prices, unemployment and trouble in trade with England and the Baltic.
+Why did Philip II leave the Netherlands in 1559? ~~ Spain was in debt and he was needed there.
+Why was the regent's position difficult? ~~ Philip sent orders from Spain and expected her to follow Granvelle.
+Why did many provinces value their "privileges"? ~~ They protected local laws, courts and control of taxes.
+Why did merchants dislike the heresy laws? ~~ Harsh laws could frighten away foreign Protestant traders.
+Why did many moderate Catholics oppose the heresy laws? ~~ They thought that death was too harsh and that the laws broke local rights.
+Why did Orange, Egmont and Hoorn stop attending the Council of State in 1563? ~~ They would not share the blame for decisions made by Granvelle.
+How did Calvinists enter the southern provinces in the early 1560s? ~~ Huguenot refugees and preachers crossed from France.
+
+## 2B.2.2
+What was the Council of Troubles, set up in 1567? ~~ A court that punished rebels in the Netherlands.
+What was the "Tenth Penny"? ~~ A sales tax proposed by Alba.
+Which two great nobles were executed in Brussels in June 1568? ~~ Egmont and Hoorn.
+What name did many people give to the Council of Troubles? ~~ The Council of Blood.
+What did Margaret of Parma do at the end of 1567? ~~ She resigned as regent.
+Which battle of May 1568 was the first rebel victory? ~~ Heiligerlee.
+Which brother of William of Orange won that battle? ~~ Louis of Nassau.
+Which other Nassau brother died in the victory of May 1568? ~~ Adolf.
+What were letters of marque? ~~ Papers that let captains attack enemy ships.
+Who led the Sea Beggars when they took Brielle in 1572? ~~ Lumey de la Marck.
+Which port in Zeeland joined the rebels a few days after Brielle? ~~ Flushing.
+Where did the towns of Holland meet in July 1572 and recognise Orange? ~~ Dordrecht.
+Which southern town did Louis of Nassau seize in May 1572? ~~ Mons.
+Which town surrendered in July 1573 after a siege of seven months? ~~ Haarlem.
+Which town held out against the Spanish in the autumn of 1573? ~~ Alkmaar.
+What was the "Spanish Road"? ~~ The land route by which soldiers marched from Italy to the Netherlands.
+What was the effect of the Duke of Alba's rule? ~~ Executions and tax plans united many different groups against Spain.
+What did the capture of Brielle by the Sea Beggars in 1572 do? ~~ It gave the rebels a base and set off a wider revolt in Holland and Zeeland.
+Why did Philip send Alba in 1567, even though order had been restored? ~~ He wanted to punish the guilty and to make sure that such a revolt could not happen again.
+Why did Alba fail to end the revolt in 1572 to 1573? ~~ Cruelty at towns such as Naarden and Haarlem made others resist, and his money ran out.
+Why did Alva arrest Egmont and Hoorn in September 1567? ~~ To remove the natural leaders of any opposition.
+Why did the execution of Egmont and Hoorn shock so many people? ~~ They were Catholic nobles who had served the king well.
+What did Alva do about the new bishoprics? ~~ He put the plan of 1561 into full effect.
+Why did Alva want permanent taxes? ~~ So that the army would not depend on money from Spain or votes in the States.
+Why was the Tenth Penny so hated? ~~ It taxed each sale, so it could be paid many times on the same goods.
+Why did Orange's invasion of Brabant in autumn 1568 fail? ~~ Alva avoided battle, no towns rose, and Orange ran out of money.
+Why did the revolt seem to be over by the end of 1568? ~~ The rebel armies had broken up and their leaders were in exile.
+What did Orange do between 1569 and 1572 to keep his cause alive? ~~ He gave letters of marque, wrote pamphlets and looked for allies.
+Why did Elizabeth order the Sea Beggars out of English ports in 1572? ~~ She wished to improve relations with Spain and stop their piracy.
+Why was the taking of Brielle more than a small raid? ~~ It gave the rebels a base, and other towns then opened their gates.
+
+## 2B.2.3
+Which city was sacked by unpaid Spanish soldiers in 1576? ~~ Antwerp.
+Who was the leading figure of the Dutch Revolt until 1584? ~~ William of Orange.
+Which governor won back much of the southern Netherlands after 1578? ~~ The Duke of Parma.
+Who replaced the Duke of Alba as governor in 1573? ~~ Requesens.
+Which city was saved in October 1574 when the dykes were cut? ~~ Leiden.
+Who shot William of Orange in 1584? ~~ Balthasar Gérard.
+Which French duke was invited to rule the rebel provinces in 1581? ~~ Anjou.
+What was the Act of Abjuration of 1581? ~~ The rebels' statement that Philip was no longer their ruler.
+Which port did Parma recapture after a long siege in August 1585? ~~ Antwerp.
+Who was the king's half-brother, governor from 1576 to 1578? ~~ Don John of Austria.
+Which agreement of November 1576 joined the provinces against the Spanish troops? ~~ The Pacification of Ghent.
+Which union of January 1579 returned the Walloon provinces to Philip? ~~ Arras.
+Which union of January 1579 became the basis of the Dutch state? ~~ Utrecht.
+Which university was founded in 1575 to reward a town for its courage? ~~ Leiden.
+Which French duke's attack on Antwerp in January 1583 was called a "Fury"? ~~ Anjou.
+What was the Pacification of Ghent of 1576? ~~ An agreement by the provinces to act together to remove Spanish soldiers.
+Why did the southern provinces return to Philip in 1579? ~~ Catholic nobles feared Calvinist radicals and social disorder.
+How did William of Orange help the revolt? ~~ He raised money and troops, looked for allies and tried to unite different faiths.
+What effect did mutinies have on the Spanish army? ~~ They lost time and trust and turned even loyal provinces against Spain.
+What was the difference between the Unions of Arras and Utrecht in 1579? ~~ Arras brought southern Catholic provinces back to Philip, while Utrecht bound the north for war.
+Why was Parma so successful between 1579 and 1587? ~~ He combined skilful sieges with generous terms and good relations with southern nobles.
+What changed after the murder of William of Orange? ~~ The rebels lost their leader and turned to England, but they did not give up.
+Why did Requesens offer a pardon and end the Tenth Penny in 1574? ~~ He hoped to win back moderates whom Alva had driven away.
+Why did the talks at Breda in 1575 fail? ~~ Philip would not allow Protestant worship.
+Why did the bankruptcy of 1575 matter in the Netherlands? ~~ Troops were not paid, and mutinies followed.
+What did the death of Requesens in March 1576 lead to? ~~ A gap in command, when the Council of State could not control the troops.
+What did the provinces leave unsettled in the Pacification of Ghent? ~~ What should happen about religion in the long run.
+Why did Don John lose the trust of the States General in 1577? ~~ He seized the castle of Namur after promising peace.
+What went wrong with the plan for religious peace in the southern towns? ~~ Calvinists took power in towns such as Ghent and attacked Catholics.
+Why did the "Malcontents" turn back towards Spain? ~~ They were Catholic nobles who feared Calvinist rule more than Philip.
+
+## 2B.2.4
+Which son of William of Orange led the Dutch army in the 1590s? ~~ Maurice of Nassau.
+Which statesman of Holland led the politics of the north after 1586? ~~ Oldenbarnevelt.
+Which English earl commanded the troops sent in 1585? ~~ Leicester.
+Which treaty of August 1585 brought English help to the Dutch? ~~ Nonsuch.
+Which office did Maurice of Nassau hold in Holland and Zeeland from 1585? ~~ Stadtholder.
+Which town did Maurice take in 1590 by hiding men in a peat boat? ~~ Breda.
+Which cousin of Maurice helped him to reform the army? ~~ William Louis.
+What was the VOC, founded in 1602? ~~ The Dutch East India Company.
+Who became king of Spain in 1598? ~~ Philip III.
+Who ruled the southern Netherlands from 1598? ~~ Albert and Isabella.
+Which Italian general captured Ostend for Spain in 1604? ~~ Spinola.
+How long did the siege of Ostend last? ~~ Three years.
+Who won the sea battle of Gibraltar for the Dutch in 1607? ~~ Heemskerk.
+How long was the truce of 1609 meant to last? ~~ Twelve years.
+Which treaty of 1598 ended the war between France and Spain? ~~ Vervins.
+Which treaty of 1604 ended the war between England and Spain? ~~ London.
+What did the northern provinces call themselves? ~~ The United Provinces.
+Why was intervention in France a mistake for the war in the Netherlands? ~~ It drew Parma's army south and gave the Dutch time to recover.
+Why could the northern provinces keep fighting? ~~ Water defences, growing trade and strong finances supported a small, well-drilled army.
+Why did Elizabeth agree to send help in 1585? ~~ Antwerp's fall made her fear a Spanish army facing England.
+Why did Leicester fail in the Netherlands? ~~ He quarrelled with Holland's leaders over trade, power and strategy.
+How did the Armada affect the war in the Netherlands? ~~ Parma's army waited on the coast and lost its chance to advance.
+Why did Philip order Parma into France in 1590 and 1591? ~~ To stop the Protestant Henry of Navarre from winning the crown.
+How did Maurice change army drill? ~~ Soldiers practised loading and firing in ranks, one after another.
+Why did regular pay matter in the Dutch army? ~~ It prevented the mutinies that ruined Spanish campaigns.
+How did Maurice use rivers and canals? ~~ He moved heavy guns by boat and surprised towns with quick sieges.
+What was Oldenbarnevelt's main achievement? ~~ He made the wealth and votes of Holland serve a common policy.
+Why did the United Provinces decide to rule without a king? ~~ Anjou and Leicester had failed, and the States could govern themselves.
+How did the fall of Antwerp help the northern economy? ~~ Merchants, craftsmen and money moved to Amsterdam and Leiden.
+Why was the VOC founded? ~~ To stop Dutch merchants competing and to attack the Portuguese in Asia.
+
 ## 2A.2.1
 Who was king of England before Henry II? ~~ Stephen.
 Who was Henry II's mother, who had fought Stephen for the throne? ~~ The Empress Matilda.
