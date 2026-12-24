@@ -594,27 +594,33 @@ const FM_OCR_B_MCQ = {
 },
 
 'A1.5': {
-  name: 'Simulation',
-  green: [
-    { q: 'Simulation is useful when:', options: ['Random variation is not involved in the problem', 'Only small problems', 'Problem is too complex for analytical solution', 'Analytical is easy'], answer: 2 },
-    { q: 'Random numbers for simulation come from:', options: ['Mean', 'Variance', 'Any sequence of numbers at all, even a repeating one', 'Uniform distribution (pseudo-random generator)'], answer: 3 },
-    { q: 'Monte Carlo simulation uses:', options: ['Repeated random trials', 'One trial', 'Deterministic inputs only', 'Graph theory'], answer: 0 },
-    { q: 'A queue simulation tracks:', options: ['Cost', 'Arrivals, service times, queue length over time', 'Only arrivals', 'Service only'], answer: 1 },
-    { q: 'Simulation outputs typically:', options: ['Single exact values with no spread', 'No variance', 'Estimates with sampling variance', 'Always exact'], answer: 2 },
-  ],
-  amber: [
-    { q: 'Using \\(U\\sim U(0,1)\\), simulate a Bernoulli(0.3) by:', options: ['\\(U+0.3\\), rounded down to 0 or 1', 'Sign', 'Always 1', 'Indicator that \\(U<0.3\\)'], answer: 3 },
-    { q: 'Inverse transform method: use:', options: ['Inverse of CDF', 'Mean', 'Random variance', 'Sampling'], answer: 0 },
-    { q: 'Variance reduction technique:', options: ['Smaller intervals', 'Antithetic variates / common random numbers', 'Make more runs', 'Increase \\(n\\)'], answer: 1 },
-    { q: 'Seeding ensures:', options: ['Randomness', 'No randomness', 'Reproducibility of simulation', 'Only fast execution of the model'], answer: 2 },
-    { q: 'Poisson arrivals can be simulated via:', options: ['Uniform directly', 'Normal approximation to the arrival counts', 'Sum of Bernoullis', 'Exponential inter-arrival times'], answer: 3 },
-  ],
-  red: [
-    { q: 'Convergence of Monte Carlo estimate:', options: ['\\(O(1/\\sqrt{n})\\)','\\(O(\\log n)\\)','\\(O(1)\\)','\\(O(1/n)\\) (linear)'], answer: 0 },
-    { q: 'Queue with single server: Little\'s law \\(L=\\lambda W\\) relates:', options: ['Space and rate','Mean queue length, arrival rate, mean wait','Only service times','Time and cost'], answer: 1 },
-    { q: 'A deterministic queue system has:', options: ['Same results','Random outputs','Fixed arrival and service times','Exponential arrivals and random service times'], answer: 2 },
-    { q: 'Simulation cannot:', options: ['Give bounds','Help design','Use random data as its inputs','Replace a proven theorem'], answer: 3 },
-  ],
-},
+    name: 'Algorithms',
+    green: [
+      { q: 'What is an algorithm?', options: ['A computer that solves problems by trial and error', 'A formula that gives the exact answer to every problem', 'A diagram that shows how the parts of a machine are joined', 'A finite sequence of clear steps for solving a problem'], answer: 3, explanation: 'Each step must be precise, and the process must stop after a finite number of steps.' },
+      { q: 'What is a heuristic algorithm?', options: ['One that finds a good solution quickly, but not always the best', 'One that always finds the best solution, however long it takes', 'One that can be used only when the list is already in order', 'One that never gives the same answer twice for the same data'], answer: 0, explanation: 'Heuristics are useful when checking every possibility would take far too long.' },
+      { q: 'How does the first-fit algorithm pack items into bins?', options: ['Each item goes into the bin with the most space remaining', 'Each item goes into a new bin until every bin has been used', 'Each item goes into the first bin that has enough space for it', 'The items are put in order first, starting with the smallest'], answer: 2, explanation: 'The items are taken in the order given, and the bins are always checked from the first one.' },
+      { q: 'How does first-fit decreasing differ from first-fit?', options: ['The items are put in order of size first, smallest to largest', 'The bins are filled in reverse order, starting with the last', 'The items are put in order of size first, largest to smallest', 'The capacity of each new bin is smaller than the one before'], answer: 2, explanation: 'Packing the large items first usually leaves gaps that the small items can fill.' },
+      { q: 'An algorithm has quadratic complexity, \\(\\mathrm{O}(n^2)\\). The size of the problem is doubled. What happens to the time taken?', options: ['It is multiplied by about 4', 'It is multiplied by about 2', 'It is multiplied by about 8', 'It increases by about 2 seconds'], answer: 0, explanation: 'The time is roughly proportional to n², and 2² = 4.' },
+      { q: 'Items with total size 47 are packed into bins of capacity 12. What is the lower bound for the number of bins?', options: ['\\(3\\)', '\\(5\\)', '\\(35\\)', '\\(4\\)'], answer: 3, explanation: '47 ÷ 12 = 3.92, which is rounded up because part of a bin still counts as a bin.' },
+      { q: 'What is the greatest number of comparisons that bubble sort can need for a list of 6 items?', options: ['\\(6\\)', '\\(15\\)', '\\(30\\)', '\\(36\\)'], answer: 1, explanation: 'The passes need 5, 4, 3, 2 and 1 comparisons, which gives ½ × 6 × 5 = 15.' },
+      { q: 'Bubble sort is used to put 5, 2, 8, 1 into ascending order, starting from the left. What is the list after the first pass?', options: ['1, 2, 5, 8', '2, 5, 1, 8', '2, 5, 8, 1', '1, 5, 2, 8'], answer: 1, explanation: '5 and 2 are swapped, 5 and 8 stay as they are, then 8 and 1 are swapped. The largest item is now at the end.' },
+      { q: 'An algorithm needs \\(3n^2+5n+7\\) steps for a problem of size \\(n\\). What is its order of complexity?', options: ['\\(\\mathrm{O}(n)\\)', '\\(\\mathrm{O}(3n)\\)', '\\(\\mathrm{O}(n^3)\\)', '\\(\\mathrm{O}(n^2)\\)'], answer: 3, explanation: 'For large n the n² term is far bigger than the others, and constant multiples are ignored.' },
+      { q: 'What does the full-bin method of packing do first?', options: ['Looks for groups of items that fill a bin exactly', 'Puts the smallest item into every one of the bins', 'Puts the items into order from largest to smallest', 'Works out the time that it will take to pack the bins'], answer: 0, explanation: 'Any items that are left over are then packed with first-fit. It works well for short lists but depends on spotting the groups.' },
+    ],
+    amber: [
+      { q: 'Items of sizes 4, 7, 5, 3, 6, 2 are packed in this order into bins of capacity 10 using first-fit. What is in the second bin?', options: ['7 only', '7 and 2', '6 and 2', '7 and 3'], answer: 3, explanation: 'Bin 1 takes 4 and 5. Bin 2 takes 7, then 3 because bin 1 has only 1 left. Bin 3 takes 6 and 2.' },
+      { q: 'An algorithm with cubic complexity takes 2 seconds when \\(n = 100\\). About how long will it take when \\(n = 300\\)?', options: ['\\(54\\) seconds', '\\(6\\) seconds', '\\(18\\) seconds', '\\(162\\) seconds'], answer: 0, explanation: 'The size is multiplied by 3, so the time is multiplied by 3³ = 27.' },
+      { q: 'Quick sort is used on 6, 3, 8, 2, 9 with the first item as the pivot. What is the list after the first pass?', options: ['2, 3, 6, 8, 9', '3, 2, 8, 9, 6', '3, 2, 6, 8, 9', '3, 6, 2, 8, 9'], answer: 2, explanation: 'Items smaller than 6 go to its left and larger ones to its right, and each group keeps its original order.' },
+      { q: 'Step 1: let A = 48 and B = 18. Step 2: let R be the remainder when A is divided by B. Step 3: if R = 0, print B and stop. Step 4: let A = B and B = R, then go to step 2. What is printed?', options: ['\\(12\\)', '\\(18\\)', '\\(6\\)', '\\(0\\)'], answer: 2, explanation: 'R = 12, then R = 6, then 12 ÷ 6 leaves 0, so 6 is printed. The algorithm finds the highest common factor.' },
+      { q: 'How many comparisons does shuttle sort make when it puts 4, 1, 3 into ascending order?', options: ['\\(3\\)', '\\(2\\)', '\\(4\\)', '\\(6\\)'], answer: 0, explanation: 'Pass 1 compares 4 with 1 and swaps them. Pass 2 compares 4 with 3 and swaps them, then compares 1 with 3.' },
+      { q: 'Quick sort always uses the first item as the pivot. For which list does it need the most comparisons?', options: ['One in which the pivot is always the middle value', 'One that contains only two items', 'One that has been shuffled at random', 'One that is already in order'], answer: 3, explanation: 'Each pass then removes only the pivot, so the number of comparisons is ½n(n − 1), which has order n².' },
+    ],
+    red: [
+      { q: 'First-fit decreasing packs a list of items into 4 bins. The lower bound is 3 bins. What can be concluded?', options: ['The best packing must use exactly 3 bins', 'The best packing uses either 3 or 4 bins', 'The best packing must use exactly 4 bins', 'A mistake must have been made in the packing'], answer: 1, explanation: 'First-fit decreasing is a heuristic, so 4 may not be the best. The lower bound may not be possible either, so more work is needed.' },
+      { q: 'An algorithm has complexity \\(\\mathrm{O}(n\\log n)\\). By what factor does its running time increase when \\(n\\) goes from \\(1000\\) to \\(1\\,000\\,000\\)?', options: ['About \\(1000\\)', 'About \\(2000\\)', 'About \\(1\\,000\\,000\\)', 'About \\(6000\\)'], answer: 1, explanation: 'n is multiplied by 1000 and log n doubles, from 3 to 6 in base 10, so the factor is 1000 × 2.' },
+      { q: 'A quadratic algorithm takes 0.5 seconds when \\(n = 1000\\). What is the largest problem that it can solve in about 50 seconds?', options: ['\\(n = 100\\,000\\)', '\\(n = 50\\,000\\)', '\\(n = 5000\\)', '\\(n = 10\\,000\\)'], answer: 3, explanation: 'The time can be multiplied by 100, so n can be multiplied by √100 = 10.' },
+      { q: 'A program contains the lines “for i = 1 to n” and, inside that loop, “for j = 1 to i: add 1 to T”. T starts at 0. What are the final value of T and the order of the program?', options: ['\\(\\tfrac12 n(n+1)\\), order \\(n^2\\)', '\\(n^2\\), order \\(n^2\\)', '\\(2n\\), order \\(n\\)', '\\(\\tfrac12 n(n+1)\\), order \\(n\\)'], answer: 0, explanation: 'The inner loop runs 1, 2, 3, … n times, which adds up to ½n(n + 1). The largest term is ½n², so the order is n².' },
+    ],
+  },
 
 }; // end FM_OCR_B_MCQ
