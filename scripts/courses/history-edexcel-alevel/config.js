@@ -94,6 +94,7 @@ module.exports = {
   topics: {
     ...list('1B', 'England 1509–1603', ['Monarchy and Government', 'Religious Changes', 'State Control and Popular Resistance', 'Economic, Social and Cultural Change', 'A General Crisis of Government, 1589–1603?']),
     ...list('1C', 'Britain 1625–1701', ['Political Stability', 'Religion', 'Society and Ideas', 'Economy, Trade and Empire', 'How Revolutionary was 1688–89?']),
+    ...list('1D', 'Britain 1785–1870', ['Parliamentary Democracy', 'Industrialisation and Protest', 'Unionism and Cooperation', 'Poverty and Pauperism', 'Why Was the Slave Trade Abolished?']),
     ...list('1E', 'Russia 1917–91', ['Communist Government', 'Industry and Agriculture', 'Control of the People', 'Social Developments', 'Why did the USSR Fall?']),
     ...list('1F', 'USA 1917–96', ['The Political Environment', 'The Quest for Civil Rights', 'Society and Culture in Change', 'Quality of Life', 'The Impact of the Reagan Presidency']),
     ...list('1G', 'Germany 1918–89', ['Government', 'Opposition, Control and Consent', 'Economy', 'Life in Germany', 'Hitler and the Second World War']),
