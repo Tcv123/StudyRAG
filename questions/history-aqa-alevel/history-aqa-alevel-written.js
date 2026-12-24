@@ -1252,6 +1252,318 @@ const HISTORY_AQA_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "1J.1": {
+  "green": [
+   {
+    "q": "Outline two causes of the Indian Mutiny of 1857.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cartridges\n• Annexations\n• Taxes\n• Religion\n• Army conditions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons for British interest in Egypt.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Canal\n• Loans\n• Cotton\n• India\n• Rivalry with France",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two features of chartered companies.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Royal charter\n• Right to rule\n• Own forces\n• Trade\n• Private money",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three stages of British expansion in Africa between 1857 and 1890.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Lagos, 1861\n• Asante war, 1874\n• Suez shares, 1875\n• Zulu war, 1879\n• Egypt, 1882\n• Bechuanaland, 1885\n• Niger\n• East Africa\n• Rhodes, 1889",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Indian Mutiny broke out in 1857.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Army\n• Religion\n• Land\n• Taxes\n• Dalhousie's annexations\n• Rumour",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Britain occupied Egypt in 1882.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Canal\n• Debt\n• Arabi\n• Riots in Alexandria\n• Pressure at home\n• France held back",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was a scramble for Africa in the 1880s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rivalry\n• Egypt\n• Trade\n• Belgium and Germany\n• Quinine and guns\n• Men on the spot",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why missionaries and explorers influenced attitudes to empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Books\n• Lectures\n• Anti-slavery\n• Maps\n• Newspapers\n• Religion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"British imperial expansion in the years 1857 to 1890 was driven mainly by economic motives.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: trade, companies, loans\n• Against: strategy, rivalry, religion, local men\n• Judgement",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Follow the money and the map explains itself. Loans led to Egypt, palm oil to the Niger, and diamonds and gold to the South. The flag went wherever a shareholder was anxious.\nExtract B: The key to Africa lay in India. Ministers cared little for deserts and jungles, but they cared a great deal for the canal and the Cape. Each new claim was a wall built to protect the wall before it.\nExtract C: London did not lead but was dragged. Governors, soldiers, missionaries and adventurers made promises and started quarrels, and governments that wanted no more colonies found that they had them.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the reasons for British expansion in Africa in the years c1870 to c1890..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: Egypt's debts, Goldie, Rhodes\n• But trade with Africa was a small share\n• B: Suez, Cape, Uganda and the Nile\n• Does not explain the Niger\n• C: Frere and the Zulu war, Gordon\n• But ministers could say no\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1J.2": {
+  "green": [
+   {
+    "q": "Outline two causes of the Second Boer War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gold\n• Uitlanders\n• Jameson Raid\n• Milner\n• Kruger",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two consequences of the Boer War for Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cost of over £200 million\n• Army reform\n• National Efficiency\n• End of isolation\n• Criticism of the camps",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two ways in which empire was celebrated in popular culture.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Music hall\n• Jubilees\n• Empire Day\n• Boys' stories\n• Adverts\n• Exhibitions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three stages in the growth of British rule in Africa between 1890 and 1914.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Zanzibar, 1890\n• Rhodesia\n• Uganda, 1894\n• Asante, 1896\n• Sudan, 1898\n• Nigeria, 1900\n• Transvaal, 1902\n• Union, 1910\n• Nigeria joined, 1914",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain went to war with the Boers in 1899.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gold\n• Uitlanders\n• Milner\n• Prestige\n• Kruger\n• Germany",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Joseph Chamberlain wanted closer links with the colonies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Rivals\n• Defence\n• Jobs\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was criticism of the Empire in Britain after 1900.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Camps\n• Cost\n• Hobson\n• Chinese labour\n• Labour and Liberals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Indian nationalism grew in the years 1890 to 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Congress\n• Curzon\n• Bengal\n• Education\n• Japan's victory, 1905\n• Famine",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Boer War was a turning point in the history of the British Empire.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: doubt, methods, alliances\n• Against: expansion continued, support\n• Judgement",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Empire was the people's religion. It was in the songs they sang, the tea they drank and the stories their sons read by candlelight. On Mafeking night the whole nation was at prayer.\nExtract B: Empire was sold to the people and not chosen by them. Newspaper owners, soap makers and schoolmasters had something to gain, and the crowds were happy to be given a holiday.\nExtract C: Empire was a middle-class faith. Working men joined the army because they were hungry, and in 1906 they voted for cheap bread rather than for Chamberlain's Empire.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the popularity of empire in Britain in the years c1890 to 1914..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: music hall, Jubilee of 1897, 1900 election\n• But depth unclear\n• B: Daily Mail, Pears, Empire Day\n• Ignores real feeling and family links\n• C: recruits' health, 1906\n• But many workers did vote Conservative in 1900\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1J.3": {
+  "green": [
+   {
+    "q": "Outline two ways in which the Empire contributed to the First World War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Troops\n• Food\n• Money\n• Raw materials\n• Labour",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two British mandates after 1919.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Palestine\n• Transjordan\n• Iraq\n• Tanganyika\n• Parts of Togo and the Cameroons",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons why Britain left Palestine.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jewish and Arab violence\n• Cost\n• USA\n• Refugees\n• UN plan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three steps by which the Dominions gained equal status.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• War service\n• Versailles\n• Chanak, 1922\n• Balfour Report, 1926\n• Westminster, 1931\n• Own decision on war in 1939",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the First World War weakened British control of the Empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Debt\n• Promises\n• Nationalism\n• Dominions\n• Middle East",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was unrest in Palestine between the wars.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Balfour\n• Immigration\n• Land\n• Broken promises\n• Revolt of 1936",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Salt March was such an effective protest.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tax on all\n• Simple act\n• Slow build-up\n• World press\n• British did not know how to react",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Britain left India in 1947.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Debt\n• Congress and League\n• Labour\n• USA\n• Violence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Second World War was the main cause of the decline of the British Empire in the years 1914 to 1947.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Singapore, debt, India\n• Against: 1914-18, nationalism, Dominions\n• Judgement",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Never had the Empire looked so grand or been so hollow. It covered a quarter of the globe with an army too small to police Ireland, and it lived on the memory of power.\nExtract B: The Empire adapted with great skill. It turned Dominions into partners, princes into allies and protest into committees, and in 1939 the whole of it went to war at Britain's side.\nExtract C: The Empire was held together by trade. When the world shut its doors in the 1930s, Britain and its colonies found that they needed each other more than before.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the strength of the British Empire between the wars..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: Ten Year Rule, Chanak\n• But revolts were contained\n• B: 1931, 1935, 1939\n• But Ireland stayed neutral and India was not asked\n• C: Ottawa, rising share of trade\n• But Dominions built their own industry\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1J.4": {
+  "green": [
+   {
+    "q": "Outline two causes of the Mau Mau revolt.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Land\n• Poverty\n• Squatters evicted\n• No political voice\n• Attack on customs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two results of the Suez Crisis.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Withdrawal\n• Eden resigns\n• Prestige\n• Dependence on USA\n• Nasser stronger",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons for migration from the Commonwealth to Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jobs\n• 1948 Act\n• Poverty\n• Recruitment\n• War service\n• Family",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three colonies that became independent between 1947 and 1967, with dates.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• India and Pakistan, 1947\n• Burma and Ceylon, 1948\n• Ghana and Malaya, 1957\n• Nigeria, 1960\n• Tanganyika, 1961\n• Uganda and Jamaica, 1962\n• Kenya, 1963\n• Zambia, 1964",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain withdrew from most of its African colonies in the years 1957 to 1965.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nationalism\n• Cost\n• Suez\n• Hola\n• Macmillan and Macleod\n• USA",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Suez expedition of 1956 failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• USA\n• Pound\n• UN\n• Secret plan\n• Opinion at home",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was violence in Kenya in the 1950s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Settlers\n• Kikuyu divisions\n• Harsh response\n• No reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Rhodesia declared independence in 1965.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Settlers\n• Majority rule\n• End of Federation\n• Smith\n• South Africa",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"British decolonisation in the years 1947 to 1967 was the result of weakness at home more than of nationalism in the colonies.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Weakness: economy, Suez\n• Nationalism: Ghana, Kenya\n• International\n• Judgement",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Africans freed themselves. Strikes, parties and the courage of thousands made colonies too costly to hold, and the speeches in London came afterwards.\nExtract B: Britain did the sums. In 1957 Macmillan asked for a profit and loss account for each colony, and found that there was little to lose by leaving and much to lose by staying.\nExtract C: The world had changed around Britain. With Washington disapproving, Moscow watching and Paris packing its bags, there was no place left for a colonial power.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the reasons for British decolonisation in Africa..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: Accra 1948, Mau Mau, Nyasaland 1959\n• But some transfers met little protest\n• B: Macmillan's request, defence cuts\n• But report was not clear\n• C: UN vote of 1960, Suez, Algeria\n• But pressure had limits\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
  "1K.1": {
   "green": [
    {

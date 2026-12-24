@@ -2004,6 +2004,506 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "1J.1": {
+  "name": "British Empire: The Development of Imperialism, 1857–90",
+  "questions": [
+   {
+    "q": "Outline two changes made in India after 1858.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Viceroy\nSecretary of State\nMore British troops\nPrinces protected\nReligion left alone\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the Berlin Conference.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Effective occupation\nFree trade on the Congo and Niger\nLeopold's Congo\nFaster claims\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two problems faced by the British in southern Africa.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Boers\nZulu\nDiamonds and gold\nCosts\nCape politics\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two examples of informal empire.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Argentina\nChina's ports\nTurkey\nEgypt before 1882\nPersian Gulf\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three individuals who shaped the Empire between 1857 and 1890.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Livingstone\nStanley\nDisraeli\nGladstone\nGoldie\nRhodes\nCromer\nGordon\nFrere\nMackinnon\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three features of trade within the Empire.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Raw cotton\nTea\nTextiles\nRailways\nInvestment\nShipping\nOpium\nPalm oil\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three conflicts with indigenous peoples or settlers between 1857 and 1890.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Mutiny\nNew Zealand wars\nAsante\nAfghan war\nZulu\nFirst Boer War\nEgypt\nSudan\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Britain changed the way it governed India after 1858.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mutiny\nCompany blamed\nArmy\nPrinces\nFear of more revolt\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the death of Gordon caused such anger in Britain.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Hero\nDelay\nPress\nQueen\nGladstone's image\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why relations between the British and the Boers were poor.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Great Trek\nSlavery\nAnnexation, 1877\nMajuba\nGold\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Zulu war of 1879 broke out.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Frere\nConfederation\nBoers\nUltimatum\nFear of Zulu army\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Indian Mutiny was a turning point in British rule in India.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Crown, army, attitudes\nAgainst: same aims, economic control\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Gladstone was as much of an imperialist as Disraeli.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Egypt, Bechuanaland\nAgainst: Midlothian, Transvaal, Sudan\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Chartered companies did more than governments to extend the British Empire in the years 1857 to 1890.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Companies: Niger, East Africa, Rhodesia\nGovernments: Egypt, India, Zulu\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Resistance by indigenous peoples had little effect on the growth of the British Empire in the years 1857 to 1890.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: defeats\nAgainst: Mutiny, Majuba, Sudan, costs\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Informal empire was more valuable to Britain than formal empire in the years 1857 to 1890.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Informal: Argentina, low cost\nFormal: India, army, tariffs\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Rivalry with other European powers was the main cause of the scramble for Africa.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Berlin, Germany, France\nAgainst: Egypt, trade, local crises\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: It was a soldiers' revolt and little else. Badly led men with old complaints about pay and service were frightened by a rumour about grease, and most of the Indian army stayed loyal.\nExtract B: It was the first war for a nation's freedom. Hindus and Muslims, princes and peasants fought side by side to drive out a foreign ruler.\nExtract C: It was a rising of the past against the future. Men who had lost land, rank and custom to a reforming government struck back in the name of the old order.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the causes of the Indian Mutiny..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Meerut, loyal Punjab and south\nIgnores civil revolt in Awadh\nB: joint action, Bahadur Shah\nBut no national plan\nC: Dalhousie, Awadh, landlords\nBut soldiers began it\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Britain went to Egypt to collect a debt. Bondholders in London had lent too much, and soldiers were sent to be their bailiffs.\nExtract B: Britain went for the canal. Four fifths of the ships that passed through it were British, and no government could leave the road to India in the hands of rebels.\nExtract C: Britain went by accident. Gladstone wanted joint action with France, and when France drew back he found himself alone, promising to leave as soon as he could.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the British occupation of Egypt in 1882..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: budget control, Gladstone's own Egyptian shares\nBut trade with Egypt also mattered\nB: share of shipping\nCanal was not attacked before the invasion\nC: French vote, many promises to leave\nBut Britain stayed until the 1950s\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Most people neither knew nor cared. They could not name a colony, and they voted about beer, bread and rent.\nExtract B: A nation of stay-at-homes was slowly taught to dream of empire. Livingstone's travels, Gordon's death and the Queen's new title turned maps into stories.\nExtract C: Empire was always an argument. For each man who cheered for Gordon there was another who asked what it cost and by what right it was done.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the attitudes of the British people to empire before 1890..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: few debates, low attendance\nBut hard to prove\nB: book sales, 1887 Jubilee\nPress grew later\nC: Midlothian, Bright\nEvidence is of the educated\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1J.2": {
+  "name": "British Empire: Imperial Consolidation, 1890–1914",
+  "questions": [
+   {
+    "q": "Outline two achievements of Lord Cromer in Egypt.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Debt paid\nDams\nCotton\nLower taxes\nArmy reformed\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reforms made by the Liberals in imperial policy after 1905.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Transvaal, 1906\nUnion, 1910\nChinese labour ended\nMorley-Minto, 1909\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two critics of empire and their arguments.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Hobson, finance\nHobhouse, camps\nLloyd George, war\nLabour, workers\nIndian nationalists\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two British mistakes in the Boer War.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Few troops\nPoor maps\nBad generals\nFrontal attacks\nCamps\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three people who shaped the Empire between 1890 and 1914.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Chamberlain\nRhodes\nMilner\nKitchener\nCurzon\nCromer\nLugard\nKruger\nKipling\nBaden-Powell\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three challenges to British rule between 1890 and 1914.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Matabele rising, 1896\nSudan\nBoers\nAsante, 1900\nBengal\nDinshawai, 1906\nZulu rising, 1906\nCongress\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three links of trade and finance between Britain and its Empire by 1914.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Tea\nRubber\nGold\nWool\nMeat\nCotton goods\nRailways\nInvestment\nShipping\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Jameson Raid was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Kruger\nKaiser's telegram\nRhodes resigns\nDistrust\nChamberlain suspected\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Britain won the Boer War only with difficulty.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Tactics\nDistance\nGuerrillas\nRifles\nSlow start\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why National Efficiency became an important idea.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Recruits\nGermany\nBoer War\nSchool meals\nFabians\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Liberals gave self-government to the Boers.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Reconciliation\nCost\nLoyalty\nGuilt\nTrade\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Cecil Rhodes did more than Joseph Chamberlain to extend the British Empire.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Rhodes: Rhodesia, money\nChamberlain: policy, West Africa, war\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The British Empire was stronger in 1914 than it had been in 1890.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: size, Dominions\nAgainst: rivals, India, doubts\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Strategic needs were more important than economic gain in British expansion in Africa in the years 1890 to 1902.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Strategy: Nile, Cape\nEconomic: gold, Niger\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Liberal governments of 1905 to 1914 followed a very different imperial policy from the Conservatives.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: South Africa, tone\nAgainst: India, Egypt, defence\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Colonial administrators cared little for the interests of the peoples whom they governed in the years 1890 to 1914.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: race, taxes, Curzon\nAgainst: famine codes, dams, Lugard\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Boer War was fought for gold.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Rand, financiers\nAgainst: supremacy, Uitlanders, Kruger\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Milner wanted war and got it. He arrived in South Africa in 1897 with his mind made up, and he turned each talk into a quarrel.\nExtract B: Gold made the war. The richest mines on earth lay under a farmers' republic, and neither the bankers nor the British government could leave them there.\nExtract C: The Boers chose to fight. Kruger had armed his people for three years, refused fair votes to the men who paid his taxes, and sent the ultimatum himself.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the causes of the Boer War..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Bloemfontein talks, letters\nBut Cabinet had the last word\nB: Rand output\nMine owners were divided\nC: arms bought after 1896, October ultimatum\nBut troops were already on the way\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: He was the first minister to treat the colonies as a trust to be developed. Railways, schools of tropical medicine and loans were his monument.\nExtract B: He was a salesman whose goods were never delivered. The colonies wanted neither his council nor his customs union, and the Treasury kept its purse shut.\nExtract C: He was a danger to the Empire that he loved. The Raid, the war and the quarrel over tariffs all bore his mark, and each of them left Britain more divided.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the work of Joseph Chamberlain as Colonial Secretary..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Colonial Loans Act of 1899, Liverpool and London schools\nSums were small\nB: conferences of 1897 and 1902\nBut colonies did help in the war\nC: Raid inquiry, 1906 defeat\nOthers shared the blame\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: It was honest, efficient and dull. Canals were dug, debts were paid and famines were met with more care than any earlier ruler had shown.\nExtract B: It was a machine for taking money. Indian taxes paid for British soldiers and pensions, and Egyptian fields were turned to cotton for the mills of Lancashire.\nExtract C: Its failure was one of manners. Men who could forgive a tax could not forgive being shut out of a club, a carriage or a career.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to British rule in India and Egypt before 1914..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Aswan dam, famine codes\nBut famine of 1899 to 1900 killed millions\nB: Home Charges, cotton\nBut there was investment too\nC: Ilbert Bill, Curzon\nMay understate economic causes\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1J.3": {
+  "name": "British Empire: Imperialism Challenged, 1914–47",
+  "questions": [
+   {
+    "q": "Outline two effects of the Second World War on the Empire.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Singapore\nDebt\nNationalism\nBengal famine\nAmerican pressure\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which Gandhi challenged British rule.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Non-cooperation\nSalt March\nBoycott\nFasting\nQuit India\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the Statute of Westminster.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Equal parliaments\nNo British veto\nCrown shared\nFree association\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two examples of empire in popular culture between the wars.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Wembley\nFilms\nBBC Christmas message\nPosters\nEmpire Games\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three conflicts or protests in the Empire between 1914 and 1947.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Easter Rising\nAmritsar\nEgypt, 1919\nIraq, 1920\nSalt March\nPalestine, 1936\nWest Indies, 1937\nQuit India\nNaval mutiny\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three British methods of keeping control between the wars.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Reform\nPrinces\nAir power\nIndirect rule\nEmergency laws\nPrison\nDivisions between groups\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three people who influenced the Empire between 1914 and 1947.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Gandhi\nNehru\nJinnah\nBalfour\nChurchill\nIrwin\nLugard\nAttlee\nMountbatten\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Dominions wanted greater independence after 1918.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War losses\nIdentity\nVersailles\nChanak\nSouth Africa and Canada\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why nationalism grew in Egypt after 1914.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Protectorate\nWar hardship\nZaghlul\n1919\nCanal\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the loss of Singapore was so damaging.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prestige\nSurrender\nAustralia turns to USA\nAsian nationalism\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why colonial development received more attention from 1940.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Riots in West Indies\nWar\nAct of 1940\nGood name\nLabour ideas\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Gandhi was the most important reason for the end of British rule in India.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: mass movement\nAgainst: war, Jinnah, Labour, debt\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"British rule in the Middle East in the years 1914 to 1947 was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Palestine, Iraq 1920\nAgainst: canal, oil, Transjordan\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Empire was an economic burden to Britain in the years 1914 to 1947.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: defence\nAgainst: trade, war help, Sterling Area\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The British people lost faith in the Empire in the years 1914 to 1947.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: indifference, Labour\nAgainst: Wembley, films, 1939\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The relationship with the Dominions was a great success in the years 1914 to 1947.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1931, war\nAgainst: Ireland, South Africa, USA\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Nationalist movements had achieved little before 1939.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: British still in control\nAgainst: Egypt, India 1935, Ireland\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Congress made India impossible to govern. For thirty years Gandhi had taught ordinary people not to be afraid, and by 1946 nobody would obey but the paid.\nExtract B: Britain left because it was bankrupt. A country that rationed bread at home could not keep an army in Delhi.\nExtract C: The Raj was not pushed or starved but hurried away by fear. As city after city burned, ministers wished only to be gone before the blame was fixed.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the reasons for British withdrawal from India..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: 1942, naval mutiny\nBut Congress leaders were jailed for years\nB: debts, American loan\nIndia was also a creditor\nC: Calcutta, date moved\nBut Labour had favoured freedom earlier\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: The war was the Empire's finest hour. Men came from every continent, and none of the great colonies broke away.\nExtract B: The war planted the seeds of the end. Soldiers who had seen Europe tear itself apart did not go home believing in the superior wisdom of their rulers.\nExtract C: The war changed less than it seemed. By 1922 revolts had been put down, new lands had been added and officials sat at the same desks.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the effects of the First World War on the Empire..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: numbers, Vimy, Gallipoli\nBut Ireland rose\nB: Amritsar, Egypt, Pan-African Congress\nGrowth was slow\nC: mandates\nBut cost and Dominion demands had changed\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Each concession bought time. The Acts of 1919 and 1935 gave Indians seats and arguments, and kept the army and the money in London's hands.\nExtract B: Each concession was a surrender. Once Britain admitted that India should one day rule itself, the only question left was the date.\nExtract C: Each concession came too late. What would have delighted Congress in 1909 was an insult by 1919, and what it had asked for in 1919 was refused until 1935.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the policy of appeasing nationalism between the wars..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: dyarchy, reserved powers\nBut it also trained rivals\nB: 1917 and 1929 declarations\nChurchill's view\nC: Simon Commission, Lahore 1929\nBut provincial rule in 1937 was popular\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
+ "1J.4": {
+  "name": "British Empire: The Winds of Change, 1947–67",
+  "questions": [
+   {
+    "q": "Outline two features of the Commonwealth after 1949.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Republics allowed\nQueen as Head\nEqual members\nMeetings\nAid\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two methods used by Britain against rebels in its colonies.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Emergency laws\nDetention\nNew villages\nLocal troops\nPromise of self-rule\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of empire that lasted in Britain after 1967.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Migration\nFood\nLanguage\nSport\nTrade links\nStreet names and museums\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two actions taken by Britain against Rhodesia after 1965.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Sanctions\nOil blockade\nTalks at sea\nUN\nNo use of force\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three nationalist leaders in the Empire between 1947 and 1967.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Nkrumah\nKenyatta\nNyerere\nAzikiwe\nKaunda\nBanda\nMakarios\nNasser\nTunku Abdul Rahman\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events that showed the decline of British power between 1947 and 1967.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "India\nPalestine\nAbadan, 1951\nSuez, 1956\nSouth Africa leaves, 1961\nEEC refusal, 1963\nUDI\nDevaluation\nAden\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three economic links between Britain and its former Empire.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Sterling Area\nRubber\nOil\nCopper\nCocoa\nAid\nInvestment\nPreference\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Ghana was the first black African colony to gain independence.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Riots\nNkrumah\nWealth from cocoa\nFew settlers\nElections\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Britain fought a long campaign in Malaya.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rubber\nDollars\nCommunism\nJungle\nSingapore\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Central African Federation collapsed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "African opposition\nNyasaland, 1959\nSettlers\nMonckton\nMacleod\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Commonwealth mattered to British governments.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Influence\nTrade\nDignity\nCold War\nMonarchy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Suez Crisis was the turning point in the end of the British Empire.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: prestige, USA\nAgainst: 1947, Ghana already agreed, 1959\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Britain managed the end of its Empire well in the years 1947 to 1967.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Commonwealth, West Africa\nAgainst: partition, Kenya, Rhodesia, Aden\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Economic interests explain where Britain stayed and where it left in the years 1947 to 1967.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Malaya, oil\nAgainst: Cyprus, Kenya, settlers, strategy\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Harold Macmillan deserves most of the credit for decolonisation in Africa.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: speech, Macleod\nAgainst: nationalists, Attlee, cost\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Empire had little effect on British society by 1967.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: indifference\nAgainst: migration, culture, politics\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"White settlers were the greatest obstacle to peaceful decolonisation in Africa.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Kenya, Rhodesia\nAgainst: divisions, London's delays\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Extract A: Suez ended the Empire. After November 1956 no nationalist feared Britain, and no minister trusted himself to use force again.\nExtract B: Suez changed the mood and not the map. The Gold Coast already had its date, the Sudan had gone, and Malaya's talks were complete.\nExtract C: Suez taught the British the price of the American alliance. From then on policy was made with one eye on Washington, in Africa as well as in the Middle East.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the significance of the Suez Crisis..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: pace after 1957\nBut force was used in Cyprus, Aden and Jordan\nB: Sudan 1956, Ghana 1957\nMay underrate prestige\nC: pound, Eisenhower\nBut Britain kept some freedom of action\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: It was a necessary defence of order. Mau Mau killed its own people by night, and no government could have stood aside.\nExtract B: It was the shame of the Empire. Behind the wire men were beaten in order to break an oath, and the truth was kept from Parliament.\nExtract C: It was a civil war with outsiders in charge. Kikuyu fought Kikuyu over land and loyalty, and the British chose a side and rewarded it.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to British actions in Kenya in the 1950s..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: Lari 1953, deaths of loyalists\nOnly 32 settlers were killed\nB: detention of tens of thousands, over 1,000 hanged, Hola\nC: Home Guard, land after the war\nBut settler land was the root\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   },
+   {
+    "q": "Extract A: Britain lost an Empire and did not know what to do next. It clung to bombs, bases and memories, while its neighbours built a new Europe.\nExtract B: Britain hardly noticed. The decade that lost Africa was the decade of televisions, washing machines and the Beatles.\nExtract C: The Empire came home. New citizens from the Caribbean and South Asia changed the streets, hospitals and kitchens of a country that had always thought of empire as something far away.\n(The extracts were written for this question.)\nUsing your understanding of the historical context, assess how convincing the arguments in these three extracts are in relation to the impact of the end of Empire on Britain..",
+    "marks": 30,
+    "command": "How convincing are the extracts?",
+    "markScheme": "A: late bid for EEC, east of Suez\nBut Commonwealth had uses\nB: elections rarely turned on empire\nBut Suez divided the nation\nC: 1948 Act, Notting Hill, 1962 Act\nNumbers were still small in 1967\nJudge each\n\nLevel 5 (25 to 30 marks): understands all three arguments very well and tests each one with exact knowledge. Each judgement is convincing.\nLevel 4 (19 to 24): understands all three arguments and tests them with good knowledge, reaching supported judgements.\nLevel 3 (13 to 18): explains the extracts with some knowledge, but the judgements are thin or uneven.\nLevel 2 (7 to 12): picks out points from the extracts with only general comment.\nLevel 1 (1 to 6): copies or rewords parts of the extracts.\nAll 30 marks are for AO3. Take the extracts one at a time. There is no need to compare them."
+   }
+  ]
+ },
  "1K.1": {
   "name": "USA: The Gilded Age, 1865–90",
   "questions": [

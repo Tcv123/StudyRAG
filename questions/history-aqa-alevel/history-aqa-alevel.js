@@ -8148,6 +8148,2042 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "1J.1": {
+  "name": "British Empire: The Development of Imperialism, 1857–90",
+  "green": [
+   {
+    "q": "What was the Raj?",
+    "options": [
+     "British rule in India",
+     "The Indian parliament in Delhi",
+     "The richest caste in Bengal",
+     "A Muslim ruler of a state"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ruled India on the spot for the British Crown?",
+    "options": [
+     "The Maharajah",
+     "The Lord Mayor",
+     "The Chief Justice",
+     "The Viceroy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"jewel in the crown\"?",
+    "options": [
+     "The largest diamond mine in Bengal",
+     "A medal given to Indian soldiers",
+     "A name for India in the British Empire",
+     "The Viceroy's palace in the hills"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did the Indian Mutiny, or Great Rebellion, begin?",
+    "options": [
+     "1815",
+     "1857",
+     "1882",
+     "1899"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which body lost its right to rule India in 1858?",
+    "options": [
+     "The East India Company",
+     "The Royal Niger Company",
+     "The Indian National Congress",
+     "The Hudson's Bay Company"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which title did Queen Victoria take in 1876, by Act of Parliament?",
+    "options": [
+     "Queen of Africa",
+     "Empress of the East",
+     "Lady of the Raj",
+     "Empress of India"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which waterway opened in 1869 and shortened the voyage to India?",
+    "options": [
+     "The Panama Canal",
+     "The Kiel Canal",
+     "The Suez Canal",
+     "The Red Sea Canal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who bought shares in that canal for Britain in 1875?",
+    "options": [
+     "William Gladstone",
+     "Benjamin Disraeli",
+     "Lord Salisbury",
+     "Cecil Rhodes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country did Britain occupy in 1882?",
+    "options": [
+     "Egypt",
+     "Morocco",
+     "Sudan",
+     "Ethiopia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which nationalist officer led the revolt in Egypt in 1881 to 1882?",
+    "options": [
+     "The Mahdi",
+     "Khedive Ismail",
+     "Sultan Barghash",
+     "Arabi Pasha"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was killed at Khartoum in January 1885?",
+    "options": [
+     "Lord Kitchener",
+     "Sir Garnet Wolseley",
+     "General Gordon",
+     "David Livingstone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where was a conference on Africa held in 1884 to 1885?",
+    "options": [
+     "London",
+     "Berlin",
+     "Paris",
+     "Brussels"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which explorer and missionary called for \"Christianity, commerce and civilisation\"?",
+    "options": [
+     "David Livingstone",
+     "Henry Stanley",
+     "Richard Burton",
+     "John Speke"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who founded the company that ruled much of the Niger region?",
+    "options": [
+     "Sir William Mackinnon",
+     "Cecil Rhodes",
+     "Lord Lugard",
+     "Sir George Goldie"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the name of Rhodes's chartered company of 1889?",
+    "options": [
+     "The Imperial British East Africa Company",
+     "The Royal Niger Company",
+     "The British South Africa Company",
+     "The East India Company"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which African people defeated a British force at Isandlwana in 1879?",
+    "options": [
+     "The Asante",
+     "The Zulu",
+     "The Ndebele",
+     "The Sotho"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who were the Boers?",
+    "options": [
+     "Descendants of Dutch settlers in southern Africa",
+     "British miners who had settled on the Gold Coast",
+     "African farmers who lived north of the Zambezi",
+     "French traders who controlled the port of Durban"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was found near Kimberley from 1867?",
+    "options": [
+     "Coal",
+     "Rubber",
+     "Oil",
+     "Diamonds"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was discovered on the Witwatersrand in 1886?",
+    "options": [
+     "Silver",
+     "Copper",
+     "Gold",
+     "Tin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who really ruled Egypt for Britain from 1883 as Consul-General?",
+    "options": [
+     "Sir Garnet Wolseley",
+     "Sir Evelyn Baring (Lord Cromer)",
+     "Lord Lytton",
+     "Sir Bartle Frere"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was India so important to the British economy in 1914?",
+    "options": [
+     "It bought British goods, above all cotton cloth, and supplied raw materials",
+     "It was the only country in the Empire that produced its own steel and coal",
+     "It paid the wages of all the workers in the factories of northern England",
+     "It sold no goods to any country and so had to buy all its food from Britain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Indian Army matter to Britain?",
+    "options": [
+     "It was made up only of British soldiers who had volunteered to live in Asia",
+     "It protected the coast of England while the Royal Navy was in the Pacific",
+     "It was the only army in the world that had tanks and aircraft before 1914",
+     "It was a large force paid for by Indian taxes and usable across the Empire"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the main causes of the Indian Mutiny?",
+    "options": [
+     "Rumours about the Queen's death, higher wages, free land and lack of any soldiers",
+     "A plan by Russia, the end of the railways and a ban on Indian goods in London",
+     "Rumours about cartridges, loss of land, new taxes and fear for religion and custom",
+     "A demand for votes, the opening of the Suez Canal and a war with Afghanistan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did British rule in India change after 1858?",
+    "options": [
+     "The Company was given wider powers, British troops went home, and all the princes lost their lands",
+     "The Crown took over, more British troops were sent, and princes and customs were treated with more care",
+     "Indians were given control of the government, and the Viceroy became no more than an adviser to them",
+     "India was divided between Britain and France, and the princes had to choose which they would obey"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Mutiny affect British attitudes?",
+    "options": [
+     "Racial distrust grew, and the British kept themselves more apart",
+     "Racial equality became law, and mixed clubs were set up everywhere",
+     "Interest in India was lost, and most of the British sold up and left",
+     "Admiration for Indian soldiers grew, and all of the officers were Indian"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"informal empire\"?",
+    "options": [
+     "Rule by a governor who had not been approved by Parliament",
+     "Land that had been claimed by explorers but had no people in it",
+     "Colonies that had their own parliaments and their own kings",
+     "Influence through trade, loans and naval power without direct rule"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which area is a good example of Britain's informal empire?",
+    "options": [
+     "Canada, where British soldiers had taken control of all the farms",
+     "Bengal, where British officials collected taxes in every single village",
+     "Argentina, where British money built railways and bought beef and grain",
+     "Natal, where British settlers had set up a parliament of their own"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Suez Canal so important to Britain?",
+    "options": [
+     "Most ships that used it were French, and it kept them away from the Atlantic",
+     "Most ships that used it were British, and it was the shortest route to India",
+     "It gave water to British farms in Egypt, which grew most of Britain's wheat",
+     "It let the navy reach the Black Sea, where Britain had its largest colonies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain occupy Egypt in 1882?",
+    "options": [
+     "It wanted to protect the canal and its loans from disorder and nationalism",
+     "It wanted to punish France for sending an army to conquer the Sudan alone",
+     "It wanted to end slavery in Egypt, as Arabi Pasha had brought it back",
+     "It wanted a base for a war with Germany, which had occupied Palestine"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was agreed at the Berlin Conference?",
+    "options": [
+     "Powers had to leave Africa within ten years and give the land to its rulers",
+     "Powers had to share all colonies equally and rule them through one parliament",
+     "Powers had to ask African rulers to vote on which country would govern them",
+     "Powers had to show real occupation to claim land and had to inform the others"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the main causes of the Scramble for Africa?",
+    "options": [
+     "A shortage of food in Europe, the end of all trade with Asia and orders from the Pope",
+     "A request by African rulers, the failure of the Suez Canal and a war with America",
+     "Rivalry between powers, hopes of trade, strategic needs and action by men on the spot",
+     "A treaty between Britain and Germany, a famine in India and a lack of sailors"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did governments like to use chartered companies?",
+    "options": [
+     "They were run by African rulers who knew the local customs",
+     "They extended British control at little cost to the taxpayer",
+     "They were forced by law to give all their profits to schools",
+     "They were able to declare war on France without any warning"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What problem did chartered companies cause?",
+    "options": [
+     "They put profit first and often drew the government into wars and debts",
+     "They refused to trade and spent all their money on churches and hospitals",
+     "They were so popular with Africans that the government closed them down",
+     "They sold their land to Germany as soon as it had been explored"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did missionaries affect the Empire?",
+    "options": [
+     "They opposed all contact with Africa and Asia, and they asked the government to give up its colonies",
+     "They were mainly traders in gold and ivory, and they had no interest in either religion or education",
+     "They trained African armies to fight against the British and were expelled from most of the colonies",
+     "They spread Christianity and schools and called for British protection, but often despised local customs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the term \"Forward Policy\" mean on the edge of India?",
+    "options": [
+     "Moving the capital of India forward to the northern coast",
+     "Giving Indians a faster promotion to posts in government",
+     "Pushing British influence into Afghanistan to block Russia",
+     "Sending Indian soldiers to fight in the front line in Europe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Disraeli and Gladstone differ over empire in the 1870s?",
+    "options": [
+     "Disraeli wished to end it, while Gladstone promised to take over the whole of East Africa",
+     "Disraeli praised its prestige, while Gladstone attacked \"Beaconsfieldism\" as costly and wrong",
+     "Disraeli saw it as a duty to God, while Gladstone saw it only as a way to make large profits",
+     "Disraeli gave Home Rule to India, while Gladstone sent an army to take it away from them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is Gladstone's record on empire often seen as inconsistent?",
+    "options": [
+     "He criticised expansion, yet his government occupied Egypt in 1882",
+     "He praised expansion, yet his government gave up India in 1882",
+     "He ignored Africa, yet he spent most of his time there after 1880",
+     "He opposed all trade, yet he bought the Suez Canal shares in 1875"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the First Boer War of 1880 to 1881 break out?",
+    "options": [
+     "The Zulus had asked the Boers to help them to drive the British out",
+     "The Boers wanted to take the Suez Canal from the British by force",
+     "The British had promised the gold mines to the Germans in 1877",
+     "The Transvaal wanted back the independence that it had lost in 1877"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the result of the battle of Majuba Hill in 1881?",
+    "options": [
+     "The British won, and the Transvaal became a part of the Cape Colony",
+     "The Zulus won, and both the British and the Boers left southern Africa",
+     "The Boers won, and Britain accepted the self-government of the Transvaal",
+     "The Germans won, and they set up a colony in the middle of the Transvaal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How were African peoples in southern Africa affected by expansion?",
+    "options": [
+     "They gained land and the vote and became the owners of the diamond mines",
+     "They lost land and independence and became a source of cheap labour",
+     "They were hardly affected, as the settlers never went beyond the coast",
+     "They were all moved to other colonies, so that the land was left empty"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "What is the best judgement on the impact of the Mutiny?",
+    "options": [
+     "It led to a more cautious style of rule but also to deeper racial separation",
+     "It led to the end of British rule within a few years of the first outbreak",
+     "It had no effect, since the East India Company continued to rule as before",
+     "It led to equal treatment, since the British accepted that they had failed"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the British Empire in this period built by trade or by strategy?",
+    "options": [
+     "Only by trade: governments never spent money or sent soldiers to protect any strategic point",
+     "Only by strategy: British merchants had no interest in Africa or Asia until after the year 1890",
+     "Neither: the colonies had all been left to Britain in the wills of explorers and missionaries",
+     "Both: trade created interests, and governments acted most readily to protect the route to India"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the idea of the \"man on the spot\" suggest?",
+    "options": [
+     "London planned each step, and local officials had no influence at all",
+     "African rulers chose which officials would be sent to their lands",
+     "Local officials and traders often led policy, and London followed",
+     "Newspapers decided policy, and ministers read about it afterwards"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Robinson and Gallagher stress Egypt and strategy?",
+    "options": [
+     "They argued that British industry needed Egypt as the largest market for its cotton goods",
+     "They argued that crises on the edge of empire drew Britain in to protect routes to India",
+     "They argued that ordinary voters had forced ministers to conquer the whole of North Africa",
+     "They argued that Britain had never had any plans or interests outside Egypt and the Sudan"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did British attitudes to empire change by 1890?",
+    "options": [
+     "From some doubt about the cost of colonies to wider pride and rivalry with other powers",
+     "From wide pride in colonies to a general wish to give them up to the other powers",
+     "From a belief in equal rights to a complete lack of interest in the outside world",
+     "From support for free trade to a law that closed the Empire to all foreign goods"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which argument best supports the view that expansion after 1870 was defensive?",
+    "options": [
+     "Britain claimed land only after it had been attacked by Africans",
+     "Britain claimed no new land at all in Africa or Asia after 1870",
+     "Britain claimed land only where nobody else wanted to trade or settle",
+     "Britain often claimed land to keep out France, Germany or Russia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should the role of explorers be judged?",
+    "options": [
+     "They conquered most of Africa by themselves, so that governments had nothing left for them to do",
+     "They had no influence, since their books were banned in Britain until the end of the century",
+     "They stirred public interest and opened routes, but governments and companies turned this into rule",
+     "They opposed all trade and religion, so that companies and missionaries refused to use their maps"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How strong was resistance to British rule before 1890?",
+    "options": [
+     "Very weak, as most peoples had asked to join the Empire and had never fought against it",
+     "Often fierce, but local, and usually beaten by better weapons and by alliances with rivals",
+     "Always successful, as British forces lost every battle in Africa and Asia during the period",
+     "Well coordinated, as all the peoples of Africa had joined together in a single large army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main reason for the growth of party conflict over empire?",
+    "options": [
+     "It raised moral and financial questions on which the parties could appeal to new voters",
+     "It gave each party a different set of colonies to govern after every general election",
+     "It was the only subject on which the two parties were allowed to disagree in Parliament",
+     "It had been settled by an agreement in 1857 which only the Liberals had refused to sign"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on 1857 to 1890 is best supported?",
+    "options": [
+     "Empire grew by a single plan, which had been drawn up by Disraeli after the Indian Mutiny",
+     "Empire shrank, as Britain gave up both India and Egypt in order to save money at home",
+     "Empire stayed the same size, as each party had promised not to take any more land abroad",
+     "Empire grew without one plan, from local crises, rivalry and trade, with India at its heart"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "1J.2": {
+  "name": "British Empire: Imperial Consolidation, 1890–1914",
+  "green": [
+   {
+    "q": "Who was Colonial Secretary from 1895 to 1903?",
+    "options": [
+     "Lord Curzon",
+     "Joseph Chamberlain",
+     "Cecil Rhodes",
+     "Lord Milner"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became Prime Minister of the Cape Colony in 1890?",
+    "options": [
+     "Cecil Rhodes",
+     "Paul Kruger",
+     "Jan Smuts",
+     "Alfred Milner"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was President of the Transvaal in the 1890s?",
+    "options": [
+     "Louis Botha",
+     "Jan Smuts",
+     "Leander Jameson",
+     "Paul Kruger"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Jameson Raid of 1895 to 1896?",
+    "options": [
+     "A successful attack by the Zulu on the British fort at Ladysmith",
+     "A secret plan by the Germans to take over the port of Cape Town",
+     "A failed attempt to start a rising against Kruger in the Transvaal",
+     "A journey by missionaries through the north of the Orange Free State"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the Uitlanders?",
+    "options": [
+     "Boer farmers who had moved north in the Great Trek",
+     "Foreign settlers, many of them British, in the Transvaal",
+     "African miners who worked in the pits at Kimberley",
+     "German soldiers who were trained to help the Boers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which battle did Kitchener defeat the Mahdi's successor in 1898?",
+    "options": [
+     "Omdurman",
+     "Isandlwana",
+     "Spion Kop",
+     "Tel-el-Kebir"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did British and French forces face each other in 1898?",
+    "options": [
+     "Khartoum",
+     "Cairo",
+     "Entebbe",
+     "Fashoda"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which years was the Second Boer War fought?",
+    "options": [
+     "1880–81",
+     "1895–96",
+     "1899–1902",
+     "1904–06"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which town was relieved in May 1900, to wild joy in London?",
+    "options": [
+     "Pretoria",
+     "Mafeking",
+     "Durban",
+     "Cape Town"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Kitchener use to hold Boer civilians?",
+    "options": [
+     "Concentration camps",
+     "Prison ships",
+     "Farm schools",
+     "Trading posts"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who exposed conditions in the camps to the British public?",
+    "options": [
+     "Beatrice Webb",
+     "Florence Nightingale",
+     "Millicent Fawcett",
+     "Emily Hobhouse"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty ended the Boer War?",
+    "options": [
+     "Berlin",
+     "Pretoria",
+     "Vereeniging",
+     "Vienna"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When was the Union of South Africa created?",
+    "options": [
+     "1902",
+     "1910",
+     "1899",
+     "1931"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Viceroy divided Bengal in 1905?",
+    "options": [
+     "Lord Curzon",
+     "Lord Minto",
+     "Lord Lytton",
+     "Lord Hardinge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which reforms of 1909 gave Indians a small role in councils?",
+    "options": [
+     "The Montagu-Chelmsford reforms",
+     "The Curzon reforms",
+     "The Cromer reforms",
+     "The Morley-Minto reforms"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who wrote \"Imperialism: A Study\" in 1902?",
+    "options": [
+     "Rudyard Kipling",
+     "Joseph Chamberlain",
+     "J. A. Hobson",
+     "H. G. Wells"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who wrote the poem \"The White Man's Burden\"?",
+    "options": [
+     "Alfred Tennyson",
+     "Rudyard Kipling",
+     "W. E. Henley",
+     "Thomas Hardy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which day was celebrated in schools on Queen Victoria's birthday from 1902?",
+    "options": [
+     "Empire Day",
+     "Mafeking Day",
+     "Jubilee Day",
+     "Trafalgar Day"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Chamberlain campaign for from 1903?",
+    "options": [
+     "An end to the monarchy in the colonies",
+     "Independence for India and for Egypt",
+     "A return of the Transvaal to the Boers",
+     "Tariff reform with imperial preference"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which youth movement did Baden-Powell begin in 1908?",
+    "options": [
+     "The Boys' Brigade",
+     "The Church Lads",
+     "The Boy Scouts",
+     "The Army Cadets"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did Chamberlain mean by calling the colonies \"undeveloped estates\"?",
+    "options": [
+     "The colonies should be sold to the highest bidder at once",
+     "The state should invest in them to increase trade and welfare",
+     "The colonies should be left to manage without any British help",
+     "The state should send all of the unemployed to live there"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Rhodes want a line of British land from the Cape to Cairo?",
+    "options": [
+     "He dreamed of a railway and of British power through the length of Africa",
+     "He had been ordered to build a canal across Africa by the Prime Minister",
+     "He wished to move the capital of the Empire from London to Khartoum",
+     "He wanted to give all of eastern Africa back to its former African rulers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Rhodes's company gain control of Mashonaland and Matabeleland?",
+    "options": [
+     "By a vote of all the people, a treaty with Germany and a sale in 1893",
+     "By a marriage with a Zulu princess, a gift of guns and a long siege",
+     "By an order of Parliament, a loan from Kruger and a purchase of farms",
+     "By a doubtful agreement with Lobengula, settlers and then war in 1893"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Britain reconquer the Sudan in 1896 to 1898?",
+    "options": [
+     "To find gold, open a new canal and settle Boers who had lost land",
+     "To punish Egypt, help the Mahdi and end the use of railways there",
+     "To secure the Nile and Egypt, keep France out and avenge Gordon",
+     "To please Germany, protect the Belgian Congo and reduce the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Fashoda crisis important?",
+    "options": [
+     "It led to a war with France, in which Britain lost control of the Sudan and of Egypt",
+     "It nearly caused war with France, but the French withdrew and relations later improved",
+     "It gave France control of the whole of the Nile, and the British had to leave Uganda",
+     "It showed that France and Germany had agreed to divide the whole of Africa between them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the main causes of the Boer War in 1899?",
+    "options": [
+     "Gold, the rights of Uitlanders, Milner's pressure and Kruger's refusal to bend",
+     "Diamonds, the rights of the Zulu, Gladstone's pressure and Rhodes's death",
+     "A German invasion, the end of trade, a famine and Kruger's visit to London",
+     "A quarrel over the Suez Canal, new taxes on cotton and the death of Gordon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"Black Week\" in December 1899?",
+    "options": [
+     "Three days of riots, in London, Glasgow and Birmingham",
+     "A week when gold prices fell and London banks had to close",
+     "A week of mourning after the death of Queen Victoria",
+     "Three British defeats, at Stormberg, Magersfontein and Colenso"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the war last until 1902?",
+    "options": [
+     "British troops refused to fight until they were given better pay",
+     "Germany sent an army that held Pretoria for almost two years",
+     "Boer commandos used guerrilla tactics after losing their capitals",
+     "The Boers had more soldiers and a larger navy than the British"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Kitchener fight the guerrilla war?",
+    "options": [
+     "He offered free land, closed the camps and sent his soldiers home",
+     "He burned farms, built blockhouses and moved families into camps",
+     "He bombed the cities, blocked the ports and used poison gas",
+     "He armed the Zulu, left the towns and waited for the Boers to give up"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "About how many Boer civilians died in the camps?",
+    "options": [
+     "About 28,000, most of them children",
+     "About 500, most of them old men",
+     "About 200,000, most of them soldiers",
+     "About 2,000, most of them farmers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were black Africans affected by the Boer War and its settlement?",
+    "options": [
+     "Most of them gained farms from the Boers, and the peace gave them the vote",
+     "They took no part in it, and the peace moved them to other British colonies",
+     "They ruled the Transvaal for a time, and the peace gave them equal wages",
+     "Many thousands died in camps, and the peace left them without political rights"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Boer War cause doubt about the Empire?",
+    "options": [
+     "It was short and cheap, used mild methods and showed that no army was needed",
+     "It was won by the colonies alone, so that the British army was closed down",
+     "It was long and costly, used harsh methods and showed poor health among recruits",
+     "It was lost, so that Britain had to give up all of its lands south of the Zambezi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was \"National Efficiency\"?",
+    "options": [
+     "A company that supplied food and uniforms to the army in South Africa",
+     "A movement to improve the health, education and organisation of the nation",
+     "A plan to replace all the colonial governors with trained businessmen",
+     "A law that made all the factories work for the Empire for one day a week"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did popular culture spread ideas of empire?",
+    "options": [
+     "Music halls, adventure stories, adverts, exhibitions and school lessons",
+     "Television shows, pop songs, cheap flights and cinema newsreels",
+     "Public debates in Parliament, tax forms, court reports and maps",
+     "Private letters, church bells, coal prices and railway timetables"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Hobson's main criticism of imperialism?",
+    "options": [
+     "It gave too much power to African rulers and not enough to traders",
+     "It had been too slow, so that other powers had taken the best lands",
+     "It was good for British workers but harmful to investors and bankers",
+     "It served a small group of financiers and not the nation as a whole"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Liberal governments after 1905 differ in imperial policy?",
+    "options": [
+     "They gave independence to all the colonies and brought the navy and army home",
+     "They conquered large new areas of Africa and ended self-government in Canada",
+     "They gave self-government to the Boers and some reform in India but kept the Empire",
+     "They handed the Empire over to private companies and closed the Colonial Office"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the partition of Bengal in 1905 cause protest?",
+    "options": [
+     "It moved the whole population of Calcutta to the west of India",
+     "It seemed meant to divide Hindus and Muslims and weaken nationalism",
+     "It gave the province its own parliament, which the princes opposed",
+     "It raised the price of British cloth, which most Indians wanted to buy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the swadeshi movement?",
+    "options": [
+     "A boycott of British goods in favour of Indian ones",
+     "A plan to send Indian students to London universities",
+     "A religious society that wanted to restore the Mughals",
+     "A police force that was recruited by Congress leaders"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"indirect rule\" as used by Lugard in Northern Nigeria?",
+    "options": [
+     "British officials governed by telegraph from offices in London",
+     "African rulers governed parts of Britain on behalf of the King",
+     "African voters elected the British officials who governed them",
+     "British officials governed through local rulers and customs"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did tariff reform split the Conservatives?",
+    "options": [
+     "Many feared that taxes on the colonies would lead them to join France",
+     "Many wished to give up the Empire and to join a union with Germany",
+     "Many feared that taxes on foreign food would raise prices and lose votes",
+     "Many wanted the Corn Laws to be brought back for Irish farmers alone"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "What is the best judgement on Joseph Chamberlain's impact?",
+    "options": [
+     "He lost interest in the Empire, but his plan for free trade was accepted by all the self-governing colonies",
+     "He gave empire new energy and publicity, but his great plan for tariff reform failed in his lifetime",
+     "He created a single imperial parliament, but it was closed when the Boer War had come to an end",
+     "He had little influence, since the Colonial Office had been abolished before he entered the government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was most to blame for the Boer War?",
+    "options": [
+     "Milner pressed for war, but Kruger's distrust and the lure of gold made compromise hard",
+     "Kruger alone, since Milner and Chamberlain had offered to give up all of their demands",
+     "Rhodes alone, since he was Prime Minister of the Cape on the day when the war began",
+     "The Germans, since they had ordered Kruger to attack and had sent an army to help him"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did the Boer War weaken the British Empire?",
+    "options": [
+     "It ended the Empire, since Canada and Australia had fought on the side of the Boer republics",
+     "It had no effect, since the war was kept secret from the public until many years afterwards",
+     "It made the Empire stronger in every way, since no one in Britain ever criticised it again",
+     "It won territory but shook confidence and led to reform, new alliances and a softer policy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How popular was empire with working people around 1900?",
+    "options": [
+     "There was none at all, since working people were not allowed to read about the war",
+     "It was the only subject that mattered to them, and no other issue affected elections",
+     "There was real excitement at times, but it is hard to know how deep or lasting it was",
+     "It was hated by all of them, and the crowds at Mafeking were made up of the middle class"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best describes the policy of the Liberals in South Africa?",
+    "options": [
+     "Protection of black Africans at the expense of the Boers",
+     "Reconciliation with the Boers at the expense of black Africans",
+     "Equal votes for all people in every part of the new Union",
+     "Return of the whole country to its African rulers by 1910"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why is Curzon a good example of the strengths and limits of the Raj?",
+    "options": [
+     "He was efficient and hard-working, but his contempt for educated Indians fed nationalism",
+     "He was lazy and careless, but his friendship with Congress made the Raj more popular",
+     "He was a strong supporter of Home Rule, but the princes forced him to leave India",
+     "He was a soldier with no interest in reform, but he gave Indians control of the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the comparison of Cromer in Egypt and Curzon in India suggest?",
+    "options": [
+     "Both failed to improve finance but gave full self-government to the local people",
+     "Both were removed because they had asked for independence for the countries they ruled",
+     "Both refused to spend money on water, railways or any form of administration",
+     "Both improved finance and administration but gave little share of power to local people"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How serious were challenges to British rule by 1914?",
+    "options": [
+     "So serious that British troops had already left both India and Egypt by 1912",
+     "Absent, since there had been no protests in any colony since the year 1890",
+     "Growing, but still scattered, and British control was not in immediate danger",
+     "Serious only in Canada and Australia, which had both declared independence"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which argument best supports the view that this was the \"high water mark\" of empire?",
+    "options": [
+     "Britain had no rivals, since France and Germany had given up all of their colonies by 1900",
+     "Britain ruled about a quarter of the world's people and celebrated this at two Jubilees",
+     "Britain had made a profit from every colony and had never lost a battle against its enemies",
+     "Britain had given all its subjects equal rights, so that no one wished to leave the Empire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on 1890 to 1914 is best supported?",
+    "options": [
+     "The Empire reached its greatest confidence, and the first serious doubts appeared at the same time",
+     "The Empire was in rapid retreat, and most of the colonies had become independent by the year 1914",
+     "The Empire hardly mattered, since neither politicians nor writers took any interest in the subject",
+     "The Empire was fully secure, since nobody in Britain or abroad had ever questioned the right to rule"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "1J.3": {
+  "name": "British Empire: Imperialism Challenged, 1914–47",
+  "green": [
+   {
+    "q": "Which city saw a massacre at the Jallianwala Bagh in April 1919?",
+    "options": [
+     "Lucknow",
+     "Lahore",
+     "Amritsar",
+     "Karachi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which officer ordered his men to fire at Amritsar?",
+    "options": [
+     "Michael O'Dwyer",
+     "Reginald Dyer",
+     "Douglas Haig",
+     "Louis Mountbatten"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"satyagraha\" mean?",
+    "options": [
+     "Truth force, or soul force",
+     "Home rule within a year",
+     "War of the holy cause",
+     "Land for the farmers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "To which place on the coast did Gandhi march in 1930?",
+    "options": [
+     "Goa",
+     "Karachi",
+     "Madras",
+     "Dandi"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which British base fell to Japan in February 1942?",
+    "options": [
+     "Malta",
+     "Gibraltar",
+     "Singapore",
+     "Aden"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the name of the campaign launched by Congress in August 1942?",
+    "options": [
+     "Non-cooperation",
+     "Quit India",
+     "Direct Action",
+     "Home Rule"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the last Viceroy of India?",
+    "options": [
+     "Lord Mountbatten",
+     "Lord Wavell",
+     "Lord Halifax",
+     "Lord Curzon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who drew the borders between India and Pakistan?",
+    "options": [
+     "Sir John Simon",
+     "Sir Stafford Cripps",
+     "Lord Ismay",
+     "Sir Cyril Radcliffe"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When did India become independent?",
+    "options": [
+     "26 January 1950",
+     "3 June 1947",
+     "15 August 1947",
+     "30 January 1948"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a \"mandate\" after the First World War?",
+    "options": [
+     "A tax that was paid by each of the Dominions for the upkeep of the navy",
+     "A former enemy territory run by a power on behalf of the League of Nations",
+     "A treaty that promised independence to the colonies within five years",
+     "A vote by which the people of a colony chose their own governor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of these did Britain hold as a mandate in the Middle East?",
+    "options": [
+     "Palestine",
+     "Syria",
+     "Lebanon",
+     "Turkey"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Balfour Declaration of 1917 support?",
+    "options": [
+     "A single Arab kingdom with its capital in Baghdad",
+     "An independent Egypt under a new British governor",
+     "A union of Palestine with the Kingdom of Jordan",
+     "A national home for the Jewish people in Palestine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country gained formal independence in 1922, although British troops stayed?",
+    "options": [
+     "India",
+     "Nigeria",
+     "Egypt",
+     "Burma"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Act of 1931 gave the Dominions full power over their own laws?",
+    "options": [
+     "The Government of India Act",
+     "The Statute of Westminster",
+     "The Colonial Development Act",
+     "The Ottawa Agreement"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which of these was a Dominion by 1914?",
+    "options": [
+     "Australia",
+     "Kenya",
+     "India",
+     "Egypt"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where was the great Empire Exhibition of 1924 to 1925 held?",
+    "options": [
+     "Crystal Palace",
+     "Glasgow",
+     "Earl's Court",
+     "Wembley"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was agreed at Ottawa in 1932?",
+    "options": [
+     "Independence for all colonies with an elected parliament",
+     "A joint navy that would be based in the port of Sydney",
+     "Lower tariffs within the Empire than for other countries",
+     "A ban on trade between the colonies and the United States"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which naval base was completed in 1938 to protect the Empire in Asia?",
+    "options": [
+     "Malta",
+     "Singapore",
+     "Gibraltar",
+     "Simonstown"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who called the fall of that base \"the worst disaster\" in British history?",
+    "options": [
+     "Winston Churchill",
+     "Clement Attlee",
+     "Neville Chamberlain",
+     "Lord Mountbatten"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which mandate did an Arab revolt break out in 1936?",
+    "options": [
+     "Iraq",
+     "Transjordan",
+     "Tanganyika",
+     "Palestine"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did the Montagu Declaration of 1917 promise?",
+    "options": [
+     "Full independence for India within one year of the end of the war",
+     "A separate country for the Muslims of the north-west and of Bengal",
+     "The gradual growth of self-governing bodies, leading to responsible government",
+     "An end to all taxes in India for as long as the war should last"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was \"dyarchy\" under the Act of 1919?",
+    "options": [
+     "Two Viceroys ruled together, one of them for Hindus and the other for Muslims",
+     "Some provincial subjects went to Indian ministers and others stayed with the Governor",
+     "Each province had two capitals, so that government could move with the seasons",
+     "Britain and France shared control of the ports, railways and customs of India"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Gandhi choose salt as the issue for his campaign in 1930?",
+    "options": [
+     "The tax hit everyone, rich or poor, Hindu or Muslim",
+     "Salt was the most valuable export that India sold abroad",
+     "Only rich merchants used salt, so that few would be hurt",
+     "The salt works belonged to the Indian princes alone"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the main change made by the Government of India Act of 1935?",
+    "options": [
+     "The Viceroy was replaced by an Indian prime minister with full powers",
+     "All adults in India won the vote for the first time in any election",
+     "The princely states were taken over and became part of the provinces",
+     "Dyarchy ended in the provinces, which were now run by elected ministers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the British respond to Quit India?",
+    "options": [
+     "They opened talks with Gandhi and promised to leave when the war ended",
+     "They withdrew their forces from Bihar and let Congress govern the province",
+     "They arrested the leaders within hours and used troops to crush the revolt",
+     "They took no action until 1944, as they feared a rising in the Indian Army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Attlee announce in February 1947 that Britain would leave by June 1948?",
+    "options": [
+     "He had lost a vote in Parliament and was forced to give way",
+     "He hoped that a deadline would force the Indian parties to agree",
+     "He had been told by the King that the Empire had to be ended",
+     "He wanted to leave before the next British general election"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Empire help Britain in the First World War?",
+    "options": [
+     "It gave about 2.5 million troops, along with food, raw materials and money",
+     "It gave about 25,000 troops, but it refused to send any food or materials",
+     "It stayed neutral, as each colony was allowed to make its own peace",
+     "It fought only in Africa, as none of its troops were sent to Europe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the First World War change relations with the Dominions?",
+    "options": [
+     "They lost confidence, gave up their parliaments and asked to be ruled from London",
+     "They all left the Empire in 1919 and formed a new union with the United States",
+     "They were punished for their losses at Gallipoli and had to pay for the war alone",
+     "They gained confidence, signed the peace treaties themselves and wanted equal status"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did British promises in the Middle East cause conflict?",
+    "options": [
+     "Britain had promised nothing to anybody, so that each group felt it was ignored",
+     "Turkey had been promised the return of its empire once the war had been won",
+     "Arabs, Jews and the French had all been promised things that did not fit together",
+     "Russia had been promised Palestine, and it sent an army to occupy the country"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Balfour Report of 1926 say about the Dominions?",
+    "options": [
+     "They were lower in status than Britain and had to obey laws made in London",
+     "They were equal in status to Britain and freely associated in the Commonwealth",
+     "They were to become republics and leave the Empire within a period of ten years",
+     "They were to be joined together in a single state with its capital in Canada"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain give limited independence to Egypt in 1922?",
+    "options": [
+     "Protests from 1919 had made direct rule costly, but Britain kept control of the canal",
+     "Egypt had defeated the British army in 1919, and Britain gave up all of its rights there",
+     "The League of Nations had ordered Britain to leave both Egypt and the Suez Canal",
+     "Egypt had offered to pay for the war if British troops left the country at once"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Empire more important to trade in the 1930s?",
+    "options": [
+     "The Depression did not affect Britain, which stopped trading with its own colonies",
+     "The colonies had set up their own factories and no longer bought any British goods",
+     "The United States had joined the Empire and opened its market to British exporters",
+     "The Depression closed other markets, and imperial preference favoured trade within it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How much did government spend on colonial development before 1939?",
+    "options": [
+     "A great deal, as each colony was given its own steelworks",
+     "Nothing, as all spending in the colonies was against the law",
+     "Little, as colonies were expected to pay their own way",
+     "Most of its budget, as the army at home had been closed down"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Second World War weaken Britain's hold on its Empire?",
+    "options": [
+     "It left Britain richer, raised its prestige in Asia and ended nationalist movements",
+     "It left Britain in debt, damaged its prestige in Asia and strengthened nationalism",
+     "It moved the capital of the Empire to India, which then refused to give it back",
+     "It gave the Empire to the United States as payment for the use of its warships"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the fall of Singapore matter so much?",
+    "options": [
+     "About 80,000 troops surrendered to an Asian power, which broke the image of British strength",
+     "About 800 troops escaped to Australia, which proved that the British navy was still the best",
+     "It gave Germany a naval base in Asia, which cut Britain off from all contact with Canada",
+     "It ended the war in Asia, since Britain had no other colonies or troops in that region"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Atlantic Charter of 1941 say that encouraged nationalists?",
+    "options": [
+     "All colonies would be given to the United States after the war",
+     "All empires had to pay their subjects for the use of their land",
+     "All colonial soldiers would be given land and votes in Britain",
+     "All peoples had the right to choose their own form of government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Britain give up the Palestine mandate?",
+    "options": [
+     "Peace, profit, French pressure and full agreement between Jews and Arabs",
+     "The discovery of oil, which made Palestine too rich for Britain to control",
+     "Violence, cost, American pressure and no agreement between Jews and Arabs",
+     "A defeat by Egypt, which had occupied Palestine at the end of the war in 1945"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did popular culture show the Empire between the wars?",
+    "options": [
+     "Films, radio and adverts were banned from showing anything about the colonies",
+     "Films, radio broadcasts, exhibitions and adverts mostly showed it in a proud light",
+     "Books, songs and schools mostly called for an end to the Empire without delay",
+     "The Empire was shown only in newspapers that were printed for colonial officials"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Empire Marketing Board, set up in 1926?",
+    "options": [
+     "A body that used posters and films to encourage people to buy Empire goods",
+     "A body that sold colonies to companies that wanted to grow tea or rubber",
+     "A body that fixed the prices of all the goods that were sold in the colonies",
+     "A body that chose which colonies should be given their independence first"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did nationalism develop in Africa before 1945?",
+    "options": [
+     "Rapidly, so that most of the colonies had driven out the British by 1930",
+     "Not at all, as there were no schools, towns or newspapers anywhere in Africa",
+     "Only among white settlers, who wanted to join with Germany against Britain",
+     "Slowly, through educated groups, newspapers, unions and returning soldiers"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best argument that the war weakened the Raj?",
+    "options": [
+     "It destroyed the Indian Army, so that Britain had no soldiers left to keep order",
+     "It led the princes to join with Congress and to demand an end to British rule",
+     "It raised hopes, prices and national feeling, and showed how much Britain needed India",
+     "It ended trade between Britain and India, so that the two had no more shared interests"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best argument that the Second World War ended the Raj?",
+    "options": [
+     "It destroyed the Indian economy, so that the country was no longer worth controlling",
+     "It drained British money and will, armed Indian politics and weakened trust in officials",
+     "It allowed Bose's army to capture Delhi and to force the British to sign a surrender",
+     "It led the United Nations to order that Britain should give up the whole of its Empire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was the Empire stronger or weaker after the First World War?",
+    "options": [
+     "Larger than ever in size, but with fewer resources and more demands to meet",
+     "Smaller than ever in size, but richer and with no nationalist movements left",
+     "Unchanged in size and power, since it had taken no part in the peace settlement",
+     "Ended as a world power, since all of its colonies had been given to the League"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the Statute of Westminster a sign of strength or weakness?",
+    "options": [
+     "It was forced on Britain by war, and it led to an immediate break with all the Dominions",
+     "It gave Britain more control than ever before over the laws and taxes of the Dominions",
+     "It applied only to African colonies, and it was cancelled when the Depression had ended",
+     "It recognised what already existed and kept goodwill, though it ended formal control"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What best explains why nationalism was stronger in India than in Africa before 1945?",
+    "options": [
+     "India had been part of the Empire for a shorter time and had never had any British troops",
+     "India had no religious or regional divisions, while Africa was made up of many different peoples",
+     "India had an older national movement, a larger educated class and limited elected bodies",
+     "India had been promised independence in 1858, while Africa had been promised nothing at all"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far was British policy between the wars one of \"concession and control\"?",
+    "options": [
+     "Reforms gave away all power at once but kept British flags on public buildings",
+     "Reforms offered a share of power but kept the key matters in British hands",
+     "No reforms were made, since all protest was met only with military force",
+     "No control was kept, since the army had been brought home from every colony"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How important was economic weakness to imperial retreat by 1947?",
+    "options": [
+     "Very important: debts and shortages made it hard to pay for troops in India and Palestine",
+     "Of no importance: Britain was richer in 1947 than it had been at any time since 1914",
+     "Important only in Canada: Britain could not afford the cost of its border with America",
+     "Harmful to nationalists: Britain spent more on the Empire because it had less at home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the best judgement on the impact of the Second World War?",
+    "options": [
+     "It had no impact, since the date of independence for India had been fixed in 1919",
+     "It stopped all change, since nationalists had lost support by fighting for Japan",
+     "It began all change, since there had been no nationalist movements before 1939",
+     "It sped up changes that had begun earlier and turned a slow retreat into a quick one"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should the policy of imperial preference be judged?",
+    "options": [
+     "It made Britain the richest country in the world again by the end of the 1930s",
+     "It ruined the trade of the Dominions, which all left the Empire as a result of it",
+     "It gave some shelter in the Depression but could not restore Britain's economic lead",
+     "It had been in force since 1846, and so it brought no change in the pattern of trade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on 1914 to 1947 is best supported?",
+    "options": [
+     "War made the Empire smaller and then stronger, while nationalists slowly lost their support",
+     "War enlarged the Empire and then exhausted it, while nationalists turned weakness into retreat",
+     "War had little effect, while the Empire was given up freely as the result of a long-term plan",
+     "War ended the Empire in 1918, and what was left was only a loose group of trading partners"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "1J.4": {
+  "name": "British Empire: The Winds of Change, 1947–67",
+  "green": [
+   {
+    "q": "What does \"decolonisation\" mean?",
+    "options": [
+     "The process by which settlers took over new lands",
+     "The sale of colonies by one European power to another",
+     "The movement of people from Britain to the Dominions",
+     "The process by which colonies became independent"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which African colony became independent as Ghana in 1957?",
+    "options": [
+     "Nigeria",
+     "Kenya",
+     "The Gold Coast",
+     "Uganda"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led Ghana to independence?",
+    "options": [
+     "Jomo Kenyatta",
+     "Kwame Nkrumah",
+     "Julius Nyerere",
+     "Nnamdi Azikiwe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Egyptian leader took over the Suez Canal Company in July 1956?",
+    "options": [
+     "Gamal Abdel Nasser",
+     "King Farouk",
+     "Anwar Sadat",
+     "Saad Zaghlul"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which British Prime Minister resigned after the Suez Crisis?",
+    "options": [
+     "Harold Macmillan",
+     "Clement Attlee",
+     "Winston Churchill",
+     "Anthony Eden"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which countries joined Britain in the attack on Egypt in 1956?",
+    "options": [
+     "The USA and Canada",
+     "India and Pakistan",
+     "France and Israel",
+     "Turkey and Iraq"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who made the \"wind of change\" speech in 1960?",
+    "options": [
+     "Harold Wilson",
+     "Harold Macmillan",
+     "Anthony Eden",
+     "Iain Macleod"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which city was the main \"wind of change\" speech given?",
+    "options": [
+     "Cape Town",
+     "London",
+     "Nairobi",
+     "New Delhi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which colony did the Mau Mau revolt take place?",
+    "options": [
+     "Malaya",
+     "Cyprus",
+     "Ghana",
+     "Kenya"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which people made up most of the Mau Mau fighters?",
+    "options": [
+     "The Asante",
+     "The Yoruba",
+     "The Kikuyu",
+     "The Zulu"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was imprisoned as a supposed Mau Mau leader and later led Kenya?",
+    "options": [
+     "Dedan Kimathi",
+     "Jomo Kenyatta",
+     "Kenneth Kaunda",
+     "Hastings Banda"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which colony did Britain fight Communist rebels from 1948 to 1960?",
+    "options": [
+     "Malaya",
+     "Burma",
+     "Hong Kong",
+     "Ceylon"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who declared Rhodesia independent without British consent in 1965?",
+    "options": [
+     "Roy Welensky",
+     "Hendrik Verwoerd",
+     "Joshua Nkomo",
+     "Ian Smith"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does UDI stand for?",
+    "options": [
+     "United Dominions of India",
+     "Union for the Defence of Industry",
+     "Unilateral Declaration of Independence",
+     "Universal Demand for Integration"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which ship brought West Indian migrants to Tilbury in June 1948?",
+    "options": [
+     "The Queen Mary",
+     "The Empire Windrush",
+     "The Mayflower",
+     "The Ark Royal"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Colonial Secretary sped up independence in Africa from 1959 to 1961?",
+    "options": [
+     "Iain Macleod",
+     "Joseph Chamberlain",
+     "Alan Lennox-Boyd",
+     "Ernest Bevin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which African country, the largest in population, became independent in 1960?",
+    "options": [
+     "Kenya",
+     "Zambia",
+     "Sierra Leone",
+     "Nigeria"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which Mediterranean island did EOKA fight the British?",
+    "options": [
+     "Malta",
+     "Crete",
+     "Cyprus",
+     "Sicily"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which law of 1962 limited migration to Britain?",
+    "options": [
+     "The British Nationality Act",
+     "The Commonwealth Immigrants Act",
+     "The Race Relations Act",
+     "The Colonial Welfare Act"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country left the Commonwealth in 1961 because of criticism of apartheid?",
+    "options": [
+     "South Africa",
+     "Rhodesia",
+     "Ghana",
+     "India"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Britain hold on to much of its Empire after 1947?",
+    "options": [
+     "Colonies such as India had asked it to stay, and the United Nations had voted against independence",
+     "It had no debts, and ministers wanted to spend their extra money on new schools in every colony",
+     "It had just won new land in Africa, and ministers planned to move the capital there after the war",
+     "Colonies such as Malaya earned dollars, and ministers believed that Britain was still a world power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the idea behind colonial development after 1945?",
+    "options": [
+     "To close down all farms and mines so that the people would move to Britain",
+     "To give each colony the same income and services as people had in London",
+     "To raise output and welfare in ways that would also help Britain's recovery",
+     "To prepare all of the colonies for union with the United States by 1950"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Groundnut Scheme become a symbol of failure?",
+    "options": [
+     "It made so much profit in Ghana that it caused the riots of 1948",
+     "It cost about £36 million in Tanganyika and produced very little",
+     "It was a secret weapon that was used against the rebels in Malaya",
+     "It was a school for farmers that no one in Kenya wished to attend"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the riots in Accra in 1948 matter?",
+    "options": [
+     "They pushed Britain to speed up reform in the Gold Coast",
+     "They led Britain to give up the whole of West Africa at once",
+     "They forced Nkrumah to leave politics and to move to Kenya",
+     "They persuaded settlers to take control of the government"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Britain fight in Malaya?",
+    "options": [
+     "It wanted to protect the Suez Canal and to stop Nasser",
+     "It wanted to keep India and to stop the Muslim League",
+     "It wanted to win back Singapore, which was held by Japan",
+     "It wanted to protect rubber and tin and to stop Communism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What methods were used against the rebels in Malaya?",
+    "options": [
+     "Dropping nuclear weapons, closing the ports and refusing to talk about any form of independence",
+     "Giving the country to the Communists in the north and keeping only the city of Singapore",
+     "Moving villagers to guarded settlements, winning \"hearts and minds\" and promising independence",
+     "Bringing in Japanese troops, ending elections and sending all Chinese people back to China"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the main causes of the Mau Mau revolt?",
+    "options": [
+     "A quarrel over the canal, high wages, new schools and the end of white settlement",
+     "Loss of land to white settlers, poverty, low wages and lack of political rights",
+     "Support for Communism in China, the price of rubber and the arrival of the Japanese",
+     "Anger at the return of slavery, the closing of mines and a ban on all churches"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Britain respond to Mau Mau?",
+    "options": [
+     "With a state of emergency, mass detention, executions and forced villages",
+     "With immediate independence, free land, elections and payments to families",
+     "With a peace treaty signed by Kenyatta in the first month of the rising",
+     "With a United Nations force that took over the government of the colony"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Hola Camp scandal of 1959?",
+    "options": [
+     "Eleven British soldiers deserted and joined the side of the rebels",
+     "Eleven settlers were found to have stolen money from the government",
+     "Eleven ministers had visited the camp and praised it in Parliament",
+     "Eleven prisoners were beaten to death, and officials tried to hide it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Nasser take over the canal company in 1956?",
+    "options": [
+     "To stop Israel from building a new canal after France had given it the money",
+     "To force the Soviet Union to leave Egypt after it had refused to sell weapons",
+     "To pay for the Aswan High Dam after the USA and Britain withdrew their loans",
+     "To please the British, who had asked him to take over the costs of running it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Britain have to withdraw from Suez?",
+    "options": [
+     "A clear military defeat, a shortage of soldiers and an order from the French and Israelis",
+     "American financial pressure, a falling pound and criticism from the UN and the Commonwealth",
+     "A general strike at home, the death of Eden and a new revolt in India against the invasion",
+     "A promise from Nasser to return the canal, a new trade deal and an attack by the Soviet army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Suez show about Britain?",
+    "options": [
+     "It could no longer act as a great power without American support",
+     "It could still act alone and win any war that it chose to fight",
+     "It had lost interest in the Middle East and had no oil supplies",
+     "It had the strongest economy and currency in the western world"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did decolonisation in Africa speed up after 1959?",
+    "options": [
+     "New wealth, a lack of nationalists, French expansion and Macmillan's wish for new wars",
+     "An order by the Queen, a Soviet invasion of Kenya and the collapse of the Commonwealth",
+     "A vote by British settlers, who had asked Macmillan to send them all home to Britain",
+     "Cost, nationalism, Hola, French withdrawal and Macmillan's wish to avoid colonial wars"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Central African Federation of 1953 to 1963?",
+    "options": [
+     "A union of Kenya, Uganda and Tanganyika, which Africans had asked for since 1945",
+     "A trade agreement between Ghana, Nigeria and France, which settlers had opposed",
+     "A union of the two Rhodesias and Nyasaland, which Africans opposed as settler rule",
+     "A military alliance of all African states, which was led by South Africa and Egypt"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Rhodesia such a problem for Harold Wilson?",
+    "options": [
+     "African nationalists refused independence, and the settlers wanted to go home",
+     "White settlers refused majority rule, and sanctions failed to bring them down",
+     "It had joined the Soviet side in the Cold War, and the USA wanted to invade it",
+     "It had refused to trade with South Africa, and British firms there had closed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"New Commonwealth\"?",
+    "options": [
+     "The newly independent states of Asia, Africa and the Caribbean that chose to stay linked",
+     "The group of colonies that had been set up in Antarctica and the South Atlantic after 1945",
+     "A political party in Britain that wanted the Empire to be brought back by force",
+     "The name of the parliament in London in which all former colonies had equal seats"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did people from the Commonwealth migrate to Britain after 1948?",
+    "options": [
+     "Britain had ordered them to come, and the Act of 1948 closed their own countries",
+     "They had been promised land, and the Act of 1948 gave each family a free farm",
+     "They were soldiers, and the Act of 1948 required them to live in army barracks",
+     "Britain needed workers, and the Act of 1948 let them settle there as citizens"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did some people in Britain react to migration?",
+    "options": [
+     "There was complete acceptance, and no laws on the subject were ever needed",
+     "There was no reaction, as all of the migrants went to live in the countryside",
+     "There was prejudice in housing and jobs, and riots in Notting Hill in 1958",
+     "There was a general strike, which forced the government to resign in 1958"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the end of Empire affect British trade?",
+    "options": [
+     "Links ended at once, and Britain refused to trade with any of the countries that had left",
+     "Links lasted, but trade shifted towards Europe, and Britain applied to join the EEC in 1961",
+     "Trade with former colonies doubled each year, and Britain had no interest in joining the EEC",
+     "Trade moved to the Soviet Union, which had taken over the ports of the former British colonies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Britain announce withdrawal from \"east of Suez\" in the late 1960s?",
+    "options": [
+     "The economy was weak and defence costs were too high",
+     "The Cold War had ended and there were no threats left",
+     "Singapore had asked Britain to send many more troops",
+     "The Suez Canal had been closed to British ships for ever"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "What best explains the speed of decolonisation after 1957?",
+    "options": [
+     "Nationalist pressure had ended, so that Britain could leave without fear of any violence",
+     "British voters had forced each government to leave by voting for anti-colonial parties",
+     "The United States had bought the colonies and had fixed a date for each to be given up",
+     "Nationalist pressure met a British government that judged the cost of staying to be too high"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was Suez the cause of decolonisation?",
+    "options": [
+     "It was the only cause, since no colony had asked for or been promised independence before 1956",
+     "It had no effect at all, since the British public was never told that the invasion had failed",
+     "It exposed weakness and hurt prestige, but independence was already planned for some colonies",
+     "It delayed the process, since Britain took back both India and Ghana in order to show its power"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far was British withdrawal peaceful?",
+    "options": [
+     "Always orderly, as no British soldiers were used in any colony after 1947",
+     "Often orderly in West Africa, but violent in Kenya, Cyprus, Malaya and Aden",
+     "Always violent, as each colony won its freedom only after a long civil war",
+     "Orderly in Kenya and Malaya, but there was a long war in Ghana and Nigeria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was independence harder in colonies with many white settlers?",
+    "options": [
+     "Settlers held the best land and power and resisted majority rule",
+     "Settlers wanted majority rule, but African leaders were against it",
+     "Settlers were all citizens of France and refused to obey London",
+     "Settlers had already left, so that nobody was able to run elections"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is the best judgement on Macmillan's role?",
+    "options": [
+     "He opposed the change and used force to keep every colony within the Empire",
+     "He began the change alone and gave independence to India as his first act",
+     "He had no role, since colonial policy was decided by the Commonwealth leaders",
+     "He did not begin the change, but he accepted it and moved quickly to manage it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How important were nationalist leaders to the end of Empire?",
+    "options": [
+     "They had little support and were chosen for the task by British governors",
+     "They were important only in India, since Africa had no nationalist parties",
+     "They gave protest organisation and a voice that Britain could bargain with",
+     "They delayed independence, since most of them wanted to stay in the Empire"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the Commonwealth show about the legacy of Empire?",
+    "options": [
+     "It allowed Britain to control the foreign policy of all its former colonies after 1960",
+     "Ties of language, trade and sport lasted, but it did not give Britain back its old power",
+     "It broke up within a few years, so that no ties of any kind were left by the year 1967",
+     "It was led by South Africa and Rhodesia, which stayed members until the very end"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Cold War affect decolonisation?",
+    "options": [
+     "It made the USA press for change but also support Britain where Communism was feared",
+     "It had no effect, since neither the USA nor the USSR took any interest in the colonies",
+     "It made Britain give every colony to the USSR in order to avoid a war in Europe",
+     "It ended decolonisation, since the USA had asked Britain to take back its old colonies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How deeply did the loss of Empire affect the British public?",
+    "options": [
+     "There was a revolution, in which crowds demanded that the colonies should be taken back",
+     "There was no awareness at all, since the news was kept from newspapers and from television",
+     "There was great joy, since every household was given a share of the money that was saved",
+     "There was some regret and argument, but most people were more concerned with life at home"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on 1947 to 1967 is best supported?",
+    "options": [
+     "The Empire ended slowly and exactly as planned, through a timetable that had been drawn up in 1947",
+     "The Empire did not end, since almost all of its colonies were still ruled from London in the year 1967",
+     "The Empire ended faster than anyone had planned, through pressure, weakness and calculation together",
+     "The Empire ended through defeat in a single war, after which all of its colonies were lost in one day"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "1K.1": {
   "name": "USA: The Gilded Age, 1865–90",
   "green": [
