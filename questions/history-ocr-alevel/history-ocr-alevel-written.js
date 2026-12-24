@@ -7414,6 +7414,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y214.1": {
+  "green": [
+   {
+    "q": "Outline two terms of the Charter of 1814.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Two Chambers\n• Equality\n• Religion\n• Land sales kept\n• King's powers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two problems that faced Louis XVIII.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Defeat\n• Ultras\n• Bonapartists\n• Indemnity\n• Occupation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two policies of Charles X that caused opposition.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Émigrés\n• Sacrilege\n• Press\n• National Guard\n• Coronation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events from March to August 1830.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 221\n• Dissolution\n• Algiers\n• Election\n• Ordinances\n• Barricades\n• Abdication",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Ultras were a problem for Louis XVIII.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• White Terror\n• Chamber of 1815\n• Artois\n• Demands\n• 1820",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the murder of the Duc de Berry was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Heir\n• Decazes falls\n• Double Vote\n• Press\n• Ultras",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles X was crowned at Reims.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Divine right\n• Tradition\n• Church\n• Break with 1789\n• Image",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charles X issued the Ordinances of St Cloud.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Elections\n• Article 14\n• Belief\n• Algiers\n• Polignac",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Restoration monarchy failed because of the personality of Charles X.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: views, Polignac, Ordinances\n• Against: economy, liberals, Charter, Ultras\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater problem for the restored monarchy?\n(i) (i) The Ultras\n(ii) (ii) The liberals\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) White Terror, 1815, Charles\n• (ii) press, elections, 221\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y214.2": {
+  "green": [
+   {
+    "q": "Outline two groups that opposed Louis Philippe.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Legitimists\n• Republicans\n• Bonapartists\n• Socialists\n• Liberals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two foreign policy issues that faced Louis Philippe.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Belgium\n• Mehmet Ali\n• Tahiti\n• Spanish marriages\n• Algeria",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two social problems in France in the 1840s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Slums\n• Low pay\n• Child labour\n• Disease\n• Bread prices",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events of 1848 in France.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Banquet ban\n• Shooting\n• Abdication\n• Workshops\n• Elections\n• June Days\n• December",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Louis Philippe became king in 1830.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lafayette\n• Liberals\n• Fear of republic\n• Family\n• Charter",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there were revolts in the 1830s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lyon\n• Republicans\n• Wages\n• Disappointment\n• Press",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Guizot was unpopular.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Vote\n• Corruption\n• Britain\n• Coldness\n• Workers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Provisional Government lost support by June 1848.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tax\n• Workshops\n• Rural vote\n• Fear\n• Closure",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Louis Philippe's own failings were the main reason for the fall of the July Monarchy.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: refusal of reform, Guizot, image\n• Against: economy, opposition, narrow base\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to weaken the July Monarchy?\n(i) (i) Its foreign policy\n(ii) (ii) Its refusal to widen the vote\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) 1840, Spanish marriages\n• (ii) banquets, middle class lost\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y214.3": {
+  "green": [
+   {
+    "q": "Outline two reasons why Louis Napoleon won the election of 1848.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Name\n• Order\n• Peasants\n• Weak rivals\n• Support of right",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the constitution of 1852.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Emperor's power\n• Council of State\n• Chamber\n• Senate\n• Plebiscite",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two changes made to Paris under Haussmann.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Boulevards\n• Sewers\n• Water\n• Parks\n• Railway stations",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps from the authoritarian to the Liberal Empire.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1860\n• 1861\n• 1864\n• 1867\n• 1868\n• 1869\n• 1870",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Louis Napoleon carried out the coup of 1851.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Term\n• Assembly\n• Ambition\n• Debts\n• Fear of 1852",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the economy grew under Napoleon III.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Railways\n• Banks\n• Building\n• Trade\n• Confidence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why opposition grew in the 1860s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Italy\n• Trade\n• Mexico\n• Cities\n• Press",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Napoleon III gave workers the right to strike.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Support\n• Ideas\n• Ollivier\n• Unrest\n• Balance to middle class",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Napoleon III's domestic policies were successful in the years 1852 to 1870.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: growth, Paris, order, 1870 vote\n• Against: cities, debts, opposition, army\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater achievement of Napoleon III at home?\n(i) (i) The rebuilding of Paris\n(ii) (ii) The growth of the railways\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) health, jobs, image, cost\n• (ii) markets, industry, whole country\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y214.4": {
+  "green": [
+   {
+    "q": "Outline two aims of Napoleon III in foreign policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Glory\n• Revise 1815\n• Nationalities\n• Britain\n• Catholics",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Italian war of 1859 for France.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Nice\n• Savoy\n• Catholic anger\n• British distrust\n• New Italy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the failure in Mexico.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Resistance\n• Cost\n• USA\n• Distance\n• Maximilian",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three wars and expeditions of the years 1849 to 1870.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Rome\n• Crimea\n• Italy\n• China\n• Mexico\n• Indochina\n• Prussia",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why France joined Britain in the Crimean War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Russia\n• Holy places\n• Britain\n• 1815\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Napoleon III helped Piedmont in 1859.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Orsini\n• Ideas\n• Austria\n• Land\n• Glory",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Napoleon III gained nothing from the war of 1866.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Short war\n• Neutrality\n• Army\n• Bismarck\n• Illness",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why France declared war on Prussia in July 1870.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Spain\n• Gramont\n• Ems\n• Opinion\n• Confidence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Napoleon III's foreign policy failed because of his own mistakes.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Mexico, 1866, 1870\n• Against: Bismarck, Cavour, army, opinion\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to damage Napoleon III's position?\n(i) (i) Intervention in Italy\n(ii) (ii) Intervention in Mexico\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Catholics, Britain, Austria\n• (ii) cost, humiliation, troops away\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y215.1": {
   "green": [
    {

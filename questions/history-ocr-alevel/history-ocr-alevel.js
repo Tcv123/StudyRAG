@@ -48359,6 +48359,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y214.1": {
+  "name": "France: The Reigns of Louis XVIII and Charles X, 1814–30",
+  "green": [
+   {
+    "q": "Who became King of France in 1814?",
+    "options": [
+     "Charles X",
+     "Louis Philippe",
+     "Napoleon II",
+     "Louis XVIII"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What relation was Louis XVIII to Louis XVI?",
+    "options": [
+     "Son",
+     "Cousin",
+     "Brother",
+     "Uncle"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Charter of 1814?",
+    "options": [
+     "A peace treaty with the Allies",
+     "A constitution granted by the king",
+     "A list of taxes on land",
+     "A law that ended the monarchy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the \"Hundred Days\"?",
+    "options": [
+     "Napoleon's return to power in 1815",
+     "The first months of Charles X's reign",
+     "The siege of Paris by the Allies in 1814",
+     "The time taken to write the Charter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which battle was Napoleon finally defeated in June 1815?",
+    "options": [
+     "Leipzig",
+     "Austerlitz",
+     "Borodino",
+     "Waterloo"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"White Terror\"?",
+    "options": [
+     "Republican attacks on priests and nobles in the west of France",
+     "A period of heavy snow and hunger during the winter of 1816",
+     "Royalist attacks on former supporters of Napoleon and the Revolution",
+     "A campaign against bandits led by the army in the Alps"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who were the Ultras?",
+    "options": [
+     "Extreme republicans who wanted to bring back the guillotine",
+     "Extreme royalists who wanted to restore the power of nobles and Church",
+     "Moderate liberals who had written most of the Charter",
+     "Former soldiers who wanted Napoleon's son as emperor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the name given to the Ultra-dominated Chamber elected in 1815?",
+    "options": [
+     "The Chambre Introuvable",
+     "The Long Parliament",
+     "The Third Estate",
+     "The National Convention"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the government from 1815 to 1818 and arranged the end of the occupation?",
+    "options": [
+     "The Prince de Polignac",
+     "Joseph de Villèle",
+     "Jacques Laffitte",
+     "The Duc de Richelieu"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which minister and favourite of Louis XVIII followed moderate policies until 1820?",
+    "options": [
+     "Villèle",
+     "Polignac",
+     "Decazes",
+     "Guizot"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whose murder in February 1820 brought the Ultras back to influence?",
+    "options": [
+     "The Duc d'Orléans",
+     "The Duc de Berry",
+     "Marshal Ney",
+     "Benjamin Constant"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was chief minister from 1821 to 1828?",
+    "options": [
+     "Joseph de Villèle",
+     "Élie Decazes",
+     "François Guizot",
+     "Adolphe Thiers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "To which country did a French army march in 1823 to restore the king's power?",
+    "options": [
+     "Italy",
+     "Greece",
+     "Belgium",
+     "Spain"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When did Charles X become king?",
+    "options": [
+     "1815",
+     "1820",
+     "1824",
+     "1830"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where was Charles X crowned in an old-style ceremony in 1825?",
+    "options": [
+     "Versailles",
+     "Reims",
+     "Paris",
+     "Orléans"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the law of 1825 on émigrés do?",
+    "options": [
+     "Paid them for land lost in the Revolution",
+     "Sent them back to live in Britain",
+     "Took away their titles and pensions",
+     "Forced them to serve in the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which place in North Africa did French troops capture in July 1830?",
+    "options": [
+     "Tunis",
+     "Cairo",
+     "Tripoli",
+     "Algiers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which unpopular friend of Charles X became chief minister in August 1829?",
+    "options": [
+     "Martignac",
+     "Lafayette",
+     "Prince de Polignac",
+     "Casimir Périer"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the \"221\"?",
+    "options": [
+     "Nobles who received land from Charles X at his coronation",
+     "Deputies who voted against the king's ministers in March 1830",
+     "Rebels who were killed in Paris during the July Days",
+     "Articles of the Charter that dealt with the powers of the king"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the days of 27 to 29 July 1830 later called?",
+    "options": [
+     "The Three Glorious Days",
+     "The June Days",
+     "The Hundred Days",
+     "The Bloody Week"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What did the legacy of the Revolution mean for the restored king?",
+    "options": [
+     "He had to accept a republic, the end of private property and the rule of the Paris crowds",
+     "He was able to undo every change since 1789, since nobody wished to defend them",
+     "He was able to rule from Vienna, since the Allies had taken over the government",
+     "He had to accept equality before the law, the sale of Church land and the Napoleonic Code"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Charter share power?",
+    "options": [
+     "The people chose the king, and he had to obey a single elected Chamber",
+     "The Church ruled with the king, and there were no Chambers at all",
+     "The king kept wide powers, but taxes and laws needed two Chambers",
+     "The army chose the ministers, and the Chambers met only in wartime"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How narrow was the vote under the Charter?",
+    "options": [
+     "About 9 million men could vote, but only for local councils",
+     "Under 100,000 rich men out of about 30 million people could vote",
+     "All men over 21 could vote, but the results were never published",
+     "Only nobles could vote, and there were fewer than 500 of them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were the terms of peace harsher in 1815 than in 1814?",
+    "options": [
+     "Many people in France had rallied to Napoleon when he returned",
+     "Louis XVIII had refused to come back to Paris after Waterloo",
+     "France had won at Waterloo and the Allies wanted revenge for it",
+     "The Ultras had asked the Allies to punish the whole country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the second Treaty of Paris impose?",
+    "options": [
+     "The loss of Alsace and the crowning of a British prince",
+     "The end of the French army and a new capital at Lyon",
+     "A ban on all trade with Britain and with the Low Countries",
+     "A payment of 700 million francs and an army of occupation"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Louis XVIII dissolve the Chambre Introuvable in 1816?",
+    "options": [
+     "Its liberal demands threatened to end the monarchy and the Church",
+     "It had refused to pay for his coronation and had left Paris in protest",
+     "Its extreme demands threatened peace and the settlement he had accepted",
+     "It had voted to bring back Napoleon and to make war on the Allies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Richelieu achieve in 1818?",
+    "options": [
+     "The Allied army doubled, and France was shut out of all congresses",
+     "The Allied army left early, and France rejoined the great powers",
+     "France won back Belgium, and the Rhine became its frontier again",
+     "The Ultras were banned, and the vote was given to all taxpayers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the electoral law of 1820, the \"Law of the Double Vote\", do?",
+    "options": [
+     "It gave the richest quarter of voters a second vote",
+     "It gave each married man a second vote for his wife",
+     "It gave Paris twice as many deputies as other cities",
+     "It gave voters a chance to vote again a year later"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Villèle strengthen the regime?",
+    "options": [
+     "He gave up the budget, freed the press and refused to hold elections",
+     "He fought a long war with Britain and paid for it by selling Algeria",
+     "He joined the liberals and gave the vote to shopkeepers and farmers",
+     "He balanced the budget, controlled the press and managed elections"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Charles X see his role as king?",
+    "options": [
+     "As a servant of the people who should obey the elected Chamber",
+     "As a general who should win back all of Napoleon's conquests",
+     "As a ruler chosen by God who should govern and not only reign",
+     "As a figurehead who should leave politics to his ministers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Law of Sacrilege of 1825 cause alarm?",
+    "options": [
+     "It set heavy taxes on churches and seemed to restore the anti-Christian policy of 1793",
+     "It set the death penalty for insulting the sacred bread and seemed to restore Church power",
+     "It let Protestants preach in Catholic churches and seemed to end the privileges of the Pope",
+     "It closed all Catholic schools and seemed to hand education to the followers of Voltaire"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the payment to émigrés disliked?",
+    "options": [
+     "It was partly paid for by lowering the interest that investors received",
+     "It was partly paid for by taking land back from peasants by force",
+     "It was paid only to foreigners who had never lived in France before",
+     "It was paid to Bonapartists who had fought against the king at Waterloo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the National Guard of Paris dissolved in 1827?",
+    "options": [
+     "Some of its men had fired upon the king and wounded his grandson",
+     "It had refused to march to Spain and had joined the rebels there",
+     "It had grown too costly and was replaced by a guard of priests",
+     "Some of its men had shouted against the ministers at a royal review"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What economic problems helped to cause unrest from 1827?",
+    "options": [
+     "Good harvests, cheap bread, high wages and few workers",
+     "A trade war with Russia, a new land tax and a gold rush",
+     "Bad harvests, dear bread, bank failures and lost jobs",
+     "A plague among cattle, the loss of Algeria and high rents"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Charles appoint Polignac?",
+    "options": [
+     "He wanted a liberal who could win over the Chamber and the newspapers",
+     "He wanted a minister who shared his views, whatever the Chamber thought",
+     "He was forced to do so by the voters, who had chosen him in an election",
+     "He was advised to do so by Louis Philippe, who hoped to calm the liberals"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the election of July 1830 show?",
+    "options": [
+     "The opposition had grown to about 274, in spite of royal pressure",
+     "The Ultras had gained a large majority, helped by the news from Algiers",
+     "Most voters had stayed at home, since they trusted the king to rule well",
+     "The republicans had won every seat, since the vote had been widened"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Ordinances of St Cloud do?",
+    "options": [
+     "They restored press freedom, gave power to the Chamber and widened the vote",
+     "They declared war on Britain, called up the army and raised a tax on bread",
+     "They gave land to the Church, closed the banks and moved the king to Reims",
+     "They ended press freedom, dissolved the new Chamber and cut the electorate"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the revolution succeed so quickly?",
+    "options": [
+     "The whole army was in Paris, but it had joined the rebels before the Ordinances",
+     "The British had landed at Calais, and the king had left before any fighting began",
+     "Few troops were in Paris, many would not fire and barricades filled the streets",
+     "The Pope had called on Catholics to rise, and priests led the crowds to the palace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did France not become a republic in 1830?",
+    "options": [
+     "Workers had voted for a king, and the republicans had all been sent to Algeria",
+     "Liberal leaders feared disorder and war, and Lafayette backed Louis Philippe",
+     "Charles had already named Louis Philippe as his son and rightful heir in 1829",
+     "The Allies had an army in Paris, and they had chosen the next ruler of France"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who made up most of the fighters in July 1830?",
+    "options": [
+     "Craftsmen and skilled workers of Paris",
+     "Peasants from the west of France",
+     "Bankers and rich landowners",
+     "Priests and students from the south"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best judgement on Louis XVIII?",
+    "options": [
+     "He tried to restore the old order in full and was driven from his throne by a popular rising",
+     "He was a convinced democrat, whose wish to widen the vote had been blocked only by the Allies",
+     "He was the prisoner of Napoleon's followers, who had chosen his ministers and written his laws",
+     "He steered a careful middle way and died on the throne, though the Ultras were gaining by the end"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the Restoration bound to fail?",
+    "options": [
+     "Yes, the French people had refused to accept any king from the day that Louis XVIII arrived",
+     "No, because Charles X was more popular in 1830 than Louis XVIII had been at any time",
+     "No, the Charter could have worked, but it depended on a king who respected its spirit",
+     "Yes, because the Charter had given all power to the Chamber and none to the monarch"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far was Charles X to blame for his own fall?",
+    "options": [
+     "Not at all, since he had followed the wishes of the Chamber until the day of the revolution",
+     "Largely, since he chose confrontation, though economic distress gave his enemies a crowd",
+     "Largely, since he had led the attack on the Paris crowds in person and killed the leaders",
+     "Not at all, since he had handed the throne to his grandson before the Ordinances appeared"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the most dangerous problem that faced Louis XVIII in 1815?",
+    "options": [
+     "A country divided between those who had gained and those who had lost by the Revolution",
+     "A country united against him, because every group in France had wanted a republic",
+     "A foreign king in Paris, because the Tsar had claimed the French throne for himself",
+     "A lack of any laws, because the Code and all the courts had been closed by the Allies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Were the policies of Charles X really so different from those of his brother's last years?",
+    "options": [
+     "They were the exact opposite, because Charles had dismissed Villèle and brought back Decazes in 1824",
+     "They were the same in all ways, because Louis XVIII had also issued the Ordinances and dissolved the Guard",
+     "They were more liberal, because Charles had given the vote to peasants and allowed all newspapers to print",
+     "Many began under Villèle before 1824, but Charles's open sympathy with Ultras made them look like a plan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How important was religion as a cause of opposition to Charles X?",
+    "options": [
+     "It was the only cause, since the crowds in July 1830 had been led by Protestant ministers from the south",
+     "It was of no importance, since Charles had kept priests out of education and away from his court",
+     "It mattered as a symbol, since middle-class liberals feared that the Church wanted its old power back",
+     "It was a help to him, since most liberals admired the bishops and wanted more Church schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which matters more in explaining July 1830: the Ordinances or the economy?",
+    "options": [
+     "The economy alone, because the crowds had not heard of the Ordinances until several weeks later",
+     "The Ordinances turned political anger into revolt, while hardship explains who was ready to fight",
+     "The Ordinances alone, because bread was cheap and wages were high throughout the summer of 1830",
+     "Neither, because the revolution was started by the British to stop the French conquest of Algiers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How successful was the foreign policy of the Restoration?",
+    "options": [
+     "It regained respect in Spain and Algiers, but brought the kings little lasting popularity",
+     "It lost all of France's land in Europe, but brought the kings a great deal of popularity",
+     "It failed entirely, because France was not allowed to send troops abroad until the year 1830",
+     "It succeeded so well that France had recovered the whole of Napoleon's empire by 1827"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How revolutionary was the revolution of 1830?",
+    "options": [
+     "It ended the monarchy and gave power to the workers, who held it until the reign of Napoleon III",
+     "It brought back the constitution of 1793, with votes for all men and a law to fix prices",
+     "It changed nothing, because Charles X stayed on the throne with Polignac as his minister",
+     "It changed the king and widened the vote a little, but left the same wealthy class in charge"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the years 1814 to 1830 is best supported?",
+    "options": [
+     "A hated system imposed by foreigners was ended by the first election in which people could vote",
+     "A strong monarchy was brought down by a small plot, although nearly everybody had supported it",
+     "A compromise that had real chances was broken when a king tried to rule against the political nation",
+     "A long war at home between two royal brothers was ended when the Allies returned to Paris in 1830"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y214.2": {
+  "name": "France: Louis Philippe and the 1848 Revolution",
+  "green": [
+   {
+    "q": "What title did Louis Philippe take in 1830?",
+    "options": [
+     "King of the French",
+     "King of France and Navarre",
+     "Emperor of the French",
+     "Regent of France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "To which branch of the royal family did Louis Philippe belong?",
+    "options": [
+     "Bourbon-Parma",
+     "Bonaparte",
+     "Valois",
+     "Orléans"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What nickname was given to Louis Philippe?",
+    "options": [
+     "The Sun King",
+     "The Iron King",
+     "The Citizen King",
+     "The Sea-Green King"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which flag was restored in 1830?",
+    "options": [
+     "The white flag of the Bourbons",
+     "The tricolour",
+     "The red flag",
+     "The golden lily"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which city did silk workers rise in 1831 and 1834?",
+    "options": [
+     "Lyon",
+     "Marseille",
+     "Rouen",
+     "Bordeaux"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the most important minister from 1840 to 1848?",
+    "options": [
+     "Adolphe Thiers",
+     "Casimir Périer",
+     "Odilon Barrot",
+     "François Guizot"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which advice is linked with Guizot when people asked for the vote?",
+    "options": [
+     "\"Go home\"",
+     "\"Trust in God\"",
+     "\"Get rich\"",
+     "\"Join the army\""
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which new kingdom did France and Britain help to secure in the 1830s?",
+    "options": [
+     "Greece",
+     "Belgium",
+     "Poland",
+     "Italy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which ruler of Egypt did France support in the crisis of 1839 to 1841?",
+    "options": [
+     "Mehmet Ali",
+     "Abdul Hamid",
+     "Ibrahim Bey",
+     "Sultan Mahmud"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which island in the Pacific led to a quarrel with Britain in 1843 to 1844?",
+    "options": [
+     "Fiji",
+     "New Caledonia",
+     "Hawaii",
+     "Tahiti"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What caused a breach with Britain in 1846?",
+    "options": [
+     "The Belgian throne",
+     "The Corn Laws",
+     "The Spanish marriages",
+     "The Suez Canal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which law of 1833 required each commune to have a primary school?",
+    "options": [
+     "Falloux's Law",
+     "Guizot's Law",
+     "Ferry's Law",
+     "Thiers's Law"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which law of 1841 dealt with work in factories?",
+    "options": [
+     "A child labour law",
+     "A ten-hour law for all",
+     "A law on trade unions",
+     "A minimum wage law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which socialist wrote about \"the organisation of labour\"?",
+    "options": [
+     "François Guizot",
+     "Lafayette",
+     "Alphonse de Lamartine",
+     "Louis Blanc"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who tried to seize power at Strasbourg in 1836 and Boulogne in 1840?",
+    "options": [
+     "Louis Blanc",
+     "The Comte de Chambord",
+     "Louis Napoleon",
+     "Marshal Soult"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whose remains were brought back to Paris in 1840?",
+    "options": [
+     "Louis XVI's",
+     "Napoleon I's",
+     "Robespierre's",
+     "Voltaire's"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the \"banquets\" of 1847 to 1848?",
+    "options": [
+     "Dinners at which speakers called for reform",
+     "Meals given by the king to the poor of Paris",
+     "Feasts held to celebrate the conquest of Algeria",
+     "Meetings of the Cabinet in the king's palace"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which month of 1848 did Louis Philippe abdicate?",
+    "options": [
+     "June",
+     "December",
+     "August",
+     "February"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which poet was a leader of the Provisional Government in 1848?",
+    "options": [
+     "Victor Hugo",
+     "Charles Baudelaire",
+     "Alphonse de Lamartine",
+     "Alfred de Musset"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the National Workshops?",
+    "options": [
+     "Factories owned by the king and run by his sons",
+     "Schemes that gave work and pay to the unemployed in 1848",
+     "Schools where craftsmen were trained in the use of machines",
+     "Clubs in which the socialists planned to seize power in 1839"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "What sort of image did Louis Philippe present?",
+    "options": [
+     "A middle-class family man who walked in the streets with an umbrella",
+     "A warrior who wore armour and lived with his soldiers in the field",
+     "A holy king who touched the sick and lived among his priests",
+     "A poor man who had worked in a factory and wanted a republic"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the revised Charter of 1830 change the monarchy?",
+    "options": [
+     "The king ruled by the will of God and could now make laws without the Chamber",
+     "The king was chosen for ten years and could be removed by the Church",
+     "The king lost all power and could no longer choose any of his ministers",
+     "The king ruled by agreement with the nation and could no longer suspend laws"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was the vote widened after 1830?",
+    "options": [
+     "From about 1 million to about 9 million, which included all taxpayers",
+     "From nobles only to all the craftsmen and shopkeepers in the country",
+     "From under 100,000 to about 170,000, rising to about 240,000 by 1846",
+     "It was not widened, and in fact fell to about 25,000 by the year 1846"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the regime called the \"bourgeois monarchy\"?",
+    "options": [
+     "Its ministers had to be chosen from the workers and small craftsmen of Paris",
+     "Its supporters were mostly wealthy men of property, banking and the professions",
+     "Its laws took land from the rich and gave it to the owners of small shops",
+     "Its king had been a banker who bought the throne from Charles X in 1830"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which groups opposed the July Monarchy from the start?",
+    "options": [
+     "Legitimists, republicans and Bonapartists",
+     "Bankers, factory owners and Protestants",
+     "The British, the Belgians and the Dutch",
+     "Shopkeepers, lawyers and the National Guard"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the government respond to republican revolts in 1834 to 1835?",
+    "options": [
+     "It gave way to them and passed the September Laws to give the vote to all the workers",
+     "It ignored them and left the National Guard and the Church to deal with the leaders",
+     "It asked the British for help and moved the capital from Paris to the port of Calais",
+     "It crushed them and passed the September Laws to limit the press and speed up trials"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was French foreign policy criticised at home?",
+    "options": [
+     "It seemed reckless and likely to cause a world war",
+     "It ignored Britain and cared only about Russia",
+     "It seemed timid and too eager to please Britain",
+     "It gave up Algeria and most of the French coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened in the Mehmet Ali crisis of 1840?",
+    "options": [
+     "France defeated the other powers and took over Egypt",
+     "France was isolated by the other powers and backed down",
+     "France and Britain joined to make Mehmet Ali the Sultan",
+     "France stayed neutral and Egypt became a Russian colony"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the \"entente cordiale\" of the 1840s?",
+    "options": [
+     "Guizot's policy of friendly relations with Britain",
+     "Thiers's plan for an alliance against Britain",
+     "The king's agreement with the Paris workers",
+     "A treaty with Mehmet Ali on the Suez Canal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Spanish marriages harm the regime?",
+    "options": [
+     "They brought Spain and France under one king and led to a long war",
+     "They cost France its hold on Algeria and led to a revolt in the army",
+     "They made Britain an ally, but at the price of a war with Austria",
+     "They broke the friendship with Britain without winning support at home"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What social problems came with industry?",
+    "options": [
+     "High pay, short hours and too few people for the towns",
+     "Empty cities, falling prices and a return to the land",
+     "Low pay, long hours, child labour and crowded slums",
+     "Large estates, forced labour and a ban on machines"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the railway law of 1842 work?",
+    "options": [
+     "Private companies did all the planning, while the state bought the tickets and paid the drivers",
+     "The state planned lines and prepared the ground, while private companies laid track and ran trains",
+     "The army built all lines for its own use, while passengers had to travel by river and by road",
+     "The king owned every line, while the Chamber had no right to know how much had been spent"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Guizot refuse to widen the vote?",
+    "options": [
+     "He believed that only men of property and education could use it well",
+     "He believed that peasants were too liberal and would vote for a republic",
+     "He had promised the British that France would never be a democracy",
+     "He had already given it to all men and could see no need for more"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the government control the Chamber?",
+    "options": [
+     "Many deputies were soldiers, and elections were held in barracks",
+     "The king attended each vote, and speeches had been banned",
+     "The bishops chose the deputies, and no elections took place",
+     "Many deputies held paid state posts, and elections were managed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which scandal of 1847 suggested corruption at the top?",
+    "options": [
+     "The king was found to have sold Algeria to the British",
+     "Guizot was caught with money stolen from the Church",
+     "A former minister, Teste, was convicted of taking a bribe",
+     "The Prime Minister was shown to be a Russian spy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the effect of the economic crisis of 1846 to 1847?",
+    "options": [
+     "Good harvests cut bread prices, and many farmers were ruined",
+     "Bad harvests raised bread prices, and many businesses failed",
+     "New railways gave jobs to all, and wages rose above prices",
+     "A trade treaty with Britain closed all of the silk works in Lyon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What sparked the events of 22 to 24 February 1848?",
+    "options": [
+     "The banning of a reform banquet in Paris",
+     "The arrest of Louis Blanc in his home",
+     "The death of the king's eldest son",
+     "The loss of a war in North Africa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What turned protest into revolution on 23 February?",
+    "options": [
+     "The king ordered the burning of the poorest districts",
+     "The National Guard shot Guizot outside his own ministry",
+     "Louis Napoleon marched into Paris with an army",
+     "Troops fired on a crowd in the Boulevard des Capucines"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the king give up so easily?",
+    "options": [
+     "The Austrian army was close to Paris, and he had been told to leave by the Pope",
+     "He had planned to retire that week, and his son was already ruling in his place",
+     "The National Guard would not defend him, and he did not want more bloodshed",
+     "He had been captured at the palace, and the crowd had made him sign the papers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What caused the June Days of 1848?",
+    "options": [
+     "The opening of the National Workshops drove the bankers of Paris to revolt",
+     "The closing of the National Workshops drove Paris workers to the barricades",
+     "The election of Louis Napoleon drove the army to attack the Assembly",
+     "The return of Louis Philippe drove the peasants to march on the capital"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which is the best explanation of why the July Monarchy fell?",
+    "options": [
+     "A narrow regime refused reform during a crisis and found that few people would fight for it",
+     "A popular regime was brought down by foreign armies that wished to restore the older Bourbons",
+     "A generous regime had given the vote to all men, who then voted to end the monarchy in 1848",
+     "A warlike regime had lost several great battles, and the army turned against the king in anger"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was foreign policy in the fall of Louis Philippe?",
+    "options": [
+     "It was the main cause, because the crowds had demanded war with Britain",
+     "It had no importance, because France had no foreign policy after 1830",
+     "It was his great success, and it delayed the revolution by ten years",
+     "It lost him prestige, but few people rose in 1848 because of it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was Guizot to blame for 1848?",
+    "options": [
+     "He was not to blame, because he had been out of office since the year 1840",
+     "He was wholly to blame, because he had ordered the crowds to be shot in June",
+     "His refusal of reform closed peaceful paths, but the king had backed him fully",
+     "He was not to blame, because he had supported the banquets and widened the vote"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Were the long-term or short-term causes of 1848 more important?",
+    "options": [
+     "Short-term causes alone mattered, because there had been no opposition of any kind before 1848",
+     "Long-term discontent made the regime weak, but mistakes in a crisis brought it down in three days",
+     "Long-term causes alone mattered, because February 1848 was an ordinary and peaceful month",
+     "Neither, because the king had fallen ill and his government had simply come to an end"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How serious was socialism as a threat before 1848?",
+    "options": [
+     "Its ideas spread among some Paris workers, but it had no mass movement in the country",
+     "It had taken over most of France by 1846, and its leaders sat in the king's own Cabinet",
+     "It did not yet exist in France, because the first socialist book appeared only in 1871",
+     "It was strongest among the peasants, who had formed a socialist army in the west"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should the social policy of the July Monarchy be judged?",
+    "options": [
+     "It solved the problems of the towns, but did nothing for schools or for railways",
+     "It was the most generous in Europe, with pensions and housing for all working people",
+     "It was entirely harmful, with schools closed and children forced to work by law",
+     "It did useful work on schools and one limited factory law, but left most distress alone"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the July Monarchy a failure?",
+    "options": [
+     "It gave France war and hunger, but it won the loyalty of nearly everyone",
+     "It gave France an empire in Europe, but it lost every one of its colonies",
+     "It gave France peace and some growth, but it never won much loyalty",
+     "It gave France a democracy, but it was destroyed by the first election"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the memory of Napoleon a danger to the regime?",
+    "options": [
+     "It reminded people of defeat and made them grateful for the king's victories",
+     "It offered glory and strength to people who found the king's rule dull and timid",
+     "It was popular only with priests, who wanted to weaken the king's control of schools",
+     "It had been banned, and so nobody under fifty years old knew who Napoleon had been"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the June Days reveal?",
+    "options": [
+     "A deep gap between the workers of Paris and the property owners of the rest of France",
+     "A close union between the workers of Paris and the army that had been sent to help them",
+     "A strong wish in the countryside for socialism, land reform and an end to private property",
+     "A general wish for the return of Louis Philippe, who had been popular among the workers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on the years 1830 to 1848 is best supported?",
+    "options": [
+     "A brave regime served the poor well, but failed to win the support of the bankers and landowners",
+     "A Catholic regime served the Church well, but failed because most of the French were Protestants",
+     "A military regime served the army well, but failed because it had started too many wars in Europe",
+     "A cautious regime served the wealthy well, but failed to notice how few people had a stake in it"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y214.3": {
+  "name": "France: Domestic Policy under Napoleon III",
+  "green": [
+   {
+    "q": "Who was elected President of the Second Republic in December 1848?",
+    "options": [
+     "General Cavaignac",
+     "Louis Napoleon Bonaparte",
+     "Alphonse de Lamartine",
+     "Alexandre Ledru-Rollin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What relation was Louis Napoleon to Napoleon I?",
+    "options": [
+     "Nephew",
+     "Son",
+     "Brother",
+     "Grandson"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "About what share of the vote did Louis Napoleon win in 1848?",
+    "options": [
+     "Just under a half",
+     "About a third",
+     "About one tenth",
+     "Almost three quarters"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which date did the coup d'état take place?",
+    "options": [
+     "10 December 1848",
+     "24 February 1848",
+     "2 December 1851",
+     "4 September 1870"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which battle's anniversary fell on the day chosen for the coup?",
+    "options": [
+     "Waterloo",
+     "Austerlitz",
+     "Jena",
+     "Marengo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was the Second Empire proclaimed?",
+    "options": [
+     "December 1852",
+     "December 1848",
+     "January 1871",
+     "March 1854"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a plebiscite?",
+    "options": [
+     "A meeting of the emperor's ministers",
+     "A tax on goods entering a town",
+     "A law passed by the Senate alone",
+     "A vote by the people on a single question"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Whom did Napoleon III marry in 1853?",
+    "options": [
+     "Marie-Louise of Austria",
+     "Princess Clotilde of Savoy",
+     "Eugénie de Montijo",
+     "Hortense de Beauharnais"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who directed the rebuilding of Paris?",
+    "options": [
+     "Émile Ollivier",
+     "Baron Haussmann",
+     "Jules Ferry",
+     "Achille Fould"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which bank was founded by the Pereire brothers in 1852?",
+    "options": [
+     "The Crédit Mobilier",
+     "The Bank of France",
+     "The Crédit Agricole",
+     "The Rothschild Bank"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which trade treaty was signed with Britain in 1860?",
+    "options": [
+     "The Treaty of Frankfurt",
+     "The Peel-Guizot Treaty",
+     "The Treaty of Villafranca",
+     "The Cobden-Chevalier Treaty"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did workers gain in 1864?",
+    "options": [
+     "A paid holiday",
+     "A pension at sixty",
+     "A limited right to strike",
+     "An eight-hour day"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which education law of 1850 gave the Church a larger role in schools?",
+    "options": [
+     "The Guizot Law",
+     "The Falloux Law",
+     "The Duruy Law",
+     "The Ollivier Law"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which minister of education widened girls' secondary schooling in the 1860s?",
+    "options": [
+     "Victor Duruy",
+     "Eugène Rouher",
+     "Émile Ollivier",
+     "Adolphe Niel"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which marshal proposed army reform after 1866?",
+    "options": [
+     "Marshal Bazaine",
+     "Marshal MacMahon",
+     "Marshal Ney",
+     "Marshal Niel"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was so powerful as minister in the 1860s that he was called the \"vice-emperor\"?",
+    "options": [
+     "Émile Ollivier",
+     "Jules Favre",
+     "Eugène Rouher",
+     "Léon Gambetta"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became head of the government in January 1870?",
+    "options": [
+     "Eugène Rouher",
+     "Émile Ollivier",
+     "Adolphe Thiers",
+     "Léon Gambetta"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the final stage of the regime called?",
+    "options": [
+     "The Liberal Empire",
+     "The Second Republic",
+     "The July Monarchy",
+     "The Commune"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the plebiscite of May 1870 show?",
+    "options": [
+     "A narrow majority for a republic",
+     "A large majority for war with Prussia",
+     "A narrow defeat for the Emperor's son",
+     "A large majority for the reformed Empire"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which republican made his name as a critic of the regime in a trial of 1868?",
+    "options": [
+     "Louis Blanc",
+     "Adolphe Thiers",
+     "Léon Gambetta",
+     "Georges Clemenceau"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Louis Napoleon win in 1848?",
+    "options": [
+     "His long career as a minister had shown everyone that he could be trusted",
+     "His name was known to every peasant and promised order and glory to all sides",
+     "He was the only candidate and had been supported by all of the socialist clubs",
+     "He had been chosen by the king and was paid for by the British government"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What ideas did Louis Napoleon set out before he took power?",
+    "options": [
+     "A strong ruler backed by the people, with order and social progress together",
+     "A weak ruler controlled by the nobles, with no change to society at all",
+     "A union with Britain, with free elections and a single European currency",
+     "A return to the rule of the Bourbons, with land given back to the Church"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the President clash with the Assembly?",
+    "options": [
+     "It wanted to give him power for life, but he preferred to retire in 1852",
+     "It had voted to go to war with Britain, while he wished to stay at peace",
+     "It had moved to Versailles, while he had refused to leave the capital",
+     "It would not change the constitution to let him stand for a second term"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did he use the law of May 1850 on voting?",
+    "options": [
+     "He called for the vote to be taken from the nobles who had written the law",
+     "He supported it, because he wanted to rule with the help of the rich alone",
+     "He called for the vote to be given back to about three million men who had lost it",
+     "He ignored it, because he had no interest in elections of any kind at all"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What resistance did the coup meet?",
+    "options": [
+     "A long civil war, followed by the victory of the republicans in the summer of 1852",
+     "Some fighting in Paris and risings in the south and centre, followed by mass arrests",
+     "None at all, because people had not been told that the government had changed",
+     "A revolt of the army, followed by the execution of several generals at Vincennes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was power arranged under the constitution of 1852?",
+    "options": [
+     "The Emperor made policy, while an elected body could only accept or reject laws",
+     "The Emperor had no power, while an elected body chose all of the ministers",
+     "The Church made policy, while the Emperor was allowed to advise on education",
+     "The army made policy, while the Emperor and the ministers had to live abroad"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were elections controlled?",
+    "options": [
+     "Ballots were counted by the Church and burned before the result",
+     "Only soldiers were allowed to vote, and they were watched by officers",
+     "There were no elections, because the constitution had banned them",
+     "Prefects backed \"official candidates\" and hindered their rivals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did business support the early Empire?",
+    "options": [
+     "It promised war with Britain and gave high pay to all workers",
+     "It ended taxes on business and closed the old textile factories",
+     "It promised order and gave help to railways, banks and building",
+     "It gave factory owners a seat in the Senate and a noble title"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did railways develop?",
+    "options": [
+     "Track grew from about 17,000 km in 1851 to about 20,000 km by 1870",
+     "Track grew from about 3,000 km in 1851 to about 17,000 km by 1870",
+     "Track fell in length, because the state had closed the lines that lost money",
+     "Track was built only in Algeria, because France already had enough roads"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did new banks such as the Crédit Mobilier and Crédit Lyonnais do?",
+    "options": [
+     "They gathered savings and lent them to industry and railways",
+     "They lent money only to peasants who wished to buy seed",
+     "They printed banknotes for the army during the wars in Italy",
+     "They stored gold for the Church and refused to give any loans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Paris rebuilt?",
+    "options": [
+     "To house the British army, and to prepare for a long siege by the Prussians",
+     "To move industry to the centre, and to make room for more narrow streets",
+     "To replace buildings burned in 1848, and to give homes to the old nobles",
+     "To improve health, traffic, work and prestige, and to make revolt harder"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What criticism did Haussmann face?",
+    "options": [
+     "He spent too little, and the rich were pushed out to the edges",
+     "He refused to pull down any old buildings, and the streets stayed dark",
+     "He borrowed huge sums, and the poor were pushed out to the edges",
+     "He worked too slowly, and nothing had been completed by the year 1870"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the free trade treaty of 1860 unpopular with some?",
+    "options": [
+     "British goods had been banned and prices had gone up",
+     "Protected industries now faced cheaper British goods",
+     "French wine could no longer be sold to the British",
+     "It had been debated for years and passed by one vote"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the regime help workers?",
+    "options": [
+     "It allowed strikes in 1864, supported mutual aid societies and created building jobs",
+     "It banned strikes in 1864, closed mutual aid societies and ended public building",
+     "It gave each worker a farm, a pension and a seat on the board of his company",
+     "It fixed all wages by law and gave the control of the factories to the unions"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Catholics turn against the regime after 1859?",
+    "options": [
+     "Its policy in Mexico had led to the death of a bishop",
+     "It had closed all churches and sent priests to the army",
+     "It had made Protestantism the religion of the state",
+     "Its policy in Italy put the Pope's lands in danger"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the first steps towards a more liberal Empire in 1860 to 1861?",
+    "options": [
+     "The Chamber could choose the Emperor's ministers, and its members were paid more",
+     "The Senate was abolished, and the Emperor gave up his command of the army",
+     "The Chamber could reply to the Emperor's speech, and its debates were published",
+     "The press was closed, and the Chamber was allowed to meet in secret only"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What reforms came in 1868?",
+    "options": [
+     "Press controls were doubled, and public meetings were banned",
+     "Press controls were eased, and public meetings were allowed",
+     "The army was put in charge of schools, and strikes were ended",
+     "The Emperor gave up his throne, and a regent was appointed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Niel's army reform disappoint?",
+    "options": [
+     "The Chamber cut it down because of cost and dislike of longer service",
+     "The Chamber made it larger and the Emperor could not find enough men",
+     "The Prussians had seen the plans and copied them before the French did",
+     "The army refused it because it wanted to use only volunteers from abroad"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the elections of 1869 show?",
+    "options": [
+     "The opposition won no seats and had lost its hold on the large cities",
+     "The countryside had turned to socialism and had refused to vote for the Emperor",
+     "The Emperor's candidates had won every seat in Paris, Lyon and Marseille",
+     "The opposition won over 3 million votes and was strong in the cities"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Ollivier's government of 1870 differ from earlier ones?",
+    "options": [
+     "It was led by a general who had closed the Chamber and ruled with the help of the army",
+     "It was led by the Empress, who had sent the Emperor away to live on his estates",
+     "It was led by a former republican who answered to the Chamber as well as the Emperor",
+     "It was led by a priest, who had made the Church the real ruler of the country"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Was Napoleon III's rule a dictatorship?",
+    "options": [
+     "It was a full democracy from the first day, and it became more authoritarian after 1860",
+     "It began as an authoritarian regime with popular votes, and became steadily more liberal",
+     "It was a military dictatorship throughout, because all of its ministers had been generals",
+     "It was a monarchy without power, because the prefects and the Senate had made each decision"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did he liberalise the Empire?",
+    "options": [
+     "To win new support as old allies fell away, and perhaps to keep a long-held promise",
+     "To please Prussia, which had demanded reform as the price of an alliance in 1866",
+     "To weaken his son, who had wanted to rule without the Chamber or the ministers",
+     "To obey the Pope, who had asked for a free press and for the right to strike"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the Liberal Empire a sign of strength or weakness?",
+    "options": [
+     "Only weakness, because the voters had rejected the Empire by a large majority in May 1870",
+     "Only strength, because there had been no opposition in any city or in the Chamber since 1852",
+     "Neither, because the reforms had been announced but were never written into the constitution",
+     "Both: it answered growing opposition, yet the vote of May 1870 gave it a strong new base"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How much did the regime do for the economy?",
+    "options": [
+     "It created all growth from nothing, because France had no railways or factories before 1851",
+     "It did nothing, because the state had no contact with banks, railways or builders at that time",
+     "It gave confidence, credit and public works, though growth had begun earlier and was uneven",
+     "It ruined the economy, because industrial output fell in each year between 1852 and 1870"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Haussmann's most lasting achievement?",
+    "options": [
+     "A ring of forts that protected Paris from the Prussian army in 1870",
+     "Wide streets, sewers, water and parks that gave Paris its modern form",
+     "A system of cheap housing for workers in the centre of the old city",
+     "A set of new factories that made Paris the centre of heavy industry"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should the coup of December 1851 be judged?",
+    "options": [
+     "It broke an oath and used force, but a large majority accepted it afterwards",
+     "It was entirely legal, because the constitution had allowed a second term",
+     "It was a popular rising, because the crowds had carried him to the palace",
+     "It was a failure, because the Assembly returned to power in a few weeks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did Napoleon III keep the support of the countryside?",
+    "options": [
+     "No, since peasants had led the opposition from the first year of the Empire",
+     "Only until 1853, when a new land tax had turned every village against him",
+     "No, since the vote had been taken away from peasants in the constitution of 1852",
+     "Largely, since peasants valued order, better prices and the name, even in 1870"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which failure at home did most to weaken the regime by 1870?",
+    "options": [
+     "The collapse of the banks, which had left the army without pay from the year 1853 onwards",
+     "The closing of the railways, which had cut Paris off from the farms that supplied its food",
+     "The loss of old supporters, such as Catholics and protectionists, without winning over the cities",
+     "The revolt of the prefects, who had refused to hold any elections after the coup of 1851"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Would the Empire have survived without the war of 1870?",
+    "options": [
+     "Certainly not, since a republic had already been proclaimed in Paris in January 1870",
+     "Quite possibly, since the plebiscite showed wide support, although the cities were hostile",
+     "Certainly, since there had been no critics of the regime in the press or the Chamber",
+     "Certainly not, since the Emperor had promised to give up the throne in May 1870"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on domestic policy is best supported?",
+    "options": [
+     "A regime born in force brought order and modernisation, and was still changing when war destroyed it",
+     "A regime born in free elections brought chaos and decline, and was hated by all when war saved it",
+     "A regime with no ideas had left everything as it was, and nobody noticed when it came to an end",
+     "A regime led by socialists had taken over private property, and the rich brought it down in 1870"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y214.4": {
+  "name": "France: Foreign and Imperial Policy, 1848–70",
+  "green": [
+   {
+    "q": "Which phrase did Louis Napoleon use in 1852 to calm fears of war?",
+    "options": [
+     "\"Blood and iron\"",
+     "\"Glory or death\"",
+     "\"The Empire means peace\"",
+     "\"Splendid isolation\""
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which city did French troops retake for the Pope in 1849?",
+    "options": [
+     "Venice",
+     "Rome",
+     "Milan",
+     "Naples"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which war did France and Britain fight against Russia in 1854 to 1856?",
+    "options": [
+     "The Crimean War",
+     "The Seven Weeks' War",
+     "The Italian War",
+     "The War of the Danish Duchies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where was the peace of 1856 signed?",
+    "options": [
+     "London",
+     "Vienna",
+     "Berlin",
+     "Paris"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which Italian tried to kill Napoleon III in January 1858?",
+    "options": [
+     "Giuseppe Mazzini",
+     "Giuseppe Garibaldi",
+     "Felice Orsini",
+     "Camillo Cavour"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which spa did Napoleon III meet Cavour in July 1858?",
+    "options": [
+     "Biarritz",
+     "Plombières",
+     "Baden-Baden",
+     "Vichy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which two battles did France win in northern Italy in June 1859?",
+    "options": [
+     "Magenta and Solferino",
+     "Austerlitz and Jena",
+     "Custoza and Novara",
+     "Sedan and Metz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At which place did Napoleon III make a sudden peace with Austria in July 1859?",
+    "options": [
+     "Campo Formio",
+     "Zürich",
+     "Turin",
+     "Villafranca"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which two areas did France gain in 1860?",
+    "options": [
+     "Lombardy and Venetia",
+     "Alsace and Lorraine",
+     "Nice and Savoy",
+     "Belgium and Luxemburg"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whom did France place on the throne of Mexico?",
+    "options": [
+     "Prince Jérôme Bonaparte",
+     "Maximilian of Austria",
+     "Benito Juárez",
+     "Leopold of Belgium"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led Mexican resistance to the French?",
+    "options": [
+     "Benito Juárez",
+     "Simón Bolívar",
+     "Porfirio Díaz",
+     "Santa Anna"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which part of Asia did France gain a colony in the 1860s?",
+    "options": [
+     "Hong Kong, on the coast of China",
+     "Java, in the Dutch East Indies",
+     "Burma, to the east of India",
+     "Cochinchina, in southern Vietnam"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which canal, built by a French engineer, opened in 1869?",
+    "options": [
+     "The Panama Canal",
+     "The Kiel Canal",
+     "The Suez Canal",
+     "The Corinth Canal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did Bismarck meet Napoleon III in October 1865?",
+    "options": [
+     "Plombières",
+     "Biarritz",
+     "Paris",
+     "Ems"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which duchy did Napoleon III try to buy in 1867?",
+    "options": [
+     "Luxemburg",
+     "Holstein",
+     "Baden",
+     "Parma"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which French foreign minister spoke threateningly in July 1870?",
+    "options": [
+     "Émile Ollivier",
+     "Count Benedetti",
+     "Drouyn de Lhuys",
+     "The Duc de Gramont"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which vacant throne led to the crisis of 1870?",
+    "options": [
+     "Greece's",
+     "Belgium's",
+     "Spain's",
+     "Portugal's"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which battle was Napoleon III captured?",
+    "options": [
+     "Metz",
+     "Sedan",
+     "Gravelotte",
+     "Solferino"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On which date was the Third Republic proclaimed in Paris?",
+    "options": [
+     "4 September 1870",
+     "19 July 1870",
+     "18 January 1871",
+     "2 December 1870"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which French marshal surrendered at Metz with a large army?",
+    "options": [
+     "MacMahon",
+     "Niel",
+     "Canrobert",
+     "Bazaine"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What were Napoleon III's main aims abroad?",
+    "options": [
+     "To defend the settlement of 1815, crush nationalities and avoid any alliance",
+     "To give up all colonies, disband the army and follow the lead of the Austrians",
+     "To revise the settlement of 1815, support nationalities and win glory and friends",
+     "To conquer Russia, rule in Moscow and avenge the defeat of his uncle in 1812"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Louis Napoleon send troops to Rome in 1849?",
+    "options": [
+     "To help Mazzini's republic and to weaken the Pope's authority",
+     "To win Catholic support in France and to limit Austrian influence",
+     "To take the city for France and to make himself King of Italy",
+     "To please the British, who had asked for the Pope to be returned"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did France enter the Crimean War?",
+    "options": [
+     "To check Russia, to work with Britain and to raise its standing",
+     "To win the Crimea for France and to found a colony on the Black Sea",
+     "To help the Tsar against the Turks and to divide their empire with him",
+     "To punish Britain for Waterloo and to take over its fleet in the East"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did France gain from the Congress of Paris in 1856?",
+    "options": [
+     "A large payment in gold from both the Tsar and the Sultan",
+     "The Rhine frontier and control over Belgium",
+     "A lasting alliance with Austria against Britain",
+     "Prestige as the centre of European diplomacy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did he go to war in Italy in 1859?",
+    "options": [
+     "Hatred of Italians, fear of Cavour and a wish to protect Austrian influence",
+     "An order from the Pope, who had wanted the French to unite the peninsula",
+     "Sympathy for Italians, hope of land and a wish to replace Austrian influence",
+     "A treaty with Prussia, which had promised France the whole of the Rhineland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did he stop the war so early?",
+    "options": [
+     "A great defeat at Solferino, the loss of his army and the death of Cavour",
+     "Heavy losses, fear of Prussia and alarm at how far Italian unity was going",
+     "A revolution in Paris, which had been led by Catholics and by the army",
+     "A British threat, which had included the landing of troops at Marseille"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the Italian policy please nobody?",
+    "options": [
+     "Italians felt betrayed, Catholics were angry and Britain distrusted the gain of Savoy",
+     "Italians were delighted, Catholics were pleased and Britain asked to join the war",
+     "Austria became an ally, the Pope gained land and Prussia had to give up the Rhine",
+     "Cavour resigned for good, the Pope moved to Paris and Russia sent help to Austria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did French troops stay in Rome until 1870?",
+    "options": [
+     "Italian leaders had asked them to remain there to protect them from Austria",
+     "The Pope had sold the city to France in return for an army of his own",
+     "They were needed there as a base for the war that was being fought in Mexico",
+     "Catholic opinion in France would not accept that the Pope should lose the city"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did France intervene in Mexico?",
+    "options": [
+     "Fear of a Mexican attack, British pressure and an invitation from President Juárez",
+     "A wish to end slavery, a treaty with the USA and a request from the Pope for gold",
+     "Unpaid debts, Catholic support and dreams of an empire while the USA was at war",
+     "A search for new farmland, too many people in France and a shortage of wine"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Mexican adventure fail?",
+    "options": [
+     "Mexicans welcomed the French, but Maximilian had refused to accept the crown",
+     "Mexicans fought on, costs rose and the USA demanded that the French leave",
+     "The French navy was sunk, and the army had been cut off by British troops",
+     "The Emperor lost interest within a week, and no soldiers were ever sent there"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to Maximilian?",
+    "options": [
+     "He was captured and shot in June 1867",
+     "He returned to Vienna and became emperor there",
+     "He was elected President of Mexico in 1867",
+     "He escaped to France and joined the army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did relations with Britain change?",
+    "options": [
+     "War in the Crimea gave way to a close alliance that lasted until the war of 1870",
+     "Hostility in the 1850s ended in 1860, when the two countries signed a military pact",
+     "They did not change, because the two countries had no contact between 1848 and 1870",
+     "Alliance in the Crimea gave way to suspicion over Savoy, naval building and Belgium"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Napoleon III stay neutral in 1866?",
+    "options": [
+     "He had signed a treaty to fight for Austria but forgot to call up the army",
+     "He had been offered the throne of Prussia if he would not take any part",
+     "He expected a long war and hoped to gain by acting as a mediator",
+     "He was at war with Italy and could not spare any of his soldiers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Sadowa (Königgrätz) felt as a defeat in France?",
+    "options": [
+     "French troops had fought there and had lost most of their guns",
+     "Prussia had become much stronger, and France had gained nothing",
+     "Austria had become an enemy and had taken Alsace from France",
+     "Prussia had been destroyed, and France had lost its best friend"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the attempt to buy Luxemburg fail?",
+    "options": [
+     "German opinion protested, and Bismarck would not support the sale",
+     "The people of Luxemburg voted to join Britain in a referendum",
+     "The King of the Netherlands had asked for Paris in return",
+     "The Pope had forbidden any sale of land between Christian states"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did France have no allies in 1870?",
+    "options": [
+     "Italy had promised to fight, but Austria, Russia and Britain had joined the Prussians",
+     "It had refused offers of help from Austria, Italy, Britain and Russia in June 1870",
+     "It had never tried to find any, because the Emperor thought that war was impossible",
+     "Italy wanted Rome, Austria was cautious, Russia was hostile and Britain was suspicious"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did France turn success into disaster in July 1870?",
+    "options": [
+     "It accepted the withdrawal of the candidate and then attacked Belgium instead",
+     "It declared war on Spain and marched into Madrid without telling the Prussians",
+     "It asked for a promise that no Hohenzollern would ever be a candidate again",
+     "It offered to give up Alsace and then changed its mind when Bismarck agreed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the weaknesses of the French army in 1870?",
+    "options": [
+     "A lack of rifles, too many men and too much artillery",
+     "Slow mobilisation, poor planning and weak leadership",
+     "An army made up of foreigners, who had refused to fight",
+     "A strategy that was known to Bismarck, who had written it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened in French Algeria under Napoleon III?",
+    "options": [
+     "He spoke of an \"Arab kingdom\", but settlers and army kept control of the land",
+     "He gave it full independence, but the settlers asked to be ruled from Paris",
+     "He sold it to Spain, but the Arabs had refused to accept the new rulers",
+     "He closed it to settlers, and all of the French had left by the year 1860"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the war end the Empire?",
+    "options": [
+     "The Prussians took Paris in August, and chose a new king for the country",
+     "The Emperor won at Sedan, but was then murdered on his way back to Paris",
+     "The Empress sold the crown to the Orléans family to pay for the war",
+     "News of Sedan reached Paris, and crowds forced the proclamation of a republic"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Was Napoleon III's foreign policy a failure?",
+    "options": [
+     "It was a failure from start to finish, because France had lost each of the wars it fought",
+     "It was a success from start to finish, because France had gained the Rhine by the year 1870",
+     "It had real success until about 1860, but later errors left France alone against Prussia",
+     "It cannot be judged, because no records of his foreign policy had been kept in the archives"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the turning point in his foreign policy?",
+    "options": [
+     "The year 1849, because the defeat in Rome had destroyed the army and ended Catholic support",
+     "The years 1859 to 1860, because Italy cost him friends, or 1866, because Prussia passed him by",
+     "The year 1856, because the Congress of Paris had taken away all of France's overseas colonies",
+     "The year 1869, because the opening of the Suez Canal had led directly to a war with Britain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Did he follow principles or opportunities?",
+    "options": [
+     "He had real ideas about nations and 1815, but muddled them with a search for quick prestige",
+     "He had no ideas of any kind, and each decision had been taken for him by the Empress Eugénie",
+     "He followed one fixed plan, which he had written down in 1848 and then carried out in full",
+     "He followed the advice of the British, who had told him what to do in each of his wars"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was he responsible for the war of 1870?",
+    "options": [
+     "He was not involved, because he had given up his throne to his son before the crisis had begun",
+     "He was wholly responsible, because he had offered the Spanish throne to the Prussian candidate",
+     "He was not to blame, because Bismarck had attacked France without any warning or declaration",
+     "He was ill and unsure, but he let ministers and opinion push France into a war it could have avoided"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which was the greater mistake: Mexico or neutrality in 1866?",
+    "options": [
+     "Mexico, since it had led directly to the loss of Alsace, though neutrality had gained France the Rhine",
+     "Neither, since both had raised France's standing and had left it with several powerful new friends",
+     "Neutrality in 1866, since it let Prussia dominate Germany, though Mexico had tied up troops and money",
+     "Mexico, since the Mexican army had landed in France and had forced the Emperor to give up his throne"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did a policy that aimed at glory end in disaster?",
+    "options": [
+     "Each success reduced expectations, and people in France wanted to give up all of the colonies",
+     "Each success raised expectations, and the search for the next one led to risks without allies",
+     "There had been no successes, and the army had refused to fight outside France since the year 1852",
+     "The policy had aimed at peace alone, and France had not fought any wars before the one of 1870"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How important was the Italian question for the regime?",
+    "options": [
+     "It divided his supporters at home and complicated relations with every power until 1870",
+     "It was settled quickly and to the pleasure of all, and it was never raised again after 1859",
+     "It was of interest only to Austria, and few people in France had known about the fighting",
+     "It strengthened him with Catholics, and the Pope had crowned him in Paris as a reward"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Were colonies a success of the regime?",
+    "options": [
+     "The colonies had been the main source of the Emperor's popularity and paid for all of his wars",
+     "No colonies had been gained, because the Emperor had refused to send ships outside Europe",
+     "The colonies had been lost to Britain, because the French navy was beaten in the 1860s",
+     "Gains in Indochina and Africa laid the base for a later empire, but they won little support at the time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was France defeated so quickly in 1870?",
+    "options": [
+     "Prussia had bribed the French generals, and most of the army had gone home before Sedan",
+     "France had better leaders and more men, but the weather had destroyed its food and powder",
+     "Prussia mobilised more men faster under a trained staff, while French command was confused",
+     "France had been attacked by Italy and Britain at the same time, and it had to fight alone"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on foreign policy is best supported?",
+    "options": [
+     "He defended the order of 1815 with success, and Prussia and Italy were kept weak for his whole reign",
+     "He helped to break up the order of 1815, but Prussia and Italy gained more from this than France did",
+     "He had little effect on Europe, because all of the great changes of the time had taken place outside it",
+     "He made France the ruler of Europe, and his defeat at Sedan did little to change its strong position"
+    ],
+    "answer": 1
+   }
+  ]
+ },
  "Y215.1": {
   "name": "Italy and Unification: Italy, 1789–1847",
   "green": [

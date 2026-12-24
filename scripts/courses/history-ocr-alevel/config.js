@@ -106,6 +106,7 @@ module.exports = {
     ...list('Y210', 'Russia 1645–1741', ['Russia 1645–1698', 'The Reforms of Peter the Great', 'Foreign Relations, 1645–1725', 'Opposition and Reaction, 1645–1741']),
     ...list('Y212', 'American Revolution', ['British Hegemony in America', 'The Causes of the American Revolution', 'The Revolution, 1774–83', 'The Early Republic, 1783–96']),
     ...list('Y213', 'French Revolution and Napoleon', ['Causes and the Events of 1789', 'October 1789 to the Directory, 1795', 'Napoleon Bonaparte to 1807', 'Decline and Fall, 1807–15']),
+    ...list('Y214', 'France', ['The Reigns of Louis XVIII and Charles X, 1814–30', 'Louis Philippe and the 1848 Revolution', 'Domestic Policy under Napoleon III', 'Foreign and Imperial Policy, 1848–70']),
     ...list('Y215', 'Italy and Unification', ['Italy, 1789–1847', 'The Revolutions of 1848–49 and their Aftermath', 'The Kingdom of Italy, 1850–61', 'Italy, 1861–96']),
     ...list('Y216', 'USA in the 19th Century', ['Westward Expansion, 1803–c.1890', 'Native Americans', 'Sectional Tension, 1850–61', 'The Civil War, 1861–65']),
     ...list('Y218', 'International Relations', ['The Causes and Nature of the First World War', 'The Paris Peace Conference and the League, 1919–35', 'Dictators and Appeasers, 1929–41', 'The Far East, 1918–41']),
