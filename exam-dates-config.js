@@ -379,15 +379,16 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Application of Computational Thinking (on screen)', date: '2027-05-19', time: 'PM', duration: '2h' },
   ],
   // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
-  'History_Edexcel|alevel': [
-    { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
-    { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
-    { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
-  ],
   // Eduqas GCSE Mathematics C300, from Eduqas's final summer 2027 timetable. Foundation and Higher sit at the same time.
   'Mathematics_Eduqas|gcse': [
     { paper: 'Component 1 — Non-calculator', date: '2027-05-14', time: 'AM', duration: '2h 15m' },
     { paper: 'Component 2 — Calculator allowed', date: '2027-05-27', time: 'AM', duration: '2h 15m' },
+  ],
+  // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
+  'History_Edexcel|alevel': [
+    { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
+    { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
+    { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
   ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
