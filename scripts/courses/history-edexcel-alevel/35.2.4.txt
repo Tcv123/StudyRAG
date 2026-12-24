@@ -1,0 +1,87 @@
+# The Crimean War, 1854 to 1856
+## green
+@history-ocr-alevel/Y111.1.green 11
+@history-ocr-alevel/Y315.1.green 8
+@history-ocr-alevel/Y315.4.green 4,5
+@history-ocr-alevel/Y315.3.green 7
+Which battle of 20 September 1854 opened the way to Sevastopol? | The Alma | Inkerman | Balaclava | The Malakoff
+On which date did the Charge of the Light Brigade take place? | 25 October 1854 | 5 November 1854 | 20 September 1854 | 8 September 1855
+Who commanded the British army in the Crimea until June 1855? | Lord Raglan | Lord Cardigan | Lord Lucan | Sir Colin Campbell
+Who led the Light Brigade in its charge? | Lord Cardigan | Lord Raglan | Sir George Cathcart | General Scarlett
+Which regiment formed the "Thin Red Line" at Balaclava? | 93rd Highlanders | 95th Rifles | Coldstream Guards | 17th Lancers
+Which foggy battle of November 1854 was called "the soldiers' battle"? | Inkerman | Alma | Balaclava | Tchernaya
+What was Scutari? | The site of the main British hospital, near Constantinople | The port where British ships unloaded in the Crimea | The hill that overlooked the harbour of Sevastopol | The village where the peace treaty was signed in 1856
+Who ran the "British Hotel" near Balaclava? | Mary Seacole | Florence Nightingale | Lady Raglan | Fanny Duberly
+Which newspaper did William Howard Russell write for? | The Times | Daily Mail | The Observer | Morning Post
+Who was the editor of that newspaper during the war? | John Delane | William Russell | Charles Dickens | Alfred Harmsworth
+What new medal for bravery was created in 1856? | The Victoria Cross | The George Cross | The Military Medal | The Order of Merit
+Which prime minister took office in February 1855? | Lord Palmerston | Lord Aberdeen | Lord Derby | Benjamin Disraeli
+What did civilian engineers build from Balaclava in 1855? | A railway to carry stores to the siege | A canal to bring fresh water to the camp | A bridge to join the French and British lines | A hospital made of iron and glass
+Which Russian strongpoint did the French storm on 8 September 1855? | The Malakoff | The Redan | The Mamelon | The Arabat
+Who sent Florence Nightingale to the war as an official leader of nurses? | Sidney Herbert | Lord Raglan | Queen Victoria | Edwin Chadwick
+## amber
+@history-ocr-alevel/Y111.1.amber 11
+@history-ocr-alevel/Y315.4.amber 3
+Why was the victory at the Alma not followed up? | Raglan and his French ally did not press on at once to Sevastopol | The army had to be sent home because of the coming of winter | The Russians had captured all of the ships that carried the guns | The Turkish troops had refused to march away from the coast
+Why did the Light Brigade charge the wrong guns? | A vague order was misread and passed on by officers who disliked each other | A clear order was ignored by soldiers who had been drinking the night before | A Russian spy had changed the written order before it reached Lord Lucan | A thick fog had hidden the valley, so that nobody could see any of the guns
+Why was the port of Balaclava a problem? | It was small, crowded and linked to the camp by one muddy track | It was held by the Russians, so stores had to be landed by night | It was frozen from October to May, so that no ship could enter | It belonged to the French, who charged a fee for each cargo
+What did the storm of 14 November 1854 do? | It sank ships full of winter clothing and stores | It broke down the walls around Sevastopol | It drove the Russian army out of the Crimea | It washed away the hospital at Scutari
+What killed most British soldiers in the war? | Disease, such as cholera and dysentery | Russian artillery fire during the siege | Wounds made by swords and lances | Hunger during the last summer
+What did Nightingale do at Scutari? | She organised cleaning, laundry, food and trained nursing | She carried out operations and trained the army's surgeons | She proved in the laboratory that germs caused cholera | She gave out orders to generals about where to fight
+What cut the death rate at Scutari most sharply in 1855? | The Sanitary Commission cleared the drains and water supply | A new vaccine against cholera was given to every patient | The hospital was moved to the Crimea beside the battlefield | The army stopped sending any more patients to the hospital
+How was Mary Seacole's work different from Nightingale's? | She paid her own way and helped men close to the front | She was paid by the army and stayed in Constantinople | She worked only with officers and never saw a battle | She raised money in London and did not travel to the war
+Why had Seacole not been sent out as an official nurse? | She was turned away, and she suspected that her colour was the reason | She was offered a post, but said that the pay was much too low for her | She was asked to go, but was too ill to leave her home in Jamaica | She was not interested in nursing and wanted only to sell goods
+What was new about Russell's reports? | They told the public quickly and frankly about failures of command and supply | They were checked by the army and praised everything the generals had done | They were written in London from letters that soldiers had sent to their homes | They were printed only after the war, when it was too late to change anything
+What do Fenton's photographs leave out? | The dead, the sick and the worst of the conditions | The officers, their horses and their servants | The camp, the port and the railway from it | The guns, the tents and the French soldiers
+Why did Aberdeen's government fall in January 1855? | The Commons voted for an inquiry into the running of the war | The Queen dismissed it after the defeat at the Battle of Inkerman | The French demanded a new British leader before the spring came | The voters turned it out at a general election held in the winter
+What did Alexis Soyer do in the Crimea? | He improved army cooking with a new field stove | He took the first photographs of a battlefield | He built a railway line from the port to the camp | He designed the new medal for acts of bravery
+What was the final result of the siege of Sevastopol? | The Russians left the south side after the French took a key fort | The British stormed the city alone and captured the whole garrison | The allies gave up the siege and sailed home before the second winter | The city was never attacked, since peace was signed first in London
+How did the Russell and Nightingale stories change opinion at home? | They raised sympathy for the common soldier and anger at the old elite | They raised support for the generals and anger at the common soldier | They ended public interest in the war, since the news was so gloomy | They persuaded most people that Russia had been right from the start
+Why did Britain use foreign troops and militia by 1855? | The small regular army had lost too many men to be replaced quickly | The regular army had been sent to India to put down a great rebellion | The regular army had refused to spend another winter in the Crimea | The regular army had been replaced by volunteers raised by The Times
+What were navvies sent to the Crimea to do? | Build the railway and huts | Dig the wells and graves | Lead the attack on the forts | Guard the Russian prisoners
+Why did Britain go to war with Russia in March 1854? | To stop Russia from controlling Turkey and the route to India | To help Russia to free the Christian peoples of the Balkans | To win back lands that had been lost in the French Wars | To punish Russia for having attacked British ports in India
+## red
+Who or what was most to blame for the suffering of winter 1854 to 1855? | A system with no one in charge of supply, made worse by slow leaders | One bad decision by Lord Cardigan, who refused to land any food | The French army, which had taken all of the stores for its own men | The newspapers, which had told the Russians where the stores were
+How should Raglan be judged? | Brave and polite, but out of date and poor at giving clear orders | Cruel and lazy, and glad to see his soldiers suffer from the cold | Skilled and modern, but let down by a government that hated him | Young and rash, and too ready to risk his men in needless attacks
+How should Nightingale's work be judged? | She led and inspired reform, though sanitary engineers saved many lives | She did nothing of use, and her fame was invented by the newspapers | She worked alone, and the fall in the death rate was entirely her doing | She was a good surgeon, but had no interest in the running of hospitals
+Why is Seacole's story important to historians? | It shows informal care at the front, and the barriers of race and class | It proves that Nightingale never left London during the whole of the war | It shows that the army gave equal posts to nurses from all backgrounds | It proves that there was no need for hospitals because the men were well
+How far did the press bring down the government? | It stirred up anger, but MPs of all kinds were already uneasy | It did so alone, since MPs had known nothing about the war | It had no effect, since few voters could read a newspaper | It tried to save the government, but nobody believed it
+How useful are Fenton's photographs for the study of the war? | Useful for people and places, but posed and chosen to avoid distress | Useful for battles, since he stood beside the guns with his camera | Useless, since he had never been to the Crimea and used models | Useful for everything, since a photograph cannot mislead
+What does the Charge of the Light Brigade show about the army? | Courage in the ranks was let down by poor command | Good command was let down by cowardice in the ranks | Cavalry could always defeat artillery in open country | The Russians were unable to use guns against horsemen
+Which is the best evidence that the army learned during the war? | By the winter of 1855 to 1856 the British were better housed than the French | By the winter of 1854 to 1855 every soldier had a hut and a warm coat | By the end of the war all officers were chosen by open examination | By the end of the war there were more women than men in the camps
+Did Britain win the Crimean War? | It gained its limited aims, but the army's reputation suffered | It lost, since Russia kept its fleet and won new lands in Turkey | It won a crushing victory, since St Petersburg had been captured | It neither won nor lost, since there was no peace until 1870
+Which overall judgement on 1854 to 1856 is best supported? | The war mattered in Britain more for what it exposed than for what it won | The war mattered in Britain more for what it won than for what it exposed | The war was soon forgotten in Britain, and nothing changed because of it | The war was hidden from the public in Britain until long after it was over
+## w-green
+@history-ocr-alevel/Y315.3.w-green 3
+O4 | work done by Florence Nightingale at Scutari. | Cleaning; Kitchens; Laundry; Nurses; Reports to London
+O4 | ways in which the public learned about the Crimean War. | The Times; Telegraph; Fenton; Letters; Artists
+O6 | events of the war in the Crimea. | Alma; Balaclava; Inkerman; Great storm; Winter; Aberdeen falls; Raglan dies; Sevastopol falls
+## w-amber
+P10 | Explain why the Charge of the Light Brigade took place. | Raglan's view; Vague order; Nolan; Lucan and Cardigan; Obedience
+P10 | Explain why so many British soldiers died in the winter of 1854 to 1855. | Storm; Track; No fodder; Disease; Divided control
+P10 | Explain why Mary Seacole won the respect of soldiers. | At the front; Food; Medicines; Kindness; Courage
+@history-ocr-alevel/Y111.1.practice 7
+## w-red
+E25 | Poor leadership was the main reason for British failures in the Crimean War. | For: Raglan, Lucan, Cardigan; Against: supply, disease, peacetime cuts, port; Judgement
+V20 | conditions in the British camp before Sevastopol and the reasons for them ~ From a letter by a captain of infantry to his mother, 3 January 1855. "We buried nine yesterday and never fired a shot. The horses have eaten one another's tails. I went down to Balaclava on foot, seven miles through a sort of pudding, to ask for coats. I saw them. They were in a ship. The gentleman on the ship said that he could not give them out without a paper from the Commissary, and the Commissary said that he could not sign for what had not been landed. I came back with a cheese. Do not show this to Papa, but if The Times says that all is not well, you may tell the Vicar that The Times has been very polite about it." | Enquiry 1: cold, disease, starving horses, mud, no coats. Enquiry 2: paperwork, divided departments, bad track. Origin: private letter by an officer on the spot, sarcastic but detailed; one visit. Knowledge: November storm, McNeill and Tulloch, about 9,000 deaths that winter, railway from February 1855
+## practice
+@history-ocr-alevel/Y111.1.w-green 3
+O4 | features of Mary Seacole's British Hotel. | Near Balaclava; Food; Medicines; Officers and men; Own money
+O4 | limits of Roger Fenton's photographs. | Posed; Long exposure; No dead; Sponsor; Officers preferred
+O6 | people who were important in the Crimean War. | Raglan; Cardigan; Lucan; Campbell; Nightingale; Seacole; Russell; Fenton; Palmerston
+P10 | Explain why Russell's reports made such an impact. | Telegraph; Honest; Wide readership; Editor; Letters agreed
+P10 | Explain why it took so long to capture Sevastopol. | Delay; Todleben's defences; Winter; Few men; Russian relief armies
+P10 | Explain why Florence Nightingale became so famous. | Press; Lady with the lamp; Class; Fund; Later reforms
+P10 | Explain why the British army recovered in 1855. | Railway; Huts; Sanitary Commission; Public money; Spring
+E25 | The Crimean War was a victory for the British press. | For: government fell, reform; Against: MPs, limits of news, generals stayed; Judgement
+E25 | Florence Nightingale's reputation is greater than her achievements in the Crimea deserve. | For: Sanitary Commission, deaths rose at first; Against: order, food, nurses, later work; Judgement
+E25 | British soldiers were let down by everyone above them in the Crimean War. | For: generals, Commissariat, ministers; Against: Campbell, Soyer, Palmerston; Judgement
+E25 | The Battle of Balaclava was a British defeat. | For: Light Brigade, road lost; Against: port saved, Heavy Brigade, Highlanders; Judgement
+E25 | Technology changed the nature of war in the Crimea. | For: rifle, telegraph, railway, steam; Against: cavalry, siege, disease; Judgement
+E25 | Disease and not the Russians was the real enemy in the years 1854 to 1856. | For: three in four deaths; Against: Inkerman, Redan, siege; Judgement
+E25 | The British contributed less than the French to the defeat of Russia in the Crimea. | For: numbers, Malakoff; Against: navy, Alma, Inkerman; Judgement
+E25 | The war did more to change medicine than to change the army. | For: nursing, sanitary reform; Against: War Office, Victoria Cross, purchase stayed; Judgement
+E25 | Lord Raglan was unfairly blamed for the failures of the war. | For: supply not his alone, allies; Against: Balaclava order, slowness; Judgement
+E25 | The public knew the truth about the Crimean War. | For: Russell, letters; Against: Fenton, delays, editors' aims; Judgement
+V20 | the work done by nurses at Scutari and the attitude of army doctors to them ~ From a letter by one of the nurses who went out with Miss Nightingale, December 1854. "We came with our boxes full of lint and were told that nothing was wanted. For a week we were set to mend shirts. Then the ships came in from Inkerman, and there was no more talk of shirts. I have four miles of beds, they say, and I believe it, for I have walked them. The floor is worse than any stable. Miss N. buys the brushes herself and has set the soldiers' wives to wash. The old doctor says that we shall spoil the brutes. The young one asked me yesterday, very red, whether I would show his orderly how to dress a stump." | Enquiry 1: cleaning, laundry, dressing wounds; supplies bought by Nightingale. Enquiry 2: doctors at first refuse, then need help; age matters. Origin: participant, private; loyal to Nightingale, so may praise her. Knowledge: 38 nurses arrived November 1854, Times Fund, high deaths until spring 1855
+V20 | the Charge of the Light Brigade and the view of the generals held by ordinary soldiers ~ From the memoirs of a trooper who took part, published in 1875. "The order came down and we looked at one another. A man beside me put away his pipe. There were guns in front, guns on the left and guns on the right, and you did not need to be a lord to see it. We went at a trot, and then we were let go. I remember a horse with no rider keeping its place in the line. We got in among the gunners, and some of us got out. When we formed up again there was one where there had been three. Lord Cardigan went to his yacht, they said, and had a bath and a bottle. I do not say that he was not brave. They were all brave. It was never the bravery that was short." | Enquiry 1: guns on three sides, discipline, reached the guns, heavy losses. Enquiry 2: brave but foolish leaders; class anger; story of the yacht. Origin: eyewitness, but twenty years later and after Tennyson's poem; written to sell. Knowledge: about 670 rode, some 110 killed, Nolan, Lucan and Raglan's order

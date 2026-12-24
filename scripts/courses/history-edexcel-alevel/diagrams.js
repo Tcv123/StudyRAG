@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E3521', 'Organising the military', [['1795', 'Duke of York', 'in command'], ['1832', 'Navy', 'reformed'], ['1855', 'War Office', 'united'], ['1871', 'Purchase', 'ended'], ['1908', 'Territorial', 'Force'], ['1916', 'Conscription', ' ']]),
+  line('E3522', 'Weapons, money, people', [['1799', 'Income', 'tax'], ['1807', 'Rockets at', 'Copenhagen'], ['1859', 'Armstrong', 'gun'], ['1884', 'Maxim', 'gun'], ['1916', 'First', 'tanks'], ['1918', 'Rationing', ' ']]),
+  line('E3523', 'The French Wars', [['1793', 'War with', 'France'], ['1798', 'The', 'Nile'], ['1805', 'Trafalgar', ' '], ['1808', 'Peninsular War', 'begins'], ['1813', 'Vitoria', ' '], ['1815', 'Waterloo', ' ']]),
+  line('E3524', 'The Crimean War', [['Sep 1854', 'Alma', ' '], ['Oct 1854', 'Balaclava', ' '], ['Nov 1854', 'Inkerman;', 'storm'], ['Feb 1855', 'Palmerston', 'in office'], ['Mar 1855', 'Sanitary', 'Commission'], ['Sep 1855', 'Sevastopol', 'falls']]),
+  line('E3525', 'The Second Boer War', [['Oct 1899', 'Sieges', 'begin'], ['Dec 1899', 'Black', 'Week'], ['May 1900', 'Mafeking', 'relieved'], ['Oct 1900', 'Khaki', 'election'], ['Jun 1901', 'Hobhouse', 'report'], ['May 1902', 'Peace', ' ']]),
+  line('E3526', 'The Western Front', [['Sep 1914', 'The', 'Marne'], ['Sep 1915', 'Gas at', 'Loos'], ['Jul 1916', 'The', 'Somme'], ['Jul 1917', 'Passchendaele', ' '], ['Nov 1917', 'Tanks at', 'Cambrai'], ['Aug 1918', 'Amiens', ' ']]),
+  line('E3527', 'The war in the air', [['1912', 'RFC', 'founded'], ['Jan 1915', 'First', 'raids'], ['Sep 1916', 'Airship', 'shot down'], ['Apr 1917', 'Bloody', 'April'], ['Jun 1917', 'Gothas hit', 'London'], ['Apr 1918', 'RAF', 'formed']]),
   line('E3721', 'Social change', [['1883', 'Sickness', 'insurance'], ['1908', 'Women can', 'join parties'], ['1919', 'Women', 'vote'], ['1933', 'Unions', 'closed'], ['1952', 'Burden', 'sharing'], ['1977', 'Marriage', 'law']]),
   line('E3722', 'Economic change', [['1873', 'Crash', ' '], ['1879', 'Tariffs', ' '], ['1923', 'Hyper-', 'inflation'], ['1936', 'Four-Year', 'Plan'], ['1948', 'Deutschmark', ' '], ['1957', 'EEC', ' ']]),
   line('E3723', 'The Second Reich, 1871 to 1879', [['1871', 'Empire', 'founded'], ['1873', 'May', 'Laws'], ['1874', 'Army', 'vote'], ['1875', 'War in', 'Sight'], ['1878', 'Socialists', 'banned'], ['1879', 'Tariffs', 'passed']]),

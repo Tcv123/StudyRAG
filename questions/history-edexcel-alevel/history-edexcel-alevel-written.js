@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "35.2.1": {
+  "green": [
+   {
+    "q": "Outline two army reforms of Edward Cardwell.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Purchase ended\n• Short service\n• Linked battalions\n• War Office Act\n• Flogging limited",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways of finding men for the forces before 1815.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Volunteers\n• Bounty\n• Press gang\n• Militia ballot\n• Prisoners",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two changes that Haldane made to the army.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• BEF\n• Territorials\n• General Staff\n• OTC\n• Special Reserve",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three dates in the reform of the army and navy between 1795 and 1916.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Duke of York 1795\n• Sandhurst 1802\n• Graham 1832\n• War Office 1855\n• Cardwell 1870\n• Fisher 1904\n• Haldane 1906\n• Conscription 1916",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Crimean War led to demands for army reform.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Supply\n• Press\n• McNeill and Tulloch\n• Aristocrats\n• Many offices",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Cardwell wanted a reserve of trained soldiers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prussia\n• Colonies\n• Cost\n• Speed\n• Recruitment",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Boer War led to further reform of the army.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Defeats\n• Unfit men\n• No staff\n• Reports\n• Fear of Germany",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Britain brought in conscription in 1916.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Losses\n• Fewer volunteers\n• Fairness\n• Industry\n• Pressure from Conservatives",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Defeat and failure in war were the main reasons for changes in the organisation of the armed forces in the years 1790 to 1918.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Flanders, Crimea, Boer War\n• Against: Prussia, Cardwell, German navy, cost\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Changes in recruitment mattered more than changes in leadership in improving the British army in the years 1790 to 1918.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: short service, reserve, conscription\n• Against: purchase, Staff, Haldane\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "35.2.2": {
+  "green": [
+   {
+    "q": "Outline two new weapons used by British forces between 1790 and 1870.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Carronade\n• Rockets\n• Shrapnel shell\n• Enfield rifle\n• Armstrong gun",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which Britain paid for its wars.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Income tax\n• Bonds\n• Duties\n• Loans from abroad\n• Savings schemes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the First World War changed daily life.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rationing\n• DORA\n• Women's work\n• Bombing\n• Pub hours",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three dates in the history of weapons and war finance between 1799 and 1917.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Income tax 1799\n• Rockets 1806\n• Tax ends 1816\n• Armstrong 1859\n• Maxim 1884\n• Vickers 1912\n• Tank 1916\n• War bonds 1917",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain could afford to fight France for so long.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Credit\n• Income tax\n• Industry\n• Navy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why infantry weapons became so much deadlier in the nineteenth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rifling\n• Breech\n• Magazine\n• Smokeless powder\n• Machine tools",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the public celebrated the relief of Mafeking so wildly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Black Week\n• Press\n• Empire\n• Baden-Powell\n• Music halls",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the government took control of industry after 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shells\n• Shipping\n• Labour\n• Prices\n• Lloyd George",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Changes in weapons were the main reason why war affected more people by 1918 than in 1790.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: machine guns, bombing, shells\n• Against: conscription, press, state power, finance\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The French Wars placed as great a strain on the British people as the First World War in the years 1790 to 1918.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: length, prices, tax, share of men\n• Against: conscription, deaths, rationing, state control\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "35.2.3": {
+  "green": [
+   {
+    "q": "Outline two British naval victories in the years 1794 to 1805.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• First of June\n• Cape St Vincent\n• Camperdown\n• Nile\n• Copenhagen\n• Trafalgar",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of Wellington's way of fighting.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Slopes\n• Supplies\n• Lines\n• Defence then attack\n• Intelligence",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two economic effects of the French Wars on Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Debt\n• Income tax\n• Food prices\n• War industries\n• Trade shifts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the Peninsular War.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Vimeiro\n• Corunna\n• Talavera\n• Torres Vedras\n• Badajoz\n• Salamanca\n• Vitoria\n• Toulouse",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Peninsular War was won.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wellington\n• Guerrillas\n• Supply\n• Navy\n• Russia",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Trafalgar did not end the war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Austerlitz\n• Land power\n• Allies beaten",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why British sailors mutinied in 1797.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pay\n• Food\n• Officers\n• Leave\n• Ideas",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the British army did badly in the years 1793 to 1795.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Numbers\n• Officers\n• Supplies\n• Allies\n• French energy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Wellington's leadership was the main reason for British success in the Peninsular War.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: supply, ground, Torres Vedras\n• Against: guerrillas, navy, French divided, Russia\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a sergeant in an English infantry regiment to his brother, Portugal, November 1810. \"We are snug behind the hills, and there is a fort on every one that I can see. Johnny is on the plain below with nothing to eat, for the people drove off their beasts and burned what they could not carry. I have shoes, which I had not in the summer, and biscuit comes up from the ships. The Peer rode by on Tuesday in his plain coat. He does not smile and he does not cheer us, and two men of ours were hanged last month for robbing a farm. But he does not throw us away for nothing, and I would sooner see his nose at a tight place than ten thousand men.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing conditions for soldiers in the Peninsular War and attitudes towards Wellington. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: food and shoes from the sea\n• Hard summers\n• Strict punishment\n• Safe lines. Enquiry 2: respect, not love\n• Trust that he will not waste lives. Origin: private letter from the ranks\n• A sergeant, so better placed than most\n• Written when the army felt secure. Knowledge: Torres Vedras, scorched earth, Masséna retreats in 1811",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "35.2.4": {
+  "green": [
+   {
+    "q": "Outline two weaknesses of army organisation shown by the Crimean War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Supply\n• Hospitals\n• Officers\n• Departments\n• Transport",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two work done by Florence Nightingale at Scutari.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cleaning\n• Kitchens\n• Laundry\n• Nurses\n• Reports to London",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the public learned about the Crimean War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• The Times\n• Telegraph\n• Fenton\n• Letters\n• Artists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events of the war in the Crimea.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Alma\n• Balaclava\n• Inkerman\n• Great storm\n• Winter\n• Aberdeen falls\n• Raglan dies\n• Sevastopol falls",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Charge of the Light Brigade took place.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Raglan's view\n• Vague order\n• Nolan\n• Lucan and Cardigan\n• Obedience",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why so many British soldiers died in the winter of 1854 to 1855.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Storm\n• Track\n• No fodder\n• Disease\n• Divided control",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Mary Seacole won the respect of soldiers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• At the front\n• Food\n• Medicines\n• Kindness\n• Courage",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Crimean War brought down Aberdeen's government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sebastopol winter\n• The Times\n• Roebuck's motion\n• Russell resigns\n• Divided coalition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Poor leadership was the main reason for British failures in the Crimean War.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Raglan, Lucan, Cardigan\n• Against: supply, disease, peacetime cuts, port\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a captain of infantry to his mother, 3 January 1855. \"We buried nine yesterday and never fired a shot. The horses have eaten one another's tails. I went down to Balaclava on foot, seven miles through a sort of pudding, to ask for coats. I saw them. They were in a ship. The gentleman on the ship said that he could not give them out without a paper from the Commissary, and the Commissary said that he could not sign for what had not been landed. I came back with a cheese. Do not show this to Papa, but if The Times says that all is not well, you may tell the Vicar that The Times has been very polite about it.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing conditions in the British camp before Sevastopol and the reasons for them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: cold, disease, starving horses, mud, no coats. Enquiry 2: paperwork, divided departments, bad track. Origin: private letter by an officer on the spot, sarcastic but detailed\n• One visit. Knowledge: November storm, McNeill and Tulloch, about 9,000 deaths that winter, railway from February 1855",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "35.2.5": {
+  "green": [
+   {
+    "q": "Outline two causes of the Second Boer War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gold\n• Uitlanders\n• Jameson Raid\n• Milner\n• Kruger",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two consequences of the Boer War for Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cost of over £200 million\n• Army reform\n• National Efficiency\n• End of isolation\n• Criticism of the camps",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two British commanders in the Boer War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Buller\n• Methuen\n• White\n• Roberts\n• Kitchener\n• Baden-Powell",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events of the Boer War.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Sieges\n• Black Week\n• Spion Kop\n• Paardeberg\n• Mafeking\n• Pretoria\n• Camps\n• Vereeniging",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Britain went to war with the Boers in 1899.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gold\n• Uitlanders\n• Milner\n• Prestige\n• Kruger\n• Germany",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Britain won the Boer War only with difficulty.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tactics\n• Distance\n• Guerrillas\n• Rifles\n• Slow start",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the British used concentration camps.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Farm burning\n• Food for commandos\n• Civilians homeless\n• Force surrender\n• Control",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why some people in Britain opposed the war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gold\n• Small nations\n• Camps\n• Cost\n• Liberal and socialist ideas",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The weight of British numbers was the main reason for British victory in the Boer War.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 450,000 men\n• Against: Roberts's plan, blockhouses, farm burning, Boer mistakes\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by an English nurse at a camp in the Orange River Colony, July 1901. \"The tents are the round army kind and there are eleven in this one. The frost comes through. I have measles in every row, and after measles the chests. We are sent flour, and coffee, and meat that I would not give a dog. There is one tap. I asked for soap and the superintendent said that soap was a luxury to these people. He is not a cruel man. He was a railway clerk last year and nobody has told him how to keep two thousand children alive. He has asked for another doctor three times and shows me the letters. On Sunday I counted fourteen little graves. I had counted nine the Sunday before.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing conditions in the concentration camps and the attitudes of British officials to them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: tents, cold, crowding, poor food, one tap, measles, child deaths. Enquiry 2: ignorance and prejudice more than a plan to kill\n• Requests ignored. Origin: a professional working for the British, private\n• So criticism is convincing\n• One camp. Knowledge: about 28,000 Boer deaths, Hobhouse report June 1901, death rate peaked October 1901",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "35.2.6": {
+  "green": [
+   {
+    "q": "Outline two reasons for the stalemate on the Western Front.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Machine guns\n• Artillery\n• Wire\n• Railways\n• No flanks",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two new methods used by the Allies in 1918.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tanks\n• Creeping barrage\n• Aircraft\n• Surprise\n• Infantry sections",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two uses of artillery on the Western Front.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cut wire\n• Destroy trenches\n• Creeping barrage\n• Hit guns\n• Gas shells",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three British battles on the Western Front.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Mons\n• Neuve Chapelle\n• Loos\n• Somme\n• Arras\n• Messines\n• Passchendaele\n• Cambrai\n• Amiens",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Battle of the Somme lasted so long.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Verdun\n• Attrition\n• Haig\n• Hope of breakthrough\n• Weather",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Allies won the battle of Amiens.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Surprise\n• Tanks\n• Artillery\n• Aircraft\n• Tired enemy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the first day of the Somme was such a disaster.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wire uncut\n• Deep dugouts\n• Shells failed\n• Slow advance\n• Warning",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the shell shortage of 1915 became a political crisis.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Neuve Chapelle\n• Northcliffe\n• French\n• Asquith\n• Lloyd George",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The improvement of artillery was the main reason for British success on the Western Front in 1918.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 106 fuse, sound ranging, creeping barrage\n• Against: tanks, German losses, blockade, Americans\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a second lieutenant to a school friend working in London, sent by hand to avoid the censor, September 1916. \"You ask if it is like the film. It is, if you can imagine the smell. We went up on Friday with a hundred and forty, and I have just called the roll and written down sixty-one. The guns never leave off, so that when they do one thinks one has gone deaf. The men are splendid and swear without stopping. They have no quarrel with the Boche, but they cannot bear the munition boys on three pounds a week, or the ladies who ask them how many they have killed. Do not tell my people about the roll. I told them that we had been in 'rather a stiff show'.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing conditions in the front line on the Somme and the attitudes of soldiers towards those at home. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: heavy losses, constant shelling, smell, good spirit. Enquiry 2: anger at high wages and thoughtless questions\n• Hides truth from parents. Origin: uncensored private letter to a friend, so more frank than most\n• An officer's view. Knowledge: Somme film August 1916, 420,000 British casualties by November, wages in munitions",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "35.2.7": {
+  "green": [
+   {
+    "q": "Outline two jobs done by aircraft over the Western Front.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Reconnaissance\n• Photographs\n• Spotting for guns\n• Fighting\n• Bombing\n• Ground attack",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which Britain defended itself against air raids.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Guns\n• Searchlights\n• Fighters\n• Balloons\n• Blackout\n• Warnings",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two aircraft used in the war of 1914 to 1918.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• B.E.2c\n• Fokker\n• S.E.5a\n• Sopwith Camel\n• Gotha\n• Handley Page",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the war in the air from 1912 to 1918.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• RFC founded\n• Marne\n• First raids\n• Fokker Scourge\n• Leefe Robinson\n• Bloody April\n• Gothas\n• RAF",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why reconnaissance was the most important task of the RFC.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Maps\n• Guns\n• Surprise\n• Cavalry no use\n• Generals' plans",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why control of the air changed hands several times.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fokker\n• New types\n• Training\n• Numbers\n• Tactics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the bombing of London in 1917 caused a crisis.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Daylight\n• Children killed\n• Poor defence\n• Press\n• Smuts",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the RAF was formed in April 1918.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rival services\n• Waste\n• Smuts\n• Gothas\n• Plans to bomb Germany",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The work of the Royal Flying Corps was essential to British success on the Western Front.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: photographs, guns, Amiens\n• Against: artillery, infantry, limits of weather and losses\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a shop assistant in the East End of London to her fiancé in France, 14 June 1917. \"You are not to worry, for I am quite whole. It was just before dinner and as bright as you like. We all ran out to look, for we thought that they were ours. There were fourteen or fifteen, very pretty, like silver fish. Nobody blew a whistle. Then it hit the school in North Street. I held a tray for the doctor. They were the infants, Ted. Afterwards our own aeroplanes came over when there was nothing left to chase. Mr Schultz's window has been put in again, and he has a boy in the Navy. Father says that there will have to be a reckoning, and that somebody in Whitehall had better be woken up.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the impact of air raids on civilians and the effectiveness of British air defence in 1917. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: curiosity turned to horror\n• School hit\n• Anger against people with German names\n• Demand for revenge. Enquiry 2: no warning, defenders late, daylight attack unchecked. Origin: eyewitness writing next day\n• Private\n• Tries not to alarm. Knowledge: 13 June 1917, 162 killed, 18 children in Poplar, Smuts Report, LADA",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "37.2.1": {
   "green": [
    {

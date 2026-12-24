@@ -1,0 +1,83 @@
+# Weapons, Money and the People, 1790 to 1918
+## green
+@history-ocr-alevel/Y315.4.green 15
+@history-ocr-alevel/Y112.3.green 3,10
+What was a carronade? | A short, heavy naval gun used at close range | A long musket used by the light infantry | A small sailing ship used to carry orders | A wheeled gun pulled by a team of horses
+Who developed rockets for the British forces? | William Congreve | William Armstrong | Henry Shrapnel | Hiram Maxim
+Which town was set on fire by British rockets in 1807? | Copenhagen | Lisbon | Toulon | Hamburg
+What was "Brown Bess"? | The musket used by British soldiers in the French Wars | The largest gun carried on board Nelson's flagship | The nickname of a steam engine used in the arsenals | The horse that Wellington rode at the Battle of Waterloo
+Who designed a new rifled, breech-loading field gun in the 1850s? | William Armstrong | Isambard Brunel | Joseph Whitworth | Henry Bessemer
+Which rifle replaced the smoothbore musket in the 1850s? | The Enfield | The Lee-Metford | The Martini-Henry | The Baker
+Which machine gun was used by British forces from the 1880s? | The Maxim | The Vickers | The Lewis | The Bren
+Which machine gun did the British army adopt in 1912? | The Vickers | The Gatling | The Maxim | The Hotchkiss
+What was Woolwich known for? | The Royal Arsenal, which made guns and shells | The Royal Dockyard, which built the Dreadnought | The first air base, which guarded London from raids | The military prison, which held French captives
+What was the Navy's Block Mills at Portsmouth? | An early factory using machines to make ships' pulley blocks | An office where sailors were examined for promotion to officer | A mill that ground flour for all of the ships of the Channel Fleet | A prison ship on which French sailors were held during the wars
+When was Pitt's income tax first abolished? | 1816 | 1802 | 1842 | 1874
+What is a government bond? | A loan from the public that is repaid with interest | A tax on goods brought into the country by sea | A fine paid by men who refused to join the army | A gift of money made to the families of soldiers
+Which newspaper, founded in 1896, cheered on the Boer War? | Daily Mail | The Times | Manchester Guardian | Daily Mirror
+What did "mafficking" mean in 1900? | Wild street celebrations at good war news | Hiding from the press gang or the police | Selling food to the army at a high price | Collecting scrap metal for the war effort
+What was the Patriotic Fund of 1803? | A fund set up at Lloyd's to help the wounded and bereaved | A tax that every parish had to pay to equip the militia | A store of gold that was kept in case of a French invasion | A prize that was given to the inventor of the best new gun
+What did tanks first do in September 1916? | Went into action on the Somme | Broke through at Cambrai | Paraded through London | Landed at Gallipoli
+What did the Ministry of Munitions do from 1915? | Organised the making of shells and guns | Chose the generals who served in France | Censored the letters of soldiers | Trained women to serve as army nurses
+## amber
+@history-ocr-alevel/Y112.3.amber 5,6,15-17
+Why were carronades useful to the navy? | They threw a very heavy ball and needed only a small crew | They could hit a target at a greater range than any other gun | They were made of wood and did not rust on a long voyage | They could be loaded from the back and fired many times a minute
+What was the main weakness of Congreve's rockets? | They were frightening but hard to aim | They were accurate but far too slow | They were cheap but too heavy to carry | They were safe but could not be lit in rain
+Why was the rifled musket such an improvement on Brown Bess? | It could hit a target at several hundred yards, not about one hundred | It could fire ten bullets each time that the soldier pulled the trigger | It needed no powder and so made no smoke, noise or flash when fired | It was light enough to be used with one hand by soldiers on horseback
+Why did the army go back to muzzle-loading guns after the Armstrong gun? | The early breech was thought to be unsafe and hard to maintain | The gun had been too accurate and used up too much ammunition | The French had bought the design and refused to share it with Britain | The gun could be moved only by railway and so was no use abroad
+How were the French Wars mostly paid for? | By borrowing on a huge scale, backed by higher taxes | By money taken from the countries that Britain had beaten | By selling colonies in Canada and India to the Americans | By cutting the pay of soldiers, sailors and dockyard men
+What did Gladstone believe about paying for the Crimean War? | Taxes and not loans should pay, so that people felt the cost | Loans and not taxes should pay, so that no one felt the cost | France should pay, since it had been the first to declare war | Nobody should pay, since the war would earn money by trade
+What happened to the national debt between 1914 and 1919? | It rose from about 650 million to over 7,000 million pounds | It fell from about 7,000 million to about 650 million pounds | It stayed at about 650 million, because taxes paid for the war | It was cancelled by an agreement with the American government
+How did the French Wars affect British industry? | Demand for iron, cloth and copper sped up new methods | Factories closed, because all of the workers were at sea | Coal could not be mined, because France held the mines | Trade ended, because the navy had lost control of the sea
+Why did food prices cause trouble during the French Wars? | Bad harvests and cut-off imports pushed bread out of reach | Farmers had stopped growing wheat and turned to cotton | The army had bought up every farm in the south of England | The government had put a tax on all bread sold in the towns
+How did newspapers change the way people saw war by 1900? | Cheap daily papers brought quick and exciting reports to millions | Papers were banned from printing any news of war until it was over | Papers were too dear for workers, who heard only what generals said | Papers were written by soldiers, who told the whole truth about war
+What did Kipling's poem "Tommy" of 1890 say about the public? | Soldiers were praised in war but looked down on in peace | Soldiers were always treated as heroes in every town | Soldiers were better paid than most skilled workers | Soldiers were allowed to vote in elections while abroad
+What did the government sell on a huge scale from 1917? | War bonds and savings certificates | Shares in the railways and mines | Land in the colonies to investors | Titles to people who joined up
+How did the Defence of the Realm Act change alcohol? | Pub hours were cut and beer was made weaker | Pubs were closed for the whole of the war | Beer was given free to workers in arms factories | Beer was sold only to soldiers home on leave
+Why was the home front so important by 1917? | Victory depended on shells, ships and food as well as on soldiers | Most of the fighting had moved from France to the south of England | The army had stopped using machines and needed clothes instead | The government had no more soldiers to send and was asking for peace
+Why did civilians feel nearer to war in 1914 to 1918 than before? | Bombing, conscription, rationing and long casualty lists touched every town | The whole of the army was kept at home, and marched through the streets | Foreign soldiers had landed, and the south coast was under occupation | The government held its meetings in public, and let anyone read its plans
+## red
+Which change in weapons mattered most to soldiers between 1790 and 1918? | Quick-firing artillery and machine guns, which drove men into trenches | Rockets, which took the place of guns in every battle after 1807 | Cavalry swords, which stayed the main cause of wounds until 1918 | Carronades, which made fighting on land as deadly as fighting at sea
+Which is the best comparison of the home front in 1805 and 1917? | Both faced fear and high prices, but by 1917 the state ran much of daily life | Both were calm and well fed, but by 1917 the people paid no income tax | Both were run by the state, but in 1805 there were more women in factories | Both faced bombing from the air, but in 1805 there was no fear of invasion
+How did war change what the state could ask of the people? | Powers taken in an emergency were often kept or used again later | Powers taken in an emergency were always given up and never used again | The state asked for less each time, because wars had become cheaper | The state could ask for nothing without a vote by all of the people
+Why did Britain win the financial side of the French Wars? | People trusted its bonds, and trade kept its income high | It found gold in Australia, and used it to pay its allies | It forced its colonies to give up all of their silver coins | It spent less than France, because it had no army or navy
+Which statement on industry and weapons is best supported? | Industrial methods made weapons deadlier and supply as important as courage | Industrial methods had no effect on war until the tank appeared in 1916 | Industrial methods made war shorter, since every battle could be decisive | Industrial methods helped only the navy, since armies still used muskets
+How far were the British people always behind their wars? | Patriotism was strong, but hardship and doubt grew when wars dragged on | Everyone supported each war from beginning to end without any complaint | Most people opposed each war and refused to pay the taxes for it | People took no interest in wars until conscription was brought in in 1916
+Why were new weapons often adopted slowly? | Cost, habit and early faults made leaders cautious | Inventors refused to sell their ideas to the army | Soldiers voted against any weapon that made noise | Parliament had banned the testing of guns in peacetime
+What was the most important result of paying for war by borrowing? | Later taxpayers paid interest on the debt for many years | The government never had to raise taxes during a war again | The price of bread fell, because there was more money to spend | The army grew smaller, because the banks would not lend for it
+What is the best evidence that the First World War was a "total" war for Britain? | The state directed factories, food, news and men for the war effort | The state left industry to private firms and did not raise any taxes | The army was made up entirely of men who had been soldiers before | The war was fought only in Britain and involved no other countries
+Which overall judgement on 1790 to 1918 is best supported? | War drew in a growing share of the nation's wealth, skill and people | War drew in fewer people as time passed and weapons grew stronger | War was always paid for by the rich, and never touched the poor | War was changed by weapons alone, and the people had no part in it
+## w-green
+O4 | new weapons used by British forces between 1790 and 1870. | Carronade; Rockets; Shrapnel shell; Enfield rifle; Armstrong gun
+O4 | ways in which Britain paid for its wars. | Income tax; Bonds; Duties; Loans from abroad; Savings schemes
+O4 | ways in which the First World War changed daily life. | Rationing; DORA; Women's work; Bombing; Pub hours
+O6 | dates in the history of weapons and war finance between 1799 and 1917. | Income tax 1799; Rockets 1806; Tax ends 1816; Armstrong 1859; Maxim 1884; Vickers 1912; Tank 1916; War bonds 1917
+## w-amber
+P10 | Explain why Britain could afford to fight France for so long. | Trade; Credit; Income tax; Industry; Navy
+P10 | Explain why infantry weapons became so much deadlier in the nineteenth century. | Rifling; Breech; Magazine; Smokeless powder; Machine tools
+P10 | Explain why the public celebrated the relief of Mafeking so wildly. | Black Week; Press; Empire; Baden-Powell; Music halls
+P10 | Explain why the government took control of industry after 1914. | Shells; Shipping; Labour; Prices; Lloyd George
+## w-red
+E25 | Changes in weapons were the main reason why war affected more people by 1918 than in 1790. | For: machine guns, bombing, shells; Against: conscription, press, state power, finance; Judgement
+E25 | The French Wars placed as great a strain on the British people as the First World War in the years 1790 to 1918. | For: length, prices, tax, share of men; Against: conscription, deaths, rationing, state control; Judgement
+## practice
+O4 | effects of the French Wars on the British people. | High prices; Income tax; Press gang; Work in industry; Invasion fear
+O4 | features of the British soldier's weapons in 1914. | Lee-Enfield; Bayonet; Vickers gun; 18-pounder; Few heavy guns
+O4 | ways in which news of war reached the public. | Letters; Newspapers; Paintings; Photographs; Film
+O6 | industries and places that supplied Britain's wars. | Carron; Woolwich; Portsmouth; Elswick; Birmingham; Barrow; Gretna; Clydeside
+P10 | Explain why the Block Mills at Portsmouth were important. | Machines; Mass production; Fewer workers; Navy's needs; Example
+P10 | Explain why Pitt introduced an income tax. | War cost; Debt; Subsidies; Fairness; Other taxes at limit
+P10 | Explain why the tank was developed. | Trenches; Wire; Machine guns; Churchill; Tractor technology
+E25 | Industrial strength was the main reason for British success in war in the years 1790 to 1918. | For: iron, Armstrong, shells; Against: navy, allies, finance, leadership; Judgement
+E25 | The British people paid for war more in taxes than in blood before 1914. | For: income tax, debt; Against: French Wars' deaths, disease in the Crimea; Judgement
+E25 | The Armstrong gun was the most important advance in weapons in the years 1790 to 1900. | For: rifled, breech-loading; Against: withdrawn, Enfield, Maxim; Judgement
+E25 | War encouraged technical progress in British industry. | For: Block Mills, iron, aircraft; Against: slow adoption, peacetime inventors; Judgement
+E25 | Popular support for war was created by the press. | For: Daily Mail, Mafeking; Against: Nelson, patriotism, real danger; Judgement
+E25 | The Defence of the Realm Act was the greatest interference by the state in the lives of the British people in the years 1790 to 1918. | For: pubs, press, land; Against: conscription, press gang, income tax; Judgement
+E25 | The machine gun changed war more than any other weapon. | For: defence, Omdurman, 1916; Against: artillery, rifle, tank; Judgement
+E25 | Borrowing did more than taxation to win Britain's wars. | For: 1793 to 1815, war bonds; Against: income tax, Gladstone; Judgement
+E25 | Ordinary people gained little from war in the years 1790 to 1918. | For: prices, deaths, debt; Against: jobs, wages, women's vote; Judgement
+E25 | The army was too slow to accept new weapons. | For: Armstrong, machine guns in 1914; Against: Enfield, tank, cost; Judgement
+E25 | The home front mattered in the First World War in a way that it had never mattered before. | For: shells, food, women; Against: finance and trade in the French Wars; Judgement
+E25 | Attitudes to soldiers changed more than attitudes to war. | For: Nightingale, Kipling, Tommy; Against: 1914 volunteers, war poets, pacifists; Judgement
+P10 | Explain why there was unrest in Britain during the French Wars. | Bread; Tax; Trade cut off; Press gang; Radical ideas

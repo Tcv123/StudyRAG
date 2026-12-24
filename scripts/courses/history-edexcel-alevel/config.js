@@ -97,6 +97,7 @@ module.exports = {
   subject: 'History', board: 'Edexcel', level: 'alevel', levelName: 'A-level', code: '9HI0',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('35.2', 'The British at War', ['Organising the Military', 'Weapons, Money and the People', 'Britain and the French Wars, 1793–1815', 'The Crimean War, 1854–56', 'The Second Boer War, 1899–1902', 'Trench Warfare, 1914–18', 'The War in the Air, 1914–18']),
     ...list('37.2', 'Germany 1871–1990', ['Social Change', 'Economic Change', 'Ruling the Second Reich, 1871–79', 'The Birth of Democratic Germany, 1917–19', 'Building the Nazi Dictatorship, 1933–35', 'Establishing Democracy in the FRG, 1949–60', 'Reunification, 1989–90']),
     ...list('38.1', 'Russia 1855–1991', ['The Changing Status of the Peasantry', 'Farming Output and Feeding the People', 'Alexander II and Reform, 1855–70', 'The Challenge to Autocracy, 1904–06', 'The Bolshevik Revolution, 1916–18', 'Khrushchev and De-Stalinisation, 1956–61', 'Gorbachev and the End of the USSR, 1985–91']),
     ...list('34.1', 'Industry and Society', ['Adult Working Lives', 'The Changing Nature of Childhood', 'Josiah Wedgwood, 1759–87', 'Samuel Greg, 1784–1816', 'Isambard Kingdom Brunel, 1833–59', 'John Kemp Starley, 1885–1901', 'Herbert Austin, 1905–28']),

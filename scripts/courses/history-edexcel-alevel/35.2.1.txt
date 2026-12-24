@@ -1,0 +1,84 @@
+# Organising the Military, 1790 to 1918
+## green
+@history-ocr-alevel/Y111.2.green 7,8
+@history-ocr-alevel/Y315.3.green 12
+@history-ocr-alevel/Y315.4.green 7
+@35.1.2.green 17,19,20
+Which royal duke reformed the army as Commander-in-Chief from 1795? | The Duke of York | The Duke of Clarence | The Duke of Kent | The Duke of Cambridge
+Which college was set up in 1801 to 1802 to train young army officers? | Sandhurst | Dartmouth | Woolwich | Camberley
+What was the militia? | A part-time home defence force, partly filled by ballot | A full-time force that served only in the colonies | A naval force that guarded the south coast ports | A police force that hunted for army deserters
+Which minister reformed the running of the navy in 1832? | Sir James Graham | Lord Palmerston | Lord Cardigan | Sir Robert Walpole
+What did the reform of 1832 do to the Navy Board? | Merged it with the Admiralty | Gave it control of the army | Moved it to Portsmouth | Put it under the East India Company
+Which two men reported on army supply in the Crimea? | McNeill and Tulloch | Graham and Fisher | Haldane and Esher | Moore and Wellesley
+What did the reform of the war departments in 1855 create? | A single War Office under a Secretary of State | A new Ministry of Defence for all of the forces | A General Staff that planned every campaign | A joint command shared with the French army
+What did the Army Enlistment Act of 1870 bring in? | Short service with time in the reserve | Compulsory service for all young men | Service for life with a full pension | Service only within the British Isles
+What was the Territorial Force of 1908? | Part-time soldiers organised for home defence | Regular soldiers sent to guard the empire | Foreign soldiers hired in time of war | Retired soldiers who trained the cadets
+What did the letters OTC stand for? | Officers' Training Corps | Overseas Transport Command | Ordnance Testing Centre | Official Territorial Council
+What was the Committee of Imperial Defence? | A body that advised the Prime Minister on defence | A body that chose officers for the regiments | A body that ran the hospitals in wartime | A body that bought weapons for the navy
+What was the National Service League of 1902? | A group that campaigned for compulsory training | A group that campaigned against the Boer War | A group that raised money for wounded sailors | A group that found jobs for retired soldiers
+Which corps, formed in 1898, looked after sick and wounded soldiers? | Royal Army Medical Corps | Royal Flying Corps | Royal Engineers | Army Service Corps
+## amber
+@history-ocr-alevel/Y315.3.amber 5
+@history-ocr-alevel/Y111.2.amber 9
+@35.1.2.amber 17,19
+Why was the army so badly run in the 1790s? | Many separate offices shared control and did not work together | One general made every decision and refused to take any advice | Parliament met so rarely that no money could ever be voted for it | The army had been closed since 1783 and had no officers at all
+What did the Duke of York improve? | Officer training, promotion rules and soldiers' daily care | The design of warships and the feeding of their crews | The use of rockets and the training of balloon crews | The system of taxes that paid for the war with France
+Why did the state use the press gang in wartime? | The navy needed skilled seamen faster than men would volunteer | The army needed cavalry and had no money to pay for the horses | Merchants asked for their crews to be given military training | The law said that every man had to serve for one year at sea
+Why did impressment die out after 1815? | A smaller peacetime navy could offer better terms and find volunteers | Sailors had gone on strike until Parliament agreed to make it illegal | Steamships needed no crew and could be worked by a handful of men | The army had taken over the job of finding men for all of the forces
+What did Graham's reform of the navy achieve in 1832? | It put civil and naval business under one Admiralty Board | It gave ordinary sailors the right to choose their captains | It replaced all sailing ships with steamships within a year | It moved the control of the navy from London to the ports
+What was McNeill and Tulloch's main finding? | Soldiers had died because stores did not get from the port to the camp | Soldiers had died because the Russian guns were better than the British | Soldiers had died because the generals had ignored orders from London | Soldiers had died because no food had been sent out from Britain at all
+Why did Cardwell end the purchase of commissions? | It let money count for more than ability | It cost the government too much every year | It had led to a serious shortage of officers | It was used only by officers from Ireland
+Why was the reform of purchase so strongly opposed? | Wealthy families saw it as an attack on their position and property | Ordinary soldiers feared that they would be led by foreign officers | The Queen believed that no officer should ever receive any payment | Liberal MPs wanted to keep the army exactly as it had always been
+How did short service help the army? | It built up a reserve of trained men who could be called back | It let the army do without barracks, stores and training grounds | It made soldiers work without pay in return for a good pension | It gave every town its own force of cavalry and field artillery
+What did Haldane plan the Expeditionary Force to do? | Go quickly to the Continent with about six divisions | Stay in Britain to protect the coast from invasion | Replace the Indian army along the North-West Frontier | Train the French army in the use of modern weapons
+Why did Britain have no conscription before 1916? | It was seen as a threat to liberty, and the navy guarded the island | It had been tried in the Boer War, and the men had refused to fight | It was forbidden by a treaty signed with France at the start of the war | It was too costly, and the army already had several million volunteers
+What effect did Lord Kitchener's appeal have in 1914? | Over a million men joined up by the end of the year | Too few men joined up, so conscription began at once | Only men who had served before were allowed to join up | Men joined the navy, but hardly any joined the army
+How did Fisher change the training of naval officers? | He brought engineers and other officers together in shared early training | He ended all training on land and sent boys to sea at the age of nine | He closed the colleges and let each captain teach his own young officers | He opened every post to foreign officers from allied navies
+What did the Military Service Act of January 1916 do first? | It called up single men aged 18 to 41 | It called up all men and women over 18 | It called up married men with no children | It called up skilled men in war factories
+Why was conscription only a partial success? | Skilled workers and miners were exempt, and tribunals heard many appeals | Nearly all of the men called up refused, and the law was soon dropped | The army had too many men, and most were sent back home again in weeks | The men were trained in Ireland, and few of them ever reached France
+What role did a General Staff play after 1906? | It planned for war and set common standards of training | It paid the troops and bought all of their food and boots | It elected the Commander-in-Chief at a meeting every year | It ran the hospitals and wrote to the families of the dead
+## red
+What most often led to military reform in the years 1790 to 1918? | A shock in war that showed up failings at home | A long peace that gave generals time to think | A change of monarch who took charge of the army | A rise in taxes that gave the army new money
+Which is the best comparison of Cardwell and Haldane? | Cardwell changed who served and how, while Haldane built a force ready for Europe | Cardwell built the navy up, while Haldane cut it back to pay for a larger army | Cardwell brought in conscription, while Haldane replaced it with volunteers | Cardwell worked in time of war, while Haldane worked in a long time of peace
+How far did the navy need reform less than the army? | It had more professional officers, but still needed outside pressure to change | It had no weaknesses at all, and was left untouched from 1790 until 1918 | It was in a far worse state, and lost most of the battles that it fought | It was run by the army, and so it changed whenever the army was changed
+What is the best evidence that the Crimean War did not transform the army? | Purchase of commissions lasted until 1871 | The War Office was united in 1855 | A nursing school was opened in 1860 | The Victoria Cross was first given in 1857
+Why was the abolition of purchase important, even if officers stayed upper class? | It set the principle that the state, not money, decided who commanded | It meant that most officers now came from the families of farm workers | It ended the influence of public schools on the choice of officers | It gave soldiers the right to vote for the officers who would lead them
+How should Fisher's reforms of 1904 to 1910 be judged? | Bold and needed, but they split the navy into bitter groups | Mild and slow, and hardly noticed by anyone in the service | Harmful, since they left Britain with no modern battleships | Popular, since every admiral had asked for them for years
+What does the change from press gang to conscription show about the state? | It had gained the power and the consent to call on all men by law | It had lost the power to make anyone fight for it against his will | It had become less interested in who served in its armed forces | It had stopped asking for volunteers after the end of the French Wars
+How ready was the army for war in 1914? | Well trained for its size, but far too small for a long war | Badly trained, but larger than any other army in Europe | Large and well trained, with the most heavy guns in Europe | Small and badly trained, with no plan to go to France
+Which argument best challenges the view that reform was driven by war? | Cardwell and Haldane acted mainly in years of peace | The Duke of York acted while Britain fought with France | Conscription was brought in during the First World War | The War Office was set up during the Crimean War
+Which overall judgement on organisation from 1790 to 1918 is best supported? | It moved from a mix of private interests to a professional service, in fits and starts | It moved from a professional service to a mix of private interests in a few years | It stayed the same until 1914, when everything was changed within a few months | It was reformed completely in 1815 and needed no further changes until 1918
+## w-green
+O4 | army reforms of Edward Cardwell. | Purchase ended; Short service; Linked battalions; War Office Act; Flogging limited
+O4 | ways of finding men for the forces before 1815. | Volunteers; Bounty; Press gang; Militia ballot; Prisoners
+O4 | changes that Haldane made to the army. | BEF; Territorials; General Staff; OTC; Special Reserve
+O6 | dates in the reform of the army and navy between 1795 and 1916. | Duke of York 1795; Sandhurst 1802; Graham 1832; War Office 1855; Cardwell 1870; Fisher 1904; Haldane 1906; Conscription 1916
+## w-amber
+P10 | Explain why the Crimean War led to demands for army reform. | Supply; Press; McNeill and Tulloch; Aristocrats; Many offices
+P10 | Explain why Cardwell wanted a reserve of trained soldiers. | Prussia; Colonies; Cost; Speed; Recruitment
+P10 | Explain why the Boer War led to further reform of the army. | Defeats; Unfit men; No staff; Reports; Fear of Germany
+P10 | Explain why Britain brought in conscription in 1916. | Losses; Fewer volunteers; Fairness; Industry; Pressure from Conservatives
+## w-red
+E25 | Defeat and failure in war were the main reasons for changes in the organisation of the armed forces in the years 1790 to 1918. | For: Flanders, Crimea, Boer War; Against: Prussia, Cardwell, German navy, cost; Judgement
+E25 | Changes in recruitment mattered more than changes in leadership in improving the British army in the years 1790 to 1918. | For: short service, reserve, conscription; Against: purchase, Staff, Haldane; Judgement
+## practice
+O4 | weaknesses in the way that the army was run in 1790. | Many offices; Purchase; Poor training; Harsh discipline; Few doctors
+O4 | reasons why men joined the army before 1870. | Poverty; Bounty; Drink; Adventure; Escape
+O4 | changes that Fisher made to the navy. | Dreadnought; Old ships scrapped; Reserve crews; Officer training; Fleet brought home
+O6 | people who reformed the armed forces. | Duke of York; Moore; Graham; McNeill; Tulloch; Cardwell; Fisher; Haldane
+P10 | Explain why the Duke of York's reforms were important. | Flanders; Training; Promotion; Care of men; Peninsula
+P10 | Explain why the purchase of commissions lasted so long. | Property; Tradition; Cheap for state; Wellington; Loyalty
+P10 | Explain why Haldane set up the Territorial Force. | Cost; Home defence; Volunteers muddled; Reserve; Liberal values
+E25 | Cardwell's reforms were the most important changes to the army in the years 1790 to 1918. | For: purchase, short service; Against: Haldane, 1916, limits by 1899; Judgement
+E25 | The armed forces were run by amateurs until 1906. | For: purchase, Crimea, Boer War; Against: navy, Duke of York, Cardwell; Judgement
+E25 | The Royal Navy was better organised than the army throughout the years 1790 to 1918. | For: careers, Graham, Fisher; Against: mutinies, press gang, Jutland; Judgement
+E25 | Compulsion was always a last resort for the British state. | For: long voluntary tradition, 1916; Against: press gang, militia ballot; Judgement
+E25 | Social class shaped the British army more than military need did in the years 1790 to 1918. | For: purchase, public schools; Against: 1871, wartime promotion, Staff College; Judgement
+E25 | Politicians did more than soldiers and sailors to reform the forces. | For: Graham, Cardwell, Haldane; Against: Duke of York, Fisher, Moore; Judgement
+E25 | Haldane's reforms were the main reason why Britain avoided defeat in 1914. | For: BEF, speed; Against: French army, navy, German errors; Judgement
+E25 | The introduction of conscription in 1916 was the greatest change in the relationship between the state and the soldier. | For: all men, law; Against: press gang, short service, volunteers' tradition; Judgement
+E25 | Fear of foreign powers was the main reason for reform after 1856. | For: Prussia, Germany; Against: scandals, cost, liberal ideas; Judgement
+E25 | The lessons of the Crimean War were soon forgotten. | For: purchase stayed, 1899; Against: War Office, medical care, Cardwell; Judgement
+E25 | Army reform failed to prepare Britain for the kind of war fought in the years 1914 to 1918. | For: size, shells, guns; Against: BEF, Territorials, growth of the army; Judgement
+E25 | Money was the main obstacle to military reform in the years 1790 to 1918. | For: peacetime cuts, Haldane's budget; Against: tradition, class, liberty; Judgement
+E25 | The Royal Navy depended on force to find its men throughout the French Wars. | For: press gang, quota men, mutinies; Against: volunteers, prize money, patriotism; Judgement
