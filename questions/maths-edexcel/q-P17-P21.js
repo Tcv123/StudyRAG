@@ -159,37 +159,37 @@ const EDEXCEL_MCQ_P17_P21 = {
       tier: 'red',
       q: 'The curve \\(x = t^2,\\; y = t^3 - 3t\\) has two points where the tangent is parallel to the \\(x\\)-axis. The values of \\(t\\) are:',
       options: ['\\(t = 0\\) only', '\\(t = \\pm 1\\)', '\\(t = 0\\) and \\(t = 1\\)', '\\(t = \\pm \\sqrt{3}\\)'],
-      answer: 1
+      answer: 1, explanation: 'Horizontal tangents need dy/dt = 0 with dx/dt not zero. 3t² − 3 = 0 gives t = ±1, and dx/dt = 2t is not zero at either.'
     },
     {
       tier: 'red',
       q: 'For \\(x = 3t^2,\\; y = 2t^3\\), the second derivative \\(\\frac{d^2y}{dx^2}\\) at \\(t=1\\) is:',
       options: ['\\(\\frac{1}{9}\\)', '\\(1\\)', '\\(\\frac{1}{6}\\)', '\\(\\frac{1}{3}\\)'],
-      answer: 2
+      answer: 2, explanation: 'dy/dx = 6t²/(6t) = t. Its derivative with respect to t is 1, and dividing by dx/dt = 6t gives 1/(6t), which is 1/6 at t = 1.'
     },
     {
       tier: 'red',
       q: 'Find the area enclosed between the curve \\(x = a\\cos^3 t,\\; y = a\\sin^3 t\\) and the positive \\(x\\)- and \\(y\\)-axes (for \\(0 \\le t \\le \\pi/2\\)).',
       options: ['\\(\\frac{\\pi a^2}{4}\\)', '\\(\\frac{a^2}{4}\\)', '\\(\\frac{3a^2}{8}\\)', '\\(\\frac{3\\pi a^2}{32}\\)'],
-      answer: 3
+      answer: 3, explanation: 'Area = ∫y dx, which has size 3a²∫sin⁴t cos²t dt from 0 to π/2. That integral is π/32, so the area is 3πa²/32.'
     },
     {
       tier: 'red',
       q: "At what positive value of \\(t\\) does the normal to \\(x = t^2,\\; y = 2t\\) pass through the point \\((3, 0)\\)?",
       options: ["\\(t = 1\\)","\\(t = 2\\)","\\(t = \\sqrt{3}\\)","\\(t = \\sqrt{2}\\)"],
-      answer: 0
+      answer: 0, explanation: 'dy/dx = 1/t, so the normal has gradient −t: y − 2t = −t(x − t²). Putting in (3, 0) gives −2t = −3t + t³, so t² = 1 and t = 1.'
     },
     {
       tier: 'red',
       q: 'The length of the arc of \\(x=\\cos t,\\;y=\\sin t\\) from \\(t=0\\) to \\(t=\\pi/2\\) is computed using \\(\\int_0^{\\pi/2}\\sqrt{\\dot x^2+\\dot y^2}\\,dt\\). The result is:',
       options: ['\\(2\\)', '\\(\\frac{\\pi}{2}\\)', '\\(\\pi\\)', '\\(1\\)'],
-      answer: 1
+      answer: 1, explanation: 'dx/dt = −sin t and dy/dt = cos t, so the square root is √(sin²t + cos²t) = 1. Integrating 1 from 0 to π/2 gives π/2, a quarter of the unit circle.'
     },
     {
       tier: 'red',
       q: 'For \\(x = t - \\sin t,\\; y = 1 - \\cos t\\) (a cycloid), where does \\(\\frac{dy}{dx}\\) not exist (vertical tangent)?',
       options: ['\\(t = \\pi\\)', '\\(t = \\pi/4\\)', '\\(t = 0, \\pm 2\\pi, \\pm 4\\pi, \\ldots\\)', '\\(t = \\pi/2\\)'],
-      answer: 2
+      answer: 2, explanation: 'dy/dx = sin t/(1 − cos t). The bottom is zero when cos t = 1, at t = 0, ±2π, ±4π and so on. These are the cusps where the curve touches the x-axis.'
     },
   ],
 
@@ -348,7 +348,7 @@ const EDEXCEL_MCQ_P17_P21 = {
       tier: 'red',
       q: 'Find all stationary points of \\(y = xe^{-x^2}\\).',
       options: ['\\(x = 0\\) and \\(x = 1\\)', '\\(x = \\pm 1\\)', '\\(x = 0\\) only', '\\(x = \\pm\\frac{1}{\\sqrt{2}}\\)'],
-      answer: 3
+      answer: 3, explanation: 'The product rule gives e^(−x²)(1 − 2x²). The exponential is never zero, so 2x² = 1 and x = ±1/√2.'
     },
     {
       tier: 'red',
@@ -360,25 +360,25 @@ const EDEXCEL_MCQ_P17_P21 = {
       tier: 'red',
       q: 'Using implicit differentiation, find \\(\\frac{d^2y}{dx^2}\\) for \\(x^2 + y^2 = r^2\\) at a general point.',
       options: ['\\(\\frac{r^2}{y^3}\\)', '\\(-\\frac{r^2}{y^3}\\)', '\\(-\\frac{1}{y}\\)', '\\(-\\frac{x^2}{y^3}\\)'],
-      answer: 1
+      answer: 1, explanation: 'dy/dx = −x/y. Differentiating again gives −(y − x dy/dx)/y² = −(y² + x²)/y³, and x² + y² = r², so it is −r²/y³.'
     },
     {
       tier: 'red',
       q: "The curve \\(e^{xy} = 2x + y + 1\\) passes through \\((0, 0)\\). Find \\(\\frac{dy}{dx}\\) at the origin.",
       options: ["\\(1\\)","\\(0\\)","\\(-2\\)","\\(2\\)"],
-      answer: 2
+      answer: 2, explanation: 'Differentiate: e^(xy)(y + x dy/dx) = 2 + dy/dx. At (0, 0) the left side is 0, so dy/dx = −2.'
     },
     {
       tier: 'red',
       q: 'Differentiate \\(y = \\sin^{-1}(2x)\\).',
       options: ['\\(\\frac{1}{\\sqrt{1-4x^2}}\\)', '\\(\\frac{2}{\\sqrt{1-2x}}\\)', '\\(\\frac{1}{1+4x^2}\\)', '\\(\\frac{2}{\\sqrt{1-4x^2}}\\)'],
-      answer: 3
+      answer: 3, explanation: 'The derivative of sin⁻¹u is 1/√(1 − u²). With u = 2x, multiply by 2 for the chain rule and note u² = 4x².'
     },
     {
       tier: 'red',
       q: "A particle moves so that \\(x = \\sin^2 t,\\; y = \\cos t\\). Find the rate of change of \\(y\\) with respect to \\(x\\) when \\(t = \\pi/3\\).",
       options: ["\\(-1\\)","\\(-\\frac{\\sqrt{3}}{2}\\)","\\(-\\frac{1}{2}\\)","\\(-\\frac{1}{\\sqrt{3}}\\)"],
-      answer: 0
+      answer: 0, explanation: 'dy/dt = −sin t and dx/dt = 2sin t cos t, so dy/dx = −1/(2cos t). At t = π/3, cos t = ½, so the answer is −1.'
     },
   ],
 
@@ -537,7 +537,7 @@ const EDEXCEL_MCQ_P17_P21 = {
       tier: 'red',
       q: "Apply Newton-Raphson to \\(f(x) = x^3 - 3x + 1\\) with \\(x_0 = 0\\). What happens?",
       options: ["It fails because the tangent at \\(x_0 = 0\\) is vertical","It converges quickly to the root near \\(0.347\\): \\(x_1 = \\frac{1}{3}\\), \\(x_2 \\approx 0.3472\\)","It fails because \\(f(0) = 0\\)","It fails because the function has no roots"],
-      answer: 1
+      answer: 1, explanation: 'f(0) = 1 and f′(0) = −3, so x₁ = 0 + 1/3. Then x₂ = 1/3 + 1/72 ≈ 0.3472, and it settles almost at once because the gradient there is steep.'
     },
     {
       tier: 'red',
@@ -549,19 +549,19 @@ const EDEXCEL_MCQ_P17_P21 = {
       tier: 'red',
       q: 'A student uses \\(x_{n+1} = x_n^2 - 2\\) near \\(x = 2\\) to solve \\(x^2 - x - 2 = 0\\). What happens?',
       options: ['It converges to \\(x=2\\)', 'It converges to \\(x=-1\\)', 'It oscillates between two values', 'The iteration diverges since \\(|g\'(2)| = 4 > 1\\)'],
-      answer: 3
+      answer: 3, explanation: 'g(x) = x² − 2, so g′(x) = 2x and g′(2) = 4. When the size of the gradient at the root is more than 1, each step moves further from the root.'
     },
     {
       tier: 'red',
       q: 'Using \\(h = 0.25\\) and the trapezium rule, estimate \\(\\int_0^1 \\frac{1}{1+x^2}dx\\). The exact answer is \\(\\pi/4\\). The error is approximately:',
       options: ['\\(0.0026\\)', '\\(0.05\\)', '\\(0.1\\)', '\\(0\\)'],
-      answer: 0
+      answer: 0, explanation: 'The trapezium rule gives 0.125 × [1 + 0.5 + 2(0.9412 + 0.8 + 0.64)] ≈ 0.7828. The exact value is 0.7854, so the error is about 0.0026.'
     },
     {
       tier: 'red',
       q: 'The equation \\(e^x = 3 - 2x\\) has a root in \\((0,1)\\). An appropriate rearrangement for convergent iteration is:',
       options: ['\\(x = e^x - 3\\)', '\\(x = \\frac{3 - e^x}{2}\\) (converges since \\(|g\'| = e^x/2 < 1\\) near root)', '\\(x = \\ln(3-2x)\\) (always converges)', '\\(x = 3 - e^x\\) (always converges)'],
-      answer: 1
+      answer: 1, explanation: 'Rearranging 2x = 3 − eˣ gives x = (3 − eˣ)/2. The root is near 0.594, where |g′| = e^0.594/2 ≈ 0.91, which is less than 1, so it converges.'
     },
     {
       tier: 'red',
@@ -732,31 +732,31 @@ const EDEXCEL_MCQ_P17_P21 = {
       tier: 'red',
       q: 'Find \\(\\int \\frac{x^2+1}{(x-1)(x^2+1)}\\,dx\\). First simplify using partial fractions.',
       options: ['\\(\\ln|x-1| + C\\)', '\\(\\ln|x-1| + \\arctan x + C\\)', '\\(\\frac{1}{x-1} + C\\)', '\\(\\ln(x^2+1) + C\\)'],
-      answer: 0
+      answer: 0, explanation: 'The factor x² + 1 is on the top and the bottom, so it cancels to leave 1/(x − 1). This integrates to ln|x − 1| + C.'
     },
     {
       tier: 'red',
       q: 'Solve the ODE \\(\\frac{dy}{dx} = \\frac{1+y^2}{1+x^2}\\) with \\(y(0) = 0\\).',
       options: ['\\(y = \\sin x\\)', '\\(y = \\tan(\\arctan x) = x\\)', '\\(y = \\arctan x\\)', '\\(y = \\frac{x}{1+x^2}\\)'],
-      answer: 1
+      answer: 1, explanation: 'Separate: ∫dy/(1 + y²) = ∫dx/(1 + x²), so arctan y = arctan x + C. y(0) = 0 gives C = 0, so y = x.'
     },
     {
       tier: 'red',
       q: "Using the substitution \\(t = \\tan(x/2)\\), which of these correctly transforms \\(\\int \\frac{1}{1+\\sin x}\\,dx\\)?",
       options: ["\\(\\int \\frac{2}{(1+t^2)(1+t)}\\,dt\\)","\\(\\int \\frac{1}{1+t}\\,dt\\)","\\(\\int \\frac{2}{(1+t)^2}\\,dt\\)","\\(\\int \\frac{1}{(1+t)^2}\\,dt\\)"],
-      answer: 2
+      answer: 2, explanation: 'sin x = 2t/(1 + t²) and dx = 2/(1 + t²) dt. Then 1 + sin x = (1 + t)²/(1 + t²), and the (1 + t²) terms cancel to leave 2/(1 + t)².'
     },
     {
       tier: 'red',
       q: 'Newton\'s law of cooling: \\(\\frac{d\\theta}{dt} = -k(\\theta - 20)\\), \\(\\theta(0) = 80\\), \\(\\theta(10) = 60\\). Find \\(\\theta(20)\\).',
       options: ['\\(40\\)°C', '\\(50\\)°C', '\\(55\\)°C', '\\(20 + 60 \\cdot \\left(\\frac{40}{60}\\right)^2 = 46.\\overline{6}\\)°C'],
-      answer: 3
+      answer: 3, explanation: 'The gap above 20°C falls from 60 to 40 in 10 minutes, a factor of ⅔. In the next 10 minutes it falls by ⅔ again to 26.7, so θ ≈ 46.7°C.'
     },
     {
       tier: 'red',
       q: 'Find \\(\\int_1^e \\frac{(\\ln x)^2}{x}\\,dx\\).',
       options: ['\\(\\frac{1}{3}\\)', '\\(1\\)', '\\(\\frac{1}{2}\\)', '\\(e-1\\)'],
-      answer: 0
+      answer: 0, explanation: 'Let u = ln x, so du = dx/x and the limits become 0 and 1. ∫u² du = [u³/3] from 0 to 1 = ⅓.'
     },
   ],
 
@@ -801,7 +801,7 @@ const EDEXCEL_MCQ_P17_P21 = {
       tier: 'red',
       q: 'The midpoint \\(M\\) of \\(A(1,3,-1)\\) and \\(B(5,-1,3)\\) has position vector:',
       options: ['\\(\\begin{pmatrix}2\\\\4\\\\-1\\end{pmatrix}\\)', '\\(\\begin{pmatrix}3\\\\1\\\\1\\end{pmatrix}\\)', '\\(\\begin{pmatrix}4\\\\2\\\\2\\end{pmatrix}\\)', '\\(\\begin{pmatrix}6\\\\2\\\\2\\end{pmatrix}\\)'],
-      answer: 1
+      answer: 1, explanation: 'Average each coordinate: (1 + 5)/2 = 3, (3 − 1)/2 = 1 and (−1 + 3)/2 = 1.'
     },
     { tier: 'green', q: 'If \\(\\mathbf{a}=2\\mathbf{i}-\\mathbf{j}+3\\mathbf{k}\\) and \\(\\mathbf{b}=\\mathbf{i}+4\\mathbf{j}-\\mathbf{k}\\), then \\(\\mathbf{a}+\\mathbf{b}\\) equals:', options: ['\\(3\\mathbf{i}+3\\mathbf{j}+2\\mathbf{k}\\)', '\\(3\\mathbf{i}+5\\mathbf{j}+4\\mathbf{k}\\)', '\\(\\mathbf{i}-5\\mathbf{j}+4\\mathbf{k}\\)', '\\(2\\mathbf{i}-4\\mathbf{j}-3\\mathbf{k}\\)'], answer: 0, explanation: 'Add matching components: \\(2+1,\\ -1+4,\\ 3-1\\).' },
     { tier: 'green', q: 'The vector \\(\\overrightarrow{AB}\\), in terms of the position vectors \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\), is:', options: ['\\(\\mathbf{a}-\\mathbf{b}\\)', '\\(\\mathbf{a}+\\mathbf{b}\\)', '\\(\\frac{1}{2}(\\mathbf{a}+\\mathbf{b})\\)', '\\(\\mathbf{b}-\\mathbf{a}\\)'], answer: 3, explanation: 'Go from A to O, then O to B: \\(-\\mathbf{a}+\\mathbf{b}\\).' },

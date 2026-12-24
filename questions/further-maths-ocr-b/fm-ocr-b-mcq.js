@@ -26,7 +26,7 @@ const FM_OCR_B_MCQ = {
     { q: 'The conclusion of a valid induction must state:', options: ['Assume P(k) true', 'By induction, P(n) holds for all required \\(n\\)', 'The result is obvious', 'P(n) depends on \\(k\\), so it holds whenever P(k) holds'], answer: 1 },
   ],
   red: [
-    { q: 'Which statement is NOT proved by induction alone?', options: ['\\(7^n-1\\) is divisible by 6 for every positive integer \\(n\\)','\\(\\sum r=n(n+1)/2\\)','The set \\(\\mathbb{R}\\) is uncountable','\\(2^n>n\\) for \\(n\\ge1\\)'], answer: 2 },
+    { q: 'Which statement is NOT proved by induction alone?', options: ['\\(7^n-1\\) is divisible by 6 for every positive integer \\(n\\)','\\(\\sum r=n(n+1)/2\\)','The set \\(\\mathbb{R}\\) is uncountable','\\(2^n>n\\) for \\(n\\ge1\\)'], answer: 2, explanation: 'Induction proves statements about the whole numbers, one after another. That ℝ is uncountable is proved by contradiction, with Cantor\'s diagonal argument.' },
     { q: 'Strong induction differs from ordinary induction by:', options: ['Being weaker','Using contradiction','Skipping the base case and assuming every earlier case directly','Assuming \\(P(1),\\ldots,P(k)\\) all true in the step'], answer: 3 },
     { q: 'Proof by exhaustion is valid when:', options: ['The number of cases is finite','We find one example','The domain is infinite','We use contradiction for every single case'], answer: 0 },
     { q: 'De Moivre\'s theorem for negative \\(n\\) is proved using:', options: ['Direct expansion','The result for positive \\(n\\) plus \\(z^{-1}=\\bar{z}/|z|^2\\)','Binomial theorem only','Exhaustion'], answer: 1 },
@@ -50,10 +50,10 @@ const FM_OCR_B_MCQ = {
     { q: 'If \\(2+3i\\) is a root of a real polynomial, another root is:', options: ['\\(-2-3i\\)', '\\(-2+3i\\)', '\\(3+2i\\)', '\\(2-3i\\)'], answer: 3 },
   ],
   red: [
-    { q: 'How many distinct 5th roots of unity are there?', options: ['5','10','4','1'], answer: 0 },
-    { q: 'The sum of all \\(n\\)th roots of unity (\\(n\\ge2\\)) equals:', options: ['\\(-1\\)','\\(0\\)','\\(1\\)','\\(n\\)'], answer: 1 },
+    { q: 'How many distinct 5th roots of unity are there?', options: ['5','10','4','1'], answer: 0, explanation: 'z⁵ = 1 has 5 different solutions. They are spaced 72° apart on the unit circle.' },
+    { q: 'The sum of all \\(n\\)th roots of unity (\\(n\\ge2\\)) equals:', options: ['\\(-1\\)','\\(0\\)','\\(1\\)','\\(n\\)'], answer: 1, explanation: 'The roots satisfy zⁿ − 1 = 0, which has no zⁿ⁻¹ term when n ≥ 2, so their sum is 0.' },
     { q: 'Locus \\(|z-2|=|z+2i|\\) is:', options: ['Circle','Half-line','Perpendicular bisector of the segment from \\((2,0)\\) to \\((0,-2)\\)','Ellipse'], answer: 2 },
-    { q: 'Use de Moivre to express \\(\\cos 3\\theta\\):', options: ['\\(3\\cos\\theta+\\cos 3\\theta\\)','\\(3\\cos\\theta-4\\cos^3\\theta\\)','\\(\\cos^3\\theta\\) only','\\(4\\cos^3\\theta-3\\cos\\theta\\)'], answer: 3 },
+    { q: 'Use de Moivre to express \\(\\cos 3\\theta\\):', options: ['\\(3\\cos\\theta+\\cos 3\\theta\\)','\\(3\\cos\\theta-4\\cos^3\\theta\\)','\\(\\cos^3\\theta\\) only','\\(4\\cos^3\\theta-3\\cos\\theta\\)'], answer: 3, explanation: 'The real part of (c + is)³ is c³ − 3cs². Put s² = 1 − c²: c³ − 3c + 3c³ = 4c³ − 3c.' },
     { q: 'Transformation \\(w=iz\\) represents:', options: ['Rotation \\(\\pi/2\\) anticlockwise about origin','Reflection in the imaginary axis of the Argand diagram','Dilation','Identity'], answer: 0 },
   ],
 },
@@ -75,11 +75,11 @@ const FM_OCR_B_MCQ = {
     { q: 'If \\(A\\) is \\(3\\times3\\) and \\(\\det A=0\\), then the system \\(Ax=0\\) has:', options: ['No solution', 'Exactly two solutions', 'A line or plane of solutions', 'A unique solution \\(x=0\\)'], answer: 2 },
   ],
   red: [
-    { q: 'An eigenvector \\(v\\) of \\(A\\) corresponding to eigenvalue \\(\\lambda\\) satisfies:', options: ['\\(\\det(A-v)=0\\)','\\(Av=\\lambda^2 v,\\; v\\ne0\\) (squared)','\\(Av=v\\)','\\(Av=\\lambda v,\\; v\\ne0\\)'], answer: 3 },
+    { q: 'An eigenvector \\(v\\) of \\(A\\) corresponding to eigenvalue \\(\\lambda\\) satisfies:', options: ['\\(\\det(A-v)=0\\)','\\(Av=\\lambda^2 v,\\; v\\ne0\\) (squared)','\\(Av=v\\)','\\(Av=\\lambda v,\\; v\\ne0\\)'], answer: 3, explanation: 'A only stretches an eigenvector by the factor λ, so Av = λv. v = 0 is left out because it would work for every λ.' },
     { q: 'Diagonalisation: \\(A=PDP^{-1}\\) where:', options: ['\\(D\\) is diagonal with eigenvalues; \\(P\\) has eigenvectors as columns','\\(P\\) is diagonal, \\(D\\) has eigenvectors','\\(P\\) is always orthogonal','\\(D=I\\)'], answer: 0 },
     { q: '\\(A^n\\) where \\(A=PDP^{-1}\\) equals:', options: ['\\(P^nD^nP^{-n}\\)','\\(PD^nP^{-1}\\)','\\(P^nDP^{-n}\\)','\\(PD^nP^{-n}\\)'], answer: 1 },
     { q: 'Cayley–Hamilton theorem states that every matrix:', options: ['Has a unique inverse','Is symmetric','Satisfies its own characteristic equation','Equals its transpose and has a unique inverse'], answer: 2 },
-    { q: 'The characteristic polynomial of \\(\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}\\) is:', options: ['\\(\\lambda^2-10\\)','\\(\\lambda^2-7\\lambda+12\\)','\\(\\lambda^2+5\\lambda+6\\)','\\(\\lambda^2-7\\lambda+10\\)'], answer: 3 },
+    { q: 'The characteristic polynomial of \\(\\begin{pmatrix}4&1\\\\2&3\\end{pmatrix}\\) is:', options: ['\\(\\lambda^2-10\\)','\\(\\lambda^2-7\\lambda+12\\)','\\(\\lambda^2+5\\lambda+6\\)','\\(\\lambda^2-7\\lambda+10\\)'], answer: 3, explanation: 'For a 2 × 2 matrix it is λ² − (trace)λ + det. The trace is 4 + 3 = 7 and the determinant is 12 − 2 = 10.' },
   ],
 },
 
@@ -101,7 +101,7 @@ const FM_OCR_B_MCQ = {
   ],
   red: [
     { q: 'Shortest distance from point \\(\\mathbf{p}\\) to line \\(\\mathbf{r}=\\mathbf{a}+\\lambda\\mathbf{d}\\):', options: ['\\(|(\\mathbf{p}-\\mathbf{a})\\cdot\\mathbf{d}|/|\\mathbf{d}|\\) (the projection)','\\(|\\mathbf{d}|\\)','\\(|(\\mathbf{p}-\\mathbf{a})\\times\\mathbf{d}|/|\\mathbf{d}|\\)','\\(|\\mathbf{p}-\\mathbf{a}|\\)'], answer: 2 },
-    { q: 'Two skew lines: shortest distance uses:', options: ['\\(|\\mathbf{a}_2-\\mathbf{a}_1|\\)','Distance from midpoint','\\(|\\mathbf{d}_1\\times\\mathbf{d}_2|\\)','\\(\\dfrac{|(\\mathbf{a}_2-\\mathbf{a}_1)\\cdot(\\mathbf{d}_1\\times\\mathbf{d}_2)|}{|\\mathbf{d}_1\\times\\mathbf{d}_2|}\\)'], answer: 3 },
+    { q: 'Two skew lines: shortest distance uses:', options: ['\\(|\\mathbf{a}_2-\\mathbf{a}_1|\\)','Distance from midpoint','\\(|\\mathbf{d}_1\\times\\mathbf{d}_2|\\)','\\(\\dfrac{|(\\mathbf{a}_2-\\mathbf{a}_1)\\cdot(\\mathbf{d}_1\\times\\mathbf{d}_2)|}{|\\mathbf{d}_1\\times\\mathbf{d}_2|}\\)'], answer: 3, explanation: 'd₁ × d₂ is at right angles to both lines. Projecting the vector between a point on each line onto this direction gives the distance.' },
     { q: 'Area of triangle with vertices \\(\\mathbf{A},\\mathbf{B},\\mathbf{C}\\):', options: ['\\(\\tfrac{1}{2}|\\overrightarrow{AB}\\times\\overrightarrow{AC}|\\)','\\(\\tfrac{1}{2}|\\overrightarrow{AB}|\\)','\\(|\\overrightarrow{AB}\\times\\overrightarrow{AC}|\\) (the parallelogram)','\\(\\mathbf{A}+\\mathbf{B}+\\mathbf{C}\\)'], answer: 0 },
     { q: 'The equation of plane through 3 non-collinear points uses:', options: ['Average of points','Normal = (B−A) × (C−A)','Sum of vectors','Dot product of the two sides AB and AC'], answer: 1 },
   ],
@@ -124,8 +124,8 @@ const FM_OCR_B_MCQ = {
     { q: 'Radius of convergence of \\(\\ln(1+x)\\):', options: ['All \\(x\\)', '\\(|x|<2\\)', '\\(|x|<\\infty\\)', '\\(|x|<1\\) (radius 1)'], answer: 3 },
   ],
   red: [
-    { q: 'Evaluate \\(\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}\\) using series:', options: ['\\(1/2\\)','\\(2\\)','\\(0\\) (as \\(x\\to0\\))','\\(1\\)'], answer: 0 },
-    { q: '\\(\\sum_{r=1}^{\\infty}\\frac{1}{r(r+1)}\\) telescopes to:', options: ['\\(\\ln 2\\)','\\(1\\)','\\(\\infty\\)','\\(1/2\\)'], answer: 1 },
+    { q: 'Evaluate \\(\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}\\) using series:', options: ['\\(1/2\\)','\\(2\\)','\\(0\\) (as \\(x\\to0\\))','\\(1\\)'], answer: 0, explanation: 'cos x = 1 − x²/2 + x⁴/24 − …, so (1 − cos x)/x² = ½ − x²/24 + …, which tends to ½.' },
+    { q: '\\(\\sum_{r=1}^{\\infty}\\frac{1}{r(r+1)}\\) telescopes to:', options: ['\\(\\ln 2\\)','\\(1\\)','\\(\\infty\\)','\\(1/2\\)'], answer: 1, explanation: '1/(r(r + 1)) = 1/r − 1/(r + 1). The sum to n is 1 − 1/(n + 1), which tends to 1.' },
     { q: 'The Taylor expansion of \\(f\\) about \\(x=a\\):', options: ['\\(\\sum f(a)/n!\\)','\\(f(a)+x\\)','\\(\\sum f^{(n)}(a)(x-a)^n/n!\\)','\\(\\sum f^{(n)}(a)x^n/n!\\)'], answer: 2 },
     { q: '\\(e^{ix}\\) = ', options: ['\\(i\\cos x+\\sin x\\)','\\(ix+e^x\\)','\\(e^x\\cos 1\\)','\\(\\cos x+i\\sin x\\)'], answer: 3 },
   ],
@@ -151,7 +151,7 @@ const FM_OCR_B_MCQ = {
     { q: 'If \\(\\alpha,\\beta,\\gamma\\) are roots of cubic \\(x^3+px+q=0\\), then \\(\\alpha+\\beta+\\gamma=\\)', options: ['\\(p\\)','\\(-q\\)','\\(0\\)','\\(-p\\)'], answer: 2 },
     { q: 'For \\(ax^n+\\cdots+c=0\\), the constant term \\(c/a\\) equals:', options: ['Sum of pairs','Always 1','Sum of roots','\\((-1)^n\\) times product of roots'], answer: 3 },
     { q: 'Substitution \\(y=x+k\\) transforms roots by:', options: ['Shifting by \\(k\\)','Scaling every root by a factor of \\(k\\)','Negating','Inverting'], answer: 0 },
-    { q: 'Finding cubic with roots \\(1/\\alpha,1/\\beta,1/\\gamma\\) uses substitution:', options: ['\\(y=-x\\)','\\(y=1/x\\)','\\(y=\\alpha\\)','\\(y=x+1\\)'], answer: 1 },
+    { q: 'Finding cubic with roots \\(1/\\alpha,1/\\beta,1/\\gamma\\) uses substitution:', options: ['\\(y=-x\\)','\\(y=1/x\\)','\\(y=\\alpha\\)','\\(y=x+1\\)'], answer: 1, explanation: 'If x is an old root, the new root is y = 1/x. Put x = 1/y in the old equation, then multiply through by y³.' },
   ],
 },
 
@@ -172,10 +172,10 @@ const FM_OCR_B_MCQ = {
     { q: 'Area enclosed by \\(r=2\\) (a circle of radius 2):', options: ['\\(2\\pi\\)', '\\(\\pi\\)', '\\(8\\pi\\)', '\\(4\\pi\\)'], answer: 3 },
   ],
   red: [
-    { q: 'The number of petals of rose \\(r=a\\sin 4\\theta\\):', options: ['8','2','4','16'], answer: 0 },
-    { q: 'Petals of \\(r=a\\sin 3\\theta\\):', options: ['6','3','12','2'], answer: 1 },
+    { q: 'The number of petals of rose \\(r=a\\sin 4\\theta\\):', options: ['8','2','4','16'], answer: 0, explanation: 'For r = a sin nθ, an even n gives 2n petals. With n = 4 there are 8.' },
+    { q: 'Petals of \\(r=a\\sin 3\\theta\\):', options: ['6','3','12','2'], answer: 1, explanation: 'For r = a sin nθ, an odd n gives n petals, because the negative values of r draw over the same ones. With n = 3 there are 3.' },
     { q: 'Horizontal tangents of polar curve occur when \\(dy/d\\theta=\\)', options: ['\\(\\infty\\)','\\(r\\cos\\theta\\)','0','undefined'], answer: 2 },
-    { q: 'Area of one petal of \\(r=\\sin 2\\theta\\):', options: ['\\(\\pi/2\\)','\\(\\pi/4\\)','\\(\\pi\\)','\\(\\pi/8\\)'], answer: 3 },
+    { q: 'Area of one petal of \\(r=\\sin 2\\theta\\):', options: ['\\(\\pi/2\\)','\\(\\pi/4\\)','\\(\\pi\\)','\\(\\pi/8\\)'], answer: 3, explanation: 'One petal runs from 0 to π/2. Area = ½ × the integral of sin²2θ = ¼ × the integral of (1 − cos 4θ) = ¼ × π/2 = π/8.' },
   ],
 },
 
@@ -196,10 +196,10 @@ const FM_OCR_B_MCQ = {
     { q: 'Integration \\(\\int\\dfrac{dx}{\\sqrt{x^2+4}}=\\)', options: ['\\(\\arctan(x/2)\\)', '\\(\\operatorname{arsinh}(x/2)+C\\)', '\\(\\operatorname{arcosh}(x/2)+C\\) for \\(x\\ge2\\)', '\\(\\arcsin(x/2)\\)'], answer: 1 },
   ],
   red: [
-    { q: 'Range of \\(\\tanh x\\):', options: ['\\(\\mathbb{R}\\)','\\([0,1]\\)','\\((-1,1)\\)','\\([-1,1]\\)'], answer: 2 },
+    { q: 'Range of \\(\\tanh x\\):', options: ['\\(\\mathbb{R}\\)','\\([0,1]\\)','\\((-1,1)\\)','\\([-1,1]\\)'], answer: 2, explanation: 'tanh x = (e²ˣ − 1)/(e²ˣ + 1). It tends to 1 as x → ∞ and to −1 as x → −∞, but never reaches either.' },
     { q: '\\(\\cosh\\) is:', options: ['Odd','Decreasing','Unbounded below','Even'], answer: 3 },
-    { q: 'For all real \\(x\\), \\(\\cosh x\\ge\\)', options: ['\\(1\\)','\\(e^x\\)','\\(0\\)','\\(-1\\)'], answer: 0 },
-    { q: '\\(\\sinh 2x=\\)', options: ['\\(\\sinh^2 x-\\cosh^2 x\\)','\\(2\\sinh x\\cosh x\\)','\\(2\\cosh^2 x\\)','\\(\\cosh^2 x+\\sinh^2 x\\)'], answer: 1 },
+    { q: 'For all real \\(x\\), \\(\\cosh x\\ge\\)', options: ['\\(1\\)','\\(e^x\\)','\\(0\\)','\\(-1\\)'], answer: 0, explanation: 'cosh x is the mean of eˣ and e⁻ˣ, whose product is 1. Its smallest value is at x = 0, where it is 1.' },
+    { q: '\\(\\sinh 2x=\\)', options: ['\\(\\sinh^2 x-\\cosh^2 x\\)','\\(2\\sinh x\\cosh x\\)','\\(2\\cosh^2 x\\)','\\(\\cosh^2 x+\\sinh^2 x\\)'], answer: 1, explanation: '2 × (eˣ − e⁻ˣ)/2 × (eˣ + e⁻ˣ)/2 = (e²ˣ − e⁻²ˣ)/2 = sinh 2x.' },
   ],
 },
 
@@ -221,8 +221,8 @@ const FM_OCR_B_MCQ = {
   ],
   red: [
     { q: '\\(\\int_0^{\\infty}e^{-x}\\,dx\\) equals:', options: ['\\(1\\)','\\(0\\)','\\(e\\)','\\(\\infty\\)'], answer: 0 },
-    { q: '\\(\\int_0^{\\infty}xe^{-x}\\,dx\\) equals:', options: ['\\(2\\)','\\(1\\)','\\(0\\)','\\(e\\)'], answer: 1 },
-    { q: 'Volume of revolution about \\(x\\)-axis of \\(y=\\sqrt{x}\\) from 0 to 4:', options: ['\\(\\pi\\)','\\(4\\pi\\)','\\(8\\pi\\)','\\(16\\pi\\)'], answer: 2 },
+    { q: '\\(\\int_0^{\\infty}xe^{-x}\\,dx\\) equals:', options: ['\\(2\\)','\\(1\\)','\\(0\\)','\\(e\\)'], answer: 1, explanation: 'By parts the integral is −xe⁻ˣ − e⁻ˣ. At ∞ both terms are 0, and at 0 it is −1, so the answer is 0 − (−1) = 1.' },
+    { q: 'Volume of revolution about \\(x\\)-axis of \\(y=\\sqrt{x}\\) from 0 to 4:', options: ['\\(\\pi\\)','\\(4\\pi\\)','\\(8\\pi\\)','\\(16\\pi\\)'], answer: 2, explanation: 'V = π × the integral of y² = π × the integral of x from 0 to 4 = π × 16/2 = 8π.' },
     { q: 'The integrand \\(\\sqrt{1+(y\')^2}\\) arises because:', options: ['Chain rule','Formula conversion','Pythagoras in polar','Pythagoras applied to \\(ds^2=dx^2+dy^2\\)'], answer: 3 },
   ],
 },
@@ -245,7 +245,7 @@ const FM_OCR_B_MCQ = {
   ],
   red: [
     { q: 'If PI trial is in CF, multiply trial by:', options: ['Nothing','\\(e^x\\)','\\(x\\) (or \\(x^2\\) if repeated clash)','\\(x^2\\) always, whatever the clash is'], answer: 2 },
-    { q: 'Newton\'s Law of Cooling \\(dT/dt=-k(T-T_{env})\\) has solution:', options: ['\\(T=T_{env}+kt\\) (linear cooling)','\\(T=T_0+kt\\)','\\(T=e^{-kt}\\)','\\(T=T_{env}+Ce^{-kt}\\)'], answer: 3 },
+    { q: 'Newton\'s Law of Cooling \\(dT/dt=-k(T-T_{env})\\) has solution:', options: ['\\(T=T_{env}+kt\\) (linear cooling)','\\(T=T_0+kt\\)','\\(T=e^{-kt}\\)','\\(T=T_{env}+Ce^{-kt}\\)'], answer: 3, explanation: 'Separate the variables: ln|T − T_env| = −kt + c. So T − T_env = Ce⁻ᵏᵗ, and the temperature tends to that of the surroundings.' },
     { q: 'Underdamped oscillator has aux roots:', options: ['Complex with negative real part','Real positive','Real, distinct and both negative','Real repeated'], answer: 0 },
     { q: 'Resonance occurs when:', options: ['Damping is high','Driving frequency matches natural frequency','CF is a polynomial','Frequency is zero'], answer: 1 },
   ],
@@ -295,7 +295,7 @@ const FM_OCR_B_MCQ = {
   ],
   red: [
     { q: 'Car mass \\(m=1000\\), power \\(P=20\\) kW, resistance \\(R=500\\) N. At \\(v=20\\) m/s, acceleration:', options: ['\\(0\\) m/s²', '\\(0.25\\) m/s²', '\\(0.5\\) m/s²', '\\(1\\) m/s²'], answer: 2, explanation: 'F=1000 N, net=500, a=0.5' },
-    { q: 'Elastic string modulus \\(\\lambda\\), natural length \\(\\ell_0\\), extension \\(x\\). EPE:', options: ['\\(\\lambda x\\)','\\(\\lambda x/\\ell_0\\)','\\(\\lambda x^2/\\ell_0\\) (no factor ½)','\\(\\lambda x^2/(2\\ell_0)\\)'], answer: 3 },
+    { q: 'Elastic string modulus \\(\\lambda\\), natural length \\(\\ell_0\\), extension \\(x\\). EPE:', options: ['\\(\\lambda x\\)','\\(\\lambda x/\\ell_0\\)','\\(\\lambda x^2/\\ell_0\\) (no factor ½)','\\(\\lambda x^2/(2\\ell_0)\\)'], answer: 3, explanation: 'The tension is λx/l₀, which rises steadily from 0. The work done is the area of the triangle: ½ × x × λx/l₀.' },
     { q: 'Energy lost to friction = ', options: ['Friction force × distance travelled','Friction × acceleration','0 (always)','\\(\\mu R\\)'], answer: 0 },
     { q: 'Pulling with force at angle \\(\\theta\\) above horizontal: horizontal work:', options: ['\\(Fs/\\cos\\theta\\)','\\(F\\cos\\theta\\cdot s\\)','\\(F\\sin\\theta\\cdot s\\)','\\(Fs\\)'], answer: 1 },
   ],
@@ -318,7 +318,7 @@ const FM_OCR_B_MCQ = {
     { q: 'Oblique impact with smooth wall: parallel component of velocity is:', options: ['Zero', 'Reversed', '\\(e\\times\\) original', 'Unchanged'], answer: 3 },
   ],
   red: [
-    { q: 'KE lost in collision = ', options: ['\\(\\tfrac{1}{2}\\frac{m_1m_2}{m_1+m_2}(u_1-u_2)^2(1-e^2)\\)','Momentum','0','\\(m_1+m_2\\)'], answer: 0 },
+    { q: 'KE lost in collision = ', options: ['\\(\\tfrac{1}{2}\\frac{m_1m_2}{m_1+m_2}(u_1-u_2)^2(1-e^2)\\)','Momentum','0','\\(m_1+m_2\\)'], answer: 0, explanation: 'Check special cases: e = 1 gives no loss, and equal velocities give no loss. The loss is greatest when e = 0 and the particles join.' },
     { q: 'For successive bounces with \\(e<1\\), total distance converges because:', options: ['\\(e^2>1\\)','Geometric series with ratio \\(e^2<1\\)','No friction','Gravity decreases with each successive bounce'], answer: 1 },
     { q: 'Impulse as vector equals:', options: ['\\(\\Delta(m)\\)','\\(|v|m\\)','Vector change in momentum','\\(m\\cdot\\Delta v_x\\) only'], answer: 2 },
     { q: 'Elastic collision (\\(e=1\\)) between equal masses, one at rest:', options: ['Both stop','Both continue','First ball speeds up and the second moves off at half the speed','Moving ball stops; other moves off with same velocity'], answer: 3 },
@@ -419,7 +419,7 @@ const FM_OCR_B_MCQ = {
     { q: 'Rare-events rule: \\(B(n,p)\\approx\\operatorname{Po}(np)\\) requires:', options: ['\\(n\\) large, \\(p\\) small','\\(n\\) small','Always','\\(p\\) close to 1 and \\(n\\) small'], answer: 0 },
     { q: 'For a Poisson test 2-tailed, we compare:', options: ['Just upper tail','The smaller tail probability to \\(\\alpha/2\\)','Mean of test','Observed to \\(\\lambda\\)'], answer: 1 },
     { q: 'Poisson process waiting times follow:', options: ['Poisson (discrete counts)','Normal','Exponential','Uniform'], answer: 2 },
-    { q: 'Between arrivals with rate \\(\\lambda\\), mean wait:', options: ['\\(\\lambda\\)','\\(\\lambda^2\\)','0','\\(1/\\lambda\\)'], answer: 3 },
+    { q: 'Between arrivals with rate \\(\\lambda\\), mean wait:', options: ['\\(\\lambda\\)','\\(\\lambda^2\\)','0','\\(1/\\lambda\\)'], answer: 3, explanation: 'The time between arrivals in a Poisson process is exponential, with mean 1/λ. At 6 per hour, for example, the mean wait is 1/6 of an hour.' },
   ],
 },
 
@@ -464,7 +464,7 @@ const FM_OCR_B_MCQ = {
     { q: '\\(\\chi^2\\) test is:', options: ['Two-tailed, with half the significance in each tail', 'Small-sample', 'Normal-based', 'Always one-tailed (upper)'], answer: 3 },
   ],
   red: [
-    { q: 'For \\(2\\times 2\\) table with Yates:', options: ['\\(\\sum(|O-E|-0.5)^2/E\\)','Same as large','\\(\\sum(O-E)^2/E\\) (no correction)','Subtract 1'], answer: 0 },
+    { q: 'For \\(2\\times 2\\) table with Yates:', options: ['\\(\\sum(|O-E|-0.5)^2/E\\)','Same as large','\\(\\sum(O-E)^2/E\\) (no correction)','Subtract 1'], answer: 0, explanation: 'A 2 × 2 table has 1 degree of freedom. Yates\' correction takes 0.5 off the size of each difference before squaring.' },
     { q: 'If observed = expected everywhere, \\(\\chi^2=\\)', options: ['Critical value','0','1','\\(\\infty\\)'], answer: 1 },
     { q: '\\(\\chi^2\\) is approximately chi-squared distribution because:', options: ['It sums squares','By symmetry','CLT: \\((O-E)/\\sqrt{E}\\approx N(0,1)\\)','It is Poisson'], answer: 2 },
     { q: 'A very small \\(\\chi^2\\) (much smaller than expected) might indicate:', options: ['Obviously correct data, with a perfect model','Test failure','Too many d.f.','Data too good a fit — possibly fudged'], answer: 3 },
@@ -516,8 +516,8 @@ const FM_OCR_B_MCQ = {
   red: [
     { q: 'Hamiltonian cycle visits:', options: ['Every vertex exactly once, returning to start','Every vertex twice','Every edge once','Only adjacent'], answer: 0 },
     { q: 'No simple test for Hamiltonicity — problem is:', options: ['Trivial','NP-complete','Polynomial','Solvable always'], answer: 1 },
-    { q: 'Planar graph satisfies \\(E\\le\\)', options: ['\\(V^2\\)','\\(V-1\\) (a tree)','\\(3V-6\\)','\\(V\\)'], answer: 2 },
-    { q: 'Smallest non-planar graphs:', options: ['Tree','\\(K_4\\) and \\(K_{2,3}\\) only','\\(K_3\\)','\\(K_5\\) and \\(K_{3,3}\\)'], answer: 3 },
+    { q: 'Planar graph satisfies \\(E\\le\\)', options: ['\\(V^2\\)','\\(V-1\\) (a tree)','\\(3V-6\\)','\\(V\\)'], answer: 2, explanation: 'Each face has at least 3 edges, so 3F ≤ 2E. Put F = 2 − V + E into this: 6 − 3V + 3E ≤ 2E, so E ≤ 3V − 6 (for V ≥ 3).' },
+    { q: 'Smallest non-planar graphs:', options: ['Tree','\\(K_4\\) and \\(K_{2,3}\\) only','\\(K_3\\)','\\(K_5\\) and \\(K_{3,3}\\)'], answer: 3, explanation: 'K₅ has 10 edges, but a planar graph with 5 vertices has at most 9. By Kuratowski\'s theorem, every non-planar graph contains a subdivision of K₅ or K₃,₃.' },
   ],
 },
 
@@ -540,7 +540,7 @@ const FM_OCR_B_MCQ = {
   red: [
     { q: 'Prim vs Kruskal: results are:', options: ['Depend on weights','Prim is faster','Always same MST weight (tree may differ if ties)','Always different'], answer: 2 },
     { q: 'TSP upper bound via nearest-neighbour is:', options: ['Exact','A lower bound for the optimal tour','Meaningless','Heuristic, may not be optimal'], answer: 3 },
-    { q: 'Dijkstra\'s complexity is typically:', options: ['\\(O(E\\log V)\\) or \\(O(V^2)\\)','\\(O(2^V)\\) (exponential in \\(V\\))','\\(O(1)\\)','\\(O(V)\\)'], answer: 0 },
+    { q: 'Dijkstra\'s complexity is typically:', options: ['\\(O(E\\log V)\\) or \\(O(V^2)\\)','\\(O(2^V)\\) (exponential in \\(V\\))','\\(O(1)\\)','\\(O(V)\\)'], answer: 0, explanation: 'A simple version looks through all V vertices at each of V steps, so it is O(V²). A priority queue changes this to O(E log V).' },
     { q: 'Route inspection needs:', options: ['Hamiltonicity','Connected graph','MST','Planarity of the network'], answer: 1 },
   ],
 },

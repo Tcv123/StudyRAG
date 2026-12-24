@@ -137,15 +137,15 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
     red: [
       {
         q: "For \\(n = 7\\), \\(\\sum x = 35\\), \\(\\sum y = 56\\), \\(\\sum x^2 = 203\\), \\(\\sum y^2 = 480\\), \\(\\sum xy = 308\\). Calculate \\(r\\) correct to 3 s.f.",
-        options: ["\\(0.875\\)","\\(0.935\\)","\\(-0.935\\)","\\(0.820\\)"], answer: 1
+        options: ["\\(0.875\\)","\\(0.935\\)","\\(-0.935\\)","\\(0.820\\)"], answer: 1, explanation: 'Sₓₓ = 203 − 35²/7 = 28, Sᵧᵧ = 480 − 56²/7 = 32 and Sₓᵧ = 308 − 35 × 56/7 = 28. r = 28/√(28 × 32) ≈ 0.935.'
       },
       {
         q: "Data coded as \\(p = \\frac{x-3}{2}\\), \\(q = \\frac{y-10}{5}\\). Regression line of q on p: \\(q = 0.4 + 1.6p\\). Find the regression line of y on x.",
-        options: ["\\(y = 2 + 1.6x\\)","\\(y = 0.4 + 1.6x\\)","\\(y = 4x\\)","\\(y = 12 + 8x\\)"], answer: 2
+        options: ["\\(y = 2 + 1.6x\\)","\\(y = 0.4 + 1.6x\\)","\\(y = 4x\\)","\\(y = 12 + 8x\\)"], answer: 2, explanation: 'Substitute the codes: (y − 10)/5 = 0.4 + 0.8(x − 3). Multiply by 5: y − 10 = 2 + 4x − 12, so y = 4x.'
       },
       {
         q: 'Test \\(H_0: \\rho = 0\\) vs \\(H_1: \\rho \\neq 0\\) at 1% significance, \\(n = 15\\), \\(r = 0.60\\). Critical value is 0.6411. Conclusion:',
-        options: ['Reject \\(H_0\\); significant negative correlation','Accept \\(H_1\\) since \\(r > 0.5\\)','Reject \\(H_0\\); there is significant positive correlation at 1% level','Do not reject \\(H_0\\); insufficient evidence of linear correlation'], answer: 3
+        options: ['Reject \\(H_0\\); significant negative correlation','Accept \\(H_1\\) since \\(r > 0.5\\)','Reject \\(H_0\\); there is significant positive correlation at 1% level','Do not reject \\(H_0\\); insufficient evidence of linear correlation'], answer: 3, explanation: 'The size of r, 0.60, is less than the critical value 0.6411. It is not in the critical region, so there is not enough evidence at the 1% level.'
       },
       {
         q: 'The least squares regression minimises which quantity?',
@@ -153,7 +153,7 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
       },
       {
         q: "For a bivariate dataset, \\(S_{xx} = 50\\), \\(S_{yy} = 72\\), \\(r = 0.6\\). Find \\(S_{xy}\\).",
-        options: ["\\(2160\\)","\\(36\\)","\\(30\\)","\\(\\sqrt{3600}\\)"], answer: 1
+        options: ["\\(2160\\)","\\(36\\)","\\(30\\)","\\(\\sqrt{3600}\\)"], answer: 1, explanation: 'r = Sₓᵧ/√(SₓₓSᵧᵧ), so Sₓᵧ = 0.6 × √(50 × 72) = 0.6 × 60 = 36.'
       },
       {
         q: 'A student claims that because a regression line fits the data well (\\(r = 0.95\\)), the x-variable causes changes in y. Which response is correct?',
@@ -293,23 +293,23 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
     red: [
       {
         q: '\\(P(A) = 0.4\\), \\(P(B) = 0.35\\), \\(P(A \\cup B) = 0.58\\). Test whether A and B are independent.',
-        options: ['Independent since \\(P(A \\cup B) \\neq 0\\)','Cannot be determined from this information','Not independent since \\(P(A \\cap B) = 0.17 \\neq 0.14 = P(A)P(B)\\)','Independent since \\(P(A \\cap B) = P(A) \\times P(B)\\) in every case'], answer: 2
+        options: ['Independent since \\(P(A \\cup B) \\neq 0\\)','Cannot be determined from this information','Not independent since \\(P(A \\cap B) = 0.17 \\neq 0.14 = P(A)P(B)\\)','Independent since \\(P(A \\cap B) = P(A) \\times P(B)\\) in every case'], answer: 2, explanation: 'P(A ∩ B) = 0.4 + 0.35 − 0.58 = 0.17. For independence it would have to equal 0.4 × 0.35 = 0.14, and it doesn\'t.'
       },
       {
         q: 'Machine M1 makes 55% of items (1% defective); M2 makes 45% (3% defective). Given item is defective, find \\(P(M2|\\text{defective})\\).',
-        options: ['\\(0.289\\)','\\(0.45\\)','\\(0.03\\)','\\(0.711\\)'], answer: 3
+        options: ['\\(0.289\\)','\\(0.45\\)','\\(0.03\\)','\\(0.711\\)'], answer: 3, explanation: 'P(defective) = 0.55 × 0.01 + 0.45 × 0.03 = 0.0055 + 0.0135 = 0.019. The share from M2 is 0.0135/0.019 ≈ 0.711.'
       },
       {
         q: '3 events A, B, C are mutually independent with \\(P(A)=0.3\\), \\(P(B)=0.4\\), \\(P(C)=0.5\\). Find \\(P(A \\cup B \\cup C)\\).',
-        options: ['\\(0.79\\)','\\(0.06\\)','\\(0.94\\)','\\(1.2\\)'], answer: 0
+        options: ['\\(0.79\\)','\\(0.06\\)','\\(0.94\\)','\\(1.2\\)'], answer: 0, explanation: 'Find the chance that none happens: 0.7 × 0.6 × 0.5 = 0.21. At least one happens with probability 1 − 0.21 = 0.79.'
       },
       {
         q: 'A box has 4 red (R), 3 blue (B), 2 green (G) balls. Two drawn without replacement. Find \\(P(\\text{both different colours})\\).',
-        options: ['\\(\\frac{24}{72}\\)','\\(\\frac{52}{72}\\)','\\(\\frac{48}{72}\\)','\\(\\frac{29}{72}\\)'], answer: 1
+        options: ['\\(\\frac{24}{72}\\)','\\(\\frac{52}{72}\\)','\\(\\frac{48}{72}\\)','\\(\\frac{29}{72}\\)'], answer: 1, explanation: 'Same colour: (4 × 3 + 3 × 2 + 2 × 1)/72 = 20/72. Different colours is 1 − 20/72 = 52/72.'
       },
       {
         q: 'Given \\(P(A|B) = 2P(A|B\')\\), \\(P(B) = 0.6\\), \\(P(A) = 0.44\\). Find \\(P(A|B)\\).',
-        options: ['\\(0.275\\)','\\(0.44\\)','\\(0.55\\)','\\(0.30\\)'], answer: 2
+        options: ['\\(0.275\\)','\\(0.44\\)','\\(0.55\\)','\\(0.30\\)'], answer: 2, explanation: 'Let P(A|B′) = x, so P(A|B) = 2x. P(A) = 0.6 × 2x + 0.4 × x = 1.6x = 0.44, so x = 0.275 and P(A|B) = 0.55.'
       },
       {
         q: 'Using total probability: \\(P(A) = P(A|B_1)P(B_1) + P(A|B_2)P(B_2) + P(A|B_3)P(B_3)\\). This requires \\(B_1, B_2, B_3\\) to be:',
@@ -449,15 +449,15 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
     red: [
       {
         q: '\\(X \\sim N(\\mu, \\sigma^2)\\). \\(P(X < 18) = 0.1\\) and \\(P(X < 30) = 0.85\\). Find \\(\\mu\\) and \\(\\sigma\\). [\\(z_{0.1} = -1.282\\), \\(z_{0.85} = 1.036\\)]',
-        options: ['\\(\\mu \\approx 24.6, \\sigma \\approx 5.18\\)','\\(\\mu \\approx 22.3, \\sigma \\approx 3.742\\)','\\(\\mu = 25, \\sigma = 5\\)','\\(\\mu = 24, \\sigma = 6\\)'], answer: 0
+        options: ['\\(\\mu \\approx 24.6, \\sigma \\approx 5.18\\)','\\(\\mu \\approx 22.3, \\sigma \\approx 3.742\\)','\\(\\mu = 25, \\sigma = 5\\)','\\(\\mu = 24, \\sigma = 6\\)'], answer: 0, explanation: '18 = μ − 1.282σ and 30 = μ + 1.036σ. Subtracting, 12 = 2.318σ, so σ ≈ 5.18 and μ = 18 + 1.282 × 5.18 ≈ 24.6.'
       },
       {
         q: '\\(X \\sim B(150, 0.3)\\). Using normal approximation, find \\(P(40 \\leq X \\leq 50)\\) (set up the z-scores correctly).',
-        options: ['\\(P\\left(\\frac{40-45}{5.5} < Z < \\frac{50-45}{5.5}\\right)\\)','\\(P\\left(\\frac{39.5-45}{\\sqrt{31.5}} < Z < \\frac{50.5-45}{\\sqrt{31.5}}\\right)\\)','\\(P\\left(\\frac{40-45}{\\sqrt{31.5}} < Z < \\frac{50-45}{\\sqrt{31.5}}\\right)\\)','\\(P\\left(\\frac{40.5-45}{\\sqrt{31.5}} < Z < \\frac{49.5-45}{\\sqrt{31.5}}\\right)\\)'], answer: 1
+        options: ['\\(P\\left(\\frac{40-45}{5.5} < Z < \\frac{50-45}{5.5}\\right)\\)','\\(P\\left(\\frac{39.5-45}{\\sqrt{31.5}} < Z < \\frac{50.5-45}{\\sqrt{31.5}}\\right)\\)','\\(P\\left(\\frac{40-45}{\\sqrt{31.5}} < Z < \\frac{50-45}{\\sqrt{31.5}}\\right)\\)','\\(P\\left(\\frac{40.5-45}{\\sqrt{31.5}} < Z < \\frac{49.5-45}{\\sqrt{31.5}}\\right)\\)'], answer: 1, explanation: 'μ = 45 and σ² = 150 × 0.3 × 0.7 = 31.5. The whole numbers 40 to 50 cover 39.5 to 50.5 on a continuous scale, so use those limits.'
       },
       {
         q: 'A machine fills bottles. Volume \\(X \\sim N(500, 25)\\). A bottle is rejected if it contains less than 493 ml. What proportion of bottles are rejected? [\\(\\Phi(1.4)=0.9192\\)]',
-        options: ['\\(0.9192\\)','\\(0.1587\\)','\\(0.0808\\)','\\(0.9772\\)'], answer: 2
+        options: ['\\(0.9192\\)','\\(0.1587\\)','\\(0.0808\\)','\\(0.9772\\)'], answer: 2, explanation: 'The variance is 25, so σ = 5 and z = (493 − 500)/5 = −1.4. P(Z < −1.4) = 1 − 0.9192 = 0.0808.'
       },
       {
         q: 'For \\(X \\sim N(\\mu, \\sigma^2)\\), if \\(P(X < a) = 1 - P(X < a)\\), then \\(a =\\)',
@@ -465,7 +465,7 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
       },
       {
         q: "Test \\(H_0: \\mu = 200\\) vs \\(H_1: \\mu \\neq 200\\) at 5% level. Sample of \\(n=25\\), \\(\\bar{x} = 194\\), \\(\\sigma = 15\\). Is \\(H_0\\) rejected?",
-        options: ["Yes; \\(z = -2\\), critical value \\(\\pm 1.960\\), so \\(|z| > 1.960\\), reject \\(H_0\\)","No; \\(z = -2\\) and critical value is \\(\\pm 1.960\\), do not reject","Yes; any negative z-value leads to rejection","No; \\(z = -0.4\\), which lies inside \\(\\pm 1.960\\)"], answer: 0
+        options: ["Yes; \\(z = -2\\), critical value \\(\\pm 1.960\\), so \\(|z| > 1.960\\), reject \\(H_0\\)","No; \\(z = -2\\) and critical value is \\(\\pm 1.960\\), do not reject","Yes; any negative z-value leads to rejection","No; \\(z = -0.4\\), which lies inside \\(\\pm 1.960\\)"], answer: 0, explanation: 'The standard error is 15/√25 = 3, so z = (194 − 200)/3 = −2. This is beyond −1.960, so H₀ is rejected.'
       },
       {
         q: 'IQ scores follow \\(N(100, 225)\\). What percentage of people have IQ above 130? [\\(\\Phi(2) = 0.9772\\)]',

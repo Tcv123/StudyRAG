@@ -354,7 +354,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2 600 000",
           "650 000"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Multiply the choices for each position: 26 × 26 × 10 × 10 × 10 = 676 × 1000 = 676 000.",
         "higher": true
       },
       {
@@ -365,7 +365,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "30",
           "120"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "For the HCF take the lower power of each shared prime: 2² × 3 × 5 = 4 × 3 × 5 = 60.",
         "higher": false
       },
       {
@@ -376,7 +376,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "3024",
           "9072"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "For the LCM take the higher power of every prime that appears: 2⁴ × 3³ × 7 = 16 × 27 × 7 = 3024.",
         "higher": false
       },
       {
@@ -387,7 +387,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "24",
           "72"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Each starter can go with any main and any dessert, so multiply the choices: 4 × 6 × 3 = 72.",
         "higher": true
       },
       {
@@ -398,7 +398,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "18 pencil packs, 12 rubber packs",
           "6 pencil packs, 6 rubber packs"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Find the LCM of 12 and 18, which is 36. That needs 36 ÷ 12 = 3 packs of pencils and 36 ÷ 18 = 2 packs of rubbers.",
         "higher": false
       },
       {
@@ -409,7 +409,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "210",
           "40"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "There are 10 choices for the first digit, then 9, 8 and 7 because digits can't repeat. 10 × 9 × 8 × 7 = 5040.",
         "higher": true
       },
       {
@@ -420,7 +420,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "£200",
           "£346"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The money from sales is 40 × £14 = £560. Profit = £560 − £360 = £200.",
         "higher": false
       },
       {
@@ -431,7 +431,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "1560",
           "15600"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "3744 ÷ 24 = 156. Dividing by 0.24, which is 100 times smaller than 24, gives an answer 100 times bigger: 15 600.",
         "higher": false
       },
       {
@@ -442,7 +442,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "22",
           "45"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "There are 5 letters, 9 choices for the first digit and 8 for the second because the digits differ. 5 × 9 × 8 = 360.",
         "higher": true
       },
       {
@@ -453,7 +453,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "27",
           "36"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "A number with exactly three factors is the square of a prime. 49 = 7², with factors 1, 7 and 49.",
         "higher": false
       }
     ]
@@ -805,7 +805,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "27/200",
           "13/99"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Let x = 0.13636…. Then 1000x − 10x = 136.3636… − 1.3636… = 135, so x = 135/990 = 3/22.",
         "higher": true
       },
       {
@@ -816,7 +816,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "23/100",
           "2/9"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Let x = 0.2333…. Then 100x − 10x = 23.333… − 2.333… = 21, so x = 21/90 = 7/30.",
         "higher": true
       },
       {
@@ -827,7 +827,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "£240",
           "£180"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Ana and Ben get 1/4 + 2/5 = 13/20, so Cat gets 7/20. If 7/20 is £84, 1/20 is £12 and the total is £240.",
         "higher": false
       },
       {
@@ -838,7 +838,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "£356.40",
           "£351.90"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "£360 × 1.15 = £414, then £414 × 0.85 = £351.90. It doesn't return to £360 because the 15% cut is taken from a larger amount.",
         "higher": false
       },
       {
@@ -849,7 +849,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "7/16",
           "2/5"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Imagine 8 members: 5 boys and 3 girls. 3/5 of 5 is 3 boys and 1/3 of 3 is 1 girl, so 4 out of 8 walk, which is 1/2.",
         "higher": false
       },
       {
@@ -860,7 +860,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "0.5454…",
           "0.4511…"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "5/11 = 45/99, and a two-digit number over 99 repeats those two digits: 0.4545…",
         "higher": true
       },
       {
@@ -871,7 +871,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "90 litres",
           "60 litres"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The water used is 3/5 − 1/3 = 4/15 of the tank. If 4/15 is 24 litres, 1/15 is 6 litres and the full tank is 90 litres.",
         "higher": false
       },
       {
@@ -882,7 +882,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "121/72",
           "1/2"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "2/3 + 1/4 = 11/12 and 1⅚ = 11/6. Dividing means multiplying by the reciprocal: 11/12 × 6/11 = 1/2.",
         "higher": false
       },
       {
@@ -893,7 +893,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "5% increase",
           "10% increase"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Multiply the multipliers: 1.2 × 0.75 = 0.9. The price ends at 90% of the original, which is a 10% decrease.",
         "higher": false
       },
       {
@@ -904,7 +904,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "19/100",
           "17/99"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Let x = 0.1888…. Then 100x − 10x = 18.888… − 1.888… = 17, so x = 17/90.",
         "higher": true
       }
     ]
@@ -1256,7 +1256,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "35.4825 cm²",
           "36.33 cm²"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Use both upper bounds, 8.65 and 4.25. 8.65 × 4.25 = 36.7625 cm².",
         "higher": true
       },
       {
@@ -1267,7 +1267,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "100.5 ÷ 12.55",
           "100.5 ÷ 12.45"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The lowest speed comes from the shortest distance and the longest time. The bounds are 99.5 m and 12.55 s, so work out 99.5 ÷ 12.55.",
         "higher": true
       },
       {
@@ -1278,7 +1278,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "20 cm",
           "200 cm"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "0.2 × 0.2 × 0.2 = 0.008, so the side is 0.2 m. Multiply by 100 to get 20 cm.",
         "higher": false
       },
       {
@@ -1289,7 +1289,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "3.75",
           "3.9"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "For the largest difference, take the biggest p and the smallest q: 7.25 − 3.35 = 3.9.",
         "higher": true
       },
       {
@@ -1300,7 +1300,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4.6 ≤ n < 4.7",
           "4.55 ≤ n < 4.7"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Rounding gives 4.55 ≤ n < 4.65 and truncating gives 4.6 ≤ n < 4.7. Both must be true, so 4.6 ≤ n < 4.65.",
         "higher": false
       },
       {
@@ -1311,7 +1311,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "7.04 cm",
           "7.10 cm"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The upper bound of the area is 50.5 cm². The side is √50.5 ≈ 7.11 cm.",
         "higher": true
       },
       {
@@ -1322,7 +1322,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2 hours",
           "20 hours"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "1 m³ = 1000 litres, so the tank holds 300 litres. 300 ÷ 2.5 = 120 minutes, which is 2 hours.",
         "higher": false
       },
       {
@@ -1333,7 +1333,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "3.455",
           "3.45"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Round both bounds until they agree. To 3 decimal places they are 3.451 and 3.454, but to 2 decimal places both are 3.45.",
         "higher": true
       },
       {
@@ -1344,7 +1344,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "200, an overestimate",
           "20 000, an underestimate"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "(40 × 10) ÷ 0.2 = 400 ÷ 0.2 = 2000. This is more than the exact answer of about 1986, so it is an overestimate.",
         "higher": false
       },
       {
@@ -1355,7 +1355,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "6.25 m/s",
           "5.61 m/s"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The highest speed uses the longest distance and the shortest time: 125 ÷ 19.5 ≈ 6.41 m/s.",
         "higher": true
       }
     ]
@@ -1707,7 +1707,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "9 − 2√2",
           "5"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "This is the difference of two squares: 3² − (√2)² = 9 − 2 = 7. The surd terms cancel out.",
         "higher": true
       },
       {
@@ -1718,7 +1718,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4 + 2√3 + 3",
           "7 + 2√3"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "(2 + √3)(2 + √3) = 4 + 2√3 + 2√3 + 3 = 7 + 4√3. Don't forget the two middle terms.",
         "higher": true
       },
       {
@@ -1729,7 +1729,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "81",
           "0.81"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Divide: 5.97 ÷ 7.35 ≈ 0.812 and 10²⁴ ÷ 10²² = 100, so the Earth is about 81 times heavier.",
         "higher": false
       },
       {
@@ -1740,7 +1740,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "3 − √5",
           "3 + √5"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Multiply top and bottom by 3 + √5. The bottom becomes 9 − 5 = 4, which cancels with the 4 on top and leaves 3 + √5.",
         "higher": true
       },
       {
@@ -1751,7 +1751,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "−9/4",
           "2/3"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The minus sign flips the fraction to (8/27)^(2/3). The cube root of 8/27 is 2/3, and squaring gives 4/9.",
         "higher": true
       },
       {
@@ -1762,7 +1762,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "0.7 × 10¹",
           "3.85 × 10⁴"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Write both with the same power: 4.2 × 10⁵ − 0.35 × 10⁵ = 3.85 × 10⁵.",
         "higher": false
       },
       {
@@ -1773,7 +1773,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2",
           "−15"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "32 = 2⁵, so x = 5. 1/8 = 2⁻³, so y = −3. Then x + y = 2.",
         "higher": false
       },
       {
@@ -1784,7 +1784,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "6√3",
           "4√3"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Take out square factors of 3: √75 = 5√3, √27 = 3√3 and √12 = 2√3. So 5√3 − 3√3 + 2√3 = 4√3.",
         "higher": true
       },
       {
@@ -1795,7 +1795,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "3/2",
           "−2/3"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Write both sides as powers of 3: 3²ˣ = 3⁻³. So 2x = −3 and x = −3/2.",
         "higher": true
       },
       {
@@ -1806,7 +1806,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "100 − 100π cm²",
           "75π cm²"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The square's area is 100 cm² and the circle has radius 5 cm, so its area is 25π cm². The part left is 100 − 25π cm².",
         "higher": false
       }
     ]
@@ -2158,7 +2158,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "x² − x − 8",
           "3x² − 9x − 8"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "(2x + 3)(x − 4) = 2x² − 5x − 12 and (x − 2)² = x² − 4x + 4. Subtract every term: 2x² − 5x − 12 − x² + 4x − 4 = x² − x − 16.",
         "higher": false
       },
       {
@@ -2169,7 +2169,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2x² + 4x − 1",
           "2x² + x + 11"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Area = (2x + 1)(x + 3) = 2x² + 7x + 3. Perimeter = 2(3x + 4) = 6x + 8. Subtracting gives 2x² + x − 5.",
         "higher": false
       },
       {
@@ -2180,7 +2180,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2(x + 3)(x − 3)",
           "2(x² − 9)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Take out the common factor first: 2(x² − 9). Then x² − 9 is a difference of two squares, (x + 3)(x − 3).",
         "higher": false
       },
       {
@@ -2191,7 +2191,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "x³ + 3x² − 8x − 4",
           "x³ + 3x² − 4"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "(x + 2)² = x² + 4x + 4. Multiply by (x − 1): x³ + 4x² + 4x − x² − 4x − 4 = x³ + 3x² − 4.",
         "higher": true
       },
       {
@@ -2202,7 +2202,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(5x − 7)/((x + 2)(x − 1))",
           "(5x + 1)/(x² + 2)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Use the common denominator (x + 2)(x − 1). The top is 3(x − 1) + 2(x + 2) = 3x − 3 + 2x + 4 = 5x + 1.",
         "higher": true
       },
       {
@@ -2213,7 +2213,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4 + 2√5 + 5",
           "9 + 2√5"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "(2 + √5)(2 + √5) = 4 + 2√5 + 2√5 + 5 = 9 + 4√5.",
         "higher": true
       },
       {
@@ -2224,7 +2224,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "b = 8",
           "b = 5"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Expanding gives x² + (a + 5)x + 5a. The constants give 5a = 15, so a = 3, and then b = 3 + 5 = 8.",
         "higher": false
       },
       {
@@ -2235,7 +2235,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(5x − 3)/(4x − 1)",
           "(x + 3)/(2x + 1)"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Factorise both: the top is (2x − 1)(x + 3) and the bottom is (2x − 1)(2x + 1). Cancel (2x − 1).",
         "higher": true
       },
       {
@@ -2246,7 +2246,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "52",
           "−2"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "2 × (−3)² = 18 and −5 × (−3) = +15. So 18 + 15 + 1 = 34.",
         "higher": false
       },
       {
@@ -2257,7 +2257,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2x³ + 3x² − x − 6",
           "2x³ + 5x² − 7x − 6"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "(x − 1)(x + 2) = x² + x − 2. Multiply by (2x + 3): 2x³ + 3x² + 2x² + 3x − 4x − 6 = 2x³ + 5x² − x − 6.",
         "higher": true
       }
     ]
@@ -2609,7 +2609,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "x = (3y + 1)/(y + 2)",
           "x = (y + 1)/(y − 2)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Multiply out: xy − 3y = 2x + 1. Collect the x terms: xy − 2x = 3y + 1, so x(y − 2) = 3y + 1, then divide by y − 2.",
         "higher": true
       },
       {
@@ -2620,7 +2620,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2, always even",
           "8n + 2, always even"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Expanding, (4n² + 4n + 1) − (4n² − 4n + 1) = 8n. As n is an integer, 8n is always a multiple of 8.",
         "higher": true
       },
       {
@@ -2631,7 +2631,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "x = 2",
           "x = 10"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "fg(x) means g first: 3(x/2 + 4) − 1 = 1.5x + 11. Setting this equal to 14 gives 1.5x = 3 and x = 2.",
         "higher": true
       },
       {
@@ -2642,7 +2642,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "u = 10",
           "u = 2.5"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Substitute: 50 = 4u + ½ × 5 × 16 = 4u + 40. So 4u = 10 and u = 2.5.",
         "higher": false
       },
       {
@@ -2653,7 +2653,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(x − 5)/2",
           "2(x + 5)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Let y = (x + 5)/2 and rearrange: 2y = x + 5, so x = 2y − 5. The inverse is f⁻¹(x) = 2x − 5.",
         "higher": true
       },
       {
@@ -2664,7 +2664,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "3",
           "6"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Adding gives 4n + 4 = 4(n + 1). As n + 1 is a whole number, the sum is always a multiple of 4.",
         "higher": false
       },
       {
@@ -2675,7 +2675,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "a = (7 − 3b)/(3 − b)",
           "a = (3b − 7)/(3 − b)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Expand: 3a + 3b = ab + 7. Put the a terms together: 3a − ab = 7 − 3b. Factorise to a(3 − b) = 7 − 3b, then divide by 3 − b.",
         "higher": true
       },
       {
@@ -2686,7 +2686,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "a = 8",
           "a = 2"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Expanding gives 4x + 4a − 3x + 6 = x + 4a + 6. Match the constants: 4a + 6 = 14, so a = 2.",
         "higher": false
       },
       {
@@ -2697,7 +2697,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "x = −2",
           "x = 0"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "fg(x) = (x − 3)² and gf(x) = x² − 3. Setting them equal: x² − 6x + 9 = x² − 3, so 6x = 12 and x = 2.",
         "higher": true
       },
       {
@@ -2708,7 +2708,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "u = √(v²) − 2as",
           "u = (v² − 2as)²"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Subtract 2as from both sides to get u² = v² − 2as, then square root everything on that side. Take the positive root because u > 0.",
         "higher": false
       }
     ]
@@ -3060,7 +3060,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(−2.5, 0)",
           "(5, 0)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Gradient = (−1 − 7)/(3 − (−1)) = −2, so y = −2x + 5. On the x-axis y = 0, which gives x = 2.5.",
         "higher": false
       },
       {
@@ -3071,7 +3071,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "£55",
           "£75"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The extra 3 hours cost £215 − £110 = £105, so the rate is £35 an hour. The call-out fee is £110 − 2 × £35 = £40.",
         "higher": false
       },
       {
@@ -3082,7 +3082,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "y = 2x − 6",
           "y = 2x − 2"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The gradient of AB is (11 − 3)/(6 − 2) = 2, and parallel lines have equal gradients. Using (1, −4): −4 = 2 × 1 + c, so c = −6.",
         "higher": false
       },
       {
@@ -3093,7 +3093,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "−6",
           "−3"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The midpoint is ((−2 + 6)/2, (5 + 1)/2) = (2, 3). Substituting: 3 = 3 × 2 + k, so k = −3.",
         "higher": false
       },
       {
@@ -3104,7 +3104,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "y = 2x − 5",
           "y = ½x + 1"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The perpendicular gradient is −1/2, as 2 × (−½) = −1. Using (4, 3): 3 = −2 + c, so c = 5.",
         "higher": true
       },
       {
@@ -3115,7 +3115,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "y = −x + 4",
           "y = x + 7"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The midpoint is (3, 4). AB has gradient 4/4 = 1, so the bisector has gradient −1. Then 4 = −3 + c gives c = 7.",
         "higher": true
       },
       {
@@ -3126,7 +3126,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "L has gradient 2/3 and y-intercept 3",
           "L has gradient 3/2 and y-intercept 3"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Rearrange to y = …: 3y = 2x + 9, so y = (2/3)x + 3. The gradient is 2/3 and the y-intercept is 3.",
         "higher": false
       },
       {
@@ -3137,7 +3137,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "12",
           "3"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Gradient = (10 − (−2))/(k − 0) = 12/k. Setting 12/k = 4 gives k = 3.",
         "higher": false
       },
       {
@@ -3148,7 +3148,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "−5",
           "11"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "AB has gradient 2/4 = ½, so BC has gradient −2. From B(3, 4), going down 4 to the x-axis means going 2 right, so k = 5.",
         "higher": true
       },
       {
@@ -3511,7 +3511,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(4, 36)",
           "(8, 20)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "x² − 8x + 20 = (x − 4)² − 16 + 20 = (x − 4)² + 4. The smallest value is 4, when x = 4, so the turning point is (4, 4).",
         "higher": true
       },
       {
@@ -3522,7 +3522,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "20 s",
           "5 s"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Set 20t − 5t² = 0 and factorise: 5t(4 − t) = 0. t = 0 is the launch, so it lands at t = 4 seconds.",
         "higher": false
       },
       {
@@ -3533,7 +3533,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(0, −2)",
           "(3, −5)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "f(x + 3) moves the graph 3 units left and leaves the heights alone. So (3, −2) moves to (0, −2).",
         "higher": true
       },
       {
@@ -3544,7 +3544,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "700 m",
           "400 m"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The triangle has area ½ × 10 × 20 = 100 and the rectangle has area 15 × 20 = 300. The total distance is 400 m.",
         "higher": true
       },
       {
@@ -3555,7 +3555,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "y = x + 2",
           "y = 5x − 3"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "You need x² − 4x + 1 on the left. Add x − 2 to both sides of x² − 5x + 3 = 0 to get x² − 4x + 1 = x − 2, so draw y = x − 2.",
         "higher": true
       },
       {
@@ -3566,7 +3566,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "b = −6, c = −5",
           "b = 4, c = −5"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The roots give y = (x + 1)(x − 5) = x² − 4x − 5, so b = −4 and c = −5.",
         "higher": false
       },
       {
@@ -3577,7 +3577,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "1/7",
           "−1/7"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The radius from (0, 0) to (−1, 7) has gradient −7. The tangent is perpendicular to it, so its gradient is 1/7.",
         "higher": true
       },
       {
@@ -3588,7 +3588,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4.8 km/h",
           "18 km/h"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "40 minutes is 40/60 = 2/3 of an hour. Speed = 12 ÷ 2/3 = 18 km/h.",
         "higher": false
       },
       {
@@ -3599,7 +3599,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(4, −3)",
           "(3, −4)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "y = f(−x) is a reflection in the y-axis. The x-coordinate changes sign and y stays the same, so (−4, 3) becomes (4, 3).",
         "higher": true
       },
       {
@@ -3610,7 +3610,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "A cubic with roots 0 and 4 only",
           "A reciprocal curve with asymptote x = 0"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Factorise: x³ − 4x = x(x² − 4) = x(x − 2)(x + 2). This is zero at x = −2, 0 and 2.",
         "higher": false
       }
     ]
@@ -3962,7 +3962,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "x = 7 or x = −10",
           "x = 5"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "(x + 5)(x − 2) = 60 gives x² + 3x − 70 = 0, which is (x + 10)(x − 7) = 0. A length cannot be negative, so x = 7.",
         "higher": true
       },
       {
@@ -3973,7 +3973,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "27",
           "10.25"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "If Amy is a, Ben is 3a. In 5 years they are a + 5 and 3a + 5, so 4a + 10 = 46 and a = 9.",
         "higher": false
       },
       {
@@ -3984,7 +3984,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "3, 4, 5",
           "2, 3, 4"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The first gives x > 2 and the second gives x ≤ 5. The integers above 2 and up to 5 are 3, 4 and 5.",
         "higher": false
       },
       {
@@ -3995,7 +3995,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "x = 3, y = 2 and x = −2, y = −3",
           "x = 2, y = 3 and x = −3, y = −2"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Substitute y = x + 1: x² + (x + 1)² = 13, so 2x² + 2x − 12 = 0 and (x + 3)(x − 2) = 0. Then find y = x + 1 for each x.",
         "higher": true
       },
       {
@@ -4006,7 +4006,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "f(2) = −1 and f(3) = −13; there is no sign change",
           "f(2) = 19 and f(3) = 43; the values are increasing"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "f(2) = 8 − 10 + 1 = −1 and f(3) = 27 − 15 + 1 = 13. The sign changes and the graph has no breaks, so it crosses zero in between.",
         "higher": true
       },
       {
@@ -4017,7 +4017,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2(x − 6)² − 67",
           "(2x − 3)² − 4"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Take 2 out of the x terms: 2(x² − 6x) + 5 = 2[(x − 3)² − 9] + 5 = 2(x − 3)² − 13.",
         "higher": true
       },
       {
@@ -4028,7 +4028,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "£1.30",
           "£2.40"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Adding the two orders gives 5 teas and 5 coffees for £12, so one of each costs £2.40. Two of each cost £4.80, so the third coffee costs £6.10 − £4.80 = £1.30.",
         "higher": false
       },
       {
@@ -4039,7 +4039,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "−3 < x < 1/2",
           "−3 ≤ x ≤ 1/2"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Factorise: (2x − 1)(x + 3) ≤ 0, so the roots are −3 and ½. The curve is U-shaped, so it is below the axis between the roots.",
         "higher": true
       },
       {
@@ -4050,7 +4050,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "x = 25",
           "x = 5.4"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Multiply every term by 6: 3(x + 1) + 2(x − 2) = 24. This gives 5x − 1 = 24, so x = 5.",
         "higher": false
       },
       {
@@ -4061,7 +4061,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "18 cm",
           "6 cm"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The rectangle's perimeter is 2(4x + 3) = 8x + 6 and the square's is 4x + 12. Equal perimeters give x = 1.5, so the side is 1.5 + 3 = 4.5 cm.",
         "higher": false
       }
     ]
@@ -4413,7 +4413,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "223",
           "303"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The differences are 7, 11, 15, going up by 4 each time, so the rule starts 2n². Taking 2n² away leaves 4, 5, 6, so the rule is 2n² + n + 3. For n = 10 this is 213.",
         "higher": true
       },
       {
@@ -4424,7 +4424,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "24",
           "44"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Set 3n + 4 = 54 − 2n, so 5n = 50 and n = 10. The term is 3 × 10 + 4 = 34.",
         "higher": false
       },
       {
@@ -4435,7 +4435,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "No, 4n + 4 = 98 gives n = 23.5",
           "No, because every pattern in this sequence uses an odd number of tiles"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The pattern goes up by 4, so the rule is 4n + 4. Setting this equal to 98 gives n = 23.5, which is not a whole number, so no pattern has 98 tiles.",
         "higher": false
       },
       {
@@ -4446,7 +4446,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2√15",
           "10√5"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The common ratio is √5. The terms are 2, 2√5, 2 × 5 = 10 and then 10√5.",
         "higher": true
       },
       {
@@ -4457,7 +4457,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "7",
           "3"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "If the 2nd term is b, the terms from the 3rd are 7, 7 + b, 14 + b, 21 + 2b. So 21 + 2b = 31 and b = 5. The first term is 7 − 5 = 2.",
         "higher": false
       },
       {
@@ -4468,7 +4468,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "3",
           "−9"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Complete the square: n² − 6n + 11 = (n − 3)² + 2. The square is at least 0, so the smallest term is 2, when n = 3.",
         "higher": true
       },
       {
@@ -4479,7 +4479,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "19",
           "35"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Double and subtract 3 each time: u₂ = 7, u₃ = 11, u₄ = 22 − 3 = 19.",
         "higher": false
       },
       {
@@ -4490,7 +4490,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "12",
           "3"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "From the 4th to the 6th term you multiply by r², so r² = 96/24 = 4 and r = 2. Going back three terms, 24 ÷ 2³ = 3.",
         "higher": false
       },
       {
@@ -4501,7 +4501,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "−2n² + 9n + 3",
           "−n² + 3n + 8"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The differences are 3, 1, −1, −3, going down by 2, so the rule starts −n². Adding n² to each term gives 11, 17, 23, which is 6n + 5. So the rule is −n² + 6n + 5.",
         "higher": true
       },
       {
@@ -4512,7 +4512,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "29th",
           "46th"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The terms go up by 1.5, so the rule is 1.5n + 1. Setting 1.5n + 1 = 46 gives n = 45 ÷ 1.5 = 30.",
         "higher": false
       }
     ]
@@ -4864,7 +4864,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "30",
           "24"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Let the ages be 3x and 5x. (3x + 6)/(5x + 6) = 2/3 gives 9x + 18 = 10x + 12, so x = 6 and Ali is 18.",
         "higher": false
       },
       {
@@ -4875,7 +4875,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "2.25",
           "6"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "y = k/√x, so k = 4 × √9 = 12. When x = 16, y = 12 ÷ 4 = 3.",
         "higher": true
       },
       {
@@ -4886,7 +4886,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "15",
           "30"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Blue stays the same. In the new ratio 4 : 3 matches blue in the old one if you use 2 : 3 and 4 : 3, so red went up by 2 parts = 10 beads. One part is 5, so blue is 3 × 5 = 15.",
         "higher": false
       },
       {
@@ -4897,7 +4897,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "202.5 cm³",
           "135 cm³"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The area scale factor is 36/16, so the length scale factor is 6/4 = 1.5. The volume scale factor is 1.5³ = 3.375, and 40 × 3.375 = 135 cm³.",
         "higher": true
       },
       {
@@ -4908,7 +4908,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "£360",
           "£168"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "C has 7 − 2 = 5 parts more than A, so 5 parts = £120 and one part = £24. There are 12 parts, so the total is £288.",
         "higher": false
       },
       {
@@ -4919,7 +4919,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "20%",
           "44%"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Increasing x by 20% multiplies it by 1.2. y is then multiplied by 1.2³ = 1.728, which is an increase of 72.8%.",
         "higher": true
       },
       {
@@ -4930,7 +4930,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "10 800 m²",
           "108 000 m²"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Each cm stands for 2000 cm = 20 m, so the field is 120 m by 90 m. The area is 120 × 90 = 10 800 m².",
         "higher": false
       },
       {
@@ -4941,7 +4941,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "420 kg",
           "280 kg"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "One part could be 50 kg from the cement, 60 kg from the sand or 40 kg from the gravel. Gravel runs out first, so she can make 7 × 40 = 280 kg.",
         "higher": false
       },
       {
@@ -4952,7 +4952,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "16",
           "0.5"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "k = 10 × 2² = 40. When y = 2.5, x² = 40/2.5 = 16, so x = 4.",
         "higher": true
       },
       {
@@ -4963,7 +4963,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "y = 2.5/x, so y ∝ 1/x",
           "y = x + 4.5"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The line goes through the origin, so y is proportional to x. The gradient is 7.5 ÷ 3 = 2.5, which gives y = 2.5x.",
         "higher": false
       }
     ]
@@ -5315,7 +5315,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4% increase",
           "2% decrease"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Multiply the multipliers: 1.2 × 0.8 = 0.96. The final price is 96% of the original, a 4% decrease, because the 20% cut is taken from a bigger amount.",
         "higher": false
       },
       {
@@ -5326,7 +5326,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "6",
           "3"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Work it out year by year: 4100, 4210, 4331, 4464.1, 4610.5. The value first passes 4500 after year 5.",
         "higher": true
       },
       {
@@ -5337,7 +5337,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "7",
           "10"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "After 6 years it is 5000 × 1.03⁶ ≈ £5970, which is still below £6000. After 7 years it is about £6149, so 7 years are needed.",
         "higher": false
       },
       {
@@ -5348,7 +5348,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "£4400",
           "£4000"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Two years of growth multiply the amount by 1.1² = 1.21. Work backwards: £4840 ÷ 1.21 = £4000.",
         "higher": false
       },
       {
@@ -5359,7 +5359,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "33.1%",
           "11.03%"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The multiplier over 3 years is 2662/2000 = 1.331. Its cube root is 1.1, so the rate is 10% a year.",
         "higher": true
       },
       {
@@ -5370,7 +5370,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "Both give £9600",
           "A: £9733.22 beats B"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Option A gives 8000 + 5 × 320 = £9600. Option B gives 8000 × 1.038⁵ ≈ £9639.99, so B is worth about £40 more.",
         "higher": false
       },
       {
@@ -5381,7 +5381,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "23.5%",
           "24%"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Multiply the multipliers: 0.85 × 0.9 = 0.765. You pay 76.5% of the first price, so the reduction is 23.5%, not 25%.",
         "higher": false
       },
       {
@@ -5392,7 +5392,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "35 000",
           "30 500"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "25 000 × 1.02¹⁰ = 25 000 × 1.21899… ≈ 30 475, which is 30 500 to the nearest hundred.",
         "higher": false
       },
       {
@@ -5403,7 +5403,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "30",
           "120"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "When the sequence settles, each term equals the next: L = 0.8L + 30. So 0.2L = 30 and L = 150.",
         "higher": true
       },
       {
@@ -5414,7 +5414,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "58.3%",
           "25%"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The cost is 40 × £6 = £240. The sales are 30 × £10 + 10 × £4 = £340. The profit of £100 as a percentage of £240 is 41.7%.",
         "higher": false
       }
     ]
@@ -5756,7 +5756,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "45 km/h",
           "52 km/h"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The times are 30/60 = 0.5 h and 30/40 = 0.75 h. Average speed = total distance ÷ total time = 60 ÷ 1.25 = 48 km/h, not the mean of 60 and 40.",
         "higher": false
       },
       {
@@ -5767,7 +5767,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "13 g/cm³",
           "6 g/cm³"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The masses are 60 × 9 = 540 g and 40 × 4 = 160 g. Density = 700 g ÷ 100 cm³ = 7 g/cm³.",
         "higher": false
       },
       {
@@ -5778,7 +5778,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4 m/s",
           "0.25 m/s"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The gradient of the tangent gives the speed at that moment: (21 − 5)/(6 − 2) = 16/4 = 4 m/s.",
         "higher": true
       },
       {
@@ -5789,7 +5789,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4",
           "5"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Average rate of change = change in y ÷ change in x = (16 − 1)/(4 − 1) = 15/3 = 5.",
         "higher": true
       },
       {
@@ -5800,7 +5800,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "0.4 N/cm²",
           "0.04 N/cm²"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Pressure is greatest on the smallest face, which is 10 cm × 5 cm = 50 cm². Pressure = 40 ÷ 50 = 0.8 N/cm².",
         "higher": false
       },
       {
@@ -5822,7 +5822,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "10 L/min",
           "6 L/min"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "V(5) = 25 + 15 = 40 and V(2) = 4 + 6 = 10. The average rate is (40 − 10)/(5 − 2) = 10 litres a minute.",
         "higher": true
       },
       {
@@ -5844,7 +5844,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "Amy, by 25p per hour",
           "They earn the same rate"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Ben works 40 × 48 = 1920 hours, so his rate is £21 600 ÷ 1920 = £11.25. Amy earns £11.40, which is 15p more.",
         "higher": false
       },
       {
@@ -6207,7 +6207,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "12",
           "18"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Each exterior angle is 180° − 156° = 24°. Exterior angles add up to 360°, so there are 360 ÷ 24 = 15 sides.",
         "higher": false
       },
       {
@@ -6218,7 +6218,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "12",
           "14"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The sum is (n − 2) × 180°, so n − 2 = 1980 ÷ 180 = 11 and n = 13.",
         "higher": false
       },
       {
@@ -6229,7 +6229,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "20",
           "25"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Corresponding angles are equal, so 3x + 10 = 5x − 30. This gives 2x = 40 and x = 20.",
         "higher": false
       },
       {
@@ -6240,7 +6240,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "210°",
           "150°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The hexagon's interior angle is 120° and the square's is 90°. Angles around a point add up to 360°, so 360 − 120 − 90 = 150°.",
         "higher": false
       },
       {
@@ -6262,7 +6262,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "135°",
           "315°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "C is 8 km north and 8 km east of A. The equal distances make a right-angled isosceles triangle, so the angle from north is 45°, written 045°.",
         "higher": false
       },
       {
@@ -6273,7 +6273,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "75°",
           "65°"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The exterior angle equals the sum of the two opposite interior angles. So angle B = 130° − 55° = 75°.",
         "higher": false
       },
       {
@@ -6284,7 +6284,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "108°",
           "36°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The interior angle at B is 108°. Triangle ABC is isosceles because AB = BC, so angle BAC = (180° − 108°)/2 = 36°.",
         "higher": true
       },
       {
@@ -6295,7 +6295,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "120°",
           "30°"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Each interior angle is 120°. Triangle ABC is isosceles, so angle ACB = 30°. Angle ACD = 120° − 30° = 90°.",
         "higher": true
       },
       {
@@ -6306,7 +6306,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "240°",
           "030°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The return bearing differs by 180°. As 300° is more than 180°, subtract: 300° − 180° = 120°.",
         "higher": false
       }
     ]
@@ -6658,7 +6658,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(−5, 2)",
           "(5, −2)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The reflection changes the sign of y: (2, −5). A 90° anticlockwise turn sends (x, y) to (−y, x), which gives (5, 2).",
         "higher": true
       },
       {
@@ -6669,7 +6669,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "240 cm³",
           "810 cm³"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The length scale factor is √(144/64) = 12/8 = 1.5. The volume scale factor is 1.5³ = 3.375, so 160 × 3.375 = 540 cm³.",
         "higher": true
       },
       {
@@ -6680,7 +6680,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "12.5 cm",
           "15 cm"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Triangles ADE and ABC are similar. AB = 4 + 6 = 10 cm, so the scale factor is 10/4 = 2.5 and BC = 5 × 2.5 = 12.5 cm.",
         "higher": false
       },
       {
@@ -6691,7 +6691,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(3, 0)",
           "(−3, −3)"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Points on the mirror line do not move. (−3, −3) has equal coordinates, so it lies on y = x and stays where it is.",
         "higher": true
       },
       {
@@ -6702,7 +6702,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(0, 0)",
           "(−1, −2)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "AB has length 2 and A′B′ has length 4, so the scale factor is 2. That makes A the midpoint of the centre and A′, so the centre is (2 × 2 − 6, 2 × 3 − 7) = (−2, −1).",
         "higher": false
       },
       {
@@ -6713,7 +6713,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(−2, 1)",
           "(2, −3)"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "From the centre (0, 2) to (4, −2) is (4, −4). Multiplying by −½ gives (−2, 2), and starting from (0, 2) this lands on (−2, 4).",
         "higher": true
       },
       {
@@ -6724,7 +6724,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "80 cm³",
           "60 cm³"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The length scale factor from large to small is 6/9 = 2/3. The volume scale factor is (2/3)³ = 8/27, and 270 × 8/27 = 80 cm³.",
         "higher": true
       },
       {
@@ -6735,7 +6735,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(2, −2)",
           "(2, 4)"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The point is 3 to the right of (2, 1). After a 90° anticlockwise turn it is 3 above the centre, which is (2, 4).",
         "higher": false
       },
       {
@@ -6757,7 +6757,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "8 m",
           "10.5 m"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The triangles are similar. The tree's shadow is 12 ÷ 2 = 6 times as long, so the tree is 6 × 1.5 = 9 m tall.",
         "higher": false
       }
     ]
@@ -7109,7 +7109,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "130°",
           "50°"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The angle at the circumference on the major arc is half of 130°, so ACB = 65°. ACBD is a cyclic quadrilateral, so ADB = 180° − 65° = 115°.",
         "higher": true
       },
       {
@@ -7120,7 +7120,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "83.3°",
           "191.0°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Area = (θ/360) × πr², so θ = 30 × 360 ÷ (36π) ≈ 95.5°.",
         "higher": false
       },
       {
@@ -7131,7 +7131,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "18.27 cm²",
           "82.27 cm²"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Take the triangle from the sector. The sector is ¼ × π × 64 = 50.27 and the triangle is ½ × 8 × 8 = 32, so the segment is 18.27 cm².",
         "higher": false
       },
       {
@@ -7142,7 +7142,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "25°",
           "65°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Each tangent meets its radius at 90°, so angle AOB = 360° − 90° − 90° − 50° = 130°. The angle at the circumference is half of this, 65°.",
         "higher": true
       },
       {
@@ -7153,7 +7153,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "34°",
           "68°"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "OA = OB, so angle OBA is also 34° and angle AOB = 180° − 68° = 112°. The angle at the circumference is half of this, 56°.",
         "higher": true
       },
       {
@@ -7164,7 +7164,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "577.0 m",
           "320.0 m"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The two semicircles make one full circle of diameter 60 m, with circumference 60π ≈ 188.5 m. Add the two 100 m straights to get 388.5 m.",
         "higher": false
       },
       {
@@ -7175,7 +7175,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "75°",
           "45°"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Opposite angles of a cyclic quadrilateral add up to 180°: 3x + x + 40 = 180, so x = 35°. Angle ADC = 35° + 40° = 75°.",
         "higher": true
       },
       {
@@ -7186,7 +7186,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "110°",
           "40°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "By the alternate segment theorem, angle ACB = 70°. AB = AC makes angle ABC = 70° too, so angle BAC = 180° − 140° = 40°.",
         "higher": true
       },
       {
@@ -7197,7 +7197,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "72 cm",
           "12 cm"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Arc length = (40/360) × 2πr = (2/9)πr. Setting this equal to 8π gives r = 8 × 9/2 = 36 cm.",
         "higher": false
       },
       {
@@ -7560,7 +7560,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "116.5 cm²",
           "67.1 cm²"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The rectangle is 60 cm². The semicircle has radius 3 cm and area ½ × π × 9 ≈ 14.1 cm². The total is 74.1 cm².",
         "higher": false
       },
       {
@@ -7571,7 +7571,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "106.1 cm",
           "3.5 cm"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "1 litre = 1000 cm³. Volume = πr²h, so h = 1000 ÷ (9π) ≈ 35.4 cm.",
         "higher": false
       },
       {
@@ -7582,7 +7582,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "108π cm²",
           "36π cm²"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The curved part is 2πr² = 72π and the flat circular face is πr² = 36π. Together they make 108π cm².",
         "higher": false
       },
       {
@@ -7593,7 +7593,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "1000",
           "238"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The cube is 1000 cm³ and each sphere is (4/3)π ≈ 4.189 cm³. 1000 ÷ 4.189 ≈ 238.7, so only 238 complete spheres can be made.",
         "higher": false
       },
       {
@@ -7604,7 +7604,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "21π cm³",
           "39π cm³"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The hemisphere takes up 3 cm of the height, so the cone is 4 cm tall. The volumes are (2/3)π × 27 = 18π and ⅓π × 9 × 4 = 12π, a total of 30π cm³.",
         "higher": true
       },
       {
@@ -7615,7 +7615,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "300π cm³",
           "65π cm³"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Find the height with Pythagoras: √(13² − 5²) = 12 cm. Volume = ⅓ × π × 25 × 12 = 100π cm³.",
         "higher": false
       },
       {
@@ -7626,7 +7626,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "34.0 cm",
           "8.5 cm"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The volume of water is 40 × 30 × 20 = 24 000 cm³. Divide by the area of the cylinder's base: 24 000 ÷ (225π) ≈ 34.0 cm.",
         "higher": false
       },
       {
@@ -7637,7 +7637,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4.19 litres",
           "9.95 litres"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Large cone minus small cone: ⅓π(15² × 60 − 10² × 40) = ⅓π × 9500 ≈ 9948 cm³. Divide by 1000 to get 9.95 litres.",
         "higher": true
       },
       {
@@ -7648,7 +7648,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "6",
           "3"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Lawn area = 96 − π × 2² ≈ 83.4 m². 83.4 ÷ 20 ≈ 4.2, so 5 boxes are needed because you cannot buy part of a box.",
         "higher": false
       },
       {
@@ -7659,7 +7659,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4.16 cm",
           "8.32 cm"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The sphere is (4/3)π × 216 = 288π and the cylinder is πr² × 2r = 2πr³. So r³ = 144 and r ≈ 5.24 cm.",
         "higher": true
       }
     ]
@@ -8011,7 +8011,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "96 cm²",
           "40 cm²"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The height splits the base into two lengths of 6 cm. Height = √(10² − 6²) = 8 cm, so the area is ½ × 12 × 8 = 48 cm².",
         "higher": false
       },
       {
@@ -8022,7 +8022,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "323.1°",
           "216.9°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The angle from north has 6 opposite and 8 adjacent, so tan θ = 6/8 and θ ≈ 36.9°. Write it with three figures before the point: 036.9°.",
         "higher": false
       },
       {
@@ -8033,7 +8033,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "45.0°",
           "59.0°"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The base diagonal is √(8² + 6²) = 10 cm and the height is 10 cm. tan θ = 10/10 = 1, so θ = 45°.",
         "higher": true
       },
       {
@@ -8044,7 +8044,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "5 cm",
           "5√3 cm"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The height splits the base into 5 cm and 5 cm. By Pythagoras, height = √(100 − 25) = √75 = 5√3 cm.",
         "higher": false
       },
       {
@@ -8055,7 +8055,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "124.3° only",
           "34.3° or 145.7°"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "sin B = 9 sin 40° ÷ 7 ≈ 0.826, so B ≈ 55.7° or 180° − 55.7° = 124.3°. Both work, because 124.3° + 40° is still less than 180°.",
         "higher": true
       },
       {
@@ -8066,7 +8066,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "22.0°",
           "41.4°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Area = ½ab sin C, so 30 = 40 sin C and sin C = 0.75. The acute angle is 48.6°.",
         "higher": true
       },
       {
@@ -8077,7 +8077,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "10.44 cm",
           "12.00 cm"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Use the cosine rule: c² = 25 + 49 − 2 × 5 × 7 × cos 120° = 74 + 35 = 109, so c ≈ 10.44 cm.",
         "higher": true
       },
       {
@@ -8088,7 +8088,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "28.1 m",
           "32.8 m"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The height above eye level is 50 × tan 32° ≈ 31.2 m. Add Sam's eye height of 1.6 m to get 32.8 m.",
         "higher": false
       },
       {
@@ -8099,7 +8099,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "51.3°",
           "29.5°"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Half the base diagonal is ½ × 8√2 ≈ 5.66 cm. tan θ = 10 ÷ 5.66, so θ ≈ 60.5°.",
         "higher": true
       },
       {
@@ -8110,7 +8110,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "108 cm",
           "21 cm"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "By Pythagoras the length is √(15² − 9²) = 12 cm. The perimeter is 2 × (12 + 9) = 42 cm.",
         "higher": false
       }
     ]
@@ -8495,7 +8495,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "6a + 2b",
           "4a + 2b"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "AB = 6b − 6a, and P is ⅓ of the way along. OP = 6a + ⅓(6b − 6a) = 4a + 2b.",
         "higher": true
       },
       {
@@ -8506,7 +8506,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(−4, 1)",
           "(6, −11)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The first translation is (−5, 5). Adding the second, (−5 + 1, 5 − 6) = (−4, −1).",
         "higher": false
       },
       {
@@ -8517,7 +8517,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "(9, −16)",
           "(3, 16)"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "r = 3q − 2p = (−3, 12) − (6, −4) = (−9, 16). Take care with the double negative: 12 − (−4) = 16.",
         "higher": false
       },
       {
@@ -8528,7 +8528,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "O, P and Q are collinear with OP : PQ = 1 : 2",
           "O, P and Q are collinear with OP : PQ = 2 : 1"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "PQ = OQ − OP = 2a + 4b = 2(a + 2b) = 2OP. The vectors are parallel and share P, so O, P and Q are in a straight line and OP : PQ = 1 : 2.",
         "higher": true
       },
       {
@@ -8539,7 +8539,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "12",
           "8"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Parallel vectors are multiples of each other. 3b becomes 12b by multiplying by 4, so k = 2 × 4 = 8.",
         "higher": true
       },
       {
@@ -8913,7 +8913,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "3/10",
           "2/5"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "You already know the student likes maths, so only 12 + 18 = 30 students count. 18 of them are girls: 18/30 = 3/5.",
         "higher": true
       },
       {
@@ -8924,7 +8924,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "5/7",
           "1/2"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "After one red is taken, 7 sweets are left and 4 of them are red, so the probability is 4/7.",
         "higher": false
       },
       {
@@ -8935,7 +8935,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "15/28",
           "1/2"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Add the two orders: red then blue is 5/8 × 3/7 = 15/56, and blue then red is 3/8 × 5/7 = 15/56. The total is 30/56 = 15/28.",
         "higher": false
       },
       {
@@ -8946,7 +8946,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "0.8",
           "0.5"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "P(A | B) = P(A ∩ B)/P(B) = 0.2/0.4 = 0.5. It equals P(A), so A and B are independent.",
         "higher": true
       },
       {
@@ -8957,7 +8957,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "10/36",
           "1/36"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Work out the chance of no sixes: 5/6 × 5/6 = 25/36. Then P(at least one six) = 1 − 25/36 = 11/36.",
         "higher": false
       },
       {
@@ -8968,7 +8968,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "0.18",
           "0.3"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The probabilities add up to 1: x + 2x + 3x + 0.1 = 1, so 6x = 0.9 and x = 0.15.",
         "higher": false
       },
       {
@@ -8979,7 +8979,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "0.5",
           "0.6"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "P(late and detention) = 0.2 × 0.6 = 0.12 and P(not late and detention) = 0.8 × 0.15 = 0.12. Late makes up 0.12 out of 0.24, which is 0.5.",
         "higher": true
       },
       {
@@ -8990,7 +8990,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "£170",
           "£50"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The organiser takes 200 × £1 = £200. About 200 × 0.15 = 30 players win £5, costing £150, so the profit is £50.",
         "higher": false
       },
       {
@@ -9001,7 +9001,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "5/28",
           "7/40"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "n(A ∪ B) = 40 − 12 = 28. The overlap is 18 + 15 − 28 = 5, so the probability is 5/40 = 1/8.",
         "higher": true
       },
       {
@@ -9012,7 +9012,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "15",
           "6"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "(3/n) × 2/(n − 1) = 1/15, so n(n − 1) = 90. As 10 × 9 = 90, n = 10.",
         "higher": true
       }
     ]
@@ -9364,7 +9364,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "x = 18",
           "x = 45"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The data only covers x from 4 to 20. x = 45 is far outside that range, and the pattern may not continue there. This is called extrapolation.",
         "higher": false
       },
       {
@@ -9375,7 +9375,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "60°",
           "36°"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "There are 18 + 30 + 12 = 60 people. The juice angle is 12/60 × 360° = 72°.",
         "higher": false
       },
       {
@@ -9386,7 +9386,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "School A, by 45",
           "They are equal"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "School A: 90/360 × 300 = 75 pupils. School B: 45/360 × 800 = 100 pupils. B has 25 more, even though its sector is smaller.",
         "higher": false
       },
       {
@@ -9397,7 +9397,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "192",
           "160"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The fraction faulty in the sample is 6/250 = 0.024. Scale up to the whole day: 0.024 × 8000 = 192.",
         "higher": false
       },
       {
@@ -9441,7 +9441,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "15 km per litre",
           "15 litres per km"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Gradient = 600 km ÷ 40 litres = 15. It tells you how far the car goes on each litre of fuel.",
         "higher": false
       },
       {
@@ -9452,7 +9452,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "360",
           "90"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The \"other\" sector is 360° − 240° = 120°, which is one third of the circle. One third is 30 people, so the total is 90.",
         "higher": false
       },
       {
@@ -9463,7 +9463,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "Monthly rainfall over one year",
           "Number of pets owned by 30 students"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "A scatter graph needs two measurements for each person or item, so you can look for a link. Arm span and height for the same students fit this.",
         "higher": false
       }
     ]
@@ -9815,7 +9815,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "42.5",
           "40.7"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Use the midpoints 10, 30, 50 and 70: (40 + 300 + 600 + 280) ÷ 30 = 1220 ÷ 30 ≈ 40.7.",
         "higher": false
       },
       {
@@ -9826,7 +9826,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "310 cm",
           "158 cm"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Find the total height: 12 × 160 + 8 × 150 = 3120 cm. Divide by 20 children to get 156 cm. The answer is closer to the boys' mean as there are more boys.",
         "higher": false
       },
       {
@@ -9837,7 +9837,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "74",
           "90"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Frequency = frequency density × class width: 1.2 × 10 + 2.5 × 20 + 0.8 × 30 = 12 + 50 + 24 = 86.",
         "higher": true
       },
       {
@@ -9848,7 +9848,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "45",
           "3"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "From 25 to 40 is a width of 15. Frequency = frequency density × width = 3 × 15 = 45.",
         "higher": true
       },
       {
@@ -9859,7 +9859,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "4, 4, 6, 7, 9",
           "4, 4, 5, 8, 9"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "A mean of 6 needs a total of 30, and 4 + 4 + 5 + 8 + 9 = 30. The middle value is 5 and 4 appears most often.",
         "higher": false
       },
       {
@@ -9881,7 +9881,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "6",
           "13"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The 4 numbers add up to 28 and the remaining 3 add up to 18, so the number removed is 28 − 18 = 10.",
         "higher": false
       },
       {
@@ -9903,7 +9903,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
           "64",
           "18"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Subtract the running totals: 41 values are up to 30 and 23 are up to 20, so 41 − 23 = 18 are in between.",
         "higher": true
       },
       {

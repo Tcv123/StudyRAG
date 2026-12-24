@@ -184,14 +184,14 @@ const EDEXCEL_MCQ_P12_P16 = [
     topic: 'P12',
     q: "\\(f(x) = 6x^3 + ax^2 + bx - 2\\). Given \\((2x-1)\\) and \\((3x+2)\\) are both factors, find \\(a\\) and \\(b\\) then state the third factor.",
     options: ["\\(a=-7,\\ b=1\\); third factor \\((x-1)\\)","\\(a=7,\\ b=-1\\); third factor \\((x+1)\\)","\\(a=1,\\ b=-5\\); third factor \\((x+2)\\)","\\(a=2,\\ b=-3\\); third factor \\((x-2)\\)"],
-    answer: 1
+    answer: 1, explanation: 'f(½) = 0 gives a + 2b = 5 and f(−⅔) = 0 gives 2a − 3b = 17, so a = 7 and b = −1. The x³ and constant terms then make the third factor (x + 1).'
   },
   {
     tier: 'red',
     topic: 'P12',
     q: "Express \\(\\dfrac{2x^3 + x^2 - x + 3}{(x+1)(x-1)}\\) in the form \\(ax + b + \\dfrac{C}{x+1} + \\dfrac{D}{x-1}\\).",
     options: ["\\(2x + 1 - \\dfrac{5}{2(x+1)} + \\dfrac{3}{2(x-1)}\\)","\\(2x - 1 - \\dfrac{3}{2(x+1)} + \\dfrac{5}{2(x-1)}\\)","\\(2x + 1 - \\dfrac{3}{2(x+1)} + \\dfrac{5}{2(x-1)}\\)","\\(2x + 1 + \\dfrac{3}{2(x+1)} + \\dfrac{5}{2(x-1)}\\)"],
-    answer: 2
+    answer: 2, explanation: 'Dividing by x² − 1 gives 2x + 1 with remainder x + 4. Cover up on (x + 4)/((x + 1)(x − 1)): C = 3/(−2) at x = −1 and D = 5/2 at x = 1.'
   },
   {
     tier: 'red',
@@ -205,7 +205,7 @@ const EDEXCEL_MCQ_P12_P16 = [
     topic: 'P12',
     q: "The remainder when \\(f(x) = px^3 + 3x^2 - 2x + q\\) is divided by \\((x-1)\\) is twice the remainder when divided by \\((x+1)\\). Which relationship holds?",
     options: ["\\(3p - q = 9\\)","\\(p + q = -9\\)","\\(3p + q = 9\\)","\\(p - 3q = 9\\)"],
-    answer: 0
+    answer: 0, explanation: 'f(1) = p + q + 1 and f(−1) = −p + q + 5. Then p + q + 1 = 2(−p + q + 5) simplifies to 3p − q = 9.'
   },
   {
     tier: 'red',
@@ -219,7 +219,7 @@ const EDEXCEL_MCQ_P12_P16 = [
     topic: 'P12',
     q: 'Prove by contradiction that \\(\\log_2 3\\) is irrational.',
     options: ['Note \\(\\log_2 3 > 1\\) and use the Factor Theorem', '\\(\\log_2 3\\) is between integers so cannot be rational', 'Assume \\(\\log_2 3 = p/q\\); then \\(2^p = 3^q\\) — a power of 2 equals a power of 3, impossible since they have different prime factors', 'Assume \\(\\log_2 3\\) is rational; then \\(\\log_2 3 = 0\\)'],
-    answer: 2
+    answer: 2, explanation: 'If log₂3 = p/q then 2^(p/q) = 3, so 2ᵖ = 3^q. The left side is even and the right side is odd, which is a contradiction, so log₂3 is irrational.'
   },
 
   // ─── P13: Functions and Graphs ────────────────────────────────────────
@@ -402,42 +402,42 @@ const EDEXCEL_MCQ_P12_P16 = [
     topic: 'P13',
     q: 'The function \\(f(x) = x^2 - 4x + 5\\) has domain \\(x \\geq 2\\). Find \\(f^{-1}(x)\\) and state its domain.',
     options: ['\\(f^{-1}(x) = 2 - \\sqrt{x-1}\\), domain \\(x \\geq 1\\)', '\\(f^{-1}(x) = \\sqrt{x-5} + 2\\), domain \\(x \\geq 5\\)', '\\(f^{-1}(x) = 2 + \\sqrt{x+1}\\), domain \\(x \\geq 0\\)', '\\(f^{-1}(x) = 2 + \\sqrt{x-1}\\), domain \\(x \\geq 1\\)'],
-    answer: 3
+    answer: 3, explanation: 'f(x) = (x − 2)² + 1, so x − 2 = √(y − 1), taking the positive root because x ≥ 2. The domain of the inverse is the range of f, which is x ≥ 1.'
   },
   {
     tier: 'red',
     topic: 'P13',
     q: 'The graph of \\(y = |2x - 1|\\) intersects \\(y = x + 1\\). How many intersections are there and what are the \\(x\\)-values?',
     options: ['2 intersections: \\(x = 2\\) and \\(x = 0\\)', '1 intersection: \\(x = 2\\) only', '2 intersections: \\(x = 1\\) and \\(x = -\\frac{1}{2}\\)', '3 intersections'],
-    answer: 0
+    answer: 0, explanation: 'Solve both cases: 2x − 1 = x + 1 gives x = 2, and −(2x − 1) = x + 1 gives x = 0. Both make x + 1 positive, so both count.'
   },
   {
     tier: 'red',
     topic: 'P13',
     q: 'For \\(f\\!: x \\mapsto \\dfrac{2x+3}{x-1}\\), \\(x \\neq 1\\), which statement is true?',
     options: ['\\(f = f^{-1}\\) — the function is self-inverse', '\\(f^{-1}(x) = \\dfrac{x+3}{x-2}\\)', '\\(ff(x) = x + 3\\)', 'The range of \\(f\\) includes all real numbers'],
-    answer: 1
+    answer: 1, explanation: 'Let y = (2x + 3)/(x − 1): xy − y = 2x + 3, so x(y − 2) = y + 3. Then x = (y + 3)/(y − 2), and you swap the letters.'
   },
   {
     tier: 'red',
     topic: 'P13',
     q: "Which sequence of transformations maps \\(y = \\ln x\\) to \\(y = 3\\ln(2x - 4)\\)?",
     options: ["Vertical stretch SF 3, horizontal stretch SF 2, translation \\(\\begin{pmatrix}4\\\\0\\end{pmatrix}\\)","Translation \\(\\begin{pmatrix}-2\\\\0\\end{pmatrix}\\), vertical stretch SF 3, horizontal stretch SF \\(\\frac{1}{2}\\)","Horizontal stretch SF \\(\\frac{1}{2}\\), translation \\(\\begin{pmatrix}2\\\\0\\end{pmatrix}\\), vertical stretch SF 3","Translation \\(\\begin{pmatrix}2\\\\0\\end{pmatrix}\\), horizontal stretch SF \\(\\frac{1}{2}\\), vertical stretch SF 3"],
-    answer: 2
+    answer: 2, explanation: 'Write 3ln(2x − 4) as 3ln(2(x − 2)). The 2 halves the x-coordinates, x − 2 moves the graph 2 right, and the 3 stretches it vertically.'
   },
   {
     tier: 'red',
     topic: 'P13',
     q: "Solve \\(|x^2 - 5| = |x - 1|\\), giving all real solutions.",
     options: ["\\(x = 2,\\ x = -3\\)","\\(x = \\dfrac{1\\pm\\sqrt{17}}{2}\\)","\\(x = 2,\\ x = -2,\\ x = \\dfrac{1+\\sqrt{17}}{2}\\)","\\(x = 2,\\ x = -3,\\ x = \\dfrac{1\\pm\\sqrt{17}}{2}\\)"],
-    answer: 3
+    answer: 3, explanation: 'x² − 5 = x − 1 gives x² − x − 4 = 0, so x = (1 ± √17)/2. x² − 5 = −(x − 1) gives x² + x − 6 = 0, so x = 2 or −3.'
   },
   {
     tier: 'red',
     topic: 'P13',
     q: 'The function \\(h(x) = \\dfrac{ax + b}{cx + d}\\) satisfies \\(h = h^{-1}\\) for all \\(x\\) in its domain. Which condition on \\(a, b, c, d\\) ensures this?',
     options: ['\\(a + d = 0\\)', '\\(a = d\\)', '\\(b = c\\)', '\\(ad - bc = 1\\)'],
-    answer: 0
+    answer: 0, explanation: 'The inverse of (ax + b)/(cx + d) is (dx − b)/(−cx + a). This is the same function when d = −a, so a + d = 0.'
   },
 
   // ─── P14: Sequences and Series ───────────────────────────────────────
@@ -620,42 +620,42 @@ const EDEXCEL_MCQ_P12_P16 = [
     topic: 'P14',
     q: 'The \\(n\\)th term of a sequence is \\(u_n = \\dfrac{3n+1}{n+2}\\). Show the sequence is increasing and find \\(\\lim_{n\\to\\infty} u_n\\).',
     options: ['The sequence diverges', 'The sequence is increasing and converges to 3', 'The sequence is decreasing and converges to 3', 'The sequence converges to \\(\\frac{1}{2}\\)'],
-    answer: 1
+    answer: 1, explanation: 'uₙ = 3 − 5/(n + 2). As n grows, the fraction being subtracted gets smaller and tends to 0, so uₙ increases towards 3.'
   },
   {
     tier: 'red',
     topic: 'P14',
     q: 'Given \\((1+ax)^n = 1 - 12x + 60x^2 - \\cdots\\), find \\(a\\) and \\(n\\).',
     options: ['\\(a = -3\\), \\(n = 4\\)', '\\(a = -2\\), \\(n = -6\\)', '\\(a = -2\\), \\(n = 6\\)', '\\(a = 2\\), \\(n = 6\\)'],
-    answer: 2
+    answer: 2, explanation: 'an = −12 and n(n − 1)a²/2 = 60, so (an)² − a(an) = 120. This gives 144 + 12a = 120, so a = −2 and n = 6.'
   },
   {
     tier: 'red',
     topic: 'P14',
     q: "Evaluate \\(\\displaystyle\\sum_{r=1}^{n}(3r^2 + 2r - 1)\\) in terms of \\(n\\).",
     options: ["\\(n(n+1)(n+2)\\)","\\(\\dfrac{n(n+1)(3n+1)}{2}\\)","\\(\\dfrac{n(2n^2+5n-1)}{2}\\)","\\(\\dfrac{n(2n^2+5n+1)}{2}\\)"],
-    answer: 3
+    answer: 3, explanation: 'Use the standard results: 3 × n(n + 1)(2n + 1)/6 + 2 × n(n + 1)/2 − n. Taking out n/2 leaves 2n² + 3n + 1 + 2n + 2 − 2 = 2n² + 5n + 1.'
   },
   {
     tier: 'red',
     topic: 'P14',
     q: "The sum of an arithmetic series is \\(S_n = \\frac{n}{2}(3n-1)\\). Find the value of \\(n\\) for which \\(u_n = 49\\).",
     options: ["17","18","16","19"],
-    answer: 0
+    answer: 0, explanation: 'S₁ = 1 and S₂ = 5, so the first term is 1 and the second is 4, giving uₙ = 3n − 2. Setting 3n − 2 = 49 gives n = 17.'
   },
   {
     tier: 'red',
     topic: 'P14',
     q: 'Use the expansion of \\((1+x)^{1/2}\\) to estimate \\(\\sqrt{1.04}\\) to 4 decimal places.',
     options: ['1.0202', '1.0198', '1.0200', '1.0196'],
-    answer: 1
+    answer: 1, explanation: '(1 + x)^(1/2) ≈ 1 + x/2 − x²/8. With x = 0.04 this is 1 + 0.02 − 0.0002 = 1.0198.'
   },
   {
     tier: 'red',
     topic: 'P14',
     q: "A geometric series has first term \\(a\\) and ratio \\(r\\). Given \\(S_\\infty = 4S_3\\), find \\(r\\).",
     options: ["\\(\\frac{3}{4}\\)","\\(\\frac{1}{2}\\)","\\(\\sqrt[3]{\\tfrac{3}{4}}\\)","\\(\\dfrac{1}{\\sqrt[3]{4}}\\)"],
-    answer: 2
+    answer: 2, explanation: 'a/(1 − r) = 4a(1 − r³)/(1 − r). Cancelling gives 1 = 4(1 − r³), so r³ = ¾ and r is the cube root of ¾.'
   },
 
   // ─── P15: Radians ─────────────────────────────────────────────────────
@@ -838,42 +838,42 @@ const EDEXCEL_MCQ_P12_P16 = [
     topic: 'P15',
     q: 'A sector of radius \\(r\\) and angle \\(\\theta\\) has area equal to twice its arc length. Find the relationship between \\(r\\) and \\(\\theta\\).',
     options: ['\\(r\\theta = 4\\)', '\\(r = 2\\theta\\)', '\\(r^2 = 4\\theta\\) (depends on \\(\\theta\\))', '\\(r = 4\\) (independent of \\(\\theta\\))'],
-    answer: 3
+    answer: 3, explanation: '½r²θ = 2 × rθ. Dividing both sides by rθ gives ½r = 2, so r = 4 whatever the angle is.'
   },
   {
     tier: 'red',
     topic: 'P15',
     q: 'Triangle OAB has \\(OA = OB = r\\) and angle \\(AOB = \\theta\\). Show that the area of the segment between chord AB and arc AB is \\(\\frac{1}{2}r^2(\\theta - \\sin\\theta)\\). Which formula for the area of triangle OAB is used?',
     options: ['\\(\\dfrac{1}{2}r^2\\sin\\theta\\)', '\\(\\dfrac{1}{2}r^2\\theta\\)', '\\(\\dfrac{1}{2} \\times \\text{base} \\times r\\)', '\\(r^2\\sin\\theta\\)'],
-    answer: 0
+    answer: 0, explanation: 'Area of a triangle is ½ab sin C. Both sides are r and the angle between them is θ, so it is ½r² sin θ. Take this from the sector area ½r²θ.'
   },
   {
     tier: 'red',
     topic: 'P15',
     q: 'A circle has two chords creating sectors of angles \\(\\alpha\\) and \\(\\beta\\) (where \\(\\alpha + \\beta = 2\\pi\\)). The minor segment area is \\(S_1\\) and major segment area is \\(S_2\\). Find \\(S_1 + S_2\\).',
     options: ['\\(2\\pi r^2\\)', '\\(\\pi r^2\\) — the full circle area', '\\(\\pi r^2 - r^2\\sin\\alpha\\) (the minor part)', '\\(r^2(\\pi - \\sin\\alpha)\\)'],
-    answer: 1
+    answer: 1, explanation: 'One chord cuts the circle into the two segments, so together they cover the whole circle. Their areas must add up to πr².'
   },
   {
     tier: 'red',
     topic: 'P15',
     q: "Two circles of radius \\(r\\) overlap such that each passes through the other's centre. Find the area of the overlap region in terms of \\(r\\).",
     options: ["\\(r^2(\\pi - \\sqrt{3})\\)","\\(r^2\\!\\left(\\dfrac{2\\pi}{3} - \\sqrt{3}\\right)\\)","\\(r^2\\!\\left(\\dfrac{2\\pi}{3} - \\dfrac{\\sqrt{3}}{2}\\right)\\)","\\(\\dfrac{\\pi r^2}{3}\\)"],
-    answer: 2
+    answer: 2, explanation: 'The overlap is two equal segments, each with angle 2π/3 at the centre. Area = 2 × ½r²(2π/3 − sin(2π/3)) = r²(2π/3 − √3/2).'
   },
   {
     tier: 'red',
     topic: 'P15',
     q: 'A sector has perimeter \\(P\\) and area \\(A\\). Express \\(A\\) in terms of \\(P\\) and \\(r\\).',
     options: ['\\(A = \\dfrac{P^2}{4r} - r^2\\)', '\\(A = Pr - r^2\\)', '\\(A = \\dfrac{P-r}{2}\\)', '\\(A = \\dfrac{r(P - 2r)}{2}\\)'],
-    answer: 3
+    answer: 3, explanation: 'P = 2r + rθ, so the arc length rθ = P − 2r. Area = ½r²θ = ½r × rθ = ½r(P − 2r).'
   },
   {
     tier: 'red',
     topic: 'P15',
     q: 'For small \\(\\theta\\), show \\(\\cos\\theta + \\sin\\theta \\approx 1 + \\theta - \\dfrac{\\theta^2}{2}\\). What is the percentage error when \\(\\theta = 0.1\\) rad?',
     options: ['Approximately 0.015%', 'About 0.5% (the size of the θ² term)', 'About 1% (θ² × 100)', 'About 0.15% (ten times too large)'],
-    answer: 0
+    answer: 0, explanation: 'The approximation gives 1 + 0.1 − 0.005 = 1.095. The true value is about 1.09484. The difference, 0.00016, is about 0.015% of the true value.'
   },
 
   // ─── P16: Trigonometric Functions ─────────────────────────────────────
@@ -1005,7 +1005,7 @@ const EDEXCEL_MCQ_P12_P16 = [
     topic: 'P16',
     q: 'The maximum value of \\(3\\sin x - 4\\cos x\\) is:',
     options: ['\\(\\sqrt{7}\\)', '1', '5', '7'],
-    answer: 2
+    answer: 2, explanation: 'Written as R sin(x − α), R = √(3² + 4²) = 5. Sine is never more than 1, so the maximum is 5.'
   },
   {
     tier: 'amber',
@@ -1056,7 +1056,7 @@ const EDEXCEL_MCQ_P12_P16 = [
     topic: 'P16',
     q: "Solve \\(5\\sin x + 12\\cos x = 6\\) for \\(0 \\leq x \\leq 2\\pi\\), giving answers in radians to 3 d.p.",
     options: ["\\(x = 0.480\\) and \\(x = 2.662\\)","\\(x = 1.486\\) and \\(x = 5.587\\)","\\(x = 0.487\\) and \\(x = 3.629\\)","\\(x = 1.486\\) only"],
-    answer: 1
+    answer: 1, explanation: 'Write it as 13cos(x − 0.395) = 6, so x − 0.395 = ±1.091. This gives x ≈ 1.486, and −0.696 + 2π ≈ 5.587.'
   },
   {
     tier: 'red',
@@ -1070,28 +1070,28 @@ const EDEXCEL_MCQ_P12_P16 = [
     topic: 'P16',
     q: "Find all solutions to \\(3\\cot^2 x - \\cot x - 2 = 0\\) in \\(0 < x < \\pi\\).",
     options: ["\\(x = \\frac{\\pi}{4}\\) only","\\(x = \\frac{\\pi}{4}\\) and \\(x \\approx 0.983\\)","\\(x = \\frac{\\pi}{4}, \\frac{3\\pi}{4}\\)","\\(x = \\frac{\\pi}{4}\\) and \\(x \\approx 2.159\\)"],
-    answer: 3
+    answer: 3, explanation: 'Factorise: (3cot x + 2)(cot x − 1) = 0. cot x = 1 gives π/4. cot x = −⅔ means tan x = −1.5, and in this range x ≈ 2.159.'
   },
   {
     tier: 'red',
     topic: 'P16',
     q: "Given \\(\\cos(x+30°) = 3\\sin x\\), find \\(\\tan x\\) exactly.",
     options: ["\\(\\dfrac{\\sqrt{3}}{7}\\)","\\(\\dfrac{\\sqrt{3}}{5}\\)","\\(\\dfrac{\\sqrt{3}}{4}\\)","\\(\\dfrac{1}{2\\sqrt{3}}\\)"],
-    answer: 0
+    answer: 0, explanation: 'Expand: (√3/2)cos x − ½sin x = 3sin x. So (√3/2)cos x = (7/2)sin x, and dividing gives tan x = √3/7.'
   },
   {
     tier: 'red',
     topic: 'P16',
     q: 'Prove: \\(\\dfrac{1 - \\cos 2x}{\\sin 2x} \\equiv \\tan x\\).',
     options: ['Apply the addition formula for \\(\\sin\\)', 'Use \\(1-\\cos 2x = 2\\sin^2 x\\) and \\(\\sin 2x = 2\\sin x\\cos x\\), then simplify', 'Use \\(\\tan 2x\\) formula', 'Expand \\(\\cos 2x = \\cos^2 x - \\sin^2 x\\) only, then divide by \\(\\cos^2 x\\) throughout'],
-    answer: 1
+    answer: 1, explanation: '2sin²x/(2sin x cos x) cancels to sin x/cos x = tan x. Choosing the version of cos 2x with sin² makes the 1 disappear.'
   },
   {
     tier: 'red',
     topic: 'P16',
     q: "The function \\(f(x) = a\\sin x + b\\cos x\\), where \\(a > 0\\), has maximum value 10 and \\(f(0) = 6\\). Find \\(a\\).",
     options: ["10","\\(2\\sqrt{19}\\)","8","6"],
-    answer: 2
+    answer: 2, explanation: 'f(0) = b = 6, and the maximum is √(a² + b²) = 10. So a² = 100 − 36 = 64, and a = 8 as a is positive.'
   }
 
 ];

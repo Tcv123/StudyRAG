@@ -137,32 +137,32 @@ const EDEXCEL_MCQ_M3_M7 = {
     {
       q: "Particles A (3 kg) on a smooth incline of 30° and B (4 kg) hanging freely are connected by a light inextensible string over a smooth pulley at the top of the incline. Find the acceleration of the system.",
       options: ["5.60 m/s²", "3.50 m/s²", "9.8 m/s²", "1.40 m/s²"],
-      answer: 1, tier: "red"
+      answer: 1, explanation: 'B pulls with 4g and A resists with 3g sin 30° = 1.5g. So 2.5g = 7a and a = 24.5/7 = 3.50 m/s².', tier: "red"
     },
     {
       q: "A particle of mass 2 kg is acted on by forces (3i + 4j) N and (−1i + 2j) N. What is the magnitude of the acceleration?",
       options: ["3 m/s²","5 m/s²","√10 m/s²","√40 m/s²"],
-      answer: 2, tier: "red"
+      answer: 2, explanation: 'The resultant is (2i + 6j) N. Dividing by 2 kg gives a = i + 3j, with magnitude √(1² + 3²) = √10 m/s².', tier: "red"
     },
     {
       q: "A particle in a lift of mass 60 kg has an apparent weight of 528 N. What is the acceleration of the lift and its direction?",
       options: ["1.0 m/s² (upward)", "8.8 m/s² (downward)", "0 m/s²", "−1.0 m/s² (downward)"],
-      answer: 3, tier: "red"
+      answer: 3, explanation: 'Take up as positive: 528 − 60 × 9.8 = 60a, so −60 = 60a and a = −1.0 m/s². The scales read less than the weight, so the acceleration is downward.', tier: "red"
     },
     {
       q: "Three forces act on a particle in equilibrium: 10 N east, 6 N north, and force F. What is F?",
       options: ["(−10i − 6j) N, magnitude ≈ 11.7 N", "(10i + 6j) N, magnitude ≈ 11.7 N", "(−10i + 6j) N", "(10i − 6j) N"],
-      answer: 0, tier: "red"
+      answer: 0, explanation: 'The three forces add to zero, so F is the opposite of 10i + 6j, which is −10i − 6j. Its magnitude is √(100 + 36) ≈ 11.7 N.', tier: "red"
     },
     {
       q: "On a smooth incline of 25°, particle A (mass 5 kg) is connected by a string over a pulley to particle B (mass 2 kg) hanging freely. What is the acceleration (taking down the slope as positive for A)?",
       options: ["3.54 m/s² (A moves down)","0.16 m/s² (A moves down)","−0.16 m/s² (A moves up)","0.22 m/s² (A moves down)"],
-      answer: 1, tier: "red"
+      answer: 1, explanation: 'The pull down the slope on A is 5g sin 25° ≈ 20.7 N and B\'s weight is 2g = 19.6 N. The difference, 1.1 N, moves 7 kg, so a ≈ 0.16 m/s².', tier: "red"
     },
     {
       q: "A particle of mass 4 kg is on a smooth horizontal surface. Forces (6i + 3j) N and (2i − 5j) N act on it. What is the acceleration vector?",
       options: ["(1.5i + 0.75j) m/s²", "(8i + 2j) m/s²", "(2i − 0.5j) m/s²", "(8i − 2j) m/s²"],
-      answer: 2, tier: "red"
+      answer: 2, explanation: 'Add the forces: (8i − 2j) N. Divide each part by 4 kg to get (2i − 0.5j) m/s².', tier: "red"
     }
   ],
 
@@ -298,32 +298,32 @@ const EDEXCEL_MCQ_M3_M7 = {
     {
       q: "A uniform rod AB of length 6 m and mass 10 kg rests on a support at C (2 m from A). A particle of mass m is placed at A. The rod is on the verge of tilting about C. Find m.",
       options: ["10 kg","7.5 kg","2.5 kg","5 kg"],
-      answer: 3, tier: "red"
+      answer: 3, explanation: 'About to tilt, the only support force is at C. The rod\'s centre is 3 m from A, so 1 m from C. Moments about C: m × 2 = 10 × 1, so m = 5 kg.', tier: "red"
     },
     {
       q: "A non-uniform rod AB, length 8 m, mass 20 kg, rests on supports at A and B. Reaction at A = 98 N, reaction at B = 98 N. Where is the centre of mass?",
       options: ["4 m from A (midpoint)", "2 m from A", "6 m from A", "3 m from A"],
-      answer: 0, tier: "red"
+      answer: 0, explanation: 'Moments about A: 98 × 8 = 20 × 9.8 × x, so x = 784/196 = 4 m. Equal reactions mean the weight acts halfway between the supports.', tier: "red"
     },
     {
       q: "A ladder of mass 20 kg and length 6 m rests against a smooth wall, making angle 65° with the horizontal. A man of mass 75 kg stands 4 m up the ladder. Find the normal reaction from the wall.",
       options: ["147 N","274 N","217 N","228 N"],
-      answer: 1, tier: "red"
+      answer: 1, explanation: 'Moments about the foot: N × 6 sin 65° = 20g × 3 cos 65° + 75g × 4 cos 65°. So N = 360g cos 65° ÷ (6 sin 65°) ≈ 274 N.', tier: "red"
     },
     {
       q: "A beam AB (mass 15 kg, length 5 m, uniform) has a hinge at A and is held horizontal by a cable attached at B at 40° to the beam. Find the tension T in the cable.",
       options: ["57.2 N", "73.5 N", "114.3 N", "95.0 N"],
-      answer: 2, tier: "red"
+      answer: 2, explanation: 'Moments about the hinge: T sin 40° × 5 = 15g × 2.5. So T = 367.5 ÷ (5 sin 40°) ≈ 114.3 N.', tier: "red"
     },
     {
       q: "A uniform rod of weight 40 N and length 1.2 m rests with one end on the floor and the other against a smooth vertical wall, making angle θ with the floor where tanθ = 4/3. Find the friction at the floor.",
       options: ["20 N", "26.7 N", "30 N", "15 N"],
-      answer: 3, tier: "red"
+      answer: 3, explanation: 'Moments about the foot: N × 1.2 sin θ = 40 × 0.6 cos θ, so N = 20/tan θ = 15 N. Friction is the only other horizontal force, so it is also 15 N.', tier: "red"
     },
     {
       q: "A beam AB of length 4 m is supported at A (pin) and at C (0.5 m from B, roller). Uniform beam, mass 8 kg. A 30 kg load hangs at B. Find the reaction at A.",
       options: ["8.4 N downward","8.4 N upward","380.8 N upward","135.2 N upward"],
-      answer: 0, tier: "red"
+      answer: 0, explanation: 'C is 3.5 m from A. Moments about C: R × 3.5 + 30g × 0.5 = 8g × 1.5, so R = −3g/3.5 = −8.4 N. The minus sign means the pin pulls the beam down.', tier: "red"
     }
   ],
 
@@ -454,27 +454,27 @@ const EDEXCEL_MCQ_M3_M7 = {
     {
       q: "A particle of mass 3 kg has velocity v = (2t²)i + (6t − 1)j m/s. Find the magnitude of the force on it at t = 1.",
       options: ["30 N", "√(144 + 324) ≈ 21.6 N", "12 N", "18 N"],
-      answer: 1, tier: "red"
+      answer: 1, explanation: 'Differentiate: a = 4t i + 6j, which is 4i + 6j at t = 1. F = 3a = 12i + 18j, with magnitude √(144 + 324) ≈ 21.6 N.', tier: "red"
     },
     {
       q: "A particle moves along the x-axis with a = 3 − v (where v is the velocity). Given v = 0 at t = 0, find v as a function of t.",
       options: ["v = 3t − t²/2", "v = 3 − e^(−t)", "v = 3(1 − e^(−t))", "v = 3e^(−t)"],
-      answer: 2, tier: "red"
+      answer: 2, explanation: 'Write dv/dt = 3 − v and separate: ∫dv/(3 − v) = ∫dt, so −ln(3 − v) = t − ln 3. This rearranges to v = 3(1 − e^(−t)).', tier: "red"
     },
     {
       q: "Given v = 3t² − 12t + 9, find the total distance from t = 0 to t = 4.",
       options: ["8 m", "16 m", "4 m", "12 m"],
-      answer: 3, tier: "red"
+      answer: 3, explanation: 'v = 3(t − 1)(t − 3), so the particle turns at t = 1 and t = 3. With s = t³ − 6t² + 9t, the positions are 0, 4, 0 and 4, giving 4 + 4 + 4 = 12 m.', tier: "red"
     },
     {
       q: "A particle has position r = (t³ − 6t)i + (t² − 4)j. Find the speed at the instant the particle is moving parallel to the i-direction.",
       options: ["6 m/s", "2 m/s", "√20 m/s", "4 m/s"],
-      answer: 0, tier: "red"
+      answer: 0, explanation: 'v = (3t² − 6)i + 2t j. Moving parallel to i means the j part is zero, so t = 0. Then v = −6i, which is a speed of 6 m/s.', tier: "red"
     },
     {
       q: "A particle's velocity (m/s) changes as v = 12t − 3t² for 0 ≤ t ≤ 4, then v = 0. What is the total distance from t = 0 to t = 5?",
       options: ["64 m", "48 m", "32 m", "80 m"],
-      answer: 2, tier: "red"
+      answer: 2, explanation: 'v is not negative from 0 to 4, so the distance is [6t² − t³] from 0 to 4 = 96 − 64 = 32 m. After t = 4 it is at rest and adds nothing.', tier: "red"
     },
     { tier: 'amber', q: 'A particle has acceleration \\(a=6t-4\\) m s\\(^{-2}\\) and velocity 5 m s\\(^{-1}\\) when \\(t=0\\). Find its velocity when \\(t=3\\).', options: ['\\(15\\) m s\\(^{-1}\\)', '\\(20\\) m s\\(^{-1}\\)', '\\(14\\) m s\\(^{-1}\\)', '\\(19\\) m s\\(^{-1}\\)'], answer: 1, explanation: '\\(v=3t^2-4t+5\\), so \\(v=27-12+5=20\\).' },
     { tier: 'red', q: 'A particle moves with velocity \\(v=3t^2-12t+9\\) m s\\(^{-1}\\). Find the total distance it travels from \\(t=0\\) to \\(t=3\\).', options: ['\\(8\\) m', '\\(0\\) m', '\\(4\\) m', '\\(12\\) m'], answer: 0, explanation: '\\(s=t^3-6t^2+9t\\). It moves from 0 to 4 at \\(t=1\\), then back to 0 at \\(t=3\\), so the distance is \\(4+4\\).' },
@@ -612,32 +612,32 @@ const EDEXCEL_MCQ_M3_M7 = {
     {
       q: "A projectile is fired from a cliff top 60 m above sea level at 20 m/s at angle 25° below horizontal. Find the time to hit the sea. (g = 9.8)",
       options: ["4.47 s","3.50 s","2.11 s","2.74 s"],
-      answer: 3, tier: "red"
+      answer: 3, explanation: 'Take down as positive: 60 = 20 sin 25° × t + 4.9t². Solving 4.9t² + 8.45t − 60 = 0 and taking the positive root gives t ≈ 2.74 s.', tier: "red"
     },
     {
       q: "A ball is thrown from a point O at angle 40° above horizontal with speed u. It lands on a slope that falls at angle 15° below horizontal from O. Find u if the ball hits the slope 80 m from O (along slope). (g = 9.8)",
       options: ["24.1 m/s", "30.2 m/s", "18.5 m/s", "27.4 m/s"],
-      answer: 0, tier: "red"
+      answer: 0, explanation: 'The landing point is x = 80 cos 15° ≈ 77.3 and y = −80 sin 15° ≈ −20.7. Putting these in y = x tan 40° − gx²/(2u² cos² 40°) gives u² ≈ 583, so u ≈ 24.1 m/s.', tier: "red"
     },
     {
       q: "A ball is struck so that it just clears a vertical wall 3 m high placed 15 m horizontally from the launch point, then lands 10 m beyond the wall on the same level as the launch. Find the launch angle. (g = 9.8)",
       options: ["11.3°","26.6°","30°","45°"],
-      answer: 1, tier: "red"
+      answer: 1, explanation: 'The range is 25 m, so the path is y = x tan θ (1 − x/25). At x = 15, y = 3: 3 = 15 tan θ × 0.4, so tan θ = 0.5 and θ ≈ 26.6°.', tier: "red"
     },
     {
       q: "Prove that the trajectory is a parabola: for a projectile launched at speed u and angle θ, show that the trajectory equation is quadratic in x. The coefficient of x² is:",
       options: ["−g / (u²cos²θ)", "−g / (2u²)", "−g / (2u²cos²θ)", "g / (2u²cos²θ)"],
-      answer: 2, tier: "red"
+      answer: 2, explanation: 'From x = ut cos θ, t = x/(u cos θ). Putting this in y = ut sin θ − ½gt² gives y = x tan θ − gx²/(2u² cos² θ), so the x² coefficient is −g/(2u² cos² θ).', tier: "red"
     },
     {
       q: "A particle is projected at 50 m/s at angle α above horizontal. It passes through the point (200, 43.2) measured from the launch point. Using the trajectory equation, find the smaller possible value of tan α. (g = 9.8)",
       options: ["0.70","1.55","2.28","1.00"],
-      answer: 3, tier: "red"
+      answer: 3, explanation: 'Let T = tan α. 43.2 = 200T − 78.4(1 + T²), so 78.4T² − 200T + 121.6 = 0. The roots are T = 1.00 and T ≈ 1.55, so the smaller is 1.00.', tier: "red"
     },
     {
       q: "Two balls are thrown simultaneously from the same point: ball A at 20 m/s at 60°, ball B at 20 m/s at 30° to horizontal. Find the horizontal distance between them when ball A is at its maximum height. (g = 9.8)",
       options: ["12.9 m","17.7 m","30.6 m","10.0 m"],
-      answer: 0, tier: "red"
+      answer: 0, explanation: 'A reaches its highest point at t = 20 sin 60°/9.8 ≈ 1.77 s. The horizontal speeds are 10 and 17.32 m/s, so the gap is 7.32 × 1.77 ≈ 12.9 m.', tier: "red"
     }
   ],
 
@@ -773,32 +773,32 @@ const EDEXCEL_MCQ_M3_M7 = {
     {
       q: "Particle A (5 kg) on a rough slope of 35° (μ = 0.3) is connected over a smooth pulley at the top to particle B (4 kg) hanging freely. Find the acceleration and state which way A moves. (g = 9.8)",
       options: ["a ≈ 2.45 m/s², A moves up", "System is in equilibrium", "a ≈ 0.38 m/s², A moves up", "a ≈ 0.38 m/s², A moves down"],
-      answer: 1, tier: "red"
+      answer: 1, explanation: 'B\'s weight is 39.2 N and A\'s component down the slope is 28.1 N, a difference of 11.1 N. Friction can be as much as 0.3 × 5g cos 35° ≈ 12.0 N, so nothing moves.', tier: "red"
     },
     {
       q: "A particle of mass m slides down a rough slope of angle 45° with μ = 1/√2. What is the acceleration?",
       options: ["0 m/s²","g/√2 m/s²","g(1/√2 − 1/2) m/s²","g(1 − 1/√2) m/s²"],
-      answer: 2, tier: "red"
+      answer: 2, explanation: 'Along the slope: mg sin 45° − μmg cos 45° = ma. With μ = 1/√2, μ cos 45° = ½, so a = g(1/√2 − ½).', tier: "red"
     },
     {
       q: "A 10 kg block is on a rough slope (angle α, μ = 0.3). A force of 60 N parallel to and up the slope gives acceleration 2 m/s² up the slope. Find α. (g = 9.8)",
       options: ["24.1°","19.2°","39.7°","6.3°"],
-      answer: 3, tier: "red"
+      answer: 3, explanation: 'Along the slope: 60 − 98 sin α − 0.3 × 98 cos α = 20, so 98 sin α + 29.4 cos α = 40. Solving gives α ≈ 6.3°.', tier: "red"
     },
     {
       q: "A particle is projected up a rough slope of 30° with initial speed 8 m/s (μ = 0.4). Find the speed when it returns to the starting point. (g = 9.8)",
       options: ["3.41 m/s","6.15 m/s","8.00 m/s","4.43 m/s"],
-      answer: 0, tier: "red"
+      answer: 0, explanation: 'Going up it slows at g(sin 30° + 0.4 cos 30°) ≈ 8.29 m/s², so it travels 64/(2 × 8.29) ≈ 3.86 m. Coming down a ≈ 1.51 m/s², so v = √(2 × 1.51 × 3.86) ≈ 3.41 m/s.', tier: "red"
     },
     {
       q: "A particle rests on a rough slope of angle α. A force P is applied horizontally into the slope. Resolving perpendicular to slope gives R = mg cosα + P sinα. Along slope (limiting equilibrium, about to slide up): P cosα = mg sinα + μR. Express μ in terms of P, m, g and α.",
       options: ["μ = P/(mg)", "μ = (P cosα − mg sinα) / (mg cosα + P sinα)", "μ = (P sinα + mg cosα) / (P cosα)", "μ = (mg sinα) / (P cosα)"],
-      answer: 1, tier: "red"
+      answer: 1, explanation: 'Rearrange the second equation to μR = P cos α − mg sin α. Then divide by R, using R = mg cos α + P sin α from the first equation.', tier: "red"
     },
     {
       q: "A 6 kg block on a rough horizontal surface (μ = 0.35) is connected by a horizontal string to a 4 kg block hanging over a smooth pulley at the table edge. Find the acceleration and tension. (g = 9.8)",
       options: ["a = 2.45 m/s², T = 27.3 N", "a = 0 m/s², T = 39.2 N", "a = 1.86 m/s², T = 31.8 N", "a = 3.92 m/s², T = 23.5 N"],
-      answer: 2, tier: "red"
+      answer: 2, explanation: 'For the whole system: 4g − 0.35 × 6g = 10a, so a = 18.62/10 ≈ 1.86 m/s². For the hanging block, T = 4(9.8 − 1.862) ≈ 31.8 N.', tier: "red"
     }
   ]
 };
