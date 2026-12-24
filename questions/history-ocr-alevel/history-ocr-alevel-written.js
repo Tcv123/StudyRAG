@@ -2500,6 +2500,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y111.1": {
+  "green": [
+   {
+    "q": "Outline two groups that came together to form the Liberal Party.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Whigs\n• Peelites\n• Radicals\n• Nonconformists\n• Reformers outside Parliament",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Palmerston's foreign policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Civis Romanus sum\n• Use of the navy\n• Support for liberal causes\n• Appeal to the public\n• Italy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two problems revealed by the Crimean War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poor supply\n• Disease\n• Weak command\n• Purchase of ranks\n• Aberdeen's divided Cabinet",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps from the split of 1846 to the reform crisis of 1866.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Repeal\n• Don Pacifico\n• Crimea\n• Willis's Rooms, 1859\n• Palmerston dies, 1865\n• Adullamites",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Liberal Party was formed in 1859.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Peelites\n• Free trade\n• Italy\n• Palmerston\n• Weak Conservatives",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the repeal of the Corn Laws changed party politics.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tory split\n• Peelites leave\n• Free trade as Whig cause\n• Weak minority governments\n• Regrouping",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Palmerston was so popular.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Patriotism\n• Press\n• Don Pacifico\n• Crimea\n• Moderate at home",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Liberals split over reform in 1866.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lowe\n• Fear of numbers\n• Palmerston gone\n• Conservatives' tactics\n• Whig landowners",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Italian question was the main reason for the formation of the Liberal Party in 1859.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: shared sympathy, Gladstone joins\n• Against: free trade, 1846 split, desire for office, Derby's weakness\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Palmerston did more to hold back Liberalism than to help it.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: no reform, arms spending\n• Against: popularity, 1859, elections, Gladstone's budgets\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y111.2": {
+  "green": [
+   {
+    "q": "Outline two reforms of Gladstone's first government, 1868 to 1874.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Irish Church\n• Land Act\n• Education\n• Civil service\n• Army\n• Ballot\n• Unions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two principles of Gladstonian Liberalism.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Free trade\n• Retrenchment\n• Merit\n• Peace\n• Morality in politics",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why groups turned against Gladstone by 1874.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Education\n• Licensing\n• Picketing\n• Army purchase\n• Foreign policy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three reforms of 1868 to 1874 and the privilege each one attacked.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Irish Church\n• Civil service exams\n• Army purchase\n• University tests\n• Ballot\n• Law courts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Conservatives won the election of 1874.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Liberal divisions\n• Disraeli's speeches\n• Organisation\n• Middle-class voters\n• Drink trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Gladstone reformed the Irish Church and Irish land.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fenians\n• Justice\n• Party unity\n• Catholics\n• Tenants",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Nonconformists were disappointed by Gladstone's government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Education Act\n• Clause on fees\n• Church of England untouched\n• Licensing\n• Forster",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the government reformed the army.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Crimea\n• Prussian success\n• Economy\n• Merit\n• Recruiting",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The main aim of Gladstone's reforms of 1868 to 1874 was to remove privilege.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: army, universities, Church, civil service\n• Against: education, economy, efficiency, Ireland's peace\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Gladstone's first government brought about its own defeat in 1874.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: education, licensing, unions, foreign policy\n• Against: Disraeli, party organisation, middle-class shift\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y111.3": {
+  "green": [
+   {
+    "q": "Outline two reforms of Disraeli's second government, 1874 to 1880.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Artisans' Dwellings\n• Public Health\n• Food and Drugs\n• Unions\n• Factories\n• Merchant shipping",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the Conservatives were out of power for so long after 1846.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Split\n• Protection\n• Lost ministers\n• Palmerston\n• Few borough seats",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two causes of the Conservative defeat in 1880.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Farming slump\n• Trade slump\n• Wars\n• Midlothian\n• Weak organisation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three features of Disraelian Conservatism.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Crown\n• Church\n• Empire\n• Social reform\n• One Nation\n• Party organisation",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Conservatives passed the Second Reform Act.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Beat Liberals\n• Reform League\n• Minority government\n• New voters\n• Stay in office",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Conservatives improved their organisation after 1868.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Defeat\n• Larger electorate\n• Gorst\n• Clubs\n• Towns",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Disraeli's government passed social reforms in 1875 to 1876.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cross\n• Voters\n• Officials' work\n• One Nation\n• Little cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Disraeli's foreign and imperial policy became controversial.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bulgaria\n• Titles\n• Afghan war\n• Zulu war\n• Cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Conservatives won the election of 1874 because of the mistakes of the Liberals.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: licensing, schools, unions\n• Against: Disraeli's speeches, Gorst, middle-class shift\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Disraeli was an opportunist with no real principles.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1846, 1867\n• Against: Crown, Church, empire, Sybil\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y111.4": {
+  "green": [
+   {
+    "q": "Outline two results of the Liberal split of 1886.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Liberal Unionists\n• Conservative government\n• Gladstone still leader\n• No Home Rule",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of popular Conservatism in the late Victorian period.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Primrose League\n• Clubs\n• Empire\n• Suburbs\n• Working-class Tories",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms passed by Salisbury's governments.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• County councils\n• Free schooling\n• Housing Act 1890\n• Workmen's compensation\n• Irish land purchase",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the Irish question between 1880 and 1893.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Land War\n• Land Act\n• Kilmainham\n• Bill of 1886\n• Parnell's fall\n• Bill of 1893",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Gladstone took up the cause of Home Rule.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Failure of coercion\n• Land war\n• Election of 1885\n• Moral belief\n• Hope for calm",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Home Rule Bill of 1886 split the Liberal Party.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Whigs\n• Chamberlain\n• Ulster\n• Empire\n• Gladstone's secrecy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Conservatives dominated politics in the years 1886 to 1905.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Liberal split\n• Salisbury\n• Villa Toryism\n• Empire\n• Irish issue\n• Organisation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Gladstone's second government lost popularity.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ireland\n• Gordon\n• Egypt\n• Whigs and Radicals\n• Trade slump",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Gladstone destroyed the Liberal Party by taking up Home Rule.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1886 split, long opposition\n• Against: earlier divisions, Rosebery, return of 1892\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Liberal weakness was the main reason for Conservative success between 1886 and 1902.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: split, leadership, Boer War\n• Against: Salisbury, organisation, suburbs, empire\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y111.5": {
+  "green": [
+   {
+    "q": "Outline two reasons for the Liberal victory in 1906.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tariff reform split\n• Chinese labour\n• Education Act\n• Taff Vale\n• Pact with Labour",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods used by campaigners for women's votes.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Petitions\n• Marches\n• Window-breaking\n• Arson\n• Hunger strikes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the constitutional crisis of 1909 to 1911.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Budget\n• Lords reject it\n• January election\n• Budget passed\n• December election\n• Threat of new peers\n• Parliament Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two actions of Balfour's government from 1902 to 1905.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Education Act\n• Licensing Act\n• Entente with France\n• Defence committee\n• Unemployed Workmen Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the House of Lords rejected the People's Budget.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land taxes\n• Tory majority\n• Tariff reform\n• Fear of socialism\n• Lloyd George's speeches",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a crisis over Ireland in 1912 to 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Balance of power\n• Parliament Act\n• Ulster\n• Bonar Law\n• Private armies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was so much industrial unrest in 1910 to 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wages\n• Full employment\n• Union growth\n• Syndicalism\n• Employers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Conservatives lost power so heavily in 1906.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tariffs\n• Taff Vale\n• Education\n• Chinese labour\n• Pact",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Source A: From a speech by Lloyd George at Limehouse, July 1909 (adapted). \"The landlord's sole function, his chief pride, is the stately consumption of wealth produced by others.\"\nSource B: From a speech by a Conservative peer in the House of Lords, November 1909 (adapted). \"It is not a budget but a revolution. This House would fail in its duty if it did not refer the matter to the judgement of the people.\"\nSource C: From the diary of a shopkeeper in Derby, December 1909. \"The old lady at number nine had her five shillings on Friday and bought tea. She says that she does not care which lord pays for it.\"\nSource D: From a letter by a Liberal peer to his son, December 1909. \"I voted for the budget though it will cost me a farm. My friends will not speak to me at the club. They say that the people are with us. I asked which of them had met any.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the House of Lords was right to reject the People's Budget.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: attack on landlords, shows why the Lords felt provoked\n• B: the case for rejecting it, claims to defend the voters\n• C: private, shows who gained\n• D: private, a peer who saw the danger\n• Context: convention on money bills, 1910 elections, Parliament Act\n• Judgement on the set",
+    "marks_scheme": "Level 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The Liberal government of 1906 to 1914 created most of its own problems.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: provoked Lords, delay over Ulster and women\n• Against: old grievances, Conservative tactics, prices\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y111.6": {
+  "green": [
+   {
+    "q": "Outline two groups helped by the Liberal welfare reforms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Children\n• Old people\n• Sick workers\n• Unemployed\n• Low-paid workers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two causes of poverty found by social investigators.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Low pay\n• Old age\n• Illness\n• Death of wage earner\n• Large families\n• Irregular work",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two arguments used against the Liberal welfare reforms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Self-help\n• Cost\n• Loss of freedom\n• Harm to friendly societies\n• Socialism",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three reasons for social reform after 1900.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Booth and Rowntree\n• Boer War\n• Germany\n• Labour\n• New Liberalism\n• National efficiency",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Liberals introduced welfare reforms after 1906.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poverty studies\n• Boer War\n• New Liberalism\n• Labour\n• German example",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the National Insurance Act was controversial.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Doctors\n• Friendly societies\n• Deductions from wages\n• Women\n• Cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why old age pensions were introduced in 1908.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poverty of the old\n• Workhouse shame\n• New Zealand and Germany\n• By-elections\n• Asquith's budget",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the health of children became a political issue after 1900.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Boer War\n• Birth rate\n• Schools\n• Empire\n• Local studies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Source A: From a study of York by a social investigator, 1901 (adapted). \"A family living on this scale must never spend a penny on railway fare or omnibus. They must never contribute anything to their church. The children must have no pocket money.\"\nSource B: From a speech by a Conservative MP, 1908 (adapted). \"To give a man a pension whether he has saved or not is to tell the careful that they have been fools.\"\nSource C: From the notes of a school doctor in Leeds, 1909. \"Of forty boys, eleven had shoes that kept out water. The teacher asks me what I shall prescribe.\"\nSource D: From a note by a Liberal minister, 1908 (adapted). \"There is a tremendous policy in social organisation. The need is urgent and the moment ripe. Germany, with a harder climate and far less wealth, has managed to establish good conditions for her people.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the Liberals introduced welfare reforms out of concern for the poor.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: research that shaped opinion, not a politician\n• B: opponent, says that it will harm the careful\n• C: professional, shows need on the ground\n• D: private, shows concern mixed with rivalry and party gain\n• Context: by-elections, Labour, Boer War\n• Judgement on the set",
+    "marks_scheme": "Level 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The Liberal welfare reforms were limited in their aims and in their effects.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: small sums, exclusions, Poor Law\n• Against: pensions, insurance, new principle\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y111.7": {
+  "green": [
+   {
+    "q": "Outline two powers that the government gained under DORA.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Censorship\n• Land\n• Factories\n• Pub hours\n• Arrest\n• Rationing later",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Representation of the People Act of 1918.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• All men at 21\n• Women over 30 with property\n• Electorate 21 million\n• New voters for Labour",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the fall of Asquith in December 1916.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Somme\n• Conscription\n• Style\n• Press\n• Lloyd George and Bonar Law",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three effects of the war on women.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Munitions\n• Transport\n• Land\n• Services\n• Pay\n• Vote at 30\n• Jobs lost",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Asquith lost power in December 1916.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Somme\n• Style\n• Press\n• Bonar Law\n• Lloyd George's ambition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Liberal Party was in trouble by 1918.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Split\n• Coupon\n• State control\n• New voters\n• Labour",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the position of women changed during the war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Labour shortage\n• Munitions\n• Services\n• Vote\n• Limits",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why conscription was introduced in 1916.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Losses\n• Fewer volunteers\n• Fairness\n• Industry needs\n• Conservative pressure",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Source A: From a recruiting speech, September 1914 (adapted). \"The man who hangs back now will have to answer to his children, and I would not care to hear the answer that he gives.\"\nSource B: From a statement by an officer and poet, July 1917 (adapted). \"I believe that this war, upon which I entered as a war of defence and liberation, has now become a war of aggression and conquest.\"\nSource C: From a letter by a munitions worker in Leeds, 1917. \"The money is good and my hands are yellow. Mother cried when she saw me. Then I showed her the money, and she cried again, but not in the same way.\"\nSource D: From a tribunal record, Huddersfield, 1916 (adapted). \"Asked if he would defend his sister from a German, the applicant said that he had no sister. Asked what he would do if everyone thought as he did, he said that there would be no war.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the British people supported the war in the years 1914 to 1918.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: official effort, suggests that some held back\n• B: protest by a decorated officer\n• C: private, mixed feelings, but works\n• D: legal record, shows principled minority\n• Context: 2.5 million volunteers, 16,000 objectors\n• Judgement on the set",
+    "marks_scheme": "Level 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The Liberal Party was the main victim of the First World War.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: split, 1918, principles broken\n• Against: party survived in 1914 to 1916, Labour's rise, long-term change\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
  "Y112.1": {
   "green": [
    {
