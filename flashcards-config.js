@@ -1860,6 +1860,13 @@
       { num: 'JU.2', name: 'Judaism: Practices' },
     ],
     'History|OCR|alevel': [
+      { num: 'Y101.1', name: 'England 871–1016: Alfred and the Vikings, 871–99' },
+      { num: 'Y101.2', name: 'England 871–1016: Alfred and the governance of England' },
+      { num: 'Y101.3', name: 'England 871–1016: The Alfredian Renaissance' },
+      { num: 'Y101.4', name: 'England 871–1016: Edward the Elder, 899–924' },
+      { num: 'Y101.5', name: 'England 871–1016: Athelstan, 924–39' },
+      { num: 'Y101.6', name: 'England 871–1016: Edmund, Eadred and Edgar, 939–75' },
+      { num: 'Y101.7', name: 'England 871–1016: Aethelred and the Danish conquest, 975–1016' },
       { num: 'Y103.1', name: 'England 1199–1272: John and the Loss of Normandy' },
       { num: 'Y103.2', name: 'England 1199–1272: The Baronial Rebellion of 1215' },
       { num: 'Y103.3', name: 'England 1199–1272: John and the Church' },

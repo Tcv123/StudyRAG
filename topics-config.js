@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 223 topics are examined.
+      /* One unit from each of three groups, so 18 of these 230 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4613,17 +4613,18 @@
           label: 'Unit 1: British period study and enquiry',
           prompt: 'Which British unit are you taking?',
           choices: [
-            { value: 'Y103', label: 'Y103 England 1199–1272', hides: ['Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y104', label: 'Y104 England 1377–1455', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y105', label: 'Y105 England 1445–1509: Lancastrians, Yorkists and Henry VII', hides: ['Y103.', 'Y104.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y106', label: 'Y106 England 1485–1558: the Early Tudors', hides: ['Y103.', 'Y104.', 'Y105.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
-            { value: 'Y107', label: 'Y107 England 1547–1603: the Later Tudors', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
-            { value: 'Y108', label: 'Y108 The Early Stuarts and the Origins of the Civil War 1603–1660', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y109', label: 'Y109 The Making of Georgian Britain 1678–c.1760', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y110', label: 'Y110 From Pitt to Peel 1783–1853', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y111', label: 'Y111 Liberals, Conservatives and the Rise of Labour 1846–1918', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y112', label: 'Y112 Britain 1900–1951', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y113.', 'EQ.'] },
-            { value: 'Y113', label: 'Y113 Britain 1930–1997', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'EQ.'] },
+            { value: 'Y101', label: 'Y101 Alfred and the Making of England 871–1016', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y103', label: 'Y103 England 1199–1272', hides: ['Y101.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y104', label: 'Y104 England 1377–1455', hides: ['Y101.', 'Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y105', label: 'Y105 England 1445–1509: Lancastrians, Yorkists and Henry VII', hides: ['Y101.', 'Y103.', 'Y104.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y106', label: 'Y106 England 1485–1558: the Early Tudors', hides: ['Y101.', 'Y103.', 'Y104.', 'Y105.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
+            { value: 'Y107', label: 'Y107 England 1547–1603: the Later Tudors', hides: ['Y101.', 'Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
+            { value: 'Y108', label: 'Y108 The Early Stuarts and the Origins of the Civil War 1603–1660', hides: ['Y101.', 'Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y109', label: 'Y109 The Making of Georgian Britain 1678–c.1760', hides: ['Y101.', 'Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y110', label: 'Y110 From Pitt to Peel 1783–1853', hides: ['Y101.', 'Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y111', label: 'Y111 Liberals, Conservatives and the Rise of Labour 1846–1918', hides: ['Y101.', 'Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y112', label: 'Y112 Britain 1900–1951', hides: ['Y101.', 'Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y113.', 'EQ.'] },
+            { value: 'Y113', label: 'Y113 Britain 1930–1997', hides: ['Y101.', 'Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'EQ.'] },
           ],
         },
         {
@@ -4671,6 +4672,13 @@
         },
       ],
       topics: [
+        { id: 'Y101.1', name: 'England 871–1016: Alfred and the Vikings, 871–99', sub: 'Athelney, Edington, London and the new defences' },
+        { id: 'Y101.2', name: 'England 871–1016: Alfred and the governance of England', sub: 'Burhs, law, coins and a new royal title' },
+        { id: 'Y101.3', name: 'England 871–1016: The Alfredian Renaissance', sub: 'Scholars, translations, Asser and the Chronicle' },
+        { id: 'Y101.4', name: 'England 871–1016: Edward the Elder, 899–924', sub: 'Aethelflaed, the Danelaw and the union with Mercia' },
+        { id: 'Y101.5', name: 'England 871–1016: Athelstan, 924–39', sub: 'York, Brunanburh, law and links with Europe' },
+        { id: 'Y101.6', name: 'England 871–1016: Edmund, Eadred and Edgar, 939–75', sub: 'The end of Viking York, monastic reform and 973' },
+        { id: 'Y101.7', name: 'England 871–1016: Aethelred and the Danish conquest, 975–1016', sub: 'Maldon, tribute, St Brice’s Day, Sweyn and Cnut' },
         { id: 'Y103.1', name: 'England 1199–1272: John and the Loss of Normandy', sub: 'Philip II, Arthur, Château Gaillard' },
         { id: 'Y103.2', name: 'England 1199–1272: The Baronial Rebellion of 1215', sub: 'Bouvines, Runnymede, Magna Carta' },
         { id: 'Y103.3', name: 'England 1199–1272: John and the Church', sub: 'Langton, the Interdict, the Pope' },
