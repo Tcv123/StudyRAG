@@ -3280,6 +3280,162 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "PUR.1": {
+  "green": [
+   {
+    "q": "Look again at the crossed-out opening of Celie's first letter. How does Walker present damaged identity there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• \"I am\" idea\n• Doubt\n• God\n• Child's voice",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the scene in which Celie is inspected before her marriage. How does Walker present women as property there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Turn around\n• Cow\n• Bargain\n• Nettie",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Shug's song for Celie at Harpo's place. How does Walker present being valued there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Name\n• Public\n• First time\n• Desire",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Celie's curse as she leaves for Memphis. How does Walker present finding a voice there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Rhythm\n• Prophecy\n• Wind\n• Power",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present betrayal and hope. Start with The Color Purple.\nRead again Celie and Shug find Nettie's letters.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Trunk\n• Stamps\n• Anger\n• Razor\n• Reading\n• New listener\n• God doubted",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present race and power. Start with The Color Purple.\nRead again Sofia meets the mayor and his wife.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Children\n• Insult\n• Refusal\n• Slap\n• Prison\n• Style of telling\n• Cost",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present Shug. Start with The Color Purple, and think about the view that “Shug Avery saves Celie”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Song\n• Body\n• Faith\n• Letters\n• Money\n• Germaine\n• Celie's own work\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present masculinity. Start with The Color Purple, and think about the view that “The men in The Color Purple are too harshly treated”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Pa\n• Albert\n• Harpo\n• Samuel\n• Fathers\n• Change\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present voice and identity. Start with The Color Purple, and think about the view that “The Color Purple is a novel about learning to say \"I\"”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Letters\n• Names\n• Curse\n• Trousers\n• Nettie\n• Shug\n• Ending\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of the growth of the individual. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Childhood\n• Harm\n• Helper\n• Voice\n• Independence\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
+ "PUR.2": {
+  "green": [
+   {
+    "q": "Look again at Shug's explanation of what God is like. How does Walker present spirituality there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Trees\n• Feeling\n• Pleasure\n• Purple",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Sofia's few minutes with her children at Christmas. How does Walker present racism and \"kindness\" there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Car\n• Tears of Millie\n• Clock\n• Irony",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Nettie's description of her first sight of Africa. How does Walker present hope and identity there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Wonder\n• Blackness\n• Dream\n• Later doubt",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the greeting of the last letter. How does Walker present joy there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• List\n• Stars\n• Trees\n• Return to God",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present hope and realism. Start with The Color Purple, and think about the view that “The Color Purple is more hopeful than realistic”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Abuse\n• Sofia\n• Land\n• Reunion\n• Albert\n• Genre\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present sisterhood. Start with The Color Purple, and think about the view that “Women save each other in The Color Purple”",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Nettie\n• Shug\n• Sofia\n• Quilt\n• Squeak\n• Rivalry\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present faith and anger. Start with The Color Purple.\nRead again Celie tells Shug that she will no longer write to God.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Lynched father\n• Mother\n• Silence\n• White God\n• Shug's reply\n• Nature\n• New prayer",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present the cost of solidarity. Start with The Color Purple.\nRead again Squeak goes to the warden to help Sofia.",
+    "marks": 40,
+    "tier": "amber",
+    "modelAnswer": "• Plan\n• Uncle\n• Rape\n• Telling\n• Name\n• Harpo\n• Voice",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ],
+  "red": [
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts present language and power. Start with The Color Purple, and think about the view that “In The Color Purple language is the first freedom”",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Letters\n• Dialect\n• Nettie\n• Curse\n• Names\n• Song\n• Theft of letters\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   },
+   {
+    "q": "Compare the ways in which the writers of your two chosen texts make use of oppression and resistance. You must relate your discussion to relevant contextual factors.",
+    "marks": 40,
+    "tier": "red",
+    "modelAnswer": "• Law\n• Family\n• Body\n• Voice\n• Community\n• Other text\n• Judgement",
+    "marks_scheme": "33 to 40 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n25 to 32 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n17 to 24 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n9 to 16 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 8 marks: a few simple points, or retells the text.\nLinks between the two novels count here, with context."
+   }
+  ]
+ },
  "POD.1": {
   "green": [
    {

@@ -3004,6 +3004,256 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "PUR.1": {
+  "name": "The Color Purple: Plot, Characters and Structure",
+  "questions": [
+   {
+    "q": "Look again at the description of Shug's photograph. How does Walker present longing there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Fur\nEyes\nGlamour\nDream\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Celie turning herself into wood when she is beaten. How does Walker present survival there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Tree\nNumb\nFear\nNature\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the quilt with its pattern named \"Sister's Choice\". How does Walker present female friendship there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Pieces\nDress\nCooperation\nHealing\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the first pair of trousers that Celie makes. How does Walker present freedom there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Needle not razor\nColour\nPockets\nTrade\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the road being built through the Olinka fields. How does Walker present colonialism there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Welcome\nMachine\nLaw\nLoss\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the embrace of the sisters after so many years. How does Walker present reunion there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Falling\nSilence\nChildren\nAge\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Read again Celie nurses Shug.\n\nExamine the significance of love here and in the novel as a whole.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Bath\nHair\nFood\nHumming\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again the dinner before the journey to Memphis.\n\nExamine the significance of rebellion here and in the novel as a whole.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Laughter\nKnife\nInsults\nSqueak\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again Celie and Shug talk about God.\n\nExamine the significance of faith here and in the novel as a whole.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Old white man\nColour\nPleasure\nTrees\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again Celie and Albert sit and sew.\n\nExamine the significance of forgiveness here and in the novel as a whole.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Shells\nTalk\nWondering\nFriendship\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Nettie's letters weaken the novel’\n\nIn the light of this view, discuss how Walker presents structure in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Style\nDistance\nParallels\nChildren\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Sofia is braver than Celie’\n\nIn the light of this view, discuss how Walker presents courage in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Fists\nPrison\nEndurance\nVoice\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Work matters more than love to Celie’\n\nIn the light of this view, discuss how Walker presents independence in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Trousers\nShug\nHouse\nMoney\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The ending is too happy’\n\nIn the light of this view, discuss how Walker presents the ending in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Reunion\nLand\nAlbert\nFairy tale\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Celie is a passive victim until she meets Shug’\n\nIn the light of this view, discuss how Walker presents Celie in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Nettie\nWriting\nChildren\nEndurance\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Harpo suffers from trying to be a man’\n\nIn the light of this view, discuss how Walker presents gender roles in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Eating\nFather\nCooking\nSofia\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Violence is inherited in The Color Purple’\n\nIn the light of this view, discuss how Walker presents violence in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Pa\nOld Mr.\nAlbert\nHarpo\nBreaking it\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present sisters and friends. Write about The Color Purple and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Loss\nLoyalty\nTeaching\nRivalry\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present childhood and its loss. Write about The Color Purple and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Innocence\nAbuse\nMemory\nRepair\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present telling your own story. Write about The Color Purple and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Audience\nSecret\nStyle\nTruth\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
+ "PUR.2": {
+  "name": "The Color Purple: Themes, Context and Critics",
+  "questions": [
+   {
+    "q": "Look again at Harpo's happiness when he is cooking. How does Walker present gender roles there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Apron\nPleasure\nFather's rules\nEating\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the discovery of the flowers around Pa's house. How does Walker present beauty and injustice there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Colour\nWealth\nGraves\nTruth\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at Albert's collection of shells. How does Walker present change there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Gentleness\nWonder\nHand\nListening\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the purple frog that Albert carves. How does Walker present apology and humour there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Colour\nJoke\nShug\nFriendship\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the Olinka story about white people. How does Walker present history retold there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Myth\nNaked\nReversal\nWarning\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the letters with their foreign stamps. How does Walker present stolen connection there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Queen\nTrunk\nTime\nProof\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Read again Celie and Nettie are parted.\n\nExamine the significance of separation here and in the novel as a whole.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Stones\nPromise\nWriting\nForce\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again Nettie explains the truth about their father.\n\nExamine the significance of history and violence here and in the novel as a whole.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Shop\nSuccess\nMob\nMadness\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again Celie refuses Albert's proposal.\n\nExamine the significance of independence here and in the novel as a whole.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Friendship\nFrogs\nPants\nNo\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Read again the opening of Harpo's bar.\n\nExamine the significance of music and community here and in the novel as a whole.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Blues\nShug\nCelie watching\nFight\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Religion does more harm than good in The Color Purple’\n\nIn the light of this view, discuss how Walker presents religion in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Preacher\nMission\nShug\nSamuel\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The novel ignores politics’\n\nIn the light of this view, discuss how Walker presents politics in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Lynching\nMayor\nRubber\nHome\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Celie's happiness depends on owning property’\n\nIn the light of this view, discuss how Walker presents money in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "House\nShop\nTrousers\nShug\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Africa is only a mirror for America in the novel’\n\nIn the light of this view, discuss how Walker presents Africa in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Olinka\nTashi\nRoad\nNettie\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Love between women is the centre of the novel’\n\nIn the light of this view, discuss how Walker presents love in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Shug\nNettie\nSofia\nGermaine\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The novel is unfair to Black men’\n\nIn the light of this view, discuss how Walker presents representation in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Pa\nAlbert\nHarpo\nSamuel\nCritics\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Creativity is a form of power’\n\nIn the light of this view, discuss how Walker presents creativity in The Color Purple.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Song\nQuilt\nTrousers\nLetters\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present women in a man's world. Write about The Color Purple and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Law\nBody\nWork\nFriendship\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present faith and doubt. Write about The Color Purple and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Image\nSilence\nAnger\nRenewal\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present race and society. Write about The Color Purple and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Law\nViolence\nPride\nChange\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
  "SCD.1": {
   "name": "A Streetcar Named Desire: Plot, Characters and Structure",
   "questions": [

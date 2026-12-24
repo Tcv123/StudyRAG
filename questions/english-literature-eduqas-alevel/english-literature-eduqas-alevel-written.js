@@ -2968,6 +2968,162 @@ const ENGLISH_LITERATURE_EDUQAS_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "FWK.1": {
+  "green": [
+   {
+    "q": "Look again at the change of mood in the middle of \"Oysters\". How does Heaney present guilt there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Memory\n• Rome\n• Privilege\n• Anger",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the washing of the body at the end of \"The Strand at Lough Beg\". How does Heaney present tenderness there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Moss\n• Dew\n• Rushes\n• Dante",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the loop of the bow and what is seen through it in \"The Harvest Bow\". How does Heaney present memory there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Frame\n• Father\n• Evening\n• Gold",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the wife's search for a nightdress in \"The Skunk\". How does Heaney present desire there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Drawer\n• Comedy\n• Animal\n• Absence",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Starting with ‘\"Casualty\"’, compare how Heaney and your paired poet present the individual and the tribe. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Portrait\n• Curfew\n• Funeral\n• Explosion\n• Guilt\n• Boat\n• Short lines\n• Ghost",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"The Harvest Bow\"’, compare how Heaney and your paired poet present fathers, craft and love. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Hands\n• Silence\n• Straw\n• Walks\n• Motto\n• Snare\n• Rhyme",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Field Work finds peace in the countryside” In the light of this view, compare the presentation of nature and refuge in Field Work and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Glanmore\n• Badgers\n• Armoured cars\n• Marriage\n• Ledwidge\n• Doubt\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The best poems in Field Work are its elegies” In the light of this view, compare the presentation of mourning in Field Work and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• McCartney\n• Casualty\n• Lowell\n• O'Riada\n• Love poems\n• Sonnets\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“Field Work shows a poet trying to forgive himself for writing” In the light of this view, compare the presentation of art and guilt in Field Work and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Oysters\n• Lough Beg\n• Casualty\n• Afterwards\n• Harvest Bow\n• Ugolino\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of remembering the dead in Field Work and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Portrait\n• Ritual\n• Guilt\n• Landscape\n• Form\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "FWK.2": {
+  "green": [
+   {
+    "q": "Look again at the long vowel sounds of the first \"Glanmore Sonnet\". How does Heaney present sound and earth there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Mouth\n• Ground\n• Slowness\n• Mist",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the imagined checkpoint in \"The Strand at Lough Beg\". How does Heaney present fear there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Questions\n• Lamp\n• Guns\n• Not knowing",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the poets in hell in \"An Afterwards\". How does Heaney present guilt and comedy there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Dante\n• Ice\n• Wife\n• Reproach",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the early morning on the boat in \"Casualty\". How does Heaney present freedom there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Engine\n• Fog\n• Rhythm\n• Shared silence",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "“Heaney writes best about the Troubles when he writes about one person” In the light of this view, compare the presentation of history and the individual in Field Work and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Fisherman\n• Cousin\n• Ledwidge\n• Toome\n• North\n• Ugolino\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Field Work is a book of love poems interrupted by war” In the light of this view, compare the presentation of love and violence in Field Work and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Sonnets\n• Skunk\n• Otter\n• Elegies\n• Order\n• Conscience\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Glanmore Sonnets\"’, compare how Heaney and your paired poet present shelter and threat. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Cottage\n• Form\n• Names\n• Rat\n• Storm\n• Wife\n• Dream",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"The Toome Road\"’, compare how Heaney and your paired poet present land, power and belonging. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Dawn\n• Convoy\n• Keys\n• Farms\n• Address\n• Centre\n• Tone",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“In Field Work beauty is always under suspicion” In the light of this view, compare the presentation of art and responsibility in Field Work and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Oysters\n• Lough Beg\n• Later doubt\n• Bow\n• Sonnets\n• Song\n• Critics\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of the landscape and the nation in Field Work and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Names\n• Soil\n• Border\n• Dead\n• Language\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
  "SKI.1": {
   "green": [
    {
