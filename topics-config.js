@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 241 topics are examined.
+      /* One unit from each of three groups, so 18 of these 245 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4634,6 +4634,7 @@
           prompt: 'Which non-British unit are you taking?',
           choices: [
             { value: 'Y201', label: 'Y201 The Rise of Islam c.550–750', prefix: 'Y201.' },
+            { value: 'Y202', label: 'Y202 Charlemagne 768–814', prefix: 'Y202.' },
             { value: 'Y203', label: 'Y203 The Crusades and the Crusader States 1095–1192', prefix: 'Y203.' },
             { value: 'Y206', label: 'Y206 Spain 1469–1556', prefix: 'Y206.' },
             { value: 'Y207', label: 'Y207 The German Reformation and the Rule of Charles V 1500–1559', prefix: 'Y207.' },
@@ -4766,6 +4767,10 @@
         { id: 'Y201.2', name: 'The Rise of Islam c.550–750: The establishment of Islam, c.620–32', sub: 'The hijra, the Constitution of Medina and the taking of Mecca' },
         { id: 'Y201.3', name: 'The Rise of Islam c.550–750: The Rightly Guided Caliphs, 632–61', sub: 'Abu Bakr, Umar, Uthman, Ali and the first conquests' },
         { id: 'Y201.4', name: 'The Rise of Islam c.550–750: The Umayyad Empire, 661–750', sub: 'Mu’awiya, Abd al-Malik, expansion and the Abbasid revolt' },
+        { id: 'Y202.1', name: 'Charlemagne 768–814: Charlemagne: war and conquest', sub: 'Saxons, Lombards, Avars, Spain and the Danes' },
+        { id: 'Y202.2', name: 'Charlemagne 768–814: Charlemagne: administration and internal affairs', sub: 'Counts, missi, capitularies, law, coinage and the Church' },
+        { id: 'Y202.3', name: 'Charlemagne 768–814: The Carolingian Renaissance', sub: 'Alcuin, Einhard, schools, script, chant and Aachen' },
+        { id: 'Y202.4', name: 'Charlemagne 768–814: Charlemagne: later kingship and imperial rule', sub: 'Leo III, the coronation of 800, Byzantium and the succession' },
         { id: 'Y203.1', name: 'The Crusades: The First Crusade', sub: 'Clermont, Antioch, Jerusalem' },
         { id: 'Y203.2', name: 'The Crusades: The Crusader States in the 12th Century', sub: 'Kings, castles, Military Orders, succession' },
         { id: 'Y203.3', name: 'The Crusades: The Second Crusade', sub: 'Edessa, Bernard, Damascus' },
