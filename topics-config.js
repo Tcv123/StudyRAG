@@ -4457,7 +4457,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 140 topics are examined.
+      /* One unit from each of three groups, so 18 of these 147 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4502,6 +4502,7 @@
           prompt: 'Which thematic unit are you taking?',
           choices: [
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
+            { value: 'Y313', label: 'Y313 The Ascendancy of France 1610–1715', prefix: 'Y313.' },
             { value: 'Y317', label: 'Y317 China and its Rulers 1839–1989', prefix: 'Y317.' },
             { value: 'Y318', label: 'Y318 Russia and its Rulers 1855–1964', prefix: 'Y318.' },
             { value: 'Y319', label: 'Y319 Civil Rights in the USA 1865–1992', prefix: 'Y319.' },
@@ -4622,6 +4623,13 @@
         { id: 'Y306.5', name: 'Tudor Rebellions: Depth Study: Pilgrimage of Grace', sub: '1536: causes, Aske, Doncaster, debate' },
         { id: 'Y306.6', name: 'Tudor Rebellions: Depth Study: Western Rebellion', sub: '1549: Prayer Book, Exeter, debate' },
         { id: 'Y306.7', name: 'Tudor Rebellions: Depth Study: Tyrone’s Rebellion', sub: '1594–1603: Yellow Ford, Kinsale, debate' },
+        { id: 'Y313.1', name: 'The Ascendancy of France: Absolute Monarchy and Ministers', sub: 'Louis XIII, Louis XIV, intendants, finance' },
+        { id: 'Y313.2', name: 'The Ascendancy of France: Religion', sub: 'Huguenots, Jansenists, the Pope' },
+        { id: 'Y313.3', name: 'The Ascendancy of France: Society and Opposition', sub: 'Nobles, peasants, plots and revolts' },
+        { id: 'Y313.4', name: 'The Ascendancy of France: France as an International Power', sub: 'Habsburgs, Louis XIV\'s wars, treaties' },
+        { id: 'Y313.5', name: 'The Ascendancy of France: Depth Study: Richelieu, Court and Nobility', sub: 'Louis XIII, the Day of Dupes, plots' },
+        { id: 'Y313.6', name: 'The Ascendancy of France: Depth Study: The Fronde', sub: 'Paris, the princes, Mazarin, 1648–53' },
+        { id: 'Y313.7', name: 'The Ascendancy of France: Depth Study: Versailles and Image-Making', sub: 'The palace, the court, the Sun King' },
         { id: 'Y317.1', name: 'China and its Rulers: Government and Rulers', sub: 'Qing, Republic, Guomindang, Communists' },
         { id: 'Y317.2', name: 'China and its Rulers: The Economy', sub: 'Ports, plans, the Great Leap, Deng' },
         { id: 'Y317.3', name: 'China and its Rulers: Society', sub: 'Confucius, women, peasants, protest' },
