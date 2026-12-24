@@ -1,0 +1,38 @@
+g What is a field? || One item of data in a record || A group of linked files || A list of items of one type || The name given to a file
+g Which data type suits a single letter such as a grade? || Character || Integer || Real || Boolean
+g What is a file made of in data organisation? || A set of records || A set of loops || A set of errors || A set of layers
+g What is a one-dimensional array? || A single list of items of the same type || A table with rows and columns || A record with mixed data types || A list that can hold only numbers
+g What is used to find one item in an array? || Its index || Its size || Its data type || Its file name
+a Which data type should store whether a member has paid? || Boolean || Integer || Real || String
+a Which structure best stores the name, age and height of one person? || A record || A one-dimensional array of integers || A two-dimensional array of reals || A single Boolean variable
+a temps[3][7] holds temperatures. How many values can it store? || 21 || 10 || 37 || 4
+a An array named marks starts at index 0 and holds 30 marks. What is the index of the last mark? || 29 || 30 || 31 || 1
+a Why is a post code stored as a string? || It has letters and numbers || It is always the same length || It will be used in calculations || It can only be true or false
+a What is a fixed-length record? || One where each field has a set number of characters || One that can never be changed after it is saved || One that holds only whole numbers in its fields || One that is stored in a file on its own
+a Which data should a club store as a real number? || The fee paid, such as 12.50 || The number of members || The name of a member || The date a member joined
+a Why does each record in a file often have an ID number? || So that every record can be told apart || So that the records take up less room || So that the file can be read by anyone || So that the fields can hold any data type
+a seats[row][col] is a 2D array. What does seats[2][5] mean? || The item in row 2 and column 5 || The items from 2 to 5 || Row 5 of table 2 || Seven items added together
+a A file stores a date of birth and not an age. Why? || An age goes out of date || A date takes up less room || An age is not a number || A date can be left blank
+a Which two parts make a good design for a file? || The field names and their data types || The file size and the number of users || The type of disk and its speed || The colours and fonts on the screen
+r A program must store the marks of 30 students in 5 tests. Which structure is best? || A two-dimensional array of integers || Five separate Boolean variables || One string with all of the marks || A one-dimensional array of 30 names
+r Records are 40 bytes each. How many records fit in a 4 KB file, using 1024 bytes in a kilobyte? || 102 || 100 || 160 || 1024
+r What is the main benefit of an array over 100 separate variables? || A loop can process every item with a few lines of code || Each item can have its own name and its own data type || The items are saved when the computer is switched off || The program will never have an error in its logic
+r Why can a one-dimensional array not store a whole customer record well? || Its items are all of one type, but the fields are not || Its items can only be read once by the program || Its items must always be sorted by their size || Its items cannot be changed after they are stored
+r A telephone number is stored as an integer. What goes wrong? || The zero at the start is lost || The number is rounded up || The number becomes negative || The last digit is removed
+r A 2D array holds 4 rows and 6 columns. A nested loop visits each item once. How many times does the inner statement run? || 24 || 10 || 46 || 6
+wg 2 State the difference between a field and a record. || A field is one item of data; a record is a group of fields about one person or thing
+wa 4 A library needs a record for each book. Suggest four fields and a data type for each one. || Title: string; ISBN or book ID: string; number of pages: integer; on loan: Boolean; price: real (any four with a sensible type)
+wa 4 Explain when you would use a one-dimensional array and when you would use a two-dimensional array. Give an example of each. || One-dimensional for a single list; such as 30 names; two-dimensional for a table with rows and columns; such as marks for 30 students in 5 tests
+wa 3 Describe how a loop is used to find the total of the numbers in an array. || Set the total to 0 before the loop; the loop goes through each index; each item is added to the total
+wr 6 A vet needs a system to store data on pets, their owners and visits. Suggest how the data should be organised, and justify your choices. || A record for each pet; fields such as pet ID, name, type, date of birth; a suitable data type for each field; a unique ID so that each record can be found; a separate file for owners so that details are not repeated; a file of visits that holds the pet ID and date; reasons that link to the vet's needs
+p 6 Suggest A sports club stores data on its members.¦¦For each field, suggest a data type and one way to validate it.¦(a) Surname¦(b) Age¦(c) Membership fee || (a) string; presence check; (b) integer; range check; (c) real; range check or type check
+p 2 State An array is declared as scores[4][10].¦¦State what type of array it is and how many items it can hold. || Two-dimensional; 40
+p 4 Write The array rainfall[12] holds the rainfall for each month.¦¦Write an algorithm in pseudo-code that outputs the largest value. || Sets a variable to the first item; loops through every item; compares each item with the variable and replaces it if the item is larger; outputs the variable after the loop
+p 3 Justify A teacher wants to store the names of 28 students.¦¦Justify the use of an array and not 28 separate variables. || One name is used for the whole list; a loop can be used to read or show every name; it is easier to change if the number of students changes
+p 3 Design A hotel stores bookings in a file.¦¦Design a record with three fields. Give the name and the data type of each field. || Booking ID: integer or string; guest name: string; number of nights: integer (accept other sensible fields)
+c What is a field? ~~ One item of data in a record, such as a surname.
+c What is a fixed-length record? ~~ A record in which each field always has the same number of characters, so every record is the same size.
+c When is a two-dimensional array a good choice? ~~ When the data fits a table with rows and columns, such as marks for 30 students in 5 tests.
+c Why do records often have a unique ID? ~~ So that each record can be told apart, even if two people have the same name.
+c What does scores[2][4] mean? ~~ The item in row 2 and column 4 of a two-dimensional array called scores.
+c Which data type should a telephone number have? ~~ String, because an integer would lose the zero at the start.

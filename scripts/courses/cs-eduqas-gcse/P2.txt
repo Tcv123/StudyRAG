@@ -1,0 +1,2 @@
+a What does this print?¦price = 40¦if price >= 50:¦    print("Free delivery")¦else:¦    print("Pay 3.99") || Pay 3.99 || Free delivery || 40 || Nothing
+p 3 Copy Here is part of a program.¦¦tries = 0¦while tries < 3:¦    pin = input("PIN: ")¦    if pin == "4821":¦        break¦    tries = tries + 1¦¦Copy one example of each of these from the code.¦(a) A Boolean expression¦(b) Iteration¦(c) Selection || (a) tries < 3 or pin == "4821"; (b) while tries < 3:; (c) if pin == "4821":

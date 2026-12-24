@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 4.1 — Representing Numbers</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Representing Numbers</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 1: Understanding Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to change numbers between binary, denary and hexadecimal, add and subtract in binary, store negative numbers, and use logical and arithmetic shifts.</p>
+
+<h2>1. Converting Between Number Bases</h2>
+
+<h3>Binary &rarr; Denary</h3>
+
+<p>Write the 8-bit place-value columns above the binary number, then add up the place values that have a <code>1</code> beneath them.</p>
+
+<p><strong>Worked example:</strong> convert <code>10110110</code> to denary.</p>
+
+<table>
+    <tr><th>Place value</th><td>128</td><td>64</td><td>32</td><td>16</td><td>8</td><td>4</td><td>2</td><td>1</td></tr>
+    <tr><th>Binary</th><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+    <tr><th>Contribution</th><td>128</td><td>0</td><td>32</td><td>16</td><td>0</td><td>4</td><td>2</td><td>0</td></tr>
+</table>
+
+<p>Total: <code>128 + 32 + 16 + 4 + 2 = <strong>182</strong></code>. So <code>10110110</code><sub>2</sub> = 182<sub>10</sub>.</p>
+
+<h3>Denary &rarr; Binary (Repeated Halving / Subtraction)</h3>
+
+<p>Two reliable methods work at GCSE. The <strong>subtraction method</strong> is usually quicker by hand.</p>
+
+<p><strong>Subtraction method &mdash; convert 181 to 8-bit binary.</strong> Go from the largest place value (128) downwards. At each column, ask: does the remaining number fit? If yes, write <code>1</code> and subtract; if no, write <code>0</code>.</p>
+
+<table>
+    <tr><th>Place value</th><th>Fits in remainder?</th><th>Bit</th><th>New remainder</th></tr>
+    <tr><td>128</td><td>181 &ge; 128 &mdash; yes</td><td><strong>1</strong></td><td>181 &minus; 128 = 53</td></tr>
+    <tr><td>64</td><td>53 &ge; 64 &mdash; no</td><td><strong>0</strong></td><td>53</td></tr>
+    <tr><td>32</td><td>53 &ge; 32 &mdash; yes</td><td><strong>1</strong></td><td>53 &minus; 32 = 21</td></tr>
+    <tr><td>16</td><td>21 &ge; 16 &mdash; yes</td><td><strong>1</strong></td><td>21 &minus; 16 = 5</td></tr>
+    <tr><td>8</td><td>5 &ge; 8 &mdash; no</td><td><strong>0</strong></td><td>5</td></tr>
+    <tr><td>4</td><td>5 &ge; 4 &mdash; yes</td><td><strong>1</strong></td><td>5 &minus; 4 = 1</td></tr>
+    <tr><td>2</td><td>1 &ge; 2 &mdash; no</td><td><strong>0</strong></td><td>1</td></tr>
+    <tr><td>1</td><td>1 &ge; 1 &mdash; yes</td><td><strong>1</strong></td><td>0</td></tr>
+</table>
+
+<p>Reading top to bottom: <code>181 = <strong>10110101</strong></code><sub>2</sub>. Always check your answer by converting back.</p>
+
+<p><strong>Repeated division method &mdash; convert 45 to binary.</strong> Divide by 2 repeatedly, writing the remainder each time. Read the remainders <em>upwards</em>.</p>
+
+<table>
+    <tr><th>Step</th><th>Division</th><th>Quotient</th><th>Remainder</th></tr>
+    <tr><td>1</td><td>45 &divide; 2</td><td>22</td><td>1</td></tr>
+    <tr><td>2</td><td>22 &divide; 2</td><td>11</td><td>0</td></tr>
+    <tr><td>3</td><td>11 &divide; 2</td><td>5</td><td>1</td></tr>
+    <tr><td>4</td><td>5 &divide; 2</td><td>2</td><td>1</td></tr>
+    <tr><td>5</td><td>2 &divide; 2</td><td>1</td><td>0</td></tr>
+    <tr><td>6</td><td>1 &divide; 2</td><td>0</td><td>1</td></tr>
+</table>
+
+<p>Read remainders bottom-to-top: <code>101101</code>. Pad to 8 bits with leading zeros: <code><strong>00101101</strong></code><sub>2</sub> = 45.</p>
+
+<h3>Range of 8-bit Binary</h3>
+
+<p>An 8-bit number has 2<sup>8</sup> = 256 possible patterns, from <code>00000000</code> (0) to <code>11111111</code> (255). The <strong>range is 0 to 255 inclusive</strong>. If you are asked to convert a denary number greater than 255 to 8 bits, it cannot be done &mdash; the value has <em>overflowed</em>.</p>
+
+<h3>Denary &harr; Hexadecimal</h3>
+
+<p><strong>Denary &rarr; hex.</strong> For a value in the range 0&ndash;255 it is easiest to go via binary: split the 8 bits into two 4-bit nibbles and look up each nibble in the hex table. Alternatively, divide by 16: the quotient is the first hex digit, the remainder is the second.</p>
+
+<p><strong>Worked example:</strong> convert 181 to hex.</p>
+
+<ol>
+    <li>We already showed 181 = <code>10110101</code><sub>2</sub>.</li>
+    <li>Split into nibbles: <code>1011 | 0101</code>.</li>
+    <li>Look up each nibble: <code>1011</code> = B; <code>0101</code> = 5.</li>
+    <li>Result: <code>181 = <strong>B5</strong></code><sub>16</sub>.</li>
+</ol>
+
+<p><strong>Division method:</strong> 181 &divide; 16 = 11 remainder 5. 11 is B, the remainder 5 is 5, so the result is <code>B5</code>.</p>
+
+<p><strong>Hex &rarr; denary.</strong> Multiply each hex digit by its place value (powers of 16) and add.</p>
+
+<p><strong>Worked example:</strong> convert <code>2F</code> to denary.</p>
+
+<table>
+    <tr><th>Place value</th><td>16</td><td>1</td></tr>
+    <tr><th>Hex digit</th><td>2</td><td>F (= 15)</td></tr>
+    <tr><th>Contribution</th><td>2 &times; 16 = 32</td><td>15 &times; 1 = 15</td></tr>
+</table>
+
+<p>Total = 32 + 15 = <strong>47</strong>. So <code>2F</code><sub>16</sub> = 47<sub>10</sub>.</p>
+
+<h3>Binary &harr; Hexadecimal</h3>
+
+<p>This is the <strong>easiest</strong> conversion because 1 hex digit = 4 binary bits. No arithmetic is needed &mdash; just group and look up.</p>
+
+<p><strong>Binary &rarr; hex.</strong> Group the bits into nibbles of 4, starting from the <em>right</em>. Pad the leftmost group with leading zeros if needed. Convert each nibble to its hex digit.</p>
+
+<p><strong>Worked example:</strong> convert <code>11011110</code><sub>2</sub> to hex.</p>
+
+<table>
+    <tr><th>Nibble</th><td>1101</td><td>1110</td></tr>
+    <tr><th>Denary</th><td>13</td><td>14</td></tr>
+    <tr><th>Hex</th><td>D</td><td>E</td></tr>
+</table>
+
+<p>Result: <code>11011110</code><sub>2</sub> = <code><strong>DE</strong></code><sub>16</sub>. (This value, 222 in denary, is how the word "DEAD" and "BEEF" in hex got famous as programmer memory markers.)</p>
+
+<p><strong>Hex &rarr; binary.</strong> Replace each hex digit with its 4-bit binary nibble.</p>
+
+<p><strong>Worked example:</strong> convert <code>A7</code><sub>16</sub> to 8-bit binary.</p>
+
+<table>
+    <tr><th>Hex</th><td>A</td><td>7</td></tr>
+    <tr><th>Binary nibble</th><td>1010</td><td>0111</td></tr>
+</table>
+
+<p>Result: <code>A7</code><sub>16</sub> = <code><strong>10100111</strong></code><sub>2</sub>.</p>
+
+<div class="exam-tip">Always <strong>pad</strong> binary answers to the full number of bits requested (normally 8). Writing <code>101101</code> when an 8-bit answer is asked for loses marks; the correct answer is <code>00101101</code>. Similarly, always group binary into nibbles <em>from the right</em> when converting to hex, not from the left.</div>
+
+<h2>2. Why programmers use hexadecimal</h2>
+
+<ul>
+    <li>One hex digit replaces four bits, so it is <strong>shorter</strong>.</li>
+    <li>It is <strong>easier to read, remember and copy</strong> without mistakes.</li>
+    <li>It is <strong>quick to convert</strong> to and from binary.</li>
+</ul>
+
+<p>It is used for memory addresses, colour codes and error codes. The computer still stores binary. Hex is only for people.</p>
+
+<h2>3. Binary Arithmetic</h2>
+
+<p>You need to be able to <strong>add two 8-bit binary numbers</strong>, handling carries correctly, and to recognise when an addition causes <strong>overflow</strong>.</p>
+
+<h3>Rules of Binary Addition</h3>
+
+<table>
+    <tr><th>A</th><th>B</th><th>Sum bit</th><th>Carry out</th></tr>
+    <tr><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+    <tr><td>0</td><td>1</td><td>1</td><td>0</td></tr>
+    <tr><td>1</td><td>0</td><td>1</td><td>0</td></tr>
+    <tr><td>1</td><td>1</td><td>0</td><td><strong>1</strong> (carry to the next column)</td></tr>
+    <tr><td colspan="4" style="text-align:center;">Plus, with a carry in: 1 + 1 + 1 = <strong>1 sum, 1 carry</strong>.</td></tr>
+</table>
+
+<p>So the only rule to remember is that <strong>1 + 1 = 10</strong> in binary (like 9 + 1 = 10 in denary). Any time two <code>1</code>s combine in a column, you write <code>0</code> and carry <code>1</code> to the next column on the left.</p>
+
+<h3>Worked Example 1 &mdash; No Overflow</h3>
+
+<p>Add <code>01011010</code> (90) and <code>00110101</code> (53).</p>
+
+<pre>
+  Carries:    1 1 1 0 0 0 0 0
+              -----------------
+   01011010   (90)
+ + 00110101   (53)
+   -----------------
+   10001111   (143)   &#8592; expected: 90 + 53 = 143 &#10004;
+</pre>
+
+<p>Working column-by-column from the right:</p>
+<ul>
+    <li>Column 0: 0 + 1 = 1, no carry.</li>
+    <li>Column 1: 1 + 0 = 1, no carry.</li>
+    <li>Column 2: 0 + 1 = 1, no carry.</li>
+    <li>Column 3: 1 + 0 = 1, no carry.</li>
+    <li>Column 4: 1 + 1 = 10 &rarr; write 0, carry 1.</li>
+    <li>Column 5: 0 + 1 + carry 1 = 10 &rarr; write 0, carry 1.</li>
+    <li>Column 6: 1 + 0 + carry 1 = 10 &rarr; write 0, carry 1.</li>
+    <li>Column 7: 0 + 0 + carry 1 = 1, no carry out of the byte.</li>
+</ul>
+
+<p>Result: <code>10001111</code><sub>2</sub> = 143<sub>10</sub>. &#10004;</p>
+
+<h3>Worked Example 2 &mdash; Overflow</h3>
+
+<div class="definition">
+    <strong>Overflow</strong> happens when the result of an arithmetic operation is too large to fit in the number of bits available. For 8-bit unsigned addition, overflow occurs whenever the correct answer is greater than 255, i.e. a final carry-out is generated from the leftmost column. The hardware will either <em>truncate</em> the extra bit (giving a wrong answer) or raise an overflow <em>flag</em> that the program can check.
+</div>
+
+<p>Add <code>11010110</code> (214) and <code>01011001</code> (89). The correct denary total is 303, which is greater than 255 and so does not fit in 8 bits.</p>
+
+<pre>
+  Carries:  1 0 1 0 0 0 0 0
+            -----------------
+ (carry out) 1
+   11010110   (214)
+ + 01011001   ( 89)
+   -----------------
+   00101111   ( 47)   &#10008; wrong! 214 + 89 = 303, which needs 9 bits.
+</pre>
+
+<p>The 9th bit is the <strong>carry-out</strong> of the byte. Because only 8 bits are stored, the final pattern is <code>00101111</code> (47) &mdash; this is 303 &minus; 256 = 47. An overflow flag would be set to signal that the arithmetic was incorrect.</p>
+
+<div class="exam-tip">A question asking "has overflow occurred?" can be answered by checking two things: (1) is there a final carry-out beyond the leftmost bit? If yes, overflow has occurred. (2) Does the denary answer exceed 255 (for unsigned 8-bit)? If yes, overflow has occurred. State both checks if space allows.</div>
+
+<h2>4. Overflow</h2>
+
+<div class="definition">
+    <strong>Overflow</strong> happens when the result of a calculation needs more bits than are available.
+</div>
+
+<ul>
+    <li>In 8-bit unsigned binary, any result above 255 overflows. The ninth bit has nowhere to go.</li>
+    <li>In 8-bit two's complement, <code>0111 1111</code> + 1 gives <code>1000 0000</code>, which is read as <strong>−128</strong>, not 128.</li>
+</ul>
+
+<p>If a program ignores overflow, it carries on with the wrong number. One way to avoid it is to use more bits.</p>
+
+<h2>5. Sign and magnitude</h2>
+
+<div class="definition">
+    In <strong>sign and magnitude</strong>, the leftmost bit shows the sign (0 for positive, 1 for negative) and the other bits show the size of the number.
+</div>
+
+<table>
+    <tr><th>Number</th><th>Sign</th><th>Size</th><th>8 bits</th></tr>
+    <tr><td>+37</td><td>0</td><td>010 0101</td><td>0010 0101</td></tr>
+    <tr><td>−37</td><td>1</td><td>010 0101</td><td>1010 0101</td></tr>
+</table>
+
+<ul>
+    <li>With 8 bits, you can store from −127 to +127.</li>
+    <li>There are two ways to write zero: 0000 0000 and 1000 0000.</li>
+    <li>Adding does not work in the normal way, so computers usually use two's complement.</li>
+</ul>
+
+<h2>6. Two's complement</h2>
+
+<div class="definition">
+    <strong>Two's complement</strong> is a way of storing positive and negative integers. The leftmost bit has a <strong>negative</strong> place value.
+</div>
+
+<table>
+    <tr><th>−128</th><th>64</th><th>32</th><th>16</th><th>8</th><th>4</th><th>2</th><th>1</th></tr>
+    <tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+</table>
+
+<p>This is −128 + 64 + 32 + 16 + 2 + 1 = <strong>−13</strong>.</p>
+
+<ul>
+    <li>With 8 bits the range is <strong>−128 to +127</strong>.</li>
+    <li>If the leftmost bit is 1, the number is negative.</li>
+</ul>
+
+<h3>Changing a negative number into two's complement</h3>
+
+<p>Store −13 in 8 bits.</p>
+
+<ol>
+    <li>Write the positive number: +13 is <code>0000 1101</code></li>
+    <li>Flip every bit: <code>1111 0010</code></li>
+    <li>Add 1: <code>1111 0011</code></li>
+</ol>
+
+<p>Check: −128 + 64 + 32 + 16 + 2 + 1 = −13.</p>
+
+<div class="exam-tip">Always check by adding up the place values. It takes ten seconds and catches a missed "add 1".</div>
+
+<table>
+    <tr><th></th><th>Unsigned</th><th>Two's complement</th></tr>
+    <tr><td>Range in 8 bits</td><td>0 to 255</td><td>−128 to +127</td></tr>
+    <tr><td><code>1111 1111</code> means</td><td>255</td><td>−1</td></tr>
+    <tr><td><code>1000 0000</code> means</td><td>128</td><td>−128</td></tr>
+    <tr><td><code>0000 0101</code> means</td><td>5</td><td>5</td></tr>
+</table>
+
+<h2>7. Subtraction with two's complement</h2>
+
+<p>To work out 50 − 20, add −20 to 50.</p>
+
+<ol>
+    <li>50 is 0011 0010.</li>
+    <li>20 is 0001 0100. Flip the bits to get 1110 1011, then add 1 to get 1110 1100. This is −20.</li>
+    <li>Add 0011 0010 and 1110 1100. The result is 1 0001 1110.</li>
+    <li>Ignore the ninth bit. The answer is 0001 1110, which is 30.</li>
+</ol>
+
+<div class="exam-tip">Check your answer in denary. It takes a few seconds and it finds most mistakes.</div>
+
+<h2>8. Binary Shifts</h2>
+
+<div class="definition">
+    A <strong>binary shift</strong> moves every bit in a binary number a fixed number of positions to the left or to the right. Start with <strong>logical</strong> shifts: a logical left shift inserts a 0 on the right and discards the leftmost bit; a logical right shift inserts a 0 on the left and discards the rightmost bit.
+</div>
+
+<h3>Logical Left Shift (Multiplication by 2)</h3>
+
+<p>Each left shift by one position <strong>multiplies the number by 2</strong>. Shifting left by <em>n</em> places multiplies by 2<sup>n</sup>. This is because each bit that moves left is now in a column worth twice as much.</p>
+
+<p><strong>Worked example:</strong> shift <code>00010110</code> (22) left by 2 places.</p>
+
+<table>
+    <tr><th>Step</th><th>Binary</th><th>Denary</th></tr>
+    <tr><td>Before</td><td><code>00010110</code></td><td>22</td></tr>
+    <tr><td>After 1 left shift</td><td><code>00101100</code></td><td>44 (= 22 &times; 2)</td></tr>
+    <tr><td>After 2 left shifts</td><td><code>01011000</code></td><td>88 (= 22 &times; 4)</td></tr>
+</table>
+
+<h3>Logical Right Shift (Integer Division by 2)</h3>
+
+<p>Each right shift by one position <strong>divides the number by 2</strong>, discarding any remainder (integer division). Shifting right by <em>n</em> places divides by 2<sup>n</sup>.</p>
+
+<p><strong>Worked example:</strong> shift <code>01100100</code> (100) right by 3 places.</p>
+
+<table>
+    <tr><th>Step</th><th>Binary</th><th>Denary</th></tr>
+    <tr><td>Before</td><td><code>01100100</code></td><td>100</td></tr>
+    <tr><td>After 1 right shift</td><td><code>00110010</code></td><td>50</td></tr>
+    <tr><td>After 2 right shifts</td><td><code>00011001</code></td><td>25</td></tr>
+    <tr><td>After 3 right shifts</td><td><code>00001100</code></td><td>12 (not 12.5 &mdash; remainder lost)</td></tr>
+</table>
+
+<h3>Risks of Binary Shifts &mdash; Lost Bits</h3>
+
+<p>Because shifts push bits off the end of the byte, <strong>information can be lost</strong>:</p>
+
+<ul>
+    <li><strong>Left shift:</strong> if a <code>1</code> bit is pushed off the left end, the value has overflowed and the result is wrong. Example: <code>10000001</code> (129) shifted left by 1 becomes <code>00000010</code> (2), not 258. The top bit was lost.</li>
+    <li><strong>Right shift:</strong> any <code>1</code>s pushed off the right are discarded, so the shift acts as <em>integer</em> division, not exact division. Example: <code>00000111</code> (7) shifted right by 1 becomes <code>00000011</code> (3), not 3.5.</li>
+</ul>
+
+<div class="exam-tip">When asked "what is the effect of a logical left/right shift by n?" give <em>both</em> the mathematical effect ("multiplies / divides by 2<sup>n</sup>") and the risk ("bits shifted off the end are lost, which can cause overflow or loss of precision"). Two clear points typically score both marks.</div>
+
+<h2>9. Arithmetic shifts</h2>
+
+<p>A logical shift fills every empty place with 0. That gives the wrong answer for negative numbers, because the sign bit is lost.</p>
+
+<div class="definition">
+    An <strong>arithmetic shift right</strong> fills the empty places on the left with <strong>copies of the sign bit</strong>.
+</div>
+
+<p>Shift <code>1101 0000</code> (−48) right by two places:</p>
+
+<table>
+    <tr><th>Type of shift</th><th>Result</th><th>Value</th></tr>
+    <tr><td>Logical</td><td><code>0011 0100</code></td><td>+52, which is wrong</td></tr>
+    <tr><td>Arithmetic</td><td><code>1111 0100</code></td><td>−12, which is −48 ÷ 4</td></tr>
+</table>
+
+<ul>
+    <li>For a positive number the sign bit is 0, so both kinds of right shift give the same result.</li>
+    <li>An arithmetic shift <strong>left</strong> fills with 0s on the right, like a logical shift.</li>
+</ul>
+
+<div class="exam-tip">Look for the word "arithmetic" or "logical" in the question. If the number starts with 0, the answers are the same. If it starts with 1, they are not.</div>
+
+<h2>10. Underflow</h2>
+
+<div class="definition">
+    <strong>Underflow</strong> happens when a result is too small for the computer to store, so it may be stored as zero.
+</div>
+
+<p>For example, a very small fraction divided again and again gets closer to zero. At some point there are not enough bits to store it.</p>
+
+<ul>
+    <li><strong>Overflow:</strong> the number is too large to store.</li>
+    <li><strong>Underflow:</strong> the number is too close to zero to store.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Change 1011 0110 into denary and hexadecimal.</li>
+    <li>Write −50 in sign and magnitude and in two's complement, with 8 bits.</li>
+    <li>What does a left shift of 3 places do to a number?</li>
+    <li>How is an arithmetic right shift different from a logical right shift?</li>
+</ul>
+
+</div>
+</body>
+</html>

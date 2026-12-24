@@ -1,0 +1,5 @@
+g What is a double entry check? || Data is typed twice and the two copies are compared || Data is checked to see if it lies between two limits || Data is saved in two files in case one of them is lost || Data is read by two programs at the same time
+a Which of these is verification and not validation? || Comparing the typed data with the original form || Checking that an age is between 0 and 120 || Checking that a box has not been left empty || Checking that a code has six characters
+wa 4 Show each step of a merge sort on 6, 2, 9, 4. || Splits into 6 2 and 9 4; splits into 6, 2, 9, 4; merges pairs to get 2 6 and 4 9; merges to get 2 4 6 9
+wr 6 Compare a linear search with a binary search. Refer to how they work and when each one should be used. || Linear checks each item in turn; it works on any list; it is slow for a long list; binary checks the middle item and throws away half of the list; it needs a sorted list; it is much faster for a long list
+p 4 Show Show the list after each pass of a bubble sort.¦¦7, 3, 8, 1 || 3, 7, 1, 8; 3, 1, 7, 8; 1, 3, 7, 8; says that a last pass with no swaps shows the list is sorted

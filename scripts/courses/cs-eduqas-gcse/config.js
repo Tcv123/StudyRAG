@@ -1,0 +1,65 @@
+/* Eduqas GCSE Computer Science (C500, taught from 2020). Ids follow the
+   section numbers of Component 1: 7.1 also covers section 10 (translators and
+   errors). P1 to P5 are the five stages of Component 2, on screen in Python 3.
+   Eduqas uses 1024 bytes in a kilobyte and the seven-layer OSI model. */
+const C1 = 'Component 1: Understanding Computer Science', C2 = 'Component 2: Computer Programming (on screen, in Python 3)';
+const PSEUDO = /←|endif|end if|endwhile|endfor|\bnext i\b|\bDIV\b|\bMOD\b|then print|\.length\b|substring|\.left\(|SUBSTRING|\bLEN\(|OUTPUT|USERINPUT|endfunction|endprocedure|pseudo-?code|PRINT\(|FOR i/i;
+module.exports = {
+  subject: 'Computer Science', board: 'Eduqas', level: 'gcse', levelName: 'GCSE', code: 'C500',
+  colours: ['#2563eb', '#1e40af', '#1e3a5f', '#dbeafe', '#eff6ff'],
+  size: { g: 15, a: 15, p: 20 }, mix: true, repeat: 0.6,
+  sources: {
+    o: { bank: 'cs/cs-ocr-gcse', notes: 'notes-cs-ocr-gcse', cards: 'cs-ocr-gcse' },
+    a: { bank: 'cs/cs-aqa-gcse', notes: 'notes-cs-aqa-gcse', cards: 'cs-aqa-gcse' },
+    d: { bank: 'cs-edexcel-gcse/cs-edexcel-gcse', notes: 'notes-cs-edexcel-gcse', cards: 'cs-edexcel-gcse' },
+  },
+  // Not on the C500 specification.
+  never: /←|USERINPUT|huffman|run.?length|\bRLE\b|insertion sort|big.?o\b|\bO\([n1l]|O\(n|time complexity|space complexity|\bNAND\b|\bNOR\b|half adder|full adder|SELECT .* FROM|pipelin|\bRISC\b|harvard|recurs|bytecode|just-in-time|\bJIT\b|kernel|thrash|subnet|DHCP|net neutrality|AQA|OCR|Edexcel|J277|8525|1CP2|exam reference|spec\b|peer.to.peer|\bP2P\b|pharming|virtual machine|captcha|\bPAN\b|composite key|foreign key|primary key|cellular|\bRAID\b|race condition|structure diagram|wearable|hypervisor|Revision link|32-bit OS|stub|four.layer|4.layer|link layer|internet layer|TCP\/IP (model|stack)|kibi|mebi|gibi|computer misuse act 2018|turtle|time\.sleep|1,?000 (bytes|B\b|KB|MB)|in TCP\/IP\?/i,
+  notesNever: /four-layer|4-layer|1CP2|J277|8525|Paper [12]|Harvard/,
+  drop: 'o2.2.r2 o2.5.r6 a3.7.g18 a3.7.g20 a3.7.r2 o1.5.a11 d3.2.r9 d3.2.r2 o2.2.a12 o1.5.r8 o2.3.a3 o2.2.r10 o1.3.a9 d4.1.r3 o1.3.r2 d2.3.a5 o1.2.r1 o2.4.wg2 d6.3.p5 o2.1.wg2 o2.2.wa1',
+  fix: [
+    [/ and are tested on every AQA paper/g, ''],
+    [/you must be able to name and describe for AQA/g, 'you must be able to name and describe'],
+    [/AQA commonly asks/g, 'Exams often ask'], [/AQA requires you to know/g, 'You need to know'],
+    [/you must know for the AQA specification/g, 'you must know'], [/(The|the) AQA specification (requires|expects) you to know/g, 'You need to know'],
+    [/ \(<strong>mesh<\/strong> is covered here for completeness\)/g, ' as well as <strong>mesh</strong>'],
+    [/are named on the AQA specification/g, 'come up often'],
+  ],
+  topics: {
+    1.1: { name: 'The CPU', sub: 'Von Neumann architecture, registers, fetch-decode-execute, performance', paper: C1,
+      from: [['o1.1', null, /secondary|embedded|hard disk|SSD|optical|flash|storage/i], ['a3.4', /CPU|processor|register|ALU|control unit|fetch|clock|core|cache|von neumann|bus\b/i], ['d3.1', /CPU|processor|register|ALU|control unit|fetch|clock|core|von neumann|bus\b/i]] },
+    1.2: { name: 'Memory, Storage & Other Hardware', sub: 'RAM, ROM, flash, virtual memory, GPUs, secondary storage, embedded systems', paper: C1,
+      from: [['o1.1', /secondary|embedded|hard disk|SSD|optical|flash|storage/i], ['o1.2', /\bRAM\b|\bROM\b|virtual memory|secondary|SSD|optical|magnetic|flash|volatile/i], ['a3.4', /\bRAM\b|\bROM\b|virtual memory|secondary|SSD|solid state|optical|magnetic|flash|volatile|embedded|cloud/i], ['d3.1', /secondary|SSD|solid|optical|magnetic|embedded/i]] },
+    2.1: { name: 'Logical Operations', sub: 'AND, OR, NOT and XOR, truth tables, Boolean identities', paper: C1,
+      from: ['o2.4', ['a3.4', /\bA\b.*\bB\b|gate|truth table|\bAND\b|XOR/], 'd1.3'] },
+    3.1: { name: 'Networks & Protocols', sub: 'Topologies, network hardware, OSI model, protocols, packets, routing', paper: C1,
+      from: [['o1.3', null, /DNS|domain|URL|browser|cloud|client/i], ['a3.5', null, /DNS|domain|URL|browser|cloud|firewall|encrypt/i], ['d4.1', null, /DNS|domain|URL|browser|cloud|firewall|encrypt/i]] },
+    3.2: { name: 'The Internet & Cybersecurity', sub: 'DNS, URLs and browsers, threats, ways to protect systems', paper: C1,
+      from: [['o1.3', /DNS|domain|URL|browser/i], ['a3.5', /DNS|domain|URL|browser|firewall|encrypt/i], 'o1.4', 'a3.6', 'd4.2', 'd5.3'] },
+    4.1: { name: 'Representing Numbers', sub: 'Binary, denary and hexadecimal, negative numbers, addition, subtraction, shifts', paper: C1,
+      from: [['a3.3', /binary|denary|hexadecimal|overflow|shift|base|8-bit|carry/i, /ascii|bitmap|colour|sound|unicode|kilobyte|character|image|file/i], ['o1.2', /binary|denary|hexadecimal|overflow|shift/i, /colour|image|sound|character|kilobyte|file/i], 'd2.1'] },
+    4.2: { name: 'Text, Graphics, Sound & Compression', sub: 'ASCII and Unicode, bitmaps, sampling, storage units, compression ratios', paper: C1,
+      from: [['a3.3', /ascii|unicode|character|pixel|resolution|colour|image|bitmap|sound|sampl|audio|compress|lossy|lossless|nibble/i, /1,?000\b/], ['o1.2', /ascii|unicode|character|pixel|resolution|colour|image|sound|sampl|audio|compress|lossy|lossless|nibble/i, /1,?000\b/], 'd2.2', 'd2.3'] },
+    5.1: { name: 'Data Organisation', sub: 'Data types, records, one- and two-dimensional arrays, file design', paper: C1,
+      from: [['a3.2', /array|record|data type|index|integer|real|boolean|string is|field/i, PSEUDO], ['o2.2', /array|record|data type|index|integer|real|boolean|field/i, PSEUDO], ['a3.7', /field|record|flat.file|data type/i, /SQL|key|relational/i], ['d6.3', /record|two.dimension|2D|data type|array/i]] },
+    6.1: { name: 'Operating Systems & Utilities', sub: 'Managing resources, multi-tasking, interrupts, utility software', paper: C1,
+      from: ['o1.5', ['a3.4', /operating system|utility|multitask|multi-task|interrupt|defrag/i], ['d3.2', null, /robust|audit|vulnerab/i]] },
+    7.1: { name: 'Languages, Translators & Errors', sub: 'High and low level, compilers, stages of compilation, types of error', paper: C1,
+      from: [['o2.5', null, /\bIDE\b|debug|breakpoint|editor/i], ['a3.4', /high-level|low-level|compiler|interpreter|assembl|machine code/i], 'd3.3', ['o2.3', /syntax error|logic error|runtime error|run-time/i], ['a3.2', /syntax error|logic error|runtime error/i]] },
+    8.1: { name: 'Algorithms & Constructs', sub: 'Pseudo-code and flowcharts, sequence, selection, iteration, counts and rogue values', paper: C1,
+      from: [['o2.1', null, /sort|search|\bO\(/i], ['a3.1', null, /sort|search/i], ['d1.1', null, /sort|search/i], ['o2.2', /loop|iteration|selection|sequence|variable|constant|local|global|parameter|procedure|function/i, /file|SQL|python/i], ['a3.2', /loop|iteration|selection|sequence|local|global|parameter|procedure|function/i]] },
+    8.2: { name: 'Searching, Sorting & Validation', sub: 'Merge and bubble sort, linear and binary search, validation and verification', paper: C1,
+      from: [['o2.1', /sort|search/i], ['a3.1', /sort|search/i], ['d1.1', /sort|search/i], ['o2.3', /validat|verif|range check|presence|format check|length check|check digit/i], ['d6.4', /check|validat/i, /\(|python/i]] },
+    9.1: { name: 'Software Development Tools', sub: 'Editor, debugger, linker, loader, libraries and other IDE tools', paper: C1,
+      from: [['o2.5', /\bIDE\b|debug|breakpoint|editor|trace|step/i]] },
+    11.1: { name: 'Impacts of Digital Technology', sub: 'Ethical, legal, cultural, environmental and privacy issues, laws and codes of conduct', paper: C1,
+      from: ['o1.6', 'a3.8', 'd5.2'] },
+    P1: { name: 'Investigation & Design', sub: 'Decomposition, abstraction, requirements, interface and data design', paper: C2,
+      from: [['o2.1', /decompos|abstract/i], ['a3.1', /decompos|abstract/i], ['d1.1', /decompos|abstract/i], ['o2.3', /maintain|defensive|user interface/i]] },
+    P2: { name: 'Python Constructs', sub: 'Variables, operators, selection, loops and subroutines', paper: C2, from: ['d6.2', 'd6.5', 'd6.6'] },
+    P3: { name: 'Python Data & Files', sub: 'Strings, lists, tuples, dictionaries, reading and writing files', paper: C2, from: ['d6.3', ['d6.4', /file|csv|open|strip|split|line/i]] },
+    P4: { name: 'Forms, Validation & Authentication', sub: 'Graphical interfaces, text boxes and buttons, checks and login routines', paper: C2, from: [['d6.4', null, /file|csv|strip/i]] },
+    P5: { name: 'Testing & Refinement', sub: 'Test plans and data, improving a program, evaluating it', paper: C2,
+      from: ['d6.1', ['o2.3', /test/i, /validat/i], ['a3.2', /test data|boundary|erroneous/i]] },
+  },
+};

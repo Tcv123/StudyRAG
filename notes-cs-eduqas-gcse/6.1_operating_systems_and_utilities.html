@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 6.1 — Operating Systems & Utilities</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.1 Operating Systems & Utilities</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 1: Understanding Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to explain what an operating system does and choose the right utility software for a job.</p>
+
+<div class="definition">
+    The <strong>operating system</strong> controls the hardware and gives other programs a place to run.
+</div>
+
+<h2>1. What the operating system manages</h2>
+
+<table>
+    <tr><th>It manages</th><th>What this means</th></tr>
+    <tr><td><strong>CPU</strong></td><td>Chooses which program uses the processor and for how long</td></tr>
+    <tr><td><strong>Memory</strong></td><td>Gives each program its own space in RAM and frees it later</td></tr>
+    <tr><td><strong>Backing store</strong></td><td>Decides where files go on the disk and finds them again</td></tr>
+    <tr><td><strong>Peripherals</strong></td><td>Talks to devices such as printers, using device drivers</td></tr>
+    <tr><td><strong>User interface</strong></td><td>Lets people use the computer, with windows and icons or typed commands</td></tr>
+    <tr><td><strong>Security</strong></td><td>Checks usernames and passwords, and controls who can open each file</td></tr>
+</table>
+
+<h2>2. Multi-tasking</h2>
+
+<div class="definition">
+    <strong>Multi-tasking</strong> means running more than one program at what seems like the same time.
+</div>
+
+<p>One processor core can do only one thing at a time. The operating system gives each program a short <strong>time slice</strong> and then moves to the next one. It changes so quickly that all the programs seem to run together.</p>
+
+<h2>3. Interrupts</h2>
+
+<div class="definition">
+    An <strong>interrupt</strong> is a signal that tells the CPU that something needs its attention.
+</div>
+
+<table>
+    <tr><th>Type</th><th>Example</th></tr>
+    <tr><td><strong>Hardware interrupt</strong></td><td>A key is pressed, or a printer runs out of paper</td></tr>
+    <tr><td><strong>Software interrupt</strong></td><td>A program tries to divide by zero</td></tr>
+</table>
+
+<ol>
+    <li>The CPU finishes the instruction it is working on.</li>
+    <li>It saves its place in the program.</li>
+    <li>It runs a routine that deals with the interrupt.</li>
+    <li>It goes back to its place and carries on.</li>
+</ol>
+
+<p>If two interrupts arrive together, the one with the higher <strong>priority</strong> is dealt with first.</p>
+
+<div class="exam-tip">Say that the CPU saves its place and comes back to it. This is the step that most people leave out.</div>
+
+<h3>1. User Interface</h3>
+<p>The user interface provides a way for the user to interact with the computer, issue commands, and receive feedback.</p>
+<table>
+    <tr><th>Interface Type</th><th>Description</th><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td><strong>GUI (Graphical User Interface)</strong></td><td>Windows, Icons, Menus, Pointer (WIMP). Users interact by clicking, dragging, and using visual elements.</td><td>Intuitive and easy to learn; visual feedback; good for casual users; supports multitasking with multiple windows</td><td>Uses more system resources (RAM, CPU, GPU); slower for repetitive tasks; limited control compared to CLI</td></tr>
+    <tr><td><strong>CLI (Command Line Interface)</strong></td><td>Users type text commands (e.g., <code>dir</code>, <code>ls</code>, <code>cd</code>, <code>mkdir</code>). Output is displayed as text.</td><td>Very powerful and flexible; faster for experienced users; uses fewer resources; can be scripted/automated; precise control over the system</td><td>Steep learning curve; must memorise commands; easy to make mistakes; not visual</td></tr>
+    <tr><td><strong>Touch / Gesture</strong></td><td>Users interact via finger gestures (tap, swipe, pinch, drag) on a touchscreen.</td><td>Very intuitive; no keyboard/mouse needed; natural for mobile devices</td><td>Less precise than mouse; limited screen size on mobile; on-screen keyboard takes up space; finger obscures content</td></tr>
+    <tr><td><strong>Voice</strong></td><td>Users speak commands processed by speech recognition (e.g., Siri, Alexa, Cortana).</td><td>Hands-free; accessible for users with physical disabilities</td><td>Accuracy varies; privacy concerns (always listening); not suitable for noisy environments; limited command set</td></tr>
+</table>
+
+<h3>2. Memory Management</h3>
+<p>The OS is responsible for allocating and managing RAM to ensure all running programs have the memory they need without interfering with each other.</p>
+<ul>
+    <li><strong>Allocation:</strong> When a program opens, the OS allocates a block of RAM for its code, data, and stack. When the program closes, that RAM is freed (deallocated) and made available for other programs.</li>
+    <li><strong>Memory protection:</strong> The OS prevents one program from accessing another program's memory space. Without this, a bug in one program could corrupt data in another, causing crashes or security vulnerabilities. Each process has its own protected memory space.</li>
+    <li><strong>Virtual memory:</strong> If RAM is full, the OS uses a section of the hard drive/SSD as overflow (the page file or swap space). It divides memory into fixed-size <strong>pages</strong> and swaps them between RAM and disk as needed. This allows programs that need more memory than physically available to still run, but at a significant performance cost because disk access is much slower than RAM.</li>
+    <li><strong>Paging:</strong> The OS divides both RAM and virtual memory into pages of equal size (typically 4 KB). A page table maps virtual addresses (what the program thinks) to physical addresses (where the data actually is in RAM or on disk). When a program accesses a page that is on disk, a <strong>page fault</strong> occurs &mdash; the OS must load that page into RAM, potentially evicting another page.</li>
+</ul>
+
+<p><strong>Why excessive virtual memory use (thrashing) is bad:</strong> If the OS is constantly swapping pages between RAM and disk because too many programs are running, the system spends more time managing memory than doing useful work. The hard drive thrashes (constant read/write activity) and the computer becomes extremely slow. The solution is to add more physical RAM or close some programs.</p>
+
+<h2>4. Utility software</h2>
+
+<div class="definition">
+    <strong>Utility software</strong> helps to look after a computer system.
+</div>
+
+<table>
+    <tr><th>Utility</th><th>What it does</th></tr>
+    <tr><td><strong>Anti-virus</strong></td><td>Finds and removes malware</td></tr>
+    <tr><td><strong>Backup</strong></td><td>Copies files so that they can be put back later</td></tr>
+    <tr><td><strong>Defragmenter</strong></td><td>Puts the parts of files back together on a hard disk</td></tr>
+    <tr><td><strong>Disk checker</strong></td><td>Looks for faults on a disk and repairs some of them</td></tr>
+    <tr><td><strong>Disk compression</strong></td><td>Makes files on a disk take up less room</td></tr>
+    <tr><td><strong>Disk formatter</strong></td><td>Gets a disk ready to store files</td></tr>
+    <tr><td><strong>Partition editor</strong></td><td>Splits one disk into separate areas</td></tr>
+    <tr><td><strong>Archiver</strong></td><td>Packs many files into one smaller file</td></tr>
+    <tr><td><strong>Cryptographic utility</strong></td><td>Encrypts and decrypts files</td></tr>
+    <tr><td><strong>Data recovery</strong></td><td>Brings back files that were deleted or damaged</td></tr>
+    <tr><td><strong>File manager</strong></td><td>Copies, moves, renames and deletes files</td></tr>
+    <tr><td><strong>Revision control</strong></td><td>Keeps earlier versions of files</td></tr>
+    <tr><td><strong>Clipboard manager</strong></td><td>Keeps items that have been copied</td></tr>
+    <tr><td><strong>System profiler</strong></td><td>Shows details of the hardware and software</td></tr>
+</table>
+
+<h3>How files become fragmented</h3>
+
+<ol>
+    <li>Files are saved in blocks. When files are deleted, they leave gaps.</li>
+    <li>A new file may be too big for one gap, so its blocks are split up.</li>
+    <li>The read head has to jump around the disk to collect them, which is slow.</li>
+    <li>Defragmentation puts the blocks back together.</li>
+</ol>
+
+<div class="exam-tip">Never recommend defragmentation for a solid state drive. It has no moving head, so there is no gain, and the extra writing wears out the cells.</div>
+
+<div class="exam-tip">Do not defragment a solid state drive. It has no moving parts, so there is no gain, and the extra writing wears it out.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name four things that an operating system manages.</li>
+    <li>How can one core seem to run five programs at once?</li>
+    <li>What does the CPU do when an interrupt arrives?</li>
+    <li>Which utility would you use to encrypt a folder?</li>
+</ul>
+
+</div>
+</body>
+</html>

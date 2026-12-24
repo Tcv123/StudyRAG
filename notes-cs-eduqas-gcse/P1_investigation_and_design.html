@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas P1 — Investigation & Design</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P1 Investigation & Design</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 2: Computer Programming (on screen, in Python 3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>Component 2 is an on-screen exam. You work on a program in Python and write some answers in a document. This page is about the first stage: working out what a program must do and planning it.</p>
+
+<h2>1. Decomposition and Abstraction</h2>
+
+<p>Real-world problems are often far too complex to solve in one go. Professional programmers use two key mental tools to tackle big problems: <strong>decomposition</strong> and <strong>abstraction</strong>. Both are fundamental computational-thinking skills.</p>
+
+<h3>Decomposition</h3>
+
+<div class="definition">
+    <strong>Decomposition</strong> is breaking a large, complex problem down into smaller, more manageable sub-problems. Each sub-problem can then be solved individually, tested independently, and finally combined to solve the original problem. Decomposition makes a big problem tractable and allows a team of people to work on different sub-problems in parallel.
+</div>
+
+<p>Suppose you are asked to design a computer game. "Write a game" is far too big a task to start on all at once &mdash; there are a thousand things to consider. But if you decompose it, you can split the problem into sub-problems such as: player input, game logic, graphics/rendering, sound, high-score saving, menu screens. Each of these is a smaller, well-defined problem that can be solved on its own.</p>
+
+<h4>Example of Decomposition &mdash; Designing an Online Shop</h4>
+
+<ul>
+    <li><strong>Sub-problem 1:</strong> Display product catalogue (with categories, search, images).</li>
+    <li><strong>Sub-problem 2:</strong> Manage user accounts (register, log in, view order history).</li>
+    <li><strong>Sub-problem 3:</strong> Shopping cart (add/remove items, update quantities, total calculation).</li>
+    <li><strong>Sub-problem 4:</strong> Payment processing (verify card, communicate with payment gateway).</li>
+    <li><strong>Sub-problem 5:</strong> Order fulfilment (generate packing slip, email confirmation, update stock).</li>
+</ul>
+
+<p>Each of those sub-problems can itself be decomposed further &mdash; for example "Shopping cart" can be broken into "add item function", "remove item function", "update quantity function", "calculate total function", and so on. This hierarchical breakdown continues until every sub-problem is simple enough to be coded as a single function.</p>
+
+<h3>Abstraction</h3>
+
+<div class="definition">
+    <strong>Abstraction</strong> is the process of removing or hiding unnecessary details from a problem so you can focus on the key features that matter for the solution. An abstraction is a simpler model of something complex that keeps only the information you need for the task at hand.
+</div>
+
+<p>Think of the London Underground map. The actual geography of London is enormously complicated &mdash; stations are at specific latitudes and longitudes, tracks curve between them, and the true distances vary. But when you are travelling, you only need to know: which line goes to which station, and where the interchanges are. The famous Tube map <em>abstracts away</em> real distances, real angles and real geography, keeping only the information a passenger needs. It is useless as a street map, but perfect as a travel map.</p>
+
+<p>Good abstractions:</p>
+<ul>
+    <li>Keep only the <strong>relevant details</strong> for the task being solved.</li>
+    <li>Hide details that would be <strong>distracting or overwhelming</strong>.</li>
+    <li>Allow the problem to be <strong>understood more easily</strong> and solved more cleanly.</li>
+</ul>
+
+<h4>Example of Abstraction &mdash; Representing a Student</h4>
+
+<p>For a school register program, a "Student" might be represented with only the fields <code>name</code>, <code>form</code>, <code>present</code>. Their favourite food, hair colour, height, favourite band &mdash; all irrelevant to taking a register. They are abstracted away. The same student in a medical records system would have a totally different abstraction: <code>NHS_number</code>, <code>allergies</code>, <code>date_of_birth</code>, <code>medical_history</code>. Name is still relevant, but "favourite band" is not. Abstraction is always relative to <em>what you are trying to do</em>.</p>
+
+<h4>Example of Abstraction &mdash; Driving a Car</h4>
+
+<p>You learn to drive by learning the steering wheel, the pedals, and the gear stick. You don't need to know how the fuel injectors meter fuel, how the differential works, or how the engine control unit adjusts ignition timing. The controls are an <em>abstraction</em> of the mechanical reality of the car, simple enough for anyone to use.</p>
+
+<h3>Decomposition vs Abstraction &mdash; The Difference</h3>
+
+<table>
+    <tr><th>Decomposition</th><th>Abstraction</th></tr>
+    <tr><td>Breaks a problem into smaller sub-problems</td><td>Removes unnecessary detail so you can focus on what matters</td></tr>
+    <tr><td>Answers: "What are the parts of this problem?"</td><td>Answers: "What details can I ignore?"</td></tr>
+    <tr><td>Produces a list/tree of sub-tasks</td><td>Produces a simpler model of the problem</td></tr>
+    <tr><td>Makes a big task more manageable</td><td>Makes a complex task simpler to reason about</td></tr>
+    <tr><td>Example: an online shop split into cart, login, payment, stock modules</td><td>Example: a Tube map showing station connections but not real distances</td></tr>
+</table>
+
+<h4>Putting Them Together &mdash; Designing a Sat-Nav</h4>
+
+<p>Imagine designing a satellite-navigation program.</p>
+<ul>
+    <li><strong>Decomposition</strong> splits the task into sub-problems: GPS signal reading, map rendering, route calculation, turn-by-turn voice instructions, user-interface.</li>
+    <li><strong>Abstraction</strong> removes unnecessary detail: the map does not need to show every building or tree. The route calculator treats the road network as a simple graph of junctions connected by roads with a "cost" (time or distance) &mdash; the actual physical road surface, traffic lights, and so on are abstracted away.</li>
+</ul>
+
+<p>Decomposition and abstraction work together: you decompose to split the problem up, and abstract within each part to keep it simple. Together they are the foundation of almost all modern software design.</p>
+
+<div class="exam-tip">Students often confuse decomposition and abstraction. The quickest mnemonic: decomposition splits a problem <em>horizontally</em> (into smaller sibling sub-problems); abstraction simplifies a problem <em>vertically</em> (by removing detail). A question that says "break down a problem" is about decomposition. A question that says "remove unnecessary detail" or "simplify" is about abstraction. Giving a clear example is usually worth a mark on its own.</div>
+
+<div class="exam-tip">When asked to apply decomposition to a scenario (e.g. a school timetable system), list at least three concrete sub-problems and briefly say what each does. When asked to apply abstraction, explicitly name <em>which details are kept</em> and <em>which are ignored</em>, and why that is sensible for the task.</div>
+
+<h2>2. Finding out what is needed</h2>
+
+<div class="definition">
+    A <strong>requirement</strong> is something that the program must do.
+</div>
+
+<p>Ask these questions:</p>
+
+<ul>
+    <li>Who will use the program?</li>
+    <li>What data goes in?</li>
+    <li>What must it work out?</li>
+    <li>What must it show or save?</li>
+    <li>What must it refuse?</li>
+</ul>
+
+<h3>Clear and unclear requirements</h3>
+
+<table>
+    <tr><th>Unclear</th><th>Clear</th></tr>
+    <tr><td>It should be easy to use</td><td>Every text box has a label</td></tr>
+    <tr><td>It should be secure</td><td>A user must log in with a username and password</td></tr>
+    <tr><td>It should handle errors</td><td>An age outside 11 to 18 is refused with a message</td></tr>
+</table>
+
+<div class="exam-tip">A good requirement can be tested. If you cannot say how you would test it, write it again.</div>
+
+<h2>3. Planning the interface</h2>
+
+<div class="definition">
+    The <strong>user interface</strong> is the part of the program that people see and use.
+</div>
+
+<p>For each form, draw or list:</p>
+
+<ul>
+    <li>its title</li>
+    <li>a label and a text box for each item of data</li>
+    <li>the buttons, such as Save and Back</li>
+    <li>the messages that the user may see</li>
+</ul>
+
+<h3>Good design</h3>
+
+<ul>
+    <li>Use the same colours, fonts and layout on every form.</li>
+    <li>Put the boxes in the order that the user needs them.</li>
+    <li>Use words that the user knows.</li>
+    <li>Show an example of the layout, such as DD/MM/YYYY.</li>
+</ul>
+
+<h2>4. Planning the data</h2>
+
+<p>Make a table before you write any code.</p>
+
+<table>
+    <tr><th>Identifier</th><th>Data type</th><th>Validation</th></tr>
+    <tr><td>firstName</td><td>String</td><td>Presence check; no digits</td></tr>
+    <tr><td>surname</td><td>String</td><td>Presence check</td></tr>
+    <tr><td>yearGroup</td><td>Integer</td><td>Range check, 7 to 13</td></tr>
+    <tr><td>fee</td><td>Real</td><td>Must be 0 or more</td></tr>
+</table>
+
+<p>Then choose how the data will be stored:</p>
+
+<ul>
+    <li>a <strong>list</strong> for many items of one kind</li>
+    <li>a <strong>dictionary</strong> to look up a value from a key</li>
+    <li>a <strong>record</strong> for all the details of one person</li>
+    <li>a <strong>file</strong> for data that must be kept after the program closes</li>
+</ul>
+
+<h2>5. Planning the routines</h2>
+
+<p>Split the program into subroutines that each do one job.</p>
+
+<table>
+    <tr><th>Subroutine</th><th>Data in</th><th>Data out</th></tr>
+    <tr><td><code>checkLogin</code></td><td>Username, password</td><td>True or False</td></tr>
+    <tr><td><code>validName</code></td><td>A name</td><td>True or False</td></tr>
+    <tr><td><code>saveRecord</code></td><td>The pupil's details</td><td>A new line in the file</td></tr>
+</table>
+
+<h3>Worked example: pseudo-code for a check</h3>
+
+<p>A first name must not be empty and must not contain a digit.</p>
+
+<pre>
+Declare subroutine validName(firstName)
+    set valid = true
+    if len(firstName) = 0 then
+        set valid = false
+    end if
+    for i = 1 to len(firstName)
+        if mid(firstName, i, 1) &gt;= "0" and mid(firstName, i, 1) &lt;= "9" then
+            set valid = false
+        end if
+    next i
+    return valid
+End Subroutine
+</pre>
+
+<div class="exam-tip">Use names that explain themselves, such as <code>firstName</code> and <code>valid</code>. The mark scheme often gives a mark for this.</div>
+
+<h2>6. Why plan first?</h2>
+
+<ul>
+    <li>Mistakes are cheaper to correct in a plan than in finished code.</li>
+    <li>The user can see the design and ask for changes.</li>
+    <li>The work can be shared between people.</li>
+    <li>You already know what to test.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Write three clear requirements for a program that books cinema seats.</li>
+    <li>What is the difference between decomposition and abstraction?</li>
+    <li>What should a design for a form show?</li>
+    <li>Choose a data type and a validation check for an email address.</li>
+</ul>
+
+</div>
+</body>
+</html>

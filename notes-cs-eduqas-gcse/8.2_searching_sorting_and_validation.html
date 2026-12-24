@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 8.2 — Searching, Sorting & Validation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>8.2 Searching, Sorting & Validation</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 1: Understanding Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to explain and use two searches (linear and binary) and two sorts (merge and bubble), and know how data is validated and verified.</p>
+
+<h2>1. Searching Algorithms</h2>
+
+<p>A <strong>search algorithm</strong> finds whether a given item exists in a collection of data, and usually where it is. You need to know two searches: <strong>linear search</strong> and <strong>binary search</strong>.</p>
+
+<h3>Linear Search</h3>
+
+<div class="definition">
+    <strong>Linear search</strong> checks each item in the list <strong>one at a time, from start to end</strong>, comparing each with the target value. It stops as soon as it finds a match (or when it has checked every item without finding one). Linear search works on <strong>any</strong> list &mdash; the data does <em>not</em> have to be sorted.
+</div>
+
+<p>Imagine searching for a friend's phone number in an un-sorted pile of business cards: you have no choice but to flip through the cards one by one. That is linear search.</p>
+
+<pre>
+# Linear search pseudo-code
+FUNCTION linearSearch(list, target)
+    FOR i &larr; 0 TO length(list) - 1
+        IF list[i] = target THEN
+            RETURN i          # found &mdash; return the index
+        ENDIF
+    ENDFOR
+    RETURN -1                 # not found
+ENDFUNCTION
+</pre>
+
+<h4>When to Use Linear Search</h4>
+<ul>
+    <li>The list is <strong>unsorted</strong> (binary search requires sorted data).</li>
+    <li>The list is <strong>small</strong> &mdash; with only a handful of items, the speed difference is negligible.</li>
+    <li>You only need to run the search <strong>once or twice</strong> &mdash; sorting first would take longer than simply scanning.</li>
+    <li>The data is stored in a structure that does not allow random access (e.g. a linked list, a stream of sensor data), where jumping to the middle element is not possible.</li>
+</ul>
+
+<h4>Efficiency of Linear Search</h4>
+
+<p>For a list of <strong>n</strong> items, linear search performs:</p>
+<ul>
+    <li><strong>Best case:</strong> 1 comparison (the item is at position 0).</li>
+    <li><strong>Worst case:</strong> <em>n</em> comparisons (item is last, or not present).</li>
+    <li><strong>Average case:</strong> about <em>n</em>/2 comparisons.</li>
+</ul>
+
+<p>The number of comparisons grows <strong>linearly</strong> with the size of the list &mdash; doubling the list doubles the worst-case work. In informal terms, linear search has <strong>O(n)</strong> time complexity, but you are not required to write it that way at GCSE.</p>
+
+<h3>Binary Search</h3>
+
+<div class="definition">
+    <strong>Binary search</strong> repeatedly <strong>divides the search space in half</strong>. It looks at the middle item of the list; if that is the target, it has found it; if the target is smaller, it discards the right half and searches only the left half; if the target is larger, it discards the left half and searches only the right half. This halving continues until the target is found or the search space is empty. <strong>Binary search only works on a list that is already sorted.</strong>
+</div>
+
+<p>Imagine looking up a word in a paper dictionary. You do not start at page 1 and read every word &mdash; you open the dictionary roughly in the middle, see whether your word would come before or after, and then repeat the same process on just that half. Binary search is the computer-science version of this highly efficient strategy.</p>
+
+<pre>
+# Binary search pseudo-code (iterative)
+FUNCTION binarySearch(list, target)
+    low &larr; 0
+    high &larr; length(list) - 1
+    WHILE low &le; high
+        mid &larr; (low + high) DIV 2
+        IF list[mid] = target THEN
+            RETURN mid
+        ELSE IF list[mid] &lt; target THEN
+            low &larr; mid + 1        # target must be in the right half
+        ELSE
+            high &larr; mid - 1       # target must be in the left half
+        ENDIF
+    ENDWHILE
+    RETURN -1                         # not found
+ENDFUNCTION
+</pre>
+
+
+<svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Binary Search: Find 23 in a Sorted List</text>
+  <text x="350" y="40" text-anchor="middle" font-size="11" fill="#6b7280">Each pass halves the search space until the target is found</text>
+  
+  <text x="30" y="78" font-size="11" font-weight="bold" fill="#1e3a5f">Pass 1</text>
+  <g font-family="Consolas, monospace" font-size="12">
+    <rect x="80"  y="60" width="50" height="30" fill="#e0e7ff" stroke="#4338ca"/><text x="105" y="80" text-anchor="middle" fill="#1e3a5f">4</text>
+    <rect x="130" y="60" width="50" height="30" fill="#e0e7ff" stroke="#4338ca"/><text x="155" y="80" text-anchor="middle" fill="#1e3a5f">8</text>
+    <rect x="180" y="60" width="50" height="30" fill="#e0e7ff" stroke="#4338ca"/><text x="205" y="80" text-anchor="middle" fill="#1e3a5f">15</text>
+    <rect x="230" y="60" width="50" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="255" y="80" text-anchor="middle" fill="#92400e" font-weight="bold">16</text>
+    <rect x="280" y="60" width="50" height="30" fill="#e0e7ff" stroke="#4338ca"/><text x="305" y="80" text-anchor="middle" fill="#1e3a5f">23</text>
+    <rect x="330" y="60" width="50" height="30" fill="#e0e7ff" stroke="#4338ca"/><text x="355" y="80" text-anchor="middle" fill="#1e3a5f">42</text>
+    <rect x="380" y="60" width="50" height="30" fill="#e0e7ff" stroke="#4338ca"/><text x="405" y="80" text-anchor="middle" fill="#1e3a5f">55</text>
+  </g>
+  <text x="460" y="80" font-size="11" fill="#374151">mid = 16. 23 &gt; 16, so discard the left half.</text>
+  
+  <text x="30" y="148" font-size="11" font-weight="bold" fill="#1e3a5f">Pass 2</text>
+  <g font-family="Consolas, monospace" font-size="12">
+    <rect x="80"  y="130" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="105" y="150" text-anchor="middle" fill="#9ca3af">4</text>
+    <rect x="130" y="130" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="155" y="150" text-anchor="middle" fill="#9ca3af">8</text>
+    <rect x="180" y="130" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="205" y="150" text-anchor="middle" fill="#9ca3af">15</text>
+    <rect x="230" y="130" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="255" y="150" text-anchor="middle" fill="#9ca3af">16</text>
+    <rect x="280" y="130" width="50" height="30" fill="#e0e7ff" stroke="#4338ca"/><text x="305" y="150" text-anchor="middle" fill="#1e3a5f">23</text>
+    <rect x="330" y="130" width="50" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="355" y="150" text-anchor="middle" fill="#92400e" font-weight="bold">42</text>
+    <rect x="380" y="130" width="50" height="30" fill="#e0e7ff" stroke="#4338ca"/><text x="405" y="150" text-anchor="middle" fill="#1e3a5f">55</text>
+  </g>
+  <text x="460" y="150" font-size="11" fill="#374151">mid = 42. 23 &lt; 42, so discard the right half.</text>
+  
+  <text x="30" y="218" font-size="11" font-weight="bold" fill="#1e3a5f">Pass 3</text>
+  <g font-family="Consolas, monospace" font-size="12">
+    <rect x="80"  y="200" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="105" y="220" text-anchor="middle" fill="#9ca3af">4</text>
+    <rect x="130" y="200" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="155" y="220" text-anchor="middle" fill="#9ca3af">8</text>
+    <rect x="180" y="200" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="205" y="220" text-anchor="middle" fill="#9ca3af">15</text>
+    <rect x="230" y="200" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="255" y="220" text-anchor="middle" fill="#9ca3af">16</text>
+    <rect x="280" y="200" width="50" height="30" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="305" y="220" text-anchor="middle" fill="#166534" font-weight="bold">23</text>
+    <rect x="330" y="200" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="355" y="220" text-anchor="middle" fill="#9ca3af">42</text>
+    <rect x="380" y="200" width="50" height="30" fill="#f3f4f6" stroke="#d1d5db"/><text x="405" y="220" text-anchor="middle" fill="#9ca3af">55</text>
+  </g>
+  <text x="460" y="220" font-size="11" fill="#166534" font-weight="bold">mid = 23. Found!</text>
+
+  
+  <rect x="80" y="255" width="540" height="85" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="95" y="278" font-size="12" font-weight="bold" fill="#1e40af">Why it's so fast:</text>
+  <text x="95" y="298" font-size="11" fill="#374151">Each pass halves the list. A list of 7 items needs at most 3 passes (2&sup3; = 8).</text>
+  <text x="95" y="314" font-size="11" fill="#374151">A list of 1,000,000 items needs at most 20 passes (2&sup2;&#8304; &asymp; 1 million).</text>
+  <text x="95" y="330" font-size="11" fill="#374151">Linear search would need up to 1,000,000 comparisons on the same list.</text>
+</svg>
+
+<h4>Efficiency of Binary Search</h4>
+
+<p>Each pass halves the remaining search space. If the list has <em>n</em> items, the maximum number of comparisons needed is roughly <strong>log&#8322;(n)</strong> (the number of times you can halve <em>n</em> before reaching 1):</p>
+
+<table>
+    <tr><th>List size (n)</th><th>Max comparisons (linear search)</th><th>Max comparisons (binary search)</th></tr>
+    <tr><td>8</td><td>8</td><td>4</td></tr>
+    <tr><td>100</td><td>100</td><td>7</td></tr>
+    <tr><td>1,000</td><td>1,000</td><td>10</td></tr>
+    <tr><td>1,000,000</td><td>1,000,000</td><td>20</td></tr>
+    <tr><td>1,000,000,000</td><td>1,000,000,000</td><td>30</td></tr>
+</table>
+
+<p>The difference is dramatic for large lists: even a billion-item list needs only around 30 comparisons! Informally, binary search has <strong>O(log n)</strong> time complexity &mdash; growth is logarithmic rather than linear.</p>
+
+<h3>Linear vs Binary Search &mdash; Comparison</h3>
+
+<table>
+    <tr><th>Feature</th><th>Linear Search</th><th>Binary Search</th></tr>
+    <tr><td>Data must be sorted?</td><td>No &mdash; works on any list</td><td><strong>Yes</strong> &mdash; only works on a sorted list</td></tr>
+    <tr><td>How it works</td><td>Checks every item in order from start to end</td><td>Repeatedly halves the search space by comparing to the middle item</td></tr>
+    <tr><td>Best case</td><td>1 comparison (first item)</td><td>1 comparison (middle item is the target)</td></tr>
+    <tr><td>Worst case</td><td><em>n</em> comparisons</td><td>log&#8322;(n) comparisons (about 20 for a million items)</td></tr>
+    <tr><td>Speed on large lists</td><td>Slow &mdash; grows linearly</td><td>Very fast &mdash; grows logarithmically</td></tr>
+    <tr><td>Simplicity</td><td>Very simple to write</td><td>A little more complex (need low/high/mid pointers)</td></tr>
+    <tr><td>Best used when</td><td>List is small or unsorted, or search is done once</td><td>List is large and already sorted, or many searches are needed</td></tr>
+</table>
+
+<div class="exam-tip">Two absolute must-remember facts about binary search: (1) the list <strong>must be sorted</strong> first &mdash; this is worth a mark on almost every binary-search question; (2) it is efficient because each step <strong>halves</strong> the remaining search space. Examiners love candidates who explicitly say "halves" rather than vaguely "reduces" or "narrows down".</div>
+
+<h2>2. Sorting Algorithms</h2>
+
+<p>A <strong>sorting algorithm</strong> puts the items in a list into order (usually ascending). Sorted data is easier to search (binary search requires it), easier to present to users, and often easier to process. You need to know <strong>bubble sort</strong> and <strong>merge sort</strong>.</p>
+
+<h3>Bubble Sort</h3>
+
+<div class="definition">
+    <strong>Bubble sort</strong> works by repeatedly going through the list, <strong>comparing adjacent pairs</strong> of items and <strong>swapping them</strong> if they are in the wrong order. Each complete left-to-right scan is called a <strong>pass</strong>. After each pass, the largest remaining unsorted item has "bubbled" to the end of the list and is in its correct final position. The algorithm finishes when a complete pass is made with <em>no swaps</em>, meaning the list is sorted.
+</div>
+
+<pre>
+# Bubble sort pseudo-code
+FUNCTION bubbleSort(list)
+    n &larr; length(list)
+    REPEAT
+        swapped &larr; False
+        FOR i &larr; 0 TO n - 2
+            IF list[i] &gt; list[i + 1] THEN
+                # swap
+                temp &larr; list[i]
+                list[i] &larr; list[i + 1]
+                list[i + 1] &larr; temp
+                swapped &larr; True
+            ENDIF
+        ENDFOR
+        n &larr; n - 1                  # optimisation: last item is now in place
+    UNTIL swapped = False
+    RETURN list
+ENDFUNCTION
+</pre>
+
+
+<svg viewBox="-21 0 734 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+  <text x="320" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Bubble Sort: One Complete Pass over [5, 2, 8, 1, 4]</text>
+  <text x="320" y="40" text-anchor="middle" font-size="11" fill="#6b7280">Each step compares an adjacent pair and swaps if the left is greater. After one pass, the largest value (8) has bubbled to the end.</text>
+
+  <g font-family="Consolas, monospace" font-size="14">
+    
+    <text x="40" y="80" font-size="11" font-weight="bold" fill="#1e3a5f">Start</text>
+    <g transform="translate(100 62)">
+      <rect x="0"   y="0" width="40" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="20" y="20" text-anchor="middle">5</text>
+      <rect x="40"  y="0" width="40" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="60" y="20" text-anchor="middle">2</text>
+      <rect x="80"  y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="100" y="20" text-anchor="middle">8</text>
+      <rect x="120" y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="140" y="20" text-anchor="middle">1</text>
+      <rect x="160" y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="180" y="20" text-anchor="middle">4</text>
+    </g>
+    <text x="320" y="80" font-size="11" fill="#374151">Compare 5 and 2. 5 &gt; 2 so swap.</text>
+
+    
+    <text x="40" y="130" font-size="11" font-weight="bold" fill="#1e3a5f">Step 1</text>
+    <g transform="translate(100 112)">
+      <rect x="0"   y="0" width="40" height="30" fill="#dcfce7" stroke="#16a34a"/><text x="20" y="20" text-anchor="middle">2</text>
+      <rect x="40"  y="0" width="40" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="60" y="20" text-anchor="middle">5</text>
+      <rect x="80"  y="0" width="40" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="100" y="20" text-anchor="middle">8</text>
+      <rect x="120" y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="140" y="20" text-anchor="middle">1</text>
+      <rect x="160" y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="180" y="20" text-anchor="middle">4</text>
+    </g>
+    <text x="320" y="130" font-size="11" fill="#374151">Compare 5 and 8. 5 &lt; 8, no swap.</text>
+
+    
+    <text x="40" y="180" font-size="11" font-weight="bold" fill="#1e3a5f">Step 2</text>
+    <g transform="translate(100 162)">
+      <rect x="0"   y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="20" y="20" text-anchor="middle">2</text>
+      <rect x="40"  y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="60" y="20" text-anchor="middle">5</text>
+      <rect x="80"  y="0" width="40" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="100" y="20" text-anchor="middle">8</text>
+      <rect x="120" y="0" width="40" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="140" y="20" text-anchor="middle">1</text>
+      <rect x="160" y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="180" y="20" text-anchor="middle">4</text>
+    </g>
+    <text x="320" y="180" font-size="11" fill="#374151">Compare 8 and 1. 8 &gt; 1 so swap.</text>
+
+    
+    <text x="40" y="230" font-size="11" font-weight="bold" fill="#1e3a5f">Step 3</text>
+    <g transform="translate(100 212)">
+      <rect x="0"   y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="20" y="20" text-anchor="middle">2</text>
+      <rect x="40"  y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="60" y="20" text-anchor="middle">5</text>
+      <rect x="80"  y="0" width="40" height="30" fill="#dcfce7" stroke="#16a34a"/><text x="100" y="20" text-anchor="middle">1</text>
+      <rect x="120" y="0" width="40" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="140" y="20" text-anchor="middle">8</text>
+      <rect x="160" y="0" width="40" height="30" fill="#fde68a" stroke="#b45309" stroke-width="2"/><text x="180" y="20" text-anchor="middle">4</text>
+    </g>
+    <text x="320" y="230" font-size="11" fill="#374151">Compare 8 and 4. 8 &gt; 4 so swap.</text>
+
+    
+    <text x="40" y="280" font-size="11" font-weight="bold" fill="#1e3a5f">End of Pass 1</text>
+    <g transform="translate(100 262)">
+      <rect x="0"   y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="20" y="20" text-anchor="middle" transform="translate(8 0)">2</text>
+      <rect x="40"  y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="60" y="20" text-anchor="middle">5</text>
+      <rect x="80"  y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="100" y="20" text-anchor="middle">1</text>
+      <rect x="120" y="0" width="40" height="30" fill="#eff6ff" stroke="#2563eb"/><text x="140" y="20" text-anchor="middle">4</text>
+      <rect x="160" y="0" width="40" height="30" fill="#fde68a" stroke="#b45309" stroke-width="3"/><text x="180" y="20" text-anchor="middle" font-weight="bold">8</text>
+    </g>
+    <text x="320" y="280" font-size="11" fill="#374151">The largest value (8) is now at the end.</text>
+
+    
+    <rect x="40" y="310" width="560" height="60" rx="6" fill="#eff6ff" stroke="#2563eb"/>
+    <text x="52" y="330" font-size="11" font-weight="bold" fill="#1e40af">Pass 1 complete:</text>
+    <text x="52" y="348" font-size="11" fill="#374151">4 comparisons, 3 swaps. Largest (8) now in its final position.</text>
+    <text x="52" y="362" font-size="11" fill="#374151">The algorithm repeats with the remaining unsorted 4 items. After 4 passes the list is fully sorted.</text>
+  </g>
+</svg>
+
+<h4>Efficiency of Bubble Sort</h4>
+
+<p>For a list of <strong>n</strong> items:</p>
+<ul>
+    <li>Pass 1 makes up to <strong>n&minus;1</strong> comparisons.</li>
+    <li>Pass 2 makes up to <strong>n&minus;2</strong> comparisons (the last item is now sorted).</li>
+    <li>&hellip; and so on, down to 1 comparison in the final pass.</li>
+    <li>Total maximum comparisons = (n&minus;1) + (n&minus;2) + &hellip; + 1 = <strong>n(n&minus;1)/2</strong>, roughly <strong>n&sup2;/2</strong>.</li>
+</ul>
+
+<p>Doubling the list size quadruples the work. Informally this is <strong>O(n&sup2;)</strong>. That makes bubble sort <strong>slow on large lists</strong>. On a list of 10 items it does at most 45 comparisons &mdash; fine. On a list of 10,000 items it does around 50,000,000 comparisons &mdash; very slow.</p>
+
+<h3>Merge Sort</h3>
+
+<div class="definition">
+    <strong>Merge sort</strong> is a <strong>divide-and-conquer</strong> sorting algorithm. It repeatedly divides the list in half until every sub-list contains just one item (a list of one is by definition sorted). It then <strong>merges</strong> the sub-lists back together in the correct order, two at a time, producing a single fully sorted list. Merge sort is naturally <strong>recursive</strong> &mdash; each half is sorted by calling merge sort on it.
+</div>
+
+<p>Merge sort has two phases:</p>
+
+<ol>
+    <li><strong>Divide:</strong> split the list in half, then split each half in half, and keep going until every piece is a list of size 1.</li>
+    <li><strong>Conquer (merge):</strong> take two already-sorted adjacent pieces and combine them into one larger sorted piece. Keep merging pairs until only one list remains.</li>
+</ol>
+
+<h4>How Merging Works</h4>
+
+<p>Given two sorted sub-lists (say <code>[2, 5, 8]</code> and <code>[1, 4, 7]</code>), compare the first item of each. Take the smaller one and put it in the output, and move the pointer on that sub-list forward. Repeat until one sub-list is empty, then copy across whatever is left of the other sub-list.</p>
+
+<pre>
+# Merging two sorted sub-lists into a single sorted list
+left  = [2, 5, 8]
+right = [1, 4, 7]
+
+compare 2 and 1 &rarr; take 1 &rarr; [1]
+compare 2 and 4 &rarr; take 2 &rarr; [1, 2]
+compare 5 and 4 &rarr; take 4 &rarr; [1, 2, 4]
+compare 5 and 7 &rarr; take 5 &rarr; [1, 2, 4, 5]
+compare 8 and 7 &rarr; take 7 &rarr; [1, 2, 4, 5, 7]
+right is empty &rarr; copy rest of left &rarr; [1, 2, 4, 5, 7, 8]
+</pre>
+
+<pre>
+# Merge sort pseudo-code
+FUNCTION mergeSort(list)
+    IF length(list) &le; 1 THEN
+        RETURN list                              # already sorted
+    ENDIF
+    mid   &larr; length(list) DIV 2
+    left  &larr; mergeSort(list[0 : mid])          # recursive call on left half
+    right &larr; mergeSort(list[mid : length(list)]) # recursive call on right half
+    RETURN merge(left, right)                    # combine the two sorted halves
+ENDFUNCTION
+
+FUNCTION merge(left, right)
+    result &larr; []
+    i &larr; 0
+    j &larr; 0
+    WHILE i &lt; length(left) AND j &lt; length(right)
+        IF left[i] &le; right[j] THEN
+            result.append(left[i])
+            i &larr; i + 1
+        ELSE
+            result.append(right[j])
+            j &larr; j + 1
+        ENDIF
+    ENDWHILE
+    # append whatever is left
+    WHILE i &lt; length(left)
+        result.append(left[i])
+        i &larr; i + 1
+    ENDWHILE
+    WHILE j &lt; length(right)
+        result.append(right[j])
+        j &larr; j + 1
+    ENDWHILE
+    RETURN result
+ENDFUNCTION
+</pre>
+
+<h4>Worked Example: Merge Sort on [6, 3, 8, 1, 5, 2]</h4>
+
+<pre>
+DIVIDE phase (keep splitting until size = 1):
+    [6, 3, 8, 1, 5, 2]
+      /             \
+   [6, 3, 8]       [1, 5, 2]
+    /    \          /    \
+  [6]   [3, 8]    [1]   [5, 2]
+         /  \            /  \
+       [3]  [8]         [5]  [2]
+
+MERGE phase (combine pairs in order):
+  [3] + [8]  &rarr; [3, 8]
+  [5] + [2]  &rarr; [2, 5]
+  [6] + [3, 8]  &rarr; [3, 6, 8]
+  [1] + [2, 5]  &rarr; [1, 2, 5]
+  [3, 6, 8] + [1, 2, 5]  &rarr; [1, 2, 3, 5, 6, 8]   (SORTED)
+</pre>
+
+<h4>Efficiency of Merge Sort</h4>
+
+<p>Merge sort has <strong>log&#8322;(n)</strong> levels of division (because the list is halved each time), and each level of merging takes roughly <strong>n</strong> steps (every item has to be placed into its merged list). The total work is therefore proportional to <strong>n &times; log&#8322;(n)</strong> &mdash; informally <strong>O(n log n)</strong>. That is enormously faster than bubble sort's n&sup2; on large lists:</p>
+
+<table>
+    <tr><th>List size (n)</th><th>Bubble sort (&asymp; n&sup2;/2)</th><th>Merge sort (&asymp; n log&#8322; n)</th></tr>
+    <tr><td>10</td><td>45</td><td>33</td></tr>
+    <tr><td>100</td><td>4,950</td><td>~664</td></tr>
+    <tr><td>1,000</td><td>499,500</td><td>~9,966</td></tr>
+    <tr><td>1,000,000</td><td>~500,000,000,000</td><td>~19,931,569</td></tr>
+</table>
+
+<h3>Bubble vs Merge Sort &mdash; Comparison</h3>
+
+<table>
+    <tr><th>Feature</th><th>Bubble Sort</th><th>Merge Sort</th></tr>
+    <tr><td>How it works</td><td>Repeatedly compares and swaps adjacent pairs</td><td>Divides list in half recursively, then merges sorted sub-lists</td></tr>
+    <tr><td>Design style</td><td>Iterative (loops)</td><td>Recursive (divide and conquer)</td></tr>
+    <tr><td>Simplicity to implement</td><td>Very simple (a nested loop and a swap)</td><td>More complex &mdash; needs recursion and a separate merge function</td></tr>
+    <tr><td>Speed on small lists</td><td>Fine &mdash; overhead is low</td><td>Also fine, but recursion adds slight overhead</td></tr>
+    <tr><td>Speed on large lists</td><td>Very slow (n&sup2;)</td><td>Much faster (n log n)</td></tr>
+    <tr><td>Memory usage</td><td>Very low &mdash; sorts "in place"</td><td>Higher &mdash; temporary lists are created during the merge step</td></tr>
+    <tr><td>Best case</td><td>Fast if list is already sorted (a single pass with no swaps)</td><td>Always n log n &mdash; no short-cut for already-sorted lists</td></tr>
+    <tr><td>Best used when</td><td>Lists are small, or the data is nearly sorted</td><td>Lists are large and time efficiency is important</td></tr>
+</table>
+
+<div class="exam-tip">If an exam asks "which sort is more efficient for a large list" the answer is almost always merge sort (n log n versus bubble sort's n&sup2;). But if it asks "which is simpler to implement" or "which uses less memory", the answer is bubble sort. Read the question carefully &mdash; both sorts have situations where they are the right choice.</div>
+
+<div class="exam-tip">Remember: merge sort is recursive &mdash; it calls itself on each half of the list. The base case (stopping condition) is a list of 0 or 1 items, which is already sorted. Missing or wrong base cases are a common programming mistake with recursion.</div>
+
+<h2>3. Validation</h2>
+
+<div class="definition">
+    <strong>Validation</strong> checks that data is sensible and follows the rules. It does not check that the data is true.
+</div>
+
+<table>
+    <tr><th>Check</th><th>What it tests</th><th>Example</th></tr>
+    <tr><td><strong>Presence</strong></td><td>Something has been typed in</td><td>Surname cannot be left empty</td></tr>
+    <tr><td><strong>Range</strong></td><td>A value is between two limits</td><td>A mark is from 0 to 100</td></tr>
+    <tr><td><strong>Type</strong></td><td>The data is the right type</td><td>An age is a whole number</td></tr>
+    <tr><td><strong>Length</strong></td><td>The number of characters is right</td><td>A PIN has 4 digits</td></tr>
+    <tr><td><strong>Format</strong></td><td>The layout is right</td><td>A date is DD/MM/YYYY</td></tr>
+    <tr><td><strong>Lookup</strong></td><td>The value is in a list</td><td>A title is Mr, Mrs, Ms or Dr</td></tr>
+    <tr><td><strong>Check digit</strong></td><td>The last digit agrees with the others</td><td>The number on a barcode</td></tr>
+</table>
+
+<p>This pseudo-code is a range check:</p>
+
+<pre>
+repeat
+    input mark
+    if mark &lt; 0 or mark &gt; 100 then
+        output "Enter a mark from 0 to 100"
+    end if
+until mark &gt;= 0 and mark &lt;= 100
+</pre>
+
+<h2>4. Verification</h2>
+
+<div class="definition">
+    <strong>Verification</strong> checks that data has been copied or typed in correctly.
+</div>
+
+<ul>
+    <li><strong>Double entry:</strong> the data is typed twice and the computer compares the two copies. This is often used for a new password.</li>
+    <li><strong>Proofreading:</strong> a person compares the data on the screen with the original.</li>
+</ul>
+
+<div class="exam-tip">A date of birth of 12/05/2010 can be valid but still wrong. Validation cannot tell. Verification helps to find mistakes in typing.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why must a list be sorted before a binary search?</li>
+    <li>Show each pass of a bubble sort on 5, 2, 9, 1.</li>
+    <li>Why is a merge sort better for a very long list?</li>
+    <li>What is the difference between validation and verification?</li>
+</ul>
+
+</div>
+</body>
+</html>

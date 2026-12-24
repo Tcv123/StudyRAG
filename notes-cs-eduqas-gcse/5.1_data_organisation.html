@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 5.1 — Data Organisation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.1 Data Organisation</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 1: Understanding Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to choose data types, use records and arrays, and design files that keep data organised.</p>
+
+<h2>1. Data types</h2>
+
+<table>
+    <tr><th>Data type</th><th>What it stores</th><th>Example</th></tr>
+    <tr><td><strong>Integer</strong></td><td>Whole numbers</td><td>42, −7</td></tr>
+    <tr><td><strong>Real</strong></td><td>Numbers with a decimal point</td><td>3.75</td></tr>
+    <tr><td><strong>Boolean</strong></td><td>True or false</td><td>True</td></tr>
+    <tr><td><strong>Character</strong></td><td>One letter, digit or symbol</td><td>B</td></tr>
+    <tr><td><strong>String</strong></td><td>Text of any length</td><td>"Cardiff 12"</td></tr>
+</table>
+
+<p>Store a telephone number as a string. An integer would lose the zero at the start.</p>
+
+<div class="exam-tip">If you will not do sums with it, it should probably be a string.</div>
+
+<h2>2. Records and fields</h2>
+
+<div class="definition">
+    A <strong>field</strong> is one item of data. A <strong>record</strong> is all the fields about one person or thing. A <strong>file</strong> is a set of records.
+</div>
+
+<p>A record can hold different data types:</p>
+
+<table>
+    <tr><th>Field</th><th>Data type</th><th>Example</th></tr>
+    <tr><td>MemberID</td><td>Integer</td><td>1042</td></tr>
+    <tr><td>Surname</td><td>String</td><td>"Evans"</td></tr>
+    <tr><td>Fee</td><td>Real</td><td>24.50</td></tr>
+    <tr><td>Paid</td><td>Boolean</td><td>True</td></tr>
+</table>
+
+<p>The <strong>MemberID</strong> is different for every member. This means that two people named Evans can still be told apart.</p>
+
+<h3>Fixed and variable length</h3>
+
+<ul>
+    <li>In a <strong>fixed-length record</strong>, each field always has the same number of characters. The program can work out where any record starts, but short data wastes space.</li>
+    <li>In a <strong>variable-length record</strong>, fields take up only the space they need. The file is smaller, but it is harder to jump to one record.</li>
+</ul>
+
+<h2>3. One-dimensional arrays</h2>
+
+<div class="definition">
+    An <strong>array</strong> is a set of items of the same data type, kept under one name. Each item has an <strong>index</strong>.
+</div>
+
+<table>
+    <tr><th>Index</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+    <tr><td>temps</td><td>14</td><td>17</td><td>12</td><td>19</td></tr>
+</table>
+
+<ul>
+    <li><code>temps[0]</code> is 14, because counting starts at 0.</li>
+    <li><code>temps[3]</code> is 19, the last of four items.</li>
+    <li><code>temps[2] = 13</code> changes the third item.</li>
+</ul>
+
+<p>This pseudo-code adds up the items:</p>
+
+<pre>
+set total = 0
+for i = 0 to 3
+    total = total + temps[i]
+next i
+output total
+</pre>
+
+<div class="exam-tip">Look at the first index in the question. Some arrays start at 0 and some start at 1.</div>
+
+<h2>4. Two-dimensional arrays</h2>
+
+<p>A two-dimensional array is like a table. It needs two index numbers: one for the row and one for the column.</p>
+
+<table>
+    <tr><th>marks</th><th>Column 0</th><th>Column 1</th><th>Column 2</th></tr>
+    <tr><td>Row 0</td><td>56</td><td>71</td><td>64</td></tr>
+    <tr><td>Row 1</td><td>48</td><td>80</td><td>59</td></tr>
+</table>
+
+<ul>
+    <li><code>marks[1][2]</code> is 59: row 1, column 2.</li>
+    <li>The array holds 2 × 3 = 6 items.</li>
+</ul>
+
+<p>A nested loop visits every item:</p>
+
+<pre>
+for row = 0 to 1
+    for col = 0 to 2
+        output marks[row][col]
+    next col
+next row
+</pre>
+
+<h2>5. Choosing a structure</h2>
+
+<table>
+    <tr><th>You need to store</th><th>Use</th></tr>
+    <tr><td>The names of 28 pupils</td><td>A one-dimensional array of strings</td></tr>
+    <tr><td>Marks for 28 pupils in 4 tests</td><td>A two-dimensional array of integers</td></tr>
+    <tr><td>The name, age and height of one pupil</td><td>A record</td></tr>
+    <tr><td>Details of 500 members that must be kept</td><td>A file of records</td></tr>
+</table>
+
+<h2>6. Designing a file</h2>
+
+<ol>
+    <li>List the data that the program needs.</li>
+    <li>Choose a clear name for each field.</li>
+    <li>Choose a data type for each field.</li>
+    <li>Add an ID that is different for every record.</li>
+    <li>Choose a validation check for each field.</li>
+    <li>Leave out anything that can be worked out. Store a date of birth and not an age, because an age changes.</li>
+</ol>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li><strong>Storing a price as a string.</strong> The program cannot add it up without changing it first.</li>
+    <li><strong>Using the length as the last index.</strong> An array of 10 items that starts at 0 ends at index 9.</li>
+    <li><strong>Mixing up rows and columns.</strong> Read the question to see which number comes first.</li>
+    <li><strong>Keeping the same fact in many records.</strong> If an owner moves house, every copy has to be changed. Store the owner once and use an ID.</li>
+</ul>
+
+<h2>8. Worked question</h2>
+
+<p>A cinema stores the number of tickets sold for 5 films on 7 days in the array <code>sold[5][7]</code>. Both index numbers start at 0. How do you find the total for film 2?</p>
+
+<ol>
+    <li>The film stays the same, so the first index is always 2.</li>
+    <li>The day changes, so the loop goes from 0 to 6.</li>
+    <li>Each value is added to a total.</li>
+</ol>
+
+<pre>
+set total = 0
+for day = 0 to 6
+    total = total + sold[2][day]
+next day
+output total
+</pre>
+
+<p>Only one loop is needed, because only one index changes. To add up every film, you would put this loop inside another one.</p>
+
+<div class="exam-tip">Before you write a loop for an array, ask which index changes and which one stays the same.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Which data type suits a postcode, and why?</li>
+    <li>What is the difference between a field and a record?</li>
+    <li>How many items can <code>seats[8][12]</code> hold?</li>
+    <li>Why can one array not hold a whole customer record well?</li>
+</ul>
+
+</div>
+</body>
+</html>

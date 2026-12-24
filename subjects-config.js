@@ -39,7 +39,7 @@
     // GCSE only. AQA is Trilogy (8464), Edexcel is 1SC0, OCR A is Gateway (J250),
     // OCR B is Twenty First Century (J260).
     'Combined Science':    ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
-    'Computer Science':    ['AQA', 'Edexcel', 'OCR'],
+    'Computer Science':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'Physics':             ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Economics':           ['AQA', 'Edexcel A', 'Edexcel B', 'OCR'],
     'Geography':           ['AQA', 'Edexcel', 'Eduqas', 'OCR'],
@@ -74,6 +74,7 @@
   const gcseOnlyBoards = {
     'Biology': ['Edexcel IGCSE'],
     'Mathematics': ['Edexcel IGCSE', 'Eduqas'],
+    'Computer Science': ['Eduqas'],
     'English Language': ['Edexcel IGCSE'],
     // Eduqas has no A-level History; OCR's A-level is listed as plain "OCR".
     'History': ['OCR A', 'OCR B', 'Eduqas'],

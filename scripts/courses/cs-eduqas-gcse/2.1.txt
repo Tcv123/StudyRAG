@@ -1,0 +1,11 @@
+g Which symbol is used for AND in a Boolean expression such as A.B? || A dot || A plus sign || A line above the letter || A circle with a cross
+g Which operator does a line above a letter stand for? || NOT || AND || OR || XOR
+a What does A + 1 simplify to? || 1 || A || 0 || NOT A
+a What does A . 0 simplify to? || 0 || A || 1 || NOT A
+a When is A XOR B equal to 1? || When A and B are different || When A and B are both 1 || When A and B are both 0 || When A or B or both are 1
+r Which rule changes A.B + A.C into A.(B + C)? || Distribution || Annulment || Complement || Association
+r What does A.(A + B) simplify to? || A || B || A.B || A + B
+wr 4 Simplify A.(B + A). Show each step. || A.B + A.A by distribution; A.B + A because A.A = A; A.(B + 1); A.1 = A, so the answer is A
+p 4 Complete Draw a truth table with the columns A, B, NOT A, (NOT A) AND B, and ((NOT A) AND B) OR A. Fill in every row. || NOT A column: 1, 1, 0, 0 for AB = 00, 01, 10, 11; (NOT A) AND B column: 0, 1, 0, 0; last column: 0, 1, 1, 1; all four rows of A and B are listed
+p 1 State The output of an operator is 1 for the inputs 0 1 and 1 0, and 0 for the inputs 0 0 and 1 1.¦¦State the name of the operator. || XOR (exclusive OR)
+p 3 Simplify Simplify this Boolean expression. Show your steps.¦¦A.B + A.(NOT B) || A.(B + NOT B) by distribution; B + NOT B = 1; A.1 = A

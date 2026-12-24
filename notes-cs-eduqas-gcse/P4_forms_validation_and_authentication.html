@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas P4 — Forms, Validation & Authentication</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P4 Forms, Validation & Authentication</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 2: Computer Programming (on screen, in Python 3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>The program in Component 2 can have windows with text boxes and buttons. You need to understand this code, add a new form, check the data that is typed in, and check who the user is.</p>
+
+<h2>1. Parts of a form</h2>
+
+<div class="definition">
+    A <strong>GUI</strong> (graphical user interface) lets people use a program with windows, buttons and text boxes.
+</div>
+
+<table>
+    <tr><th>Part</th><th>Job</th></tr>
+    <tr><td><strong>Window or form</strong></td><td>Holds the other parts</td></tr>
+    <tr><td><strong>Label</strong></td><td>Shows text that the user cannot change</td></tr>
+    <tr><td><strong>Text box</strong></td><td>Lets the user type in data</td></tr>
+    <tr><td><strong>Button</strong></td><td>Runs a subroutine when it is clicked</td></tr>
+</table>
+
+<h2>2. A form in Python</h2>
+
+<p>The <code>tkinter</code> library makes forms.</p>
+
+<pre>
+from tkinter import *
+
+def save():
+    name = nameBox.get()
+    print(name, "saved")
+
+form = Tk()
+form.title("Add a pupil")
+
+title = Label(form, text="First name")
+title.pack()
+
+nameBox = Entry(form)
+nameBox.pack()
+
+saveButton = Button(form, text="Save", command=save)
+saveButton.pack()
+
+form.mainloop()
+</pre>
+
+<table>
+    <tr><th>Code</th><th>What it does</th></tr>
+    <tr><td><code>Tk()</code></td><td>Makes the main window</td></tr>
+    <tr><td><code>Label(form, text="First name")</code></td><td>Makes a label on the form</td></tr>
+    <tr><td><code>Entry(form)</code></td><td>Makes a text box</td></tr>
+    <tr><td><code>Button(form, text="Save", command=save)</code></td><td>Makes a button that runs <code>save</code></td></tr>
+    <tr><td><code>nameBox.get()</code></td><td>Reads what the user has typed</td></tr>
+    <tr><td><code>pack()</code></td><td>Puts the part on the form</td></tr>
+    <tr><td><code>mainloop()</code></td><td>Keeps the window open and waits for the user</td></tr>
+</table>
+
+<div class="exam-tip">Write <code>command=save</code> with no brackets. With brackets, the subroutine runs as soon as the button is made.</div>
+
+<h3>Other useful code</h3>
+
+<ul>
+    <li><code>Entry(form, show="*")</code> hides a password as it is typed.</li>
+    <li><code>nameBox.delete(0, END)</code> clears a text box.</li>
+    <li><code>grid(row=1, column=0)</code> puts a part in a row and column. Do not mix <code>grid</code> and <code>pack</code> on the same form.</li>
+    <li><code>form.destroy()</code> closes a window.</li>
+</ul>
+
+<h2>3. Adding a new form</h2>
+
+<p>You may be asked to add a form that works like one already in the program.</p>
+
+<ol>
+    <li>Find the form that is most like the one you need.</li>
+    <li>Copy its subroutines.</li>
+    <li>Change the name of each subroutine and variable.</li>
+    <li>Change the labels and add the text boxes you need.</li>
+    <li>Change the file that the data is saved in.</li>
+    <li>Add your validation checks.</li>
+    <li>Add a button on the menu that opens the new form.</li>
+    <li>Run the program and test it.</li>
+</ol>
+
+<div class="exam-tip">If you copy a form, check every name in it. A Save button that still runs the old subroutine puts data in the wrong file.</div>
+
+<h2>4. Validation on a form</h2>
+
+<p>Check the data after the user clicks Save and before you write it to the file.</p>
+
+<pre>
+def save():
+    surname = surnameBox.get()
+    age = ageBox.get()
+    if surname == "":
+        message.config(text="Enter a surname")
+    elif not age.isdigit():
+        message.config(text="Age must be a whole number")
+    elif int(age) &lt; 11 or int(age) &gt; 18:
+        message.config(text="Age must be from 11 to 18")
+    else:
+        file = open("pupils.txt", "a")
+        file.write(surname + "," + age + "\n")
+        file.close()
+        message.config(text="Pupil saved")
+</pre>
+
+<p>Here <code>message</code> is a label on the form.</p>
+
+<ul>
+    <li>The first test is a <strong>presence check</strong>.</li>
+    <li>The second test is a <strong>type check</strong>. It must come before <code>int()</code>, or the program may crash.</li>
+    <li>The third test is a <strong>range check</strong>.</li>
+    <li>The record is saved only when every check has passed.</li>
+</ul>
+
+<p>A text box always gives a string. Use <code>int()</code> or <code>float()</code> before you do sums.</p>
+
+<h2>5. Authentication</h2>
+
+<div class="definition">
+    <strong>Authentication</strong> checks who the user is.
+</div>
+
+<p>Each line of <code>users.txt</code> holds a username and a password, such as <code>asha,green42</code>.</p>
+
+<pre>
+def checkLogin(username, password):
+    file = open("users.txt", "r")
+    found = False
+    for line in file:
+        fields = line.strip().split(",")
+        if fields[0] == username and fields[1] == password:
+            found = True
+    file.close()
+    return found
+</pre>
+
+<ul>
+    <li>Both parts must match in the <strong>same</strong> record.</li>
+    <li>Use <code>and</code>, not <code>or</code>. With <code>or</code>, a correct username would be enough.</li>
+</ul>
+
+<h3>Making a login safer</h3>
+
+<ul>
+    <li>Hide the password as it is typed.</li>
+    <li>Limit the number of tries, such as to three.</li>
+    <li>Do not say which part was wrong. "Login failed" gives less help to an attacker.</li>
+    <li>Real systems do not store passwords as plain text.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What does <code>Entry()</code> make?</li>
+    <li>Why must the type check come before <code>int()</code>?</li>
+    <li>Write a line that makes a button called Back that runs <code>goBack</code>.</li>
+    <li>What is the difference between validation and authentication?</li>
+</ul>
+
+</div>
+</body>
+</html>

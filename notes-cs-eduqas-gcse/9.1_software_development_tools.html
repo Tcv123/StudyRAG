@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 9.1 — Software Development Tools</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>9.1 Software Development Tools</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 1: Understanding Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know the tools in an integrated development environment (IDE) and explain how each one helps a programmer.</p>
+
+<div class="definition">
+    An <strong>IDE</strong> is software that brings the tools for writing programs together in one place.
+</div>
+
+<h2>1. The editor</h2>
+
+<p>The editor is where you type the code.</p>
+
+<table>
+    <tr><th>Feature</th><th>How it helps</th></tr>
+    <tr><td><strong>Automatic colour coding</strong></td><td>Keywords, strings and comments stand out, so mistakes are easier to see</td></tr>
+    <tr><td><strong>Automatic formatting</strong></td><td>Code is set out and indented for you</td></tr>
+    <tr><td><strong>Line numbering</strong></td><td>You can find the line in an error message quickly</td></tr>
+    <tr><td><strong>Statement completion</strong></td><td>The IDE offers names and keywords as you type, so there is less to type and fewer spelling mistakes</td></tr>
+</table>
+
+<h2>2. Finding syntax errors</h2>
+
+<ul>
+    <li><strong>Syntax error detection</strong> marks code that breaks the rules of the language, often before you run it.</li>
+    <li><strong>Error diagnostics</strong> are messages that say what went wrong and where.</li>
+</ul>
+
+<p>The message may point to the line after the real mistake. If line 12 looks right, look at line 11. It may have a missing bracket.</p>
+
+<h2>3. Finding logical errors</h2>
+
+<p>The program runs, but the answer is wrong. The IDE cannot know what you meant, so you must use the debugging tools to look inside the program.</p>
+
+<div class="definition">
+    A <strong>debugger</strong> lets you run a program slowly and look at its variables.
+</div>
+
+<table>
+    <tr><th>Tool</th><th>What it does</th></tr>
+    <tr><td><strong>Breakpoint</strong></td><td>Stops the program at a chosen line</td></tr>
+    <tr><td><strong>Step</strong></td><td>Runs one line and then stops again</td></tr>
+    <tr><td><strong>Trace</strong></td><td>Shows the order in which lines are run</td></tr>
+    <tr><td><strong>Variable watch</strong></td><td>Shows the value of a variable as it changes</td></tr>
+    <tr><td><strong>Memory inspector</strong></td><td>Shows what is stored in memory</td></tr>
+</table>
+
+<h3>Worked example</h3>
+
+<p>A program should add the numbers 1 to 5, but it prints 10 and not 15.</p>
+
+<pre>
+total = 0
+for n in range(1, 5):
+    total = total + n
+print(total)
+</pre>
+
+<ol>
+    <li>Set a breakpoint on the line inside the loop.</li>
+    <li>Watch <code>n</code> and <code>total</code>.</li>
+    <li>Step through the loop. <code>n</code> is 1, 2, 3 and 4, and then the loop ends.</li>
+    <li>The loop stops too soon. Change <code>range(1, 5)</code> to <code>range(1, 6)</code>.</li>
+</ol>
+
+<div class="exam-tip">Name the tool, say what it shows, and say how that helps to find this error. A list of tool names is not enough.</div>
+
+<h2>4. Libraries and standard functions</h2>
+
+<div class="definition">
+    A <strong>library</strong> is a set of routines that have already been written and tested.
+</div>
+
+<ul>
+    <li><strong>Standard functions</strong> are part of the language, such as <code>len()</code> and <code>print()</code>.</li>
+    <li><strong>Library routines</strong> are added when you need them, such as <code>random.randint()</code> after <code>import random</code>.</li>
+</ul>
+
+<table>
+    <tr><th>Good points</th><th>Drawbacks</th></tr>
+    <tr><td>They save time</td><td>You may not know exactly how they work</td></tr>
+    <tr><td>They have been tested, so errors are less likely</td><td>The library must be on the computer that runs the program</td></tr>
+    <tr><td>They can do hard jobs in one line</td><td>A large library can make the program larger</td></tr>
+</table>
+
+<h2>5. From code to a running program</h2>
+
+<ol>
+    <li>The programmer types the <strong>source code</strong> in the editor.</li>
+    <li>The <strong>compiler</strong> translates it into machine code.</li>
+    <li>The <strong>linker</strong> joins this code with any library files. It makes one program that can be run.</li>
+    <li>The <strong>loader</strong> copies the program from the disk into main memory.</li>
+    <li>The CPU runs it.</li>
+</ol>
+
+<table>
+    <tr><th>Tool</th><th>Job</th></tr>
+    <tr><td><strong>Compiler</strong></td><td>Translates all of the code before it is run</td></tr>
+    <tr><td><strong>Interpreter</strong></td><td>Translates and runs one line at a time</td></tr>
+    <tr><td><strong>Linker</strong></td><td>Joins compiled code and library files</td></tr>
+    <tr><td><strong>Loader</strong></td><td>Puts the program into memory</td></tr>
+</table>
+
+<p><strong>Code optimisation</strong> makes the finished program run faster or use less memory. It does not correct mistakes.</p>
+
+<h2>6. Which tool would you choose?</h2>
+
+<table>
+    <tr><th>Problem</th><th>Tool</th></tr>
+    <tr><td>A keyword is spelt wrongly</td><td>Syntax error detection or colour coding</td></tr>
+    <tr><td>A total is wrong at some point in a loop</td><td>Breakpoint and variable watch</td></tr>
+    <tr><td>The wrong branch of an <code>if</code> is used</td><td>Trace</td></tr>
+    <tr><td>A library file cannot be found</td><td>The linker reports it</td></tr>
+    <tr><td>The program is too slow</td><td>Code optimisation</td></tr>
+</table>
+
+<h3>How IDE Features Help with Each Error Type</h3>
+<pre>
+SYNTAX ERRORS:
+  → Syntax highlighting shows misspelled keywords (wrong colour)
+  → Error diagnostics underline errors as you type
+  → Error messages point to exact line and position
+  → Auto-completion prevents misspellings
+
+LOGIC ERRORS:
+  → Debugger lets you step through code line by line
+  → Breakpoints pause at suspicious locations
+  → Variable watch shows exactly when values go wrong
+  → You can compare actual vs expected values at each step
+
+RUNTIME ERRORS:
+  → Debugger shows the exact line where the crash occurs
+  → Call stack shows which function calls led to the error
+  → Variable inspection reveals the problematic values
+    (e.g., the variable that was zero in a division by zero)
+</pre>
+
+<h3>Choosing the Right IDE Feature for a Task</h3>
+<pre>
+Scenario: "My program won't run at all — it just shows error messages."
+  → This is a SYNTAX error. Use ERROR DIAGNOSTICS to find and fix
+    the errors. Syntax highlighting will also help spot issues.
+
+Scenario: "My program runs but gives the wrong answer."
+  → This is a LOGIC error. Use the DEBUGGER to step through line
+    by line. Set BREAKPOINTS near where you think the problem is.
+    Use VARIABLE WATCH to monitor values.
+
+Scenario: "My program runs fine most of the time but sometimes crashes."
+  → This is a RUNTIME error. Use BREAKPOINTS with conditions to
+    catch the specific scenario. Use the DEBUGGER to see the state
+    when the crash occurs.
+
+Scenario: "I want to rename a function used in 20 files."
+  → Use REFACTORING tools to safely rename across the project.
+    Manual find-and-replace is error-prone (might rename partial
+    matches or miss some occurrences).
+</pre>
+
+<div class="exam-tip"><strong>Compiler:</strong> translates everything first &rarr; fast to run, source not distributed, all errors reported at once. <strong>Interpreter:</strong> line by line &rarr; easier to debug (stops at first error), slower to run, source must be distributed. For IDE questions, always <strong>name the specific feature</strong> (e.g., "syntax highlighting") AND <strong>explain how it helps</strong> (e.g., "makes code easier to read by colouring different elements, helping the programmer spot misspelled keywords instantly"). Simply listing features without explaining their benefit will not achieve full marks. A common exam format is: "Describe two IDE features that would help a programmer debug a logic error" &mdash; debugger/stepping and breakpoints are the strongest answers here.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name three features of an editor.</li>
+    <li>What is the difference between a linker and a loader?</li>
+    <li>How would you use a breakpoint to find a logical error?</li>
+    <li>Give two reasons to use a library routine.</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas P3 — Python Data & Files</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P3 Python Data & Files</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 2: Computer Programming (on screen, in Python 3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to store data in strings, lists, tuples and dictionaries, and save it in files so that it is kept after the program closes.</p>
+
+<h2>1. Data types</h2>
+
+<table>
+    <tr><th>Type</th><th>In Python</th><th>Example</th><th>Use it for</th></tr>
+    <tr><td>Integer</td><td><code>int</code></td><td><code>42</code></td><td>Whole numbers, such as a count</td></tr>
+    <tr><td>Real</td><td><code>float</code></td><td><code>3.75</code></td><td>Numbers with a decimal part, such as a price</td></tr>
+    <tr><td>Boolean</td><td><code>bool</code></td><td><code>True</code></td><td>Yes or no, such as "has paid"</td></tr>
+    <tr><td>Character</td><td><code>str</code></td><td><code>"A"</code></td><td>A single letter or symbol</td></tr>
+    <tr><td>String</td><td><code>str</code></td><td><code>"Hello"</code></td><td>Text</td></tr>
+</table>
+
+<div class="exam-tip">A telephone number should be a <strong>string</strong>. An integer would lose the 0 at the start, and you never do sums with it.</div>
+
+<h3>Changing type</h3>
+
+<table>
+    <tr><th>Code</th><th>Result</th></tr>
+    <tr><td><code>int("25")</code></td><td>25</td></tr>
+    <tr><td><code>float("2.5")</code></td><td>2.5</td></tr>
+    <tr><td><code>str(25)</code></td><td>"25"</td></tr>
+    <tr><td><code>int(7.9)</code></td><td>7, because the decimal part is cut off</td></tr>
+    <tr><td><code>round(7.9)</code></td><td>8</td></tr>
+</table>
+
+<h2>2. Strings</h2>
+
+<pre>
+word = "Computer"
+</pre>
+
+<table>
+    <tr><th>Position</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr>
+    <tr><td>Letter</td><td>C</td><td>o</td><td>m</td><td>p</td><td>u</td><td>t</td><td>e</td><td>r</td></tr>
+</table>
+
+<table>
+    <tr><th>Code</th><th>Result</th><th>What it does</th></tr>
+    <tr><td><code>len(word)</code></td><td>8</td><td>Number of characters</td></tr>
+    <tr><td><code>word[0]</code></td><td>C</td><td>One character</td></tr>
+    <tr><td><code>word[len(word) - 1]</code></td><td>r</td><td>The last character</td></tr>
+    <tr><td><code>word[0:4]</code></td><td>Comp</td><td>Positions 0, 1, 2 and 3</td></tr>
+    <tr><td><code>word[4:]</code></td><td>uter</td><td>From position 4 to the end</td></tr>
+    <tr><td><code>word.upper()</code></td><td>COMPUTER</td><td>Upper case</td></tr>
+    <tr><td><code>word.lower()</code></td><td>computer</td><td>Lower case</td></tr>
+    <tr><td><code>word.find("put")</code></td><td>3</td><td>Position of the text, or −1 if it is not there</td></tr>
+    <tr><td><code>word.replace("er", "ing")</code></td><td>Computing</td><td>Swaps text</td></tr>
+    <tr><td><code>"a,b,c".split(",")</code></td><td>["a", "b", "c"]</td><td>Cuts a string into a list</td></tr>
+    <tr><td><code>"  hi  ".strip()</code></td><td>hi</td><td>Removes spaces at both ends</td></tr>
+    <tr><td><code>"Hi " + "Sam"</code></td><td>Hi Sam</td><td>Joins strings</td></tr>
+</table>
+
+<p>String methods do <strong>not</strong> change the original. Write <code>word = word.upper()</code> if you want to keep the result.</p>
+
+<div class="exam-tip">In a slice, the second number is <strong>not</strong> included. <code>word[0:4]</code> has 4 characters, at positions 0 to 3.</div>
+
+<h3>Looping through a string</h3>
+
+<pre>
+vowels = 0
+for letter in word.lower():
+    if letter in "aeiou":
+        vowels = vowels + 1
+</pre>
+
+<h3>Character codes</h3>
+
+<p><code>ord("A")</code> gives 65, and <code>chr(65)</code> gives "A". To move a letter on by three places:</p>
+
+<pre>
+new_letter = chr(ord(letter) + 3)
+</pre>
+
+<h2>3. One-dimensional lists</h2>
+
+<div class="definition">
+    An <strong>array</strong> holds a set of items under one name. Each item is reached with an <strong>index</strong>, starting at 0. In Python we use a <strong>list</strong>.
+</div>
+
+<pre>
+scores = [12, 7, 15]
+</pre>
+
+<table>
+    <tr><th>Code</th><th>What it does</th></tr>
+    <tr><td><code>scores[1]</code></td><td>Gives 7</td></tr>
+    <tr><td><code>scores[1] = 9</code></td><td>Changes the 7 to 9</td></tr>
+    <tr><td><code>scores.append(20)</code></td><td>Adds 20 to the end</td></tr>
+    <tr><td><code>scores.insert(0, 5)</code></td><td>Puts 5 at position 0</td></tr>
+    <tr><td><code>del scores[2]</code></td><td>Deletes the item at position 2</td></tr>
+    <tr><td><code>len(scores)</code></td><td>Number of items</td></tr>
+</table>
+
+<div class="exam-tip">The last index is <code>len(scores) - 1</code>. Asking for <code>scores[len(scores)]</code> gives an error, because counting starts at 0.</div>
+
+<h2>4. Slicing</h2>
+
+<p>A <strong>slice</strong> is part of a string or list. It starts at the first number and stops before the second.</p>
+
+<pre>
+code = "CF10-3AT"
+print(code[0:4])    # CF10
+print(code[5:])     # 3AT
+print(code[-1])     # T
+</pre>
+
+<h2>5. Tuples</h2>
+
+<div class="definition">
+    A <strong>tuple</strong> is like a list, but its items cannot be changed.
+</div>
+
+<pre>
+days = ("Mon", "Tue", "Wed")
+print(days[1])      # Tue
+</pre>
+
+<p>Use a tuple for data that must stay the same, such as the days of the week. Python stops with an error if the program tries to change it.</p>
+
+<h2>6. Dictionaries</h2>
+
+<div class="definition">
+    A <strong>dictionary</strong> holds pairs. Each pair has a <strong>key</strong> and a <strong>value</strong>.
+</div>
+
+<pre>
+prices = {"tea": 1.50, "cake": 2.75}
+print(prices["cake"])     # 2.75
+prices["juice"] = 1.80    # adds a new pair
+</pre>
+
+<p>Check that the key is there before you use it:</p>
+
+<pre>
+item = input("Item: ")
+if item in prices:
+    print(prices[item])
+else:
+    print("Not sold")
+</pre>
+
+<h3>Replacing nested if statements</h3>
+
+<p>This code works, but it gets longer with each new job:</p>
+
+<pre>
+if job == "cook":
+    rate = 12.50
+elif job == "waiter":
+    rate = 11.80
+elif job == "manager":
+    rate = 16.00
+</pre>
+
+<p>A dictionary does the same work, and a new job needs only one new pair:</p>
+
+<pre>
+rates = {"cook": 12.50, "waiter": 11.80, "manager": 16.00}
+rate = rates[job]
+</pre>
+
+<div class="exam-tip">If you are asked to make code more efficient, look for a long set of <code>if</code> statements or the same lines written twice.</div>
+
+<h2>7. Two-dimensional lists</h2>
+
+<p>A table is stored as a list of lists. Use the <strong>row</strong> first, and then the <strong>column</strong>.</p>
+
+<pre>
+rain = [[4, 0, 7],
+        [2, 9, 1]]
+print(rain[1][2])
+</pre>
+
+<p>This prints 1: row 1, column 2.</p>
+
+<p>Use nested loops to visit every value:</p>
+
+<pre>
+for row in rain:
+    total = 0
+    for value in row:
+        total = total + value
+    print(total)
+</pre>
+
+<p><code>total = 0</code> is inside the outer loop, so each row starts again from 0. The output is 11 and then 12.</p>
+
+<h2>8. Reading and writing files</h2>
+
+<table>
+    <tr><th>Mode</th><th>What it does</th></tr>
+    <tr><td><code>"r"</code></td><td>Reads a file</td></tr>
+    <tr><td><code>"w"</code></td><td>Writes a new file. Anything already in it is lost.</td></tr>
+    <tr><td><code>"a"</code></td><td>Adds to the end of a file</td></tr>
+</table>
+
+<pre>
+file = open("pupils.txt", "a")
+file.write(surname + "," + str(year) + "\n")
+file.close()
+</pre>
+
+<p>This reads each line and splits it into fields:</p>
+
+<pre>
+file = open("pupils.txt", "r")
+for line in file:
+    fields = line.strip().split(",")
+    print(fields[0])
+file.close()
+</pre>
+
+<ul>
+    <li><code>strip()</code> removes the new line character at the end.</li>
+    <li><code>split(",")</code> makes a list from the parts between the commas.</li>
+    <li><code>close()</code> makes sure that the data is saved.</li>
+</ul>
+
+<h3>Fixed-length records</h3>
+
+<p>Some programs give each field a set number of characters. <code>ljust</code> adds spaces to the end of a string to fill the field.</p>
+
+<pre>
+line = surname.ljust(20) + firstName.ljust(15)
+</pre>
+
+<p>To read the record back, use slices: <code>line[0:20].strip()</code> is the surname and <code>line[20:35].strip()</code> is the first name.</p>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What does <code>"computer"[2:5]</code> give?</li>
+    <li>When would you use a tuple and not a list?</li>
+    <li>Write a dictionary that links three countries to their capital cities.</li>
+    <li>What happens to the old data when a file is opened with <code>"w"</code>?</li>
+</ul>
+
+</div>
+</body>
+</html>

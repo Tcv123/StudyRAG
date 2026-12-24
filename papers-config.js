@@ -52415,6 +52415,17 @@ window.SUBJECTS = [
   {
     name: 'Computer Science', icon: '💻',
     boards: [
+      // ── Eduqas GCSE Computer Science C500. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'Eduqas', specCode: 'C500', level: 'gcse',
+        officialPageUrl: 'https://www.eduqas.co.uk/qualifications/computer-science-gcse/#tab_pastpapers',
+        papers: [
+          {"id": "cs-eduqas-c500-2025-10", "year": "June 2025", "paperName": "Component 1 — Understanding Computer Science", "paperCode": "C500U10-1", "totalMarks": 100, "durationMins": 105, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C500U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C500U10-1-ms.pdf"},
+          {"id": "cs-eduqas-c500-2025-20", "year": "June 2025", "paperName": "Component 2 — Computer Programming (on screen)", "paperCode": "C500U20-1", "totalMarks": 80, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C500U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-C500U20-1-ms.pdf"},
+          {"id": "cs-eduqas-c500-2024-10", "year": "June 2024", "paperName": "Component 1 — Understanding Computer Science", "paperCode": "C500U10-1", "totalMarks": 100, "durationMins": 105, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C500U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C500U10-1-ms.pdf"},
+          {"id": "cs-eduqas-c500-2024-20", "year": "June 2024", "paperName": "Component 2 — Computer Programming (on screen)", "paperCode": "C500U20-1", "totalMarks": 80, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C500U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-C500U20-1-ms.pdf"},
+          {"id": "cs-eduqas-c500-2023-10", "year": "June 2023", "paperName": "Component 1 — Understanding Computer Science", "paperCode": "C500U10-1", "totalMarks": 100, "durationMins": 105, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-c500u10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-c500u10-1-ms.pdf"},
+          {"id": "cs-eduqas-c500-2023-20", "year": "June 2023", "paperName": "Component 2 — Computer Programming (on screen)", "paperCode": "C500U20-1", "totalMarks": 80, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-c500u20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-c500u20-1-ms.pdf"},
+        ] },
       // ── Edexcel GCSE Computer Science 1CP2. Pearson has not put the June 2024 question papers on its open pages. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
       { board: 'Edexcel (Pearson)', specCode: '1CP2', level: 'gcse',
         officialPageUrl: 'https://qualifications.pearson.com/en/qualifications/edexcel-gcses/computer-science-2020.html',

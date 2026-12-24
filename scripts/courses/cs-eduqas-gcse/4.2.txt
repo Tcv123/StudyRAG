@@ -1,0 +1,11 @@
+g How many bytes are in a kilobyte in Eduqas exams? || 1024 || 1000 || 512 || 100
+g Which unit is the largest? || Petabyte || Terabyte || Gigabyte || Megabyte
+a How many megabytes are in 3 gigabytes in Eduqas exams? || 3072 || 3000 || 300 || 1536
+a A 10 MB file is compressed to 2 MB. What is the compression ratio? || 5 : 1 || 1 : 5 || 8 : 1 || 10 : 1
+a A 600 KB file is compressed at a ratio of 4 : 1. What is its new size? || 150 KB || 2400 KB || 596 KB || 200 KB
+r A picture is 512 by 256 pixels with a colour depth of 8 bits. What is its size, using 1024 bytes in a kilobyte? || 128 KB || 131 KB || 1024 KB || 16 KB
+r Which file would normally reach the highest compression ratio with lossy compression? || A large photograph || A short text message || A program file || A bank record
+wr 6 A band wants to put its songs on a website for people to stream. Explain how sampling rate and compression affect the files, and recommend what the band should do. || A higher sampling rate takes more samples each second; so the sound is closer to the original; but the file is larger; lossy compression removes sounds that people hardly hear; so the file is smaller and streams without stopping; lossless keeps all of the data but makes larger files; recommends a sensible choice, such as lossy for streaming and a lossless master copy
+p 2 Calculate A sound file is 200 KB.¦¦Calculate its size after:¦(a) lossless compression at a ratio of 2 : 1¦(b) lossy compression at a ratio of 10 : 1 || (a) 100 KB; (b) 20 KB
+p 4 Explain Explain how a bitmap picture is stored, and how colour depth affects the file size. || The picture is split into pixels; each pixel has a binary code for its colour; colour depth is the number of bits for each pixel; more bits give more colours but a larger file
+p 3 Calculate A picture is 1024 pixels wide and 768 pixels high. Each pixel uses 16 bits.¦¦Calculate the size of the picture in megabytes. Show your working. || 1024 × 768 × 16 bits; ÷ 8 ÷ 1024 = 1536 KB; ÷ 1024 = 1.5 MB

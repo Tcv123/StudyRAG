@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas P5 — Testing & Refinement</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>P5 Testing & Refinement</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 2: Computer Programming (on screen, in Python 3)</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to plan tests, record what happens, improve a program and write about how good it is.</p>
+
+<h2>1. Types of test data</h2>
+
+<div class="definition">
+    <strong>Typical</strong> data is normal and should be accepted. <strong>Extreme</strong> data is at the edge of what is allowed. <strong>Erroneous</strong> data should be refused.
+</div>
+
+<p>A form accepts ages from 11 to 18.</p>
+
+<table>
+    <tr><th>Type</th><th>Test data</th><th>Expected result</th></tr>
+    <tr><td>Typical</td><td>14</td><td>Accepted</td></tr>
+    <tr><td>Extreme</td><td>11 and 18</td><td>Accepted</td></tr>
+    <tr><td>Erroneous</td><td>10, 19</td><td>Refused with a message</td></tr>
+    <tr><td>Erroneous</td><td>"ten"</td><td>Refused with a message</td></tr>
+    <tr><td>Erroneous</td><td>Left empty</td><td>Refused with a message</td></tr>
+</table>
+
+<div class="exam-tip">Extreme data is still valid. In this example, 18 is extreme and 19 is erroneous.</div>
+
+<h2>2. Writing a test plan</h2>
+
+<table>
+    <tr><th>Test</th><th>Purpose</th><th>Data</th><th>Expected result</th><th>Actual result</th><th>Action</th></tr>
+    <tr><td>1</td><td>Age is accepted</td><td>14</td><td>Record saved</td><td>Record saved</td><td>None</td></tr>
+    <tr><td>2</td><td>Upper limit</td><td>18</td><td>Record saved</td><td>Error message</td><td>Change <code>&lt; 18</code> to <code>&lt;= 18</code></td></tr>
+    <tr><td>3</td><td>Letters refused</td><td>"ten"</td><td>Error message</td><td>Program stopped</td><td>Add a type check</td></tr>
+</table>
+
+<ul>
+    <li>Write the expected result before you run the test.</li>
+    <li>Take a screenshot to show the actual result, if you are asked for evidence.</li>
+    <li>After you correct a fault, run the test again. Then run the others, because the change may have broken something.</li>
+</ul>
+
+<h2>3. Refining a program</h2>
+
+<div class="definition">
+    <strong>Refinement</strong> means improving a program, step by step.
+</div>
+
+<p>You may be given new rules for a program. For example, a pay program uses 20% tax, and the new rate is 22%. A student loan of 10% must also be taken off.</p>
+
+<pre>
+gross = hours * rate
+tax = gross * 0.22       # new tax rate
+loan = gross * 0.10      # student loan added
+net = gross - tax - loan
+</pre>
+
+<ol>
+    <li>Find the line that does the sum now.</li>
+    <li>Make one change at a time.</li>
+    <li>Test after each change.</li>
+    <li>Add a comment that says what you changed.</li>
+</ol>
+
+<h2>4. Making code more efficient</h2>
+
+<ul>
+    <li>Put lines that are repeated into a subroutine.</li>
+    <li>Use a loop for steps that are the same.</li>
+    <li>Use a dictionary instead of a long set of <code>if</code> statements.</li>
+    <li>Stop a search when the item has been found.</li>
+    <li>Use a constant for a value that is used in many places, such as a tax rate.</li>
+</ul>
+
+<h2>5. Finding and fixing errors</h2>
+
+<table>
+    <tr><th>Error</th><th>What you see</th><th>How to find it</th></tr>
+    <tr><td><strong>Syntax</strong></td><td>The program will not start. Python names a line</td><td>Look at that line and the one above it for a missing colon, bracket or quotation mark</td></tr>
+    <tr><td><strong>Runtime</strong></td><td>It starts and then stops with a message</td><td>Read the last line of the message, such as <code>IndexError</code> or <code>ValueError</code></td></tr>
+    <tr><td><strong>Logic</strong></td><td>It runs, but the result is wrong</td><td>Trace the code, or add <code>print()</code> lines to see the values</td></tr>
+</table>
+
+<h3>Common messages</h3>
+
+<table>
+    <tr><th>Message</th><th>Usual cause</th></tr>
+    <tr><td><code>SyntaxError</code></td><td>A missing colon, bracket or quotation mark</td></tr>
+    <tr><td><code>IndentationError</code></td><td>Lines not lined up inside a block</td></tr>
+    <tr><td><code>NameError</code></td><td>A variable spelt differently, or used before it has a value</td></tr>
+    <tr><td><code>TypeError</code></td><td>Mixing types, such as <code>"Total: " + 5</code></td></tr>
+    <tr><td><code>ValueError</code></td><td><code>int("ten")</code></td></tr>
+    <tr><td><code>IndexError</code></td><td>Asking for an item past the end of a list</td></tr>
+    <tr><td><code>ZeroDivisionError</code></td><td>Dividing by zero</td></tr>
+</table>
+
+<h2>6. Evaluating a program</h2>
+
+<p>Say what works, what does not, and what you would do next.</p>
+
+<table>
+    <tr><th>Weak</th><th>Strong</th></tr>
+    <tr><td>The program is good and easy to use</td><td>Every box has a label, so a new user knows what to type</td></tr>
+    <tr><td>I could make it better</td><td>There is no way to edit a record, so I would add a Search and Edit form</td></tr>
+    <tr><td>It has validation</td><td>The age has a range check, but the email address is checked only for presence</td></tr>
+</table>
+
+<p>A six-mark evaluation often needs:</p>
+
+<ul>
+    <li>two or more things that you changed, and how the code does them</li>
+    <li>two or more things that could still be improved</li>
+    <li>the right technical words, such as "range check" and "subroutine"</li>
+</ul>
+
+<div class="exam-tip">Write about this program. General points about all programs get few marks.</div>
+
+<h2>7. Working in the exam</h2>
+
+<ul>
+    <li>Save your work often, and use the file names that you are given.</li>
+    <li>Keep a copy of the first version, so that you can go back to it.</li>
+    <li>Read the whole question before you change any code.</li>
+    <li>If your code does not work, leave it in and add a comment to explain it. You can still get marks for parts that are right.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>A box accepts 1 to 50. Give typical, extreme and erroneous test data.</li>
+    <li>Why should you write the expected result first?</li>
+    <li>What should you do after you correct a fault?</li>
+    <li>Write one strong sentence that evaluates a login screen.</li>
+</ul>
+
+</div>
+</body>
+</html>

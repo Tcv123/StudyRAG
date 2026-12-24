@@ -1,0 +1,11 @@
+g In sign and magnitude, what does the leftmost bit show? || If the number is positive or negative || If the number is odd or even || If the number is larger than 128 || If the number has a fraction part
+a What is 1000 0101 in 8-bit sign and magnitude? || −5 || 133 || −123 || 5
+a What is −53 in 8-bit sign and magnitude? || 1011 0101 || 1100 1011 || 0011 0101 || 1100 1010
+a What is underflow? || A result that is too small to be stored || A result that needs too many bits || A number with no sign bit || A shift that goes the wrong way
+a How can a computer work out 9 − 5 by adding? || Add the two's complement of 5 to 9 || Add 5 to the two's complement of 9 || Add 5 to 9 and shift the result left || Add the sign and magnitude of 5 to 5
+r An arithmetic shift right by 1 is done on 0000 0001. What is the result? || 0, which is an underflow || 2, which is an overflow || −1, which is a sign error || 1, as nothing can change
+wa 4 Show how to work out 0010 1101 − 0001 0010 with two's complement. || Flips the bits of 0001 0010 to get 1110 1101; adds 1 to get 1110 1110; adds 0010 1101 and 1110 1110; ignores the last carry to get 0001 1011 (27)
+p 1 Show Show how −92 is stored in 8-bit two's complement. || 1010 0100
+p 3 Convert Copy and complete the table.¦¦Denary 75: binary ____¦Binary 1110 0010: hexadecimal ____¦Hexadecimal 3C: denary ____ || 0100 1011; E2; 60
+p 2 State An 8-bit register holds 0110 0000. An arithmetic shift left of one place is carried out.¦¦State the result and name the error that has happened. || 1100 0000; overflow, because the sign has changed and 192 is too large for 8-bit two's complement
+r The 8-bit two's complement number 11110000 has an arithmetic shift right of 2 places. What is the result? || 11111100 || 00111100 || 11000000 || 01111000

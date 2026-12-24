@@ -1,0 +1,14 @@
+g Which stage of compilation removes comments and spaces? || Lexical analysis || Syntax analysis || Semantic analysis || Code generation
+g What is a truncation error? || One caused by cutting off digits || One caused by a missing bracket || One caused by a missing library || One caused by a loop that never ends
+a What does syntax analysis check? || That the tokens follow the rules of the language || That the program gives the right answer || That the program uses very little memory || That the comments explain the code well
+a What does semantic analysis check? || That the data types match the operations || That the spaces and comments are removed || That the machine code is in the right order || That the user has typed a valid password
+a What happens in the code generation stage? || Machine code is produced || Comments are removed || Tokens are created || Errors are fixed by the user
+a What is a linking error? || One caused when a library or module cannot be found || One caused when a number is rounded too early || One caused when a user types in the wrong data || One caused when two variables have the same value
+a What does code optimisation do? || Makes the program run faster or use less memory || Adds comments to make the program clearer || Finds every logic error in the program || Turns the program back into source code
+r 2 ÷ 3 is stored as 0.67 and then multiplied by 300 to give 201. What type of error is this? || A rounding error || A syntax error || A linking error || A run-time error
+r Which stage of compilation finds this error: total = "five" * 2.5, when both types are fixed? || Semantic analysis || Lexical analysis || Code optimisation || Code generation
+wa 4 Name the stages of compilation in order, up to code generation, and say what the first one does. || Lexical analysis; syntax analysis; semantic analysis, then code generation; lexical analysis removes comments and spaces and turns the code into tokens
+wr 6 Explain the difference between a compiler, an interpreter and an assembler. || A compiler translates the whole program; and makes a file that runs without the source code; an interpreter translates and runs one line at a time; and stops when it finds an error; an assembler changes assembly language; into machine code, one instruction for each mnemonic
+p 2 Describe Describe what an assembler does. || It translates assembly language (mnemonics); into machine code
+p 2 Describe Describe how an interpreter works. || It translates and runs one line at a time; it stops and reports the error when it finds one
+p 3 Identify Identify the type of error in each case.¦(a) A closing bracket is missing.¦(b) The program adds two numbers when it should subtract them.¦(c) The program tries to open a file that is not there. || (a) syntax error; (b) logical error; (c) run-time error

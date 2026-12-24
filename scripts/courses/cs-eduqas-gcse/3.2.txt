@@ -1,0 +1,12 @@
+g What does a web browser do? || Shows web pages on the user's device || Changes web addresses into IP addresses || Stops harmful data entering a network || Stores every web page on the internet
+g What does URL stand for? || Uniform resource locator || Universal routing link || User request line || Unified resource log
+a In https://www.school.org/maths/index.html, which part is the protocol? || https || www.school.org || maths || index.html
+a In https://www.school.org/maths/index.html, which part is the domain name? || www.school.org || https || maths || index.html
+a What is network forensics? || Watching and studying network traffic to find attacks || Guessing every password until one of them works || Making a copy of the network in case it breaks || Training staff to spot fake emails and phone calls
+a Which of these is double authentication? || A password and a code sent to a phone || Two different passwords || A username and a password || A password typed in twice
+r The DNS server used by a computer does not know a domain name. What happens next? || It asks other DNS servers for the address || It tells the browser that the site is unsafe || It makes a new IP address for the domain || It sends the user to a site with a similar name
+r A login box accepts text that changes a database command. Which attack is this? || SQL injection || Phishing || Denial of service || Brute force
+wa 4 Explain what each part of this address shows: https://www.shop.co.uk/toys/list.html || https is the protocol, which encrypts the data; www.shop.co.uk is the domain name of the web server; toys is the folder; list.html is the page or file
+wr 6 Explain how a web address typed into a browser is turned into a web page on the screen. || The browser checks its own store (cache) for the address; it asks a DNS server; if that server does not know, it asks another DNS server higher up; the IP address is sent back to the browser; the browser sends a request to the web server at that IP address; the server sends the page back and the browser shows it
+p 4 Describe A bank pays a company to carry out penetration testing.¦¦Describe what this means and how it helps the bank. || The testers have permission; they try to break in as an attacker would; they report the weak points that they find; the bank can fix them before a real attack
+p 3 Describe Describe how double authentication protects an account. || The user gives two different kinds of proof; such as a password and a code sent to their phone; an attacker who steals the password still cannot log in

@@ -1,0 +1,5 @@
+g Which part of the CPU decodes instructions and controls the other parts? || Control unit || Accumulator || Main memory || Cache memory
+a Which register holds the result of a calculation from the ALU? || Accumulator (ACC) || Program counter (PC) || Memory address register (MAR) || Current instruction register (CIR)
+r A CPU has more cores than another but the same clock speed. When will it NOT be faster? || When the program cannot be split into parts || When several programs are running at once || When the program needs a lot of calculations || When the computer has a dedicated graphics card
+wg 2 Choose two registers in the CPU and give the purpose of each one. || PC: holds the address of the next instruction; MAR: holds the address in memory being read or written; any correct register with its purpose earns 1 mark
+p 2 Describe Describe the purpose of the CPU. || It fetches, decodes and carries out instructions; it does arithmetic and logical operations; it controls the other parts of the computer

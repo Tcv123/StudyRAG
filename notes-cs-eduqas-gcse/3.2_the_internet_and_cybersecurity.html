@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.2 — The Internet & Cybersecurity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 The Internet & Cybersecurity</h1>
+<p class="spec-ref">Eduqas GCSE Computer Science (C500) &mdash; Component 1: Understanding Computer Science</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to explain how web pages reach your screen, describe the threats to computer systems, and choose ways to protect them.</p>
+
+<h2>1. Finding a web page</h2>
+
+<div class="definition">
+    <strong>DNS</strong> (Domain Name System) turns the name of a website into its IP address.
+</div>
+
+<ol>
+    <li>You type a URL into the browser.</li>
+    <li>The browser asks a DNS server for the IP address of that domain name.</li>
+    <li>If the server does not know, it asks another DNS server.</li>
+    <li>The IP address is sent back to the browser.</li>
+    <li>The browser asks the web server at that address for the page.</li>
+    <li>The web server sends the page, and the browser shows it.</li>
+</ol>
+
+<div class="exam-tip">DNS questions can carry six marks. Write the steps in order, and say what happens when the first DNS server does not know the address.</div>
+
+<h3>The URL &mdash; Anatomy</h3>
+
+<p>A URL (Uniform Resource Locator) is the full address of a resource on the web. For example:</p>
+
+<pre>https://www.example.co.uk:443/path/page.html</pre>
+
+<ul>
+    <li><code>https</code> &mdash; the <em>scheme/protocol</em> used to fetch the resource.</li>
+    <li><code>www.example.co.uk</code> &mdash; the <em>domain name</em>, which DNS translates into an IP address.</li>
+    <li><code>443</code> &mdash; the <em>port number</em> on the server (443 is the default for HTTPS, so is usually omitted).</li>
+    <li><code>/path/page.html</code> &mdash; the <em>path</em> telling the server which file or resource to return.</li>
+</ul>
+
+<p>When you type a URL, DNS handles only the domain part. The rest is used by HTTP/HTTPS once your browser has opened the connection.</p>
+
+<h2>2. Forms of Attack</h2>
+
+<p>Attacks can be broadly categorised into <strong>social engineering</strong> (exploiting human psychology) and <strong>technical attacks</strong> (exploiting software/hardware vulnerabilities). Many attacks combine both.</p>
+
+<h3>Malware</h3>
+<div class="definition">
+    <strong>Malware</strong> (malicious software) is any software intentionally designed to cause damage, steal data, or gain unauthorised access. It is installed without the user's informed consent, typically via email attachments, infected downloads, compromised websites, or infected USB drives.
+</div>
+
+<table>
+    <tr><th>Type</th><th>How It Works</th><th>Key Characteristic</th></tr>
+    <tr><td><strong>Virus</strong></td><td>Attaches itself to a legitimate file or program. When the infected file is opened/executed, the virus activates and can copy itself to other files.</td><td>Requires <strong>user action</strong> to spread (e.g., opening an infected file). Cannot spread on its own.</td></tr>
+    <tr><td><strong>Worm</strong></td><td>Self-replicating malware that spreads across networks <strong>without any user action</strong>. Exploits vulnerabilities in operating systems or network services.</td><td>Spreads <strong>automatically</strong> across networks. Can consume bandwidth and system resources even without a payload.</td></tr>
+    <tr><td><strong>Trojan</strong></td><td>Disguised as legitimate, useful software (a game, utility, or update). Once installed, it performs hidden malicious actions in the background.</td><td><strong>Does not self-replicate</strong> &mdash; relies on tricking users into installing it. Named after the Trojan Horse from Greek mythology.</td></tr>
+    <tr><td><strong>Spyware</strong></td><td>Secretly monitors user activity: keystrokes (keylogger), browsing history, screenshots, webcam, microphone. Sends collected data to the attacker.</td><td>Designed to be <strong>invisible</strong> to the user. Can capture passwords, credit card numbers, and private communications.</td></tr>
+    <tr><td><strong>Ransomware</strong></td><td>Encrypts the victim's files with a strong encryption key, then displays a ransom demand (typically in cryptocurrency) for the decryption key.</td><td>Files are <strong>irrecoverable without the key</strong> (or a backup). Paying the ransom does not guarantee decryption. Prevention and backups are the only reliable defences.</td></tr>
+    <tr><td><strong>Adware</strong></td><td>Displays unwanted advertisements, pop-ups, and redirects browser to advertising sites. May track browsing habits for targeted advertising.</td><td>More annoying than destructive, but can slow systems and sometimes bundle more dangerous malware.</td></tr>
+</table>
+
+<p><strong>Impact of malware:</strong> Corrupt or delete files; steal personal data (passwords, banking details, identity information); give the attacker remote control of the system; encrypt files for ransom; slow down the system; use the computer as part of a <strong>botnet</strong> (network of compromised computers controlled remotely for DDoS attacks or spam); damage hardware (in rare cases, e.g., Stuxnet targeting industrial control systems).</p>
+
+<h3>Phishing</h3>
+<div class="definition">
+    <strong>Phishing</strong> is a social engineering attack where fraudulent emails, texts (smishing), phone calls (vishing), or fake websites <strong>impersonate legitimate organisations</strong> to trick users into revealing sensitive information. It exploits <strong>human trust</strong> rather than technical vulnerabilities.
+</div>
+
+<p><strong>How phishing works:</strong></p>
+<ol>
+    <li>The attacker creates a convincing fake email or website that closely mimics a trusted organisation (bank, HMRC, Amazon, a social media platform).</li>
+    <li>The message creates <strong>urgency</strong> ("Your account will be suspended!", "Unusual activity detected!") or <strong>opportunity</strong> ("You've won a prize!") to pressure quick action.</li>
+    <li>A link directs the victim to a fake website that looks identical to the real one.</li>
+    <li>The victim enters their credentials, credit card details, or personal information, which are captured by the attacker.</li>
+    <li>The attacker uses the stolen information for identity theft, financial fraud, or account takeover.</li>
+</ol>
+
+<p><strong>Spear phishing</strong> is a targeted variant that uses personal details (from social media, data breaches, or company websites) to craft highly personalised, convincing messages aimed at specific individuals. Much harder to detect because the message appears to come from someone the victim knows.</p>
+
+<p><strong>How to spot phishing:</strong> Generic greetings ("Dear Customer"); urgency/threats; spelling and grammar errors; mismatched URLs (hover over links before clicking); requests for sensitive information; unexpected attachments; sender email address that does not match the claimed organisation.</p>
+
+<h3>Brute-Force Attack</h3>
+<div class="definition">
+    A <strong>brute-force attack</strong> uses automated software to <strong>systematically try every possible password combination</strong> until the correct one is found. Given enough time and computing power, any password can theoretically be cracked &mdash; the question is whether it takes seconds or centuries.
+</div>
+
+<p><strong>Variations of brute-force attacks:</strong></p>
+<ul>
+    <li><strong>Pure brute force</strong> &mdash; tries every possible combination of characters. Effective against short passwords but impractical for long ones.</li>
+    <li><strong>Dictionary attack</strong> &mdash; tries common words, phrases, and known passwords from leaked databases. Much faster than pure brute force because most people choose predictable passwords.</li>
+    <li><strong>Credential stuffing</strong> &mdash; uses username/password pairs leaked from other data breaches, testing them against different services. Works because many people reuse passwords across sites.</li>
+</ul>
+
+<pre>
+Password strength comparison:
+  4-digit PIN:         10,000 combinations        → cracked in seconds
+  6-char lowercase:    308 million combinations    → cracked in minutes
+  8-char mixed case + digits: 218 trillion combinations    → cracked in hours
+  12-char mixed+symbols: 476 sextillion combinations → cracked in years
+  16-char mixed+symbols: practically unbreakable by brute force
+
+Key insight: each additional character MULTIPLIES the number of
+combinations. A 16-character password is not twice as strong as
+8 characters — it is billions of times stronger.
+</pre>
+
+<h3>Denial of Service (DoS / DDoS)</h3>
+<div class="definition">
+    A <strong>Denial of Service (DoS)</strong> attack floods a server with so many fake requests that it cannot respond to genuine users, effectively taking the service offline. A <strong>Distributed DoS (DDoS)</strong> attack uses a <strong>botnet</strong> &mdash; thousands or millions of compromised computers &mdash; to generate the flood from many sources simultaneously, making it much harder to block.
+</div>
+
+<p><strong>How a DDoS attack works:</strong></p>
+<ol>
+    <li>The attacker infects thousands of computers with malware, creating a <strong>botnet</strong> (the owners of these computers usually do not know they are compromised).</li>
+    <li>The attacker sends a command to all botnet machines simultaneously.</li>
+    <li>Every botnet machine sends floods of requests to the target server.</li>
+    <li>The target server is overwhelmed &mdash; it cannot distinguish fake requests from legitimate ones.</li>
+    <li>Genuine users receive timeout errors or extremely slow responses. The service is effectively offline.</li>
+</ol>
+
+<p><strong>Impact:</strong> Financial losses (e-commerce sites losing sales); reputational damage; disruption to critical services; used for extortion, competitive sabotage, or as a distraction while another attack occurs simultaneously.</p>
+
+<p><strong>Why DDoS is hard to stop:</strong> The attack comes from thousands of different IP addresses (each a real compromised computer), so you cannot simply block one source. The traffic looks similar to legitimate requests, making filtering difficult.</p>
+
+<h3>Data Interception (Man-in-the-Middle)</h3>
+<div class="definition">
+    In a <strong>man-in-the-middle (MITM) attack</strong>, an attacker secretly <strong>intercepts data travelling between two parties</strong> on a network. The attacker can read, modify, or inject data without either party knowing. Both sides believe they are communicating directly with each other.
+</div>
+
+<p><strong>Common scenarios:</strong></p>
+<ul>
+    <li><strong>Unsecured public Wi-Fi</strong> &mdash; an attacker on the same open Wi-Fi network (coffee shop, airport) can intercept unencrypted traffic between your device and the router.</li>
+    <li><strong>ARP spoofing</strong> &mdash; the attacker tricks devices on a LAN into sending traffic through their machine by poisoning the ARP table (associating their MAC address with the router's IP).</li>
+    <li><strong>Fake Wi-Fi hotspot</strong> &mdash; the attacker sets up a rogue access point with a legitimate-sounding name (e.g., "Airport_Free_WiFi"). Users connect, and all their traffic flows through the attacker's device.</li>
+</ul>
+
+<p><strong>Prevention:</strong> Use HTTPS (encrypted); use a VPN on public Wi-Fi; verify SSL certificates; avoid entering sensitive data on unsecured networks.</p>
+
+<h3>SQL Injection</h3>
+<div class="definition">
+    <strong>SQL injection</strong> is an attack where malicious SQL code is entered into a web form input field (e.g., login form, search box). If the web application does not properly <strong>sanitise</strong> (validate and escape) user input, the malicious SQL is executed directly by the database server, potentially giving the attacker full access to the database.
+</div>
+
+<p><strong>How SQL injection works &mdash; step by step:</strong></p>
+<pre>
+-- The web application has a login form. When the user submits their
+-- username and password, the application constructs an SQL query:
+
+SELECT * FROM Users WHERE username='[input]' AND password='[input]';
+
+-- Normal login: user enters username "admin" and password "pa55word"
+SELECT * FROM Users WHERE username='admin' AND password='pa55word';
+-- This returns the admin row only if the password matches. Correct behaviour.
+
+-- SQL INJECTION: attacker enters password: ' OR '1'='1
+SELECT * FROM Users WHERE username='admin' AND password='' OR '1'='1';
+
+-- Breaking this down:
+--   password=''         → this is false (empty string is wrong password)
+--   OR '1'='1'          → this is ALWAYS TRUE
+--   False OR True       → the WHERE clause evaluates to TRUE
+-- Result: the attacker is logged in as admin WITHOUT knowing the password!
+
+-- Even worse: attacker enters:  '; DROP TABLE Users; --
+SELECT * FROM Users WHERE username='admin' AND password=''; DROP TABLE Users; --';
+-- This DELETES the entire Users table from the database!
+-- The -- is a comment that ignores everything after it.
+</pre>
+
+<p><strong>Prevention &mdash; parameterised queries (prepared statements):</strong></p>
+<pre>
+-- VULNERABLE code (string concatenation — NEVER do this):
+query = "SELECT * FROM Users WHERE username='" + username + "'"
+
+-- SAFE code (parameterised query — ALWAYS do this):
+query = "SELECT * FROM Users WHERE username=? AND password=?"
+-- The ? placeholders ensure user input is ALWAYS treated as DATA,
+-- never as executable SQL code. Even if the user enters SQL syntax,
+-- it is treated as a literal string, not as part of the query.
+
+# Python example using parameterised query:
+cursor.execute("SELECT * FROM Users WHERE username=? AND password=?",
+               (username, password))
+</pre>
+
+<div class="exam-tip">For each threat, the exam expects you to explain <strong>HOW it works</strong> (the mechanism) AND its <strong>purpose/impact</strong> (what the attacker gains) &mdash; these are separate marks. For SQL injection specifically, be able to give a concrete example of the malicious input (e.g., <code>' OR '1'='1</code>) and explain how parameterised queries prevent it by treating input as data rather than executable code. A common mistake is confusing social engineering attacks (phishing &mdash; exploits humans) with technical attacks (SQL injection &mdash; exploits software).</div>
+
+<h2>3. Social Engineering</h2>
+
+<div class="definition">
+    <strong>Social engineering</strong> is any attack that manipulates <em>people</em> into breaking normal security procedures, rather than attacking the technology directly. Instead of trying to guess a password or crack encryption, the attacker persuades the user to hand the password over.
+</div>
+
+<p>Social engineering is the most successful category of attack in the real world, for one simple reason: <strong>people are easier to fool than computers are to break</strong>. A modern firewall, a strong encryption algorithm and a fully patched operating system can be bypassed in seconds by an employee who enters their password into a fake login page because an email told them to.</p>
+
+<p>Social engineering exploits predictable human behaviour:</p>
+
+<ul>
+    <li><strong>Authority.</strong> People do what they are told by an apparent manager, IT helpdesk, police officer or bank.</li>
+    <li><strong>Urgency.</strong> Under time pressure, people skip the usual checks (&ldquo;your account will be locked in 24 hours&rdquo;).</li>
+    <li><strong>Fear.</strong> A threatening message (fines, account suspension, legal trouble) panics people into complying.</li>
+    <li><strong>Trust / familiarity.</strong> A message that appears to come from a colleague, friend or supplier is rarely questioned.</li>
+    <li><strong>Helpfulness.</strong> Staff trained to be polite and helpful will hold a door open, read out an account number, or reset a password for a &ldquo;colleague&rdquo;.</li>
+    <li><strong>Reward.</strong> The promise of a prize, refund, gift card, or &ldquo;free&rdquo; thing is a classic lure.</li>
+</ul>
+
+<h3>Blagging (Pretexting)</h3>
+
+<div class="definition">
+    <strong>Blagging</strong> (also called <em>pretexting</em>) is a social-engineering attack in which the attacker <em>invents a scenario (a pretext)</em> to persuade the victim to reveal information or perform an action. It is usually carried out in person or by phone.
+</div>
+
+<p>A classic example: an attacker phones a company switchboard, claims to be &ldquo;Tom from head-office IT,&rdquo; and says he needs the receptionist&rsquo;s network password to fix a critical server fault before the director&rsquo;s meeting in 10 minutes. The pretext combines <em>authority</em> (IT, head office), <em>urgency</em> (10 minutes) and <em>fear</em> (the director will be angry). Well-trained staff refuse; untrained staff often hand the password over.</p>
+
+<p>Another example: an attacker calls a bank impersonating a customer, claims to have lost their card, and uses publicly available details (birthday from social media, address from the electoral roll) to answer the security questions and have a replacement card posted to a new address under their control.</p>
+
+<h3>Phishing</h3>
+
+<div class="definition">
+    <strong>Phishing</strong> is a social-engineering attack in which the attacker sends a <em>fraudulent message</em> (typically an email, but also SMS, messaging apps or phone calls) pretending to be from a trusted organisation, tricking the victim into clicking a link, opening an attachment, or revealing credentials.
+</div>
+
+<p>Phishing is by far the most common first stage of a real-world cyber attack. The attacker casts a wide net: millions of emails sent pretending to be from a bank, HMRC, Amazon, Microsoft 365, PayPal or similar. Even a tiny click-through rate (0.1%) yields thousands of victims.</p>
+
+<h4>A Typical Phishing Email</h4>
+
+<p>The message pretends to be from &ldquo;Barclays Security&rdquo;, warns that the victim&rsquo;s account has been locked, and provides a link: <code>https://barclays-secure-login.co.uk/verify</code>. The link <em>looks</em> like Barclays but actually leads to a domain controlled by the attacker. The page is a pixel-perfect copy of the real login form; when the victim types their username and password, the attacker records them and uses them to log in to the real bank.</p>
+
+
+<svg viewBox="0 0 720 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e40af">Phishing Attack Flow</text>
+  <text x="360" y="40" text-anchor="middle" font-size="11" fill="#6b7280">Attacker sends fake email &rarr; user clicks link &rarr; enters credentials into fake site &rarr; attacker logs in to the real service.</text>
+
+  
+  <g>
+    <rect x="30" y="70" width="120" height="70" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <text x="90" y="100" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">ATTACKER</text>
+    <text x="90" y="120" text-anchor="middle" font-size="11" fill="#7f1d1d">sends forged</text>
+    <text x="90" y="134" text-anchor="middle" font-size="11" fill="#7f1d1d">email</text>
+  </g>
+
+  
+  <g>
+    <rect x="220" y="70" width="140" height="70" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="290" y="95" text-anchor="middle" font-size="12" font-weight="bold" fill="#92400e">FAKE EMAIL</text>
+    <text x="290" y="112" text-anchor="middle" font-size="10" fill="#92400e">"Your account is</text>
+    <text x="290" y="126" text-anchor="middle" font-size="10" fill="#92400e">locked - click here"</text>
+  </g>
+
+  
+  <g>
+    <rect x="430" y="70" width="120" height="70" rx="8" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+    <text x="490" y="100" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a5f">USER</text>
+    <text x="490" y="120" text-anchor="middle" font-size="11" fill="#1e3a5f">reads email,</text>
+    <text x="490" y="134" text-anchor="middle" font-size="11" fill="#1e3a5f">clicks link</text>
+  </g>
+
+  
+  <g stroke="#1e3a5f" stroke-width="2" fill="none">
+    <line x1="150" y1="105" x2="215" y2="105"/>
+    <polygon points="215,105 209,101 209,109" fill="#1e3a5f"/>
+    <line x1="360" y1="105" x2="425" y2="105"/>
+    <polygon points="425,105 419,101 419,109" fill="#1e3a5f"/>
+  </g>
+
+  
+  <g>
+    <rect x="430" y="200" width="200" height="80" rx="8" fill="#fde2e2" stroke="#b91c1c" stroke-width="2"/>
+    <text x="530" y="224" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">FAKE LOGIN PAGE</text>
+    <text x="530" y="244" text-anchor="middle" font-size="10" fill="#7f1d1d">barclays-secure-login.co.uk</text>
+    <text x="530" y="260" text-anchor="middle" font-size="10" fill="#7f1d1d">(looks real; owned by attacker)</text>
+    <text x="530" y="274" text-anchor="middle" font-size="10" fill="#7f1d1d">user enters username + password</text>
+  </g>
+
+  
+  <g stroke="#1e3a5f" stroke-width="2" fill="none">
+    <line x1="490" y1="140" x2="490" y2="195"/>
+    <polygon points="490,200 486,192 494,192" fill="#1e3a5f"/>
+  </g>
+
+  
+  <path d="M 430 260 Q 250 260 90 150" stroke="#b91c1c" stroke-width="2" fill="none" stroke-dasharray="6,4"/>
+  <polygon points="90,150 94,142 102,146" fill="#b91c1c"/>
+  <text x="250" y="230" font-size="10" fill="#b91c1c" font-weight="bold">credentials sent to attacker</text>
+
+  
+  <g>
+    <rect x="260" y="340" width="200" height="80" rx="8" fill="#d1fae5" stroke="#065f46" stroke-width="2"/>
+    <text x="360" y="364" text-anchor="middle" font-size="12" font-weight="bold" fill="#065f46">REAL BANK</text>
+    <text x="360" y="384" text-anchor="middle" font-size="10" fill="#065f46">barclays.co.uk</text>
+    <text x="360" y="400" text-anchor="middle" font-size="10" fill="#065f46">attacker logs in with stolen</text>
+    <text x="360" y="414" text-anchor="middle" font-size="10" fill="#065f46">credentials &rarr; drains account</text>
+  </g>
+
+  
+  <path d="M 90 145 Q 90 400 255 380" stroke="#b91c1c" stroke-width="2" fill="none"/>
+  <polygon points="255,380 248,376 250,384" fill="#b91c1c"/>
+  <text x="70" y="300" font-size="10" fill="#b91c1c" font-weight="bold" transform="rotate(-90 70 300)">attacker logs in</text>
+</svg>
+
+<h4>Tell-tale Signs of a Phishing Email</h4>
+
+<ul>
+    <li><strong>Generic greeting</strong> (&ldquo;Dear customer&rdquo;) rather than your actual name.</li>
+    <li><strong>Spelling and grammar errors</strong> &mdash; professional organisations proof-read their messages.</li>
+    <li><strong>Urgent or threatening tone</strong> pushing you to act immediately (&ldquo;your account will be closed in 24 hours&rdquo;).</li>
+    <li><strong>Suspicious sender address</strong> &mdash; <code>security@barclays-online.co</code> is not Barclays; the real domain is <code>barclays.co.uk</code>.</li>
+    <li><strong>Suspicious links</strong> &mdash; hover over the link; the text and the actual URL do not match.</li>
+    <li><strong>Unexpected attachments</strong>, especially <code>.zip</code>, <code>.exe</code>, <code>.js</code>, or macro-enabled Office documents.</li>
+    <li><strong>Request for sensitive information</strong> (passwords, PINs, card numbers) that a real bank would never ask for by email.</li>
+</ul>
+
+<h4>Spear-Phishing</h4>
+
+<p><strong>Spear-phishing</strong> is a <em>targeted</em> phishing attack. Instead of millions of generic emails, the attacker researches one individual or small group and crafts a message just for them. A finance clerk at a law firm might receive an email that appears to come from a named senior partner they know, referencing a real client, and asking them to approve a bank transfer &ldquo;urgently, before the deal closes.&rdquo; Spear-phishing is harder to spot because the details check out; it is used heavily in attacks on wealthy individuals, senior executives (&ldquo;whaling&rdquo;) and government staff.</p>
+
+<h3>Shouldering (Shoulder Surfing)</h3>
+
+<div class="definition">
+    <strong>Shouldering</strong> (or <em>shoulder surfing</em>) is observing a person&rsquo;s screen or keyboard from nearby, in order to read a password, PIN, or confidential information as they type it.
+</div>
+
+<p>Examples: someone standing behind you at a cash machine reading your PIN as you key it in; a commuter glancing at your laptop on a train and photographing the document on your screen; a CCTV camera positioned to see a checkout operator&rsquo;s login. Low-tech, but very effective. Defences include PIN shields on keypads, privacy screens on monitors, situational awareness (don&rsquo;t type passwords in public view), and multi-factor authentication (a stolen password alone is not enough).</p>
+
+<h2>4. Other threats to know</h2>
+
+<ul>
+    <li><strong>Worm:</strong> malware that copies itself across a network without help from a user.</li>
+    <li><strong>Spyware:</strong> software that records what a user does, such as the keys pressed.</li>
+    <li><strong>Dictionary attack:</strong> tries words from a list as passwords.</li>
+    <li><strong>Buffer overflow:</strong> a program is given more data than it has room for, so nearby memory is changed.</li>
+    <li><strong>Human error:</strong> such as losing a laptop or using a weak password.</li>
+</ul>
+
+<h2>5. Penetration testing</h2>
+
+<div class="definition">
+    <strong>Penetration testing</strong> means attacking a system <strong>with permission</strong> to find its weaknesses before criminals do.
+</div>
+
+<ol>
+    <li>The owner agrees what may be tested.</li>
+    <li>The testers try to break in, using the same tools as real attackers.</li>
+    <li>They write a report listing each weakness and how serious it is.</li>
+    <li>The owner fixes the problems, and the system is tested again.</li>
+</ol>
+
+<p>The testers may start with no information, like an outsider, or with a user's login, like a dishonest member of staff.</p>
+
+<h2>6. Access control</h2>
+
+<div class="definition">
+    <strong>Access control</strong> decides who can use a system, and what each person can do.
+</div>
+
+<ul>
+    <li><strong>Authentication</strong> checks who the user is, with a password, fingerprint or code sent to a phone.</li>
+    <li><strong>Permissions</strong> decide what they can do: no access, read only, or read and write.</li>
+    <li>Give people only what they need for their job. A receptionist may see appointments but not medical notes.</li>
+</ul>
+
+<p>If an account is stolen, the attacker can only reach what that account can reach.</p>
+
+<h2>7. Firewalls</h2>
+
+<div class="definition">
+    A <strong>firewall</strong> checks the data that enters and leaves a network and blocks anything that breaks its rules.
+</div>
+
+<ul>
+    <li>It can block certain addresses, programs or websites.</li>
+    <li>It can be hardware, software or both.</li>
+    <li>It does <strong>not</strong> stop a user who opens a harmful attachment, or someone with a stolen password.</li>
+</ul>
+
+<h2>8. More ways to protect a system</h2>
+
+<table>
+    <tr><th>Method</th><th>How it helps</th></tr>
+    <tr><td><strong>Encryption</strong></td><td>Data that is stolen cannot be read without the key</td></tr>
+    <tr><td><strong>Strong passwords</strong></td><td>They take much longer to guess</td></tr>
+    <tr><td><strong>Two-factor authentication</strong></td><td>A stolen password is not enough to log in</td></tr>
+    <tr><td><strong>Biometrics</strong></td><td>A fingerprint or face is hard to copy</td></tr>
+    <tr><td><strong>Anti-virus software</strong></td><td>Finds and removes malware, if it is kept up to date</td></tr>
+    <tr><td><strong>Backups</strong></td><td>Data can be put back after an attack or a fault</td></tr>
+    <tr><td><strong>Network policies</strong></td><td>Rules tell staff what they can and cannot do</td></tr>
+    <tr><td><strong>Secure design</strong></td><td>Programs check the data that is typed in, so attacks such as SQL injection fail</td></tr>
+</table>
+
+<h2>9. Cookies</h2>
+
+<div class="definition">
+    A <strong>cookie</strong> is a small file that a website stores on your computer. The site can read it when you come back.
+</div>
+
+<p>Cookies can keep you logged in or remember a shopping basket. They can also track which pages you visit, so some people see them as a risk to privacy.</p>
+
+<h2>10. Backup and recovery</h2>
+
+<div class="definition">
+    A <strong>backup</strong> is a copy of data kept in case the original is lost. A <strong>recovery procedure</strong> says how to get everything working again.
+</div>
+
+<table>
+    <tr><th>Decision</th><th>Good practice</th></tr>
+    <tr><td><strong>What</strong> to copy</td><td>Everything that could not be replaced</td></tr>
+    <tr><td><strong>How often</strong></td><td>Daily, or more often for a busy business</td></tr>
+    <tr><td><strong>Where</strong> to keep it</td><td>In a different building or online, and not left connected to the network</td></tr>
+    <tr><td><strong>Testing</strong></td><td>Practise restoring the files, to be sure that the backup works</td></tr>
+</table>
+
+<table>
+    <tr><th></th><th>Full backup</th><th>Incremental backup</th></tr>
+    <tr><td>What is copied</td><td>Everything</td><td>Only what has changed since the last backup</td></tr>
+    <tr><td>Time to make</td><td>Long</td><td>Short</td></tr>
+    <tr><td>Time to restore</td><td>Short</td><td>Longer, because several copies are needed</td></tr>
+</table>
+
+<div class="exam-tip">Backups are the best answer to <strong>ransomware</strong>. The business can restore its files and does not have to pay. But if the backup was connected at the time, it may have been encrypted as well.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What does a DNS server do?</li>
+    <li>How is a worm different from a virus?</li>
+    <li>Give two ways to stop a brute force attack.</li>
+    <li>Why does encryption not stop data from being stolen?</li>
+</ul>
+
+</div>
+</body>
+</html>

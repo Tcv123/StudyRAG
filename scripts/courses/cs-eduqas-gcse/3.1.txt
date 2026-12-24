@@ -1,0 +1,17 @@
+g How many layers does the OSI model have? || 7 || 4 || 5 || 3
+g Which is the lowest layer of the OSI model? || Physical || Network || Session || Data link
+g What does a network interface card (NIC) do? || Connects a device to a network || Stores web pages for a network || Checks files for harmful software || Shares one printer with many users
+g What does a bridge do? || Joins two parts of a network together || Turns a domain name into an address || Blocks messages from unknown users || Stores the emails of every user
+a Which OSI layer deals with addressing and routing? || Network || Physical || Presentation || Session
+a Which OSI layer translates, compresses and encrypts data? || Presentation || Application || Transport || Data link
+a In a ring topology, what happens if one cable breaks? || The whole network can stop working || Only one device loses its connection || The data moves to the central switch || Nothing changes, as every device is linked
+a What is a checksum in a packet used for? || To see if the data changed on the way || To choose the fastest route to take || To hide the data from other users || To count how many users are online
+a Why do networks use agreed standards? || So that equipment from different makers can work together || So that every network has the same number of users || So that only one company can sell network equipment || So that messages never need to be split into packets
+r How is the lowest-cost route across a network chosen? || By the shortest path with the fastest nodes || By the path with the most devices on it || By the path that was used for the first packet || By the path with the cheapest cables to buy
+r Packets of one file arrive in the wrong order. What lets the file be rebuilt? || The reassembly information in each packet || The checksum at the end of each packet || The source address at the start of each packet || The type of cable that each packet used
+r Why is the OSI model split into layers? || One layer can change without changing the others || Every layer can do the job of any other layer || Data has to pass through only one of the layers || Each layer is made by a different company by law
+wg 2 State what is meant by packet switching. || Data is split into packets; each packet can take its own route and they are put back together at the end
+wa 4 List four things that a TCP/IP packet contains. || Source address; destination address; the data; reassembly information, such as its place in the order; tracking information; a checksum (any four)
+wr 6 A small company has ten computers in one office. Compare a star network with a bus network for the company, and recommend one. || Star: each device has its own cable to a switch; one broken cable affects one device only; faster, because there are fewer collisions; needs more cable and a switch, so it costs more; Bus: one main cable, so it is cheap; if the main cable fails, the whole network stops; it slows down as more devices send data; recommends the star with a reason
+p 3 Name Here are the seven layers of the OSI model from top to bottom, with three missing.¦¦(a) ____, Presentation, Session, (b) ____, Network, (c) ____, Physical¦¦Name the missing layers. || (a) Application; (b) Transport; (c) Data link
+p 4 Describe Describe the purpose of these layers of the OSI model.¦(a) Physical¦(b) Network || (a) sends raw bits; along cables or by radio signals; (b) gives packets an address; and routes them between networks
