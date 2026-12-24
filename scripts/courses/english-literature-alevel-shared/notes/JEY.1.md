@@ -23,6 +23,15 @@ A poor, plain orphan tells us her life, and refuses, again and again, to be trea
 - **Blanche Ingram.** Beautiful and scornful. She wants Rochester's money.
 - **Mr Brocklehurst.** Preaches plainness while his own family wears velvet and fur.
 
+## Moments to know well
+
+1. **The red-room.** Ten-year-old Jane is locked in the room where her uncle died. "Unjust!", says her reason. She faints.
+2. **The lane.** A horse slips on ice. The proud stranger has to lean on the governess's shoulder.
+3. **The garden.** Jane, believing that he will marry Blanche, says that she has "as much soul as you". He proposes. That night lightning splits the tree.
+4. **The church.** A lawyer says that there is a living wife. Rochester takes everyone upstairs to look at her.
+5. **The refusal.** He begs. Nobody in the world would be hurt. She answers, "I care for myself", and leaves before dawn.
+6. **The voice.** On the point of agreeing to marry St John, she hears Rochester call her name across the moors.
+
 ## Structure
 
 - **First person, looking back.** The older Jane arranges the story, and can turn to speak to us: "Reader, I married him."

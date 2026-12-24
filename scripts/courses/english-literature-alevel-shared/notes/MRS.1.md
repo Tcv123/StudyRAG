@@ -26,6 +26,14 @@ A woman goes out to buy flowers. That night she gives a party. In between, a man
 | **Holmes** and **Bradshaw** | Medicine as bullying |
 | **Miss Kilman** | Poor, wronged, bitter. She wants Elizabeth |
 
+## Moments to know well
+
+- **The kiss at Bourton.** Sally picks a flower and kisses Clarissa on the lips: "the most exquisite moment of her whole life". Peter interrupts it.
+- **The interview.** Sir William needs only two or three minutes to decide that Septimus must be taken away from his wife.
+- **The roses.** Richard walks home determined to say that he loves her. He holds her hand, and does not say it. She understands.
+- **The hat.** For a few minutes Septimus is funny and clever, and Rezia has her husband back. Then there are feet on the stairs.
+- **The old lady.** Alone at the window, Clarissa watches a neighbour go to bed. The clock strikes. "She felt glad that he had done it; thrown it away."
+
 ## Structure
 
 - **One day, no chapters.** The clocks strike. The past keeps flooding in.

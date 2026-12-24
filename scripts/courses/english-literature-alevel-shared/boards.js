@@ -58,6 +58,12 @@ const texts = {
   LAR: T('The Whitsun Weddings', 'Larkin', 'post', 'modern poetry', POET),
   DMT: T('Mean Time', 'Duffy', 'post', 'modern poetry', POET),
   FEM: T('Feminine Gospels', 'Duffy', 'post', 'modern poetry', POET),
+  HAR: T('Thomas Hardy', 'Hardy', 'post', 'modern poetry', POET),
+  TSE: T('T. S. Eliot', 'Eliot', 'post', 'modernist poetry', POET),
+  PLA: T('Sylvia Plath', 'Plath', 'post', 'modern poetry', POET),
+  HUG: T('Ted Hughes', 'Hughes', 'post', 'modern poetry', POET),
+  SKI: T('Skirrid Hill', 'Sheers', 'post', 'modern poetry', POET),
+  WAR: T('First World War Poetry', 'the poet', 'post', 'war writing', ['Up the Line to Death', 'Scars Upon My Heart and Critics']),
   UN: T('Unseen Texts', 'the writer', 'unseen', '', ['Unseen Poetry', 'Unseen Prose']),
 };
 const isPoetry = k => ['anthology', 'decade', 'pre', 'post'].includes(k);

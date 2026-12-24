@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas HUG.2 — Ted Hughes: Themes, Methods and Critics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7c3aed; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #5b21b6; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ede9fe; }
+        h3 { font-size: 1.15rem; color: #4c1d95; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f5f3ff; color: #5b21b6; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f5f3ff; border-left: 4px solid #7c3aed; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>HUG.2 Ted Hughes: Themes, Methods and Critics</h1>
+<p class="spec-ref">Eduqas A-level English Literature (A720) &mdash; Component 1, Section B: poetry post-1900</p>
+
+<h2>What this topic is about</h2>
+
+<p>Hughes once told schoolchildren that writing a poem is like <strong>capturing an animal</strong>: it must be alive when you have got it. This page covers his <strong>themes</strong>, his <strong>methods</strong>, his <strong>background</strong> and the <strong>critics</strong>.</p>
+
+<h2>1. Themes</h2>
+
+<table>
+    <tr><th>Theme</th><th>Poems</th><th>A starting idea</th></tr>
+    <tr><td><strong>Instinct and thought</strong></td><td>Thrushes, Hawk Roosting</td><td>Animals act. We hesitate</td></tr>
+    <tr><td><strong>Power</strong></td><td>Hawk Roosting, The Jaguar</td><td>Strength that owes nobody an explanation</td></tr>
+    <tr><td><strong>War</strong></td><td>Six Young Men, Bayonet Charge</td><td>The dead are closer than we think</td></tr>
+    <tr><td><strong>The sacred</strong></td><td>The Horses, The Thought-Fox</td><td>Holiness out of doors</td></tr>
+    <tr><td><strong>Creation</strong></td><td>The Thought-Fox, Full Moon and Little Frieda</td><td>Something arrives, and there is a word for it</td></tr>
+    <tr><td><strong>Survival</strong></td><td>November, Snowdrop, Crow</td><td>Hanging on is a kind of victory</td></tr>
+</table>
+
+<h2>2. Methods</h2>
+
+<ul>
+    <li><strong>Verbs with weight.</strong> Things stab, drum, grip and clench.</li>
+    <li><strong>Heavy stress and consonants.</strong> Hughes loved <strong>dialect</strong> and Old English. His lines push.</li>
+    <li><strong>Fused metaphors.</strong> A bird is steel. A flower is a small animal. A house is a boat.</li>
+    <li><strong>Voices.</strong> The hawk, the wodwo and Crow all speak or think for themselves.</li>
+    <li><strong>Free verse</strong> that moves with the animal: a careful fox, a sudden thrush.</li>
+    <li><strong>Myth.</strong> Not decoration, but a way of saying how large something feels.</li>
+</ul>
+
+<h2>3. Context</h2>
+
+<ul>
+    <li><strong>Mytholmroyd, Yorkshire.</strong> Mills, moors and chapels. His father was one of a handful in his regiment to come home from <strong>Gallipoli</strong>.</li>
+    <li><strong>Cambridge.</strong> He changed from English to <strong>archaeology and anthropology</strong>. He said that a burned fox had come to him in a dream and told him that the essays were destroying them.</li>
+    <li><strong>1957.</strong> <em>The Hawk in the Rain</em> seemed like a shout beside the quiet, ironic poems of <strong>the Movement</strong>, such as Larkin's.</li>
+    <li><strong>The Cold War.</strong> A generation that might be wiped out was drawn to poems about survival.</li>
+    <li><strong>Marriage to Sylvia Plath</strong>, 1956 to 1963. He edited her work and was criticised for it. His own account, <em>Birthday Letters</em>, came out in 1998.</li>
+    <li><strong>Poet Laureate</strong> from 1984. He fished, farmed in Devon and fought to keep rivers clean.</li>
+</ul>
+
+<h2>4. Critics</h2>
+
+<table>
+    <tr><th>Critic</th><th>View</th></tr>
+    <tr><td><strong>Keith Sagar</strong> (1975)</td><td>Hughes tries to heal the split between modern people and nature</td></tr>
+    <tr><td><strong>Hughes on the hawk</strong></td><td>He said that he had in mind <strong>nature</strong> thinking, and not a fascist</td></tr>
+    <tr><td><strong>Critics who object</strong></td><td>He can make violence look grand, and slide from hawks to humans too easily</td></tr>
+    <tr><td><strong>Terry Gifford</strong> and other <strong>ecocritics</strong></td><td>He moves beyond the pretty countryside to a real, wounded earth</td></tr>
+    <tr><td><strong>Simon Armitage</strong></td><td>Hughes proved to a boy from a nearby valley that poems could matter</td></tr>
+</table>
+
+<h2>5. Comparing with Sylvia Plath</h2>
+
+<ul>
+    <li><strong>The Thought-Fox</strong> and <strong>Ariel</strong>: writing as a wild, physical movement.</li>
+    <li><strong>Pike</strong> and <strong>Blackberrying</strong>: nature that ends in dread or blankness.</li>
+    <li><strong>Full Moon and Little Frieda</strong> and <strong>Morning Song</strong>: parents watching a child.</li>
+    <li><strong>Hawk Roosting</strong> and <strong>Lady Lazarus</strong>: two performers with frightening confidence.</li>
+</ul>
+
+<h2>6. Arguments to know</h2>
+
+<ul>
+    <li><strong>Can nature be cruel?</strong> Cruelty needs a choice. Hughes's animals do not choose.</li>
+    <li><strong>Admiration or warning?</strong> The hawk is magnificent until we imagine him in charge.</li>
+    <li><strong>Is he nostalgic?</strong> He looks back to old gods and old instincts. He does not pretend that the past was gentle.</li>
+</ul>
+
+<div class="answer">
+    <p>In "Thrushes" Hughes gives us birds that do not hesitate, and then turns to a man at a desk. The man has ambitions, distractions and guilt. The thrush has a worm. It would be easy to read this as praise for the bird, and partly it is. But the poem is itself the work of a man at a desk, who has taken great trouble over every word. Only somebody who can hesitate would ever have noticed the thrush. Hughes envies the animal, and proves by writing that he cannot be one.</p>
+</div>
+
+<div class="exam-tip">For comparison questions, prepare <strong>pairs</strong> of poems. Say what is similar in one sentence, and spend the rest of the paragraph on the difference.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name two reasons why war matters to Hughes?</li>
+    <li>Can you answer someone who says that he glorifies violence?</li>
+    <li>Can you pair three Hughes poems with three by Plath?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -3504,6 +3504,506 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "SKI.1": {
+  "name": "Skirrid Hill: The Key Poems",
+  "questions": [
+   {
+    "q": "Look again at the dance of death in \"Mametz Wood\". How does Sheers present horror and grace there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Medieval\nBoots\nStopped\nIrony\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the smoke around the farrier as he works. How does Sheers present ritual there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Priest-like\nHeat\nSmell\nPast\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the locksmith's explanation in \"Keyways\". How does Sheers present the end of love there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Technical words\nFit\nQueue\nMemory\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the cars on the edge of the quarry in \"Border Country\". How does Sheers present danger and childhood there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Play\nDrop\nDeath\nReturn\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the father's planting in \"Trees\". How does Sheers present time there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Spacing\nFuture\nFew words\nSons\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the empty works in \"The Steelworks\". How does Sheers present loss there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Echo\nMuscles\nRain\nPride\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Examine how Sheers presents tradition in ‘\"The Farrier\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Tools\nSilence\nMare\nSkill\nSlap\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Sheers presents family identity in ‘\"Inheritance\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Father\nMother\nBoth\nMetal image\nR. S. Thomas\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Sheers presents lost childhood in ‘\"Border Country\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Quarry\nGame\nNews\nFriend\nBird\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Sheers presents growing up in ‘\"Late Spring\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Grandfather\nTool\nTails\nTouch\nUnease\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The love poems in Skirrid Hill are sad even when they are happy’\n\nIn the light of this view, discuss how Sheers presents love in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Swans\nMarking\nKeyways\nLandmark\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Death is never far away in Skirrid Hill’\n\nIn the light of this view, discuss how Sheers presents death in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Mametz\nOn Going\nHill Fort\nWake\nBirth of lambs\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Sheers is at his best when he writes about work’\n\nIn the light of this view, discuss how Sheers presents work in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Farrier\nLambs\nSteel\nTailor\nLove\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The past is a wound in Skirrid Hill’\n\nIn the light of this view, discuss how Sheers presents the past in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Bone\nQuarry\nFamily\nHealing\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Sheers makes ordinary moments seem holy’\n\nIn the light of this view, discuss how Sheers presents the ordinary in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Farrier\nSwans\nTrees\nDoubt\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The poems about places outside Wales weaken the collection’\n\nIn the light of this view, discuss how Sheers presents place in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Zimbabwe\nFiji\nAmerica\nBorders\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Silence is more important than speech in Skirrid Hill’\n\nIn the light of this view, discuss how Sheers presents silence in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Swans\nFather\nStammer\nHill\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present fathers and sons. Write about Skirrid Hill and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Example\nDistance\nAge\nGift\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present the dead among the living. Write about Skirrid Hill and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Place\nObject\nVoice\nDuty\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present the body. Write about Skirrid Hill and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Work\nLove\nWound\nAge\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
+ "SKI.2": {
+  "name": "Skirrid Hill: Themes, Methods and Critics",
+  "questions": [
+   {
+    "q": "Look again at the porcelain comparison in \"Winter Swans\". How does Sheers present fragility there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "White\nStill\nBreakable\nHope\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the stammer in \"Inheritance\". How does Sheers present speech there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Stop\nBody\nFather\nPoet\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the photograph that is not good enough in \"Happy Accidents\". How does Sheers present truth in art there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Blur\nShake\nLoss\nFame\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the red dragon in \"Flag\". How does Sheers present national identity there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Colour\nDream\nBandage\nDoubt\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the river rising in \"Liable to Floods\". How does Sheers present human pride there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Warning\nNight\nHelmets\nOmen\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the model walking in \"Show\". How does Sheers present performance there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Blades\nCameras\nBody\nPower\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Examine how Sheers presents time and fathers in ‘\"Trees\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Planting\nGap\nFuture\nFew words\nSkirrid link\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Sheers presents industrial decline in ‘\"The Steelworks\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Silence\nGym\nWeather\nBodies\nCommunity\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Sheers presents growing up in ‘\"Hedge School\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Berries\nChaucer\nChoice\nCrush\nColour\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Sheers presents belonging in ‘\"Skirrid Fawr\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Hill\nQuestion\nHorse image\nSilence\nEnding\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Sheers is more a storyteller than a poet of feeling’\n\nIn the light of this view, discuss how Sheers presents narrative in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Border\nFloods\nHitler\nSwans\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Skirrid Hill is a book of elegies’\n\nIn the light of this view, discuss how Sheers presents elegy in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Soldiers\nGrandparents\nLove\nWork\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Sheers's quiet voice hides strong anger’\n\nIn the light of this view, discuss how Sheers presents tone in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "War\nSteel\nZimbabwe\nRestraint\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Nature heals people in Skirrid Hill’\n\nIn the light of this view, discuss how Sheers presents nature in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Swans\nEarth\nHill\nLambs\nFlood\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Sheers and Heaney both dig for the truth’\n\nIn the light of this view, discuss how Sheers presents comparison in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Ground\nCraft\nDead\nPolitics\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Women are the missing voices of Skirrid Hill’\n\nIn the light of this view, discuss how Sheers presents women in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Show\nMarking\nAmazon\nMother\nMare\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The collection is held together by its title’\n\nIn the light of this view, discuss how Sheers presents structure in Skirrid Hill.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Meaning\nLovers\nNation\nFathers\nOrder\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present craft and work. Write about Skirrid Hill and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Skill\nBody\nTeaching\nLoss\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present borders. Write about Skirrid Hill and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Nation\nAge\nLove\nDeath\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present reconciliation. Write about Skirrid Hill and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Break\nGesture\nSilence\nDoubt\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
+ "PLA.1": {
+  "name": "Sylvia Plath: The Key Poems",
+  "questions": [
+   {
+    "q": "Look again at the strip-show in \"Lady Lazarus\". How does Plath present spectacle there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Crowd\nBody\nPrice\nContempt\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the arrow image in \"Ariel\". How does Plath present energy there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Speed\nSelf lost\nSun\nDanger\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the wall of dark berries in \"Blackberrying\". How does Plath present abundance there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Colour\nBlood\nSilence\nPath\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the noise inside the box in \"The Arrival of the Bee Box\". How does Plath present fear there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Language\nMob\nPower\nCuriosity\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the interviewer's list of missing parts in \"The Applicant\". How does Plath present dehumanisation there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Questions\nRubber\nPace\nNormality\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the soft fists of \"Mushrooms\". How does Plath present quiet power there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Contrast\n\"We\"\nNumbers\nThreat\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Examine how Plath presents life and death in ‘\"Tulips\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "White\nRed\nFamily photo\nAir\nHeart\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Plath presents survival in ‘\"Lady Lazarus\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Myth\nShowman\nDoctors\nAsh\nThreat\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Plath presents women and appearance in ‘\"Mirror\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Speaker\nTruth\nLake\nTears\nFish\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Plath presents control in ‘\"The Arrival of the Bee Box\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Order\nNoise\nCaesar\nTree\nFreedom\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Plath's poetry is full of life’\n\nIn the light of this view, discuss how Plath presents energy in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Ariel\nYou're\nMushrooms\nWit\nSound\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Plath's humour makes her poems more frightening’\n\nIn the light of this view, discuss how Plath presents humour in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Applicant\nLazarus\nCut\nDaddy\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Men in Plath's poems are always enemies’\n\nIn the light of this view, discuss how Plath presents men in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Daddy\nDoctor\nSalesman\nSons\nLimits\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Children are the one source of hope in Plath's poems’\n\nIn the light of this view, discuss how Plath presents children in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Song\nYou're\nNick\nTulips\nFear\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Plath's colours tell us more than her statements’\n\nIn the light of this view, discuss how Plath presents colour in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Red\nWhite\nBlack\nBee box\nSea\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The poems are too private for a reader to share’\n\nIn the light of this view, discuss how Plath presents the private and the public in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Myth\nHistory\nMarriage\nHospital\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Plath's best poems are about seeing’\n\nIn the light of this view, discuss how Plath presents vision in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Mirror\nRook\nBerries\nMoon\nEyes\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present fathers and daughters. Write about Sylvia Plath and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Power\nMemory\nAnger\nFreedom\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present the body. Write about Sylvia Plath and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Injury\nBirth\nAge\nDisplay\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present rebirth. Write about Sylvia Plath and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Death\nChange\nFire\nPrice\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
+ "PLA.2": {
+  "name": "Sylvia Plath: Themes, Methods and Critics",
+  "questions": [
+   {
+    "q": "Look again at the devil and vampire images in \"Daddy\". How does Plath present evil there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Myth\nHusband\nVillage\nStake\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the family photograph in \"Tulips\". How does Plath present family ties there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Hooks\nSmiles\nGuilt\nDistance\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the playful rhymes in \"Lady Lazarus\". How does Plath present tone there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Rhyme\nJoke\nPain\nSpeed\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the sea gap at the end of \"Blackberrying\". How does Plath present emptiness there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Metal\nNoise\nWhite\nContrast\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the list of comic comparisons in \"You're\". How does Plath present wonder there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Speed\nAffection\nMystery\nClean slate\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the injured thumb as a small soldier or pilgrim in \"Cut\". How does Plath present dark humour there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "History\nTiny figures\nThrill\nShock\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Examine how Plath presents the powerless in ‘\"Mushrooms\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Night\n\"We\"\nSoft\nEarth\nProphecy\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Plath presents the self in nature in ‘\"Blackberrying\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Lane\nBlood\nChoughs\nHook\nSea\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Plath presents death and art in ‘\"Edge\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Statue\nGreek\nMilk\nMoon\nShort lines\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how Plath presents inspiration in ‘\"Black Rook in Rainy Weather\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Doubt\nRook\nAngel\nKitchen\nWaiting\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Plath's father is the centre of her poetry’\n\nIn the light of this view, discuss how Plath presents fathers in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Colossus\nDaddy\nBees\nSea\nLimits\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Plath's poems about death are also poems about survival’\n\nIn the light of this view, discuss how Plath presents survival in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Lazarus\nTulips\nAriel\nEdge\nCare\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Plath's images are too private to be understood’\n\nIn the light of this view, discuss how Plath presents imagery in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Myth\nColour\nBees\nMoon\nReader\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Form keeps Plath's poems from chaos’\n\nIn the light of this view, discuss how Plath presents form in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Tercets\nRhyme\nRepetition\nSpeed\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The early poems are more controlled but less exciting’\n\nIn the light of this view, discuss how Plath presents development in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Colossus\nRook\nMushrooms\nAriel\nVoice\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Plath's poems belong to their own time’\n\nIn the light of this view, discuss how Plath presents context in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "War\nMarriage\nCold War\nToday\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Plath and Hughes see the same world with different eyes’\n\nIn the light of this view, discuss how Plath presents comparison in Sylvia Plath.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Animals\nSelf\nViolence\nVoice\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present the outsider's view of society. Write about Sylvia Plath and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Watching\nRules\nSatire\nRefusal\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present mothers. Write about Sylvia Plath and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Love\nFear\nBody\nTime\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present illness and recovery. Write about Sylvia Plath and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Place\nIdentity\nOthers\nReturn\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
  "JNE.1": {
   "name": "Journey’s End: Plot, Characters and Structure",
   "questions": [
@@ -3751,6 +4251,256 @@ const ENGLISH_LITERATURE_AQA_A_ALEVEL_PRACTICE = {
     "marks": 25,
     "command": "Compare",
     "markScheme": "Names\nObjects\nAudience\nPurpose\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
+ "WAR.1": {
+  "name": "First World War Poetry: Up the Line to Death",
+  "questions": [
+   {
+    "q": "\"As under a green sea, I saw him drowning.\" (Owen, \"Dulce et Decorum est\")\n\nHow does the poet use language here to present helplessness?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Mask\nColour\nWater\nDream\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"And each slow dusk a drawing-down of blinds.\" (Owen, \"Anthem for Doomed Youth\")\n\nHow does the poet use language here to present grief at home?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Alliteration\nCustom\nSlow\nEvery day\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Was it for this the clay grew tall?\" (Owen, \"Futility\")\n\nHow does the poet use language here to present waste?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Question\nCreation\n\"Clay\"\nDespair\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"In Flanders fields the poppies blow / Between the crosses, row on row\" (McCrae)\n\nHow does the poet use language here to present remembrance?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Rhythm\nContrast\nOrder\nLife and death\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"All of them touch him like some queer disease.\" (Owen, \"Disabled\")\n\nHow does the poet use language here to present isolation?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Simile\nWomen\nShame\nContrast\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"They shall grow not old, as we that are left grow old\" (Binyon, \"For the Fallen\")\n\nHow does the poet use language here to present remembrance?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Word order\nContrast\nHymn\nComfort\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Examine how the poet presents the experience of waiting in ‘\"Exposure\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Cold\nRefrain\nHome\nHalf-rhyme\nGod\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how the poet presents sacrifice in ‘\"The Soldier\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Sonnet\nEngland\nDust\nPeace\nDate\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how the poet presents the cost of war in ‘\"Disabled\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Chair\nPast\nReasons\nWomen\nQuestions\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how the poet presents guilt in ‘\"Strange Meeting\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Tunnel\nSmile\nTruth untold\nFriend\nSleep\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Sassoon tells the truth, but Owen makes us feel it’\n\nIn the light of this view, discuss how the poet presents methods of protest in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Satire\nPity\nTargets\nForm\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Brooke should not be blamed for what he did not know’\n\nIn the light of this view, discuss how the poet presents early war poetry in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "1914\nForm\nUse\nDeath\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The war poets are more concerned with friendship than with the enemy’\n\nIn the light of this view, discuss how the poet presents comradeship in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Futility\nMeeting\nSassoon\nRat\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Religion offers no comfort in these poems’\n\nIn the light of this view, discuss how the poet presents religion in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Anthem\nExposure\nBrooke\nBinyon\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Physical detail is what makes war poetry true’\n\nIn the light of this view, discuss how the poet presents realism in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Gas\nCold\nWounds\nRat\nSorley\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Young men are betrayed by the old in these poems’\n\nIn the light of this view, discuss how the poet presents generations in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "General\nLie\nParable\nDisabled\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘A poem written by a soldier is always better evidence than one written at home’\n\nIn the light of this view, discuss how the poet presents truth and experience in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Witness\nArt\nBias\nBinyon\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present nature in wartime. Write about First World War Poetry and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Season\nWeather\nFlower\nMockery\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present the wounded body and mind. Write about First World War Poetry and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Loss\nShame\nMemory\nCare\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present leaders and the led. Write about First World War Poetry and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Distance\nOrders\nBlame\nLoyalty\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   }
+  ]
+ },
+ "WAR.2": {
+  "name": "First World War Poetry: Scars Upon My Heart and Critics",
+  "questions": [
+   {
+    "q": "\"There's the girl who clips your ticket for the train\" (Pope, \"War Girls\")\n\nHow does the poet use language here to present women's work?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "List\nPace\n\"Girl\"\nTemporary\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"When you see millions of the mouthless dead\" (Sorley)\n\nHow does the poet use language here to present the dead?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Number\n\"Mouthless\"\nDream\nNo comfort\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the wall that protects the speaker in Macaulay's \"Picnic\". How does the poet present feeling at home there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Barrier\nGuns\nRain\nFear of breaking\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the boy hiding beneath his blanket in Dobell's \"Pluck\". How does the poet present courage there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Age\nPain\nMask\nTitle\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the marketplace at the end of Mew's \"The Cenotaph\". How does the poet present public memory there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "Commerce\nGod's face\nFlowers\nUnease\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the station and trains in Cannan's \"Rouen\". How does the poet present comradeship there?",
+    "marks": 8,
+    "command": "Analyse",
+    "markScheme": "List\nNight\nSongs\nNostalgia\n\n7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Examine how the poet presents pressure on young men in ‘\"The Call\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Questions\nChoice\nBands\nName-calling\nForm\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how the poet presents guilt and safety in ‘\"Picnic\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Hills\nFood\nGuns\nNot hearing\nWall\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how the poet presents the attraction of war in ‘\"Rouen\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "Question\nDawn\nWork\nTricolour\nLoss implied\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Examine how the poet presents blame in ‘\"Glory of Women\"’ and elsewhere in the collection.",
+    "marks": 25,
+    "command": "Explore",
+    "markScheme": "\"You\"\nMedals\nShells\nGerman mother\nSonnet\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘War gave women freedom as well as grief’\n\nIn the light of this view, discuss how the poet presents change in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Factory\nRouen\nNurses\nLoss\nReturn\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The poems written at home are more honest than those written at the front’\n\nIn the light of this view, discuss how the poet presents honesty in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Picnic\nPope\nOwen\nCensor\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Spring is the cruellest season in war poetry’\n\nIn the light of this view, discuss how the poet presents nature in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Mew\nFutility\nExposure\nLeaves\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Grief is a private matter that public ceremonies spoil’\n\nIn the light of this view, discuss how the poet presents mourning in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Cenotaph\nAnthem\nBinyon\nBrittain\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Satire is the best weapon against war’\n\nIn the light of this view, discuss how the poet presents satire in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Sassoon\nOwen\nPity\nPope as target\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘Both anthologies tell the story that later readers wanted to hear’\n\nIn the light of this view, discuss how the poet presents anthologies in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "1964\n1981\nSelection\nProtest\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "‘The war poets changed the meaning of courage’\n\nIn the light of this view, discuss how the poet presents courage in First World War Poetry.",
+    "marks": 25,
+    "command": "Discuss",
+    "markScheme": "Pluck\nDisabled\nBrooke\nSassoon\nNurses\nJudgement\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present women's experience of war. Write about First World War Poetry and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Work\nLoss\nGuilt\nFreedom\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present the language of heroism. Write about First World War Poetry and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Honour\nIrony\nClass\nSilence\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
+   },
+   {
+    "q": "Compare how the authors of two texts you have studied present the aftermath of war. Write about First World War Poetry and one other text.",
+    "marks": 25,
+    "command": "Compare",
+    "markScheme": "Memory\nBody\nSociety\nAnger\nOther text\n\n21 to 25 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n16 to 20 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n11 to 15 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n6 to 10 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 5 marks: a few simple points, or retells the text.\nAll five assessment objectives count: argument, methods, context, links with the genre, and different readings."
    }
   ]
  },

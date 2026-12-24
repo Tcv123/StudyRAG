@@ -3748,6 +3748,162 @@ const ENGLISH_LITERATURE_EDEXCEL_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "TSE.1": {
+  "green": [
+   {
+    "q": "Look again at the comparison of the evening with a patient at the start of \"Prufrock\". How does Eliot present paralysis there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Shock\n• Medical\n• Broken romance\n• Prufrock's mind",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the crowd flowing over London Bridge in \"The Burial of the Dead\". How does Eliot present death in life there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Fog\n• Dante\n• Commuters\n• Clock",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the smells and litter of the evening in the first of the \"Preludes\". How does Eliot present city life there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Senses\n• Leftovers\n• Newspapers\n• Loneliness",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the difficult camels and hostile towns of \"Journey of the Magi\". How does Eliot present the cost of faith there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Plain voice\n• List\n• Complaint\n• Not glamorous",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explore the ways in which Eliot presents the self and other people in ‘\"The Love Song of J. Alfred Prufrock\"’ and one other poem. You must relate your discussion to relevant contextual factors.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Epigraph\n• \"You and I\"\n• Fog\n• Women\n• Eyes\n• Hamlet\n• Mermaids\n• Drowning",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   },
+   {
+    "q": "Explore the ways in which Eliot presents belief in ‘\"Journey of the Magi\"’ and one other poem. You must relate your discussion to relevant contextual factors.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Old voice\n• Cold\n• Images of Easter\n• Understatement\n• Birth or death\n• Unease\n• Dramatic monologue",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   },
+   {
+    "q": "Explore how Eliot presents failure of love in two poems. Think about the view that “Eliot's poems show people who cannot love”\n\nIn your answer you must consider relevant contextual factors.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Prufrock\n• Lady\n• Typist\n• Chess\n• Hollow Men\n• Hyacinth garden\n• Faith\n• Judgement",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   },
+   {
+    "q": "Explore how Eliot presents the city in two poems. Think about the view that “The city is the real subject of Eliot's early poetry”\n\nIn your answer you must consider relevant contextual factors.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Preludes\n• Rhapsody\n• Bridge\n• Thames\n• Rooms\n• Mind\n• Judgement",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   }
+  ],
+  "red": [
+   {
+    "q": "Explore how Eliot presents form and fragmentation in two poems. Think about the view that “\"The Waste Land\" is held together by its voices and not by its story”\n\nIn your answer you must consider relevant contextual factors.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Speakers\n• Tiresias\n• Myth\n• Repeated images\n• Languages\n• Notes\n• Reader\n• Judgement",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   },
+   {
+    "q": "Explore the ways in which Eliot makes use of loneliness in the modern world in two poems. You must relate your discussion to relevant contextual factors.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Speaker\n• Place\n• Failed talk\n• Form\n• Consolation\n• Other text\n• Judgement",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   }
+  ]
+ },
+ "TSE.2": {
+  "green": [
+   {
+    "q": "Look again at the first lines of \"The Waste Land\", in which spring is unwelcome. How does Eliot present life as pain there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Reversal\n• Chaucer\n• Verbs at line ends\n• Winter's comfort",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the scraps of quotation at the very end of \"The Waste Land\". How does Eliot present broken culture there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Languages\n• Ruins\n• Shoring up\n• Peace",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the women who come and go in \"Prufrock\". How does Eliot present social emptiness there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Refrain\n• Art as chat\n• Rhyme\n• Exclusion",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the unfinished prayer in \"The Hollow Men\". How does Eliot present failed faith there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Gaps\n• Shadow\n• Familiar words\n• Weakness",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explore how Eliot presents communication in two poems. Think about the view that “Eliot's poetry is about the failure of communication”\n\nIn your answer you must consider relevant contextual factors.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Prufrock\n• Chess\n• Lady\n• Languages\n• Prayer\n• Thunder\n• Judgement",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   },
+   {
+    "q": "Explore how Eliot presents allusion in two poems. Think about the view that “Eliot's use of other writers makes his poems richer rather than colder”\n\nIn your answer you must consider relevant contextual factors.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Dante\n• Hamlet\n• Webster\n• Myth\n• Reader\n• Elitism\n• Judgement",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   },
+   {
+    "q": "Explore the ways in which Eliot presents desire without love in ‘\"The Fire Sermon\"’ and one other poem. You must relate your discussion to relevant contextual factors.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• River\n• Rats\n• Tiresias\n• Typist\n• Sonnet form\n• Record\n• Fire",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   },
+   {
+    "q": "Explore the ways in which Eliot presents the need for belief in ‘\"The Hollow Men\"’ and one other poem. You must relate your discussion to relevant contextual factors.",
+    "marks": 30,
+    "tier": "amber",
+    "modelAnswer": "• Epigraphs\n• Straw\n• Eyes\n• Cactus land\n• Nursery rhyme\n• Prayer\n• End",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   }
+  ],
+  "red": [
+   {
+    "q": "Explore how Eliot presents modern civilisation in two poems. Think about the view that “Eliot's poetry shows a civilisation that deserves to end”\n\nIn your answer you must consider relevant contextual factors.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• War\n• City\n• Love\n• Tradition\n• Prejudice\n• Prayer\n• Form\n• Judgement",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   },
+   {
+    "q": "Explore the ways in which Eliot makes use of fragments and the attempt to make a whole in two poems. You must relate your discussion to relevant contextual factors.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Form\n• Voice\n• Memory\n• Myth\n• Faith\n• Other text\n• Judgement",
+    "marks_scheme": "25 to 30 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n19 to 24 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n13 to 18 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n7 to 12 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 6 marks: a few simple points, or retells the text.\nContext counts here. You are not marked on critics in this section."
+   }
+  ]
+ },
  "UN.1": {
   "green": [
    {

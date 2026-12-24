@@ -2188,6 +2188,786 @@ const ENGLISH_LITERATURE_EDUQAS_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "HAR.1": {
+  "green": [
+   {
+    "q": "\"Even to the original air-blue gown!\" (\"The Voice\")\n\nHow does Hardy use language here to present memory?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Exact detail\n• Colour\n• \"Original\"\n• Exclamation",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"Thus I; faltering forward, / Leaves around me falling\" (\"The Voice\")\n\nHow does Hardy use language here to present grief?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Rhythm breaks\n• Alliteration\n• Autumn\n• Alone",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"The land's sharp features seemed to be / The Century's corpse outleant\" (\"The Darkling Thrush\")\n\nHow does Hardy use language here to present despair?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Personified\n• Corpse\n• \"Seemed\"\n• New century",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"His homely Northern breast and brain / Grow up a Southern tree.\" (\"Drummer Hodge\")\n\nHow does Hardy use language here to present displacement?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• North and South\n• \"Homely\"\n• Growth\n• Irony",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Starting with ‘\"The Voice\"’, compare how Hardy and your paired poet present loss. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Address\n• Doubt\n• Gown\n• Breeze\n• \"Existlessness\"\n• Rhythm\n• Last stanza\n• Voice still calling",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"At Castle Boterel\"’, compare how Hardy and your paired poet present time and memory. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Then and now\n• Rain and March\n• One minute\n• Rocks\n• Phantom\n• \"Sand\"\n• \"Never again\"",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Hardy is a poet of regret rather than of love” In the light of this view, compare the presentation of regret and love in Thomas Hardy and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• The Going\n• Voice\n• Haunter\n• Beeny\n• Appointment\n• Second chance\n• Form\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Nature in Hardy's poems is indifferent to human beings” In the light of this view, compare the presentation of nature in Thomas Hardy and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Thrush\n• Rocks\n• Rain\n• Transformations\n• Afterwards\n• Hodge\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“Hardy's poems about Emma tell us more about guilt than about her” In the light of this view, compare the presentation of guilt and elegy in Thomas Hardy and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Silence\n• Haunter\n• Portrait of her\n• Youth\n• Self\n• Form\n• Critics\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of voices of the dead in Thomas Hardy and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Speaker\n• Listener\n• Doubt\n• Need\n• Form\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "HAR.2": {
+  "green": [
+   {
+    "q": "\"I seem but a dead man held on end / To sink down soon\" (\"The Going\")\n\nHow does Hardy use language here to present grief?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• \"Seem\"\n• Body\n• Falling\n• Pause that follows",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"And strange-eyed constellations reign / His stars eternally.\" (\"Drummer Hodge\")\n\nHow does Hardy use language here to present human smallness?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• \"Strange-eyed\"\n• \"Reign\"\n• \"Eternally\"\n• Far from home",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"I AM the family face; / Flesh perishes, I live on\" (\"Heredity\")\n\nHow does Hardy use language here to present time and the individual?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Speaker\n• Balance\n• Semicolon\n• Chilling",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "\"In the lonely barton by yonder coomb / Our childhood used to know\" (\"The Oxen\")\n\nHow does Hardy use language here to present lost belief?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Dialect\n• \"Lonely\"\n• Childhood\n• Distance",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "“Hardy's poems are more interested in time than in people” In the light of this view, compare the presentation of time in Thomas Hardy and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Boterel\n• Wind and Rain\n• Heredity\n• Emma\n• Hodge\n• Afterwards\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Hardy's odd words and rhythms are a strength and not a fault” In the light of this view, compare the presentation of language and form in Thomas Hardy and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Existlessness\n• Voice\n• Thrush\n• Beeny\n• Leavis\n• Larkin\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Drummer Hodge\"’, compare how Hardy and your paired poet present war and empire. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• \"Throw\"\n• Uncoffined\n• Foreign words\n• Stars\n• Tree\n• Brooke\n• Tone",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Beeny Cliff\"’, compare how Hardy and your paired poet present past happiness and present loss. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Colours\n• Long lines\n• Alliteration\n• Cloud\n• Question\n• \"Elsewhere\"\n• Nevermore",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“In Hardy's poems, to remember is to suffer” In the light of this view, compare the presentation of memory in Thomas Hardy and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Going\n• Self-Unseeing\n• Logs\n• Boterel\n• Afterwards\n• Form\n• Critics\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of the search for meaning in a world without God in Thomas Hardy and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Belief\n• Nature\n• Memory\n• Irony\n• Form\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "TSE.1": {
+  "green": [
+   {
+    "q": "Look again at the comparison of the evening with a patient at the start of \"Prufrock\". How does Eliot present paralysis there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Shock\n• Medical\n• Broken romance\n• Prufrock's mind",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the crowd flowing over London Bridge in \"The Burial of the Dead\". How does Eliot present death in life there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Fog\n• Dante\n• Commuters\n• Clock",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the smells and litter of the evening in the first of the \"Preludes\". How does Eliot present city life there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Senses\n• Leftovers\n• Newspapers\n• Loneliness",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the difficult camels and hostile towns of \"Journey of the Magi\". How does Eliot present the cost of faith there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Plain voice\n• List\n• Complaint\n• Not glamorous",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Starting with ‘\"The Love Song of J. Alfred Prufrock\"’, compare how Eliot and your paired poet present the self and other people. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Epigraph\n• \"You and I\"\n• Fog\n• Women\n• Eyes\n• Hamlet\n• Mermaids\n• Drowning",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Journey of the Magi\"’, compare how Eliot and your paired poet present belief. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Old voice\n• Cold\n• Images of Easter\n• Understatement\n• Birth or death\n• Unease\n• Dramatic monologue",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Eliot's poems show people who cannot love” In the light of this view, compare the presentation of failure of love in T. S. Eliot and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Prufrock\n• Lady\n• Typist\n• Chess\n• Hollow Men\n• Hyacinth garden\n• Faith\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The city is the real subject of Eliot's early poetry” In the light of this view, compare the presentation of the city in T. S. Eliot and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Preludes\n• Rhapsody\n• Bridge\n• Thames\n• Rooms\n• Mind\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“\"The Waste Land\" is held together by its voices and not by its story” In the light of this view, compare the presentation of form and fragmentation in T. S. Eliot and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Speakers\n• Tiresias\n• Myth\n• Repeated images\n• Languages\n• Notes\n• Reader\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of loneliness in the modern world in T. S. Eliot and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Speaker\n• Place\n• Failed talk\n• Form\n• Consolation\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "TSE.2": {
+  "green": [
+   {
+    "q": "Look again at the first lines of \"The Waste Land\", in which spring is unwelcome. How does Eliot present life as pain there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Reversal\n• Chaucer\n• Verbs at line ends\n• Winter's comfort",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the scraps of quotation at the very end of \"The Waste Land\". How does Eliot present broken culture there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Languages\n• Ruins\n• Shoring up\n• Peace",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the women who come and go in \"Prufrock\". How does Eliot present social emptiness there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Refrain\n• Art as chat\n• Rhyme\n• Exclusion",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the unfinished prayer in \"The Hollow Men\". How does Eliot present failed faith there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Gaps\n• Shadow\n• Familiar words\n• Weakness",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "“Eliot's poetry is about the failure of communication” In the light of this view, compare the presentation of communication in T. S. Eliot and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Prufrock\n• Chess\n• Lady\n• Languages\n• Prayer\n• Thunder\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Eliot's use of other writers makes his poems richer rather than colder” In the light of this view, compare the presentation of allusion in T. S. Eliot and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Dante\n• Hamlet\n• Webster\n• Myth\n• Reader\n• Elitism\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"The Fire Sermon\"’, compare how Eliot and your paired poet present desire without love. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• River\n• Rats\n• Tiresias\n• Typist\n• Sonnet form\n• Record\n• Fire",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"The Hollow Men\"’, compare how Eliot and your paired poet present the need for belief. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Epigraphs\n• Straw\n• Eyes\n• Cactus land\n• Nursery rhyme\n• Prayer\n• End",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“Eliot's poetry shows a civilisation that deserves to end” In the light of this view, compare the presentation of modern civilisation in T. S. Eliot and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• War\n• City\n• Love\n• Tradition\n• Prejudice\n• Prayer\n• Form\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of fragments and the attempt to make a whole in T. S. Eliot and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Form\n• Voice\n• Memory\n• Myth\n• Faith\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "HUG.1": {
+  "green": [
+   {
+    "q": "Look again at the footprints crossing the snow in \"The Thought-Fox\". How does Hughes present creation there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Caution\n• Print\n• Page\n• Rhythm",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the hawk's view of the world beneath its feet in \"Hawk Roosting\". How does Hughes present power there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Height\n• \"I\"\n• Certainty\n• Sun",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the storm seen as making the house a ship at sea in \"Wind\". How does Hughes present nature's force there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Metaphor\n• Dark\n• Isolation\n• Verbs",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the pattern and stillness of the young fish at the start of \"Pike\". How does Hughes present beauty and danger there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Green and gold\n• Grin\n• Size\n• Killer",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Starting with ‘\"Hawk Roosting\"’, compare how Hughes and your paired poet present power. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Monologue\n• End-stopped lines\n• Creation\n• No argument\n• Sun\n• Dictator?\n• Hughes's reply",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Pike\"’, compare how Hughes and your paired poet present fear and fascination. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Tiger colours\n• Three fish\n• Silence\n• Pond\n• Legend\n• Night\n• Dream",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Hughes's animals are really human beings” In the light of this view, compare the presentation of animals and people in Ted Hughes and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Hawk\n• Jaguar\n• Fox\n• Thrushes\n• Pig\n• Mystery\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Nature in Hughes's poetry is violent but never cruel” In the light of this view, compare the presentation of nature and violence in Ted Hughes and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Pike\n• Thrushes\n• Wind\n• Hawk\n• War\n• Instinct\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“Hughes's true subject is energy” In the light of this view, compare the presentation of energy in Ted Hughes and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Jaguar\n• Fox\n• Wind\n• Crow\n• War\n• Language\n• Critics\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of the relationship between humans and the natural world in Ted Hughes and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Watching\n• Fear\n• Kinship\n• Damage\n• Form\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "HUG.2": {
+  "green": [
+   {
+    "q": "Look again at the image of the birds as single-minded weapons in \"Thrushes\". How does Hughes present instinct there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Machine\n• Instant\n• Contrast\n• Fear",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the last image of the house in \"Wind\", with the family by the fire. How does Hughes present human helplessness there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Books\n• Window\n• Roots\n• Stones cry",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the pond that is as deep as England in \"Pike\". How does Hughes present history and nature there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Scale\n• Legend\n• Monastery\n• Depth",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the hawk's claim about argument in \"Hawk Roosting\". How does Hughes present power without reason there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Short\n• Denial\n• Politics\n• Voice",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "“Hughes finds the sacred in wild things” In the light of this view, compare the presentation of the sacred in Ted Hughes and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Fox\n• Jaguar\n• Horses\n• Hawk\n• Crow\n• Church\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The First World War lies behind all Hughes's violence” In the light of this view, compare the presentation of war in Ted Hughes and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Father\n• Six\n• Charge\n• Pike\n• Crow\n• Limits\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"The Horses\"’, compare how Hughes and your paired poet present silence and power. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Climb\n• Cold\n• Stones\n• Sunrise\n• Return\n• Memory\n• Prayer",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Bayonet Charge\"’, compare how Hughes and your paired poet present patriotism and fear. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Sudden start\n• Rifle\n• Clockwork\n• Hare\n• Values lost\n• Dynamite\n• Contrast",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“Hughes's poetry shows modern humans as sick and nature as whole” In the light of this view, compare the presentation of modernity in Ted Hughes and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Thrushes\n• Jaguar\n• Wodwo\n• Myth\n• Damage\n• Critics\n• Tenderness\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of violence and beauty in Ted Hughes and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Image\n• Energy\n• Watcher\n• Morality\n• Form\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "PLA.1": {
+  "green": [
+   {
+    "q": "Look again at the comparison of the baby with a watch in \"Morning Song\". How does Plath present birth there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Gold\n• Mechanical\n• \"Set going\" idea\n• Love",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the white hospital room in \"Tulips\". How does Plath present peace and emptiness there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Snow\n• Winter\n• Hands\n• Giving up the self",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the terrible fish at the end of \"Mirror\". How does Plath present ageing there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Simile\n• Rising\n• Drowned girl\n• Daily horror",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the black shoe at the opening of \"Daddy\". How does Plath present oppression there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Foot\n• Nursery rhyme\n• Thirty years\n• Colour",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Starting with ‘\"Daddy\"’, compare how Plath and your paired poet present power and rebellion. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Rhyme\n• Child's voice\n• Father\n• Husband\n• History\n• Controversy\n• Last line",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Morning Song\"’, compare how Plath and your paired poet present motherhood. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Watch\n• Statue\n• Cloud\n• Listening\n• Cow\n• Vowels\n• Mixed feeling",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Plath's poems are performances rather than confessions” In the light of this view, compare the presentation of voice in Sylvia Plath and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Lazarus\n• Applicant\n• Mirror\n• Daddy\n• Craft\n• Life\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Nature gives Plath's speakers no comfort” In the light of this view, compare the presentation of nature in Sylvia Plath and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Tulips\n• Moon\n• Blackberries\n• Bees\n• Rook\n• Sea\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“In Plath's poetry, to be reborn it is necessary to destroy” In the light of this view, compare the presentation of transformation in Sylvia Plath and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Lazarus\n• Ariel\n• Daddy\n• Tulips\n• Birth poems\n• Form\n• Critics\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of the self under pressure in Sylvia Plath and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Role\n• Body\n• Image\n• Voice\n• Escape\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "PLA.2": {
+  "green": [
+   {
+    "q": "Look again at the last rising image of \"Lady Lazarus\". How does Plath present revenge and power there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Fire\n• Hair\n• \"Men\"\n• Threat",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the mother in her old-fashioned nightgown in \"Morning Song\". How does Plath present domestic life there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Heavy\n• Comic\n• Cow\n• Tender",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the sales talk in \"The Applicant\". How does Plath present marriage and consumer society there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Repeated question\n• Product\n• Suit\n• Speed",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the moon as mother in \"The Moon and the Yew Tree\". How does Plath present coldness there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• White\n• No sweetness\n• Church\n• Yew",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "“Plath's poetry turns ordinary homes into dangerous places” In the light of this view, compare the presentation of domestic life in Sylvia Plath and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Cut\n• Applicant\n• Tulips\n• Mirror\n• 1950s\n• Tenderness\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The label \"confessional\" does Plath more harm than good” In the light of this view, compare the presentation of confession in Sylvia Plath and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Life\n• Persona\n• Craft\n• Interview\n• Rose\n• Reader\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Ariel\"’, compare how Plath and your paired poet present escape from the self. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Stillness\n• Rush\n• Horse\n• Strip\n• Child's cry\n• Arrow\n• Sun",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"The Applicant\"’, compare how Plath and your paired poet present women's roles. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Voice\n• Questions\n• Black suit\n• Doll\n• Guarantee\n• Satire\n• Repetition",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“The anger in Plath's poems is political as well as personal” In the light of this view, compare the presentation of anger in Sylvia Plath and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Daddy\n• Applicant\n• Lazarus\n• War\n• Feminism\n• Critics\n• Form\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of women who refuse a role in Sylvia Plath and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Expectation\n• Mask\n• Anger\n• Cost\n• Voice\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "SKI.1": {
+  "green": [
+   {
+    "q": "Look again at the comparison of bone with broken bird's egg in \"Mametz Wood\". How does Sheers present fragility there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Skull\n• Small\n• Nature\n• Care",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the farrier's handling of the mare's leg. How does Sheers present skill and intimacy there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Weight\n• Trust\n• Silence\n• Bridal image",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the joined hands at the end of \"Winter Swans\". How does Sheers present reconciliation there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Wings\n• Unspoken\n• Pair\n• Fragile",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the camera's picture of father and son in \"Farther\". How does Sheers present closeness and distance there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Arm's length\n• Title\n• Age\n• Held moment",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Starting with ‘\"Mametz Wood\"’, compare how Sheers and your paired poet present war and memory. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Farmers\n• Body of earth\n• Mosaic\n• Dance\n• Boots\n• Tongues\n• Welsh dead\n• Tercets",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Winter Swans\"’, compare how Sheers and your paired poet present love and separation. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Weather\n• Silence\n• Swans\n• Porcelain\n• \"Mate for life\" idea\n• Hands\n• Final couplet",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Skirrid Hill is about what separates people rather than what joins them” In the light of this view, compare the presentation of separation in Skirrid Hill and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Title\n• Lovers\n• Father\n• Dead\n• Nation\n• Swans\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“The men in Skirrid Hill speak with their hands and not with words” In the light of this view, compare the presentation of masculinity in Skirrid Hill and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Farrier\n• Father\n• Grandfather\n• Steelworks\n• Stammer\n• Poet\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“In Skirrid Hill the landscape remembers what people forget” In the light of this view, compare the presentation of memory and landscape in Skirrid Hill and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Mametz\n• Hill fort\n• Skirrid\n• Quarry\n• Floods\n• Body\n• Form\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of intimacy and distance in Skirrid Hill and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Touch\n• Silence\n• Time\n• Place\n• Form\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
+ "SKI.2": {
+  "green": [
+   {
+    "q": "Look again at the medical image of the earth and a foreign body in \"Mametz Wood\". How does Sheers present the past there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Wound\n• Healing\n• Slow\n• Living land",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the image of swans as icebergs or boats in \"Winter Swans\". How does Sheers present balance there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• White\n• Half hidden\n• Righting\n• Pair",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the notch in the hill in \"Skirrid Fawr\". How does Sheers present division there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Shape\n• Silence\n• Broken\n• Answers withheld",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   },
+   {
+    "q": "Look again at the men's exercise in \"The Steelworks\". How does Sheers present identity after work there?",
+    "marks": 8,
+    "tier": "green",
+    "modelAnswer": "• Muscle\n• Machines\n• Replacement\n• Pride",
+    "marks_scheme": "7 to 8 marks: close analysis of chosen words and methods, with clear effects.\n5 to 6 marks: explains the effect of words or methods.\n3 to 4 marks: names a method or a word and says something about it.\n1 to 2 marks: simple comments.\nThis is a short practice task and not a full exam question."
+   }
+  ],
+  "amber": [
+   {
+    "q": "“Skirrid Hill mourns a world of men that is ending” In the light of this view, compare the presentation of change in Skirrid Hill and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Farrier\n• Steel\n• Grandfather\n• Father\n• War\n• Poet\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "“Sheers's images do the work of argument” In the light of this view, compare the presentation of imagery in Skirrid Hill and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Mosaic\n• Keys\n• Swans\n• Hill\n• Trees\n• Restraint\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Farther\"’, compare how Sheers and your paired poet present fathers and sons. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Title\n• Climb\n• After Christmas\n• Breath\n• Photograph\n• Distance\n• Skirrid",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Starting with ‘\"Keyways\"’, compare how Sheers and your paired poet present the end of love. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "amber",
+    "modelAnswer": "• Shop\n• Queue\n• Technical words\n• Concert\n• Lock\n• Teeth\n• Exactness",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ],
+  "red": [
+   {
+    "q": "“In Skirrid Hill every kind of closeness contains its own ending” In the light of this view, compare the presentation of love and loss in Skirrid Hill and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Title\n• Swans\n• Keys\n• Father\n• Farrier\n• Dead\n• Form\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   },
+   {
+    "q": "Compare and contrast the presentation of the land as a keeper of memory in Skirrid Hill and in your paired text. You must analyse at least two poems from each text.",
+    "marks": 60,
+    "tier": "red",
+    "modelAnswer": "• Soil\n• War\n• Work\n• Nation\n• Body\n• Other text\n• Judgement",
+    "marks_scheme": "49 to 60 marks: a perceptive, confident argument about the whole task. Well-chosen references, exact analysis of methods, and context and other readings that sharpen the argument.\n37 to 48 marks: a clear, thorough and logical argument, with good analysis of methods, relevant context and other readings.\n25 to 36 marks: a straightforward, relevant answer. Methods and context are explained, but not always linked to the argument.\n13 to 24 marks: some relevant points with general references. Partly descriptive, with little on methods.\n1 to 12 marks: a few simple points, or retells the text.\nLinks between the two texts, context and different readings all count."
+   }
+  ]
+ },
  "UN.1": {
   "green": [
    {
