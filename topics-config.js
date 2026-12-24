@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 303 topics are examined.
+      /* One unit from each of three groups, so 18 of these 310 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4664,6 +4664,7 @@
           label: 'Unit 3: thematic study',
           prompt: 'Which thematic unit are you taking?',
           choices: [
+            { value: 'Y304', label: 'Y304 The Church and Medieval Heresy', prefix: 'Y304.' },
             { value: 'Y305', label: 'Y305 The Renaissance', prefix: 'Y305.' },
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
             { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
@@ -4869,6 +4870,13 @@
         { id: 'Y224.2', name: 'Apartheid and Reconciliation: Apartheid and Growing Resistance, 1955–78', sub: 'Verwoerd, Sharpeville, Rivonia, Soweto' },
         { id: 'Y224.3', name: 'Apartheid and Reconciliation: The Collapse of Apartheid, 1978–89', sub: 'Botha, the UDF, sanctions, de Klerk' },
         { id: 'Y224.4', name: 'Apartheid and Reconciliation: A New South Africa, 1989–99', sub: 'The 1994 election, Mandela, truth and rights' },
+        { id: 'Y304.1', name: 'The Church and Medieval Heresy c.1100–1437: The causes and nature of heretical movements, c.1100–1437', sub: 'Cathars, Waldensians, Lollards and why heresy grew' },
+        { id: 'Y304.2', name: 'The Church and Medieval Heresy c.1100–1437: Support for heretical movements, c.1100–1437', sub: 'Class, gender, leaders, and why movements failed' },
+        { id: 'Y304.3', name: 'The Church and Medieval Heresy c.1100–1437: The impact of heresy on the Church, c.1100–1437', sub: 'Crusades, the council of 1215 and the threat from heresy' },
+        { id: 'Y304.4', name: 'The Church and Medieval Heresy c.1100–1437: Maintaining the authority of the Church, c.1100–1437', sub: 'Preaching, friars, the inquisition and popular religion' },
+        { id: 'Y304.5', name: 'The Church and Medieval Heresy c.1100–1437: John Wycliffe and the Lollards to c.1420', sub: 'Dominion, the English Bible, 1382, 1401 and Oldcastle' },
+        { id: 'Y304.6', name: 'The Church and Medieval Heresy c.1100–1437: The Mendicant Orders', sub: 'Dominic, Francis, Clare, the Spirituals and the towns' },
+        { id: 'Y304.7', name: 'The Church and Medieval Heresy c.1100–1437: Huss and the Hussites 1400–1436', sub: 'Constance, Tabor, Žižka, Lipany and the Compacts' },
         { id: 'Y305.1', name: 'The Renaissance c.1400–c.1600: Artistic and cultural development, c.1400–c.1600', sub: 'Humanism, patrons, printing, Italy and the north' },
         { id: 'Y305.2', name: 'The Renaissance c.1400–c.1600: The role of the individual, c.1400–c.1600', sub: 'The Medici, Leonardo, Michelangelo, Erasmus and Dürer' },
         { id: 'Y305.3', name: 'The Renaissance c.1400–c.1600: Religion and religious change, c.1400–c.1600', sub: 'The popes, Christian humanism and church music' },
