@@ -1408,6 +1408,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y112.1": {
+  "green": [
+   {
+    "q": "Outline two reasons for the Liberal victory in 1906.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tariff reform split\n• Chinese labour\n• Education Act\n• Taff Vale\n• Pact with Labour",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two methods used by campaigners for women's votes.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Petitions\n• Marches\n• Window-breaking\n• Arson\n• Hunger strikes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the constitutional crisis of 1909 to 1911.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Budget\n• Lords reject it\n• January election\n• Budget passed\n• December election\n• Threat of new peers\n• Parliament Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two actions of Balfour's government from 1902 to 1905.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Education Act\n• Licensing Act\n• Entente with France\n• Defence committee\n• Unemployed Workmen Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the House of Lords rejected the People's Budget.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land taxes\n• Tory majority\n• Tariff reform\n• Fear of socialism\n• Lloyd George's speeches",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a crisis over Ireland in 1912 to 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Balance of power\n• Parliament Act\n• Ulster\n• Bonar Law\n• Private armies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was so much industrial unrest in 1910 to 1914.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wages\n• Full employment\n• Union growth\n• Syndicalism\n• Employers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Conservatives lost power so heavily in 1906.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tariffs\n• Taff Vale\n• Education\n• Chinese labour\n• Pact",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Source A: From a speech by Lloyd George at Limehouse, July 1909 (adapted). \"The landlord's sole function, his chief pride, is the stately consumption of wealth produced by others.\"\nSource B: From a speech by a Conservative peer in the House of Lords, November 1909 (adapted). \"It is not a budget but a revolution. This House would fail in its duty if it did not refer the matter to the judgement of the people.\"\nSource C: From the diary of a shopkeeper in Derby, December 1909. \"The old lady at number nine had her five shillings on Friday and bought tea. She says that she does not care which lord pays for it.\"\nSource D: From a letter by a Liberal peer to his son, December 1909. \"I voted for the budget though it will cost me a farm. My friends will not speak to me at the club. They say that the people are with us. I asked which of them had met any.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the House of Lords was right to reject the People's Budget.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: attack on landlords, shows why the Lords felt provoked\n• B: the case for rejecting it, claims to defend the voters\n• C: private, shows who gained\n• D: private, a peer who saw the danger\n• Context: convention on money bills, 1910 elections, Parliament Act\n• Judgement on the set",
+    "marks_scheme": "Level 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The Liberal government of 1906 to 1914 created most of its own problems.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: provoked Lords, delay over Ulster and women\n• Against: old grievances, Conservative tactics, prices\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y112.2": {
+  "green": [
+   {
+    "q": "Outline two groups helped by the Liberal welfare reforms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Children\n• Old people\n• Sick workers\n• Unemployed\n• Low-paid workers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two causes of poverty found by social investigators.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Low pay\n• Old age\n• Illness\n• Death of wage earner\n• Large families\n• Irregular work",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two arguments used against the Liberal welfare reforms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Self-help\n• Cost\n• Loss of freedom\n• Harm to friendly societies\n• Socialism",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three reasons for social reform after 1900.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Booth and Rowntree\n• Boer War\n• Germany\n• Labour\n• New Liberalism\n• National efficiency",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Liberals introduced welfare reforms after 1906.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poverty studies\n• Boer War\n• New Liberalism\n• Labour\n• German example",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the National Insurance Act was controversial.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Doctors\n• Friendly societies\n• Deductions from wages\n• Women\n• Cost",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why old age pensions were introduced in 1908.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poverty of the old\n• Workhouse shame\n• New Zealand and Germany\n• By-elections\n• Asquith's budget",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the health of children became a political issue after 1900.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Boer War\n• Birth rate\n• Schools\n• Empire\n• Local studies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Source A: From a study of York by a social investigator, 1901 (adapted). \"A family living on this scale must never spend a penny on railway fare or omnibus. They must never contribute anything to their church. The children must have no pocket money.\"\nSource B: From a speech by a Conservative MP, 1908 (adapted). \"To give a man a pension whether he has saved or not is to tell the careful that they have been fools.\"\nSource C: From the notes of a school doctor in Leeds, 1909. \"Of forty boys, eleven had shoes that kept out water. The teacher asks me what I shall prescribe.\"\nSource D: From a note by a Liberal minister, 1908 (adapted). \"There is a tremendous policy in social organisation. The need is urgent and the moment ripe. Germany, with a harder climate and far less wealth, has managed to establish good conditions for her people.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the Liberals introduced welfare reforms out of concern for the poor.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: research that shaped opinion, not a politician\n• B: opponent, says that it will harm the careful\n• C: professional, shows need on the ground\n• D: private, shows concern mixed with rivalry and party gain\n• Context: by-elections, Labour, Boer War\n• Judgement on the set",
+    "marks_scheme": "Level 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The Liberal welfare reforms were limited in their aims and in their effects.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: small sums, exclusions, Poor Law\n• Against: pensions, insurance, new principle\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y112.3": {
+  "green": [
+   {
+    "q": "Outline two powers that the government gained under DORA.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Censorship\n• Land\n• Factories\n• Pub hours\n• Arrest\n• Rationing later",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Representation of the People Act of 1918.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• All men at 21\n• Women over 30 with property\n• Electorate 21 million\n• New voters for Labour",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the fall of Asquith in December 1916.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Somme\n• Conscription\n• Style\n• Press\n• Lloyd George and Bonar Law",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three effects of the war on women.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Munitions\n• Transport\n• Land\n• Services\n• Pay\n• Vote at 30\n• Jobs lost",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Asquith lost power in December 1916.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Somme\n• Style\n• Press\n• Bonar Law\n• Lloyd George's ambition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Liberal Party was in trouble by 1918.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Split\n• Coupon\n• State control\n• New voters\n• Labour",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the position of women changed during the war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Labour shortage\n• Munitions\n• Services\n• Vote\n• Limits",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why conscription was introduced in 1916.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Losses\n• Fewer volunteers\n• Fairness\n• Industry needs\n• Conservative pressure",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Source A: From a recruiting speech, September 1914 (adapted). \"The man who hangs back now will have to answer to his children, and I would not care to hear the answer that he gives.\"\nSource B: From a statement by an officer and poet, July 1917 (adapted). \"I believe that this war, upon which I entered as a war of defence and liberation, has now become a war of aggression and conquest.\"\nSource C: From a letter by a munitions worker in Leeds, 1917. \"The money is good and my hands are yellow. Mother cried when she saw me. Then I showed her the money, and she cried again, but not in the same way.\"\nSource D: From a tribunal record, Huddersfield, 1916 (adapted). \"Asked if he would defend his sister from a German, the applicant said that he had no sister. Asked what he would do if everyone thought as he did, he said that there would be no war.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nUsing these four sources in their historical context, assess how far they support the view that the British people supported the war in the years 1914 to 1918.",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: official effort, suggests that some held back\n• B: protest by a decorated officer\n• C: private, mixed feelings, but works\n• D: legal record, shows principled minority\n• Context: 2.5 million volunteers, 16,000 objectors\n• Judgement on the set",
+    "marks_scheme": "Level 6 (26 to 30 marks): tests the view with all four sources, using their provenance and exact knowledge throughout, and reaches a convincing judgement.\nLevel 5 (21 to 25): uses all four sources with good context and provenance, and reaches a supported judgement.\nLevel 4 (16 to 20): uses the sources to answer the question, with some context or provenance, and gives a fair judgement.\nLevel 3 (11 to 15): partly tests the view. The sources are used mostly for what they say.\nLevel 2 (6 to 10): describes the sources, with a weak link to the view.\nLevel 1 (1 to 5): a few points taken from the sources.\nAll 30 marks are for AO2. The question is about how far the sources, as a set, support the view."
+   },
+   {
+    "q": "\"The Liberal Party was the main victim of the First World War.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: split, 1918, principles broken\n• Against: party survived in 1914 to 1916, Labour's rise, long-term change\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y112.4": {
+  "green": [
+   {
+    "q": "Outline two reasons for the fall of Lloyd George in 1922.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Honours\n• Chanak\n• Ireland\n• Carlton Club\n• Slump",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two acts of the first Labour government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Wheatley Act\n• Better benefits\n• Recognised USSR\n• Dawes Plan\n• Lower duties",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two social reforms of the Conservative government of 1924 to 1929.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Widows' pensions\n• Local Government Act\n• Equal Franchise\n• Electricity grid\n• BBC charter",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three general elections between 1922 and 1929 and their results.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1922, Conservative\n• 1923, none\n• 1924, Conservative\n• 1929, Labour largest party",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Labour was able to form a government in 1924.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tariff election\n• Hung Parliament\n• Asquith\n• Liberal split\n• King's choice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Conservatives dominated politics from 1924 to 1929.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Baldwin\n• Liberal collapse\n• Red scare\n• Reforms\n• United party",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Conservatives lost power in 1929.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Unemployment\n• Dull campaign\n• Labour's image\n• Liberals\n• New voters",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Conservatives left the coalition in 1922.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Distrust\n• Honours\n• Chanak\n• Ireland\n• Newport by-election",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Stanley Baldwin brought stability to Britain in the years 1923 to 1929.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: tone, reforms, strike beaten\n• Against: 1923 error, gold, miners, unemployment\n• Judgement: he calmed politics, but left the economic causes of unrest in place",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Liberal Party caused its own decline in the years 1916 to 1929.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: splits, 1924 choice\n• Against: class voting, Labour, system\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y112.5": {
+  "green": [
+   {
+    "q": "Outline two effects of the Depression on Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Unemployment\n• Exports fell\n• Cuts\n• Means test\n• Regions hit hardest",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the British Union of Fascists.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mosley\n• Black shirts\n• Anti-Jewish\n• Public meetings\n• Perhaps 50,000 at its height",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two policies of the National Government to help the economy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Left gold\n• Low interest rates\n• Tariffs\n• Imperial preference\n• Special Areas\n• Housing",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in the political crisis of 1931.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Slump\n• Budget gap\n• May Report\n• Run on the pound\n• Cabinet split\n• National Government\n• Election",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why a National Government was formed in 1931.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Slump\n• Gold\n• Benefit cuts\n• Cabinet split\n• The King's advice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why some parts of Britain suffered more than others in the 1930s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Staples\n• New industry in the South\n• Transport\n• Skills\n• Housing",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the British Union of Fascists failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Recovery\n• Violence\n• Public Order Act\n• National Government\n• Mosley's errors",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Edward VIII had to give up the throne.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Divorce\n• Church\n• Baldwin\n• Dominions\n• Refusal to give her up",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The National Government dealt successfully with the problems of the 1930s.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: pound, recovery, stability, housing\n• Against: means test, depressed areas, appeasement\n• Judgement: it protected the majority, but did too little for the areas that needed it most",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Political extremism was never a real threat in Britain in the 1930s.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: votes, seats\n• Against: Cable Street, Jews in East End, support in 1934\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y112.6": {
+  "green": [
+   {
+    "q": "Outline two reasons for the weakness of the coal industry.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lost exports\n• Small pits\n• Little machinery\n• Gold Standard\n• Private owners",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps to the General Strike.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Mines returned, 1921\n• Gold\n• Pay cuts\n• Red Friday\n• Samuel\n• Lock-out\n• TUC calls strike",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the Depression on Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Unemployment\n• Exports fell\n• Cuts\n• Means test\n• Regions hit hardest",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two policies of the National Government to help the economy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Left gold\n• Low interest rates\n• Tariffs\n• Imperial preference\n• Special Areas\n• Housing",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the General Strike took place.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Coal\n• Pay cuts\n• Samuel Report\n• TUC support\n• Daily Mail incident\n• Red Friday",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the TUC called off the General Strike.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Fear of losing control\n• Government ready\n• Samuel's memo\n• Limited support",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why some parts of Britain suffered more than others in the 1930s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Staples\n• New industry in the South\n• Transport\n• Skills\n• Housing",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the staple industries declined after 1918.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lost markets\n• Rivals\n• Old methods\n• Gold\n• Less demand for coal and ships",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Government policy did little to bring about economic recovery.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: natural recovery, housing, rearmament\n• Against: cheap money, tariffs\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The General Strike was doomed from the start.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: preparation, moderate leaders\n• Against: solid support, surprise at the end\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
+ "Y112.7": {
+  "green": [
+   {
+    "q": "Outline two industries nationalised by Labour between 1945 and 1951.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Coal\n• Railways\n• Electricity\n• Gas\n• Steel\n• Bank of England",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the National Health Service in 1948.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Free at the point of use\n• Paid for by taxes\n• Hospitals nationalised\n• Open to all",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which the government controlled people's lives in the war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Rationing\n• Call-up of women\n• Blackout\n• Censorship\n• Direction of labour\n• Identity cards",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three reasons why Labour won the election of 1945.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1930s\n• Beveridge\n• Record in office\n• Campaign\n• Churchill's mistakes\n• Desire for homes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Beveridge Report was so popular.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wartime unity\n• Memory of the 1930s\n• Simple plan\n• Everyone covered\n• Press",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Bevan had to compromise with the doctors.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• BMA votes\n• Need for staff\n• Private beds\n• Pay",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Churchill became Prime Minister in May 1940.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Norway\n• Labour\n• Halifax\n• Warnings over Germany\n• Energy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Labour governments had so many economic problems.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War debts\n• Loan terms\n• Dollar gap\n• Fuel crisis\n• Defence\n• Korea",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Labour governments of 1945 to 1951 met the hopes of the people who had voted for them.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: NHS, insurance, jobs, houses\n• Against: austerity, housing shortfall, rationing, charges, class\n• Judgement: it kept its largest promises, but at a price that tired its supporters",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Labour won the election of 1945 because of Conservative mistakes.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1930s, Gestapo speech\n• Against: Beveridge, Labour's record\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   }
+  ]
+ },
  "Y113.1": {
   "green": [
    {

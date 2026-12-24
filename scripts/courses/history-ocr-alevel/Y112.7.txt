@@ -1,0 +1,20 @@
+# Domestic politics, 1940-51
+## green
+@history-aqa-alevel/2M.5.green 1-20
+## amber
+@history-aqa-alevel/2M.5.amber 1-20
+## red
+@history-aqa-alevel/2M.5.red 1-10
+## w-green
+@history-aqa-alevel/2M.5.w-green 1-4
+## w-amber
+@history-aqa-alevel/2M.5.w-amber 1-4
+## w-red
+@history-aqa-alevel/2M.5.w-red 1
+@history-aqa-alevel/2M.5.practice 15
+## practice
+@history-aqa-alevel/2M.5.practice 1-14
+@history-aqa-alevel/2M.5.practice 16-18
+P10 | Explain why Labour lost the election of October 1951. | Split; Tired leaders; Korea; Rationing; Electoral system
+E25 | The Labour governments lost power in 1951 because of their economic policies. | For: austerity, devaluation, charges; Against: divisions, age, Conservative recovery, votes; Judgement
+E25 | The coalition government of 1940 to 1945 did more to shape modern Britain than the Labour governments that followed. | For: Beveridge, Butler, 1944 papers; Against: NHS, insurance, nationalisation passed later; Judgement

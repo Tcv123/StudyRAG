@@ -1,0 +1,42 @@
+# British politics, 1918-29
+## green
+@history-aqa-alevel/2M.2.green 12,20
+@history-aqa-alevel/2M.3.green 1,3,4,6-12,14,17,19,20
+How many seats did Labour win in the election of December 1918? | About 60 | About 160 | About 260 | About 6
+Which scandal involved selling titles for party money? | The honours scandal | The Marconi scandal | The Zinoviev affair | The Campbell case
+Which crisis with Turkey in 1922 alarmed Conservatives? | Chanak | Suez | Gallipoli | Corfu
+Who led the Liberal Party from 1926? | David Lloyd George | Herbert Asquith | Herbert Samuel | Winston Churchill
+## amber
+@history-aqa-alevel/2M.2.amber 12-14,16,20
+@history-aqa-alevel/2M.3.amber 1,2,5-10,16,19,20
+Why did the Liberals and Conservatives in the coalition begin to quarrel? | Conservatives had most of the seats and disliked Lloyd George's methods and power | Liberals had most of the seats and disliked the free trade policy of the Conservatives | Both parties wanted to leave the empire, but could not agree on when to do so | Both parties wanted Labour to join, but could not agree on how many ministers it should have
+What was the effect of the three-party system in 1923 to 1924? | No party had a majority, and the third party had to choose which one to support | One party had a huge majority, and the others were not able to oppose its laws | The king chose the ministers from each party, and Parliament did not meet for a year | The three parties formed a coalition, and there was no opposition in the Commons
+How did Baldwin unite the Conservatives after 1923? | He dropped tariffs for the time being and brought back the former coalition ministers | He pressed on with tariffs and expelled all the ministers who had been in the coalition | He handed power to Churchill and stayed in the party only as an ordinary member | He promised to end the House of Lords and brought in several Labour ministers
+Why did class matter more in politics after 1918? | Most workers now had the vote, and Labour claimed to speak for them | Most workers had lost the vote, and Labour had been banned from speaking | The middle class had disappeared, and only two classes were left to vote | The parties had agreed that each class should elect its own Parliament
+## red
+@history-aqa-alevel/2M.2.red 1,3,7
+@history-aqa-alevel/2M.3.red 1,3,4,6,9
+Who gained most from the decline of the Liberals? | The Conservatives gained middle-class votes, and Labour gained the place of main opponent | Labour gained nearly all the votes, and the Conservatives became the third party for years | The Communists gained most of the votes, and Labour was reduced to a very small party | Nobody gained, since former Liberal voters stayed at home in each election of the 1920s
+Which best sums up British politics from 1918 to 1929? | A confused period of three parties ended with Labour and the Conservatives as the main rivals | A calm period of two parties ended with the Liberals and the Conservatives as the main rivals | A long period of coalition ended with a dictatorship of the right under Baldwin and Churchill | A short period of Labour rule ended with the return of the Liberals under Asquith in 1924
+## w-green
+@history-aqa-alevel/2M.2.w-green 3
+@history-aqa-alevel/2M.3.w-green 2,3
+@history-aqa-alevel/2M.3.practice 5
+## w-amber
+@history-aqa-alevel/2M.3.w-amber 1,3,4
+@history-aqa-alevel/2M.2.practice 10
+## w-red
+@history-aqa-alevel/2M.3.w-red 1
+@history-aqa-alevel/2M.3.practice 15
+## practice
+@history-aqa-alevel/2M.2.practice 7,12,16
+@history-aqa-alevel/2M.3.practice 1,2,6,7,8,12,17,18
+O4 | reasons for the victory of the coalition in 1918. | Victory; Coupon; Asquith weak; New voters; Promises
+O4 | features of Baldwin's style of leadership. | Calm; Moderate; Radio; Country image; Conciliation
+O6 | reasons for the decline of the Liberals from 1918 to 1929. | Split; Class; Labour; Money; 1924; Electoral system
+P10 | Explain why the Liberals did so badly in the election of 1924. | Blamed for Labour; Few candidates; Money; Red scare; Asquith
+P10 | Explain why the Conservatives won so many elections between the wars. | United; Funds; Women voters; Fear of Labour; Baldwin
+E25 | Lloyd George was responsible for his own fall in 1922. | For: honours, Chanak, style; Against: Conservatives, slump, no party; Judgement
+E25 | Ramsay MacDonald did more than anyone else to make Labour a party of government. | For: 1924, image; Against: Henderson, unions, franchise, Liberal split; Judgement
+E25 | Conservative strength was more important than the weakness of other parties in the years 1918 to 1929. | For: organisation, Baldwin; Against: Liberal split, inexperience of Labour; Judgement
+E25 | The extension of the vote in 1918 was the most important political change of the period. | For: size, Labour, women; Against: Liberal split, 1922, 1924; Judgement

@@ -3229,12 +3229,6 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
     "markScheme": "For: battle on English soil, Lincoln, timing\nAgainst: Warbeck's foreign help, length, Stanley\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
    },
    {
-    "q": "\"Taxation caused Henry VII more trouble than the Yorkists did.\" Assess the validity of this view.",
-    "marks": 25,
-    "command": "Assess the validity",
-    "markScheme": "For: 1489, 1497\nAgainst: Stoke, Warbeck, plots\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
-   },
-   {
     "q": "\"Henry VII owed his survival to the weakness of his enemies.\" Assess the validity of this view.",
     "marks": 25,
     "command": "Assess the validity",
@@ -5507,6 +5501,756 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
     "marks": 30,
     "command": "Assess the value of the sources",
     "markScheme": "A: appeal, shows aims, may overstate support\nB: official, shows why many fled to the hills\nC: later, local, shows civilians caught between two sides\nKnowledge: CLN, Marzabotto, April 1945\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2M.1": {
+  "name": "Wars and Welfare: The Liberal Crisis, 1906–14",
+  "questions": [
+   {
+    "q": "Outline two taxes proposed in the People's Budget.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Super-tax\nLand value duties\nHigher income tax\nDeath duties\nTobacco and spirits\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of the Parliament Act of 1911.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "No veto on money bills\nTwo-year delay\nElections every five years\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two steps towards conflict in Ulster.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Covenant, 1912\nUVF\nCurragh\nLarne guns\nIrish Volunteers\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two strengths of the British economy before 1914.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Coal, cotton, ships\nExports\nCity of London\nEmpire\nInvisible earnings\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three Liberal welfare reforms and what each one did.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "School meals\nMedical inspection\nPensions\nLabour Exchanges\nTrade Boards\nNational Insurance\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three problems for the Liberals from 1910 to 1914.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "No majority\nUlster\nStrikes\nSuffragettes\nMarconi\nBy-elections lost\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three main political leaders of the period and their importance.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Campbell-Bannerman\nAsquith\nLloyd George\nChurchill\nBalfour\nBonar Law\nRedmond\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Conservatives opposed the Liberals so bitterly after 1909.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Budget\nLords\nIreland\nLost elections\nBonar Law\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the suffragettes became more militant.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Failed bills\nPolice violence\nPublicity\nAsquith\nForce-feeding\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Labour Party grew between 1906 and 1914.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Pact\nUnions\nTrade Disputes Act\nPayment of MPs\nMiners join\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the National Insurance Act was controversial.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Doctors\nFriendly societies\nDeductions from wages\nWomen\nCost\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Liberal welfare reforms did little to reduce poverty.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: small sums, gaps, Poor Law left\nAgainst: pensions, insurance, principle\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Fear of the Labour Party was the main reason for Liberal reforms.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: by-elections, Germany\nAgainst: only 29 MPs, New Liberalism, efficiency\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The House of Lords was to blame for the constitutional crisis.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: rejection, Tory bias\nAgainst: provocation, Lloyd George, Irish pressure\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The suffragettes did more harm than good to their cause.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: public anger, excuse\nAgainst: publicity, pressure, peaceful failure\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Britain was close to civil war in the summer of 1914.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Ulster, guns, army\nAgainst: talks, war intervened, most of Britain calm\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Liberal Party was already in decline by 1914.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: seats lost, strikes, by-elections\nAgainst: in office, reforms, Labour dependent\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Lloyd George was the most important figure in the Liberal governments.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: budget, insurance\nAgainst: Asquith, Churchill\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a speech by Emmeline Pankhurst, 1913 (adapted). \"You have two babies very hungry. One waits patiently. The other screams and kicks until it is fed. We know perfectly well which baby is attended to first.\"\nSource B: From a statement by Millicent Fawcett, 1912 (adapted). \"The violence offered has not been so great as many suppose, but it has raised a storm of anger that makes our work in the country far harder.\"\nSource C: From a letter by a Liberal MP to his wife, 1912. \"I had meant to vote for the bill. Then a stone came through the window of my club, and I found I could not be seen to be pushed.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the campaign for women's suffrage..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public case for militancy\nB: rival leader, moderate\nC: private, shows effect on MPs, or an excuse\nKnowledge: Conciliation Bills, Cat and Mouse Act\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a study of York by a social investigator, 1901 (adapted). \"A family living on this scale must never spend a penny on railway fare or omnibus. They must never contribute anything to their church. The children must have no pocket money.\"\nSource B: From a speech by a Conservative MP, 1908 (adapted). \"To give a man a pension whether he has saved or not is to tell the careful that they have been fools.\"\nSource C: From the notes of a school doctor in Leeds, 1909. \"Of forty boys, eleven had shoes that kept out water. The teacher asks me what I shall prescribe.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying poverty and the need for reform..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: careful research, shows strict poverty line\nB: political, shows self-help values\nC: professional record, small sample\nKnowledge: Boer War, school medical service, pensions\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2M.2": {
+  "name": "Wars and Welfare: The Impact of War, 1914–22",
+  "questions": [
+   {
+    "q": "Outline two reasons why so many men volunteered in 1914.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Patriotism\nFriends\nPay\nPosters\nHopes of a short war\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the war on British trade and industry.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Debts\nLost markets\nState control\nSteel and chemicals grew\nShipping lost\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of the Anglo-Irish Treaty of 1921.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Dominion status\nOath\nPorts\nNorthern Ireland could opt out\nBoundary Commission\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which the government tried to win support for the war.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Posters\nFilms\nCensorship\nWar savings\nSpeeches\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the war affected civilians.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Bombing\nRationing\nWork\nLoss\nTaxes\nControls\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons for the growth of Labour from 1914 to 1922.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Franchise\nConstitution\nUnions\nLiberal split\nOffice\nRedistribution\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three domestic achievements of the Lloyd George coalition.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Addison Act\nUnemployment insurance\nFisher Act\nMinistry of Health\nIrish treaty\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why conscription was introduced in 1916.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Losses\nFewer volunteers\nFairness\nIndustry needs\nConservative pressure\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was so much industrial unrest in 1919 to 1921.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prices\nUnion strength\nMines returned\nFear of revolution\nSlump\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Conservatives left the coalition in 1922.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Distrust\nHonours\nChanak\nIreland\nNewport by-election\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why housing was a major issue after 1918.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No building in war\nPromise\nRent controls\nSlums\nSoldiers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Lloyd George was a more successful Prime Minister in war than in peace.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: munitions, unity, victory\nAgainst: Ireland, housing, slump\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Women gained little from the First World War.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: jobs lost, vote limited\nAgainst: vote, confidence, professions\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The state's control of the economy was the most important change of the war years.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: mines, rail, food\nAgainst: controls ended, politics, women\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"British mistakes were the main reason for the loss of most of Ireland.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: executions, conscription, Black and Tans\nAgainst: Sinn Féin, IRA, Ulster, long nationalism\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Liberal Party was destroyed by the quarrel of Asquith and Lloyd George.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1916, 1918\nAgainst: Labour, class, franchise\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The British people supported the war throughout the years 1914 to 1918.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: volunteers, few objectors\nAgainst: strikes, war-weariness, tribunals\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The promises made to the people in 1918 had been broken by 1922.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: slump, Geddes, housing\nAgainst: insurance, homes built, Fisher\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the proclamation read in Dublin, April 1916 (adapted). \"We declare the right of the people of Ireland to the ownership of Ireland, and to the unfettered control of Irish destinies.\"\nSource B: From a speech by an Irish Nationalist MP in the Commons, May 1916 (adapted). \"You are washing out our whole life work in a sea of blood. It is not murderers who are being executed. It is insurgents who have fought a clean fight.\"\nSource C: From the diary of a Dublin shop assistant, May 1916. \"We threw cabbage stalks at them on the Sunday. By the Friday week my father had taken off his hat to a photograph.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Easter Rising and its results..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: aims of the rebels\nB: moderate leader, sees that he is losing support\nC: private, shows the swing in opinion\nKnowledge: executions, Sinn Féin in 1918\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by Stanley Baldwin at the Carlton Club, October 1922 (adapted). \"He is a dynamic force, and a dynamic force is a very terrible thing. It may crush you, but it is not necessarily right.\"\nSource B: From a letter by a Liberal minister, October 1922 (adapted). \"They used him to win the war and to win the election. Now that the Irish are quiet and the unions beaten, they have no more use for him.\"\nSource C: From a cartoon caption in a popular paper, 1922. \"Knighthoods today, sir? The baronetcies are fresh in, but we have had a run on them.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the fall of the coalition in 1922..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: decisive speech by a rival, shows distrust\nB: Liberal view, partisan but shrewd\nC: humour, shows public image of the honours scandal\nKnowledge: Chanak, Bonar Law, honours\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2M.3": {
+  "name": "Wars and Welfare: The Search for Stability, 1922–29",
+  "questions": [
+   {
+    "q": "Outline two problems of the Liberal Party in the 1920s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Split\nMoney\nThird place\nLabour\nLittle to say until 1929\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of the Trade Disputes Act of 1927.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "No sympathetic strikes\nNo mass picketing\nCivil servants\nMembers had to opt in to the political levy\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the return to gold in 1925.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Dear exports\nWage cuts\nCoal\nHigh interest rates\nCity pleased\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of popular culture in the 1920s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cinema\nRadio\nDance halls\nDaily papers\nFashion\nFootball\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three general elections between 1922 and 1929 and their results.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1922, Conservative\n1923, none\n1924, Conservative\n1929, Labour largest party\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leading politicians of the 1920s and what they did.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Baldwin\nMacDonald\nChurchill\nN. Chamberlain\nSnowden\nLloyd George\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the position of women changed between 1918 and 1929.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Vote\nMPs\nProfessions\nDivorce, 1923\nBirth control\nMarriage bar stayed\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the first Labour government achieved so little.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Minority\nNine months\nCaution\nLiberals\nSnowden's finance\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Britain returned to the Gold Standard.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Confidence\nExperts\nTradition\nCity\nStable trade\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the TUC called off the General Strike.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cost\nFear of losing control\nGovernment ready\nSamuel's memo\nLimited support\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why unemployment never fell below a million in the 1920s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Staples\nGold\nForeign rivals\nLittle mobility\nPolicy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The first Labour government was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: short, few laws\nAgainst: housing, diplomacy, respect\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The General Strike was doomed from the start.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: preparation, moderate leaders\nAgainst: solid support, surprise at the end\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The return to gold was the worst mistake of British governments in the 1920s.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: exports, coal\nAgainst: structural decline, miners, no jobs policy\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Liberal Party caused its own decline in the years 1916 to 1929.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: splits, 1924 choice\nAgainst: class voting, Labour, system\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"British society was more divided in 1929 than in 1918.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: regions, class, strike\nAgainst: vote, culture, calmer politics\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Fear of Communism had a major influence on British politics in the 1920s.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Zinoviev, 1926, Campbell\nAgainst: small party, Labour moderate\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Labour gained power in 1929 because of Conservative failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: unemployment, Safety First\nAgainst: Labour growth, votes for women, Liberals\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the diary of King George V, January 1924 (adapted). \"Today 23 years ago dear Grandmama died. I wonder what she would have thought of a Labour Government.\"\nSource B: From a speech by Ramsay MacDonald, January 1924 (adapted). \"Until you have been in office, until you have seen those files, you have no idea how much we have to learn. We must show the country that we are safe men.\"\nSource C: From a letter by a Glasgow shipyard worker, February 1924. \"They have been to the Palace in hired breeches. My brother is disgusted. I say, let them wear what they like if they build the houses.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the first Labour government..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: private, shows surprise more than hostility\nB: shows caution and aims\nC: private, shows mixed views in the party\nKnowledge: Wheatley, minority, Red Clydeside\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a report by a government inspector, 1928 (adapted). \"In one street of 40 houses in this valley I found six men in work. The shops give credit because there is no one else to sell to.\"\nSource B: From an advertisement for a new estate near London, 1929. \"Why pay rent? A modern home with electric light, a bath and a garden for 12 shillings a week. Eight minutes from the station.\"\nSource C: From the diary of a typist in Birmingham, 1927. \"Pictures on Monday, dancing on Thursday, pictures again on Saturday. Father says that I shall wear out my eyes or my shoes.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying life in Britain in the 1920s..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official, one badly hit area\nB: sales text, but shows growth in the South\nC: private, shows young women's leisure and wages\nKnowledge: coal, new industries, cinema\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2M.4": {
+  "name": "Wars and Welfare: The Hungry Thirties, 1929–39",
+  "questions": [
+   {
+    "q": "Explain why unemployment stayed so high in the North between the wars.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Coal\nShips\nCotton\nExports\nLittle new industry\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The National Government dealt well with the Depression in the years 1931 to 1939.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: cheap money, houses\nAgainst: North, means test, world recovery\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline two cuts made by the National Government in 1931.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Benefit cut by 10 per cent\nMeans test\nTeachers' pay\nPolice and forces\nInvergordon\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two signs of rising living standards in the 1930s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Homes\nElectricity\nCars\nHolidays\nRadio\nCinema\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the Jarrow March.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "200 men\nShipyard closed\nPetition\nEllen Wilkinson\nPeaceful\nLittle result\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why people supported the policy of appeasement.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Memory of war\nBombing\nWeak forces\nEmpire\nSympathy over Versailles\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three challenges to political stability in the 1930s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1931\nHunger marches\nBUF\nCommunists\nAbdication\nThreat of war\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which life differed between regions in the 1930s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Jobs\nHealth\nHousing\nDiet\nNew factories\nMigration\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Labour government fell in August 1931.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Slump\nDeficit\nBankers\nCabinet split\nSnowden\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was a housing boom in the 1930s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Low interest\nCheap materials\nBuilding societies\nTransport\nReal wages\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Communism attracted some people in the 1930s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Unemployment\nSpain\nAnti-fascism\nUSSR's image\nIntellectuals\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"MacDonald's decision to form a National Government was right.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: pound, stability\nAgainst: party split, cuts, gold left anyway\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The means test was the most hated feature of the 1930s.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: pride, family\nAgainst: unemployment, cuts, bad housing\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Political extremism was never a real threat in Britain in the 1930s.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: votes, seats\nAgainst: Cable Street, Jews in East End, support in 1934\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Britain was two nations in the 1930s.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: regions, class\nAgainst: shared culture, some mixed areas\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Government policy did little to bring about economic recovery.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: natural recovery, housing, rearmament\nAgainst: cheap money, tariffs\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The abdication crisis strengthened the monarchy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: George VI, Baldwin\nAgainst: scandal, division, shock\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Baldwin was a more successful leader than MacDonald in the years 1929 to 1937.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1935, abdication\nAgainst: unemployment, defence\nMacDonald in 1931\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a statement by MacDonald to his Cabinet, August 1931 (adapted). \"The proposals represent the negation of everything that the Labour Party stood for, and yet I am absolutely satisfied that it is necessary in the national interest.\"\nSource B: From a letter by a Labour minister who had resigned, September 1931 (adapted). \"They asked the poorest to save the pound, and called it equality of sacrifice.\"\nSource C: From the diary of a bank clerk in Leeds, August 1931. \"People came for gold as if for bread. The manager told us to smile. By noon I was frightened by my own face.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the crisis of 1931..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: shows sense of duty and awareness of the cost\nB: bitter, party view\nC: private, shows panic\nKnowledge: May Report, 10 per cent, split of 11 to 9\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by Oswald Mosley, 1934 (adapted). \"The old parties have had their chance. We ask you to join us in a movement of the young, who will act while others talk.\"\nSource B: From a letter by a Conservative MP to a newspaper after a BUF meeting, June 1934 (adapted). \"Men were beaten by a dozen stewards when they had done no more than shout. It is a deeply shocking scene for an Englishman to have to see.\"\nSource C: From an interview with a Stepney tailor, recorded in the 1970s. \"We had chair legs and marbles. My mother threw things out of the window. I had not known that she owned so much crockery.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying fascism in Britain..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: propaganda, appeals to youth and action\nB: Conservative, so not hostile by habit, shows loss of respectable support\nC: later memory, vivid, maybe polished\nKnowledge: Olympia, Cable Street, Public Order Act\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2M.5": {
+  "name": "Wars and Welfare: The People’s War and Peace, 1939–51",
+  "questions": [
+   {
+    "q": "Explain why evacuation affected attitudes to poverty.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Town children in the country\nDirt and hunger seen\nReports\nPressure for reform\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Second World War was the main reason for the creation of the welfare state.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Beveridge, unity\nAgainst: earlier laws, Labour, Depression\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Explain why Labour had so many difficulties in the years 1947 to 1951.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fuel crisis\nDollars\nAusterity\nKorea\nSplit over charges\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Labour governments of 1945 to 1951 transformed Britain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: NHS, nationalisation, jobs\nAgainst: war had begun it, class stayed\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Outline two effects of the Blitz on British cities.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "About 43,000 killed by May 1941\nHomes lost\nShelters\nCoventry\nNight work\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two problems of the Labour government by 1951.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bevan resigns\nKorea\nPrices\nRationing\nIll ministers\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of life under austerity from 1945 to 1951.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bread rationed\nQueues\nClothes coupons to 1949\nBlack market\nSmall luxuries\nExport goods\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which women helped the war effort.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Factories\nLand Army\nForces\nWVS\nTransport\nCivil defence\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three acts and measures of the Labour government from 1945 to 1951.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Bank of England\nCoal\nRailways\nNational Insurance\nNHS\nTown planning\nSteel\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the war changed the role of the state.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Economy planned\nFood\nLabour\nHealth\nWelfare plans\nPropaganda\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons for the recovery of the Conservatives from 1945 to 1951.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Woolton\nMembers\nYoung candidates\nIndustrial Charter\nAttack on controls\nHomes promise\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why there was no collapse of morale in the Blitz.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Shelters\nWork\nLeadership\nPropaganda\nUneven bombing\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Labour nationalised key industries.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Clause IV\nPoor state\nPlanning\nUnions\nWar experience\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Second World War brought the British people closer together.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: evacuation, rationing, Blitz\nAgainst: class, strikes, crime\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Labour won the election of 1945 because of Conservative mistakes.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1930s, Gestapo speech\nAgainst: Beveridge, Labour's record\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The creation of the National Health Service was the greatest achievement of the Labour government.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: free, universal, lasting\nAgainst: full employment, insurance, coal\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Economic weakness limited what the Labour governments could do.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1947, 1949, austerity\nAgainst: large programme carried out\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Churchill's leadership was the main reason why Britain survived in 1940 to 1941.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: speeches, decision to fight\nAgainst: RAF, navy, home front, US aid\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a broadcast by Stafford Cripps, 1948 (adapted). \"First are exports. Second is capital investment in industry. And last are the needs, comforts and amenities of the family.\"\nSource B: From a leaflet of a housewives' league, 1947 (adapted). \"We won the war. Why is it that we may not buy a loaf without a coupon? We are tired of being told that it is good for us.\"\nSource C: From the diary of a teacher in Hull, July 1948. \"To the optician. No charge. The assistant and I both looked at the till, as if it might object.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying austerity after 1945..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official, frank about aims\nB: campaign text, mostly middle-class\nC: private, shows what reform meant in practice\nKnowledge: bread rationing, dollar gap, NHS\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a government film script, 1940 (adapted). \"The army of the people goes to its work. There is no panic, no fear, no despair. London can take it.\"\nSource B: From a secret report for the Ministry of Information on Coventry, November 1940 (adapted). \"There were open signs of hysteria, terror and neurosis. The feeling was that the town had been killed.\"\nSource C: From a letter by an evacuated boy, October 1939. \"They have a tap in the house and it gives hot. I have not told them that I miss our yard.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the experience of the home front..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: propaganda for British and American viewers\nB: secret, so freer to be honest, written just after the raid\nC: child's view, shows class gap\nKnowledge: Blitz, evacuation of 1.5 million\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2M.6": {
+  "name": "Wars and Welfare: Never Had It So Good? 1951–57",
+  "questions": [
+   {
+    "q": "Outline two features of the post-war consensus.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Welfare state\nFull employment\nMixed economy\nTalks with the unions\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two changes in the lives of young people.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "More money\nRock and roll\nCoffee bars\nEnd of National Service by 1963\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons for immigration to Britain in the 1950s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Labour shortage\nPoverty in the Caribbean\nPartition of India\nRight to enter under the 1948 Act\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Labour lost three elections in a row.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bevanites\nImage of rationing\nAffluence\nNuclear weapons\nLeadership\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Britain wanted its own nuclear weapons.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Great power status\nSoviet threat\nDoubts about the USA\nCheaper than a large army\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why television mattered in the years 1951 to 1964.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Coronation, 1953\nITV and adverts\nPolitics on screen\nSatire\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Outline two changes made by the Conservatives after 1951.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Steel and road haulage sold\nControls ended\nHomes\nCharges\nITV\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the Suez Crisis on politics at home.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Eden resigned\nParty split\nPetrol rationed\nLabour opposed\nMacmillan\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three features of the lives of women in the 1950s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Part-time work\nHousework machines\nMarriage young\nUnequal pay\nMagazines\nFew in top jobs\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons for the Conservative dominance from 1951 to 1957.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Prosperity\nHomes\nLabour split\nLeaders\nConsensus\nParty machine\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which British society was still traditional by 1957.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Class\nChurch\nMarriage\nLaw on homosexuality\nDeference\nEstablishment\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Labour Party was divided after 1951.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bevan\nGaitskell\nNuclear arms\nNationalisation\nDefeat\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why television became so important in the 1950s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Coronation\nITV\nHire purchase\nAdvertising\nFamily leisure\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The post-war consensus was more apparent than real in the years 1951 to 1957.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: rhetoric, private homes, steel\nAgainst: welfare, jobs, unions\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Affluence was the most important change in British society in the years 1951 to 1957.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: goods, wages\nAgainst: immigration, youth, continuity\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Conservative economic policy in the years 1951 to 1957 was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: stop-go, slow growth\nAgainst: jobs, end of rationing\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Labour's own divisions kept it out of power in the years 1951 to 1957.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Bevanites\nAgainst: prosperity, Conservative moderation, boundaries\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The position of women improved very little in the years 1951 to 1957.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: pay, roles\nAgainst: work, machines, equal pay in the civil service agreed in 1955\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a Cabinet paper, 1955 (adapted). \"These people are British subjects, and the case against control is strong. But if the numbers go on rising, the pressure for a law will be hard to resist.\"\nSource B: From a union leaflet in a Midlands bus depot, 1955. \"We have nothing against the coloured man. We ask only that no more than one in twenty be taken on, to protect our overtime.\"\nSource C: From an interview with a nurse from Barbados, recorded in the 1990s. \"The matron said that I had lovely English. I told her that it was the only one I had.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying New Commonwealth migration..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official, private, shows doubts inside government\nB: public, shows how prejudice was explained\nC: later memory, shows everyday attitudes\nKnowledge: Act of 1948, London Transport, Notting Hill\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by Aneurin Bevan to the Labour conference, October 1957 (adapted). \"If you carry this resolution you will send a British Foreign Secretary naked into the conference chamber.\"\nSource B: From an article by a well-known writer, November 1957 (adapted). \"Alone we defied Hitler, and alone we can defy this nuclear madness into which the spirit of Hitler seems to have passed.\"\nSource C: From the minutes of a village women's institute, December 1957. \"Mrs Hale spoke on the hydrogen bomb. There was a good discussion. Mrs Hale also judged the mincemeat.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the nuclear question..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: surprise change by the leader of the left\nB: helped to start CND\nC: local record, shows that concern was wide\nKnowledge: tests of 1952 and 1957, CND in February 1958\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
    }
   ]
  },

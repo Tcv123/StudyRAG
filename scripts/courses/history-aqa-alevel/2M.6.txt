@@ -1,0 +1,52 @@
+# Never had it so good? 1951-57
+## green
+@2S.1.green 1-3,5-7,9-11,13,17,18,20
+Which policy of the Conservatives after 1951 set a target of 300,000 homes a year? | Housing | Education | Transport | Health
+Who was Chancellor of the Exchequer from 1951 to 1955? | Rab Butler | Harold Macmillan | Hugh Gaitskell | Peter Thorneycroft
+What event of June 1953 led many people to buy or hire a television? | The Coronation of Elizabeth II | The Festival of Britain | The start of ITV | The Suez Crisis
+In which year did Churchill retire as Prime Minister? | 1955 | 1953 | 1957 | 1951
+What weapon did Britain first test in October 1952? | An atomic bomb | A hydrogen bomb | A jet fighter | A nuclear submarine
+Who resigned as Prime Minister in January 1957? | Anthony Eden | Winston Churchill | Harold Macmillan | Rab Butler
+What was hire purchase? | Buying goods by paying a small sum each week or month | Renting a home from the council with a right to buy it | Paying for a holiday through a company savings scheme | Hiring workers from abroad for a fixed number of years
+## amber
+@2S.1.amber 1-8,10-12,16-19
+What did the "Butler boom" of 1954 to 1955 show about economic policy? | Taxes were cut before an election and had to be raised again soon after | Taxes were raised before an election and had to be cut again soon after | Wages were frozen before an election and prices were set free soon after | Rationing was brought back before an election and it was ended soon after
+Why did the Conservatives denationalise only steel and road haulage? | Most public industries were accepted, and few buyers wanted loss-making ones | Most public industries had already been sold by Attlee before he left office | The unions had agreed to sell those two, but had refused to sell the others | The House of Lords had blocked the sale of coal, railways, gas and electricity
+Why did full employment make a difference to workers? | They could change jobs, ask for more pay and plan to buy things | They could be forced to work longer hours for the same weekly pay | They lost the right to join a union, since it was no longer needed | They had to give up part of their wages to help those out of work
+What did the Clean Air Act of 1956 respond to? | The London smog of 1952, which killed thousands of people | The nuclear tests of 1952, which had polluted the sea | The fire at a coal mine that destroyed a Welsh village | The growth of car ownership in the new northern suburbs
+Why did Eden's reputation collapse in 1956 to 1957? | He misled Parliament over Suez and had to withdraw in humiliation | He refused to act over Suez and was accused of being a coward | He lost a general election that he had not needed to call | He had tried to bring back rationing in order to save dollars
+## red
+@2S.1.red 1,3-5,9
+How far had austerity ended by 1957? | Rationing had gone and wages were rising, but housing and regions were still uneven | Rationing was still in force and wages were falling, but housing was no problem at all | It had ended in 1951, since the Conservatives had scrapped all controls in one week | It had not ended, since food and clothes were still rationed until Macmillan resigned
+What does the Labour split between Bevanites and Gaitskellites show? | The party disagreed on how far to go beyond the reforms of 1945 to 1951 | The party disagreed on whether to take part in general elections at all | The party agreed on policy, but was split over the date of a conference | The party agreed on nuclear arms, but was split over votes for women
+How should Churchill's peacetime government of 1951 to 1955 be judged? | Calm and conciliatory at home, but led by an ageing man interested mostly in world affairs | Harsh and divisive at home, but led by a young man interested mostly in economic reform | Radical, since it ended the health service and sold off most of the nationalised industries | Unimportant, since it lasted only a few weeks and passed no laws of any kind
+Why was Macmillan's claim of 1957 also a warning? | He asked if prosperity was "too good to last" while prices were rising | He asked if prosperity was "too good to share" with workers from abroad | He told voters that rationing would return if they voted for Labour | He told voters that the empire would have to pay for British wealth
+Which best sums up the years 1951 to 1957? | Living standards rose under a government that kept most of what Labour had built | Living standards fell under a government that destroyed most of what Labour had built | Living standards rose because the empire had recovered its old strength and wealth | Living standards fell because Britain had to fight a long war over the Suez Canal
+## w-green
+@2S.1.w-green 1,3
+O4 | signs of rising living standards by 1957. | End of rationing; Televisions; Cars; New homes; Wages; Holidays
+O4 | concerns in British society by 1957. | Race relations; Nuclear weapons; Youth crime; Prices; Women's role; Smog
+## w-amber
+P10 | Explain why the Conservatives won the election of 1955. | Prosperity; Budget; New leader; Labour split; Homes
+P10 | Explain why there was concern over the economy despite growth. | Stop-go; Imports; Inflation; Slow productivity; Defence costs
+P10 | Explain why people from the New Commonwealth came to Britain. | Jobs; Nationality Act; Poverty at home; Recruitment; War service
+@2S.1.w-amber 4
+## w-red
+E25 | The Conservative governments of 1951 to 1957 did little more than continue the work of Labour. | For: NHS, full employment, Butskellism; Against: end of controls, private homes, denationalised steel, tax cuts; Judgement: the framework stayed, but the aim was now private choice
+V30 | rising prosperity. ~ From a speech by Macmillan in Bedford, July 1957 (adapted). "Go around the country, go to the industrial towns, go to the farms, and you will see a state of prosperity such as we have never had in my lifetime. What is beginning to worry some of us is, is it too good to be true?" ~ From a letter to a northern newspaper, August 1957. "The Prime Minister should come to our street. There are nine of us to one tap. He may see the prosperity through the window of the shop at the corner." ~ From an interview with a Luton car worker's wife, recorded in the 1980s. "The fridge came on the Friday. I kept opening the door to see if the light was still on. Nobody had told us how to be well off." | A: politician, proud but gives a warning; B: public complaint, shows uneven gains; C: later memory, warm, one growing town; Knowledge: wages, stop-go, housing; Judge each
+## practice
+@2S.1.practice 1-3,8,10,11
+O4 | changes made by the Conservatives after 1951. | Steel and road haulage sold; Controls ended; Homes; Charges; ITV
+O4 | effects of the Suez Crisis on politics at home. | Eden resigned; Party split; Petrol rationed; Labour opposed; Macmillan
+O6 | features of the lives of women in the 1950s. | Part-time work; Housework machines; Marriage young; Unequal pay; Magazines; Few in top jobs
+O6 | reasons for the Conservative dominance from 1951 to 1957. | Prosperity; Homes; Labour split; Leaders; Consensus; Party machine
+O6 | ways in which British society was still traditional by 1957. | Class; Church; Marriage; Law on homosexuality; Deference; Establishment
+P10 | Explain why the Labour Party was divided after 1951. | Bevan; Gaitskell; Nuclear arms; Nationalisation; Defeat
+P10 | Explain why television became so important in the 1950s. | Coronation; ITV; Hire purchase; Advertising; Family leisure
+E25 | The post-war consensus was more apparent than real in the years 1951 to 1957. | For: rhetoric, private homes, steel; Against: welfare, jobs, unions; Judgement
+E25 | Affluence was the most important change in British society in the years 1951 to 1957. | For: goods, wages; Against: immigration, youth, continuity; Judgement
+E25 | Conservative economic policy in the years 1951 to 1957 was a failure. | For: stop-go, slow growth; Against: jobs, end of rationing; Judgement
+E25 | Labour's own divisions kept it out of power in the years 1951 to 1957. | For: Bevanites; Against: prosperity, Conservative moderation, boundaries; Judgement
+E25 | The position of women improved very little in the years 1951 to 1957. | For: pay, roles; Against: work, machines, equal pay in the civil service agreed in 1955; Judgement
+V30 | New Commonwealth migration. ~ From a Cabinet paper, 1955 (adapted). "These people are British subjects, and the case against control is strong. But if the numbers go on rising, the pressure for a law will be hard to resist." ~ From a union leaflet in a Midlands bus depot, 1955. "We have nothing against the coloured man. We ask only that no more than one in twenty be taken on, to protect our overtime." ~ From an interview with a nurse from Barbados, recorded in the 1990s. "The matron said that I had lovely English. I told her that it was the only one I had." | A: official, private, shows doubts inside government; B: public, shows how prejudice was explained; C: later memory, shows everyday attitudes; Knowledge: Act of 1948, London Transport, Notting Hill; Judge each
+V30 | the nuclear question. ~ From a speech by Aneurin Bevan to the Labour conference, October 1957 (adapted). "If you carry this resolution you will send a British Foreign Secretary naked into the conference chamber." ~ From an article by a well-known writer, November 1957 (adapted). "Alone we defied Hitler, and alone we can defy this nuclear madness into which the spirit of Hitler seems to have passed." ~ From the minutes of a village women's institute, December 1957. "Mrs Hale spoke on the hydrogen bomb. There was a good discussion. Mrs Hale also judged the mincemeat." | A: surprise change by the leader of the left; B: helped to start CND; C: local record, shows that concern was wide; Knowledge: tests of 1952 and 1957, CND in February 1958; Judge each
