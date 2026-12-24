@@ -354,7 +354,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2600",
           "2340"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "There are 26 choices for the letter and 10 for each digit. 26 × 10 × 10 = 2600.",
         "higher": true
       },
       {
@@ -365,7 +365,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "24",
           "12"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "For the HCF take the lower power of each shared prime: 2² × 3 = 12. The 5 and the 7 are not shared.",
         "higher": false
       },
       {
@@ -376,7 +376,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "11 880",
           "990"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "For the LCM take the higher power of every prime: 2² × 3² × 5 × 11 = 4 × 9 × 55 = 1980.",
         "higher": false
       },
       {
@@ -387,7 +387,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "35",
           "70"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Any starter can go with any main and any dessert, so multiply: 5 × 7 × 4 = 140.",
         "higher": true
       },
       {
@@ -398,7 +398,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "5",
           "90"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The LCM of 6 and 15 is 30, so he needs 30 of each. That is 30 ÷ 6 = 5 packs of plates.",
         "higher": false
       },
       {
@@ -409,7 +409,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "84",
           "504"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "There are 9 choices for the first digit, then 8, then 7, as digits can't be repeated. 9 × 8 × 7 = 504.",
         "higher": true
       },
       {
@@ -420,7 +420,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "12.5",
           "12 500"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "4500 ÷ 36 = 125. 450 is 10 times smaller, and 0.36 is 100 times smaller, which makes the answer 100 times bigger. So 125 ÷ 10 × 100 = 1250.",
         "higher": false
       },
       {
@@ -431,7 +431,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "81",
           "64"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "A number with exactly three factors is the square of a prime. 121 = 11², with factors 1, 11 and 121.",
         "higher": false
       },
       {
@@ -442,7 +442,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "200",
           "100"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "There are 5 choices for the first letter, 4 for the second and 10 for the digit. 5 × 4 × 10 = 200.",
         "higher": true
       },
       {
@@ -453,7 +453,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2",
           "3"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Add 1 to each power and multiply to count factors: (n + 1) × (1 + 1) = 8. So n + 1 = 4 and n = 3.",
         "higher": false
       }
     ]
@@ -805,7 +805,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "7/22",
           "3/22"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Let x = 0.31818…. Then 1000x − 10x = 318.1818… − 3.1818… = 315, so x = 315/990 = 7/22.",
         "higher": true
       },
       {
@@ -816,7 +816,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2/3",
           "7/15"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Let x = 0.4666…. Then 100x − 10x = 46.666… − 4.666… = 42, so x = 42/90 = 7/15.",
         "higher": true
       },
       {
@@ -827,7 +827,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "£100",
           "£300"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "She gives away 1/3 + 1/4 = 7/12, so 5/12 is left. If 5/12 is £75, 1/12 is £15 and the total is £180.",
         "higher": false
       },
       {
@@ -838,7 +838,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "£520",
           "£400"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "£500 × 1.2 = £600, then £600 × 0.8 = £480. The decrease is taken from a larger amount, so it is bigger than the increase.",
         "higher": false
       },
       {
@@ -849,7 +849,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "5/8",
           "4/15"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Imagine 8 animals: 3 cats and 5 dogs. 1/3 of 3 is 1 and 4/5 of 5 is 4, so 5 out of 8 are female.",
         "higher": false
       },
       {
@@ -860,7 +860,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "1500 ml",
           "500 ml"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The juice poured out is 4/5 − 1/2 = 3/10 of the jug. If 3/10 is 150 ml, 1/10 is 50 ml and the whole jug is 500 ml.",
         "higher": false
       },
       {
@@ -871,7 +871,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "1",
           "7/3"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "3/4 − 1/6 = 7/12 and 1¾ = 7/4. Multiply by the reciprocal: 7/12 × 4/7 = 1/3.",
         "higher": false
       },
       {
@@ -882,7 +882,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "a 5% decrease",
           "a 45% increase"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Multiply the multipliers: 0.8 × 1.25 = 1. The price ends up exactly where it started.",
         "higher": false
       },
       {
@@ -893,7 +893,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "0.363636…",
           "0.411411…"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "4/11 = 36/99, and a two-digit number over 99 repeats those two digits: 0.363636…",
         "higher": true
       },
       {
@@ -904,7 +904,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "122/100",
           "11/9"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Let x = 1.222…. Then 10x − x = 12.222… − 1.222… = 11, so x = 11/9.",
         "higher": true
       }
     ]
@@ -1256,7 +1256,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "24.8325 cm²",
           "24.51 cm²"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Use both upper bounds, 6.45 and 3.85. 6.45 × 3.85 = 24.8325 cm².",
         "higher": true
       },
       {
@@ -1267,7 +1267,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "245 ÷ 32.5",
           "255 ÷ 31.5"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The highest density comes from the largest mass and the smallest volume. The bounds are 255 g and 31.5 cm³, so work out 255 ÷ 31.5.",
         "higher": true
       },
       {
@@ -1278,7 +1278,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "9 cm",
           "300 cm"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "0.3 × 0.3 × 0.3 = 0.027, so each edge is 0.3 m. Multiply by 100 to get 30 cm.",
         "higher": false
       },
       {
@@ -1289,7 +1289,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "8.25",
           "8.4"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "For the smallest difference, take the smallest x and the biggest y: 12.55 − 4.35 = 8.2.",
         "higher": true
       },
       {
@@ -1300,7 +1300,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "11.5 ≤ n < 12",
           "11 ≤ n < 12.5"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Rounding to 12 needs 11.5 ≤ n < 12.5 and truncating to 11 needs 11 ≤ n < 12. Both must be true, so 11.5 ≤ n < 12.",
         "higher": false
       },
       {
@@ -1311,7 +1311,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "8.92 cm",
           "5.03 cm"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The lower bound of the area is 79.5 cm². r = √(79.5/π) ≈ 5.03 cm.",
         "higher": true
       },
       {
@@ -1322,7 +1322,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "30 hours",
           "1.8 hours"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "1 m³ = 1000 litres, so the pool holds 54 000 litres. 54 000 ÷ 300 = 180 minutes, which is 3 hours.",
         "higher": false
       },
       {
@@ -1333,7 +1333,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "6.84",
           "7"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Round both bounds until they agree. To 2 decimal places they are 6.83 and 6.84, but to 1 decimal place both are 6.8.",
         "higher": false
       },
       {
@@ -1344,7 +1344,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "9, an underestimate",
           "0.9, an underestimate"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "(60 × 0.3) ÷ 2 = 18 ÷ 2 = 9. This is less than 9.13, so it is an underestimate.",
         "higher": false
       },
       {
@@ -1355,7 +1355,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "77.8 km/h",
           "75.4 km/h"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The lowest speed uses the shortest distance and the longest time: 245 ÷ 3.25 ≈ 75.4 km/h.",
         "higher": true
       }
     ]
@@ -1707,7 +1707,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "22",
           "25 − √3"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "This is the difference of two squares: 5² − (√3)² = 25 − 3 = 22. The surd terms cancel out.",
         "higher": true
       },
       {
@@ -1718,7 +1718,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "14 + 6√5",
           "14 − 6√5"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "(3 − √5)(3 − √5) = 9 − 3√5 − 3√5 + 5 = 14 − 6√5. The last term is positive because −√5 × −√5 = 5.",
         "higher": true
       },
       {
@@ -1729,7 +1729,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "3183",
           "0.318"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "1.90 ÷ 5.97 ≈ 0.3183 and 10²⁷ ÷ 10²⁴ = 1000, so Jupiter is about 318 times heavier.",
         "higher": false
       },
       {
@@ -1740,7 +1740,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "24 + 6√10",
           "(4 + √10)/6"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Multiply top and bottom by 4 + √10. The bottom becomes 16 − 10 = 6, which cancels with the 6 on top and leaves 4 + √10.",
         "higher": true
       },
       {
@@ -1751,7 +1751,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "125/64",
           "5/4"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The minus sign flips the fraction to (25/16)^(3/2). The square root is 5/4, and cubing gives 125/64.",
         "higher": true
       },
       {
@@ -1762,7 +1762,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "−1.7 × 10⁶",
           "5.5 × 10⁶"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Write both with the same power: 6.3 × 10⁶ − 0.8 × 10⁶ = 5.5 × 10⁶.",
         "higher": false
       },
       {
@@ -1773,7 +1773,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "−3",
           "11"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "243 = 3⁵, so x = 5. 1/9 = 3⁻², so y = −2. Then x − y = 5 − (−2) = 7.",
         "higher": false
       },
       {
@@ -1784,7 +1784,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2√2",
           "6√2"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Take out square factors of 2: √98 = 7√2, √50 = 5√2 and √8 = 2√2. So 7√2 − 5√2 + 2√2 = 4√2.",
         "higher": true
       },
       {
@@ -1795,7 +1795,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x = −4/3",
           "x = 4/3"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Write both sides as powers of 2: 2³ˣ = 2⁻⁴. So 3x = −4 and x = −4/3.",
         "higher": true
       },
       {
@@ -1806,7 +1806,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "6π cm",
           "6π + 12 cm"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The curved part is half the circumference: ½ × π × 12 = 6π. Add the straight diameter of 12 to get 6π + 12 cm.",
         "higher": false
       }
     ]
@@ -2158,7 +2158,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x³ − 7x + 6",
           "x³ − 2x² − 7x − 6"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "(x + 2)(x − 3) = x² − x − 6. Multiply by (x + 1): x³ + x² − x² − x − 6x − 6 = x³ − 7x − 6.",
         "higher": true
       },
       {
@@ -2169,7 +2169,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(x − 5)/(x − 3)",
           "5/3"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Factorise both: the top is (x + 5)(x − 5) and the bottom is (x + 5)(x − 3). Cancel (x + 5).",
         "higher": true
       },
       {
@@ -2180,7 +2180,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(5x − 7)/((x + 1)(x − 2))",
           "(5x − 1)/((x + 1)(x − 2))"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Use the common denominator (x + 1)(x − 2). The top is 2(x − 2) + 3(x + 1) = 2x − 4 + 3x + 3 = 5x − 1.",
         "higher": true
       },
       {
@@ -2191,7 +2191,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2x² + 5x − 3",
           "4x² + 7x − 1"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "(3x − 1)(x + 2) = 3x² + 5x − 2 and (x + 1)² = x² + 2x + 1. Subtract every term to get 2x² + 3x − 3.",
         "higher": false
       },
       {
@@ -2202,7 +2202,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "3(x − 4)²",
           "3(x + 4)(x − 4)"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Take out the common factor first: 3(x² − 16). Then x² − 16 is a difference of two squares, (x + 4)(x − 4).",
         "higher": false
       },
       {
@@ -2213,7 +2213,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "−1",
           "1"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Expanding gives x² + (a + 4)x + 4a. The constants give 4a = −20, so a = −5, and then b = −5 + 4 = −1.",
         "higher": false
       },
       {
@@ -2224,7 +2224,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2x² + 12x + 9",
           "4x² + 6x + 9"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Area = (2x + 3)² = (2x + 3)(2x + 3) = 4x² + 6x + 6x + 9 = 4x² + 12x + 9.",
         "higher": false
       },
       {
@@ -2235,7 +2235,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "11 − 6√2",
           "11 − 3√2"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "(3 − √2)(3 − √2) = 9 − 3√2 − 3√2 + 2 = 11 − 6√2.",
         "higher": false
       },
       {
@@ -2246,7 +2246,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(6x − 2)(x + 1)",
           "(6x + 1)(x − 2)"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "You need two numbers that multiply to 6 × −2 = −12 and add to −1: −4 and 3. Then 6x² + 3x − 4x − 2 = 3x(2x + 1) − 2(2x + 1).",
         "higher": true
       },
       {
@@ -2257,7 +2257,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "1",
           "3/x"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Factorise first: x(x + 3)/((x + 3)(x − 3)) × (x − 3)/x. Every factor cancels, which leaves 1.",
         "higher": true
       }
     ]
@@ -2609,7 +2609,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x = (a + 4)/(b − 3)",
           "x = (4 − a)/(b + 3)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Collect the x terms on one side: a + 4 = bx − 3x = x(b − 3). Then divide by b − 3.",
         "higher": true
       },
       {
@@ -2620,7 +2620,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x = (2y + 4)/(y − 1)",
           "x = (4 − 2y)/(y − 1)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Multiply out: xy − 2y = x + 4. Collect the x terms: xy − x = 2y + 4, so x(y − 1) = 2y + 4, then divide by y − 1.",
         "higher": true
       },
       {
@@ -2631,7 +2631,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x = 22",
           "x = 1.2"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "If f⁻¹(x) = 4 then x = f(4). f(4) = 5 × 4 + 2 = 22, so you don't need to find the inverse.",
         "higher": true
       },
       {
@@ -2642,7 +2642,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "6",
           "24"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "(n² + 10n + 25) − (n² + 2n + 1) = 8n + 24 = 8(n + 3). As n + 3 is a whole number, this is always a multiple of 8.",
         "higher": true
       },
       {
@@ -2653,7 +2653,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "a = 2(s − ut)/t²",
           "a = (s − ut)/(2t²)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Subtract ut: s − ut = ½at². Multiply by 2 and divide by t² to get a = 2(s − ut)/t².",
         "higher": false
       },
       {
@@ -2664,7 +2664,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "20",
           "10"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Substitute: 60 = 5 × 4 + ½ × a × 16 = 20 + 8a. So 8a = 40 and a = 5.",
         "higher": false
       },
       {
@@ -2675,7 +2675,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x = 2 or x = −5",
           "x = 2 or x = 5"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "gf(x) = (2x + 3)² = 49, so 2x + 3 = 7 or 2x + 3 = −7. These give x = 2 and x = −5.",
         "higher": true
       },
       {
@@ -2686,7 +2686,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "The sum is always even",
           "The sum is always a multiple of 9"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "6n + 9 = 3(2n + 3). As 2n + 3 is a whole number, the sum is always a multiple of 3.",
         "higher": false
       },
       {
@@ -2697,7 +2697,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "f⁻¹(x) = 3/(2x − 1)",
           "f⁻¹(x) = (2x + 1)/3"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Let y = (2x − 1)/3 and rearrange: 3y = 2x − 1, so x = (3y + 1)/2. Swap the letters to get f⁻¹(x) = (3x + 1)/2.",
         "higher": true
       },
       {
@@ -2708,7 +2708,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "a = −4/3, b = 4",
           "a = 4, b = 4"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Expanding gives (3 + b)x + 3a − 2b. Matching x terms, 3 + b = 7 so b = 4. Matching constants, 3a − 8 = 4 so a = 4.",
         "higher": false
       }
     ]
@@ -3071,7 +3071,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "y = −½x + 5",
           "y = −½x + 7"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The midpoint is (4, 5). AB has gradient 8/4 = 2, so the bisector has gradient −½. Then 5 = −2 + c gives c = 7.",
         "higher": true
       },
       {
@@ -3082,7 +3082,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(3, 6)",
           "(4.5, 4.5)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "DC is equal and parallel to AB, which goes 5 right and 1 up. So D is 5 left and 1 down from C: (8 − 5, 7 − 1) = (3, 6).",
         "higher": false
       },
       {
@@ -3093,7 +3093,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "£8",
           "£11"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The extra 150 minutes cost £9, so each minute costs £0.06. 100 minutes cost £6, and the fixed charge is £17 − £6 = £11.",
         "higher": false
       },
       {
@@ -3104,7 +3104,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(1.5, 0)",
           "(3, 0)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Gradient = (−5 − 7)/(4 − (−2)) = −2, so y = −2x + 3. On the x-axis y = 0, which gives x = 1.5.",
         "higher": false
       },
       {
@@ -3115,7 +3115,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "6",
           "12"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "y = 2x meets x = 1 at (1, 2) and y = 6 at (3, 6). The right-angled triangle has base 2 and height 4, so its area is ½ × 2 × 4 = 4.",
         "higher": false
       },
       {
@@ -3126,7 +3126,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "0",
           "3"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "AB has gradient 2/4 = ½, so BC has gradient −2. From B(3, 4), going 2 right means going 4 down, so k = 0.",
         "higher": true
       },
       {
@@ -3137,7 +3137,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "3x − 2y = 11",
           "2x + 3y = 3"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Parallel lines have the same x and y terms, so the line is 2x − 3y = c. Substituting (3, −1): 6 + 3 = 9.",
         "higher": false
       },
       {
@@ -3148,7 +3148,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "£145",
           "£116"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "£50 is €58, so £1 = €58 ÷ 50 = €1.16. Then €145 ÷ 1.16 = £125.",
         "higher": false
       },
       {
@@ -3511,7 +3511,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "20 m",
           "180 m"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Distance is the area under the graph: ½ × 4 × 12 + 10 × 12 + ½ × 6 × 12 = 24 + 120 + 36 = 180 m.",
         "higher": true
       },
       {
@@ -3522,7 +3522,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x − 3y = −8",
           "x + 3y = 10"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The radius to (1, 3) has gradient 3, so the tangent has gradient −1/3. y − 3 = −⅓(x − 1) rearranges to x + 3y = 10.",
         "higher": true
       },
       {
@@ -3533,7 +3533,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(3, 5)",
           "(6, 23)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Complete the square: 2(x² − 6x) + 23 = 2(x − 3)² − 18 + 23 = 2(x − 3)² + 5. The turning point is (3, 5).",
         "higher": true
       },
       {
@@ -3544,7 +3544,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "6 m",
           "3 m"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The ball is at height 0 when t = 0 and t = 6, so it is highest halfway, at t = 3. h = 90 − 45 = 45 m.",
         "higher": false
       },
       {
@@ -3555,7 +3555,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "150° and 210°",
           "30° and 150°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "sin 30° = 0.5, and sine is negative between 180° and 360°. The angles are 180° + 30° = 210° and 360° − 30° = 330°.",
         "higher": true
       },
       {
@@ -3566,7 +3566,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(−2, −2)",
           "(6, −2)"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "f(x + 4) moves the graph 4 left and −1 moves it 1 down. (2 − 4, −3 − 1) = (−2, −4).",
         "higher": true
       },
       {
@@ -3588,7 +3588,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "26",
           "18"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The heights at x = 0, 1, 2, 3, 4 are 1, 2, 5, 10, 17. Area ≈ ½ × 1 × [1 + 17 + 2(2 + 5 + 10)] = ½ × 52 = 26.",
         "higher": true
       },
       {
@@ -3599,7 +3599,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(−6, −7)",
           "(6, −7)"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "f(x − 2) moves the point 2 right to x = 6. The minus sign in front reflects it in the x-axis, so y becomes −7.",
         "higher": true
       },
       {
@@ -3610,7 +3610,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "10:15",
           "10:45"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "She arrives at 09:45 and sets off again at 10:00. The ride home takes 12 ÷ 16 = 0.75 h = 45 minutes, so she gets home at 10:45.",
         "higher": false
       }
     ]
@@ -3962,7 +3962,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "52 cm²",
           "36 cm²"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Perimeter = 2(3x + 2) = 34, so 3x + 2 = 17 and x = 5. The sides are 13 cm and 4 cm, and the area is 52 cm².",
         "higher": false
       },
       {
@@ -3973,7 +3973,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x = 3, y = −2",
           "x = 4.5, y = −4"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Multiply the first by 5 and the second by 3: 20x + 15y = 30 and 18x − 15y = 141. Adding gives 38x = 171, so x = 4.5, and then y = −4.",
         "higher": false
       },
       {
@@ -3984,7 +3984,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "£7.50",
           "£12"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Double the second order: 2 adults and 8 children cost £66. Taking away £36 leaves 5 child tickets for £30, so a child is £6 and an adult is £33 − £24 = £9.",
         "higher": false
       },
       {
@@ -3995,7 +3995,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(−1, 1) and (3, 5)",
           "(1, 3) only"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Substitute y = x + 2: x² + (x + 2)² = 10 gives 2x² + 4x − 6 = 0, so (x + 3)(x − 1) = 0. Then use y = x + 2 for each x.",
         "higher": true
       },
       {
@@ -4006,7 +4006,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x < −2 or x > 4",
           "−2 > x > 4"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Factorise: (x − 4)(x + 2) > 0, so the roots are −2 and 4. The curve is U-shaped, so it is above the axis outside the roots.",
         "higher": true
       },
       {
@@ -4017,7 +4017,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "15",
           "9"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Subtract 5: −2 ≤ 2n < 10, so −1 ≤ n < 5. The values are −1, 0, 1, 2, 3 and 4, which add up to 9.",
         "higher": false
       },
       {
@@ -4028,7 +4028,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "24",
           "16"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "If Kate has k, Leo has 3k. After the swap 3k − 8 = k + 8, so k = 8. Altogether there are 4 × 8 = 32 sweets.",
         "higher": false
       },
       {
@@ -4039,7 +4039,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "36",
           "−9"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "One repeated solution means a perfect square. x² + 6x + 9 = (x + 3)², so k = 9. The discriminant 36 − 4k = 0 gives the same.",
         "higher": true
       },
       {
@@ -4050,7 +4050,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x = 7",
           "x = 12"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "x(x + 5) = 84 gives x² + 5x − 84 = 0, so (x + 12)(x − 7) = 0. A length can't be negative, so x = 7.",
         "higher": true
       },
       {
@@ -4061,7 +4061,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "9.44",
           "9"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "3 + 1.8m ≤ 20, so 1.8m ≤ 17 and m ≤ 9.44. The greatest whole number is 9.",
         "higher": false
       }
     ]
@@ -4413,7 +4413,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "31",
           "27"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Sequence B has nth term 63 − 4n. Setting 3n + 7 = 63 − 4n gives 7n = 56 and n = 8, so the term is 31.",
         "higher": false
       },
       {
@@ -4424,7 +4424,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "5n + 8",
           "5n + 3"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Five steps add 48 − 23 = 25, so each step adds 5. The rule starts 5n, and 5 × 4 = 20 needs 3 more to make 23.",
         "higher": false
       },
       {
@@ -4435,7 +4435,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "23",
           "11"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The rule is 2n + 2. 2n + 2 ≥ 45 gives n ≥ 21.5, so 22 tables are needed.",
         "higher": false
       },
       {
@@ -4446,7 +4446,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "5n − 2",
           "2n² + n"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The differences are 5, 7, 9, going up by 2, so the rule starts n². Taking n² away leaves 2, 4, 6, 8, which is 2n.",
         "higher": true
       },
       {
@@ -4457,7 +4457,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "−n² + 6n + 2",
           "−n² + 4n + 4"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The differences are 3, 1, −1, going down by 2, so the rule starts −n². Adding n² to each term gives 8, 14, 20, 26, which is 6n + 2.",
         "higher": true
       },
       {
@@ -4468,7 +4468,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "5 and 6",
           "3 and 7"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The 5th term is 44 − 17 = 27. Work backwards: the 3rd is 27 − 17 = 10, the 2nd is 17 − 10 = 7 and the 1st is 10 − 7 = 3.",
         "higher": false
       },
       {
@@ -4479,7 +4479,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2",
           "6√3"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "From the 2nd to the 4th term you multiply by r², so r² = 3 and r = √3. The 1st term is 6 ÷ √3 = 2√3.",
         "higher": true
       },
       {
@@ -4490,7 +4490,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "The 10th term",
           "The 7th term"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Each term is 3 times the last. The 8th term is 2 × 3⁷ = 4374 and the 9th is 13 122, which is the first above 10 000.",
         "higher": false
       },
       {
@@ -4501,7 +4501,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2",
           "40"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "7n − 40 > 0 needs n > 5.7, so n = 6 is the first. The term is 42 − 40 = 2.",
         "higher": false
       },
       {
@@ -4512,7 +4512,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "Both the 9th and the −5th terms",
           "The 9th term"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "n² − 4n − 45 = 0 factorises to (n − 9)(n + 5) = 0. n must be positive, so n = 9.",
         "higher": true
       }
     ]
@@ -4864,7 +4864,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "36",
           "63"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Let the ages be 4x and 7x. (4x + 9)/(7x + 9) = 5/8 gives 32x + 72 = 35x + 45, so x = 9 and Kim is 36.",
         "higher": false
       },
       {
@@ -4875,7 +4875,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "31.25",
           "0.8"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "y = k/x², so k = 5 × 16 = 80. When x = 10, y = 80 ÷ 100 = 0.8.",
         "higher": true
       },
       {
@@ -4886,7 +4886,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "48",
           "60"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Red stays the same. The 12 added counters make up the difference of 5 − 3 = 2 parts, so one part is 6 and red is 5 × 6 = 30.",
         "higher": false
       },
       {
@@ -4897,7 +4897,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "25.5 cm",
           "36 cm"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The volume scale factor is 2000/250 = 8, so the length scale factor is the cube root, 2. The height is 9 × 2 = 18 cm.",
         "higher": true
       },
       {
@@ -4908,7 +4908,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "£562.50",
           "£600"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "C has 8 − 4 = 4 parts more than B, so one part is £150 ÷ 4 = £37.50. There are 15 parts, so the total is £562.50.",
         "higher": false
       },
       {
@@ -4919,7 +4919,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "1%",
           "21%"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Increasing x by 10% multiplies it by 1.1. y is then multiplied by 1.1² = 1.21, which is an increase of 21%.",
         "higher": true
       },
       {
@@ -4930,7 +4930,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "200 m²",
           "10 000 m²"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Each cm stands for 500 cm = 5 m, so the garden is 40 m by 25 m. The area is 1000 m².",
         "higher": false
       },
       {
@@ -4941,7 +4941,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2000 g",
           "1200 g"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "One part could be 900 ÷ 6 = 150 g, 400 ÷ 3 = 133.3 g or 200 g. Butter runs out first, so he can make 10 × 133.3 ≈ 1333 g.",
         "higher": false
       },
       {
@@ -4952,7 +4952,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "36",
           "144"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "y = k/√x, so k = 6 × 2 = 12. When y = 2, √x = 12 ÷ 2 = 6, so x = 36.",
         "higher": true
       },
       {
@@ -4963,7 +4963,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "18",
           "3"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "y = kx³ and k = 2. When y = 54, x³ = 27, so x = 3.",
         "higher": true
       }
     ]
@@ -5315,7 +5315,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "No overall change",
           "A 1% decrease"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Multiply the multipliers: 1.25 × 0.8 = 1. The price ends up exactly where it started.",
         "higher": false
       },
       {
@@ -5326,7 +5326,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "3 years",
           "6 years"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Work it out year by year: 3050, 3102.5, 3157.6, 3215.5, 3276.3, 3340.1. The value first passes 3300 after year 6.",
         "higher": true
       },
       {
@@ -5337,7 +5337,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "5 years",
           "8 years"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "After 6 years it is 6000 × 1.025⁶ ≈ £6958, still below £7000. After 7 years it is about £7132, so 7 years are needed.",
         "higher": false
       },
       {
@@ -5348,7 +5348,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "£5400",
           "£4665.60"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Two years of growth multiply the amount by 1.08² = 1.1664. Work backwards: £5832 ÷ 1.1664 = £5000.",
         "higher": false
       },
       {
@@ -5359,7 +5359,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "5%",
           "1.05%"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The multiplier over 3 years is 5788.13/5000 ≈ 1.1576. Its cube root is 1.05, so the rate is 5%.",
         "higher": true
       },
       {
@@ -5370,7 +5370,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "They give exactly the same",
           "Option B, by about £2"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Option A gives 10 000 + 6 × 300 = £11 800. Option B gives 10 000 × 1.028⁶ ≈ £11 802, so B is about £2 more.",
         "higher": false
       },
       {
@@ -5381,7 +5381,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "3%",
           "68%"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Multiply the multipliers: 0.8 × 0.85 = 0.68. You pay 68% of the first price, so the reduction is 32%, not 35%.",
         "higher": false
       },
       {
@@ -5392,7 +5392,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "45 000",
           "40 480"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "40 000 × 1.015⁸ = 40 000 × 1.12649… ≈ 45 060.",
         "higher": false
       },
       {
@@ -5403,7 +5403,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "120",
           "30"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "When the sequence settles, each term equals the next: L = 0.6L + 48. So 0.4L = 48 and L = 120.",
         "higher": true
       },
       {
@@ -5414,7 +5414,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "50%",
           "23.75%"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The cost is 50 × £8 = £400. The sales are 35 × £12 + 15 × £5 = £495. The profit of £95 as a percentage of £400 is 23.75%.",
         "higher": false
       }
     ]
@@ -5766,7 +5766,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "66.7 km/h",
           "75 km/h"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The times are 40/80 = 0.5 h and 60/60 = 1 h. Average speed = 100 ÷ 1.5 ≈ 66.7 km/h.",
         "higher": false
       },
       {
@@ -5777,7 +5777,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2.0 g/cm³",
           "1.05 g/cm³"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The masses are 250 × 1.2 = 300 g and 150 × 0.8 = 120 g. Density = 420 g ÷ 400 cm³ = 1.05 g/cm³.",
         "higher": false
       },
       {
@@ -5788,7 +5788,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "0.75 N/cm²",
           "0.05 N/cm²"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Pressure is greatest on the smallest face, which is 15 cm × 8 cm = 120 cm². Pressure = 120 ÷ 120 = 1 N/cm².",
         "higher": false
       },
       {
@@ -5799,7 +5799,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "0.0015 kg/m³",
           "15 000 kg/m³"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "1 m³ = 1 000 000 cm³, so 1 m³ has a mass of 1 500 000 g, which is 1500 kg. The quick rule is to multiply by 1000.",
         "higher": false
       },
       {
@@ -5810,7 +5810,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "75 minutes",
           "750 minutes"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "0.9 m³ = 900 litres. 900 ÷ 12 = 75 minutes.",
         "higher": false
       },
       {
@@ -5821,7 +5821,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "£581.25",
           "£15.50"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "He works 37.5 × 48 = 1800 hours a year. £27 900 ÷ 1800 = £15.50 an hour.",
         "higher": false
       },
       {
@@ -5832,7 +5832,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "6.67",
           "24"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The gradient of the curve equals the gradient of the tangent there: (20 − (−4))/(3 − 1) = 24/2 = 12.",
         "higher": true
       },
       {
@@ -5843,7 +5843,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "15 litres per minute",
           "30 litres per minute"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "V(5) = 75 and V(2) = 12. The average rate is (75 − 12)/(5 − 2) = 63/3 = 21 litres per minute.",
         "higher": true
       },
       {
@@ -5854,7 +5854,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "3 m/s²",
           "6.67 m/s²"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Acceleration is the gradient of a velocity–time graph. The tangent has gradient (20 − 2)/(6 − 0) = 3 m/s².",
         "higher": true
       },
       {
@@ -5865,7 +5865,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "Both rates equal 8",
           "The instantaneous rate (8) is double the average rate (4)"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Instantaneous rate: the tangent's gradient is (16 − 0)/(4 − 2) = 8. Average rate: the chord's gradient is (16 − 0)/(4 − 0) = 4. So the first is double the second.",
         "higher": true
       }
     ]
@@ -6217,7 +6217,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "24",
           "22"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Each exterior angle is 180° − 165° = 15°. Exterior angles add up to 360°, so there are 360 ÷ 15 = 24 sides.",
         "higher": false
       },
       {
@@ -6228,7 +6228,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "11",
           "15"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The sum is (n − 2) × 180°, so n − 2 = 2340 ÷ 180 = 13 and n = 15.",
         "higher": false
       },
       {
@@ -6239,7 +6239,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "30°",
           "60°"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The hexagon's interior angle is 120° and the square's is 90°. Angles around a point add up to 360°, so 360 − 120 − 90 = 150°.",
         "higher": false
       },
       {
@@ -6250,7 +6250,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "The interior angle would be 130°, which is obtuse",
           "Exterior angles must be less than 45°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The exterior angles of any polygon add up to 360°, so the number of sides is 360 ÷ 50 = 7.2. A polygon can't have 7.2 sides.",
         "higher": false
       },
       {
@@ -6261,7 +6261,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "72°",
           "54°"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The interior angle at C is 108°. Triangle ABC is isosceles, so angle ACB = 36°, and angle ACD = 108° − 36° = 72°.",
         "higher": false
       },
       {
@@ -6272,7 +6272,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "250°",
           "110°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Draw a line through E parallel to AB. Alternate angles split angle AEC into 42° and 68°, so it is 42° + 68° = 110°.",
         "higher": false
       },
       {
@@ -6283,7 +6283,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "14",
           "18"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The two angles make 180°, which is 9 parts, so one part is 20°. The exterior angle is 40° and 360 ÷ 40 = 9 sides.",
         "higher": false
       },
       {
@@ -6294,7 +6294,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "150°",
           "210°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The direction from Q back to P is 060° + 180° = 240°. The direction from Q to R is 150°. The angle between them is 240° − 150° = 90°.",
         "higher": false
       },
       {
@@ -6305,7 +6305,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "65° and 65°, or 50° and 80°",
           "50° and 50°"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "If 50° is the odd one out, the others are (180° − 50°)/2 = 65° each. If 50° is one of the equal pair, the others are 50° and 80°.",
         "higher": false
       },
       {
@@ -6316,7 +6316,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "148°",
           "128°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The angles of a pentagon add up to 540°. So 5x + 100 = 540, x = 88, and the largest is 88° + 40° = 128°.",
         "higher": false
       }
     ]
@@ -6668,7 +6668,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "4.5 cm",
           "7 cm"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Triangles ADE and ABC are similar. AB = 3 + 5 = 8 cm, so the scale factor is 3/8 and DE = 12 × 3/8 = 4.5 cm.",
         "higher": false
       },
       {
@@ -6679,7 +6679,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(−3, 1)",
           "(3, 1)"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The reflection changes the sign of x: (−1, 3). A 90° clockwise turn sends (x, y) to (y, −x), which gives (3, 1).",
         "higher": true
       },
       {
@@ -6690,7 +6690,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "300 cm³",
           "518.4 cm³"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The length scale factor is √(72/50) = √1.44 = 1.2. The volume scale factor is 1.2³ = 1.728, so 250 × 1.728 = 432 cm³.",
         "higher": true
       },
       {
@@ -6701,7 +6701,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(0, 0)",
           "(−2, −1)"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "AB has length 1 and A′B′ has length 2, so the scale factor is 2. That makes A the midpoint of the centre and A′, so the centre is (2 × 1 − 3, 2 × 2 − 6) = (−1, −2).",
         "higher": false
       },
       {
@@ -6712,7 +6712,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "9 cm",
           "13.5 cm"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The volume scale factor is 54/16 = 27/8, so the length scale factor is the cube root, 3/2. The height is 6 × 1.5 = 9 cm.",
         "higher": true
       },
       {
@@ -6723,7 +6723,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(3, −4)",
           "(5, −5)"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The point is 4 right and 3 up from (2, −1). A 90° clockwise turn makes that 3 right and 4 down, which is (5, −5).",
         "higher": false
       },
       {
@@ -6734,7 +6734,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(0, 2)",
           "(2, 0)"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Points on the mirror line do not move. For (−2, 2), y = −x is true, so it lies on the line and stays where it is.",
         "higher": true
       },
       {
@@ -6745,7 +6745,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "Translation by the column vector (2, 0)",
           "Rotation of 180° about (5, 0)"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Two reflections in parallel lines make a translation of twice the distance between them. The lines are 2 apart, so the shape moves 4 to the right.",
         "higher": true
       },
       {
@@ -6756,7 +6756,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "7.5 cm",
           "6 cm"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The parallel lines make triangles ABC and EDC similar. The scale factor is 10/4 = 2.5, so BC = 3 × 2.5 = 7.5 cm.",
         "higher": false
       },
       {
@@ -6767,7 +6767,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "0.03 cm²",
           "300 cm²"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The area scale factor is 20² = 400. 12 m² = 120 000 cm², and 120 000 ÷ 400 = 300 cm².",
         "higher": true
       }
     ]
@@ -7119,7 +7119,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "105°",
           "210°"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The angle at the circumference on the major arc is half of 150°, so ACB = 75°. ACBD is a cyclic quadrilateral, so ADB = 180° − 75° = 105°.",
         "higher": true
       },
       {
@@ -7130,7 +7130,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "286.5°",
           "71.6°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Area = (θ/360) × πr², so θ = 40 × 360 ÷ (64π) ≈ 71.6°.",
         "higher": false
       },
       {
@@ -7141,7 +7141,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "18.0 cm²",
           "46.3 cm²"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Take the triangle from the sector. The sector is ¼ × π × 36 = 28.27 and the triangle is ½ × 6 × 6 = 18, so the segment is 10.3 cm².",
         "higher": false
       },
       {
@@ -7152,7 +7152,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "130°",
           "25°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "OA = OB, so angle OAB is also 25° and angle AOB = 180° − 50° = 130°. The angle at the circumference is half of this, 65°.",
         "higher": true
       },
       {
@@ -7163,7 +7163,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "371 m",
           "271 m"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The two semicircles make one full circle of diameter 64 m, with circumference 64π ≈ 201 m. Add the two 85 m straights to get 371 m.",
         "higher": false
       },
       {
@@ -7174,7 +7174,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "8 cm",
           "12 cm"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The line from the centre at right angles to the chord cuts it in half, giving 5 cm. By Pythagoras the distance is √(13² − 5²) = 12 cm.",
         "higher": true
       },
       {
@@ -7185,7 +7185,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "35°",
           "70°"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Opposite angles of a cyclic quadrilateral add up to 180°: 5x + 5 = 180, so x = 35. Angle BCD = 2 × 35 − 5 = 65°.",
         "higher": true
       },
       {
@@ -7196,7 +7196,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "5 cm",
           "2 cm"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "72° is 1/5 of a full turn, so the whole circumference is 5 × 4π = 20π. Then 2πr = 20π and r = 10 cm.",
         "higher": false
       },
       {
@@ -7207,7 +7207,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "60°",
           "68°"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The tangent is a straight line, so the three angles at A add up to 180°: 180° − 52° − 68° = 60°.",
         "higher": true
       },
       {
@@ -7570,7 +7570,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "6.37 cm",
           "2.12 cm"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Volume = πr²h, so h = 500 ÷ (25π) ≈ 6.37 cm.",
         "higher": false
       },
       {
@@ -7581,7 +7581,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "12 cm",
           "9 cm"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The sphere's volume is (4/3)π × 27 = 36π. The cylinder has volume 4πh, so h = 36π ÷ 4π = 9 cm.",
         "higher": false
       },
       {
@@ -7592,7 +7592,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "90π cm²",
           "155π cm²"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The slant height is √(5² + 12²) = 13 cm. Curved surface = 65π and base = 25π, so the total is 90π cm².",
         "higher": false
       },
       {
@@ -7603,7 +7603,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "810 cm³",
           "540 cm³"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The length scale factor is √(81/36) = 9/6 = 1.5. The volume scale factor is 1.5³ = 3.375, so 160 × 3.375 = 540 cm³.",
         "higher": true
       },
       {
@@ -7614,7 +7614,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "10 cm",
           "25.3 cm"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Use Pythagoras in three dimensions: √(6² + 8² + 24²) = √676 = 26 cm.",
         "higher": true
       },
       {
@@ -7625,7 +7625,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "91.125 cm³",
           "157.464 cm³"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The upper bound of the side is 5.5 cm. Cube it: 5.5³ = 166.375 cm³.",
         "higher": true
       },
       {
@@ -7636,7 +7636,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "7 cm²",
           "9 − √2 cm²"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "This is the difference of two squares: 3² − (√2)² = 9 − 2 = 7 cm².",
         "higher": true
       },
       {
@@ -7647,7 +7647,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "208π cm³",
           "176π cm³"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The cylinder is π × 16 × 9 = 144π and the cone is ⅓π × 16 × 6 = 32π. The total is 176π cm³.",
         "higher": false
       },
       {
@@ -7658,7 +7658,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "−7",
           "24.5"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "(2x + 1)(x + 3) = 52 gives 2x² + 7x − 49 = 0, which is (2x − 7)(x + 7) = 0. A length can't be negative, so x = 3.5.",
         "higher": true
       },
       {
@@ -7669,7 +7669,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "12.0 cm",
           "5.66 cm"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Half the base diagonal is ½ × 8√2 = 4√2 cm. Height = √(9² − 32) = √49 = 7 cm.",
         "higher": true
       }
     ]
@@ -8021,7 +8021,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "12.4°",
           "77.9°"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The ramp is the hypotenuse and the rise is opposite the angle. sin θ = 0.9 ÷ 4.2, so θ ≈ 12.4°.",
         "higher": false
       },
       {
@@ -8032,7 +8032,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "67.5°",
           "56.3°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The height splits the base in half, giving a right-angled triangle with 5 cm next to the angle and hypotenuse 9 cm. cos θ = 5/9, so θ ≈ 56.3°.",
         "higher": false
       },
       {
@@ -8043,7 +8043,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "52.1° or 127.9°",
           "No triangle is possible"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "sin B = 11 sin 35° ÷ 8 ≈ 0.789, so B ≈ 52.1° or 180° − 52.1° = 127.9°. Both work, because 127.9° + 35° is still less than 180°.",
         "higher": true
       },
       {
@@ -8054,7 +8054,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "48.5°",
           "92.9°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The largest angle is opposite the 8 cm side. cos θ = (25 + 36 − 64)/(2 × 5 × 6) = −0.05, so θ ≈ 92.9°.",
         "higher": true
       },
       {
@@ -8065,7 +8065,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "49.6°",
           "32.9°"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Area = ½ab sin C, so 35 = 54 sin C and sin C ≈ 0.648. The acute angle is 40.4°.",
         "higher": true
       },
       {
@@ -8076,7 +8076,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "39.8°",
           "63.4°"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The base diagonal is √(8² + 6²) = 10 cm and the height is 5 cm. tan θ = 5/10, so θ ≈ 26.6°.",
         "higher": true
       },
       {
@@ -8087,7 +8087,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "4√3 cm",
           "2√3 cm"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "QR is opposite P and PQ is next to it, so tan 60° = QR/4. As tan 60° = √3, QR = 4√3 cm.",
         "higher": false
       },
       {
@@ -8098,7 +8098,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "4.9 m",
           "8.0 m"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The heights are 40 tan 42° ≈ 36.0 m and 40 tan 35° ≈ 28.0 m. The flagpole is the difference, 8.0 m.",
         "higher": false
       },
       {
@@ -8109,7 +8109,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "19.2 km",
           "27 km"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Use the cosine rule: d² = 144 + 225 − 2 × 12 × 15 × cos 110° ≈ 492.1, so d ≈ 22.2 km.",
         "higher": true
       },
       {
@@ -8120,7 +8120,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "15 cm²",
           "30 cm²"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Area = ½ab sin C = ½ × 6 × 10 × √3/2 = 15√3 cm².",
         "higher": true
       }
     ]
@@ -8505,7 +8505,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "3a + 6b",
           "a + 2b"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "AB = 8b − 4a, and P is ¾ of the way along. OP = 4a + ¾(8b − 4a) = 4a + 6b − 3a = a + 6b.",
         "higher": true
       },
       {
@@ -8516,7 +8516,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(−2, −3)",
           "(2, 3)"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The first translation is (1 − (−3), −4 − 2) = (4, −6). Adding (−6, 3) gives (−2, −3).",
         "higher": false
       },
       {
@@ -8527,7 +8527,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "(16, 3)",
           "(16, −9)"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "r = 3p − 2q = (12, −3) − (−4, 6) = (16, −9).",
         "higher": false
       },
       {
@@ -8538,7 +8538,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "O, P and Q are collinear with OP : PQ = 4 : 1",
           "OP and OQ are perpendicular"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "PQ = OQ − OP = 6a − 3b = 3(2a − b) = 3OP. The vectors are parallel and share P, so the points are in a straight line and OP : PQ = 1 : 3.",
         "higher": true
       },
       {
@@ -8549,7 +8549,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "−1.2",
           "−30"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "Parallel vectors are multiples of each other. −4b becomes 10b by multiplying by −2.5, so k = 3 × −2.5 = −7.5.",
         "higher": true
       },
       {
@@ -8571,7 +8571,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "m = 1, n = −5",
           "m = 3, n = −1"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The bottom row gives m + 3n = 0, so m = −3n. The top row gives 2m − n = 7, so −7n = 7. Then n = −1 and m = 3.",
         "higher": false
       }
     ]
@@ -8923,7 +8923,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "3/5",
           "9/16"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "You already know the person prefers tea, so only 20 + 30 = 50 people count. 30 of them are children: 30/50 = 3/5.",
         "higher": true
       },
       {
@@ -8934,7 +8934,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2/15",
           "1/3"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "After one blue is taken, 9 sweets are left and 3 of them are blue: 3/9 = 1/3.",
         "higher": false
       },
       {
@@ -8945,7 +8945,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "12/25",
           "1/2"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Add the two orders: 6/10 × 4/9 = 24/90 and 4/10 × 6/9 = 24/90. The total is 48/90 = 8/15.",
         "higher": false
       },
       {
@@ -8956,7 +8956,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "0.6",
           "0.18"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "P(B | A) = P(A ∩ B)/P(A) = 0.3/0.6 = 0.5. Divide by the probability of the event you are told has happened.",
         "higher": true
       },
       {
@@ -8967,7 +8967,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "0.784",
           "0.216"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Work out the chance of no reds: 0.6³ = 0.216. Then P(at least one red) = 1 − 0.216 = 0.784.",
         "higher": false
       },
       {
@@ -8978,7 +8978,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "0.2",
           "0.15"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "The probabilities add up to 1: 0.3 + x + 2x + x + 0.1 = 1, so 4x = 0.6 and x = 0.15.",
         "higher": false
       },
       {
@@ -8989,7 +8989,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "0.8",
           "0.275"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "P(late and misses) = 0.25 × 0.8 = 0.2 and P(not late and misses) = 0.75 × 0.1 = 0.075. The probability is 0.2/0.275 = 8/11.",
         "higher": true
       },
       {
@@ -9000,7 +9000,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "£520",
           "£880"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The organiser takes 500 × £2 = £1000. About 500 × 0.12 = 60 players win £10, costing £600, so the profit is £400.",
         "higher": false
       },
       {
@@ -9011,7 +9011,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "4/25",
           "7/50"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "n(A ∪ B) = 50 − 15 = 35. The overlap is 24 + 19 − 35 = 8, so the probability is 8/50 = 4/25.",
         "higher": false
       },
       {
@@ -9022,7 +9022,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "30",
           "10"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "(4/n) × 3/(n − 1) = 2/15, so n(n − 1) = 12 × 15/2 = 90. As 10 × 9 = 90, n = 10.",
         "higher": true
       }
     ]
@@ -9374,7 +9374,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "x = 60",
           "x = 29"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The data only covers x from 5 to 30. x = 60 is far outside that range, and the pattern may not continue there. This is called extrapolation.",
         "higher": false
       },
       {
@@ -9385,7 +9385,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "80°",
           "90°"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "There are 25 + 35 + 20 = 80 people. The juice angle is 20/80 × 360° = 90°.",
         "higher": false
       },
       {
@@ -9396,7 +9396,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "Club A has more swimmers, by 10",
           "Both clubs have the same number of swimmers"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Club A: 80/360 × 180 = 40 swimmers. Club B: 40/360 × 450 = 50 swimmers. B has 10 more, even though its sector is smaller.",
         "higher": false
       },
       {
@@ -9407,7 +9407,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "2250",
           "480"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The fraction faulty in the sample is 4/120 = 1/30. Scale up to the whole week: 9000 ÷ 30 = 300.",
         "higher": false
       },
       {
@@ -9451,7 +9451,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "A cost of £1.50 per mile",
           "A maximum journey of 3 miles"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "The point (0, 3) is where the distance is 0 miles. The cost there is £3, so that is what you pay before travelling anywhere.",
         "higher": false
       },
       {
@@ -9462,7 +9462,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "144",
           "162"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "The \"other\" sector is 360° − 315° = 45°, which is 1/8 of the circle. 1/8 is 18 people, so the total is 144.",
         "higher": false
       },
       {
@@ -9473,7 +9473,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "41, the total number of vegetarians found",
           "180, because Ana's sample is random and larger"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Sam's friends may not be typical of the school. Ana's random sample gives 36/200 = 18%, and 18% of 1000 is 180.",
         "higher": false
       }
     ]
@@ -9825,7 +9825,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "19.3",
           "25.0"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "Use the midpoints 5, 15, 25 and 35: (30 + 135 + 275 + 140) ÷ 30 = 580 ÷ 30 ≈ 19.3.",
         "higher": false
       },
       {
@@ -9836,7 +9836,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "65",
           "68"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "Find the total score: 15 × 72 + 10 × 62 = 1080 + 620 = 1700. Divide by 25 students to get 68.",
         "higher": false
       },
       {
@@ -9847,7 +9847,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "64",
           "43"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "Frequency = frequency density × class width: 2.4 × 5 + 3.1 × 10 + 0.9 × 20 = 12 + 31 + 18 = 61.",
         "higher": true
       },
       {
@@ -9858,7 +9858,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "20",
           "12"
         ],
-        "answer": 1,
+        "answer": 1, "explanation": "From 18 to 30 is a width of 12. Frequency = frequency density × width = 2.5 × 12 = 30.",
         "higher": true
       },
       {
@@ -9869,7 +9869,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "3, 3, 6, 9, 14",
           "2, 3, 3, 6, 21"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "A mean of 7 needs a total of 35, and 3 + 3 + 6 + 9 + 14 = 35. The middle value is 6 and 3 appears most often.",
         "higher": false
       },
       {
@@ -9891,7 +9891,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "11",
           "22"
         ],
-        "answer": 0,
+        "answer": 0, "explanation": "The 5 numbers add up to 60 and the remaining 4 add up to 40, so the number removed is 60 − 40 = 20.",
         "higher": false
       },
       {
@@ -9913,7 +9913,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "Yes, because 40 is greater than 33",
           "Yes, because 40 is greater than 18 + 10 = 28"
         ],
-        "answer": 2,
+        "answer": 2, "explanation": "With 11 values, the lower quartile is the 3rd (8) and the upper is the 9th (18), so the IQR is 10. The limit is 18 + 1.5 × 10 = 33, and 40 is above it.",
         "higher": true
       },
       {
@@ -9924,7 +9924,7 @@ const MATHS_EDEXCEL_GCSE_QUESTIONS = {
           "48%",
           "20%"
         ],
-        "answer": 3,
+        "answer": 3, "explanation": "60 − 48 = 12 people took more than 45 minutes. 12/60 = 20%.",
         "higher": true
       }
     ]

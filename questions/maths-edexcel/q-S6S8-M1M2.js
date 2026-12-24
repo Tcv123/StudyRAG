@@ -469,7 +469,7 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
       },
       {
         q: 'IQ scores follow \\(N(100, 225)\\). What percentage of people have IQ above 130? [\\(\\Phi(2) = 0.9772\\)]',
-        options: ['\\(15.87\\%\\)','\\(2.28\\%\\)','\\(97.72\\%\\)','\\(5\\%\\)'], answer: 1
+        options: ['\\(15.87\\%\\)','\\(2.28\\%\\)','\\(97.72\\%\\)','\\(5\\%\\)'], answer: 1, explanation: 'The variance is 225, so σ = 15 and z = (130 − 100)/15 = 2. P(Z > 2) = 1 − 0.9772 = 0.0228, which is 2.28%.'
       }
     ]
   },
@@ -605,23 +605,23 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
     red: [
       {
         q: 'A 10 kg block on a rough slope at 40° is on the point of sliding. Find \\(\\mu\\). (\\(g = 9.8\\))',
-        options: ['\\(\\mu = 0.5\\)','\\(\\mu = \\sin 40° \\approx 0.643\\)','\\(\\mu = \\tan 40° \\approx 0.839\\)','\\(\\mu = \\cos 40° \\approx 0.766\\)'], answer: 2
+        options: ['\\(\\mu = 0.5\\)','\\(\\mu = \\sin 40° \\approx 0.643\\)','\\(\\mu = \\tan 40° \\approx 0.839\\)','\\(\\mu = \\cos 40° \\approx 0.766\\)'], answer: 2, explanation: 'On the point of sliding, mg sin 40° = μ × mg cos 40°. The mg cancels, leaving μ = tan 40° ≈ 0.839, so the mass doesn\'t matter.'
       },
       {
         q: "A 4 kg particle is connected to a 7 kg particle by a string over a smooth pulley. Find the tension in the string.",
-        options: ["\\(24.9 \\text{ N}\\)","\\(39.2 \\text{ N}\\)","\\(68.6 \\text{ N}\\)","\\(49.9 \\text{ N}\\)"], answer: 3
+        options: ["\\(24.9 \\text{ N}\\)","\\(39.2 \\text{ N}\\)","\\(68.6 \\text{ N}\\)","\\(49.9 \\text{ N}\\)"], answer: 3, explanation: 'For both together: 7g − 4g = 11a, so a = 29.4/11 ≈ 2.67 m/s². For the 4 kg particle, T − 4g = 4a, so T ≈ 39.2 + 10.7 = 49.9 N.'
       },
       {
         q: "A particle of mass 5 kg rests on a rough plane at 25° and is on the point of slipping down the slope. A force of P N acts up the slope. \\(\\mu = 0.4\\). Find P.",
-        options: ["\\(P = 5g\\sin25° - 0.4 \\times 5g\\cos25° \\approx 2.94 \\text{ N}\\)","\\(P = 5g\\sin25° + 0.4 \\times 5g\\cos25° \\approx 38.5 \\text{ N}\\)","\\(P = 5g\\cos25° \\approx 44.4 \\text{ N}\\)","\\(P = 0.4 \\times 5g \\approx 19.6 \\text{ N}\\)"], answer: 0
+        options: ["\\(P = 5g\\sin25° - 0.4 \\times 5g\\cos25° \\approx 2.94 \\text{ N}\\)","\\(P = 5g\\sin25° + 0.4 \\times 5g\\cos25° \\approx 38.5 \\text{ N}\\)","\\(P = 5g\\cos25° \\approx 44.4 \\text{ N}\\)","\\(P = 0.4 \\times 5g \\approx 19.6 \\text{ N}\\)"], answer: 0, explanation: 'About to slip down, friction acts up the slope and helps P. So P + 0.4 × 5g cos 25° = 5g sin 25°, giving P ≈ 20.71 − 17.76 ≈ 2.94 N.'
       },
       {
         q: 'A car engine exerts 3000 N driving force. Mass of car = 900 kg. Resistance = 600 N. Find acceleration.',
-        options: ['\\(2.33 \\text{ m s}^{-2}\\)','\\(2.67 \\text{ m s}^{-2}\\)','\\(4.0 \\text{ m s}^{-2}\\)','\\(3.33 \\text{ m s}^{-2}\\)'], answer: 1
+        options: ['\\(2.33 \\text{ m s}^{-2}\\)','\\(2.67 \\text{ m s}^{-2}\\)','\\(4.0 \\text{ m s}^{-2}\\)','\\(3.33 \\text{ m s}^{-2}\\)'], answer: 1, explanation: 'Resultant force = 3000 − 600 = 2400 N. a = F/m = 2400/900 ≈ 2.67 m s⁻².'
       },
       {
         q: "Masses 3 kg (on rough table, \\(\\mu=0.25\\)) and 5 kg (hanging) connected by string over pulley. Find acceleration.",
-        options: ["\\(4.9 \\text{ m s}^{-2}\\)","\\(7.35 \\text{ m s}^{-2}\\)","\\(5.21 \\text{ m s}^{-2}\\)","\\(6.125 \\text{ m s}^{-2}\\)"], answer: 2
+        options: ["\\(4.9 \\text{ m s}^{-2}\\)","\\(7.35 \\text{ m s}^{-2}\\)","\\(5.21 \\text{ m s}^{-2}\\)","\\(6.125 \\text{ m s}^{-2}\\)"], answer: 2, explanation: 'Friction on the 3 kg mass is 0.25 × 3g = 7.35 N. For the whole system: 5g − 7.35 = 8a, so a = 41.65/8 ≈ 5.21 m s⁻².'
       },
       {
         q: 'State the assumption that makes the tension the same throughout a string over a pulley.',
@@ -761,27 +761,27 @@ const EDEXCEL_MCQ_S6S8_M1M2 = {
     red: [
       {
         q: "A particle is projected from a height of 30 m with upward velocity 10 m/s. Find its velocity when it hits the ground. (\\(g=9.8\\))",
-        options: ["\\(\\approx 26.2 \\text{ m s}^{-1}\\) downward","\\(\\approx 10 \\text{ m s}^{-1}\\) downward","\\(\\approx 19.8 \\text{ m s}^{-1}\\) downward","\\(\\approx 24.2 \\text{ m s}^{-1}\\) downward"], answer: 0
+        options: ["\\(\\approx 26.2 \\text{ m s}^{-1}\\) downward","\\(\\approx 10 \\text{ m s}^{-1}\\) downward","\\(\\approx 19.8 \\text{ m s}^{-1}\\) downward","\\(\\approx 24.2 \\text{ m s}^{-1}\\) downward"], answer: 0, explanation: 'Take down as positive: v² = u² + 2as = (−10)² + 2 × 9.8 × 30 = 688, so v ≈ 26.2 m s⁻¹ downward.'
       },
       {
         q: 'A particle moves with \\(s = 3t^2 - 12t + 9\\) (metres, seconds). At what time(s) is the particle at rest?',
-        options: ['\\(t = 0 \\text{ s}\\) and \\(t = 4 \\text{ s}\\)','\\(t = 2 \\text{ s}\\)','\\(t = 3 \\text{ s}\\) only','\\(t = 1 \\text{ s}\\) and \\(t = 3 \\text{ s}\\)'], answer: 1
+        options: ['\\(t = 0 \\text{ s}\\) and \\(t = 4 \\text{ s}\\)','\\(t = 2 \\text{ s}\\)','\\(t = 3 \\text{ s}\\) only','\\(t = 1 \\text{ s}\\) and \\(t = 3 \\text{ s}\\)'], answer: 1, explanation: 'v = ds/dt = 6t − 12. At rest v = 0, so t = 2 s. Setting s = 0 instead would tell you when it is at the origin.'
       },
       {
         q: "Train A leaves station at rest with acceleration 0.4 m/s². Train B passes the same point 30 s later at constant 24 m/s. When and where do they meet?",
-        options: ["\\(t \\approx 30 \\text{ s after A departs; } s = 360 \\text{ m}\\)","\\(t \\approx 90 \\text{ s after A departs; } s = 1080 \\text{ m}\\)","\\(t = 60 \\text{ s after A departs; } s = 720 \\text{ m}\\)","\\(t = 45 \\text{ s after A departs; } s = 405 \\text{ m}\\)"], answer: 2
+        options: ["\\(t \\approx 30 \\text{ s after A departs; } s = 360 \\text{ m}\\)","\\(t \\approx 90 \\text{ s after A departs; } s = 1080 \\text{ m}\\)","\\(t = 60 \\text{ s after A departs; } s = 720 \\text{ m}\\)","\\(t = 45 \\text{ s after A departs; } s = 405 \\text{ m}\\)"], answer: 2, explanation: 'A has gone 0.2t² and B has gone 24(t − 30). Setting them equal gives t² − 120t + 3600 = 0, so (t − 60)² = 0 and t = 60 s, with s = 0.2 × 3600 = 720 m.'
       },
       {
         q: 'A particle decelerates at 2.5 m/s² and has \\(v = 0\\) after 8 s. Find its initial velocity and total displacement.',
-        options: ['\\(u = 25 \\text{ m s}^{-1}\\), \\(s = 100 \\text{ m}\\)','\\(u = 20 \\text{ m s}^{-1}\\), \\(s = 160 \\text{ m}\\)','\\(u = 10 \\text{ m s}^{-1}\\), \\(s = 40 \\text{ m}\\)','\\(u = 20 \\text{ m s}^{-1}\\), \\(s = 80 \\text{ m}\\)'], answer: 3
+        options: ['\\(u = 25 \\text{ m s}^{-1}\\), \\(s = 100 \\text{ m}\\)','\\(u = 20 \\text{ m s}^{-1}\\), \\(s = 160 \\text{ m}\\)','\\(u = 10 \\text{ m s}^{-1}\\), \\(s = 40 \\text{ m}\\)','\\(u = 20 \\text{ m s}^{-1}\\), \\(s = 80 \\text{ m}\\)'], answer: 3, explanation: 'v = u + at gives 0 = u − 2.5 × 8, so u = 20 m s⁻¹. Then s = ½(u + v)t = ½ × 20 × 8 = 80 m.'
       },
       {
         q: 'Two particles P and Q are at positions 0 and 80 m respectively on the same line. P moves at 6 m/s towards Q; Q moves at 2 m/s away. How long until they meet?',
-        options: ['\\(20 \\text{ s}\\)','\\(16 \\text{ s}\\)','\\(40 \\text{ s}\\)','\\(10 \\text{ s}\\)'], answer: 0
+        options: ['\\(20 \\text{ s}\\)','\\(16 \\text{ s}\\)','\\(40 \\text{ s}\\)','\\(10 \\text{ s}\\)'], answer: 0, explanation: 'P closes the gap at 6 − 2 = 4 m/s, because Q is moving away. 80 ÷ 4 = 20 s.'
       },
       {
         q: "A vehicle accelerates from rest for \\(t_1\\) seconds to top speed \\(V\\), travels at \\(V\\) for 120 s, then decelerates uniformly to rest in 40 s. Total distance 3600 m; total time 200 s. Find \\(V\\) and \\(t_1\\).",
-        options: ["\\(V = 24 \\text{ m s}^{-1}\\), \\(t_1 = 40 \\text{ s}\\)","\\(V = 22.5 \\text{ m s}^{-1}\\), \\(t_1 = 40 \\text{ s}\\)","\\(V = 18 \\text{ m s}^{-1}\\), \\(t_1 = 40 \\text{ s}\\)","\\(V = 20 \\text{ m s}^{-1}\\), \\(t_1 = 60 \\text{ s}\\)"], answer: 1
+        options: ["\\(V = 24 \\text{ m s}^{-1}\\), \\(t_1 = 40 \\text{ s}\\)","\\(V = 22.5 \\text{ m s}^{-1}\\), \\(t_1 = 40 \\text{ s}\\)","\\(V = 18 \\text{ m s}^{-1}\\), \\(t_1 = 40 \\text{ s}\\)","\\(V = 20 \\text{ m s}^{-1}\\), \\(t_1 = 60 \\text{ s}\\)"], answer: 1, explanation: 't₁ = 200 − 120 − 40 = 40 s. The area under the graph is ½ × 40V + 120V + ½ × 40V = 160V = 3600, so V = 22.5 m s⁻¹.'
       }
     ]
   }
