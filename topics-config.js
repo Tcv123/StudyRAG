@@ -4880,7 +4880,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 131 topics are examined.
+      /* One option from each of three papers, so 16 of these 138 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -4925,6 +4925,7 @@
           label: 'Paper 3: themes in breadth with aspects in depth',
           prompt: 'Which Paper 3 option are you taking?',
           choices: [
+            { value: '30', label: '30 Lancastrians, Yorkists and Henry VII 1399–1509', prefix: '30.' },
             { value: '31', label: '31 Rebellion and Disorder under the Tudors 1485–1603', prefix: '31.' },
             { value: '34.2', label: '34.2 Poverty, Public Health and the State in Britain c1780–1939', prefix: '34.2.' },
             { value: '35.1', label: '35.1 Britain: Losing and Gaining an Empire 1763–1914', prefix: '35.1.' },
@@ -5030,6 +5031,13 @@
         { id: '2H.2.2', name: 'USA 1955–92: Protest and Reaction, 1963–72', sub: 'Civil Rights Acts, Vietnam, Nixon' },
         { id: '2H.2.3', name: 'USA 1955–92: Social and Political Change, 1973–80', sub: 'Watergate, Ford, Carter, the economy' },
         { id: '2H.2.4', name: 'USA 1955–92: Republican Dominance, 1981–92', sub: 'Reagan, Bush, the religious right' },
+        { id: '30.1', name: 'Lancastrians to Henry VII: The Crown and the Nobility', sub: 'Land, retaining, feuds, attainder and bonds' },
+        { id: '30.2', name: 'Lancastrians to Henry VII: The Sinews of Power', sub: 'Royal income, the Chamber, Parliament, war and treaties' },
+        { id: '30.3', name: 'Lancastrians to Henry VII: The Crisis of 1399–1405', sub: 'Bolingbroke, the Percies, Glyndŵr and Scrope' },
+        { id: '30.4', name: 'Lancastrians to Henry VII: Henry V and France, 1413–21', sub: 'Lollards, Agincourt, Normandy and the Treaty of Troyes' },
+        { id: '30.5', name: 'Lancastrians to Henry VII: Losing France and Civil War, c1449–61', sub: 'Henry VI, Suffolk, Cade, York, Margaret and Towton' },
+        { id: '30.6', name: 'Lancastrians to Henry VII: The Yorkists Divided, 1478–85', sub: 'Clarence, Richard III, the princes and Bosworth' },
+        { id: '30.7', name: 'Lancastrians to Henry VII: Henry VII and the Yorkist Threat, 1485–97', sub: 'Simnel, Warbeck, Yorkshire 1489 and Cornwall 1497' },
         { id: '31.1', name: 'Tudor Rebellion: Governance at the Centre', sub: 'Council, Parliament, ministers, money' },
         { id: '31.2', name: 'Tudor Rebellion: Crown and Localities', sub: 'Nobles, gentry, JPs, the regions' },
         { id: '31.3', name: 'Tudor Rebellion: Challenging the Succession, 1485–99', sub: 'Simnel, Warbeck, the Cornish' },
