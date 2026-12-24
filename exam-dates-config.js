@@ -392,16 +392,17 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Computer Programming (on screen)', date: '2027-05-19', time: 'PM', duration: '2h' },
   ],
   // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
-  'History_Edexcel|alevel': [
-    { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
-    { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
-    { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
-  ],
   // Pearson Edexcel GCSE Geography A 1GA0, from Pearson's final summer 2027 timetable.
   'Geography_Edexcel A|gcse': [
     { paper: 'Paper 1 — The Physical Environment', date: '2027-05-18', time: 'AM', duration: '1h 45m' },
     { paper: 'Paper 2 — The Human Environment', date: '2027-05-26', time: 'PM', duration: '1h 30m' },
     { paper: 'Paper 3 — Geographical Investigations: Fieldwork and UK Challenges', date: '2027-06-10', time: 'PM', duration: '1h 30m' },
+  ],
+  // Edexcel 9HI0, from Pearson's final June 2027 GCE timetable.
+  'History_Edexcel|alevel': [
+    { paper: 'Paper 1 — Breadth Study with Interpretations', date: '2027-05-19', time: 'PM', duration: '2h 15m' },
+    { paper: 'Paper 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '1h 30m' },
+    { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
   ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
