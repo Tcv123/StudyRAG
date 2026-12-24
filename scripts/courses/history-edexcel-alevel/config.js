@@ -97,6 +97,8 @@ module.exports = {
   subject: 'History', board: 'Edexcel', level: 'alevel', levelName: 'A-level', code: '9HI0',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('2G.2', 'Spain, 1930–78', ['The Second Republic, 1930–36', 'The Civil War, 1936–39', 'Franco’s Dictatorship, 1938–56', 'Dictatorship and Democracy, 1956–78']),
+    ...list('2E.2', 'The German Democratic Republic', ['Communist Rule, 1949–61', 'The East German State, 1961–85', 'Life in East Germany, 1949–85', 'Collapse and Unity, 1985–90']),
     ...list('39.2', 'Mass Media and Social Change in Britain', ['The Changing Role and Status of Women', 'Changing Leisure and Mobility', 'The Influence of the Press Barons, 1914–36', 'The Importance of Wireless, 1939–45', 'The Influence of the Media in the Sixties', 'The Thatcher Years, 1979–90', 'The Iraq Dossiers, 2002–04']),
     ...list('38.2', 'The Making of Modern China', ['Industry and Communications', 'Ideologies and Individuals', 'The Opening Up of China, 1860–70', 'Foreigners and Resentment, 1894–1901', 'Japanese Intervention, 1931–41', 'The Sino-Soviet Split, 1958–69', 'China and the Wider World, 1978–97']),
     ...list('37.1', 'Changing Warfare', ['Reporting and Portraying War', 'Influencing the Public', 'Fire and Steam Power, 1859–70', 'Defence, c1900–16', 'Mobile Warfare, 1917–40', 'Sea Warfare, 1917–45', 'Air and Nuclear Warfare, 1943–91']),

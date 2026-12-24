@@ -2,6 +2,262 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 2G.2.1
+Which dictator resigned in January 1930? ~~ Miguel Primo de Rivera.
+Which king left Spain in April 1931? ~~ Alfonso XIII.
+What kind of elections led to the fall of the monarchy? ~~ Elections for town councils.
+Who became Prime Minister in October 1931 and led reform of the army? ~~ Manuel Azaña.
+Who was the first President of the Second Republic? ~~ Niceto Alcalá-Zamora.
+What were latifundia? ~~ Huge estates, mostly in the south.
+Which women gained the vote under the constitution of 1931? ~~ Women on the same terms as men.
+What did the Catalan Statute of 1932 give? ~~ Self-government to Catalonia.
+Which general led a failed rising in August 1932? ~~ José Sanjurjo.
+What was the CEDA? ~~ A large Catholic party of the right.
+Who led the CEDA? ~~ José María Gil Robles.
+Which party was founded by José Antonio Primo de Rivera in 1933? ~~ The Falange.
+What was the CNT? ~~ The anarchist trade union.
+What was the alliance of the left that won the election of February 1936? ~~ The Popular Front.
+Which right-wing politician was murdered on 13 July 1936? ~~ José Calvo Sotelo.
+Which general, called "the Director", planned the coup of 1936? ~~ Emilio Mola.
+Where did the military rising begin on 17 July 1936? ~~ Spanish Morocco.
+What are the years of right-wing rule from 1933 to 1935 called by the left? ~~ The "Two Black Years".
+Why did the monarchy fall in 1931? ~~ The king was blamed for the dictatorship, and republicans won in nearly all the large towns.
+What were the main "forces of conservatism" in Spain? ~~ The Church, the army and the great landowners.
+Why was the army a problem for any reformer? ~~ It had far too many officers and saw itself as the guardian of the nation.
+What did Azaña's army reforms do? ~~ Offered officers early retirement on full pay and closed the academy at Zaragoza.
+Why did Azaña's army reforms cause trouble? ~~ Many who stayed felt insulted, and hostile officers were left with time to plot.
+What did Article 26 of the constitution threaten? ~~ The wealth and teaching role of the religious orders.
+What was the effect of the reforms against the Church? ~~ They turned many ordinary Catholics against the Republic.
+Why did the attack on convents and churches in May 1931 matter? ~~ The government was slow to act, and Catholics doubted that it would protect them.
+What did the Agrarian Reform Law of September 1932 aim to do? ~~ Take over some large estates and settle landless families on them.
+Why did land reform disappoint the poor? ~~ It was slow, complex and short of money, and few families gained land.
+What happened at Casas Viejas in January 1933? ~~ Police killed anarchists and villagers, which damaged Azaña's government.
+Why did the right win the election of November 1933? ~~ It was united and well funded, while the left was split and anarchists did not vote.
+
+## 2G.2.2
+What did Franco's side call itself? ~~ The Nationalists.
+Which experienced force did Franco command in Morocco? ~~ The Army of Africa.
+How were many of Franco's troops brought to Spain in the summer of 1936? ~~ In German and Italian aircraft.
+What was the German air unit in Spain called? ~~ The Condor Legion.
+Which Basque town was bombed on 26 April 1937? ~~ Guernica.
+Which country sent tanks and aircraft to the Republic? ~~ The Soviet Union.
+Which volunteers from many countries fought for the Republic? ~~ The International Brigades.
+Which fortress in Toledo was relieved by Franco in September 1936? ~~ The Alcázar.
+Which city held out against Franco from November 1936 until March 1939? ~~ Madrid.
+Who became head of the Nationalist state on 1 October 1936? ~~ Francisco Franco.
+Who was the Republic's Prime Minister from May 1937? ~~ Juan Negrín.
+What was the POUM? ~~ An anti-Stalinist Marxist party.
+What was the last great Republican attack, from July 1938? ~~ The Battle of the Ebro.
+Which agreement was meant to stop foreign countries from taking part? ~~ The Non-Intervention Agreement.
+What were the Carlist soldiers called? ~~ Requetés.
+Which anarchist became Spain's first woman minister, in November 1936? ~~ Federica Montseny.
+Which communist speaker was known as "La Pasionaria"? ~~ Dolores Ibárruri.
+What did the Decree of Unification of April 1937 create? ~~ A single Nationalist party under Franco.
+Why did the coup of July 1936 turn into a civil war? ~~ It succeeded in some areas and failed in the main cities and industrial regions.
+What advantages did the Republic have in July 1936? ~~ Madrid, Barcelona, most industry, most of the navy and the gold reserves.
+Why was the airlift from Morocco so important? ~~ It brought the best Nationalist troops to the mainland when the navy blocked the sea.
+Why did Franco turn aside to Toledo in September 1936? ~~ The relief of the Alcázar would win fame and strengthen his claim to lead.
+Why did Madrid not fall in November 1936? ~~ Militias, new Soviet arms and the International Brigades helped to hold the line.
+How did Franco's way of fighting affect the length of the war? ~~ He advanced slowly in order to destroy and purge the enemy as he went.
+What divided the Republican side? ~~ Whether to make a social revolution at once or to win the war first.
+What was the result of the "May Days" of 1937? ~~ The POUM was crushed, the anarchists lost power and communist influence grew.
+How did Franco keep his own side united? ~~ He merged the parties, controlled the army and put off arguments about the future.
+How did violence in the two zones differ? ~~ Nationalist terror was larger and encouraged from above; Republican killings were often by uncontrolled groups.
+Who were often victims in the Republican zone in 1936? ~~ Priests, landowners and supporters of the right.
+Who were often victims in the Nationalist zone? ~~ Trade unionists, teachers, left-wing officials and their families.
+
+## 2G.2.3
+What title did Franco use as leader? ~~ Caudillo.
+What was the only legal party in Franco's Spain? ~~ The FET y de las JONS, or National Movement.
+Which law of February 1939 punished supporters of the Republic? ~~ The Law of Political Responsibilities.
+What was the Cortes of 1942? ~~ A parliament that was not freely elected and had little power.
+Who ran the Women's Section of the Falange? ~~ Pilar Primo de Rivera.
+What was "autarky"? ~~ A policy of making a country supply all its own needs.
+What was the INI, set up in 1941? ~~ A state body that built up industry.
+What were the 1940s known as because of food shortages? ~~ The "years of hunger".
+What was the Blue Division? ~~ Spanish volunteers who fought for Germany against the USSR.
+Where did Franco meet Hitler in October 1940? ~~ Hendaye.
+Which international body rejected Franco's Spain in 1946? ~~ The United Nations.
+Which country sent wheat to Spain after 1946? ~~ Argentina.
+What agreement did Spain sign with the Vatican in 1953? ~~ A Concordat.
+What agreement did Spain sign with the USA in September 1953? ~~ The Pact of Madrid.
+What were "vertical" syndicates? ~~ State-run unions that joined workers with employers.
+Who were the maquis? ~~ Guerrilla fighters who went on resisting Franco in the 1940s.
+What was built between 1940 and 1959, partly with prisoners' labour? ~~ The Valley of the Fallen.
+Which languages lost their official status and were kept out of public life? ~~ Catalan, Basque and Galician.
+Which North African territory became independent of Spain in 1956? ~~ Morocco.
+What was the source of Franco's power after 1939? ~~ Victory in war, control of the army and the right to make laws himself.
+What were the "families" of the regime? ~~ Groups such as the army, Church, Falange and monarchists, which Franco balanced.
+How did Franco keep control over the "families"? ~~ He shared out posts among them, changed ministers and let none become too strong.
+How severe was repression after 1939? ~~ Hundreds of thousands were imprisoned and tens of thousands executed.
+What happened to teachers who had supported the Republic? ~~ Many were dismissed, moved or jailed.
+What role did the Church play in the regime? ~~ It gave the state its blessing and controlled much of education and morals.
+What is meant by "National Catholicism"? ~~ The belief that being Spanish and being Catholic were one and the same.
+What happened to women's rights after 1939? ~~ Divorce was ended, and a wife needed her husband's permission for many things.
+What did the Women's Section teach? ~~ Obedience, religion, housework and service to the nation.
+Why did autarky fail? ~~ Spain lacked fuel, machines and fertiliser, and controls encouraged waste and corruption.
+Why was there a huge black market? ~~ Fixed low prices and rationing led producers to hide goods and sell them secretly.
+
+## 2G.2.4
+Which Catholic organisation were many of the "technocrats" linked with? ~~ Opus Dei.
+What are the years of fast growth after 1960 called? ~~ The "Spanish miracle".
+Which cheap car became a symbol of the 1960s in Spain? ~~ The SEAT 600.
+Which industry brought millions of foreigners to the coasts? ~~ Tourism.
+Who was Minister of Information and Tourism from 1962 to 1969? ~~ Manuel Fraga.
+What did the workers' group CCOO stand for in English? ~~ Workers' Commissions.
+What was ETA? ~~ An armed Basque separatist group.
+Which trial of Basque activists in December 1970 caused protests abroad? ~~ The Burgos trial.
+Which cardinal led the Spanish Church away from the regime in the 1970s? ~~ Tarancón.
+What did the Law of Succession of 1947 declare Spain to be? ~~ A kingdom, with Franco as head of state for life.
+Whom did Franco name as his successor in July 1969? ~~ Prince Juan Carlos.
+Which Prime Minister was killed by an ETA bomb in December 1973? ~~ Luis Carrero Blanco.
+Whom did the king appoint as Prime Minister in July 1976? ~~ Adolfo Suárez.
+Which party was made legal in April 1977? ~~ The Communist Party.
+Which party won the election of June 1977? ~~ The UCD.
+Who led the Socialist Party, the PSOE, in 1977? ~~ Felipe González.
+What were the Moncloa Pacts of October 1977? ~~ Agreements between the parties on economic policy.
+When did Spaniards vote for the new constitution? ~~ 6 December 1978.
+Why did Franco change economic policy after 1956? ~~ Inflation, strikes and a shortage of foreign money had brought Spain close to bankruptcy.
+What did the Stabilisation Plan do? ~~ It cut spending, devalued the peseta and opened Spain to trade and investment.
+What was the first effect of the Stabilisation Plan? ~~ Wages and jobs fell for a time, and many people left to work abroad.
+What paid for much of the economic boom? ~~ Tourism, money sent home by emigrants and foreign investment.
+What were the limits of the "miracle"? ~~ Growth was uneven, housing was poor, services lagged and workers had few rights.
+How did tourism affect Spanish society? ~~ It brought money, jobs and contact with freer ways of life.
+How did large-scale migration change Spain? ~~ Millions moved from the countryside to cities, where old habits of obedience weakened.
+How did workers protest although strikes were illegal? ~~ Workers' Commissions used the official syndicates and organised strikes for better pay.
+Why did students become a problem for the regime? ~~ They rejected the official student union and called for freedom.
+How did the Church change after the Second Vatican Council? ~~ Many priests backed human rights, workers and regional cultures.
+Why did nationalism grow in Catalonia and the Basque Country? ~~ The ban on their languages and powers was resented, and repression won sympathy for activists.
+What did the Press Law of 1966 change? ~~ It ended censorship before publication, but editors could still be punished.
+
+## 2E.2.1
+Who led East Germany until 1971? ~~ Walter Ulbricht.
+Which party ruled East Germany? ~~ The SED.
+When was the Berlin Wall built? ~~ August 1961.
+What event took place in East Germany on 17 June 1953? ~~ A workers' rising.
+What was the East German parliament called? ~~ The Volkskammer.
+What was the Stasi? ~~ The secret police of East Germany.
+Which two parties were merged to form the SED in April 1946? ~~ The Communists and the Social Democrats.
+Who was the first and only President of the GDR? ~~ Wilhelm Pieck.
+Who was the first Prime Minister of the GDR? ~~ Otto Grotewohl.
+What was the National Front? ~~ A body that joined all parties and mass groups under SED leadership.
+What replaced the five states, or Länder, in 1952? ~~ Districts under central control.
+What was a collective farm called in the GDR? ~~ An LPG.
+What was a VEB? ~~ A factory or firm owned by the state.
+When did the first Five-Year Plan begin? ~~ 1951.
+Which alliance did the GDR help to found in 1955? ~~ The Warsaw Pact.
+What was the GDR's army, set up in 1956, called? ~~ The National People's Army.
+What did the Soviet Union take from its zone after 1945? ~~ Factories, railway track and goods as reparations.
+Why did East German workers rise up in June 1953? ~~ Work targets had been raised without more pay.
+Why was the Berlin Wall built? ~~ To stop skilled people from leaving for the West.
+How many people left East Germany between 1949 and 1961? ~~ Nearly 3 million.
+How did the Wall help the East German state? ~~ It stopped the loss of workers, so the economy became more stable.
+How did East Germany change its farms by 1960? ~~ Most were joined into collective farms.
+How was the SED formed in 1946? ~~ Social Democrats in the Soviet zone were put under pressure to merge with the Communists.
+What was the Volkskammer's real role? ~~ It approved decisions that had already been taken by the SED leaders.
+How did elections work in the GDR? ~~ Voters were shown a single list of candidates agreed in advance.
+What was meant by "democratic centralism"? ~~ Decisions made at the top had to be obeyed by all lower levels of the party.
+Why was Ulbricht so powerful? ~~ He controlled the party machine and had Soviet backing.
+What did the Second Party Conference of July 1952 announce? ~~ The planned "building of socialism".
+Which industries came first in the early plans? ~~ Heavy industries such as steel, energy and chemicals.
+What was the effect of putting heavy industry first? ~~ Consumer goods and food stayed short.
+
+## 2E.2.2
+Who led East Germany from 1971 to 1989? ~~ Erich Honecker.
+What was Ostpolitik? ~~ A policy of better relations with the East.
+What did the NES, begun in 1963, stand for? ~~ New Economic System.
+What replaced the NES in 1967 to 1968? ~~ The Economic System of Socialism.
+Which trading group of communist states did the GDR belong to? ~~ COMECON.
+Which West German Chancellor visited Erfurt in March 1970? ~~ Willy Brandt.
+Which treaty of December 1972 set up relations between the two German states? ~~ The Basic Treaty.
+Which organisation did both German states join in September 1973? ~~ The United Nations.
+Which agreement of 1975 did Honecker sign beside Western leaders? ~~ The Helsinki Final Act.
+How did the constitution of 1968 describe the SED? ~~ As having the leading role in the state.
+What was the nickname of the plastic-bodied East German car? ~~ The Trabi.
+What were many East German athletes given, often without being told? ~~ Performance-enhancing drugs.
+What were "permanent missions"? ~~ Offices used by the two German states in place of embassies.
+Which West German politician helped to arrange a loan of a billion marks in 1983? ~~ Franz Josef Strauss.
+What was an Intershop? ~~ A shop that sold Western goods for Western money.
+Which reformer's 500th birthday was honoured in the GDR in 1983? ~~ Martin Luther.
+Which superpower was the GDR's most important ally? ~~ The Soviet Union.
+What was the "Main Task" set in 1971? ~~ To raise living standards.
+What was Honecker's "unity of economic and social policy"? ~~ Better housing, wages and childcare in return for loyalty.
+What did Brandt's Basic Treaty of 1972 do? ~~ Each German state accepted that the other existed.
+Why did the East German state look stable in the 1970s? ~~ It had better welfare and housing, and was recognised abroad.
+How did the Wall make economic reform possible? ~~ It kept skilled workers in the country, so managers could plan ahead.
+What was new about the NES? ~~ Factories had more freedom, and profit and bonuses were used as incentives.
+Why did the NES lose support after 1965? ~~ Party officials feared a loss of control, and Soviet leaders were less keen on reform.
+What was the aim of the Economic System of Socialism? ~~ To give extra resources to a few advanced industries such as electronics and chemicals.
+What problem did the ESS create? ~~ Other sectors were starved, and shortages grew by 1970.
+Why was Ulbricht removed? ~~ He had economic failures and had annoyed Moscow by being too independent.
+How did Honecker's economic policy differ from Ulbricht's? ~~ He put housing, consumer goods and welfare first, and paid for them with subsidies and loans.
+What happened to the last private and part-private firms in 1972? ~~ Most were taken over by the state.
+What did membership of COMECON offer the GDR? ~~ A sure market for its machines and cheap Soviet oil.
+
+## 2E.2.3
+Which singer lost his East German citizenship in 1976? ~~ Wolf Biermann.
+What was the Stasi? ~~ The secret police of East Germany.
+What were Plattenbauten? ~~ Blocks of flats built from ready-made concrete sections.
+Which large new housing district was built in East Berlin from the 1970s? ~~ Marzahn.
+What was the name of the ten-year school attended by nearly all children? ~~ Polytechnic secondary school.
+What was the FDJ? ~~ The youth organisation of the GDR.
+Who first led the FDJ? ~~ Erich Honecker.
+What did children wear as members of the Young Pioneers? ~~ A neckerchief.
+What was the Jugendweihe? ~~ A coming-of-age ceremony that promised loyalty to socialism.
+What was introduced in 1976 for mothers of a second child? ~~ A paid "baby year".
+When was abortion in the first twelve weeks made legal in the GDR? ~~ 1972.
+Who was in charge of the Stasi from 1957 to 1989? ~~ Erich Mielke.
+What were "unofficial collaborators"? ~~ People who gave the Stasi information in secret.
+What was the motto of the Stasi? ~~ Shield and Sword of the Party.
+What was a "dacha"? ~~ A small weekend or garden house.
+What did about four out of five East Germans belong to in 1950? ~~ The Protestant Church.
+Which slogan did the independent peace movement use on badges from the early 1980s? ~~ Swords into ploughshares.
+What was a "construction soldier"? ~~ A conscript who refused to carry weapons and did building work instead.
+What did East Germans jokingly call the area near Dresden without Western television? ~~ The Valley of the Clueless.
+Which film of 1973 about love in East Berlin was a great success? ~~ The Legend of Paul and Paula.
+Why was Western television so important in East Germany? ~~ Most people could watch it, and compare their lives with those in the West.
+Why did the regime in East Germany reach an agreement with the Protestant Church in 1978? ~~ It hoped to keep the Church quiet by giving it a small space of its own.
+What was meant by East Germany as a "niche society"? ~~ People found freedom in private life while obeying in public.
+What did Honecker promise about housing in 1973? ~~ To solve the housing problem by 1990.
+What was the weakness of the housing programme? ~~ New estates went up while old town centres were left to decay.
+Why were rents and basic foods so cheap? ~~ The state paid large subsidies, which cost more every year.
+What was the main shortage in daily life by the 1970s? ~~ Quality goods such as cars, fruit and fashionable clothes.
+How long did people often wait for a new car? ~~ Ten years or more.
+How did schools link education with work? ~~ Pupils spent regular time in factories or on farms.
+How did politics affect a young person's education? ~~ Places for higher study could depend on loyalty, FDJ membership and family background.
+
+## 2E.2.4
+Who was Chancellor at the time of unification? ~~ Helmut Kohl.
+When was the Berlin Wall opened? ~~ 9 November 1989.
+Which country began to take down its border fence with Austria in May 1989? ~~ Hungary.
+Which group, founded in September 1989, called for open debate in the GDR? ~~ New Forum.
+What did the crowds first shout in October 1989? ~~ "We are the people".
+Who took over from Honecker on 18 October 1989? ~~ Egon Krenz.
+What did Kohl present to the Bundestag on 28 November 1989? ~~ A Ten-Point Plan.
+What was the Round Table of December 1989? ~~ Talks between the old parties and new groups in the GDR.
+When did East Germany hold its first free election? ~~ March 1990.
+Who became Prime Minister of the GDR after that election? ~~ Lothar de Maizière.
+What came into use in East Germany on 1 July 1990? ~~ The Deutschmark.
+Which border did a united Germany finally accept in 1990? ~~ The Oder-Neisse line with Poland.
+Who became leader of the USSR in 1985? ~~ Mikhail Gorbachev.
+What does "glasnost" mean? ~~ Openness.
+What does "perestroika" mean? ~~ Restructuring.
+What was the "Sinatra Doctrine"? ~~ Letting Eastern European states go their own way.
+Which date was the fortieth anniversary of the GDR? ~~ 7 October 1989.
+How did Gorbachev affect East Germany? ~~ He would not use force to save its leaders.
+What part did Hungary play in 1989? ~~ It opened its border, so East Germans could reach the West.
+Why was the GDR close to bankruptcy by 1989? ~~ It had borrowed from the West to pay for homes and benefits.
+Why did the local elections of May 1989 cause anger? ~~ Church groups showed that the results had been faked.
+What did Gorbachev's visit of October 1989 show? ~~ Moscow would not use force to save Honecker.
+Why did the police not shoot in Leipzig on 9 October? ~~ The crowd was huge and peaceful, and local leaders called for calm.
+How did the Wall come to open on 9 November? ~~ Schabowski told a press conference that new travel rules applied at once.
+What did the change from "We are the people" to "We are one people" mean? ~~ Demands had moved from reform of the GDR to unity.
+Why did the Alliance for Germany win the election of March 1990? ~~ It promised the Deutschmark and quick unity, with Kohl's help.
+What did Kohl and Gorbachev agree in July 1990? ~~ United Germany could be in NATO, and Soviet troops would leave by 1994.
+Why was an exchange rate of one to one for wages risky? ~~ It made eastern goods far too expensive to sell.
+Why was unity brought about under Article 23 of the Basic Law? ~~ It was the fastest way, since the eastern states simply joined.
+Why did many New Forum members feel let down in 1990? ~~ They had wanted a reformed GDR, not a takeover by the West.
+
 ## 39.2.1
 What did the Abortion Act of 1967 do? ~~ Made abortion legal in some conditions.
 Which law of 1975 banned unequal treatment of women at work and in education? ~~ The Sex Discrimination Act.

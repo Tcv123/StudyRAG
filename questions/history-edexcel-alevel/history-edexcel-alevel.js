@@ -4,6 +4,4078 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_QUESTIONS = {
+ "2G.2.1": {
+  "name": "Spain, 1930–78: The Second Republic, 1930–36",
+  "green": [
+   {
+    "q": "Which dictator resigned in January 1930?",
+    "options": [
+     "Miguel Primo de Rivera",
+     "Francisco Franco",
+     "Manuel Azaña",
+     "Emilio Mola"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which king left Spain in April 1931?",
+    "options": [
+     "Juan Carlos I",
+     "Philip II",
+     "Ferdinand VII",
+     "Alfonso XIII"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which date was the Second Republic declared?",
+    "options": [
+     "18 July 1936",
+     "16 February 1936",
+     "14 April 1931",
+     "1 April 1939"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What kind of elections led to the fall of the monarchy?",
+    "options": [
+     "Elections for a president",
+     "Elections for town councils",
+     "Elections for the army council",
+     "Elections within the Church"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became Prime Minister in October 1931 and led reform of the army?",
+    "options": [
+     "Manuel Azaña",
+     "José María Gil Robles",
+     "Alejandro Lerroux",
+     "José Calvo Sotelo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the first President of the Second Republic?",
+    "options": [
+     "Francisco Largo Caballero",
+     "José Sanjurjo",
+     "Juan Negrín",
+     "Niceto Alcalá-Zamora"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were latifundia?",
+    "options": [
+     "Small family farms in the north",
+     "Church schools in the cities",
+     "Huge estates, mostly in the south",
+     "Workers' clubs in Catalonia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which women gained the vote under the constitution of 1931?",
+    "options": [
+     "Only women who owned land",
+     "Women on the same terms as men",
+     "Only women over the age of 40",
+     "Only women who were married"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Catalan Statute of 1932 give?",
+    "options": [
+     "Self-government to Catalonia",
+     "Independence to Morocco",
+     "Land to Catalan nobles",
+     "Control of schools to the Church"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which general led a failed rising in August 1932?",
+    "options": [
+     "Francisco Franco",
+     "Emilio Mola",
+     "Gonzalo Queipo de Llano",
+     "José Sanjurjo"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the CEDA?",
+    "options": [
+     "A trade union of anarchists",
+     "A secret society of army officers",
+     "A large Catholic party of the right",
+     "A party of Catalan socialists"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the CEDA?",
+    "options": [
+     "José Antonio Primo de Rivera",
+     "José María Gil Robles",
+     "Francisco Largo Caballero",
+     "Buenaventura Durruti"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which party was founded by José Antonio Primo de Rivera in 1933?",
+    "options": [
+     "The Falange",
+     "The CEDA",
+     "The POUM",
+     "The Radical Party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the CNT?",
+    "options": [
+     "The Catholic youth movement",
+     "The Communist Party of Spain",
+     "The government's land office",
+     "The anarchist trade union"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which region did miners rise in October 1934?",
+    "options": [
+     "Andalusia",
+     "Galicia",
+     "Asturias",
+     "Valencia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the alliance of the left that won the election of February 1936?",
+    "options": [
+     "The National Front",
+     "The Popular Front",
+     "The Catholic League",
+     "The Committee of Public Safety"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which right-wing politician was murdered on 13 July 1936?",
+    "options": [
+     "José Calvo Sotelo",
+     "Manuel Azaña",
+     "Miguel Maura",
+     "José María Gil Robles"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which general, called \"the Director\", planned the coup of 1936?",
+    "options": [
+     "Francisco Franco",
+     "José Miaja",
+     "Manuel Goded",
+     "Emilio Mola"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where did the military rising begin on 17 July 1936?",
+    "options": [
+     "Madrid",
+     "Barcelona",
+     "Spanish Morocco",
+     "The Canary Islands"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are the years of right-wing rule from 1933 to 1935 called by the left?",
+    "options": [
+     "The \"Hungry Years\"",
+     "The \"Two Black Years\"",
+     "The \"Tragic Week\"",
+     "The \"Red Two Years\""
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the monarchy fall in 1931?",
+    "options": [
+     "The king was blamed for the dictatorship, and republicans won in nearly all the large towns",
+     "The king was defeated in a war with France, and foreign troops had marched into Madrid",
+     "The king was thought too left-wing, and the army had placed his cousin on the throne",
+     "The king was too young to rule, and the Church had asked him to give up his crown"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the main \"forces of conservatism\" in Spain?",
+    "options": [
+     "The Church, the miners and the Catalan parties",
+     "The army, the anarchists and the small farmers",
+     "The landowners, the students and the socialists",
+     "The Church, the army and the great landowners"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the army a problem for any reformer?",
+    "options": [
+     "It had far too few officers and was not able to defend the country's borders",
+     "It was controlled by the socialists and refused to serve under the king",
+     "It had far too many officers and saw itself as the guardian of the nation",
+     "It was made up of foreigners, who had no interest in the future of Spain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Azaña's army reforms do?",
+    "options": [
+     "Doubled the number of officers and opened several new military academies",
+     "Offered officers early retirement on full pay and closed the academy at Zaragoza",
+     "Ended all service in Morocco and handed the empire over to the French",
+     "Gave the army control of the police, the schools and the national budget"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Azaña's army reforms cause trouble?",
+    "options": [
+     "Many who stayed felt insulted, and hostile officers were left with time to plot",
+     "Many who stayed were socialists, and they called for a war against the Church",
+     "They cost nothing, but they left the country without any soldiers in the colonies",
+     "They had been agreed with the generals, who then asked for them to go further"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Article 26 of the constitution threaten?",
+    "options": [
+     "The right of women to vote and to hold public office",
+     "The property of small farmers in the north of Spain",
+     "The freedom of the regions to use their own languages",
+     "The wealth and teaching role of the religious orders"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the effect of the reforms against the Church?",
+    "options": [
+     "They won the support of bishops and of most village priests",
+     "They were hardly noticed, since few Spaniards were Catholic",
+     "They turned many ordinary Catholics against the Republic",
+     "They made the Church richer, and so it began to back Azaña"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the attack on convents and churches in May 1931 matter?",
+    "options": [
+     "The government had ordered it, and foreign Catholic states declared war on Spain",
+     "The government was slow to act, and Catholics doubted that it would protect them",
+     "The government sent the army, and hundreds of protesters were killed in Madrid",
+     "The government paid for repairs, and it lost the support of the whole of the left"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Agrarian Reform Law of September 1932 aim to do?",
+    "options": [
+     "Take over some large estates and settle landless families on them",
+     "Give large estates back to the Church and end all wages in kind",
+     "Move farm workers to the cities and use machines in their place",
+     "Lower the price of wheat by opening Spain to foreign imports"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did land reform disappoint the poor?",
+    "options": [
+     "It was so fast that new owners had no time to buy seeds or tools",
+     "It gave land only to army officers who had agreed to retire early",
+     "It applied only in the north, where nearly everyone had land already",
+     "It was slow, complex and short of money, and few families gained land"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened at Casas Viejas in January 1933?",
+    "options": [
+     "Peasants were given land, which made Azaña's government more popular",
+     "Generals met in secret, and a date was chosen for a military rising",
+     "Police killed anarchists and villagers, which damaged Azaña's government",
+     "Bishops signed an agreement with the government on church schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the right win the election of November 1933?",
+    "options": [
+     "It was divided and poor, but women had been told that they could not vote",
+     "It was united and well funded, while the left was split and anarchists did not vote",
+     "It promised to speed up land reform, and so peasants in the south supported it",
+     "It had the army count the votes, and so no other result could be announced"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the left so afraid of the CEDA?",
+    "options": [
+     "Gil Robles would not promise loyalty to the Republic and seemed to copy fascist style",
+     "Gil Robles had promised to bring back the Republic and to give more land to peasants",
+     "Its members had already seized power by force in most of the provinces of Spain",
+     "Its leaders were foreigners who had been sent to Spain by the government of Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What set off the rising of October 1934?",
+    "options": [
+     "Three generals of the army were murdered in Madrid",
+     "The king came back to Spain to claim his throne",
+     "The government gave independence to Catalonia",
+     "Three members of the CEDA joined the government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How was the Asturias rising put down?",
+    "options": [
+     "Local police talked with the miners, and all of them went home without any loss",
+     "Foreign troops from Italy and Germany were landed and occupied the coalfields",
+     "Troops from Africa, directed by Franco from Madrid, crushed it with great violence",
+     "Bishops led a march of Catholics into the area and persuaded the miners to stop"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the result of the rising of 1934?",
+    "options": [
+     "Thousands were given land, and the left gave its support to Gil Robles",
+     "Thousands were jailed, and the left drew together to win their release",
+     "The CEDA was banned, and its leaders were put on trial for treason",
+     "The army was reduced, and the Foreign Legion was brought to an end"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Popular Front win many more seats than the right with only a few more votes?",
+    "options": [
+     "The electoral law gave a large bonus to the winning list in each area",
+     "The votes of women and of priests had not been included in the count",
+     "The right had put up candidates only in the largest cities of Spain",
+     "The seats of the right had been given to the army before the election"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did tension rise in the spring of 1936?",
+    "options": [
+     "Land was returned to its owners, strikes had ended and both sides had disarmed",
+     "The Popular Front refused to free prisoners, and it banned all trade unions",
+     "The CEDA had joined the government, and Gil Robles had become its leader",
+     "Land seizures, strikes, street killings and fierce speeches made compromise harder"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the government fail to stop the plot of 1936?",
+    "options": [
+     "It put all of the generals in prison, but their guards had let them escape",
+     "It had joined the plot itself in order to get rid of its socialist allies",
+     "It moved suspect generals to distant posts and did not believe the warnings",
+     "It had asked the army to take over, but it changed its mind too late to stop it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the murder of Calvo Sotelo matter?",
+    "options": [
+     "It pleased the right and persuaded the generals to give up their plans for a coup",
+     "It shocked the right and persuaded doubtful officers to join a coup already planned",
+     "It was hidden from the public, and so it had no effect until after the Civil War",
+     "It led the government to resign, and Gil Robles became Prime Minister of Spain"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Was the Republic doomed from the start?",
+    "options": [
+     "No, it faced deep divisions, but choices made between 1931 and 1936 mattered greatly",
+     "No, since it faced no enemies of any kind until the army rose against it in July 1936",
+     "Yes, since not one Spaniard had voted for it or had welcomed the end of the monarchy",
+     "Yes, since the generals had fixed the date of the Civil War in the spring of 1931"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did Azaña's government try to do too much or too little?",
+    "options": [
+     "Too little only, since it left the Church, the army and the regions as they were",
+     "Too much only, since it had taken all land and factories from their owners by 1933",
+     "Neither, since its reforms were accepted by all of the parties and by the generals",
+     "Both, since it alarmed the powerful but did not go far enough to satisfy the poor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which reform did most to create enemies for the Republic?",
+    "options": [
+     "The vote for women, since it was opposed by every party and was never used",
+     "The eight-hour day, since it caused the army to rebel in the spring of 1932",
+     "The attack on the Church, since it offended millions and not only a small elite",
+     "The Catalan Statute, since it led at once to a war between Madrid and Barcelona"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the CEDA a fascist party?",
+    "options": [
+     "It was fully fascist, since it had ended elections and formed a one-party state in 1934",
+     "It had an authoritarian streak and fascist trappings, but it mostly used legal means",
+     "It was not on the right at all, since it had called for land to be given to peasants",
+     "It was a liberal party, since it had written most of the constitution of December 1931"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should the rising of October 1934 be judged?",
+    "options": [
+     "It damaged the left's claim to defend legality, and its repression deepened hatred",
+     "It strengthened democracy, since both sides agreed afterwards to respect elections",
+     "It was unimportant, since only a few miners in one small village had taken part",
+     "It was a success, since the miners controlled the whole country until February 1936"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was more to blame for the breakdown by 1936, left or right?",
+    "options": [
+     "The left alone, since no one on the right had used violence or planned a rising",
+     "The right alone, since no one on the left had taken part in any strike or rising",
+     "Neither, since the war was started by foreign armies that had crossed the border",
+     "Extremists on both sides weakened democracy, but the generals chose to destroy it"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was land the key problem of the Republic?",
+    "options": [
+     "It was the only problem, since the Church, army and regions all supported the government",
+     "It was no problem, since nearly all farm workers owned large areas of good land by 1931",
+     "It drove bitter conflict in the south, but religion, the army and the regions mattered too",
+     "It was a problem only in Catalonia, since there was no farming in the south of Spain"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did the world Depression cause the Republic's failure?",
+    "options": [
+     "It was the sole cause, since Spain had been rich and united before the crisis of 1929",
+     "It cut trade, jobs and money for reform, but Spain's divisions were older and deeper",
+     "It had no effect, since Spain sold nothing abroad and had no unemployment before 1936",
+     "It helped the Republic, since high prices for exports paid for all of its new schools"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the voting of February 1936 show?",
+    "options": [
+     "Spain was split almost evenly, though most people had not voted for extreme parties",
+     "Spain was united, since more than 90 per cent of the voters had chosen one alliance",
+     "Spain had turned to fascism, since the Falange had won the largest number of seats",
+     "Spain had become communist, since most of the seats had been won by the Communists"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on the years 1930 to 1936 is best supported?",
+    "options": [
+     "A popular monarchy was undermined by its own army and then defended by the peasants",
+     "A stable democracy was attacked without warning, when all its problems had been solved",
+     "A communist state was set up in 1931 and was then removed by a free vote in July 1936",
+     "A reforming democracy was undermined from both sides and then attacked by its own army"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "2G.2.2": {
+  "name": "Spain, 1930–78: The Civil War, 1936–39",
+  "green": [
+   {
+    "q": "What did Franco's side call itself?",
+    "options": [
+     "The Loyalists",
+     "The Nationalists",
+     "The Popular Front",
+     "The Brigades"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which experienced force did Franco command in Morocco?",
+    "options": [
+     "The Army of Africa",
+     "The Civil Guard",
+     "The Blue Division",
+     "The Condor Legion"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were many of Franco's troops brought to Spain in the summer of 1936?",
+    "options": [
+     "In British merchant ships",
+     "By train through France",
+     "On foot through Portugal",
+     "In German and Italian aircraft"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the German air unit in Spain called?",
+    "options": [
+     "The Blue Division",
+     "The Foreign Legion",
+     "The Condor Legion",
+     "The Red Brigade"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Basque town was bombed on 26 April 1937?",
+    "options": [
+     "Bilbao",
+     "Guernica",
+     "Teruel",
+     "Badajoz"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country sent tanks and aircraft to the Republic?",
+    "options": [
+     "The Soviet Union",
+     "Britain",
+     "Portugal",
+     "The USA"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which volunteers from many countries fought for the Republic?",
+    "options": [
+     "The Carlists",
+     "The Moorish Regulars",
+     "The Condor Legion",
+     "The International Brigades"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which fortress in Toledo was relieved by Franco in September 1936?",
+    "options": [
+     "The Alhambra",
+     "The Escorial",
+     "The Alcázar",
+     "The Bastille"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which city held out against Franco from November 1936 until March 1939?",
+    "options": [
+     "Seville",
+     "Madrid",
+     "Burgos",
+     "Salamanca"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became head of the Nationalist state on 1 October 1936?",
+    "options": [
+     "Francisco Franco",
+     "Emilio Mola",
+     "José Antonio Primo de Rivera",
+     "Alfonso XIII"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the Republic's Prime Minister from May 1937?",
+    "options": [
+     "Largo Caballero",
+     "Manuel Azaña",
+     "José Giral",
+     "Juan Negrín"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which city did fighting break out within the Republican side in May 1937?",
+    "options": [
+     "Madrid",
+     "Valencia",
+     "Barcelona",
+     "Málaga"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the POUM?",
+    "options": [
+     "A Catholic trade union",
+     "An anti-Stalinist Marxist party",
+     "A group of Nationalist officers",
+     "A Basque football club"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the last great Republican attack, from July 1938?",
+    "options": [
+     "The Battle of the Ebro",
+     "The Battle of Jarama",
+     "The Battle of Guadalajara",
+     "The Battle of Badajoz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which date did Franco declare that the war was over?",
+    "options": [
+     "18 July 1938",
+     "1 September 1939",
+     "26 January 1939",
+     "1 April 1939"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which agreement was meant to stop foreign countries from taking part?",
+    "options": [
+     "The Locarno Treaty",
+     "The Stresa Front",
+     "The Non-Intervention Agreement",
+     "The Anti-Comintern Pact"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the Carlist soldiers called?",
+    "options": [
+     "Milicianos",
+     "Requetés",
+     "Chekas",
+     "Fascios"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which anarchist became Spain's first woman minister, in November 1936?",
+    "options": [
+     "Federica Montseny",
+     "Dolores Ibárruri",
+     "Pilar Primo de Rivera",
+     "Clara Campoamor"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which communist speaker was known as \"La Pasionaria\"?",
+    "options": [
+     "Federica Montseny",
+     "Margarita Nelken",
+     "Victoria Kent",
+     "Dolores Ibárruri"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Decree of Unification of April 1937 create?",
+    "options": [
+     "A single Republican army under Negrín",
+     "A joint government of both sides",
+     "A single Nationalist party under Franco",
+     "A common currency for all regions"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the coup of July 1936 turn into a civil war?",
+    "options": [
+     "It succeeded in every city, but the villages had refused to obey the new rulers",
+     "It succeeded in some areas and failed in the main cities and industrial regions",
+     "It failed everywhere, but foreign armies then invaded Spain from north and south",
+     "It was called off, but both sides had already sent their armies to the front line"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What advantages did the Republic have in July 1936?",
+    "options": [
+     "Madrid, Barcelona, most industry, most of the navy and the gold reserves",
+     "Morocco, Seville, most of the farmland, the African army and foreign loans",
+     "Navarre, Burgos, the bishops, most of the generals and the landowners' money",
+     "Portugal, Gibraltar, most of the trained officers and large stocks of German arms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the airlift from Morocco so important?",
+    "options": [
+     "It brought Moroccan refugees to the mainland when there was hunger in the colony",
+     "It brought gold to the Republic when its banks had been seized by the generals",
+     "It brought volunteers to Madrid when the railway lines from France had been cut",
+     "It brought the best Nationalist troops to the mainland when the navy blocked the sea"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Franco turn aside to Toledo in September 1936?",
+    "options": [
+     "The road to Madrid was closed, and there was no other way to reach the city",
+     "The city held the gold reserves, which he needed to pay for German aircraft",
+     "The relief of the Alcázar would win fame and strengthen his claim to lead",
+     "The king had been taken prisoner there, and he had asked Franco for help"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Madrid not fall in November 1936?",
+    "options": [
+     "Franco had decided to give up the war and had sent his best troops back to Morocco",
+     "Militias, new Soviet arms and the International Brigades helped to hold the line",
+     "British and French troops had arrived and formed a ring around the capital",
+     "The Nationalists had taken the city but were driven out by a flood that winter"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Franco's way of fighting affect the length of the war?",
+    "options": [
+     "He advanced slowly in order to destroy and purge the enemy as he went",
+     "He attacked quickly and without rest, so the war was over within a year",
+     "He stayed on the defensive and waited for the Republic to defeat itself",
+     "He left all decisions to Hitler, who wanted the war to end at once"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What divided the Republican side?",
+    "options": [
+     "Whether to bring back the king or to elect a new president at once",
+     "Whether to join Germany or Italy when the war in Spain was over",
+     "Whether to fight in the north or to give all their land to Portugal",
+     "Whether to make a social revolution at once or to win the war first"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the result of the \"May Days\" of 1937?",
+    "options": [
+     "The communists were crushed, the POUM took power and Soviet aid was refused",
+     "The anarchists and the POUM joined with Franco, and Barcelona was surrendered",
+     "The POUM was crushed, the anarchists lost power and communist influence grew",
+     "The Republic was united, and all of its parties agreed to work under Largo Caballero"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Franco keep his own side united?",
+    "options": [
+     "He held free elections and let each party govern the province that it had won",
+     "He merged the parties, controlled the army and put off arguments about the future",
+     "He gave power to the Carlists and sent the Falange to fight in other countries",
+     "He promised a republic to some and revolution to others and let them debate it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did violence in the two zones differ?",
+    "options": [
+     "Nationalist terror was larger and encouraged from above; Republican killings were often by uncontrolled groups",
+     "Nationalist terror was smaller and stopped by officers; Republican killings went on until the war had ended",
+     "There was no difference, since the same number died on each side and for the same reasons in every town",
+     "There was no violence away from the front, since both sides had agreed to protect all civilians"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who were often victims in the Republican zone in 1936?",
+    "options": [
+     "Trade unionists, teachers and supporters of the left",
+     "Foreign journalists, sailors and Soviet advisers",
+     "Basque Catholics, who had opposed the Republic",
+     "Priests, landowners and supporters of the right"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were often victims in the Nationalist zone?",
+    "options": [
+     "Priests, monks, nuns and wealthy landowners and their families",
+     "German and Italian soldiers who had refused to obey their orders",
+     "Trade unionists, teachers, left-wing officials and their families",
+     "Carlists and Falangists, who had asked for a peace agreement"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were collectives?",
+    "options": [
+     "Camps in which the Nationalists held soldiers who had been taken prisoner",
+     "Farms and factories run jointly by workers in parts of the Republican zone",
+     "Shops in which foreign aid was sold to the public at very high prices",
+     "Groups of officers who made plans for the Nationalist attack on Madrid"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the war change women's lives in the Republican zone?",
+    "options": [
+     "Many took jobs and public roles, though women fighters were soon sent from the front",
+     "Many became generals, and by 1938 half of the soldiers at the front were women",
+     "They lost the vote and were not allowed to work in factories, offices or hospitals",
+     "They were not affected, since only those women who asked to do so took any part"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Nationalists expect of women?",
+    "options": [
+     "To be equal citizens and to serve in the army and in the government",
+     "To leave their homes and to run the farms and factories as managers",
+     "To take no part in the war and to live in neutral countries until its end",
+     "To be obedient wives and mothers and to serve through welfare work"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was foreign help to Franco so valuable?",
+    "options": [
+     "It came late, for cash and in small amounts, but it raised his soldiers' spirits",
+     "It came from Britain and France, which had the largest armies in Europe",
+     "It came early, on credit and steadily, with aircraft, trained men and oil",
+     "It came from the USSR, which sent far more tanks than Germany or Italy"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the problems of Soviet help to the Republic?",
+    "options": [
+     "It was free, came every day and reduced the power of the communists",
+     "It was paid for in gold, came unevenly and increased communist power",
+     "It was only food and medicine, and it was sent through Portugal by train",
+     "It was refused by the Republic, which did not want help from abroad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did non-intervention affect the Republic?",
+    "options": [
+     "It stopped a legal government from buying arms freely, while Germany and Italy broke the rules",
+     "It stopped Germany and Italy from sending arms, while the Republic was helped by Britain and France",
+     "It had no effect, since neither side had wished to buy any weapons from other countries",
+     "It helped both sides equally, since ships of all countries were searched and turned back"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Battle of the Ebro matter?",
+    "options": [
+     "It gave the Republic a victory that brought the Nationalists close to defeat",
+     "It opened the war and showed that neither side would be able to win quickly",
+     "It was fought by foreigners alone and led to an attack on Germany by France",
+     "It used up the Republic's last strength when Franco could replace his losses"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the war end in March 1939?",
+    "options": [
+     "A peace treaty divided Spain in two, and Madrid became a neutral city",
+     "A final battle in Madrid lasted a year, and Franco was badly wounded",
+     "A coup by Colonel Casado split the Republicans, and Madrid surrendered",
+     "A vote by both sides chose Franco, and Negrín joined his government"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "What was the main reason for the Nationalist victory?",
+    "options": [
+     "Foreign help alone, since Franco had no Spanish soldiers and no support within the country",
+     "Foreign help, unity and a better army worked together, and Republican divisions added to them",
+     "Republican divisions alone, since the two sides had received the same help from abroad",
+     "Franco's brilliance alone, since his generals agreed with each other on every decision"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Could the Republic have won the war?",
+    "options": [
+     "Perhaps, if democracies had sold it arms early, but its weaknesses would have remained",
+     "Certainly, since it had more aircraft and better trained officers until the last week",
+     "Never, since it held no large cities and had no industry or money at the start of the war",
+     "Only if it had been willing to restore the king, as most of its supporters had asked"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did the communists help or harm the Republic?",
+    "options": [
+     "They only harmed it, since they had fought on the side of Franco since the first day",
+     "They only helped it, since all of the other parties had welcomed everything that they did",
+     "Neither, since the Communist Party had been banned and played no part in the war",
+     "They brought discipline and Soviet arms, but their methods split and demoralised others"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should the bombing of Guernica be seen?",
+    "options": [
+     "As an accident of weather that both sides agreed at the time had caused no deaths",
+     "As a battle between two armies in which the civilians had all been moved to safety",
+     "As an attack on civilians that shocked the world and that the Nationalists tried to deny",
+     "As an attack by the Republic on its own people that Franco's side tried to prevent"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was the Spanish Civil War mainly a Spanish or an international conflict?",
+    "options": [
+     "It was international only, since it was planned in Berlin and Rome before the year 1931",
+     "It began from Spanish quarrels, but foreign powers shaped its length and outcome",
+     "It was Spanish only, since no foreign soldiers, money or weapons entered the country",
+     "It was neither, since it was a religious war between Christians and Moroccan Muslims"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why were anarchists and communists unable to work together?",
+    "options": [
+     "They disagreed on revolution, discipline and power, and each feared the other",
+     "They spoke different languages, and neither side had any interpreters at the front",
+     "They had different views of the monarchy, which the anarchists wished to bring back",
+     "They were paid by different countries, and each had been ordered to lose the war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far were atrocities planned from above?",
+    "options": [
+     "More clearly on the Republican side, where the government had passed a law to order killings",
+     "Equally, since both governments had published lists of the people who were to be killed",
+     "Not at all, since no document from either side has ever mentioned violence of any kind",
+     "More clearly on the Nationalist side, where orders called for terror to paralyse opponents"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How useful are the writings of foreign volunteers for the history of the war?",
+    "options": [
+     "Useless, since foreign volunteers were not allowed to write about what they had seen",
+     "Complete, since each of them had travelled to all parts of both zones during the war",
+     "Vivid on life at the front, but limited to a few places and shaped by political hopes",
+     "Useful only for Nationalist policy, since almost all had been officers under Franco"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did social revolution weaken the Republic's war effort?",
+    "options": [
+     "It won the war for two years, since collectives produced more tanks than Germany did",
+     "It inspired many workers and peasants, but it also caused conflict and frightened others",
+     "It had no effect, since no farms or factories changed hands in any part of the zone",
+     "It united all Republicans, since even the landowners had asked for it to go further"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on the war is best supported?",
+    "options": [
+     "Franco won a war of slow destruction with help that his enemies could not match",
+     "Franco won a quick war with little violence because most people had joined him",
+     "The Republic lost because it had no support from Spanish workers or peasants",
+     "Neither side won, since the war was ended by the League of Nations in 1939"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "2G.2.3": {
+  "name": "Spain, 1930–78: Franco’s Dictatorship, 1938–56",
+  "green": [
+   {
+    "q": "What title did Franco use as leader?",
+    "options": [
+     "Duce",
+     "Kaiser",
+     "Caudillo",
+     "Generalissimo of the Republic"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the only legal party in Franco's Spain?",
+    "options": [
+     "The CEDA, or Catholic League",
+     "The FET y de las JONS, or National Movement",
+     "The PSOE, or Socialist Party",
+     "The PNV, or Basque Party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which law of February 1939 punished supporters of the Republic?",
+    "options": [
+     "The Law of Political Responsibilities",
+     "The Law of Succession",
+     "The Press Law",
+     "The Agrarian Reform Law"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Cortes of 1942?",
+    "options": [
+     "A court that tried officers who had taken part in plots",
+     "A council of bishops that chose the ministers",
+     "A party of monarchists that opposed the regime",
+     "A parliament that was not freely elected and had little power"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who ran the Women's Section of the Falange?",
+    "options": [
+     "Dolores Ibárruri",
+     "Carmen Polo",
+     "Pilar Primo de Rivera",
+     "Clara Campoamor"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was \"autarky\"?",
+    "options": [
+     "A policy of opening a country to free trade",
+     "A policy of making a country supply all its own needs",
+     "A policy of giving land to landless workers",
+     "A policy of sharing power with the regions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the INI, set up in 1941?",
+    "options": [
+     "A state body that built up industry",
+     "A secret police force",
+     "A youth movement",
+     "A trade agreement with Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the 1940s known as because of food shortages?",
+    "options": [
+     "The \"years of plenty\"",
+     "The \"red years\"",
+     "The \"years of silence\"",
+     "The \"years of hunger\""
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Blue Division?",
+    "options": [
+     "Spanish volunteers who fought for France against Germany",
+     "German airmen who bombed Spanish towns",
+     "Spanish volunteers who fought for Germany against the USSR",
+     "Italian troops who stayed in Spain after 1939"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where did Franco meet Hitler in October 1940?",
+    "options": [
+     "Munich",
+     "Hendaye",
+     "Burgos",
+     "Lisbon"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which international body rejected Franco's Spain in 1946?",
+    "options": [
+     "The United Nations",
+     "The League of Nations",
+     "The Warsaw Pact",
+     "The Red Cross"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country sent wheat to Spain after 1946?",
+    "options": [
+     "The Soviet Union",
+     "Britain",
+     "Mexico",
+     "Argentina"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What agreement did Spain sign with the Vatican in 1953?",
+    "options": [
+     "A Charter of Labour",
+     "A peace treaty",
+     "A Concordat",
+     "A trade pact"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What agreement did Spain sign with the USA in September 1953?",
+    "options": [
+     "The Marshall Plan",
+     "The Pact of Madrid",
+     "The North Atlantic Treaty",
+     "The Treaty of Rome"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did Spain join the United Nations?",
+    "options": [
+     "1955",
+     "1945",
+     "1939",
+     "1975"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were \"vertical\" syndicates?",
+    "options": [
+     "Secret unions that were run by the communists",
+     "Clubs for skilled builders in Madrid",
+     "Groups of farmers who shared their land",
+     "State-run unions that joined workers with employers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were the maquis?",
+    "options": [
+     "Moroccan troops who guarded Franco's palace in Madrid",
+     "Priests who worked in the poorest parts of the cities",
+     "Guerrilla fighters who went on resisting Franco in the 1940s",
+     "Students who marched in support of the Falange"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was built between 1940 and 1959, partly with prisoners' labour?",
+    "options": [
+     "The Escorial",
+     "The Valley of the Fallen",
+     "The Prado Museum",
+     "The Alcázar of Toledo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which languages lost their official status and were kept out of public life?",
+    "options": [
+     "Catalan, Basque and Galician",
+     "Latin, French and Italian",
+     "Portuguese, Arabic and Greek",
+     "Castilian, English and German"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which North African territory became independent of Spain in 1956?",
+    "options": [
+     "Algeria",
+     "Libya",
+     "Tunisia",
+     "Morocco"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was the source of Franco's power after 1939?",
+    "options": [
+     "Victory in a free election, and control of a strong and critical parliament",
+     "The support of the king, and the right to rule until the king came of age",
+     "Victory in war, control of the army and the right to make laws himself",
+     "An agreement with Republican leaders, who shared all of the ministries"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the \"families\" of the regime?",
+    "options": [
+     "Groups of nobles related to Franco by marriage, who were given each of the regions",
+     "Groups such as the army, Church, Falange and monarchists, which Franco balanced",
+     "Groups of workers and peasants, who chose their own ministers in a yearly vote",
+     "Groups of exiles in France and Mexico, who planned to bring back the Republic"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Franco keep control over the \"families\"?",
+    "options": [
+     "He shared out posts among them, changed ministers and let none become too strong",
+     "He gave all posts to the Falange, and put leaders of the other groups in prison",
+     "He let them meet in public to vote on his policies and to choose his successor",
+     "He asked them to leave Spain, and ruled with the help of foreign advisers only"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How severe was repression after 1939?",
+    "options": [
+     "A few dozen leaders were exiled, and all other prisoners were set free",
+     "Only soldiers were punished, and civilians were promised a full pardon",
+     "No one was punished, since most Republicans had left before the war ended",
+     "Hundreds of thousands were imprisoned and tens of thousands executed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened to teachers who had supported the Republic?",
+    "options": [
+     "Most were promoted and paid more",
+     "Most were sent to study in Rome",
+     "Many were dismissed, moved or jailed",
+     "Many were made mayors of villages"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What role did the Church play in the regime?",
+    "options": [
+     "It opposed the state openly and was not allowed to run any of its schools",
+     "It gave the state its blessing and controlled much of education and morals",
+     "It took no part in public life and asked its priests to avoid all politics",
+     "It ruled the country directly, and bishops commanded units of the army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is meant by \"National Catholicism\"?",
+    "options": [
+     "The belief that being Spanish and being Catholic were one and the same",
+     "The belief that each region should have its own form of the Church",
+     "The belief that priests should be chosen by a vote of the people",
+     "The belief that Spain should leave the Catholic Church and found its own"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to women's rights after 1939?",
+    "options": [
+     "Divorce was made easier, and a wife could work or travel without any permission",
+     "Women kept the rights of 1931, and more of them were elected to the Cortes",
+     "Women were made to work in heavy industry, and nurseries were built for them",
+     "Divorce was ended, and a wife needed her husband's permission for many things"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Women's Section teach?",
+    "options": [
+     "Law, politics, engineering and service in the armed forces",
+     "Foreign languages, travel, business and life in the cities",
+     "Obedience, religion, housework and service to the nation",
+     "The ideas of the Republic, equality and free choice in marriage"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did autarky fail?",
+    "options": [
+     "Spain had too much fuel and food, and there was no one to buy what the country made",
+     "Spain lacked fuel, machines and fertiliser, and controls encouraged waste and corruption",
+     "Spain was forced to open its borders, and foreign firms took over all of its industries",
+     "Spain gave all its money to the regions, and they spent it on schools and hospitals"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was there a huge black market?",
+    "options": [
+     "Fixed low prices and rationing led producers to hide goods and sell them secretly",
+     "High prices and free trade led producers to offer goods openly in every street",
+     "The government gave away food, and people sold what they did not want to eat",
+     "The army had closed all shops, and people were forced to trade across the border"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who suffered most in the \"years of hunger\"?",
+    "options": [
+     "The rich, especially owners of large estates and officers in the army",
+     "The clergy, especially bishops and members of the religious orders",
+     "Foreign visitors, especially those who had come for a beach holiday",
+     "The poor, especially families of the defeated and landless workers in the south"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Spain not enter the Second World War?",
+    "options": [
+     "It was strong and rich, and Hitler had asked Franco to stay out of the fighting",
+     "It had signed a treaty with Britain, and Franco had promised to fight on its side",
+     "It was weak and hungry, and Hitler would not pay the high price that Franco asked",
+     "It had held a vote on the question, and most of the people had chosen neutrality"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Franco help the Axis?",
+    "options": [
+     "He sent his navy to the Channel, gave up Gibraltar and closed the Suez Canal",
+     "He sent the Blue Division, sold minerals and let German agents work in Spain",
+     "He declared war on Britain, invaded Portugal and bombed ports in the south of France",
+     "He sent food to Germany's enemies, and he handed over all German agents in Spain"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Franco's policy change as the Axis began to lose?",
+    "options": [
+     "He returned to neutrality and played down the fascist look of his regime",
+     "He joined the Axis and increased the use of fascist uniforms and salutes",
+     "He gave up power for some years and let a general take his place as ruler",
+     "He invited the exiles to come back and held a free election in 1945"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Western attitudes to Franco soften after 1947?",
+    "options": [
+     "In the Cold War a neutral democracy with free elections was worth having",
+     "Franco had apologised for the Civil War and had freed all of his prisoners",
+     "Franco had agreed to give Gibraltar to the USA as a base for its fleet",
+     "In the Cold War an anti-communist with useful bases was worth having"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Pact of Madrid give each side?",
+    "options": [
+     "The USA gained colonies, and Spain received the right to join NATO at once",
+     "The USA gained cheap oil, and Spain received a new democratic constitution",
+     "The USA gained bases, and Spain received money, arms and respectability",
+     "The USA gained nothing, and Spain was made to pay for damage from the war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Spain left out of the Marshall Plan?",
+    "options": [
+     "It had said that it was rich enough and had no need of any help",
+     "It was a dictatorship that had been close to Hitler and Mussolini",
+     "It had been a battlefield in the war and had not signed a peace treaty",
+     "It had become an ally of the Soviet Union in the years after 1945"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was there so little open opposition before 1956?",
+    "options": [
+     "People were afraid, exhausted and hungry, and opponents were dead, jailed or abroad",
+     "People were rich and content, and opponents had been given places in the government",
+     "People were not allowed to leave their homes, and all towns had foreign garrisons",
+     "People had forgotten the war, and all of the old parties had chosen to join Franco"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Barcelona tram boycott of 1951 show?",
+    "options": [
+     "Economic success had ended all interest in public protest",
+     "The army would no longer obey the orders of the government",
+     "The Falange had begun to call for the return of the Republic",
+     "Economic hardship could still bring large numbers to protest"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Was Franco's regime fascist?",
+    "options": [
+     "It was fully fascist, since the Falange had made all decisions until his death",
+     "It had no fascist features, since it had banned uniforms and salutes in 1936",
+     "It had fascist features at first, but it rested more on army, Church and tradition",
+     "It was a democracy in all but name, since the Cortes could remove its leader"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What best explains Franco's survival after 1945?",
+    "options": [
+     "The love of all Spaniards, free elections and a strong economy kept him in power",
+     "Repression, the memory of war and the Cold War all worked in his favour",
+     "The support of the USSR, the Marshall Plan and the League of Nations saved him",
+     "His plan to give power to the king within a year persuaded people to wait"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far was hunger in the 1940s Franco's own fault?",
+    "options": [
+     "Drought and war damage hurt, but autarky and corruption made matters much worse",
+     "It was entirely the result of drought, since the regime had no policy on food",
+     "It was entirely caused by the Allies, since they had destroyed all of Spain's farms",
+     "There was no hunger, since Spain had sold large amounts of food to its neighbours"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was Franco a skilful diplomat in the Second World War?",
+    "options": [
+     "Fully, since he had planned from 1936 onwards to help the Allies to win the war",
+     "Not at all, since he took Spain into the war on the losing side in the summer of 1940",
+     "It cannot be judged, since he had no contact with either side between 1939 and 1945",
+     "Partly, since he adapted well, but Hitler's refusal and Spanish weakness mattered more"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who gained from the regime before 1956?",
+    "options": [
+     "Landless workers, Basque nationalists and independent trade unions",
+     "Teachers, artists and women who wished to have careers in the law",
+     "Landowners, officers, the Church and those with links to officials",
+     "Republican exiles, former ministers and members of the CNT and UGT"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important was the Church to the regime?",
+    "options": [
+     "Slightly, since most of the clergy had left Spain when the Civil War ended",
+     "Very, since it gave the state moral support at home and respectability abroad",
+     "Not at all, since Franco was an atheist who had closed most of the churches",
+     "Very, since the Pope chose the government and commanded the army in person"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should the period 1939 to 1945 be described for the defeated?",
+    "options": [
+     "As a time when war went on against them by other means",
+     "As a time of quick forgiveness and of shared government",
+     "As a time of plenty, in which past quarrels were forgotten",
+     "As a time when they were able to rebuild their old parties"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the change of image after 1943 show?",
+    "options": [
+     "Franco put the Falange above the army",
+     "Franco had become a convinced democrat",
+     "Franco had lost control of his ministers",
+     "Franco put survival above ideology"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far had Spain's isolation ended by 1956?",
+    "options": [
+     "It had not ended, since no country in the world had sent an ambassador to Madrid by then",
+     "It had ended in full, since Spain was a founder member of NATO and of the Common Market",
+     "It had bases, a Concordat and a UN seat, but was still shut out of NATO and democratic Europe",
+     "It had never been isolated, since it had received Marshall Aid from the very beginning"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on Franco's rule to 1956 is best supported?",
+    "options": [
+     "It was politically weak, but it had been built on consent and an economy that grew fast",
+     "It was politically secure, but it had been built on fear and an economy that did not work",
+     "It was popular with all, since it had healed the divisions that the war had caused",
+     "It was about to fall, since most of its territory was in the hands of the guerrillas"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2G.2.4": {
+  "name": "Spain, 1930–78: Dictatorship and Democracy, 1956–78",
+  "green": [
+   {
+    "q": "Which Catholic organisation were many of the \"technocrats\" linked with?",
+    "options": [
+     "The Jesuits",
+     "The Falange",
+     "Catholic Action",
+     "Opus Dei"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year was the Stabilisation Plan introduced?",
+    "options": [
+     "1947",
+     "1969",
+     "1959",
+     "1975"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What are the years of fast growth after 1960 called?",
+    "options": [
+     "The \"Hungry Years\"",
+     "The \"Spanish miracle\"",
+     "The \"Golden Age\"",
+     "The \"Great Leap\""
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which cheap car became a symbol of the 1960s in Spain?",
+    "options": [
+     "The SEAT 600",
+     "The Mini",
+     "The Volkswagen Beetle",
+     "The Trabant"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which industry brought millions of foreigners to the coasts?",
+    "options": [
+     "Mining",
+     "Shipbuilding",
+     "Fishing",
+     "Tourism"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was Minister of Information and Tourism from 1962 to 1969?",
+    "options": [
+     "Adolfo Suárez",
+     "Luis Carrero Blanco",
+     "Manuel Fraga",
+     "Laureano López Rodó"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the workers' group CCOO stand for in English?",
+    "options": [
+     "Catholic Officers",
+     "Workers' Commissions",
+     "Communist Councils",
+     "City Companies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was ETA?",
+    "options": [
+     "An armed Basque separatist group",
+     "A Catalan cultural club",
+     "A union of student Catholics",
+     "A party of old Republicans"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which trial of Basque activists in December 1970 caused protests abroad?",
+    "options": [
+     "The Madrid trial",
+     "The Zaragoza trial",
+     "The Bilbao trial",
+     "The Burgos trial"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which cardinal led the Spanish Church away from the regime in the 1970s?",
+    "options": [
+     "Gomá",
+     "Segura",
+     "Tarancón",
+     "Pla y Deniel"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Law of Succession of 1947 declare Spain to be?",
+    "options": [
+     "A republic, with Franco as elected president",
+     "A kingdom, with Franco as head of state for life",
+     "A federation, with Franco as leader of Castile",
+     "An empire, with Franco as its emperor"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Whom did Franco name as his successor in July 1969?",
+    "options": [
+     "Prince Juan Carlos",
+     "Don Juan de Borbón",
+     "Luis Carrero Blanco",
+     "Adolfo Suárez"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Prime Minister was killed by an ETA bomb in December 1973?",
+    "options": [
+     "Carlos Arias Navarro",
+     "Manuel Fraga",
+     "Adolfo Suárez",
+     "Luis Carrero Blanco"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which date did Franco die?",
+    "options": [
+     "18 July 1976",
+     "1 April 1969",
+     "20 November 1975",
+     "6 December 1978"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Whom did the king appoint as Prime Minister in July 1976?",
+    "options": [
+     "Felipe González",
+     "Adolfo Suárez",
+     "Santiago Carrillo",
+     "Manuel Fraga"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which party was made legal in April 1977?",
+    "options": [
+     "The Communist Party",
+     "The Falange",
+     "The Radical Party",
+     "The CEDA"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which party won the election of June 1977?",
+    "options": [
+     "The PSOE",
+     "The PCE",
+     "The Popular Alliance",
+     "The UCD"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the Socialist Party, the PSOE, in 1977?",
+    "options": [
+     "Santiago Carrillo",
+     "Adolfo Suárez",
+     "Felipe González",
+     "José María Gil Robles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the Moncloa Pacts of October 1977?",
+    "options": [
+     "Treaties with the USA on military bases",
+     "Agreements between the parties on economic policy",
+     "Peace terms signed between Spain and ETA",
+     "Church rules on divorce and education"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When did Spaniards vote for the new constitution?",
+    "options": [
+     "6 December 1978",
+     "15 June 1977",
+     "20 November 1975",
+     "14 April 1978"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Franco change economic policy after 1956?",
+    "options": [
+     "Growth, full shops and a large store of gold had made autarky seem out of date",
+     "The Falange had asked for free trade, and the army had threatened to support it",
+     "The Pope had condemned autarky, and bishops had refused to support the regime",
+     "Inflation, strikes and a shortage of foreign money had brought Spain close to bankruptcy"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Stabilisation Plan do?",
+    "options": [
+     "It raised spending, fixed the peseta and closed Spain to trade and investment",
+     "It took over all foreign firms and gave their factories to the state syndicates",
+     "It cut spending, devalued the peseta and opened Spain to trade and investment",
+     "It gave land to the landless and ended the building of factories in the cities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the first effect of the Stabilisation Plan?",
+    "options": [
+     "Wages and jobs rose at once, and many people came from abroad to work",
+     "Wages and jobs fell for a time, and many people left to work abroad",
+     "Prices doubled within a week, and rationing of bread was brought back",
+     "Nothing changed, since the plan was given up after only a few months"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What paid for much of the economic boom?",
+    "options": [
+     "Tourism, money sent home by emigrants and foreign investment",
+     "Gold from the colonies, sales of arms and Marshall Aid",
+     "Higher taxes on the rich, and the sale of Church land",
+     "Loans from the Soviet Union, and the export of coal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the limits of the \"miracle\"?",
+    "options": [
+     "Growth was equal in all areas, housing was plentiful and workers had strong unions",
+     "Growth was found only on farms, and people were leaving the cities for the villages",
+     "Growth lasted for only a year, and Spain was poorer in 1973 than it had been in 1959",
+     "Growth was uneven, housing was poor, services lagged and workers had few rights"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did tourism affect Spanish society?",
+    "options": [
+     "It brought money, but foreigners were not allowed to meet Spaniards",
+     "It brought no money, but it led to a return to stricter dress",
+     "It brought money, jobs and contact with freer ways of life",
+     "It brought soldiers, and it led to a new war over the coast"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did large-scale migration change Spain?",
+    "options": [
+     "Millions moved from cities to the countryside, where the Church became stronger",
+     "Millions moved from the countryside to cities, where old habits of obedience weakened",
+     "Few people moved, since the government had forbidden anyone to leave their village",
+     "Few people moved, since the wages paid in the south were higher than those in Madrid"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did workers protest although strikes were illegal?",
+    "options": [
+     "Workers' Commissions used the official syndicates and organised strikes for better pay",
+     "Workers' Commissions asked the army to speak for them and never stopped work at all",
+     "Workers' Commissions left Spain and organised protests only in France and Germany",
+     "Workers' Commissions joined the police and refused to arrest those who were on strike"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did students become a problem for the regime?",
+    "options": [
+     "They supported the Falange and called for a new war in Morocco",
+     "They refused to take part in sport and in military parades",
+     "They asked for all universities to be placed under the Church",
+     "They rejected the official student union and called for freedom"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Church change after the Second Vatican Council?",
+    "options": [
+     "Many priests joined the Falange and called for stricter censorship",
+     "Most priests left Spain, and the churches were taken by the state",
+     "Many priests backed human rights, workers and regional cultures",
+     "Most priests refused to accept any change and supported Franco more"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did nationalism grow in Catalonia and the Basque Country?",
+    "options": [
+     "The regime had given them so much freedom that they hoped to take over the rest of Spain",
+     "The ban on their languages and powers was resented, and repression won sympathy for activists",
+     "They were the poorest areas of Spain, and they wished to join with Portugal and Morocco",
+     "They were governed by foreigners, who had promised them independence after ten years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Press Law of 1966 change?",
+    "options": [
+     "It ended censorship before publication, but editors could still be punished",
+     "It ended all controls, and editors could print whatever they wished to say",
+     "It closed all private newspapers, and only the state could print the news",
+     "It made censorship stricter, and all foreign news was kept out of the press"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Franco choose Juan Carlos and not his father?",
+    "options": [
+     "Don Juan had fought for the Republic, while the prince had led troops for the Nationalists",
+     "Don Juan had died in 1947, while the prince was the only member of the family left alive",
+     "Don Juan had refused to be king, while the prince had won a public vote in the year 1966",
+     "Don Juan had criticised the dictatorship, while the prince had been educated under Franco's eye"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the death of Carrero Blanco so important?",
+    "options": [
+     "It removed the man who was expected to lead the parties of the opposition",
+     "It led to an immediate war between Spain and the Basque provinces of France",
+     "It removed the man who was expected to keep the regime going after Franco",
+     "It led Franco to retire at once and to hand all his powers to the parliament"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the regime weaker by 1974 to 1975?",
+    "options": [
+     "Franco was popular, the economy was growing and his supporters had agreed on reform",
+     "Franco was ill, the economy was slowing and his supporters were divided over reform",
+     "Franco had left Spain, and the army had split into several groups that fought each other",
+     "Franco had lost an election, and the Cortes had voted to replace him with a president"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Suárez begin to take apart the old system legally?",
+    "options": [
+     "He persuaded the Cortes to vote for a law that would replace it with an elected parliament",
+     "He sent the army to close the Cortes and declared a republic without holding any vote",
+     "He asked the United Nations to run Spain until a new constitution had been agreed upon",
+     "He waited for the members of the Cortes to retire and then left all of their seats empty"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was making the Communist Party legal a risk?",
+    "options": [
+     "The Church saw it as an ally and might have asked for seats in parliament",
+     "The USA saw it as a friend and might have closed its bases in Spain",
+     "The voters saw it as the largest party and might have given it full power",
+     "The army saw it as the enemy of the Civil War and might have rebelled"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Communists help the transition?",
+    "options": [
+     "They rejected the monarchy and called for a general strike",
+     "They formed an army and took control of several of the cities",
+     "They accepted the monarchy and the flag and called for calm",
+     "They refused to take part in elections and stayed in exile"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the constitution of 1978 create?",
+    "options": [
+     "A presidential republic with a single party and no self-government for the regions",
+     "A parliamentary monarchy with rights for citizens and self-government for regions",
+     "An absolute monarchy with an advisory council that was chosen by the king alone",
+     "A federal republic with an official Church and with limits on the right to vote"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is meant by the \"pact of forgetting\"?",
+    "options": [
+     "An informal agreement not to use the past as a weapon during the move to democracy",
+     "A formal treaty by which all history books about the war were to be destroyed",
+     "A law that ordered everyone to say in public which side they had supported in the war",
+     "A plan to hold trials of all officials of the regime as soon as Franco had died"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Did economic growth strengthen or weaken Franco's regime?",
+    "options": [
+     "It destroyed the regime at once, since the first tourists brought down the government",
+     "It strengthened it for ever, since no one who owned a car took any interest in politics",
+     "It had no effect, since the money was kept secret and few people had noticed any change",
+     "It won acceptance for a time, but it created a society that no longer needed a dictator"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was most responsible for the transition to democracy?",
+    "options": [
+     "The king alone, since the people of Spain had shown no interest in having elections",
+     "Franco, since he had left written orders that a democracy was to be set up at his death",
+     "The king and Suárez led it, but pressure from below and moderate opponents made it work",
+     "The army, since its generals had demanded free elections as soon as Franco had died"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How strong was the opposition to Franco by 1975?",
+    "options": [
+     "It was strong enough to remove him, and it forced him to leave office in the summer of 1975",
+     "It could not overthrow him, but it had made the regime impossible to continue without him",
+     "It did not exist, since there had been no strikes, trials or protests since the Civil War",
+     "It was united in a single party, which had already won control of most of the large cities"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the transition largely peaceful?",
+    "options": [
+     "Memories of the war encouraged compromise, and leaders on both sides chose to negotiate",
+     "There was nothing to argue about, since all Spaniards had wanted the same constitution",
+     "Foreign armies kept order, since Spain had been placed under the control of NATO",
+     "There was no violence at all, since ETA and the far right had both disbanded in 1975"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the price of a peaceful transition?",
+    "options": [
+     "The dictatorship was brought back, and its enemies were sent into exile again",
+     "The economy was given to the army, and wages were fixed for twenty years",
+     "The regions were abolished, and all their languages were banned once more",
+     "Crimes of the dictatorship were not tried, and many victims felt forgotten"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far did the regime reform itself in the 1960s?",
+    "options": [
+     "It became a democracy, and Franco was no more than a figurehead",
+     "It became stricter in every way, and all foreigners were sent away",
+     "It loosened some controls, but Franco kept the powers that mattered",
+     "It did not change at all, since autarky and rationing remained in force"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was ETA the most serious threat to the regime?",
+    "options": [
+     "Yes, since it had more members than the Spanish army and controlled the north by 1968",
+     "Its violence shook the state, but workers, students and the Church reached far more people",
+     "No, since it had never carried out any attacks before the death of Franco in 1975",
+     "Yes, since it had won most of the seats in the Cortes in the election of 1967"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Juan Carlos's part in the years 1975 to 1978 be judged?",
+    "options": [
+     "He used the powers that Franco had left him to help bring the dictatorship to an end",
+     "He used the powers that Franco had left him to keep the dictatorship as it was",
+     "He had no powers, since the Law of Succession had been cancelled before 1975",
+     "He played no part, since he had spent all of these years in exile in Portugal"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does the result of the election of 1977 show?",
+    "options": [
+     "Most voters chose the Falange and showed that they wished to keep the old system",
+     "Most voters chose the Communists and showed that they wanted a revolution at once",
+     "Most voters stayed at home and showed that they had no interest in democracy",
+     "Most voters chose moderate parties of the centre and left and rejected the extremes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the years 1956 to 1978 is best supported?",
+    "options": [
+     "Politics changed first, and society and the economy stayed as they had been in 1939",
+     "Nothing changed, since the constitution of 1978 kept all of the laws of the dictatorship",
+     "Society changed first, the economy pushed it on, and politics caught up after Franco's death",
+     "Everything changed in 1956, since Franco had handed over his power to the technocrats"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "2E.2.1": {
+  "name": "The German Democratic Republic: Communist Rule, 1949–61",
+  "green": [
+   {
+    "q": "Who led East Germany until 1971?",
+    "options": [
+     "Walter Ulbricht",
+     "Erich Honecker",
+     "Wilhelm Pieck",
+     "Egon Krenz"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which party ruled East Germany?",
+    "options": [
+     "The CDU",
+     "The SPD",
+     "The FDP",
+     "The SED"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When was the Berlin Wall built?",
+    "options": [
+     "June 1953",
+     "November 1989",
+     "August 1961",
+     "June 1948"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What event took place in East Germany on 17 June 1953?",
+    "options": [
+     "The first free election",
+     "A workers' rising",
+     "The building of the Wall",
+     "The death of Ulbricht"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the East German parliament called?",
+    "options": [
+     "The Volkskammer",
+     "The Bundestag",
+     "The Reichstag",
+     "The Bundesrat"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Stasi?",
+    "options": [
+     "The state airline of Czechoslovakia",
+     "The youth movement of Hungary",
+     "The trade union council of Poland",
+     "The secret police of East Germany"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which month of 1949 was the German Democratic Republic founded?",
+    "options": [
+     "January",
+     "May",
+     "October",
+     "December"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which two parties were merged to form the SED in April 1946?",
+    "options": [
+     "The Communists and the Christian Democrats",
+     "The Communists and the Social Democrats",
+     "The Liberals and the Social Democrats",
+     "The Liberals and the Christian Democrats"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the first and only President of the GDR?",
+    "options": [
+     "Wilhelm Pieck",
+     "Otto Grotewohl",
+     "Walter Ulbricht",
+     "Erich Mielke"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was the first Prime Minister of the GDR?",
+    "options": [
+     "Wilhelm Pieck",
+     "Erich Honecker",
+     "Willi Stoph",
+     "Otto Grotewohl"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "From what did the GDR grow?",
+    "options": [
+     "The American zone of occupation",
+     "The free city of Danzig",
+     "The Soviet zone of occupation",
+     "The state of Bavaria"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the National Front?",
+    "options": [
+     "A party of the far right that was banned by the Soviet authorities",
+     "A body that joined all parties and mass groups under SED leadership",
+     "An army of volunteers that guarded the border with West Berlin",
+     "A trade union that organised the strikes of the summer of 1953"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What replaced the five states, or Länder, in 1952?",
+    "options": [
+     "Districts under central control",
+     "Provinces with their own kings",
+     "Zones under foreign armies",
+     "Cantons on the Swiss model"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was a collective farm called in the GDR?",
+    "options": [
+     "An FDJ",
+     "A VEB",
+     "An SPD",
+     "An LPG"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a VEB?",
+    "options": [
+     "A farm owned by one family",
+     "A youth club run by the Church",
+     "A factory or firm owned by the state",
+     "A shop that sold Western goods"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did the first Five-Year Plan begin?",
+    "options": [
+     "1945",
+     "1951",
+     "1959",
+     "1963"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which alliance did the GDR help to found in 1955?",
+    "options": [
+     "The Warsaw Pact",
+     "NATO",
+     "The Triple Alliance",
+     "The Common Market"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the GDR's army, set up in 1956, called?",
+    "options": [
+     "The Red Army",
+     "The Bundeswehr",
+     "The Free German Youth",
+     "The National People's Army"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which Berlin street did building workers begin a protest on 16 June 1953?",
+    "options": [
+     "Unter den Linden",
+     "Kurfürstendamm",
+     "Stalinallee",
+     "Friedrichstrasse"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Soviet Union take from its zone after 1945?",
+    "options": [
+     "Only works of art that had been stolen in the war",
+     "Factories, railway track and goods as reparations",
+     "Nothing at all, since it had refused reparations",
+     "Coal and grain, for which it paid high prices"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did East German workers rise up in June 1953?",
+    "options": [
+     "Work targets had been raised without more pay",
+     "The Wall had cut them off from their families",
+     "Food had been sent to the USSR as reparations",
+     "The state had closed all of the trade schools"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the Berlin Wall built?",
+    "options": [
+     "To keep Western spies out of the Soviet Union",
+     "To protect East Berlin from a planned attack",
+     "To mark a border agreed by the four powers",
+     "To stop skilled people from leaving for the West"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How many people left East Germany between 1949 and 1961?",
+    "options": [
+     "About 300,000",
+     "Over 10 million",
+     "Nearly 3 million",
+     "About 50,000"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Wall help the East German state?",
+    "options": [
+     "It brought in Western tourists, who paid for new factories",
+     "It stopped the loss of workers, so the economy became more stable",
+     "It let the state close the Stasi, as no one could now escape",
+     "It won the state recognition by the USA and Britain at once"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did East Germany change its farms by 1960?",
+    "options": [
+     "Most were joined into collective farms",
+     "Most were given back to the old landowners",
+     "Most were sold to families from Poland",
+     "Most were turned into state forests"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was the SED formed in 1946?",
+    "options": [
+     "Social Democrats in all four zones voted freely to join together with the Communists",
+     "Communists were forced by the Allies to give up their party and to join another",
+     "Communists and Christian Democrats agreed to share power for a period of ten years",
+     "Social Democrats in the Soviet zone were put under pressure to merge with the Communists"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Volkskammer's real role?",
+    "options": [
+     "It debated all laws freely and often voted against the government",
+     "It chose the leaders of the SED in a secret vote held each year",
+     "It approved decisions that had already been taken by the SED leaders",
+     "It advised the Soviet Union on how it should govern its own people"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did elections work in the GDR?",
+    "options": [
+     "Voters chose freely between parties that offered different policies",
+     "Voters were shown a single list of candidates agreed in advance",
+     "Voters could take part only if they had joined the SED before 1949",
+     "Voters chose the President directly from a list of three candidates"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was meant by \"democratic centralism\"?",
+    "options": [
+     "Decisions made at the top had to be obeyed by all lower levels of the party",
+     "Decisions made in the villages had to be obeyed by the leaders in Berlin",
+     "Decisions were made only after every member had voted on each question",
+     "Decisions were made in turn by each of the parties in the National Front"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Ulbricht so powerful?",
+    "options": [
+     "He was a popular speaker who had won several free elections",
+     "He commanded the army and had been a hero of the Second World War",
+     "He was the only leader who had not belonged to the Communist Party",
+     "He controlled the party machine and had Soviet backing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Second Party Conference of July 1952 announce?",
+    "options": [
+     "The free election of a new parliament",
+     "The return of farms to their owners",
+     "The planned \"building of socialism\"",
+     "The end of Soviet reparations"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which industries came first in the early plans?",
+    "options": [
+     "Light industries such as clothes, toys and furniture",
+     "Heavy industries such as steel, energy and chemicals",
+     "Tourist industries such as hotels and holiday camps",
+     "Service industries such as banks, shops and insurance"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the effect of putting heavy industry first?",
+    "options": [
+     "Consumer goods and food stayed short",
+     "Consumer goods became the best in Europe",
+     "Farms received most of the new investment",
+     "Wages rose faster than in West Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the \"New Course\" of June 1953 fail to change?",
+    "options": [
+     "The attacks on the Church",
+     "The pressure on small traders",
+     "The high prices of some goods",
+     "The rise in work targets, or norms"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the rising of June 1953 spread?",
+    "options": [
+     "From students in Leipzig to a few villages, with calls for a return of the Kaiser",
+     "From soldiers on the border to the Baltic ports, with calls for a war on the West",
+     "From Berlin building workers to hundreds of towns, with calls for free elections",
+     "From farmers in the north to a few churches, with calls for more machinery"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the result of the rising for Ulbricht?",
+    "options": [
+     "It ruined him, since Moscow removed him from office on the next day",
+     "It saved him, since Moscow did not wish to look weak by removing him",
+     "It made him popular, since the workers had asked for him to stay",
+     "It had no effect on him, since he had already retired from politics"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What lesson did the regime learn from 1953?",
+    "options": [
+     "It built up the security forces and avoided sudden rises in work norms",
+     "It held free elections every four years and allowed new parties to form",
+     "It closed down its heavy industry and returned to private ownership",
+     "It asked Soviet troops to leave and trusted its own people instead"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was opposition inside the SED treated in the 1950s?",
+    "options": [
+     "Critics such as Zaisser, Herrnstadt and Harich were given higher posts",
+     "Critics were allowed to form a second party and to print a newspaper",
+     "Critics did not exist, since no one ever disagreed with the leaders",
+     "Critics such as Zaisser, Herrnstadt and Harich lost their posts or were jailed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why could people leave easily through Berlin before August 1961?",
+    "options": [
+     "They could cross the Baltic by ferry and then travel by train to Berlin",
+     "They were given a passport and money by the government of the GDR",
+     "They could cross into West Berlin on foot or by train and then fly out",
+     "They were driven to the West in lorries that belonged to the Red Army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What made the refugee crisis worse in 1960 to 1961?",
+    "options": [
+     "A free election, higher wages and news that the border would stay open",
+     "Forced collective farms, shortages and fear that the border would close",
+     "A bad harvest in the West, strikes there and news of a new war in Korea",
+     "An agreement with Bonn, lower prices and an end to the Five-Year Plans"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Which argument best supports the view that East Germany relied on force?",
+    "options": [
+     "It fell within weeks of its citizens' being free to leave",
+     "It gave all of its citizens work, childcare and cheap homes",
+     "Its athletes were very successful in the Olympic Games",
+     "It was recognised by over 100 states in the early 1970s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should the East German economy before 1961 be judged?",
+    "options": [
+     "It grew faster than the West and offered higher wages to workers",
+     "It failed to grow at all, as every factory had gone to the USSR",
+     "It depended on tourists and trade with the countries of the West",
+     "It grew in heavy industry but lost skilled people and lacked goods"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the rising of June 1953 show about the GDR?",
+    "options": [
+     "It had won over most workers by the time that Stalin died",
+     "It was ready to share power with the parties of the West",
+     "It relied on Soviet force more than on popular support",
+     "It could control its people without any outside help at all"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "An East German newspaper of 1961 calls the Wall an \"anti-fascist protection wall\". Why is this useful to an historian?",
+    "options": [
+     "It proves that West Germany had planned to invade the East",
+     "It shows how the state tried to justify closing the border",
+     "It shows that most East Germans had asked for a wall",
+     "It proves that the Wall was built to keep out spies"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How sovereign was the GDR in the years 1949 to 1961?",
+    "options": [
+     "It ran its daily affairs, but its survival rested on Soviet troops and approval",
+     "It was fully independent, since all Soviet troops had left the country by 1949",
+     "It was a part of the Soviet Union, since it had no government or laws of its own",
+     "It was ruled by all four Allies together, since the zones had never been ended"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far did the SED win genuine support by 1961?",
+    "options": [
+     "Everyone supported it, since it won over 99 per cent of the votes at each election",
+     "No one supported it, since not a single person had gained from its policies",
+     "Only farmers supported it, since they had been given land that they kept for good",
+     "Some gained from new chances and believed in socialism, but millions chose to leave"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains the building of the Wall?",
+    "options": [
+     "The state wished to stop a flood of West Germans who wanted to live in the East",
+     "The state had been ordered by the Western powers to divide the city in two",
+     "The state could not survive the loss of its workers while the border stayed open",
+     "The state feared an attack on East Berlin by the army of West Germany that week"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was more responsible for the Wall, Ulbricht or Khrushchev?",
+    "options": [
+     "Khrushchev planned it alone, and Ulbricht learned about it from the radio",
+     "Ulbricht pressed for it, but it could be built only when Khrushchev agreed",
+     "Ulbricht built it in secret, and Khrushchev tried to have it pulled down",
+     "Neither, since it was planned and paid for by the government in Bonn"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should the collectivisation of farms be judged?",
+    "options": [
+     "It strengthened party control but drove farmers to flee and harmed food supplies",
+     "It was welcomed by all farmers and made the GDR the largest exporter of food",
+     "It failed to begin, since farmers refused and the party gave up the policy",
+     "It had no link to politics, since farms were joined only to save on machinery"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which judgement on the GDR by the end of 1961 is best supported?",
+    "options": [
+     "It was popular at home and had shown that it had no need of a guarded border",
+     "It was close to collapse, and Soviet leaders had already decided to give it up",
+     "It was richer than West Germany and had begun to attract workers from there",
+     "It was secure in power but had shown that it could not trust its people to stay"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "2E.2.2": {
+  "name": "The German Democratic Republic: The East German State, 1961–85",
+  "green": [
+   {
+    "q": "Who led East Germany from 1971 to 1989?",
+    "options": [
+     "Walter Ulbricht",
+     "Erich Honecker",
+     "Egon Krenz",
+     "Willi Stoph"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Ostpolitik?",
+    "options": [
+     "A policy of better relations with the East",
+     "A plan to rebuild the coal industry",
+     "A campaign against former Nazis",
+     "A law on foreign workers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the NES, begun in 1963, stand for?",
+    "options": [
+     "National Education Service",
+     "New Elections Scheme",
+     "National Export Strategy",
+     "New Economic System"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What replaced the NES in 1967 to 1968?",
+    "options": [
+     "The Seven-Year Plan",
+     "The New Course",
+     "The Economic System of Socialism",
+     "The Treuhand"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which trading group of communist states did the GDR belong to?",
+    "options": [
+     "The EEC",
+     "COMECON",
+     "EFTA",
+     "NATO"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did Honecker replace Ulbricht?",
+    "options": [
+     "1971",
+     "1961",
+     "1968",
+     "1976"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which West German Chancellor visited Erfurt in March 1970?",
+    "options": [
+     "Konrad Adenauer",
+     "Helmut Kohl",
+     "Ludwig Erhard",
+     "Willy Brandt"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which treaty of December 1972 set up relations between the two German states?",
+    "options": [
+     "The Two Plus Four Treaty",
+     "The Treaty of Rome",
+     "The Basic Treaty",
+     "The Treaty of Moscow"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which organisation did both German states join in September 1973?",
+    "options": [
+     "The Warsaw Pact",
+     "The United Nations",
+     "The Common Market",
+     "The Arab League"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which agreement of 1975 did Honecker sign beside Western leaders?",
+    "options": [
+     "The Helsinki Final Act",
+     "The Potsdam Agreement",
+     "The Dayton Agreement",
+     "The INF Treaty"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the constitution of 1968 describe the SED?",
+    "options": [
+     "As one of five equal parties",
+     "As a charity for workers",
+     "As a branch of the Soviet party",
+     "As having the leading role in the state"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the nickname of the plastic-bodied East German car?",
+    "options": [
+     "The Beetle",
+     "The Mini",
+     "The Trabi",
+     "The Lada"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "At which Olympic Games did the GDR come second in the medal table with 40 golds?",
+    "options": [
+     "Berlin, 1936",
+     "Montreal, 1976",
+     "London, 1948",
+     "Atlanta, 1996"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were many East German athletes given, often without being told?",
+    "options": [
+     "Performance-enhancing drugs",
+     "Western passports",
+     "Private firms",
+     "Land near Berlin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were \"permanent missions\"?",
+    "options": [
+     "Groups of priests who travelled round the villages",
+     "Teams of workers sent to help with the harvest in Poland",
+     "Soviet bases that were built close to the inner border",
+     "Offices used by the two German states in place of embassies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which West German politician helped to arrange a loan of a billion marks in 1983?",
+    "options": [
+     "Willy Brandt",
+     "Herbert Wehner",
+     "Franz Josef Strauss",
+     "Kurt Schumacher"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was an Intershop?",
+    "options": [
+     "A shop that sold second-hand goods to pensioners",
+     "A shop that sold Western goods for Western money",
+     "A shop that sold only food from collective farms",
+     "A shop that was run by Soviet officers' wives"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which reformer's 500th birthday was honoured in the GDR in 1983?",
+    "options": [
+     "Martin Luther",
+     "Karl Marx",
+     "Frederick the Great",
+     "Otto von Bismarck"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which superpower was the GDR's most important ally?",
+    "options": [
+     "The USA",
+     "China",
+     "Britain",
+     "The Soviet Union"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Main Task\" set in 1971?",
+    "options": [
+     "To conquer West Berlin",
+     "To close the churches",
+     "To raise living standards",
+     "To leave the Warsaw Pact"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was Honecker's \"unity of economic and social policy\"?",
+    "options": [
+     "A single price for all goods in both East and West Germany",
+     "Better housing, wages and childcare in return for loyalty",
+     "Lower wages and longer hours in order to pay for weapons",
+     "A merger of the party with the churches and trade unions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Brandt's Basic Treaty of 1972 do?",
+    "options": [
+     "Each German state accepted that the other existed",
+     "The two states agreed to unite within ten years",
+     "The Wall was opened for all people under 25",
+     "East Germany agreed to leave the Warsaw Pact"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the East German state look stable in the 1970s?",
+    "options": [
+     "It had free elections, and the SED won them with ease each time",
+     "It had overtaken West Germany in wealth for each person",
+     "It had closed the Stasi and freed its political prisoners",
+     "It had better welfare and housing, and was recognised abroad"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Wall make economic reform possible?",
+    "options": [
+     "It kept Soviet goods out of the country, so prices could be raised",
+     "It brought in large sums from West Germans who paid to see it",
+     "It kept skilled workers in the country, so managers could plan ahead",
+     "It let farmers return to private farms, so food became cheaper"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was new about the NES?",
+    "options": [
+     "Factories were sold to their workers, and prices were set by the market",
+     "Factories had more freedom, and profit and bonuses were used as incentives",
+     "Factories were closed, and the country came to rely on farming and tourism",
+     "Factories lost all freedom, and each target was set by the Soviet Union"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the NES lose support after 1965?",
+    "options": [
+     "Party officials feared a loss of control, and Soviet leaders were less keen on reform",
+     "Workers refused bonuses, and managers asked for all of their targets to come from Berlin",
+     "It had made the GDR poorer than Poland, and food had to be rationed once again",
+     "It had been copied from West Germany, and Bonn had asked for it to be stopped"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the aim of the Economic System of Socialism?",
+    "options": [
+     "To give the same resources to every industry, however old or useless it was",
+     "To move money from industry to farming, and to end the import of machines",
+     "To return small firms to private owners, and to let them trade with the West",
+     "To give extra resources to a few advanced industries such as electronics and chemicals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What problem did the ESS create?",
+    "options": [
+     "Too many goods were made, and shops had to give them away",
+     "Workers were paid too much, and the state could not find staff",
+     "Other sectors were starved, and shortages grew by 1970",
+     "Too few plans were made, and factories set their own prices"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Ulbricht removed?",
+    "options": [
+     "He had lost a free election and had annoyed Moscow by calling for reforms",
+     "He had economic failures and had annoyed Moscow by being too independent",
+     "He had asked to retire early in order to write the history of the party",
+     "He had been caught in a spying scandal that was revealed by West Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Honecker's economic policy differ from Ulbricht's?",
+    "options": [
+     "He put housing, consumer goods and welfare first, and paid for them with subsidies and loans",
+     "He put computers and research first, and paid for them by cutting all welfare and pensions",
+     "He put the army and border first, and paid for them by selling factories to private owners",
+     "He put farming first, and paid for it by closing most of the country's older industries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened to the last private and part-private firms in 1972?",
+    "options": [
+     "Most were given back their old freedoms",
+     "Most were sold to firms in the West",
+     "Most were moved into the countryside",
+     "Most were taken over by the state"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did membership of COMECON offer the GDR?",
+    "options": [
+     "A free choice of trading partners across the world",
+     "A share of the profits made by firms in West Germany",
+     "A sure market for its machines and cheap Soviet oil",
+     "A common currency that was accepted in Western shops"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did changes in Soviet oil supplies hurt the GDR around 1981 to 1982?",
+    "options": [
+     "Deliveries were doubled, so its own coal mines had to be closed",
+     "Deliveries were cut, so it had to burn more polluting brown coal",
+     "Deliveries became free, so there was no reason to save energy",
+     "Deliveries were moved to ships, so its railways lost their income"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the regime try to build a separate GDR identity?",
+    "options": [
+     "Through citizenship laws, schools, sport, anti-fascism and pride in welfare",
+     "Through free elections, foreign travel, private business and a free press",
+     "Through the Catholic Church, the old royal family and the study of Latin",
+     "Through closer links with Bonn, a shared army and a single football team"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the state spend so much on sport?",
+    "options": [
+     "Success brought in enough money to pay the foreign debt",
+     "Sport was cheap, since all of the coaches worked for free",
+     "Sport was the only activity that the Church had allowed",
+     "Success brought pride at home and recognition abroad"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was removed from the constitution in 1974?",
+    "options": [
+     "References to the leading role of the SED",
+     "References to friendship with the USSR",
+     "References to a single German nation",
+     "References to socialism and to the workers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the Basic Treaty give the GDR?",
+    "options": [
+     "Full recognition as a foreign country, and the return of all who had fled to the West",
+     "Equal treatment and wide recognition, though Bonn did not call it a foreign country",
+     "A promise of unity within ten years, and an end to all of the controls at its border",
+     "Control of the whole of Berlin, and the removal of the Western troops from the city"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did ordinary people gain from the agreements of 1971 to 1972?",
+    "options": [
+     "More visits and telephone calls between East and West",
+     "Freedom for all East Germans to move to the West",
+     "The right to vote in elections to the Bundestag",
+     "The removal of the guards from the inner border"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the GDR allow some critics and prisoners to leave for the West?",
+    "options": [
+     "It had no more room in its towns, and Bonn had asked for new workers",
+     "It had been ordered to do so by the USSR, which wished to open the border",
+     "It wished to punish them, since life in the West was thought to be harder",
+     "It got rid of opponents, and Bonn paid for the release of many prisoners"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the risk of Honecker's course by the early 1980s?",
+    "options": [
+     "The state had saved too much and had stopped paying for its welfare",
+     "The state had broken with the USSR and had no allies left to trade with",
+     "The state lived beyond its means and owed large debts to the West",
+     "The state had given up planning and had lost control of its factories"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How successful was the NES?",
+    "options": [
+     "Growth stopped at once, and the reform was given up only a few weeks after it began",
+     "Growth and quality improved for a time, but politics kept reform within narrow limits",
+     "Growth overtook that of West Germany, and the reform was still in place in the 1980s",
+     "Growth was not affected, since the reform applied only to the army and to the police"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who had the greater effect on the GDR, Ulbricht or Honecker?",
+    "options": [
+     "Ulbricht built the state and its Wall, while Honecker gave it comfort at the price of debt",
+     "Ulbricht gave the state comfort and debt, while Honecker built its institutions and its Wall",
+     "Neither, since both of them carried out orders that came from the government in Bonn",
+     "Honecker alone, since Ulbricht held no important post at any time in the years after 1949"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Did recognition strengthen the GDR?",
+    "options": [
+     "It gave nothing, since no state outside the Soviet bloc ever agreed to recognise it",
+     "It destroyed the GDR within a year, since millions left as soon as it was signed",
+     "It ended Soviet influence, since all of the Red Army had to leave after 1973",
+     "It gave status and hard currency, but contact with the West also raised hopes"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How real was a separate GDR identity by 1985?",
+    "options": [
+     "Everyone had forgotten that Germany had once been united, and no one watched the West",
+     "No one felt any link with the GDR, since its schools taught that it would soon end",
+     "Many felt some pride in their society, but most still looked to the West as well",
+     "It was found only among athletes, since others were not allowed to use the flag"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the success in sport show about the GDR?",
+    "options": [
+     "Its wealth and freedom, and its wish to let each athlete choose how to train",
+     "Its talent and organisation, and its readiness to use people for the state's prestige",
+     "Its isolation, since its teams were not allowed to compete against other states",
+     "Its weakness, since it won fewer medals than any other country in the bloc"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far was the GDR's economy the success story of the Soviet bloc?",
+    "options": [
+     "It had the highest living standards in the bloc, but it lagged further behind West Germany",
+     "It had the lowest living standards in the bloc, but it had caught up with West Germany",
+     "It was equal to West Germany, since both of them had used the same kind of planning",
+     "It was a failure in every way, since its people were poorer than they had been in 1945"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best explains why the GDR seemed stable in the 1970s?",
+    "options": [
+     "The free press, open borders and fair elections had won over every critic",
+     "The Western powers had promised to defend it against any protest by its people",
+     "The people had no contact with the West and thought that they were the richest in Europe",
+     "The Wall, rising living standards, recognition and the Stasi worked together"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the loan of 1983 suggest?",
+    "options": [
+     "The GDR had become so rich that it could lend money to its neighbour",
+     "The two states had agreed on a date for the reunification of Germany",
+     "The GDR had come to rely on the state that it described as its enemy",
+     "The Soviet Union had taken over all of the debts of the two states"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How dependent was the GDR on the USSR by 1985?",
+    "options": [
+     "Not at all, since it had left the Warsaw Pact when it became a member of the UN",
+     "Heavily for security and energy, though it had room to deal with Bonn in its own way",
+     "Completely, since it was not allowed to have any contact with the state in the West",
+     "Only for food, since its energy and weapons were bought from countries in the West"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on the years 1961 to 1985 is best supported?",
+    "options": [
+     "The state gained stability and status, but not the economic strength that both needed",
+     "The state gained economic strength, but it was unable to win recognition from anyone",
+     "The state gained nothing, since it was weaker in 1985 than it had been in August 1961",
+     "The state gained full freedom, since the Wall was opened in the years after Helsinki"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "2E.2.3": {
+  "name": "The German Democratic Republic: Life in East Germany, 1949–85",
+  "green": [
+   {
+    "q": "Which singer lost his East German citizenship in 1976?",
+    "options": [
+     "Václav Havel",
+     "Karel Gott",
+     "Wolf Biermann",
+     "Udo Lindenberg"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Stasi?",
+    "options": [
+     "The state airline of Czechoslovakia",
+     "The secret police of East Germany",
+     "The youth movement of Hungary",
+     "The trade union council of Poland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were Plattenbauten?",
+    "options": [
+     "Blocks of flats built from ready-made concrete sections",
+     "Small wooden houses in the countryside for the summer",
+     "Western shops that sold records and clothes",
+     "Large farms that were shared by several villages"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which large new housing district was built in East Berlin from the 1970s?",
+    "options": [
+     "Wedding",
+     "Kreuzberg",
+     "Spandau",
+     "Marzahn"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the name of the ten-year school attended by nearly all children?",
+    "options": [
+     "Grammar school",
+     "Church school",
+     "Polytechnic secondary school",
+     "Cadet school"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the FDJ?",
+    "options": [
+     "The state railway of the GDR",
+     "The youth organisation of the GDR",
+     "The secret police of the GDR",
+     "The trade union of the GDR"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who first led the FDJ?",
+    "options": [
+     "Erich Honecker",
+     "Erich Mielke",
+     "Wolf Biermann",
+     "Walter Ulbricht"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did children wear as members of the Young Pioneers?",
+    "options": [
+     "A brown shirt",
+     "A black cap",
+     "A white cross",
+     "A neckerchief"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Jugendweihe?",
+    "options": [
+     "A summer camp for children who had won medals in sport",
+     "An examination in Marxism that was taken at the age of ten",
+     "A coming-of-age ceremony that promised loyalty to socialism",
+     "A festival of folk music that was held each year in Leipzig"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was introduced in 1976 for mothers of a second child?",
+    "options": [
+     "A free car",
+     "A paid \"baby year\"",
+     "A ban on night work",
+     "A pension for life"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "When was abortion in the first twelve weeks made legal in the GDR?",
+    "options": [
+     "1972",
+     "1949",
+     "1961",
+     "1985"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who was in charge of the Stasi from 1957 to 1989?",
+    "options": [
+     "Egon Krenz",
+     "Günter Mittag",
+     "Wilhelm Zaisser",
+     "Erich Mielke"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were \"unofficial collaborators\"?",
+    "options": [
+     "People who worked without being paid by the state",
+     "People who crossed the border to work in the West",
+     "People who gave the Stasi information in secret",
+     "People who traded goods outside the official shops"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the motto of the Stasi?",
+    "options": [
+     "Friend and Helper of the People",
+     "Shield and Sword of the Party",
+     "Peace, Land and Bread",
+     "One People, One State"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was a \"dacha\"?",
+    "options": [
+     "A small weekend or garden house",
+     "A work brigade",
+     "A party meeting",
+     "A shop for Western goods"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did about four out of five East Germans belong to in 1950?",
+    "options": [
+     "The Catholic Church",
+     "The SED",
+     "The FDJ",
+     "The Protestant Church"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which slogan did the independent peace movement use on badges from the early 1980s?",
+    "options": [
+     "We are one people",
+     "Better red than dead",
+     "Swords into ploughshares",
+     "Bread and peace"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was a \"construction soldier\"?",
+    "options": [
+     "A Soviet engineer who worked on the building of the Berlin Wall",
+     "A conscript who refused to carry weapons and did building work instead",
+     "A volunteer who built flats at the weekend for a place on the waiting list",
+     "A guard who watched over prisoners who were building new roads"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did East Germans jokingly call the area near Dresden without Western television?",
+    "options": [
+     "The Valley of the Clueless",
+     "The Quiet Republic",
+     "The Dark Side",
+     "The Silent Forest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which film of 1973 about love in East Berlin was a great success?",
+    "options": [
+     "The Lives of Others",
+     "Good Bye, Lenin!",
+     "Metropolis",
+     "The Legend of Paul and Paula"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was Western television so important in East Germany?",
+    "options": [
+     "Most people were banned from seeing it, and they never knew what it showed",
+     "It was made in East Berlin, and it told Western viewers about life there",
+     "Most people could watch it, and compare their lives with those in the West",
+     "It was the only channel that the party used for its speeches and its news"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the regime in East Germany reach an agreement with the Protestant Church in 1978?",
+    "options": [
+     "It hoped to make every citizen attend a service at least once a week",
+     "It hoped to keep the Church quiet by giving it a small space of its own",
+     "It wished to close all of the churches without any protest from abroad",
+     "It wished to use the Church's money to pay for the Berlin Wall"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was meant by East Germany as a \"niche society\"?",
+    "options": [
+     "People found freedom in private life while obeying in public",
+     "People were free to form small political parties of their own",
+     "People lived in small towns that the state had forgotten about",
+     "People could shop in private markets for goods from the West"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Honecker promise about housing in 1973?",
+    "options": [
+     "To give each family a house with a garden by 1975",
+     "To sell all state-owned flats to their tenants",
+     "To stop building in towns and move people to farms",
+     "To solve the housing problem by 1990"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the weakness of the housing programme?",
+    "options": [
+     "Old town centres were restored while no new homes were built",
+     "New homes were so expensive that only party leaders could rent one",
+     "New estates went up while old town centres were left to decay",
+     "Old buildings were pulled down before any new homes had been planned"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were rents and basic foods so cheap?",
+    "options": [
+     "The state paid no wages, so goods had to be given away",
+     "The state paid large subsidies, which cost more every year",
+     "The people bought most of their goods with Western money",
+     "The farms produced far more than the country could use"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main shortage in daily life by the 1970s?",
+    "options": [
+     "Quality goods such as cars, fruit and fashionable clothes",
+     "Basic goods such as bread, potatoes and work clothes",
+     "Places in kindergartens and in schools for young children",
+     "Jobs for school leavers and for women who had children"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How long did people often wait for a new car?",
+    "options": [
+     "A few days",
+     "About six months",
+     "Exactly two years",
+     "Ten years or more"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did schools link education with work?",
+    "options": [
+     "Pupils had to leave school at the age of twelve",
+     "Pupils were taught only by workers and by farmers",
+     "Pupils spent regular time in factories or on farms",
+     "Pupils paid for their lessons by working at night"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did politics affect a young person's education?",
+    "options": [
+     "Places for higher study depended only on marks, and politics was never mentioned",
+     "Places for higher study could depend on loyalty, FDJ membership and family background",
+     "Places for higher study were sold to the parents who could pay the largest fees",
+     "Places for higher study were kept for young people whose parents were churchgoers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the state encourage women to work?",
+    "options": [
+     "It needed workers and believed that paid work brought equality",
+     "It wanted to lower the birth rate and to close its kindergartens",
+     "It had too many workers and wished to send men back to farming",
+     "It had been told to do so by the churches and by West Germany"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How equal were women in practice?",
+    "options": [
+     "Most had no paid work, but they shared all of the housework with their husbands",
+     "Half of all Politburo members were women, but few women worked in factories",
+     "They earned more than men, but they were not allowed to go to university",
+     "Most had paid work, but they still did most housework and few reached the top"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the Stasi's methods change by the 1970s?",
+    "options": [
+     "It relied more on public executions and less on informers and files",
+     "It gave up spying at home and worked only in foreign countries",
+     "It relied more on secret pressure and less on open arrests and trials",
+     "It handed its work to the churches and to the trade unions"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was \"Zersetzung\"?",
+    "options": [
+     "Public meetings held to praise people who had worked harder than their targets",
+     "Secret methods used to wear people down, such as rumours and trouble at work",
+     "Lessons given to young people about the history of the workers' movement",
+     "Payments made to families who agreed to move into the new housing estates"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was an \"Eingabe\"?",
+    "options": [
+     "A petition or letter of complaint sent to the authorities",
+     "An order to report to the police on the next morning",
+     "A secret report that was written by an informer",
+     "A permit that allowed a family to visit the West"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the state control books, films and newspapers?",
+    "options": [
+     "Permission was not needed, and editors were free to print any criticism they chose",
+     "Everything was printed in Moscow, and nothing was allowed to be written in German",
+     "Everything was written by the Politburo, and there were no authors in the country",
+     "Permission was needed to publish, and editors received instructions from the party"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the case of Wolf Biermann in 1976 lead to?",
+    "options": [
+     "Strikes by factory workers, which brought down several party leaders in Berlin",
+     "A new law that ended censorship and allowed all writers to travel freely",
+     "Protests by well-known writers and artists, some of whom left for the West",
+     "A trial in West Germany, where the singer was sent to prison for ten years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Protestant Church important?",
+    "options": [
+     "It was the only body that was allowed to put up its own candidates in elections",
+     "It was the only large body that was not under the direct control of the party",
+     "It was the only body that openly called for the return of the monarchy",
+     "It was the only body that had the right to run its own secondary schools"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the regime set up its own youth festivals and rock concerts?",
+    "options": [
+     "It hoped to keep young people loyal by meeting some of their tastes",
+     "It hoped to earn enough from ticket sales to pay for new housing",
+     "It hoped to please the churches, which had asked for more music",
+     "It hoped to show that young people no longer cared about music"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the party's attitude to Western music change?",
+    "options": [
+     "It welcomed beat music in 1965 but later banned all music with guitars and drums",
+     "It never took any interest in music, which it left to each of the local churches",
+     "It allowed only Western music, since no songs were ever written in the GDR",
+     "It attacked beat music in 1965 but later allowed its own rock bands and concerts"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which argument best supports the view that East Germany relied on force?",
+    "options": [
+     "It gave all of its citizens work, childcare and cheap homes",
+     "Its athletes were very successful in the Olympic Games",
+     "It fell within weeks of its citizens' being free to leave",
+     "It was recognised by over 100 states in the early 1970s"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was life in the GDR mainly shaped by fear?",
+    "options": [
+     "Fear was everything, since no one in the GDR ever laughed, complained or refused",
+     "Fear set limits, but work, family, welfare and private life also shaped people's days",
+     "Fear played no part, since the Stasi worked only against spies from other countries",
+     "Fear was found only among party leaders, since they were watched more than others"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far did social policy win support for the regime?",
+    "options": [
+     "It brought real security and some loyalty, but people came to see it as a right",
+     "It brought complete loyalty, since no one compared their life with life in the West",
+     "It brought no benefits, since there were no schools, clinics or homes for workers",
+     "It brought hatred, since most people wished to pay much higher rents and prices"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How should claims of equality for women in the GDR be judged?",
+    "options": [
+     "Law, work and childcare gave no gains, but women held most posts in government",
+     "They were true in full, since men and women had the same pay, posts and duties",
+     "They were false in full, since women were banned from most jobs by law until 1985",
+     "Law, work and childcare gave real gains, but power and housework were not shared"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why might a historian be careful with Stasi files?",
+    "options": [
+     "They were all written after 1990, and they were meant to make the GDR look better",
+     "They contain only names, and they say nothing about what people did or thought",
+     "They were written to please superiors and to find enemies, but they hold much detail",
+     "They were published each week, and so people changed their behaviour to suit them"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did young people accept the regime?",
+    "options": [
+     "Most refused to join its groups, and many fought the police in the streets each week",
+     "Most took part in its groups, but many kept their own tastes and a private distance",
+     "All of them believed in it, and they had no interest in Western music or clothes",
+     "None of them had any contact with it, since politics was kept out of the schools"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the agreement of 1978 with the Church show?",
+    "options": [
+     "Both sides preferred limited cooperation to open conflict",
+     "Both sides wished to join in one party before the election",
+     "The state had decided to become a Christian country again",
+     "The Church had decided to close and to hand over its land"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Western television affect the regime?",
+    "options": [
+     "It had no effect, since not one home in the GDR was able to receive its programmes",
+     "It strengthened the regime, since West German news always praised the GDR's leaders",
+     "It was made illegal in 1973, and all of the sets in the country were taken away",
+     "It let people compare, though it may also have made life in the GDR easier to bear"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best use of memories of the GDR recorded after 1990?",
+    "options": [
+     "To prove exact numbers of flats and cars, since memory is better than records for this",
+     "To show what people wrote at the time, since memories do not change as years pass",
+     "To study how people lived and how they later saw it, checked against other sources",
+     "To replace all of the files, since documents written in the GDR are always false"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on life in the GDR to 1985 is best supported?",
+    "options": [
+     "It offered freedom and choice, at the cost of high unemployment and rents",
+     "It offered security and equality of a kind, at the cost of freedom and choice",
+     "It offered nothing at all, and nobody could later recall any good in it",
+     "It offered the same life as West Germany, though under a different flag"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2E.2.4": {
+  "name": "The German Democratic Republic: Collapse and Unity, 1985–90",
+  "green": [
+   {
+    "q": "Who was Chancellor at the time of unification?",
+    "options": [
+     "Helmut Schmidt",
+     "Willy Brandt",
+     "Hans-Dietrich Genscher",
+     "Helmut Kohl"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When was the Berlin Wall opened?",
+    "options": [
+     "3 October 1990",
+     "17 June 1953",
+     "9 November 1989",
+     "13 August 1961"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country began to take down its border fence with Austria in May 1989?",
+    "options": [
+     "Poland",
+     "Hungary",
+     "Romania",
+     "Bulgaria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which city did thousands of East Germans camp in the West German embassy in September 1989?",
+    "options": [
+     "Prague",
+     "Moscow",
+     "Vienna",
+     "Paris"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which group, founded in September 1989, called for open debate in the GDR?",
+    "options": [
+     "Solidarity",
+     "Charter 77",
+     "The Greens",
+     "New Forum"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which city did the Monday demonstrations begin?",
+    "options": [
+     "Rostock",
+     "Potsdam",
+     "Leipzig",
+     "Weimar"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the crowds first shout in October 1989?",
+    "options": [
+     "\"Give us the Kaiser\"",
+     "\"We are the people\"",
+     "\"Long live the Wall\"",
+     "\"Workers of the world\""
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who took over from Honecker on 18 October 1989?",
+    "options": [
+     "Egon Krenz",
+     "Hans Modrow",
+     "Erich Mielke",
+     "Walter Ulbricht"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Kohl present to the Bundestag on 28 November 1989?",
+    "options": [
+     "A new Basic Law",
+     "A treaty with Poland",
+     "A peace with Moscow",
+     "A Ten-Point Plan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Round Table of December 1989?",
+    "options": [
+     "A meeting of the four Allied powers held in Berlin",
+     "A council of West German bankers led by Kohl",
+     "Talks between the old parties and new groups in the GDR",
+     "A court that tried the leaders of the Stasi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did East Germany hold its first free election?",
+    "options": [
+     "November 1989",
+     "March 1990",
+     "October 1990",
+     "December 1990"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became Prime Minister of the GDR after that election?",
+    "options": [
+     "Lothar de Maizière",
+     "Egon Krenz",
+     "Oskar Lafontaine",
+     "Kurt Masur"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What came into use in East Germany on 1 July 1990?",
+    "options": [
+     "The euro",
+     "The rouble",
+     "The Rentenmark",
+     "The Deutschmark"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which border did a united Germany finally accept in 1990?",
+    "options": [
+     "The Rhine frontier with France",
+     "The Danube line with Austria",
+     "The Oder-Neisse line with Poland",
+     "The Baltic line with Denmark"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became leader of the USSR in 1985?",
+    "options": [
+     "Leonid Brezhnev",
+     "Mikhail Gorbachev",
+     "Yuri Andropov",
+     "Boris Yeltsin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does \"glasnost\" mean?",
+    "options": [
+     "Openness",
+     "Restructuring",
+     "Victory",
+     "Defence"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"perestroika\" mean?",
+    "options": [
+     "Openness",
+     "Peace",
+     "Loyalty",
+     "Restructuring"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Sinatra Doctrine\"?",
+    "options": [
+     "Sending Soviet troops to protect all communist states",
+     "A US plan to pay for free elections in Eastern Europe",
+     "Letting Eastern European states go their own way",
+     "A promise to keep the Berlin Wall for a hundred years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which date was the fortieth anniversary of the GDR?",
+    "options": [
+     "9 November 1989",
+     "7 October 1989",
+     "17 June 1989",
+     "3 October 1989"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "On which date was Germany reunited?",
+    "options": [
+     "3 October 1990",
+     "9 November 1989",
+     "18 March 1990",
+     "1 July 1990"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did Gorbachev affect East Germany?",
+    "options": [
+     "He sent Soviet troops to stop the protests",
+     "He ordered Honecker to keep the Wall closed",
+     "He offered large loans to repair its economy",
+     "He would not use force to save its leaders"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What part did Hungary play in 1989?",
+    "options": [
+     "It sent troops to help the East German police in Leipzig",
+     "It closed its border, so protesters had to stay at home",
+     "It opened its border, so East Germans could reach the West",
+     "It held talks that led to the opening of the Wall in Berlin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the GDR close to bankruptcy by 1989?",
+    "options": [
+     "It had spent all of its money on a war in Afghanistan",
+     "It had borrowed from the West to pay for homes and benefits",
+     "It had lost its factories to Poland under a treaty of 1972",
+     "It had stopped trading with any country outside Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the local elections of May 1989 cause anger?",
+    "options": [
+     "Church groups showed that the results had been faked",
+     "Opposition parties won but were not allowed to govern",
+     "The government had cancelled them on the day before",
+     "Voters were made to travel to Berlin to cast their votes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Gorbachev's visit of October 1989 show?",
+    "options": [
+     "Moscow would send troops to clear the streets",
+     "Moscow had decided to give up East Berlin at once",
+     "Moscow wanted to replace Honecker with Kohl",
+     "Moscow would not use force to save Honecker"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the police not shoot in Leipzig on 9 October?",
+    "options": [
+     "The police had joined New Forum, and took part in the march itself",
+     "The Soviet army had taken away all of their weapons the night before",
+     "The crowd was huge and peaceful, and local leaders called for calm",
+     "The Stasi had lost its records, and did not know about the march"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Wall come to open on 9 November?",
+    "options": [
+     "Krenz went to the Wall in person and ordered the guards to break it down",
+     "Schabowski told a press conference that new travel rules applied at once",
+     "Kohl flew to Berlin and signed an agreement with the East German army",
+     "Gorbachev telephoned the border guards and told them to open the gates"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the change from \"We are the people\" to \"We are one people\" mean?",
+    "options": [
+     "Demands had moved from reform of the GDR to unity",
+     "Demands had moved from unity to reform of the GDR",
+     "Marchers had begun to call for a return to socialism",
+     "Marchers had begun to call for the end of the European Community"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Alliance for Germany win the election of March 1990?",
+    "options": [
+     "It promised to keep the GDR separate and to reform socialism",
+     "It was the only group that was allowed to put up any candidates",
+     "It had led the protests in Leipzig since the start of the 1980s",
+     "It promised the Deutschmark and quick unity, with Kohl's help"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Kohl and Gorbachev agree in July 1990?",
+    "options": [
+     "United Germany would leave NATO, and Soviet troops would stay until 1994",
+     "United Germany would be neutral, and American troops would leave at once",
+     "United Germany could be in NATO, and Soviet troops would leave by 1994",
+     "United Germany would have no army, and would pay for the Soviet one"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was an exchange rate of one to one for wages risky?",
+    "options": [
+     "It made eastern wages far too low to live on",
+     "It made eastern goods far too expensive to sell",
+     "It made western goods too expensive for easterners",
+     "It made the Deutschmark worthless across Europe"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was unity brought about under Article 23 of the Basic Law?",
+    "options": [
+     "It was the fastest way, since the eastern states simply joined",
+     "It was the only way, since the GDR had no right to hold a vote",
+     "It let both sides write a completely new constitution together",
+     "It allowed the four powers to keep their rights over Berlin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did many New Forum members feel let down in 1990?",
+    "options": [
+     "They had wanted the Soviet army to stay and protect them",
+     "They had wanted Honecker to come back and lead the state",
+     "They had wanted unity sooner than Kohl was ready to give it",
+     "They had wanted a reformed GDR, not a takeover by the West"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the \"Two Plus Four\" talks of 1990?",
+    "options": [
+     "Talks between two superpowers and four new Baltic states",
+     "Talks between the leaders of six new Yugoslav republics",
+     "Talks between the two Germanies and the four wartime Allies",
+     "Talks between two trade unions and four Polish parties"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What part did Protestant churches play in East Germany in the 1980s?",
+    "options": [
+     "They supported the building of new missile bases",
+     "They sheltered peace and environmental groups",
+     "They ran the Stasi's schools for young officers",
+     "They called on people to leave for West Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did computers become a costly failure for the GDR in the 1980s?",
+    "options": [
+     "It spent billions on microchips that were already out of date and cost far more than foreign ones",
+     "It refused to make any microchips and had to buy a new computer from Japan for every worker",
+     "It sold its best microchips to the West so cheaply that its factories had none left to use",
+     "It gave a computer to every home and could not find the electricity that was needed to run them"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Honecker respond to Gorbachev's reforms?",
+    "options": [
+     "He copied them at once and held free elections in 1987",
+     "He asked for Soviet help to begin a market economy",
+     "He resigned in 1985 so that a reformer could take over",
+     "He refused to copy them and even banned a Soviet magazine"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened in Leipzig after Monday prayers at St Nicholas's Church?",
+    "options": [
+     "Small protests were ended when the church was pulled down",
+     "Large crowds gathered to show their support for Honecker",
+     "Small protests grew into marches of tens of thousands",
+     "Large crowds left on foot for the border with Poland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Krenz fail to save the regime?",
+    "options": [
+     "He was unknown to the party, and his reforms were blocked by Kohl and Bush",
+     "He was linked with the old leaders, and his reforms were too little and too late",
+     "He asked for free elections at once, and he was arrested by the Stasi",
+     "He used the army against the crowds, and the soldiers fought for a month"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened to the Stasi in the winter of 1989 to 1990?",
+    "options": [
+     "It was dissolved, and crowds occupied its offices to save the files",
+     "It took power for some weeks and closed the border once more",
+     "It was joined to the West German police and kept all of its powers",
+     "It moved to Moscow and took all of its files and officers with it"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Who or what did most to bring down the East German state?",
+    "options": [
+     "President Reagan, who ordered NATO troops to open the Wall",
+     "The Red Army Faction, which had attacked its leaders for years",
+     "Its own army, which refused to defend the leaders in October",
+     "Its own people, once Gorbachev had removed the threat of force"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does the vote of March 1990 in East Germany show?",
+    "options": [
+     "Most people wanted a reformed socialist state to go on",
+     "Most people wanted to rejoin the Soviet Union's alliance",
+     "Most people wanted quick unity and Western living standards",
+     "Most people wanted the old SED leaders to come back"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important was Kohl to unification?",
+    "options": [
+     "He planned and led the protests that brought Honecker down",
+     "He did not start the crisis, but he saw his chance and used it",
+     "He tried to slow events and was overruled by his own allies",
+     "He had little part, since Genscher and Brandt made the decisions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How far was unity a success for ordinary East Germans by the end of 1990?",
+    "options": [
+     "They had won freedom, but many were already losing their jobs",
+     "They had won jobs for all, but had fewer freedoms than before",
+     "They had gained nothing, since the Stasi still ran the state",
+     "They had lost their votes, but were richer than westerners"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Gorbachev's part so important in 1989 to 1990?",
+    "options": [
+     "He gave orders for the Wall to be opened and sent the money for unity",
+     "He persuaded the Americans to accept unity against their own wishes",
+     "He took command of the GDR's government from October 1989 onwards",
+     "He ruled out force, and later accepted a united Germany in NATO"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which statement on the opening of the Wall is best supported?",
+    "options": [
+     "An accident caused it, and without it the GDR would be standing today",
+     "A secret deal caused it, and the crowds had nothing to do with the change",
+     "An accident set the date, but pressure from below made it unavoidable",
+     "A Western plan caused it, and the guards had been bribed in advance"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on 1989 to 1990 is best supported?",
+    "options": [
+     "The politicians ended the GDR, and the people tried hard to save it",
+     "The people ended the GDR, and the politicians decided what followed",
+     "The army ended the GDR, and the four powers decided what followed",
+     "The Church ended the GDR, and the Stasi decided what followed"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Were the opposition groups the main cause of the collapse?",
+    "options": [
+     "They gave protest a voice and kept it peaceful, but flight and the loss of Soviet backing were vital",
+     "They were the only cause, since they had planned each event from their foundation in 1949",
+     "They played no part, since they did not exist until after the free elections of March 1990",
+     "They delayed it, since they had asked the Soviet Union to send troops in order to save the GDR"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important were economic problems to the fall of the GDR?",
+    "options": [
+     "They were the sole cause, since people were starving in every town by the summer of 1989",
+     "They had no part, since the GDR was free of debt and had full shops in October 1989",
+     "They were invented after 1990, since no one in the government knew of any debts",
+     "They weakened the regime and its bargain with the people, but politics decided when it fell"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the SED leaders not use mass violence in October 1989?",
+    "options": [
+     "They had no police or soldiers, since all of them had left through Hungary that summer",
+     "They had been promised new posts in Bonn if they allowed the marches to take place",
+     "They were divided, lacked Soviet support and feared the result against such large crowds",
+     "They did use it, since thousands of people were killed in Leipzig on 9 October 1989"
+    ],
+    "answer": 2
+   }
+  ]
+ },
  "39.2.1": {
   "name": "Mass Media and Social Change in Britain: The Changing Role and Status of Women",
   "green": [

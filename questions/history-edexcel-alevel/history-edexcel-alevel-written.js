@@ -4,6 +4,630 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "2G.2.1": {
+  "green": [
+   {
+    "q": "Outline two reforms of the years 1931 to 1933.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Army\n• Church\n• Land\n• Votes\n• Catalonia\n• Work",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two groups that opposed Azaña's government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Church\n• Officers\n• Landowners\n• Anarchists\n• Monarchists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two results of the rising in Asturias.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Prisoners\n• Hatred\n• Popular Front\n• Franco's fame",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three main political groups in Spain by 1936.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Socialists\n• Anarchists\n• Communists\n• Republicans\n• CEDA\n• Falange\n• Carlists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the monarchy fell in April 1931.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Primo\n• Depression\n• San Sebastián\n• Local elections\n• Army neutral",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Azaña lost support by 1933.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Church\n• Casas Viejas\n• Land\n• Slump\n• Coalition split",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was a rising in October 1934.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• CEDA ministers\n• Germany and Austria\n• Reforms undone\n• Unions\n• Fear",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why army leaders planned a coup in 1936.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Popular Front\n• Disorder\n• Regions\n• Honour\n• Azaña's reforms",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The policies of Azaña were the main reason for the weakness of the Second Republic in the years 1931 to 1936.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Church, army\n• Against: right's reversal, 1934, slump, generals\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a day labourer in Badajoz province, dictated to the village schoolteacher, March 1936. \"On the 25th we went out with the mules before it was light, some thousands of us, village by village, and each man marked his strip and ploughed. Nobody was hurt. The estate has not been sown in four years, there are partridges on it. My wife brought the bread out at noon and we ate it on our own ground. I know that it is not ours until there is a paper. There has been a paper coming since 1932.\"\nSource 2: From a letter by the owner of an estate in the same province to a newspaper in Madrid, April 1936. \"I am called an absentee. I was there at Christmas. My steward was told to hand over the keys by men whom he has known since they were children, and they called him 'comrade', which he minded more than the keys. I had left that land for game because wheat does not pay. If the Government will not protect property, it should not be surprised if others offer to.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for conflict in the Spanish countryside in the spring of 1936? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: simple, honest about breaking the law, long wait for reform\n• Dictated to a teacher, perhaps shaped\n• Source 2: owner's anger, admits land unused, hints at a coup\n• Public letter\n• Together: need against property and a state that satisfied neither\n• Knowledge: 1932 law, reversal of 1934 to 1935, seizures of 25 March 1936, Yeste\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2G.2.2": {
+  "green": [
+   {
+    "q": "Outline two areas held by the Nationalists by August 1936.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Morocco\n• Navarre\n• Old Castile\n• Galicia\n• Seville",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two foreign help given to the Nationalists.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Condor Legion\n• Italian troops\n• Portugal\n• Oil\n• Credit",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two hardships faced by civilians during the war.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bombing\n• Hunger\n• Refugees\n• Terror\n• Prices",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three campaigns and battles of the war.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Badajoz\n• Toledo\n• Madrid\n• Jarama\n• Guadalajara\n• Bilbao\n• Teruel\n• Ebro\n• Barcelona",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the military rising did not succeed at once.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cities\n• Workers\n• Loyal police\n• Navy\n• Poor planning",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Republican side was divided.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Revolution\n• Communists\n• Anarchists\n• Regions\n• Soviet role",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was so much violence away from the front line.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hatred\n• Collapse of order\n• Orders\n• Revenge\n• Air raids",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Britain and France followed a policy of non-intervention.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear of war\n• Public opinion\n• Trade\n• Fear of communism\n• Blum's problems",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Foreign intervention was the main reason for the Nationalist victory in the Spanish Civil War.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: airlift, Condor, credit\n• Against: unity, army, Republican splits\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a schoolmaster in a town in Aragon, 2 August 1936. \"A lorry came from Barcelona with mattresses tied to its sides. By noon the priest had been shot, and the lorry had gone on. He taught me my letters. The committee is made up of men I know, and the barber, who is its chairman, wept, and has given orders that the church is to be used for storing wheat, so that there shall be some reason for its being empty.\"\nSource 2: From a speech by a trade union official broadcast on Barcelona radio, 5 August 1936. \"Comrades, justice yes, vengeance no. He who takes a man from his house by night with no order from the committees is no revolutionary, he is a murderer, and we shall treat him as one. The rebels shoot our people by the hundred in Seville. We do not need to learn from them.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the violence in Republican areas in the summer of 1936? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: private, shocked and sympathetic to the priest\n• Shows outsiders and local helplessness\n• Source 2: public condemnation proves that killings were known\n• Seeks good name\n• Blames rebels\n• Together: collapse of authority and anger at the coup, with attempts at control\n• Knowledge: nearly 7,000 clergy killed, uncontrolled groups, columns to Aragon, about 50,000 victims\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2G.2.3": {
+  "green": [
+   {
+    "q": "Outline two features of the \"New State\".",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• One leader\n• One party\n• Syndicates\n• Church\n• Censorship",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which women's lives were restricted.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Permission\n• Divorce\n• Work\n• School\n• Social service",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of autarky.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hunger\n• Black market\n• Rationing\n• Poor industry\n• Corruption",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps from isolation to acceptance between 1945 and 1956.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• UN ban\n• Perón\n• Cold War\n• Loan\n• Concordat\n• Pact of Madrid\n• UN seat",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why repression continued after the end of the Civil War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Revenge\n• Fear\n• Guerrillas\n• Control\n• Law of 1939",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Church supported Franco.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Killings of clergy\n• Education\n• Money\n• Values\n• Concordat",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Franco kept Spain out of the Second World War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Weakness\n• Hunger\n• British supplies\n• Hitler's terms\n• Morocco",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the USA made an agreement with Franco in 1953.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cold War\n• Bases\n• Korea\n• Anti-communism\n• Lobby",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Repression was the main reason why Franco remained in power in the years 1939 to 1956.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: executions, prisons\n• Against: Church, families, Cold War, exhaustion\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by a British businessman living in Málaga to the consul, January 1942. \"The ration for the week was a quarter litre of oil and some chick peas, which had been counted. I was offered a whole ham in the lobby of my hotel by a man in uniform. My maid's sister was fined two months' wages for carrying six eggs on the bus. There were carts in our street before dawn on three days this week, and they were not collecting refuse. The harbour is very quiet. The new arch is nearly finished.\"\nSource 2: From an article in a provincial newspaper of the Movement, October 1941. \"The housewife of the New Spain does not complain, she invents. With the skin of the orange, a little flour and a drop of oil she can serve an omelette without egg and without potato. The speculator, that enemy of the Fatherland, will be found and punished. Bread will be darker for some weeks, and more wholesome.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate living conditions in Spain in the 1940s? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: foreign eyewitness, no fear of censor\n• Shows hunger, deaths and corrupt officials\n• Source 2: controlled press, yet the recipe reveals lack of eggs, potatoes and good flour\n• Together: official cheerfulness and real famine\n• Knowledge: years of hunger, up to 200,000 extra deaths, estraperlo, autarky\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2G.2.4": {
+  "green": [
+   {
+    "q": "Outline two features of the \"Spanish miracle\".",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Growth\n• Tourism\n• Cars\n• Industry\n• Migration",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two groups that opposed the regime in the 1960s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Workers\n• Students\n• Priests\n• Catalans\n• Basques",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two main points of the constitution of 1978.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Monarchy\n• Parliament\n• Rights\n• Regions\n• No state religion",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps from dictatorship to democracy between 1975 and 1978.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Death\n• King\n• Suárez\n• Reform law\n• Referendum\n• Communists legal\n• Election\n• Pacts\n• Constitution",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the technocrats were brought into the government in 1957.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Crisis\n• Strikes\n• Falange failed\n• Skills\n• Opus Dei",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Church moved away from Franco.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Vatican Council\n• Young priests\n• Workers\n• Regions\n• Tarancón",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Franco named Juan Carlos as his successor in 1969.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Age\n• Don Juan\n• Education\n• Carrero Blanco\n• Continuity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Law for Political Reform was passed in 1976.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• King\n• Suárez\n• Pressure\n• Legal route\n• Cortes persuaded",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Economic change was the main reason for the end of dictatorship in Spain.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: towns, education, middle class\n• Against: king, Suárez, opposition, death\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by the parish priest of a fishing village on the Alicante coast to his bishop, August 1964. \"There were 900 souls here when I came, and last Sunday there were 6,000 bodies. I speak plainly, Your Grace, there was very little on them. The mayor has asked me not to mention the matter from the pulpit until October. I must add that the school has a roof. José, who mended nets, has eleven beds, and speaks of a second floor, and he has given the church a new bell with a German name on it.\"\nSource 2: From an interview given in 1999 by a woman who had been a chambermaid in the same village at the age of 17. \"We'd whisper about them, the Swedish ones. They carried their own bags. One left me a paperback and a lipstick, and I hid the book better. My father took every peseta that I earned. But I had seen the wage slip, you see, it was in my name. I'd never seen my name typed.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the effects of tourism on Spain in the 1960s? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: private letter to superior, moral alarm but admits benefits\n• Source 2: later memory, shows new ideas for women and limits at home\n• Together: money arrived with new values, and authorities chose the money\n• Knowledge: Fraga, 6 million visitors in 1960 and over 30 million by 1973, SEAT 600, husband's and father's authority\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2E.2.1": {
+  "green": [
+   {
+    "q": "Outline three features of East Germany under Ulbricht.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• SED rule\n• Planned economy\n• Collective farms\n• Stasi\n• Warsaw Pact member\n• Loss of people to the west",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the SED kept control of politics.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• National Front\n• Single list\n• Stasi\n• Party cells\n• Soviet troops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two economic problems of the GDR in the 1950s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Reparations\n• Few raw materials\n• Norms\n• Shortages\n• Lost workers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two demands made in the rising of June 1953.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lower norms\n• Free elections\n• Release of prisoners\n• Resignations\n• Unity",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Berlin Wall was built in 1961.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loss of skilled people\n• Economic crisis in the GDR\n• Ulbricht's pressure\n• Khrushchev's view of Kennedy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the rising of June 1953 failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Soviet tanks\n• No leaders or weapons\n• West did not act\n• Arrests\n• Some targets were cut",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the SED was formed in 1946.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rival SPD\n• Austria vote\n• Soviet aims\n• Pressure\n• Memory of 1933",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why farms were collectivised in the years 1952 to 1960.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ideology\n• Control\n• Food\n• Soviet model\n• Labour for industry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Soviet Union was the main reason for the survival of the GDR in the years 1949 to 1961.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1953, troops, Wall\n• Against: SED control, Stasi, some support\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a statement made to officials in West Berlin by a bricklayer aged 34, 19 June 1953. \"We were to do a tenth more for the same money, and marmalade had gone up. Our foreman read it out and folded the paper very small. Nobody gave an order. Somebody put down his trowel and it was quiet, and then we were in the street, and the women came out of the clothing works. By the ministry they were shouting for elections. I had only come about the norm.\"\nSource 2: From a report by the party secretary of an electrical factory in Halle to the district leadership, 20 June 1953. \"Agents and former fascists misled our colleagues. It must be admitted that 31 comrades also marched. The question of the norms was raised by workers of good character. I had twice written about the state of the canteen and the pay slips. The portrait in the entrance hall has been replaced.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the rising of June 1953? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: eyewitness, frank that he came for pay\n• Told to Western officials after fleeing\n• Source 2: official line of \"agents\", but admits members marched and real complaints\n• Self-defence\n• Together: economic anger that turned political\n• Knowledge: norms up 10 per cent, New Course of 9 June, over 700 places, Soviet tanks\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2E.2.2": {
+  "green": [
+   {
+    "q": "Outline two features of the New Economic System.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Profit\n• Bonuses\n• Managers\n• Science\n• Fewer targets",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the regime built support in the 1970s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Housing\n• Welfare\n• Goods\n• Sport\n• Recognition",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two results of the Basic Treaty for the GDR.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Recognition\n• UN\n• Missions\n• Visits\n• Money",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps by which the GDR won a place in the world between 1970 and 1985.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Erfurt\n• Transit\n• Basic Treaty\n• UN\n• Embassies\n• Helsinki\n• Olympics",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the East German regime seemed secure in the 1970s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wall\n• Stasi\n• Welfare\n• Recognition\n• West German money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Ulbricht was replaced by Honecker in 1971.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Brezhnev\n• Relations with West Germany\n• Economy\n• Age",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the New Economic System was introduced in 1963.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wall\n• Crisis of 1961\n• Waste\n• Soviet debate\n• Growth",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why sport was so important to the GDR.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prestige\n• Identity\n• Recognition\n• Socialism\n• Rivalry",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Honecker's leadership made the GDR stronger in the years 1971 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: recognition, welfare\n• Against: debt, Stasi, pollution\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by the director of a machine-tool works in Karl-Marx-Stadt to his ministry, November 1965. \"Since the plant may keep a part of its profit, the drawing office has become a lively place. Rejects are down from eleven in the hundred to six. I must again report that the new lathe stands idle for want of a part that is made in only one works, which has other instructions. My managers now know what things cost. They do not know what they will be permitted to do about it.\"\nSource 2: From an interview in 1994 with a woman who had been a storekeeper at a similar works in the 1960s. \"The bonus was real, it bought our washing machine. You began to see men sweep up screws. But everyone hoarded. I had four hundred metres of cable that was not on any list, and so had everybody else, and we swapped it, like boys with stamps.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the effects of the New Economic System on East German factories? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: inside knowledge, mixes success and complaint\n• Wants help from ministry, so stresses obstacles\n• Source 2: lively detail of incentives and hoarding\n• Memory after thirty years\n• Together: incentives worked, but shortages and central control remained\n• Knowledge: NES 1963, profit as a guide, cut back after December 1965, ESS\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2E.2.3": {
+  "green": [
+   {
+    "q": "Outline two features of life in East Germany.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Jobs and childcare for all\n• Cheap rents\n• Stasi\n• Shortages\n• Limits on travel",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the state supported working mothers.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Nurseries\n• Baby year\n• Paid leave\n• Housework day\n• Loans",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the FDJ and Pioneers influenced the young.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Camps\n• Uniform\n• Politics\n• Sport\n• Career chances",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three methods used to control people in the GDR.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Stasi\n• Informers\n• Censorship\n• Party\n• School\n• Border\n• Prison",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why housing was so important to Honecker.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shortage\n• Main Task\n• Families\n• Support\n• Workers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why so many East German women had paid jobs.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Labour shortage\n• Ideology\n• Nurseries\n• Income\n• Laws",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Protestant Church could act with some independence.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Members\n• Property\n• Western help\n• 1978\n• Image abroad",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the expulsion of Wolf Biermann in 1976 damaged the regime.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hopes of 1971\n• Petition\n• Artists left\n• West\n• Church concerts",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Social welfare did more than repression to keep the East German regime in power in the years 1961 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: homes, jobs, childcare\n• Against: Stasi, Wall, border\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a plan of measures drawn up by a Stasi district office against a member of a church peace group, 1982. \"1. The subject's bicycle is to be let down at irregular intervals. 2. Through a colleague it is to be hinted that she has been paid for her silence. 3. Her application for a telephone is to be lost. 4. The pictures in the flat are to be re-hung in a changed order during her absence. No arrest. Report every second Friday.\"\nSource 2: From an account by the same woman, who read her file in 1992. \"I had put the pictures down to my own nerves. I had gone to a doctor about the pictures. What I could not get over was the colleague, for I had a list in my mind of who it must be, and I had been cold to all of them for ten years, and it was none of these.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the work of the Stasi in the 1970s and 1980s? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: secret working document, so reliable on intentions and methods\n• Does not show the results\n• Source 2: victim's view and lasting harm\n• Written with later knowledge\n• Together: plan and effect of the same case, showing damage to trust\n• Knowledge: Zersetzung directive of 1976, Mielke, files opened from 1992, unofficial collaborators\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2E.2.4": {
+  "green": [
+   {
+    "q": "Outline two reasons why people left the GDR in 1989.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Travel\n• Living standards\n• Lack of freedom\n• Hungary\n• No hope of reform",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events of 1989 to 1990 that led to unification.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Hungary opened its border\n• Leipzig marches\n• Honecker fell\n• Wall opened\n• Election of March 1990\n• Currency union, then unity on 3 October",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two economic problems of the GDR in the 1980s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Debt\n• Old plant\n• Subsidies\n• Pollution\n• Shortages",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two opposition groups in the GDR by the end of 1989.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• New Forum\n• Democracy Now\n• Democratic Awakening\n• Peace groups\n• Church groups",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the East German state collapsed in 1989.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gorbachev\n• Economic decline and debt\n• Hungary\n• Peaceful protest\n• Old leadership\n• Mistake over the opening of the Wall",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Berlin Wall was opened on 9 November 1989.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Refugees\n• Protests\n• Travel law\n• Schabowski\n• Guards without orders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Soviet Union accepted a united Germany in NATO.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Weak economy\n• German loans\n• Bush\n• Troop limits\n• Gorbachev's outlook",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Christian Democrats won the East German election of March 1990.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Kohl\n• Deutschmark\n• Quick unity\n• SPD doubts\n• Opposition divided",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Honecker's own mistakes brought down the GDR.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: no reform, fortieth birthday\n• Against: debt, Gorbachev, protests\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a Leipzig bookseller, aged 41, 9 October 1989. \"They sent the day nursery children home at three. My boss said that the hospitals had been told to have blood ready. I went because of my son, who had been in the train to Hof with one bag. I had never in my life called out in the street, and I found that I didn't know how, it came out like a cough. Then there were so many of us that one could not have stopped walking. Nobody shot. We went round the Ring, and I was home by nine.\"\nSource 2: From a report by a Leipzig party official to the central leadership, 10 October 1989. \"About 70,000 persons took part, among them comrades. They are not, as was reported last week, mainly rowdies. The chief topics are travel, supplies, and that 'nobody talks to us'. The works militia did not all appear when they were called. We request guidance. We have been requesting guidance since Thursday.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the growth of protest in Leipzig in October 1989? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: personal, same day, shows fear and family reasons\n• One marcher\n• Source 2: secret internal report, admits scale and a leadership without answers\n• Together: ordinary people and a paralysed party\n• Knowledge: refugee trains through Dresden, New Forum, appeal for calm by six citizens, 9 October as turning point\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
  "39.2.1": {
   "green": [
    {

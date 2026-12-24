@@ -4,6 +4,1006 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
+ "2G.2.1": {
+  "name": "Spain, 1930–78: The Second Republic, 1930–36",
+  "questions": [
+   {
+    "q": "Outline two terms of the constitution of 1931.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "No state religion\nVotes for women\nSingle chamber\nRegions\nDivorce\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two changes made by the governments of 1933 to 1935.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Land\nWages\nAmnesty\nChurch pay\nCatalan powers\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two aims of the Popular Front in 1936.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Amnesty\nLand reform\nCatalan rights\nDefend Republic\nSchools\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events between January 1930 and April 1931.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Primo out\nBerenguer\nSan Sebastián\nJaca\nElections\nKing leaves\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who shaped Spanish politics in the years 1931 to 1936.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Azaña\nLargo Caballero\nGil Robles\nLerroux\nCalvo Sotelo\nMola\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three signs of growing violence in the years 1931 to 1936.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Convents\nSanjurjo\nCasas Viejas\nAsturias\nStreet killings\nCastillo\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why reform of the Church caused such anger.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Schools\nJesuits\nFaith\nBurnings\nProcessions\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why land reform made slow progress.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Law complex\nMoney\nLandowners\nOfficials\n1933 election\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why anarchists would not support the Republic.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No state\nRepression\nLand\nStrikes\nRival union\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Popular Front was formed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prisoners\n1933 defeat\nComintern\nAzaña\nElectoral law\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Spanish right was mainly responsible for the breakdown of democracy by July 1936.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: CEDA, plot\nAgainst: 1934, land seizures, killings\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Republic failed because its reforms were too slow.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: land, Casas Viejas\nAgainst: Church, right's fear, coup\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The rising of October 1934 made civil war certain.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: hatred, army\nAgainst: 1936 election, choices\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Religion divided Spain more than land did in the years 1931 to 1936.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Article 26, CEDA\nAgainst: south, seizures\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Popular Front government was to blame for the disorder of spring 1936.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: weak police, amnesty\nAgainst: Falange, plotters, landowners\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The strength of the forces of conservatism made reform in Spain impossible.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: army, Church, land\nAgainst: 1931 to 1933 gains, left divisions\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Gil Robles did more harm than Largo Caballero to the Second Republic.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: \"accidental\" view, 1934\nAgainst: revolution talk, rising\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Second Republic achieved much in the years 1931 to 1933.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: schools, votes, Catalonia\nAgainst: land, enemies, unrest\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a clerk at a bank in Madrid, 14 April 1931. \"No work after three. People were sitting on the roofs of the trams and singing, and nobody knew the words, so we sang the ones we did know. A soldier let my nephew hold his cap. I saw a man kiss a policeman. We have thrown out a king, and not one window is broken in the whole of the Calle de Alcalá. I looked.\"\nSource 2: From a letter by the superior of a convent school in Seville to her brother, a priest, 20 April 1931. \"The girls were sent home early and I had the shutters closed. In the square they were only dancing. The baker's boy, who is a good boy, had a red ribbon and told me that we should all be happy now. I said I had thought we were. The Bishop writes that we must respect the authority that exists. I notice that he does not say for how long.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate reactions to the proclamation of the Republic in April 1931? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: joy and peace, on the day\nA city clerk in favour\nSource 2: fear and doubt behind shutters, but admits no violence\nPrivate\nTogether: hope on one side and worry on the other from the first days\nKnowledge: town elections of 12 April, Alfonso's departure, church burnings of May 1931\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From an account by a miner's daughter who was fifteen in 1934, recorded in 1978. \"They gave out vouchers in place of money, and I got a pair of shoes for one, and was frightened to wear them. My father said that it would be the same all over Spain by Sunday. On Sunday there were aeroplanes. Then the Moors came up the valley road and we put out everything white that we had. I had to give the shoes back. There was no shop to give them back to.\"\nSource 2: From a dispatch by an officer of engineers with the relief column to army headquarters in Madrid, 14 October 1934. \"The rebels are well supplied with dynamite and use it with skill, being miners. The cathedral is damaged and the university library is burned. Several priests have been murdered. Discipline among the African units after the taking of houses leaves something to be desired. I ask that this last sentence be read by the Minister himself.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the nature of the rising in Asturias in October 1934? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: child's view, hopes and fear\nMemory after 44 years\nSource 2: professional report, lists rebel violence but also abuses by own side\nTogether: a brief workers' revolution and brutal repression\nKnowledge: Workers' Alliance, two weeks, between 1,500 and 2,000 dead, Franco's role\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2G.2.2": {
+  "name": "Spain, 1930–78: The Civil War, 1936–39",
+  "questions": [
+   {
+    "q": "Outline two reasons why Madrid was so important in 1936.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Capital\nSymbol\nGovernment\nIndustry\nWorld press\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two changes made by the social revolution in the Republican zone.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Collectives\nFactories\nCommittees\nChurches\nWomen\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of life in the Nationalist zone.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Religion\nArmy rule\nFood\nPurges\nParty\nCensorship\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three foreign countries and what each did during the war.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Germany\nItaly\nPortugal\nUSSR\nBritain\nFrance\nMexico\nUSA\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three leaders on both sides and the part that each played.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Franco\nMola\nQueipo de Llano\nAzaña\nCaballero\nNegrín\nIbárruri\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Franco became sole leader of the Nationalists.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "African army\nGerman aid\nSanjurjo's death\nToledo\nNo rival\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the communists gained influence in the Republic.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Soviet arms\nDiscipline\nMiddle class\nMadrid\nMay 1937\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the bombing of Guernica caused outrage around the world.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Civilians\nMarket day\nReporters\nDenial\nPicasso\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Republic had collapsed by March 1939.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ebro\nCatalonia lost\nHunger\nMunich\nCasado\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Divisions among the Republicans were the main reason for their defeat.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: May Days, Casado\nAgainst: arms, army, aid\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Non-intervention decided the result of the Spanish Civil War.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: arms embargo\nAgainst: Soviet arms, leadership\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Franco was a skilful war leader.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: unity, supplies, victory\nAgainst: slow, Toledo, Teruel\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The war transformed the position of Spanish women.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: jobs, ministers\nAgainst: front, Nationalist zone, 1939\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Terror was used in the same way by both sides in the years 1936 to 1939.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: killings, prisons\nAgainst: scale, orders, length\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Soviet help did more harm than good to the Republican cause.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: gold, splits\nAgainst: Madrid saved, only supplier\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Republic had lost the war by the end of 1937.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: north lost, May Days\nAgainst: Teruel, Ebro, Europe\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The International Brigades were more important as a symbol than as a fighting force.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: publicity\nAgainst: Madrid, Jarama\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Nationalist unity mattered more than Nationalist military strength.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: single party, command\nAgainst: Africa army, aircraft\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by an anarchist tram worker to his brother at the Aragon front, 9 May 1937. \"They came for the Telephone Exchange with three lorry loads of guards, and by evening there were paving stones up in every street that we had paved ourselves. I had a rifle and one clip. On the second night the wireless told us to go home, and it was our own people telling us. I drove the number 29 on Friday, with the holes in it. The guards who ride with me are polite. I do not think that it will last.\"\nSource 2: From a report by a communist organiser in Barcelona to the party's leaders, 8 May 1937. \"The uncontrolled elements have shown what they are. A state that is at war cannot have one telephone system for itself and another for a trade union which listens in to its President. We should not speak of victory yet. The transport workers obey us, but they do not look at us. Measures against the POUM can now be proposed.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the fighting between Republicans in Barcelona in May 1937? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: private, loyal but bitter\nShows surprise and leaders' call to stop\nSource 2: internal report, gives motive of state control and plans repression\nTogether: quarrel over power and revolution, with trust destroyed\nKnowledge: Telephone Exchange 3 May, about 400 to 500 dead, fall of Largo Caballero, POUM banned\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by the wife of a doctor in Burgos to her mother in Lisbon, November 1937. \"You would think it was peacetime. White bread, and the cafés full of officers. We all wear a little flag. I go on Tuesdays to the Social Aid kitchen, where the children say grace and then raise their arms, and one of them asked me if his father was allowed to come back now that he had learned it. I said that I would find out. Emilio told me not to find out.\"\nSource 2: From a proclamation by a military commander, posted in towns of Andalusia, August 1936. \"Those who declare a strike will be shot. Those who hide firearms will be shot. Those who hide the persons named in the lists will suffer the same penalty. Shops will open at the usual hours. Prices must not be raised. Long live Spain.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate conditions in the Nationalist zone during the war? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: private, comfortable woman, notices plenty and then fear\nSource 2: official order, proof of terror as policy and of concern for normal trade\nDoes not show how often it was used\nTogether: order and food on the surface, resting on terror\nKnowledge: Auxilio Social, purges of teachers, Queipo de Llano, 100,000 or more killed in this zone\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2G.2.3": {
+  "name": "Spain, 1930–78: Franco’s Dictatorship, 1938–56",
+  "questions": [
+   {
+    "q": "Outline two groups that made up the regime's \"families\".",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Army\nFalange\nChurch\nMonarchists\nCarlists\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which Franco helped Germany in the war.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Blue Division\nTungsten\nSubmarines\nAgents\nWorkers\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which the regime controlled ideas.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Censorship\nSchools\nChurch\nNewsreel\nLanguage bans\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three laws and agreements of the regime between 1938 and 1955.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Labour Charter\n1939 law\nCortes\nCharter of Spaniards\nSuccession\nConcordat\nPact\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three groups punished or watched after 1939.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Soldiers\nTeachers\nUnion members\nMasons\nRegional nationalists\nWidows\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three features of Spanish foreign policy in the years 1939 to 1956.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Axis\nHendaye\nBlue Division\nNeutrality\nIsolation\nUSA\nMorocco\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the policy of autarky was adopted.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Nationalism\nWar in Europe\nFascist model\nArmy\nControl\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Falange lost influence after 1942.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Allies\nSerrano Suñer\nArmy\nChurch\nImage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why opposition to Franco was weak in the 1940s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prison\nExile\nHunger\nDivisions\nAllies did nothing\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why education was so important to the regime.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Church\nValues\nPurge\nGirls and boys\nNation\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Cold War saved Franco's regime.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: bases, loans, UN\nAgainst: repression, no opposition, earlier survival\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Church was the most important support of Franco's regime in the years 1938 to 1956.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: schools, Concordat\nAgainst: army, Falange\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Autarky was a complete failure.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: hunger, waste\nAgainst: INI, dams, later growth\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Franco was more a conservative general than a fascist leader.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Church, army\nAgainst: party, salute, Axis\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Women lost more than any other group in the early years of Franco's rule.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: law, work\nAgainst: prisoners, regions, workers\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Franco's foreign policy in the years 1939 to 1956 was a success.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: neutrality, 1953\nAgainst: isolation, no Marshall Aid, Morocco\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Franco's policy of dividing his supporters explains his long rule.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: families, reshuffles\nAgainst: terror, fear of war\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Spain had hardly changed between 1939 and 1956.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: poverty, one-man rule\nAgainst: end of rationing, USA, students\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter smuggled out of a women's prison in Madrid, May 1940. \"We are fourteen in a cell for two, and turn over at night by command. Paquita teaches us geography from memory. They read the list at the gate after the evening prayers and those who are on it give away their combs. Tell Mother that I sleep well. Do not tell her about the combs. There is a baby here born in March, and it has been given a number by mistake.\"\nSource 2: From an official regulation on the reduction of sentences by work, 1939. \"The prisoner has both the right and the duty to work. For each two days of labour one day of the sentence will be removed. Of the wage, a part will go to the family and the rest to the State for his keep. The labour of the prisoner is payment for physical and moral damage. The chaplain will report on progress.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the treatment of political prisoners after the Civil War? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: secret, so free of censorship\nIntimate detail of crowding, solidarity and executions\nOne prison\nSource 2: states ideas and rules, not practice\nTogether: law of \"redemption\" beside fear of death\nKnowledge: about 270,000 prisoners in 1940, military courts, Valley of the Fallen\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a manual for instructors of the Women's Section, 1943. \"The girl should be taught that her strength is in giving way. Sewing trains the patience. Gymnastics are permitted, in the proper costume and not before the windows. She is not to be told that she is less intelligent. She is to be told that it is not the point.\"\nSource 2: From an interview of 1986 with a woman from Zaragoza, born in 1922. \"I did my six months of social service, or else there was no passport and no post. I learned eleven ways to fold a napkin. But I'll tell you something, that was the first time I had slept away from home, and the instructor had a motor cycle. She used to say, 'Obey your husbands, girls,' and off she would go to Huesca on her own.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the ideas about women's role in Franco's Spain? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: official and private guidance, blunt about aims\nSource 2: memory after 40 years, humorous, shows gap between message and example\nTogether: strict ideal, less simple experience\nKnowledge: Pilar Primo de Rivera, compulsory service, husband's permission, end of divorce\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2G.2.4": {
+  "name": "Spain, 1930–78: Dictatorship and Democracy, 1956–78",
+  "questions": [
+   {
+    "q": "Outline two terms of the Stabilisation Plan of 1959.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Devaluation\nCuts\nTrade\nInvestment\nIMF\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why Franco's plans for the succession went wrong.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Carrero Blanco\nKing\nIllness\nDivisions\nSociety\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two problems that faced Suárez in 1976 to 1977.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Army\nETA\nInflation\nStrikes\nFar right\nCommunists\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events that weakened the regime between 1962 and 1975.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Strikes\nMunich\nStudents\nBurgos\nMatesa\nCarrero Blanco\nIllness\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people involved in the transition to democracy.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Juan Carlos\nSuárez\nCarrillo\nGonzález\nFraga\nTarancón\nTorcuato Fernández-Miranda\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three social changes in Spain between 1956 and 1975.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Cities\nEmigration\nTV\nCars\nTourists\nUniversities\nWomen's work\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why ETA turned to violence.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Language ban\nRepression\nYouth\nOther movements\nFailure of old party\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the \"Spanish miracle\" did not benefit everyone.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "South\nEmigrants\nHousing\nWages\nServices\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Communist Party was made legal in 1977.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Elections\nCarrillo\nAtocha\nFuneral calm\nSecret talks\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the constitution of 1978 won such wide support.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Consensus\nSeven drafters\nRights\nRegions\nMemory of war\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"King Juan Carlos was the main reason for the success of the transition to democracy.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Suárez, army\nAgainst: opposition, society, parties\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Opposition to Franco achieved little in the years 1956 to 1975.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: died in office\nAgainst: strikes, Church, isolation of regime\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The technocrats saved Franco's regime.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: growth, 1959\nAgainst: new society, scandals\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The assassination of Carrero Blanco was the turning point in the end of the dictatorship.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no heir to regime\nAgainst: Franco's death, 1976 law\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Regional nationalism was the greatest problem for the Spanish state in the years 1956 to 1978.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ETA, Catalonia\nAgainst: workers, economy, army\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Catholic Church did more to weaken than to support Franco in the years 1956 to 1975.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Tarancón, priests\nAgainst: Concordat, Opus Dei\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Fear of another civil war was the main reason for compromise in the years 1975 to 1978.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: pact of forgetting\nAgainst: leaders, Europe, voters\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Spain was already a modern society when Franco died.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: cities, cars, schools\nAgainst: laws on women, censorship\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a hospital porter in Madrid, 21 November 1975. \"The queue went by the bottom of our road, it was four across and it didn't seem to end. Some saluted when they were still a kilometre off. My father sat with the shutters down and a bottle that he had kept since 1939, and when it came to it he couldn't get the cork out, and then he didn't want to. He said, 'In his bed. In his bed.' I went on shift at ten. We were told to be sad.\"\nSource 2: From a letter by a widow in Valladolid to her daughter in Geneva, 25 November 1975. \"I queued for eleven hours with your aunt and I'm not ashamed of it. I am not saying that all of it was good. But I was nine in 1936 and I know what I saw in the road, and since he came I have not seen it. Now they say that the young man will do well. He looked frightened. I lit one for him also. Do you think that you will come home?\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate attitudes to the death of Franco in November 1975? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: private, son of a defeated family\nMixes bitterness and emptiness\nSource 2: private, a supporter who values peace and accepts faults\nTogether: division, memory of war and shared uncertainty\nKnowledge: long illness, hundreds of thousands filed past, Juan Carlos sworn in 22 November, emigrants\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a private note by an infantry colonel to a former classmate, 12 April 1977. \"On Saturday, when we were all at the coast, he did it. By the wireless! Some of the old gentlemen have asked me what I intend to do. I intend to have breakfast. I took an oath to the King, he is my commander, and he telephoned to people. But I tell you that if they carry that flag of theirs past my barracks I shall have the windows closed.\"\nSource 2: From an account by a member of the Communist Party in Madrid, a printer, written in 1980. \"We drove about hooting until the battery was dead. At the meeting we were told that there would be the red and yellow flag on the platform from now on. My mother got up and left. She'd had two brothers under the other one. She came back the next week with a cushion, because the chairs were hard, and sat through it all, and that was how we did it, if you want to know.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the risks of the transition in the spring of 1977? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: private, shows anger in the army but loyalty to the king\nSource 2: written soon after, proud but honest about painful compromise\nTogether: both sides gave up something, and peace was not certain\nKnowledge: party made legal 9 April 1977, navy minister resigned, Atocha murders in January, election of 15 June\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2E.2.1": {
+  "name": "The German Democratic Republic: Communist Rule, 1949–61",
+  "questions": [
+   {
+    "q": "Outline two reasons why people left East Germany before 1961.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Higher wages in the West\nCollective farms\nLack of freedom\nShortages\nFamily in the West\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the Berlin Wall on East Germany.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loss of workers stopped\nEconomy steadier\nFamilies split\nHarm to its image\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two institutions of the GDR in 1949.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Volkskammer\nPresident\nCouncil of Ministers\nNational Front\nSED Politburo\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of the first Five-Year Plan.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Steel\nEnergy\nState ownership\nTargets\nFew consumer goods\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three steps in the creation of the GDR between 1945 and 1950.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Zone\nLand reform\nSED\nPeople's Congress\nOctober 1949\nStasi\nUlbricht\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three groups that lost from communist rule by 1961.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Landowners\nFarmers\nTraders\nSocial Democrats\nChurch\nCritics\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events of the years 1952 to 1961.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Building socialism\nBorder closed\nRising\nWarsaw Pact\nArmy\nCollectives\nWall\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Ulbricht kept power after June 1953.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Moscow\nBeria's fall\nRivals purged\nParty machine\nStasi\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the economy of the GDR struggled in the 1950s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Reparations\nRaw materials\nPlans\nEmigration\nNo Marshall Aid\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why elections in the GDR gave no real choice.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Single list\nNational Front\nOpen voting\nPressure\nSeats fixed\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the closing of the inner German border in 1952 did not stop people from leaving.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Berlin\nTrains\nFour powers\nPull of West\nPressure\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The rising of June 1953 was the most serious crisis for the GDR in the years 1949 to 1961.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: scale, tanks\nAgainst: flight, 1961\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"By 1961 the SED had failed to win the support of the people.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1953, flight\nAgainst: careers, welfare, belief\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Ulbricht's policies did more harm than good to the GDR in the years 1949 to 1961.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: norms, collectives\nAgainst: stability, industry\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The GDR was a Soviet creation with no life of its own in the years 1949 to 1961.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: zone, troops\nAgainst: German communists, Ulbricht's pressure\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic problems were the main reason why so many people left the GDR before 1961.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: wages, goods\nAgainst: freedom, family, collectives\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The building of the Wall was a defeat for communism in Germany.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: propaganda, prison\nAgainst: stability, economy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Stasi was the most important means of control in the GDR in the years 1950 to 1961.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: arrests, fear\nAgainst: party, elections, Red Army\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a farmer's wife near Magdeburg to her sister in Hanover, March 1960. \"The brigade came on nine evenings running, five men and a loudspeaker. On the last one they played a waltz between the slogans. They sat in the kitchen until one. Heinz signed because of the cow, she was calving and he could not get out to her. The Webers' house is dark, and the beds are made. They have left us the dog.\"\nSource 2: From an article in a district newspaper of the SED, April 1960. \"With flags and music our villagers have taken the step from 'I' to 'we'. Each farmer signed of his own free will after thorough and friendly conversation. The fields of those who have left us will be worked by all. The delivery of tractors, of which there are still too few, will follow.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the ways in which collective farms were set up in 1960? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: private, precise, shows pressure and flight\nMay be careful since letters were opened\nSource 2: propaganda, yet admits leavers and few tractors\nTogether: \"free will\" meant visits night after night\nKnowledge: \"socialist spring\" of 1960, about 85 per cent of land, food shortages, refugees\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From the diary of a nurse in East Berlin, 13 August 1961. \"No S-Bahn. A crowd at the wire, and it was not angry, it was more like people who have missed a train. A young policeman would not look at anyone. My shift is in Wedding, over there, and I stood with my sandwiches. I went home and ironed my uniform.\"\nSource 2: From a Stasi report on opinion in an East Berlin machine works, 18 August 1961. \"The measures are understood by the majority. Several workers state that it should have been done earlier, since the 'border crossers' earned Western money and bought up our goods. Others are silent. In the foundry it was asked when one might visit one's mother. The questioner is known to us.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reactions of East Germans to the building of the Berlin Wall? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: personal, at the time, shock and loss\nOne woman with a job in the West\nSource 2: secret report meant to inform leaders, so some truth, but people spoke with care\nTogether: shock, some approval, much silence\nKnowledge: about 50,000 border crossers, 2.7 million had left since 1949, little open protest\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2E.2.2": {
+  "name": "The German Democratic Republic: The East German State, 1961–85",
+  "questions": [
+   {
+    "q": "Explain why East Germany seemed secure in the 1970s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Wall\nRecognition\nHonecker's housing and consumer policy\nLoans from the West\nStasi\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of Ostpolitik.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Treaties with Moscow and Warsaw\nFour Power Agreement on Berlin, 1971\nBasic Treaty\nMore visits\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two aims of the Economic System of Socialism.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Electronics\nChemicals\nCatch West\nScience\nAutomation\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which the GDR marked itself off from West Germany.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Citizenship\nConstitution\nFlag\nAnti-fascism\nSport\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two links between the GDR and the Soviet Union.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Troops\nOil\nCOMECON\nWarsaw Pact\nTreaties\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three changes made by Honecker after 1971.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Main Task\nHousing\nWages\nNationalised firms\nTreaties\nConstitution\nLoans\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people important in relations between the two German states.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Brandt\nStoph\nBahr\nHonecker\nSchmidt\nStrauss\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the GDR agreed to the Basic Treaty of 1972.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Recognition\nMoscow\nMoney\nUN\nEqual status\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the GDR ran up debts in the West.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Imports\nWelfare\nOil\nPoor exports\nInterest\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the GDR was important to the Soviet Union.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Border\nTroops\nIndustry\nUranium\nSymbol\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Ostpolitik did more to help the GDR than to weaken it.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: recognition, loans\nAgainst: visits, hopes, Helsinki\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The GDR's economy was a success in the years 1961 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: best in bloc, homes\nAgainst: debt, quality, pollution\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Ulbricht was a more successful leader than Honecker.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: NES, state built\nAgainst: 1953, shortages, no recognition\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Wall was the most important reason for the stability of the GDR in the years 1961 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no exit\nAgainst: welfare, Stasi, recognition, USSR\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The GDR remained completely dependent on the Soviet Union in the years 1961 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: troops, oil\nAgainst: Bonn loans, own policies\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Attempts to create a separate East German identity failed.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Western TV, exit requests\nAgainst: sport, welfare, pride\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"International recognition was Honecker's greatest success.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: UN, embassies\nAgainst: housing, stability\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic reform failed because the party would not give up control.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1965, planners\nAgainst: oil, raw materials, technology\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a Stasi officer's report on events in Erfurt, 19 March 1970. \"At about 09.45 the cordon at the station square gave way. Some 1,500 persons ran to the hotel. The first name of the West German guest was called, and it was made clear that ours was not meant, although he has the same one. Reliable comrades, brought in with banners, arrived after the guest had come to the window.\"\nSource 2: From a letter by a retired teacher in Erfurt to a cousin in Kassel, April 1970. \"I was only out for rolls. He came to the window and did very little, he lowered his hands as you would to a class. I think he was afraid for us. People have been spoken to since. I have the rolls still, in a manner of speaking, I mean that I have not thrown away the bag.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of Willy Brandt's visit to Erfurt in March 1970? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: secret and factual, admits failure of planning\nWriter has reason to blame others\nSource 2: moving eyewitness\nCautious, since letters were read\nTogether: sudden warmth, and fear of what followed\nKnowledge: first meeting of leaders of the two states, Willi Stoph, Ostpolitik, Basic Treaty 1972\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From an instruction to coaches at a sports school for children, marked confidential, 1975. \"Selection at the age of nine is to be by measurement and not by enthusiasm. The 'supporting means' are to be given out by the doctor and swallowed in the presence of the coach. Questions by the girls are to be answered with the word 'vitamins'. Parents need not be troubled.\"\nSource 2: From a speech at the welcome home of the Olympic team in East Berlin, 1976. \"Our golden girls and boys have shown the world what young people can do where sport belongs to all. No talent is lost with us because a father is poor. Behind each medal stand the coach, the works club and the whole Republic.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for East German success in sport? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: secret, so honest about drugs and lies to children\nOne school's rules\nSource 2: public propaganda, but a wide talent search was real\nTogether: organisation, funding and hidden harm\nKnowledge: State Plan 14.25 of 1974, 40 gold medals in Montreal, later trials and compensation\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2E.2.3": {
+  "name": "The German Democratic Republic: Life in East Germany, 1949–85",
+  "questions": [
+   {
+    "q": "Outline two features of daily life in East Germany in the 1970s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cheap rent\nChildcare\nStasi\nWestern television\nQueues for cars\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which the Stasi controlled people.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "About 90,000 staff and more informers\nOpened letters and tapped phones\nFiles on millions\nThreats to jobs and families\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of schools in the GDR.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ten years\nWork days\nMarxism\nRussian\nFDJ\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which people found private freedom in the GDR.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Gardens\nWestern TV\nJokes\nChurch\nFriends\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three aspects of life that were better or worse in the GDR than in West Germany.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Rents\nChildcare\nJobs\nCars\nTravel\nFree speech\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three dates in the social history of the GDR.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "FDJ 1946\nStasi 1950\nJugendweihe 1954\nBeat ban 1965\nAbortion 1972\nBiermann 1976\nChurch 1978\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Jugendweihe caused conflict with the churches.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rival to confirmation\nAtheism\nPressure\nCareers\nNumbers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Stasi used so many informers.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear\nControl\nPrevention\nHelsinki\nSuspicion\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the regime could not stop people from watching Western television.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Signals\nAerials\nFailed campaign\nDemand\nHonecker\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why independent peace groups grew in the early 1980s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Missiles\nSchool training\nChurch\nWest\nYouth\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The people of East Germany gained nothing from communist rule in the years 1949 to 1989.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no freedom\nAgainst: jobs, homes, childcare\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Women were the main winners from social policy in the GDR.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: work, nurseries, law\nAgainst: double burden, few leaders\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Stasi controlled every part of life in the GDR in the years 1950 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: files, informers\nAgainst: private life, Church, jokes\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The regime failed to win over the young in the years 1949 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: beat music, jeans, exits\nAgainst: FDJ, festivals, chances\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Protestant Church did more to support the regime than to challenge it in the years 1949 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1978, \"church in socialism\"\nAgainst: peace groups, shelter\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Contact with Western culture was the greatest danger to the East German regime in the years 1961 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: TV, music\nAgainst: debt, lack of travel\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Education was the regime's most successful policy in the years 1949 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ten years, skills, workers' children\nAgainst: politics, loyalty\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Life in the GDR improved steadily in the years 1949 to 1985.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: goods, homes, pensions\nAgainst: pollution, waiting, control\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an interview in an East Berlin women's magazine with a tram driver and mother of two, 1979. \"Warm water out of the wall! I ran it for no reason on the first evening. The nursery is downstairs and the rent is less than we spend on the children's shoes. There is as yet no path, so one keeps a second pair of shoes at the tram stop. We planted eleven birches with the house community. Nine have taken.\"\nSource 2: From a petition to the housing office signed by 34 tenants of the same estate, February 1980. \"The lift has worked on 19 days since October. The shop promised for May 1979 is a hole with water in it, in which children play. We have done our hours of voluntary work. If there is no reply by 1 March we shall unfortunately be prevented from taking part in the election.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the experience of moving into new housing estates in the GDR? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: published, so chosen to praise, but detail is lively and hints at mud\nSource 2: private complaint with facts\nThreat not to vote shows how people could press the state\nTogether: real gains and poor finish\nKnowledge: Marzahn, 1973 programme, very low rents, Eingaben\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a report by a school head to the local education office after a march by beat music fans in Leipzig, November 1965. \"Four pupils of class 10 were present. They say that they went 'to look'. They have since had their hair cut at a police station. Three expressed regret. The fourth asked where in Marx it says how long hair may be, and could not be given an answer at once by the history teacher.\"\nSource 2: From guidance for FDJ youth clubs, 1974. \"Dance music is a need of our young people and is to be met. Sixty of each hundred titles must come from the GDR or friendly countries. The disc jockey needs a licence. English words are not in themselves harmful, but the club leader should find out what they mean.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the attitude of the regime to young people's music? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: official, shows force and the head's awkwardness\nSource 2: rules meant for use, softer but controlling\nTogether: change from open attack to managed tolerance\nKnowledge: Leipzig protest of October 1965, 11th Plenum, 1973 youth festival, 60/40 rule\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2E.2.4": {
+  "name": "The German Democratic Republic: Collapse and Unity, 1985–90",
+  "questions": [
+   {
+    "q": "Outline three effects of unification on eastern Germany.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Free elections\nDeutschmark\nFactory closures\nUnemployment\nMoney for roads and towns\nFeeling of being taken over\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two points in Kohl's Ten-Point Plan.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Aid\nTravel\nFree elections\nTreaty community\nFederation\nEurope\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why the GDR's leaders lost control.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Age\nGorbachev\nDebt\nRefugees\nProtests\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three dates from May 1989 to October 1990.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Hungary\nPrague\nLeipzig\nHonecker out\nWall\nTen Points\nFree election\nDeutschmark\nTwo Plus Four\nUnity\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why events in Hungary were so important in 1989.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fence\nOpen border\nHolidays\nMoscow silent\nExample\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the four powers had a say in reunification.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "1945\nRights in Berlin\nTroops\nBorders\nNo peace treaty\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Kohl wanted unity to happen quickly.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Refugees\nGorbachev's position\nElection\nGDR collapse\nAllies' doubts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Gorbachev did more than Kohl to bring about the reunification of Germany.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no force, NATO, troops\nAgainst: Ten Points, currency, election\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The economic weakness of the GDR was the main reason for its collapse.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: debt, goods\nAgainst: freedom, Hungary, Gorbachev, leaders\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The opening of the Wall made reunification certain.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: crowds, refugees, borders gone\nAgainst: Modrow, New Forum, Allies\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The opposition groups in the GDR were the losers of 1989 to 1990.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: March vote, no third way\nAgainst: Stasi ended, freedom, files\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Reunification came too fast.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: jobs, exchange rate\nAgainst: refugees, Moscow, voters' wishes\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two groups that opposed the regime in East Germany in the 1980s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Churches\nPeace groups\nEnvironmental groups\nPeople asking to leave\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the GDR collapsed so quickly.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Hungary's border\nDebts\nNo Soviet help\nOld leaders\nLeipzig\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Gorbachev was the main reason for the collapse of communist rule in the GDR.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: no force, example\nAgainst: people, debt, Hungary\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Protestant Church played the most important part in the peaceful revolution of 1989.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prayers, shelter, calm\nAgainst: New Forum, refugees, crowds\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Reunification was certain once the Wall had been opened.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: flight, collapse\nAgainst: Moscow, Modrow, Round Table\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The refugees did more than the marchers to bring down the GDR.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Hungary, Prague\nAgainst: Leipzig, Berlin 4 November\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From notes made by an officer of the border troops at a Berlin crossing point, 9 to 10 November 1989. \"19.40 first persons, polite, ask whether it is now. 20.30 several hundred. Telephoned. Told to send them home. 21.20 let out the loudest, stamp across the photograph. 22.45 cannot see the end of the street. Telephoned. No one there who can decide. 23.30 barrier up. Stamped nothing. A woman gave me a banana to hold, and did not come back for it.\"\nSource 2: From a letter by a West Berlin bus driver to his daughter in Bremen, 12 November 1989. \"They were on the top deck in their nightclothes. One asked me for a ticket, and I said not tonight. An old man wanted to see whether a certain shoe shop was still at a certain corner. It is a bank. He was quite satisfied. He said he only wanted to know, and would I take him back to the crossing, as he had not turned off the stove.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the opening of the Berlin Wall on 9 November 1989? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: minute by minute, shows confusion and no orders\nWritten by a man who had to justify himself\nSource 2: warm and personal, shows joy and that many meant to go home\nTogether: decision made by crowds and junior officers\nKnowledge: press conference mistake that evening, new travel rules, pressure since October\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a leaflet by a citizens' group in Rostock, February 1990. \"We did not take the keys from the old masters in order to hand them to new ones. A country is not a used car. Let us first repair what is ours, open the files, clean the river, and then go to our neighbours upright and through the front door. Vote for those who marched when it was cold.\"\nSource 2: From an interview with a crane driver at the shipyard in Rostock, West German radio, March 1990. \"I've got nothing against them, they were brave. But they talk till midnight. I'm forty-six. I've been waiting for a repaired country since I was in short trousers. If the mark comes we stay, and if it doesn't my lad's off on the Monday. I'll vote for the one who's got the money, and I'm not proud of it, you can leave that in.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate hopes and fears of East Germans before the election of March 1990? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: campaign text by activists, idealistic, minority view\nSource 2: worker's frank reasons\nOne voice, chosen by a Western station\nTogether: gap between activists and many voters\nKnowledge: Alliance for Germany 48 per cent, Alliance 90 about 3 per cent, currency union 1 July\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
  "39.2.1": {
   "name": "Mass Media and Social Change in Britain: The Changing Role and Status of Women",
   "questions": [
