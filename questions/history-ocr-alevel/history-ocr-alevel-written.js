@@ -14356,6 +14356,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y305.1": {
+  "green": [
+   {
+    "q": "Outline two reasons why the Renaissance began in Italy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trade\n• Cities\n• Ruins\n• Patrons\n• Rivalry",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Renaissance painting.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Perspective\n• Nature\n• Anatomy\n• Classics\n• Emotion",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the northern Renaissance.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Oil\n• Detail\n• Faith\n• Prints\n• Erasmus",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three centres of the Renaissance.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Florence\n• Rome\n• Venice\n• Urbino\n• Milan\n• Bruges\n• Nuremberg\n• Fontainebleau",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why humanism developed in the Italian city states.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lawyers\n• Trade\n• Republic\n• Manuscripts\n• Schools",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why wealthy people paid for works of art.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Piety\n• Fame\n• Family\n• Taste\n• Power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why printing was important to the Renaissance.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Accuracy\n• Spread\n• Vernacular\n• Images",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the art of northern Europe differed from that of Italy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oil\n• Light\n• Gothic\n• Devotion\n• Patrons",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Renaissance was more a continuation of the medieval world than a new beginning in the years c.1400 to c.1600.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: religion, guilds, Gothic, universities\n• Against: perspective, humanism, print, status of artists\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Wealth was the most important reason for the development of the Renaissance in the years c.1400 to c.1600.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: trade, banking, courts\n• Against: humanism, rivalry, classical past, print, individuals\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y305.2": {
+  "green": [
+   {
+    "q": "Outline two contributions of the Medici to the Renaissance.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Churches\n• Library\n• Ficino\n• Artists\n• Prestige",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two achievements of Leonardo da Vinci.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Painting\n• Anatomy\n• Machines\n• Drawing\n• Court life",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two contributions of Erasmus to the northern Renaissance.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bible\n• Satire\n• Education\n• Letters\n• Print",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three patrons of Renaissance art.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Cosimo\n• Lorenzo\n• Montefeltro\n• Sforza\n• Julius II\n• Francis I\n• Isabella d'Este",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Federico da Montefeltro was admired by his contemporaries.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Soldier\n• Library\n• Palace\n• Justice\n• Courtesy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Julius II employed so many great artists.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rome\n• Papacy\n• Tomb\n• Ruins\n• Fame",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Machiavelli's The Prince caused such controversy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Morality\n• Religion\n• Power\n• Medici\n• Realism",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Albrecht Dürer was important to art in northern Europe.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prints\n• Italy\n• Theory\n• Portraits\n• Fame",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Patrons were more important than artists in the development of the Renaissance in the years c.1400 to c.1600.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Medici, Julius II, Francis I\n• Against: Brunelleschi, Leonardo, Dürer\n• Workshops\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The contribution of Italians to the Renaissance far outweighed that of northern Europeans in the years c.1400 to c.1600.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Florence, Rome\n• Against: van Eyck, Erasmus, Dürer, printing\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y305.3": {
+  "green": [
+   {
+    "q": "Outline two ways in which popes supported the Renaissance.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Building\n• Painting\n• Library\n• Music\n• Scholars",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two criticisms of the clergy in the period.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Wealth\n• Ignorance\n• Absence\n• Morals\n• Politics",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Council of Florence.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Greeks\n• Plato\n• Books\n• Union\n• Medici",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three churchmen linked with the Renaissance.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Nicholas V\n• Pius II\n• Sixtus IV\n• Julius II\n• Leo X\n• Bessarion\n• Cisneros\n• Colet",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Renaissance popes spent so much on art.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rome\n• Authority\n• God\n• Family\n• Rivals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Church in Italy was criticised.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wealth\n• Alexander VI\n• War\n• Offices\n• Friars",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why humanist scholarship was important for religion.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Greek\n• Valla\n• Erasmus\n• Errors\n• Education",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why church music changed during the sixteenth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trent\n• Words\n• Venice\n• Printing\n• Emotion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The papacy did more than any other institution to encourage the Renaissance in the years c.1400 to c.1600.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Nicholas V, Julius II, music\n• Against: courts, republics, guilds, universities\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Renaissance did more to weaken than to strengthen the Christian Church in the years c.1400 to c.1600.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Weaken: criticism, worldliness, indulgences\n• Strengthen: art, learning, music, Christian humanism\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y305.4": {
+  "green": [
+   {
+    "q": "Outline two features of condottieri.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Contract\n• Pay\n• Captains\n• Loyalty\n• Fame",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two changes in warfare in the period.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Guns\n• Pikes\n• Forts\n• Size\n• Cost",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the Italian Wars on Italy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Medici\n• Rome\n• Spain\n• Money\n• Artists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three battles, sieges or treaties of the Italian Wars.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Fornovo\n• Agnadello\n• Ravenna\n• Marignano\n• Pavia\n• Sack of Rome\n• Cambrai\n• Cateau-Cambrésis",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the French invasion of 1494 had such an impact on Italy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Guns\n• Speed\n• Medici\n• Naples\n• Division",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Machiavelli disliked mercenaries.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loyalty\n• Cost\n• Pisa\n• Rome\n• Citizens",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why military architecture changed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cannon\n• Angles\n• Earth\n• Engineers\n• Sieges",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Sack of Rome was important for the arts.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Flight\n• Loss\n• Venice\n• France\n• Mood",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"War did more to spread than to destroy the Renaissance in the years c.1400 to c.1600.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Spread: French kings, artists move, prints\n• Destroy: Sack of Rome, Milan, patrons\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The French invasion of 1494 was the most important turning point in the development of the Renaissance.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Medici, politics, spread\n• Against: 1450 printing, 1453, 1527, Trent\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y305.5": {
+  "green": [
+   {
+    "q": "Outline two conditions that encouraged the Renaissance in Venice.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Wealth\n• Stability\n• East\n• Patrons\n• Print",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Venetian painting.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Colour\n• Light\n• Oil\n• Landscape\n• Portraits",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Venetian government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Doge\n• Great Council\n• Ten\n• Senate\n• Nobles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the Venetian Renaissance.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Bellini\n• Giorgione\n• Titian\n• Tintoretto\n• Veronese\n• Aldus\n• Sansovino\n• Palladio",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Venice became a centre of printing.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Paper\n• Scholars\n• Freedom\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Doge was important to the culture of Venice.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ceremony\n• Palace\n• Tombs\n• Portraits\n• Myth",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the fall of Constantinople mattered to Venice.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Greeks\n• Books\n• War\n• Pride",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the scuole paid for works of art.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• Status\n• Rivalry\n• Charity\n• Members",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Venetian art was the voice of the state. In the Doge's Palace the city sat among the gods, crowned by Victory with Justice at her side. Lost battles were painted as if they had been won. Titian and Veronese were paid to make foreign visitors believe that Venice would last for ever, and they did their work so well that we half believe it still.\nPassage B: Most paintings in Venice were never meant for ambassadors. They hung over altars, in the halls of tailors and goldsmiths and in bedrooms. Tintoretto gave thirty years to one brotherhood because he believed in what he painted. Religion, family pride and simple delight in colour did more for art in Venice than any council of state.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the myth of Venice and its art",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: state propaganda\n• Support: Doge's Palace, Lepanto pictures, ceremonies\n• Passage B: private and religious patronage\n• Support: San Rocco, Frari, portraits\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Trade was the main reason for the development of the Renaissance in Venice.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: wealth, east, pigments, print\n• Against: government, scuole, war, artists\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y305.6": {
+  "green": [
+   {
+    "q": "Outline two themes of Savonarola's preaching.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Sin\n• Prophecy\n• Church\n• Poor\n• Tyranny",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the fall of Piero de' Medici.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• French\n• Forts\n• Arrogance\n• Bank\n• Rivals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms made in Florence between 1494 and 1498.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Great Council\n• Morals\n• Tax\n• Loans\n• Festivals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in Savonarola's career in Florence.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• San Marco\n• French entry\n• Great Council\n• Bonfire\n• Excommunication\n• Trial by fire\n• Execution",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Savonarola became so influential in 1494.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prophecy\n• Medici\n• Fear\n• Preaching\n• Charles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Bonfire of the Vanities was held.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Carnival\n• Sin\n• Youth\n• Purity\n• Symbol",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Alexander VI opposed Savonarola.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Criticism\n• France\n• League\n• Disobedience\n• Authority",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Savonarola lost support by 1498.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hunger\n• Pisa\n• Pope\n• Factions\n• Fire",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Savonarola declared war on the Renaissance. He mocked those who found more in Plato than in St Paul, and told painters that they dressed the Virgin like a woman of the streets. In 1497 and again in 1498 pictures, books and lutes went into the flames in the very square that had seen the triumphs of the Medici. The laughing city of Lorenzo fell silent.\nPassage B: The friar of San Marco was no enemy of beauty. He lived among the frescoes of Fra Angelico, saved the Medici library from being broken up and was admired by Pico and by Botticelli. He asked for an art that spoke to simple people about God. Michelangelo said in old age that he could still hear his voice.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Savonarola and the Renaissance",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: enemy of the Renaissance\n• Support: bonfires, attacks on nudity\n• Passage B: supporter of a Christian art\n• Support: San Marco library, Pico, Botticelli, Michelangelo\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Savonarola fell from power mainly because of the opposition of the Pope.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: excommunication, interdict\n• Against: Pisa, hunger, factions, trial by fire, prophecy\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y305.7": {
+  "green": [
+   {
+    "q": "Outline two reasons why the Renaissance developed in France.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Wars\n• Kings\n• Artists\n• Print\n• Rivalry",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of French Renaissance châteaux.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Symmetry\n• Ornament\n• Towers\n• Gardens\n• Staircases",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two contributions of Rabelais to the French Renaissance.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Comedy\n• Learning\n• Satire\n• Language\n• Education",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three artists and writers of the French Renaissance.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Clouet\n• Lescot\n• Goujon\n• De l'Orme\n• Rabelais\n• Ronsard\n• Marguerite\n• Serlio",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why French kings admired Italian culture.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wars\n• Prestige\n• Beauty\n• Rivals\n• Rome",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Fontainebleau was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gallery\n• Rosso\n• Court\n• Prints\n• Style",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Francis I invited Leonardo da Vinci to France.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fame\n• Design\n• Conversation\n• Prestige\n• Festivals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Sorbonne disliked humanist writers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Greek\n• Bible\n• Satire\n• Heresy\n• Authority",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: France did not have a Renaissance, it bought one. The painters were Italian, the gardeners were Italian and so were the tailors. Take away Rosso, Primaticcio, Serlio and Cellini, and there is little left but a king with a large purse. A foreign flower had been planted in the forest of Fontainebleau.\nPassage B: Look at Chambord. No Italian would have built it, with its steep roofs, its towers and its crowd of chimneys. France took what it liked and made it French. By the time of Lescot and Ronsard there was a style of building and a music of words that owed Italy no more than a pupil owes a teacher.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the nature of the French Renaissance",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: imported\n• Support: Italian artists, Fontainebleau\n• Passage B: national style\n• Support: Chambord, Lescot, the Pléiade, de l'Orme\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Francis I was the main reason for the development of the Renaissance in France.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: artists, palaces, library, readers\n• Against: Charles VIII, Louis XII, wars, Henry II, print\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y306.1": {
   "green": [
    {
