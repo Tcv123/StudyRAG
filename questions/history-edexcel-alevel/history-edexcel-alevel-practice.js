@@ -4,6 +4,631 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
+ "1B.1": {
+  "name": "England 1509–1603: Monarchy and Government",
+  "questions": [
+   {
+    "q": "Outline two changes in government made in the 1530s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Smaller Privy Council\nCourt of Augmentations\nSecretary's role\nUse of statute\nWales and the North\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two difficulties that Mary I faced as queen.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Gender\nReligion\nMarriage\nLarge Council\nInherited debt\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two methods used by Elizabeth to win loyalty.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Progresses\nPortraits\nPatronage\nSpeeches\nMemory of names\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which a Tudor monarch could control Parliament.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Call and dismiss\nSpeaker\nCouncillors in the Commons\nVeto\nRoyal speeches\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three important Acts of Parliament from 1509 to 1588.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Appeals, 1533\nSupremacy, 1534\nSuccession, 1544\nUniformity, 1549 and 1552\nRepeals under Mary\nSettlement, 1559\nLaws against Catholics, 1571 to 1585\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three methods that Elizabeth used to keep control.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Patronage\nCouncil\nParliament's timing\nProgresses\nPortraits\nChurch\nJPs and Lords Lieutenant\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three issues discussed in Elizabeth's Parliaments.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Settlement\nTaxes\nMarriage\nMary Stuart\nPuritan bills\nPoor laws\nMonopolies\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Wolsey was able to dominate government until 1529.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "King's trust\nHard work\nOffices\nChurch power\nNo rival\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Mary I was able to defeat the attempt to change the succession in 1553.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Lawful claim\nTudor loyalty\nSupport in East Anglia\nCouncil changed sides\nSpeed\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the illness of 1562 alarmed the political nation.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No heir\nMemory of 1553\nMary Stuart\nCivil war in France\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Elizabeth limited free speech in the Commons.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prerogative\nMarriage\nReligion\nOrder\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Thomas Cromwell did more than any other minister to change English government in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: statute, Council, supremacy\nAgainst: Wolsey, Burghley, king's role\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Being a woman weakened the authority of Tudor monarchs in the years 1553 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Wyatt, marriage, Knox\nAgainst: Elizabeth's image, 1553, ministers\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Disputes over the succession were the greatest danger to Tudor monarchs in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: break with Rome, 1553, Mary Stuart\nAgainst: religion, rebellion, foreign war\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Parliament was little more than a tool of the Crown in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: calls, management, votes\nAgainst: 1523, 1555, Wentworth, marriage\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Tudor monarchs were popular with their people in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1509, 1553, Elizabeth\nAgainst: 1525, 1536, 1549, burnings\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The years 1529 to 1540 changed English government more than any other part of the period 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: supremacy, statute, Council\nAgainst: limits, 1559, growth under Burghley\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Henry VIII was a stronger ruler than Elizabeth I.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Henry: supremacy, fear\nElizabeth: long peace, Council\nWeaknesses of both\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Privy Council was the most important part of Tudor government in the years 1540 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: daily rule, 1547 to 1553, Burghley\nAgainst: monarch, court, Parliament\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Conflict between Crown and Parliament grew steadily in the years 1529 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: marriage, religion, free speech\nAgainst: shared aims, management\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1B.2": {
+  "name": "England 1509–1603: Religious Changes",
+  "questions": [
+   {
+    "q": "Outline two terms of the religious settlement of 1559 to 1563.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Supreme Governor\nPrayer Book\nFines for absence\nRoyal Injunctions\nThirty-Nine Articles\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two religious changes under Mary I.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mass restored\nPapal authority back\nMarried priests removed\nHeresy laws\nNew training for priests planned\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why religious change was unpopular.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loss of old customs\nFear for the souls of the dead\nOrders from London\nLost local wealth\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the Jesuit mission of 1580.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Campion and Persons\nPrinted books\nHarsher law of 1581\nExecutions\nStronger faith in gentry homes\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which Puritans tried to change the Church under Elizabeth.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Vestments\nProphesyings\nAdmonition to Parliament, 1572\nCartwright\nClasses\nBill and Book, 1587\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three reasons why Catholicism survived in some areas.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Distance\nOld priests\nGentry\nWeak JPs\nSeminary priests\nFew preachers\nFamily tradition\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people involved in religious disputes under Elizabeth.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Parker\nGrindal\nWhitgift\nCartwright\nAllen\nCampion\nField\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Anne Boleyn was important to the Reformation.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "King's love\nReforming ideas\nCranmer\nHurry of 1532 to 1533\nElizabeth\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Protestantism advanced so quickly under Edward VI.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Young king\nSomerset and Northumberland\nCranmer\nForeign reformers\nLand\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Mary I failed to make England Catholic for good.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Short reign\nNo heir\nBurnings\nSpain\nLand not returned\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Grindal lost the queen's favour.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prophesyings\nRefused an order\nLetter to the queen\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Henry VIII's changes to the Church were political and not religious.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Political: annulment, money, power\nReligious: Bible, articles, king's views\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The reign of Edward VI saw the most important religious changes of the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prayer books, chantries, clergy\nAgainst: 1534, 1559, short reign\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Most English people were Catholic at heart until at least 1570.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1536, 1549, 1553, visitations\nAgainst: conformity, south-east, new generation\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Elizabeth's settlement was a compromise that pleased nobody.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Puritans, Catholics\nAgainst: lasted, conformity\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Puritans posed a greater challenge than Catholics to the Elizabethan Church in the years 1558 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Puritans: Parliament, clergy\nCatholics: plots, priests, Pope\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Archbishop Cranmer did more than any monarch to make England Protestant in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prayer books, marriage\nAgainst: Henry, Edward, Elizabeth\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Catholic nobility did little to protect their faith in the years 1536 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: loyalty, conformity\nAgainst: 1569, shelter of priests\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Fear of foreign Catholic powers shaped English religious policy in the years 1529 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Charles V, 1539, 1570, Spain\nAgainst: monarchs' beliefs, money, order\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The dissolution of the monasteries did more than any other event to weaken Catholicism in England.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: land, monks, symbols\nAgainst: chantries, 1559, time\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1B.3": {
+  "name": "England 1509–1603: State Control and Popular Resistance",
+  "questions": [
+   {
+    "q": "Outline two demands of the rebels of 1536.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Save monasteries\nEnd new taxes\nRemove Cromwell\nParliament in the North\nHeresy stopped\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two actions by which the Crown ended risings.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Promises\nPardons\nLoyal nobles\nForeign soldiers in 1549\nExecutions\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which the poor were helped.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Charity\nAlmshouses\nParish collections\nWork\nTown schemes such as Norwich\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons for resistance to taxes in the 1520s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Heavy subsidy of 1523\nAmicable Grant had no consent\nLoss of work in cloth\nFailure in France\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three officials and bodies that kept order in Tudor England.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Privy Council\nCouncil of the North\nMarcher Council\nLord Lieutenants\nJPs\nSheriffs\nConstables\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three laws about the poor from 1531 to 1576.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1531: licences to beg\n1536: parish alms\n1547: slavery\n1552: registers\n1563: fines for refusing to give\n1572: compulsory rate\n1576: work and Houses of Correction\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three reasons why Tudor rebellions failed.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Limited aims\nRegional\nTrust in promises\nNoble loyalty\nSuperior force\nFew links between groups\nForeign help absent\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why there was so much unrest in 1549.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prayer Book\nEnclosure\nPrices\nSomerset's promises\nWeak local control\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the power of JPs grew under the Tudors.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cheap\nLocal knowledge\nNew laws\nLoyalty of gentry\nDecline of great nobles\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Northern Rebellion of 1569 failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Few joined\nMary Stuart moved\nNo Spanish help\nRoyal army\nPoor plan\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why attitudes to the poor began to change by the 1570s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Numbers\nFear\nTowns' example\nHumanist ideas\nFailure of harsh laws\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Pilgrimage of Grace was the only serious popular threat to the Tudors in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: size, class range, aims\nAgainst: 1549, 1554, 1569\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Fear, and not concern, shaped Tudor laws on the poor in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Fear: vagrants, riots\nConcern: Christian duty, relief, towns\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Tudor control of the North was weak in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1536, 1569, Percys\nAgainst: Council, few risings, elite\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Economic problems caused more unrest than political ambition in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Economic: 1525, 1549\nPolitical: 1553, 1554, 1569\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"JPs were the key to Tudor control of the localities in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: duties, number\nAgainst: unpaid, lax, councils and nobles\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Resistance to taxation was a greater problem than religious rebellion for the Tudors in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Tax: 1523 to 1525, 1536\nReligion: 1536, 1549, 1569\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Local authorities did more than central government to help the poor in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Local: London, Norwich\nCentral: laws of 1572, 1576\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Rebellions achieved nothing in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: defeats, executions\nAgainst: 1525, fall of Somerset, slower change\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The years 1536 to 1554 were the most dangerous for the Tudor monarchy in the period 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: five risings, child and woman rulers\nAgainst: 1569, plots, Spain\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1B.4": {
+  "name": "England 1509–1603: Economic, Social and Cultural Change",
+  "questions": [
+   {
+    "q": "Outline two new trading companies founded by 1588.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Muscovy, 1555\nEastland, 1579\nTurkey, later Levant, 1581\nBarbary, 1585\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of enclosure on villages.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loss of common land\nFewer jobs\nHouses pulled down\nMigration\nBetter farming for some\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons for the growth of education.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Humanism\nBible reading\nNeed for clerks\nGifts by merchants\nGentry sons at university\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which nobles and gentry acted as patrons.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Companies of actors\nHouses\nMusic\nPoets\nPortraits\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three effects of overseas exploration by 1588.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Muscovy trade\nSlave trade by Hawkins\nDrake's treasure\nRoanoke\nBetter maps\nQuarrels with Spain\nNew goods\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three groups in Tudor society.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Nobles\nGentry\nYeomen\nMerchants\nProfessions\nHusbandmen\nLabourers\nVagrants\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three elements of the \"cult of Gloriana\".",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Virgin Queen\nPortraits\nSymbols\nProgresses\nAccession Day tilts\nPoems\nClassical goddesses\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the trade with Antwerp declined.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Glut of 1551\nQuarrels with Spain\nDutch revolt\nSpanish Fury, 1576\nNew markets\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why prices rose in Tudor England.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Population\nBad harvests\nDebasement\nSilver from America\nWars\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why drama changed so much in the reign of Elizabeth.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "End of religious plays\nLicences\nPatrons\nTheatres\nPaying crowds\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the impact of migrants on towns was mixed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "New skills\nJobs\nRents\nReligion\nJealousy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The growth of London was the most important economic change in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: market, trade, wealth\nAgainst: population, land, cloth\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Overseas exploration had little effect on the English economy in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: small share, Roanoke failed\nAgainst: companies, treasure, slaves, ideas\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The cloth industry was in decline in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1551, Antwerp\nAgainst: new draperies, still main export\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Enclosure was the main cause of hardship in the countryside in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Midlands, 1549, commons\nAgainst: population, prices, rents\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Royal patronage was essential to the cultural achievements of the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Holbein, Tallis, plays at court\nAgainst: nobles, towns, print\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"English society became more equal in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: gentry, schools, professions\nAgainst: poor, wages, rank\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The printing press changed England more than any other development in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bible, ideas, propaganda\nAgainst: literacy limits, land, population\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Government policy had little influence on the economy in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: weak on enclosure, prices\nAgainst: debasement, recoinage, dissolution, companies\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Education was open to more people by 1588 than in 1509, but it changed little in society.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: girls, poor excluded\nAgainst: clergy, gentry, literacy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1B.5": {
+  "name": "England 1509–1603: A General Crisis of Government, 1589–1603?",
+  "questions": [
+   {
+    "q": "Outline two difficulties that Mountjoy faced in Ireland.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bogs and forests\nSupply\nSpanish landing\nLocal support for Tyrone\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two complaints made in Parliament in 1601.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Monopolies\nTaxes\nCost of war\nCorruption\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of the bad harvests of 1594 to 1597.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Food prices\nDeaths\nRiots\nPoor Laws\nTheft\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two groups or people involved in court faction in the 1590s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Essex and his followers\nBurghley and Robert Cecil\nRaleigh\nMilitary men\nBacon brothers\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who shaped the last years of Elizabeth's reign.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Essex\nRobert Cecil\nBurghley\nRaleigh\nMountjoy\nTyrone\nJames VI\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three problems that England faced after 1588.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "War\nIreland\nHarvests\nPlague\nFaction\nMonopolies\nSuccession\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three ways in which the government dealt with the problems of the 1590s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Poor Laws\nGrain orders\nSale of Crown land\nSubsidies\nMountjoy sent to Ireland\nGolden Speech\nSecret letters to James\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the war with Spain was not won after 1588.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Money\nJoint-stock voyages with mixed aims\nWeather\nSpanish recovery\nCautious queen\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Robert Cecil became so powerful.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Training\nFather\nControl of posts\nFall of Essex\nSuccession\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was no large popular rebellion in the 1590s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Poor relief\nJPs\nGrain orders\nNo leaders\nWar abroad took young men\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why monopolies caused such anger in 1597 and 1601.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "High prices\nFavourites gained\nBroken promise\nWar taxes\nRoyal prerogative\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The rivalry between Essex and Cecil was the most serious problem of Elizabeth's last years.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1601, patronage\nAgainst: war, Ireland, harvests\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Elizabeth ruled less well after 1588 than before.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: age, delays, one minister\nAgainst: harder problems, Golden Speech\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Ireland was a greater problem than Spain in the years 1588 to 1603.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: cost of about two million pounds, Yellow Ford\nAgainst: fleets, Netherlands, link between them\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Social distress was the main threat to order in the 1590s.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: harvests, Oxfordshire\nAgainst: faction, war, no real rising\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Elizabeth left her successor a strong kingdom.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Church, peace in Ireland, navy\nAgainst: debts, taxes, unresolved war\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Extract 1: War lay beneath every other complaint. It was war that raised taxes in years of hunger, that led the queen to pay servants with monopolies, and that gave young lords like Essex a taste for command that peace could not satisfy. Without the war, the other troubles would have been small ones.\nExtract 2: No Spanish fleet caused the rain that fell for four summers. Population had been growing for seventy years, wages had been falling, and an ageing queen would not replace dead friends with new men. These were the roots of distress, and they would have been there in a time of perfect peace.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that the war with Spain was the main cause of the difficulties of the 1590s? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "command": "How convincing is this view?",
+    "markScheme": "Extract 1: taxes, monopolies, Essex\nExtract 2: weather, population, queen's age\nKnowledge: over 4 million pounds, impressment, real wages, Council of 11\nJudgement\n\nLevel 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   },
+   {
+    "q": "Extract 1: While Leicester and Burghley had argued like colleagues, Essex and Robert Cecil fought like enemies. Every post, every command and every letter became a test of strength. By 1598 the queen had one trusted voice left where once she had heard many, and the loser, shut out of favour, turned to treason.\nExtract 2: Quarrels at court were loud but shallow. Taxes were gathered, armies were supplied and the Council met almost daily. Essex fell because he failed in Ireland and disobeyed orders, not because the system failed. When he rebelled it took twelve hours to stop him. Such a government was neither blind nor broken.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that factional conflict destroyed good government in the 1590s? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "command": "How convincing is this view?",
+    "markScheme": "Extract 1: contrast with earlier, narrowing of advice\nExtract 2: daily work, Essex's own failings\nKnowledge: Attorney-General quarrel, sweet wines, 1599 return, trial\nJudgement\n\nLevel 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   },
+   {
+    "q": "Extract 1: In 1596 flour cost more than three times its price of three years before. Parish registers in Cumberland record strangers who died of want in barns. Apprentices rioted in London, and men in Kent and Somerset stopped carts of grain. The Council itself feared that the kingdom would go the way of the villages of 1549.\nExtract 2: What is striking is how little happened. The one planned rising, in Oxfordshire, gathered four men on a hill. The better-off villagers who had led Kett's camp were now churchwardens and overseers who gave out the bread. Hunger without leaders produces theft, not rebellion.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that social distress in the 1590s posed a serious threat to order? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "command": "How convincing is this view?",
+    "markScheme": "Extract 1: prices, deaths, riots, fear\nExtract 2: scale, role of the middling sort\nKnowledge: 1595 London riots, martial law, Poor Laws of 1598 and 1601, regional contrast\nJudgement\n\nLevel 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   },
+   {
+    "q": "Extract 1: For forty years she refused to speak of the one thing that every subject feared. Peter Wentworth died in the Tower for asking. Pamphlets listed a dozen claimants, ambassadors bargained, and ministers wrote secretly to Edinburgh behind her back. That it ended well was luck.\nExtract 2: Her silence was a policy and it worked. A named heir would have become the centre of every plot, as she herself had been under Mary. She let James hope, paid him a pension and warned him when he strayed. In March 1603 he was proclaimed within hours, and not a sword was drawn.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that the question of the succession was handled badly by Elizabeth? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "command": "How convincing is this view?",
+    "markScheme": "Extract 1: fear, secrecy, risk\nExtract 2: reasons, pension, result\nKnowledge: Doleman's book of 1595, Infanta, Arbella Stuart, Cecil's letters from 1601\nJudgement\n\nLevel 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   }
+  ]
+ },
  "1C.1": {
   "name": "Britain 1625–1701: Political Stability",
   "questions": [
@@ -4126,6 +4751,506 @@ const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
     "marks": 20,
     "command": "How far could the historian use the sources?",
     "markScheme": "Source 1: public appeal at a moment of danger\nAims to calm\nSource 2: private fear, shows shift in authority\nOne white person\nTogether: danger and leadership\nKnowledge: Boipatong, date set for the election, Record of Understanding\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.1.1": {
+  "name": "Luther and Germany: Germany before the Reformation",
+  "questions": [
+   {
+    "q": "Outline two reasons why the princes were powerful.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Own armies\nOwn courts and taxes\nElected the Emperor\nEmperor often absent\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons for economic tension in Germany.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Population growth\nPrices\nHigher dues\nEnclosed woods and commons\nPower of big merchants\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of popular religion.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Saints\nPilgrimages\nRelics\nIndulgences\nMasses for the dead\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two effects of printing before 1517.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cheaper books\nMore readers\nGerman Bibles\nSpread of humanism\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three abuses criticised by reformers.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Simony\nPluralism\nAbsence\nNepotism\nIgnorance\nImmorality\nIndulgences\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three parts of the German economy around 1515.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Farming\nMining of silver and copper\nCloth\nBanking\nMetalwork\nPrinting\nTrade along rivers\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people linked with religious life in Germany by 1517.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Leo X\nAlbrecht of Mainz\nTetzel\nErasmus\nFrederick the Wise\nHutten\nLuther\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the imperial cities were important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trade\nSelf-government\nPrinters\nEducated citizens\nTaxes for the Emperor\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why peasants were discontented.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Dues\nSerfdom\nLost rights\nTithes\nBad harvests\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Albrecht of Mainz supported the indulgence of 1517.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Several posts\nFees to Rome\nFugger loan\nShare of the profit\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why anticlerical feeling did not lead to a break with Rome before 1517.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Deep belief\nNo leader\nFear of heresy\nHope of reform\nAttacks on persons and not on doctrine\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The weakness of the Emperor was the most important feature of Germany around 1515.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: princes, no common policy\nAgainst: Church, economy, papacy\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Germany was a prosperous country in the early sixteenth century.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: mines, banks, cities\nAgainst: peasants, knights, prices\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The papacy was more to blame than the German clergy for discontent with the Church.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Papacy: money, politics\nClergy: absence, wealth\nLinks such as Albrecht\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Humanism was the main threat to the authority of the Church before 1517.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Greek texts, satire\nAgainst: loyal reformers, small audience, money grievances\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Most Germans were satisfied with their Church before 1517.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: gifts, pilgrimages\nAgainst: Gravamina, satire, tithes\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Social divisions threatened the stability of Germany around 1515.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: peasants, knights, guilds\nAgainst: local order, small revolts, princes' power\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Indulgences were only a symptom of deeper problems.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: papal finance, abuses, fears\nAgainst: direct cause of 1517\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a list of complaints drawn up for the Imperial Diet, around 1510 (adapted). \"German money flies over the Alps against nature. The best livings are given to men of Rome who could sooner mind mules than souls.\"\nSource 2: From a letter by a papal official in Rome to a friend in Mainz, 1515. \"They complain, yet they come. This month alone two of your bishops have paid without a murmur for what the law forbids. If there were no buyers there would be no shop.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of papal finance on Germany? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: formal, by princes and cities, strong national tone\nOne-sided\nSource 2: private, cynical, shows shared guilt of German clergy\nTogether: Rome's demands met by German ambition\nKnowledge: Gravamina, annates, Albrecht, Fuggers\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a petition of villagers to an abbot in Swabia, 1513. \"Our fathers fished in the stream and cut wood in the forest. Now we pay for both. When a man dies you take his best beast, while his children stand and weep.\"\nSource 2: From a chronicle by a monk of the same region, about 1515. \"The countryman was once content with bread and porridge. Now he wears a merchant's coat, drinks wine, and argues with his betters about the law.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the condition of the German peasantry before 1517? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: direct grievances, aims to win relief, may exaggerate\nSource 2: hostile, but suggests some peasants were better off and more assertive\nTogether: anger from people with something to lose\nKnowledge: Bundschuh risings, serfdom, prices\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.1.2": {
+  "name": "Luther and Germany: Luther’s Early Challenge, 1517–21",
+  "questions": [
+   {
+    "q": "Outline two arguments in the Ninety-Five Theses.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Repentance is lifelong\nIndulgences give false hope\nMoney better given to the poor\nPope should build with his own money\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why Charles V was elected Emperor.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Habsburg family\nFugger money\nLands and power\nGerman princes feared France\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two sacraments and practices attacked by Luther in 1520.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mass as a sacrifice\nWine kept from the people\nPower of priests\nMonastic vows\nNumber of sacraments\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two people who opposed Luther by 1521.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Tetzel\nEck\nCajetan\nLeo X\nAleander\nDuke George of Saxony\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three reasons for Luther's popularity by 1521.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Plain German\nCourage\nAttack on Rome\nCertainty of faith\nNational feeling\nPictures\nSupport of humanists\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three steps by which Luther came to reject papal authority.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Theses\nCajetan\nStudy of Church history\nLeipzig\nPamphlets\nPope as Antichrist\nBurning the bull\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who helped Luther between 1505 and 1521.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Staupitz\nFrederick\nSpalatin\nMelanchthon\nCarlstadt\nHutten\nCranach\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Luther became so worried about salvation.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Strict religion\nFear of judgement\nConfession\nIdea of works\nHis own nature\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Leo X at first took little notice of Luther.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Quarrel of monks\nBuilding and war\nElection\nDistance\nUnderestimated him\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Luther appealed to the German nobility in 1520.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bishops would not reform\nPower of princes\nNational grievances\nNeed for protection\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why humanists supported Luther at first and why some turned away.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Shared criticism\nBible\nThen faith and free will\nViolence of language\nBreak with the Church\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Luther's challenge to the Church was accidental in the years 1517 to 1521.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: debate, no plan\nAgainst: beliefs led there, 1520\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Frederick the Wise was more important than Luther's own ideas to the survival of the protest by 1521.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: refused to send him to Rome\nAgainst: public support, print\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Pope Leo X was responsible for the split in the Church by 1521.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: indulgence, commands\nAgainst: Luther's stubbornness, Eck, politics\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Justification by faith was the most important of Luther's ideas in the years 1517 to 1521.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: centre of all else\nAgainst: scripture, priesthood, attack on Rome\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Luther won support mainly because he was German.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Hutten, Gravamina, language\nAgainst: faith, laypeople, support abroad\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Leipzig debate of 1519 was the point of no return for Luther.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: rejected councils\nAgainst: 1517, 1520, bull\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The imperial election of 1519 saved the Reformation.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: delay, Frederick courted\nAgainst: print, Frederick's own reasons, Worms later\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by the papal envoy Aleander from Worms, early 1521 (adapted). \"Nine-tenths of Germany shout 'Luther', and the rest cry 'Death to the court of Rome'. His picture is sold with a halo on it, and they kiss it.\"\nSource 2: From a letter by a town clerk of Augsburg, January 1521. \"We have forbidden the printers to sell his books, and so they sell them after dark. The weavers cannot read, yet they can tell you what is in them.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the public response to Luther's ideas by early 1521? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: enemy, well placed, alarmed, may exaggerate to win help\nSource 2: local and practical, shows spread by word of mouth\nOne city\nTogether: wide support, limits of control\nKnowledge: number of pamphlets, Cranach, literacy, support not always deep\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a notice put up in Wittenberg by a colleague of Luther, 10 December 1520 (adapted). \"All friends of gospel truth, gather at nine by the church of the Holy Cross. The godless books of papal law will be burned, as St Paul's hearers burned theirs.\"\nSource 2: From the diary of a Leipzig student, December 1520. \"Some hundred students sang a funeral song for the law of the Church and marched about with a false Pope. The Doctor looked pale. He told us next day that it was not a game, and that we must now choose.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the significance of the burning of the papal bull in December 1520? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: organiser, shows planning and biblical claim\nSource 2: eyewitness, shows student high spirits and Luther's serious view\nTogether: public and final break\nKnowledge: sixty days ended, Decet, Worms, pamphlets\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.1.3": {
+  "name": "Luther and Germany: Lutheran Beliefs and Leadership, 1521–46",
+  "questions": [
+   {
+    "q": "Outline two reasons for the failure of the Peasants' War.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "No single leader\nRegional bands\nPrinces' cavalry\nLuther's opposition\nTroops back from Italy\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two changes made in Wittenberg by Carlstadt.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mass in German\nWine for the people\nImages removed\nPriests married\nPlain clothes\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of Luther's life after 1525.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Married with six children\nTaught and preached\nWrote\nIll health\nSharp quarrels\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two groups or people whom Luther criticised after 1521.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Radicals\nPeasants\nErasmus\nZwingli\nJews\nThe Pope\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three challenges to Luther's leadership between 1521 and 1546.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Carlstadt\nZwickau prophets\nKnights\nMüntzer\nErasmus\nZwingli\nAnabaptists\nBigamy\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three works written by Luther between 1521 and 1546.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "New Testament\nAgainst the Murdering Hordes\nBondage of the Will\nGerman Mass\nCatechisms\nHymns\nFull Bible\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events in which Lutheran belief was defined.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Loci Communes, 1521\nGerman Mass, 1526\nMarburg, 1529\nCatechisms, 1529\nAugsburg, 1530\nSchmalkaldic Articles, 1537\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Luther refused to give way at Worms.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Conscience\nScripture\nSupport\nFrederick\nNo debate allowed\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Luther and Erasmus quarrelled in 1524 to 1525.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Free will\nTone\nUnity of the Church\nPressure on Erasmus\nDifferent aims\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Luther could not agree with Zwingli.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Eucharist\n\"This is my body\"\nDistrust\nPolitics\nStubbornness\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the German Bible was so important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Scripture alone\nClear language\nPrint\nFamily reading\nShared German\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Luther was a conservative reformer in the years 1521 to 1546.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: rulers, Real Presence, slow pace\nAgainst: clergy, monasteries, Pope\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Melanchthon contributed more than Luther to the success of Lutheranism in the years 1521 to 1546.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Melanchthon: system, schools, diplomacy\nLuther: ideas, Bible, fame\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The radicals were a greater danger to Lutheranism than the Catholic Church in the years 1521 to 1535.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Radicals: division, disorder\nCatholics: Edict, Emperor\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Luther's influence declined sharply after 1525.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: princes, peasants, ill health\nAgainst: Bible, catechisms, advice\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Diet of Worms was the most important event in Luther's career after 1520.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: stand, outlaw\nAgainst: Bible, 1525, 1530\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Lutheran beliefs were clear and complete by 1530.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Loci, catechisms, Confession\nAgainst: Eucharist quarrel, bigamy, later splits\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Luther was unfair to the peasants.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: harsh words, timing\nAgainst: warned both sides, consistent view on rulers\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an account printed by supporters of Luther, May 1521 (adapted). \"Unless I am convinced by scripture and plain reason, I cannot and will not recant, for to go against conscience is neither right nor safe. God help me.\"\nSource 2: From a letter by a Spanish member of the Emperor's court, April 1521. \"The Emperor said, 'He will not make a heretic of me.' But outside our lodgings there is a paper on the wall with a peasant's shoe drawn on it, and the Germans in our party laugh at us.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of Luther's appearance at Worms? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: supporters' version, shapes a hero\nWords may be improved\nSource 2: opponent, private, shows Charles's view and popular mood\nTogether: defeat in law and victory in opinion\nKnowledge: Edict, safe conduct, Wartburg, Bundschuh sign\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From Luther's preface to the Small Catechism, 1529 (adapted). \"The common man, above all in the villages, knows nothing at all of Christian teaching, and many pastors are quite unable to teach. Yet all are called Christians.\"\nSource 2: From a report by visitors to parishes near Wittenberg, 1533. \"At Bleddin the children sang the Our Father and gave the answers well. At the next village the peasants said that the prayer was too long, and that they would not pay a man to teach it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the progress of Lutheran teaching among ordinary people? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: Luther's own disappointment, reason for the book\nMay stress the need\nSource 2: official visit, mixed results, close to Wittenberg\nTogether: slow and uneven change\nKnowledge: visitations from 1527 to 1528, schools, hymns\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.1.4": {
+  "name": "Luther and Germany: Spread and Survival, 1521–55",
+  "questions": [
+   {
+    "q": "Outline two reasons why the Reformation spread in the cities.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Printers\nPreachers\nGuilds\nEducated people\nCouncils wanted control\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two results of the battle of Mühlberg.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "John Frederick captured\nPhilip of Hesse imprisoned\nMaurice made elector\nInterim\nFear of Charles\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two actions of Pope Paul III.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Reforming cardinals\nConsilium, 1537\nJesuits approved, 1540\nTrent, 1545\nTroops for Charles\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two decisions of the Council of Trent by 1547.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Tradition and scripture\nSeven sacraments\nFaith and works\nLatin Bible as standard\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three states and cities that became Lutheran by 1555.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Electoral Saxony\nHesse\nPrussia\nWürttemberg\nBrandenburg\nNuremberg\nStrasbourg\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three attempts to end the religious split between 1521 and 1555.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Edict of Worms\nSpeyer\nAugsburg\nNuremberg truce\nRegensburg\nWar\nInterim\nTrent\nPeace\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three reasons why Charles V failed to defeat Lutheranism.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Absence\nFrance\nTurks\nPrinces' liberty\nPope\nMoney\nCompromise and force both tried too late\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Philip of Hesse was important to Lutheranism.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Early convert\nAlliances\nMarburg\nWürttemberg\nLeague\nBigamy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Catholic princes did not always help Charles V.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Liberty\nBavaria's rivalry\nFear of Spain\nCost\nChurch land\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Turkish threat mattered to the Reformation.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Vienna\nNeed for troops\nNuremberg truce\nHungary\nTiming\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why a peace was agreed in 1555.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Tired of war\nNo side could win\nFerdinand\nPrinces wanted order\nCharles withdrew\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The princes were the main reason for the success of the Lutheran Reformation in the years 1521 to 1555.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: protection, League, 1552\nAgainst: cities, preachers, Charles's problems\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Charles V was too willing to compromise with the Lutherans in the years 1521 to 1545.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1526, 1532, 1541\nAgainst: Worms, 1530, no choice\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The papacy did more to help than to harm the Lutheran cause in the years 1521 to 1555.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Help: delay, quarrels\nHarm: Trent, money, Jesuits\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Schmalkaldic League was a failure.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: divided, defeated\nAgainst: fifteen years of protection, new members\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Peace of Augsburg was a victory for the princes and not for religion.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Princes: choice, land\nReligion: Lutherans legal\nLimits\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The imperial cities were more important than the princes to the spread of Lutheranism in the years 1521 to 1531.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "Cities: print, preaching\nPrinces: law, force\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Division between Lutherans and Catholics had become permanent by 1541.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Regensburg, churches set up\nAgainst: war to come, moderates, Interim\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by Cardinal Contarini to Rome, May 1541 (adapted). \"I have shown all the patience in the world. The Protestants hold to their articles with stubbornness, above all on the sacrament. Unless God works a miracle, there will be no peace.\"\nSource 2: From a note by an adviser of the Elector of Saxony, June 1541. \"They offer us a coat with one sleeve of ours and one of theirs. Doctor Martin calls it a patched thing. My lord fears that if we put it on, the Emperor will button it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the failure of the talks at Regensburg in 1541? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: Catholic moderate, to his master, explains failure, blames the other side\nSource 2: Lutheran court, shows distrust of Charles and Luther's view\nTogether: doctrine and politics\nKnowledge: Article 5 on justification, Eucharist, Rome's rejection too\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a sermon preached at Magdeburg, 1549. \"They have dressed the old harlot in a new gown and call her the Interim. Better to have our walls knocked down than our gospel sold.\"\nSource 2: From a report by a Spanish officer at Augsburg, 1550. \"The people come to Mass when we stand at the door. Four hundred pastors, they say, have gone from the south rather than say it. We hold the streets, and that is all we hold.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the impact of the Augsburg Interim of 1548? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "command": "How far could the historian use the sources?",
+    "markScheme": "Source 1: fierce resistance in the North, aims to rouse\nSource 2: occupier, private, honest about limits of force\nTogether: obedience without consent\nKnowledge: Bucer left for England, Magdeburg's siege, Maurice, Passau\nJudgement on the enquiry\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
    }
   ]
  },

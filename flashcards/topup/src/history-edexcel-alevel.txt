@@ -2,6 +2,166 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 1B.1
+Which post did Wolsey gain in 1515 that made him the chief law officer? ~~ Lord Chancellor.
+Which law of 1536 joined Wales more closely with England? ~~ The Act for Laws in Wales.
+What was a papal legate? ~~ A man who acted with the Pope's authority.
+Which court did Wolsey use to help the poor against the rich? ~~ The Court of Requests.
+Who became king in 1547 at the age of nine? ~~ Edward VI.
+Who ruled for Edward VI until 1549 as Lord Protector? ~~ The Duke of Somerset.
+Who was named queen for nine days in July 1553? ~~ Lady Jane Grey.
+Whom did Mary I marry in July 1554? ~~ Philip of Spain.
+Who was Elizabeth's chief minister for most of her reign? ~~ William Cecil, Lord Burghley.
+What was patronage? ~~ Giving out jobs, land and titles to win loyalty.
+What was the Privy Council? ~~ The queen's main group of advisers.
+What were the two houses of Parliament? ~~ Lords and Commons.
+Who could call and dismiss Parliament? ~~ The queen.
+What was Parliament most often called for? ~~ To agree taxes.
+Which MP was sent to the Tower for demanding free speech? ~~ Peter Wentworth.
+Who was the first queen to rule England in her own right for any length of time? ~~ Mary I.
+What does "King-in-Parliament" mean? ~~ The highest law came from monarch, Lords and Commons acting together.
+Which law of 1533 said that England was an "empire" with no judge above its king? ~~ The Act in Restraint of Appeals.
+What was the job of the royal Secretary under Cromwell and later Cecil? ~~ To manage the monarch's letters, business and Council.
+How did Wolsey rise to power? ~~ He organised the war of 1513 well and won the king's trust.
+Why did Wolsey fall in 1529? ~~ He failed to get the annulment, and had many enemies.
+Why was Parliament important to the break with Rome? ~~ Laws passed there gave the changes a firm legal basis.
+Why did Cromwell fall in 1540? ~~ The Cleves marriage failed, and his enemies accused him of heresy.
+What was the Reformation Parliament? ~~ The Parliament of 1529 to 1536 that passed laws against the Pope's power.
+What was the Privy Council that had formed by 1540? ~~ A smaller group of leading councillors who met regularly.
+Why did Mary win the throne in July 1553? ~~ Many saw her as the rightful heir, and the Council changed sides.
+Why was Mary's marriage to Philip unpopular? ~~ People feared that Spain would control England.
+How did the marriage treaty limit Philip? ~~ He had no power of his own and no claim if Mary died.
+Why did Elizabeth never marry? ~~ Any choice could cause trouble, and she wanted to keep her power.
+How did Elizabeth use patronage? ~~ She shared rewards among rivals so that all depended on her.
+
+## 1B.2
+What did the Act of Supremacy of 1534 do? ~~ Made Henry head of the Church of England.
+Who became Archbishop of Canterbury in 1533? ~~ Thomas Cranmer.
+What was the Valor Ecclesiasticus of 1535? ~~ A survey of the wealth of the Church.
+Who translated the New Testament into English in the 1520s? ~~ William Tyndale.
+Which Act of 1539 kept many Catholic beliefs? ~~ The Act of Six Articles.
+Who wrote most of the Book of Common Prayer? ~~ Thomas Cranmer.
+What was a chantry? ~~ A place where priests were paid to pray for the dead.
+Which cardinal returned to England in 1554 to restore the Pope's authority? ~~ Reginald Pole.
+Which book by John Foxe described the deaths of Protestants under Mary? ~~ The Book of Martyrs.
+What was a recusant? ~~ A person who refused to go to church services.
+Who were the Puritans? ~~ Strict Protestants who wanted a simpler Church.
+What did the Pope do to Elizabeth in 1570? ~~ Excommunicated her.
+What was a Jesuit? ~~ A member of a Catholic order of priests.
+What title did Elizabeth take in the Church? ~~ Supreme Governor.
+Which Jesuit was executed in 1581? ~~ Edmund Campion.
+Which Archbishop was suspended for refusing to stop the "prophesyings"? ~~ Edmund Grindal.
+Who set up a college at Douai to train English priests? ~~ William Allen.
+Who were the "seminary priests"? ~~ English Catholics trained abroad and sent home in secret.
+What did the Act in Restraint of Appeals of 1533 do? ~~ It stopped people from taking cases to the Pope in Rome.
+Why were the monasteries closed? ~~ For their wealth, and because they were seen as loyal to Rome.
+How Protestant was the Church in England by 1547? ~~ It had no Pope and an English Bible, but kept the Mass.
+What was new in the Prayer Book of 1552? ~~ It denied that Christ was really present in the bread and wine.
+Why did Mary burn Protestants? ~~ She believed that heresy put souls in danger and led to disorder.
+How did the prayer book of 1549 try to please both sides? ~~ It was in English but kept some old ceremonies and was not clear about the bread and wine.
+Why did some people support the changes? ~~ They wanted to read the Bible and hear services in their own language.
+What did the Pope's bull of 1570 change? ~~ It told Catholics that they need not obey Elizabeth.
+Why did laws against Catholics become harsher after 1580? ~~ Jesuits and priests arrived, and war with Spain came closer.
+Why did Elizabeth oppose the Puritan "prophesyings"? ~~ She feared that such meetings could weaken her control.
+What was the aim of Elizabeth's religious settlement of 1559? ~~ A Protestant Church that most people could accept.
+Why did the Religious Settlement keep some Catholic features? ~~ To make it easier for Catholics to accept.
+
+## 1B.3
+What was the job of a Justice of the Peace? ~~ To keep law and order in a county.
+Who ran the affairs of a county for the queen and raised its troops? ~~ The Lord Lieutenant.
+What were "vagabonds"? ~~ Homeless people who wandered in search of work or begged.
+Who were the "deserving poor"? ~~ People who could not help being poor, such as the old and sick.
+What was the poor rate? ~~ A local tax to help the poor.
+What was the Amicable Grant of 1525? ~~ A tax that was meant to be a gift for war.
+Who led the Pilgrimage of Grace? ~~ Robert Aske.
+Where did the Prayer Book Rebellion of 1549 take place? ~~ Devon and Cornwall.
+Which rebellion of 1549 in Norfolk was mainly about land? ~~ Kett's Rebellion.
+Who led a rebellion from Kent in January 1554? ~~ Sir Thomas Wyatt.
+Which two earls led the Northern Rebellion? ~~ Northumberland and Westmorland.
+Where did the Council of the North usually meet? ~~ York.
+What did the Marcher Council control? ~~ Wales and the borders.
+Which noble family dominated Northumberland? ~~ The Percys.
+What was a "muster"? ~~ A gathering of local men to check weapons and train.
+Which tree did Kett's rebels meet under? ~~ The Oak of Reformation.
+What was a House of Correction, or Bridewell? ~~ A place where vagrants were punished and made to work.
+Which law of 1601 was built on earlier Tudor poor laws of 1572 and 1576? ~~ The Elizabethan Poor Law.
+What did rebels of 1536 carry on their banners? ~~ The Five Wounds of Christ.
+Why did the Amicable Grant of 1525 matter? ~~ Resistance forced Henry to give up a tax for the first time.
+Why did the Pilgrimage of Grace fail? ~~ The leaders trusted the king's promises and sent people home.
+Why did two large rebellions break out in 1549? ~~ Religious change, rising prices, enclosure and weak government.
+What did the rebels in Devon and Cornwall want in 1549? ~~ A return to the old Latin services.
+What did Kett's rebels in Norfolk want? ~~ Limits on landlords who put sheep on common land.
+Why did the Northern Rebellion fail? ~~ It had little support outside the north and no foreign army.
+Why did poverty grow in Elizabethan England? ~~ Population and prices rose faster than wages and jobs.
+How did the closing of the monasteries affect the poor? ~~ They lost an important source of help.
+Why did the government fear vagabonds? ~~ They were linked with crime, disease and rebellion.
+What was the punishment for vagabonds under the 1572 Act? ~~ Whipping and a hole burned through the ear.
+What did York, Norwich and Ipswich do in the 1500s? ~~ They set up their own schemes to help the poor.
+
+## 1B.4
+What was enclosure? ~~ Fencing off land, often to keep sheep.
+Who sailed around the world between 1577 and 1580? ~~ Francis Drake.
+Who were the gentry? ~~ Landowners below the nobility.
+What did John Hawkins begin to trade in during the 1560s? ~~ Enslaved African people.
+What was the Levant Company? ~~ English merchants who traded with Turkey.
+What did Thomas Gresham set up in London in 1571? ~~ The Royal Exchange.
+Which company, founded in 1555, traded with Russia? ~~ The Muscovy Company.
+What was England's main export in the Tudor period? ~~ Woollen cloth.
+What were the "new draperies"? ~~ Lighter, cheaper cloths made from the 1560s.
+Who brought the skills of the new draperies to towns such as Norwich and Colchester? ~~ Protestant refugees from the Netherlands.
+Which was by far the largest city in Tudor England? ~~ London.
+Which group controlled the export of cloth from London? ~~ The Merchant Adventurers.
+Who set up a printing press in England in 1476? ~~ William Caxton.
+Which Catholic composer wrote music for Elizabeth's chapel with William Byrd? ~~ Thomas Tallis.
+Who painted tiny portraits, or miniatures, of Elizabeth and her court? ~~ Nicholas Hilliard.
+What was the name of the first purpose-built theatre near London, opened in 1576? ~~ The Theatre.
+Which earl was the patron of a famous company of actors in the 1570s? ~~ The Earl of Leicester.
+What was taught above all in a grammar school? ~~ Latin.
+Why did food prices rise in the late 1500s? ~~ The population grew faster than the supply of food.
+Why did Drake attack Spanish ships and ports? ~~ To gain treasure and weaken Spain.
+Why did English merchants look for new markets after the 1560s? ~~ War and quarrels with Spain hurt the cloth trade with Antwerp.
+Why did the gentry become richer? ~~ Food prices and rents rose while they owned the land.
+Which building was known for having "more glass than wall"? ~~ Hardwick Hall.
+What was the "cult of Gloriana"? ~~ The praise of Elizabeth as a glorious, almost holy ruler.
+Why was the cloth trade a risky base for the economy? ~~ One product and one market meant that a war or a quarrel could throw thousands out of work.
+Why did the cloth trade fall sharply in 1551? ~~ The market at Antwerp was full, and the coins had lost their value.
+What did foreign textile workers bring, and what problem did they face? ~~ They brought new skills and jobs, but some local people resented them.
+How did London's growth affect the rest of the country? ~~ Its demand for food and fuel encouraged farmers and traders to produce for the market.
+What did exploration achieve for trade by 1588? ~~ New routes and companies, though cloth to Europe was still far more important.
+How did the closing of the monasteries change society? ~~ Land passed to the Crown and then mostly to gentry and nobles.
+
+## 1B.5
+Who led a rebellion in London in 1601? ~~ The Earl of Essex.
+Who became king of England when Elizabeth died? ~~ James VI of Scotland.
+Who led the great Irish rebellion that began in 1594? ~~ Hugh O'Neill.
+What happened to the Earl of Essex in February 1601? ~~ He was executed.
+Which favourite died in September 1588, soon after the Armada? ~~ The Earl of Leicester.
+Which port did Essex help to capture in 1596? ~~ Cadiz.
+Who became Lord Deputy of Ireland in 1600 and defeated the rebels? ~~ Lord Mountjoy.
+Which battle of 1598 was the worst English defeat in Ireland? ~~ Yellow Ford.
+What did Edmund Spenser write in honour of Elizabeth? ~~ The Faerie Queene.
+What was held each year on 17 November? ~~ Celebrations of the day when Elizabeth became queen.
+Which king of France did Elizabeth help in the 1590s? ~~ Henry IV.
+What did Essex do without permission in September 1599? ~~ He left Ireland and burst in on the queen.
+Who became Secretary of State in 1596? ~~ Robert Cecil.
+What was a "favourite" at court? ~~ A person who enjoyed the queen's special trust.
+Which law of 1601 set up a national system to help the poor? ~~ The Elizabethan Poor Law.
+What was "faction"? ~~ Rivalry between groups who competed for favour and posts.
+What was the royal power of "prerogative"? ~~ The rights that belonged to the monarch alone.
+Which Archbishop of Canterbury supported the queen against the Puritans in the 1590s? ~~ John Whitgift.
+What problems did England face in the 1590s? ~~ War costs, bad harvests, plague and trouble in Ireland.
+What was the "Golden Speech" of 1601? ~~ Elizabeth's promise to end the worst monopolies, and words of thanks.
+Why did Essex rebel in February 1601? ~~ He had lost the queen's favour and income, and blamed Cecil.
+Why did MPs complain about monopolies in 1601? ~~ They pushed up the price of everyday goods.
+Why did Essex fall out of favour in 1599? ~~ He made peace with the Irish rebel leader and left his post.
+What was Essex's main rivalry at court in the 1590s? ~~ With Robert Cecil.
+Why did the bad harvests of 1594 to 1598 matter? ~~ They led to hunger, high prices and food riots.
+Why did the war with Spain go on after 1588? ~~ Philip rebuilt his fleet, and fighting spread to France and Ireland.
+What happened to the Spanish fleets of 1596 and 1597? ~~ Storms drove them back.
+Why did Tyrone's rebellion worry the queen so much? ~~ Spain could use Ireland as a base to attack England.
+Why did the deaths of old councillors matter? ~~ Fewer advisers were left, and Robert Cecil gained great power.
+Why did so few people support Essex in February 1601? ~~ He offered no clear cause, and the Council acted fast.
+
 ## 1C.1
 Who became king in March 1625? ~~ Charles I.
 What was tonnage and poundage? ~~ A tax on imports and exports.
@@ -1057,6 +1217,134 @@ Why did de Klerk decide to negotiate? ~~ He saw that apartheid could not be save
 What did white voters decide in the referendum of March 1992? ~~ About two thirds supported de Klerk's reforms.
 What happened at Boipatong in June 1992? ~~ Over 40 people were killed, and the ANC left the talks for a time.
 Why was the murder of Chris Hani in April 1993 so dangerous? ~~ He was a popular leader, and it could have led to civil war.
+
+## 2B.1.1
+What was the Holy Roman Empire? ~~ A loose union of hundreds of states in central Europe.
+How many electors chose the Emperor? ~~ Seven.
+Who was Emperor from 1493 until 1519? ~~ Maximilian I.
+Which family held the title of Emperor throughout this period? ~~ The Habsburgs.
+What was the Diet, or Reichstag? ~~ An assembly of the princes, bishops and cities of the Empire.
+Which three archbishops were electors? ~~ Mainz, Cologne and Trier.
+What was an imperial free city? ~~ A city that owed duty only to the Emperor.
+Which rich banking family lived in Augsburg? ~~ The Fuggers.
+What was an indulgence? ~~ A grant by the Church that cut punishment for sin.
+Who sold indulgences near Wittenberg in 1517? ~~ Johann Tetzel.
+Which building in Rome were the indulgences of 1517 meant to pay for? ~~ St Peter's.
+Who was Pope from 1513 to 1521? ~~ Leo X.
+What was purgatory believed to be? ~~ A place where souls were cleansed before heaven.
+What does "anticlericalism" mean? ~~ Dislike of the clergy and their privileges.
+What was humanism? ~~ A movement that studied the original texts of the ancient world.
+Who wrote "In Praise of Folly", which mocked the clergy? ~~ Erasmus.
+Who invented printing with movable metal type in Mainz around 1450? ~~ Johannes Gutenberg.
+What was simony? ~~ The buying and selling of posts in the Church.
+What was the tithe? ~~ A tenth of produce that was paid to the Church.
+What was pluralism in the Church? ~~ Holding more than one post at the same time.
+Why was the Emperor's power weak in practice? ~~ He had no regular taxes or army for the Empire and needed the princes to agree.
+What did the princes hope to gain from a weak Emperor? ~~ Greater control over law, taxes and the Church in their own lands.
+What did the reforms of 1495 try to do? ~~ End private war and set up a common court for the Empire.
+Why did many knights feel bitter? ~~ Their incomes and military importance had fallen as princes grew stronger.
+How was the German economy changing by 1515? ~~ Trade, mining and banking were growing, but prices and population were rising too.
+What was life like for many peasants? ~~ Lords increased dues and limited the use of woods, streams and common land.
+Why did towns matter to the spread of new ideas? ~~ They had printers, schools, educated people and busy trade links.
+How religious were most Germans around 1515? ~~ Very: they built churches, bought indulgences and went on pilgrimages.
+What problems were found among parish clergy? ~~ Many were poorly trained and paid, and some lived with women or were often absent.
+Why was the wealth of the bishops resented? ~~ They were often nobles who ruled as princes and lived in luxury.
+
+## 2B.1.2
+Which order of monks or friars did Luther join in 1505? ~~ The Augustinians.
+Who was the ruler of Electoral Saxony who protected Luther? ~~ Frederick the Wise.
+What were the Ninety-Five Theses about? ~~ The sale and meaning of indulgences.
+Who was Luther's superior in his order and his adviser? ~~ Johann von Staupitz.
+Which cardinal questioned Luther at Augsburg in 1518? ~~ Cajetan.
+Who debated with Luther at Leipzig in 1519? ~~ Johann Eck.
+What does "sola fide" mean? ~~ By faith alone.
+What does "sola scriptura" mean? ~~ By scripture alone.
+Who was elected Holy Roman Emperor in June 1519? ~~ Charles V.
+What was "Exsurge Domine", issued in June 1520? ~~ A papal bull that condemned Luther's teaching.
+What did Luther do with the papal bull in December 1520? ~~ He burned it in public.
+Which bull of January 1521 excommunicated Luther? ~~ Decet Romanum Pontificem.
+What does "excommunication" mean? ~~ Being shut out of the Church.
+Which Bohemian reformer, burned in 1415, was Luther accused of following? ~~ Jan Hus.
+Which language were the Ninety-Five Theses first written in? ~~ Latin.
+What was the "priesthood of all believers"? ~~ The idea that all Christians are equal before God.
+Why did Luther suffer such worry as a friar? ~~ He feared that he could never do enough to please a God who judged him.
+How did Luther's study of St Paul change him? ~~ He came to believe that God gives righteousness freely to those with faith.
+What did Luther say about indulgences in 1517? ~~ They gave false security, and true repentance lasts for the whole of life.
+How did the printing press help Luther? ~~ His theses were translated and spread across Germany within weeks.
+Why did the Dominicans attack Luther so quickly? ~~ Tetzel was a Dominican, and they were rivals of the Augustinians.
+What did Cajetan demand at Augsburg in October 1518? ~~ That Luther should simply take back his words, without a debate.
+Why did Frederick the Wise protect Luther? ~~ He was proud of his university and thought that a German should have a fair hearing in Germany.
+Why did the Pope act slowly against Luther in 1518 to 1519? ~~ He needed Frederick's support in the choice of a new Emperor.
+What did Eck push Luther to say at Leipzig? ~~ That popes and councils could both be wrong.
+Why was the Leipzig debate a turning point? ~~ Luther now openly rejected the authority of the Church on the basis of scripture.
+What did Luther ask the German nobles to do in 1520? ~~ Reform the Church themselves, since the clergy had failed to do so.
+What did "The Babylonian Captivity of the Church" attack? ~~ The system of seven sacraments, of which Luther kept only two or three.
+What was the message of "The Freedom of a Christian"? ~~ Faith makes a person free, and good works follow from faith.
+Why was the election of Charles V important to Luther? ~~ The new Emperor was a devout Catholic, but he had promised not to outlaw Germans unheard.
+
+## 2B.1.3
+What did Luther translate while he was in hiding? ~~ The New Testament.
+What did the Edict of Worms declare Luther to be? ~~ An outlaw.
+Who led radical changes in Wittenberg while Luther was away? ~~ Andreas Carlstadt.
+What were the "Zwickau prophets"? ~~ Laymen who claimed that God spoke directly to them.
+Who led the Imperial Knights in the war of 1522 to 1523? ~~ Franz von Sickingen.
+Which years saw the Peasants' War? ~~ 1524–25.
+Which preacher led peasants at Frankenhausen and was executed? ~~ Thomas Müntzer.
+What was the name of the peasants' list of demands from Memmingen? ~~ The Twelve Articles.
+Whom did Luther marry in 1525? ~~ Katharina von Bora.
+Who wrote the "Loci Communes", the first full account of Lutheran belief? ~~ Philip Melanchthon.
+Who wrote most of the Augsburg Confession of 1530? ~~ Philip Melanchthon.
+What is a catechism? ~~ A book of questions and answers that teaches faith.
+When was Luther's complete German Bible published? ~~ 1534.
+Which prince married a second wife with Luther's secret consent in 1540? ~~ Philip of Hesse.
+What does the "Real Presence" mean? ~~ Christ is truly present in the bread and wine.
+Where did Luther die in February 1546? ~~ Eisleben.
+What did Luther say at Worms when he was asked to take back his works? ~~ He would do so only if he was shown to be wrong by scripture or clear reason.
+Why was Luther able to leave Worms alive? ~~ He had a safe conduct, and Frederick then had him "kidnapped" for his own safety.
+Why was the Edict of Worms not fully carried out? ~~ Charles left Germany for years, and many princes and cities chose to ignore it.
+How did Luther react to the changes in Wittenberg in 1522? ~~ He returned, preached for a week and slowed the pace so that the weak could follow.
+What does the revolt of the Imperial Knights show? ~~ Some used Luther's cause for their own ends, and princes could crush them easily.
+What did the Twelve Articles ask for? ~~ An end to serfdom, fairer dues, use of woods and the right to choose pastors.
+How were the peasants influenced by Luther? ~~ They took words such as "Christian freedom" and applied them to their social position.
+What did Luther first tell lords and peasants in the "Admonition to Peace"? ~~ Lords were to blame for injustice, but peasants had no right to rebel.
+Why did Luther write so harshly against the peasants in May 1525? ~~ He believed that rebellion was a sin and feared that it would destroy his reform.
+What was the result of the Peasants' War for the Lutheran movement? ~~ It lost some support among peasants and became more dependent on princes.
+What did Luther teach about good works? ~~ They are the fruit of faith and not a way to earn salvation.
+What was the German Mass of 1526? ~~ A service in German with a sermon, hymns and bread and wine for all.
+How did Luther's view of the Eucharist differ from Zwingli's? ~~ Luther believed that Christ's body was truly there; Zwingli saw a sign or memorial.
+Why was the failure at Marburg in 1529 important? ~~ Protestants stayed divided when they needed to unite against the Emperor.
+
+## 2B.1.4
+What did the Diet of Speyer of 1526 allow princes to do? ~~ Act on religion as they could answer to God and Emperor.
+What event of 1529 gave Protestants their name? ~~ A formal protest at the Diet of Speyer.
+What was the Schmalkaldic League, formed in 1531? ~~ A defensive alliance of Lutheran princes and cities.
+Which two princes led the Schmalkaldic League? ~~ John Frederick of Saxony and Philip of Hesse.
+Which prince turned the lands of the Teutonic Knights into a Lutheran duchy in 1525? ~~ Albrecht of Hohenzollern.
+Which elector of Saxony openly supported Lutheranism from 1525? ~~ John the Steadfast.
+Who was Charles V's brother, who governed Germany for him? ~~ Ferdinand.
+Which king of France fought a series of wars against Charles V? ~~ Francis I.
+Which sultan led the Ottoman Turks to the walls of Vienna in 1529? ~~ Suleiman the Magnificent.
+What was the Augsburg Interim of 1548? ~~ Charles's religious settlement, which was mostly Catholic.
+Which prince changed sides and attacked Charles V in 1552? ~~ Maurice of Saxony.
+Which treaty of 1552 gave Lutherans toleration for a time? ~~ Passau.
+Which settlement of 1555 ended the religious war in Germany? ~~ The Peace of Augsburg.
+What does "cuius regio, eius religio" mean? ~~ The ruler decides the religion of the land.
+Which Pope called the Council of Trent? ~~ Paul III.
+When did the Council of Trent first meet? ~~ 1545.
+Which cardinal worked for agreement with the Lutherans at Regensburg? ~~ Contarini.
+What did Charles V do in 1556? ~~ He gave up his thrones and later retired to a house near a monastery.
+Why did the Diet of Speyer of 1526 help the Lutherans? ~~ It let each prince decide for the time being, so that reform could spread.
+Why did some princes protest at Speyer in 1529? ~~ The Catholic majority had cancelled the freedom that was given in 1526.
+Why did the talks at Augsburg in 1530 fail? ~~ Neither side would give way on the Mass, the clergy and authority.
+Why did the talks at Regensburg in 1541 fail? ~~ They agreed on justification for a time, but not on the Eucharist or the Pope's authority.
+Why did some princes become Lutheran out of belief? ~~ They had read Luther, heard sermons and risked their lands for it.
+What material gains could a Lutheran prince make? ~~ Control of the Church, its land and income, and more power over subjects.
+Why did imperial cities often accept the Reformation early? ~~ Printers, preachers and guilds pressed councils that already ran much of Church life.
+Why was Albrecht of Hohenzollern's conversion important? ~~ Prussia became the first state with an official Lutheran Church.
+Why was Charles V so often away from Germany? ~~ He also ruled Spain, the Netherlands and much of Italy, and had wars to fight.
+How did the Turks help the Lutherans? ~~ Charles needed the princes' soldiers and money, so he had to make concessions.
+What was the Peace of Nuremberg of 1532? ~~ A truce in religion in return for help against the Turks.
+Why did German Catholic princes give Charles limited support? ~~ They feared that a strong Emperor would reduce their own liberty.
 
 ## 2C.1.1
 Who became King of France in 1774? ~~ Louis XVI.

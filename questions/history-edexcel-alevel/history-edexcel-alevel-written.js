@@ -4,6 +4,396 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "1B.1": {
+  "green": [
+   {
+    "q": "Outline two personal qualities of Henry VIII as a ruler.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Love of glory\n• Confidence\n• Little interest in paperwork\n• Quick to turn on servants\n• Strong image",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the succession was disputed in 1553.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mary was Catholic\n• Edward's \"Devise\"\n• Northumberland's ambition\n• Act of 1544\n• Doubts about her birth",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two duties of the Privy Council under Elizabeth.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Advice\n• Daily government\n• Letters to counties\n• Defence\n• Watching for plots",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three chief ministers and advisers of the Tudors between 1509 and 1588.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Wolsey\n• Cromwell\n• Somerset\n• Northumberland\n• Gardiner\n• Burghley\n• Walsingham\n• Leicester",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the marriage and succession questions mattered so much.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Danger of civil war\n• Mary Stuart\n• Foreign alliances\n• Parliament\n• Smallpox, 1562",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Elizabeth and her Parliaments sometimes disagreed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Marriage\n• Succession\n• Religion\n• Free speech\n• Monopolies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why William Cecil was so valuable to the queen.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loyalty\n• Hard work\n• Caution\n• Finance\n• Skill in Parliament",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Thomas Cromwell was so important to Henry VIII.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Parliament\n• Supremacy\n• Monasteries\n• Administration\n• Wales\n• Propaganda",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The role of Parliament was transformed in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1530s, statute, religion, confidence\n• Against: called by ruler, short, prerogative\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Tudor government depended more on ministers than on monarchs in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Ministers: Wolsey, Cromwell, Burghley\n• Monarchs: dismissal, policy, court\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1B.2": {
+  "green": [
+   {
+    "q": "Outline two steps by which Henry VIII ended the Pope's power in England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Submission of the Clergy, 1532\n• Appeals, 1533\n• Supremacy, 1534\n• Oath\n• Dissolution",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of popular Catholicism in 1509.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mass\n• Saints and shrines\n• Pilgrimages\n• Guilds and chantries\n• Prayers for the dead",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two Protestant influences in England between 1509 and 1547.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Luther's books\n• Tyndale\n• Anne Boleyn\n• Cromwell\n• Cranmer",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three changes in official religion between 1529 and 1563.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Supremacy\n• Ten Articles\n• Six Articles\n• Prayer Books of 1549 and 1552\n• Return to Rome, 1554\n• Settlement, 1559\n• Thirty-Nine Articles, 1563",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the religious settlement of 1559 was a compromise.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Divided country\n• Foreign threat\n• Queen's own views\n• Lords\n• Need for order",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Puritans did not succeed in changing the Church.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Queen's opposition\n• Whitgift\n• Divided aims\n• Loss of patrons\n• Marprelate Tracts",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why laws against Catholics became harsher from 1571.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bull\n• Plots\n• Priests\n• Spain\n• Fears of Parliament",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was little successful opposition to Henry VIII's religious changes.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oaths and treason law\n• Executions\n• Gradual steps\n• Gains for gentry\n• Loyalty to the king",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religious change in England was imposed from above in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: acts, royal wishes, commissioners\n• Against: Lollards, Protestant towns, Puritans\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Catholicism in England had been destroyed by 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: laws, conformity, 1569\n• Against: recusants, priests, gentry houses\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1B.3": {
+  "green": [
+   {
+    "q": "Outline two duties of JPs in Tudor England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Local justice\n• Wages\n• Poor relief\n• Vagrants\n• Recusants\n• Repair of roads",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two causes of poverty in Tudor England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Population\n• Prices\n• Enclosure\n• End of the monasteries\n• Bad harvests",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two punishments for beggars and vagrants.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Whipping\n• Stocks\n• Branding\n• Slavery law of 1547\n• House of Correction",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three risings between 1536 and 1569.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Lincolnshire, 1536\n• Pilgrimage of Grace, 1536\n• Western Rebellion, 1549\n• Kett, 1549\n• Lady Jane Grey, 1553\n• Wyatt, 1554\n• Northern Rebellion, 1569",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Pilgrimage of Grace took place.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Monasteries\n• Taxes\n• Dislike of Cromwell\n• Northern grievances\n• Food prices\n• Rumours",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the government feared vagrants.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Crime\n• Rebellion\n• Disease\n• No police\n• Growth of towns",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Crown needed to strengthen its control over Wales and the North.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Distance\n• Border\n• Great lords\n• Different laws\n• Pilgrimage of Grace\n• Scotland",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there were so few popular risings between 1570 and 1588.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Failure of 1569\n• JPs and lieutenants\n• Poor relief\n• Better harvests\n• Fear of Spain",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religion was the main cause of resistance to Tudor rule in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1536, 1549 in the West, 1569\n• Against: 1525, Kett, Wyatt, taxes\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The nobility were essential to Tudor control of England in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: lieutenants, Shrewsbury in 1536, land\n• Against: JPs, councils, Percys as a danger\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1B.4": {
+  "green": [
+   {
+    "q": "Outline two features of the cloth trade in the early sixteenth century.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Main export\n• Sold at Antwerp\n• Merchant Adventurers\n• Made in homes\n• Unfinished broadcloth",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of population growth.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Higher prices\n• Higher rents\n• Lower real wages\n• Growth of towns\n• More poor",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which printing affected England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• English Bibles\n• Royal propaganda\n• School books\n• Protestant ideas\n• Catholic books in secret",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three features of Elizabethan culture by 1588.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Theatre\n• Music of Tallis and Byrd\n• Miniatures\n• Prodigy houses\n• Poetry of Sidney\n• Portraits of the queen\n• Accession Day",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why English trade spread to new areas.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trouble at Antwerp\n• Companies\n• Spanish rivalry\n• Better ships\n• Hope of profit",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the new draperies became important after the 1560s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Refugees\n• Antwerp's decline\n• Lighter and cheaper\n• Southern Europe\n• Town councils' support",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why London grew so fast.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Court\n• Law\n• Migrants\n• End of monasteries freed land",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the gentry grew in number and importance.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Monastic land\n• Food prices\n• Law and office\n• Education\n• JPs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The dissolution of the monasteries was the main cause of social change in England in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: land, gentry, poor\n• Against: population, prices, trade\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Religious change was the most important influence on English culture in the years 1509 to 1588.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: images, Bible, schools\n• Against: patronage, print, humanism, London\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "1B.5": {
+  "green": [
+   {
+    "q": "Outline two problems of the 1590s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bad harvests, 1594 to 1597\n• War costs\n• Monopolies\n• Faction\n• Ireland",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Essex rebelled.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lost sweet wine monopoly\n• Failure in Ireland\n• Rivalry with Cecil\n• Debt\n• Pride",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two threats to security from Spain and Ireland after 1588.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Armadas of 1596 and 1597\n• Spanish troops in Brittany\n• Tyrone\n• Yellow Ford\n• Landing at Kinsale",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three arguments against the idea of a general crisis in the 1590s.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• No large rising\n• Taxes voted\n• Essex failed\n• Kinsale won\n• Poor Laws\n• Peaceful succession\n• Loyal gentry",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the last years of Elizabeth's reign were difficult.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Deaths of ministers\n• Essex and Cecil\n• War\n• Taxes\n• Monopolies\n• No named heir",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the war in Ireland was so costly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• O'Neill's skill\n• Spanish help\n• Terrain\n• Essex's failure\n• Mountjoy's long campaign",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Essex lost the queen's favour.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ireland\n• Truce with Tyrone\n• Return without leave\n• Temper\n• Cecil",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why James VI came to the throne without trouble.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cecil's plans\n• Protestant\n• Tudor blood\n• No strong rival\n• Wish for stability",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Extract 1: The 1590s brought together every trouble that a Tudor government could fear. A war without end emptied the treasury. Four harvests failed in a row, and in the northern hills people starved. The queen, old and hard to move, let her court split into armed camps, and in 1601 one of her own favourites tried to raise London against her. The system that had worked for thirty years was breaking down.\nExtract 2: Troubles there were, but a crisis means that something must give way, and nothing did. Taxes were voted and mostly paid. The poor were hungry, but they did not rebel. Essex rode through the richest city in the kingdom and hardly a man joined him. When the old queen died, a foreign king came south to cheers. Few governments have ended so quietly.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that Elizabeth's government faced a general crisis in its last years? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Extract 1: links war, hunger, faction\n• Extract 2: defines crisis, shows survival\n• Knowledge: cost of war over 4 million pounds, Oxfordshire 1596, Poor Laws, Cecil's plans for James\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   },
+   {
+    "q": "Extract 1: In 1601 crowds pressed into the lobby of the Commons, and members shouted down the queen's ministers over monopolies. She had to retreat in public. Behind the anger lay a deeper question about whether the Crown could tax by royal grant what Parliament had not agreed to. The quarrels of the next reign had already begun.\nExtract 2: The storm of 1601 lasted a few days and ended in tears of gratitude. The same members had voted the largest grant of the reign. What truly threatened Elizabeth lay outside Westminster, in Ulster, where one lord with Spanish help came close to ending English rule and swallowed the money that Parliament gave.\n(The extracts were written for this question.)\nIn the light of differing interpretations, how convincing do you find the view that conflict with Parliament was the most serious problem of Elizabeth's last years? To explain your answer, analyse and evaluate the material in both extracts, using your own knowledge of the issues.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Extract 1: monopolies, prerogative, long term\n• Extract 2: tax grant, Golden Speech, Ireland\n• Knowledge: 1597 promise, twelve monopolies cancelled, Yellow Ford, Kinsale\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): explains both views and the basis of each argument, tests them with exact knowledge, and reaches a convincing judgement on the view in the question.\nLevel 4 (13 to 16): explains both views and compares them, using good knowledge. The judgement on the view is supported.\nLevel 3 (8 to 12): explains the key points of both extracts and links them to some knowledge. The judgement has limited support.\nLevel 2 (4 to 7): picks out points from the extracts and adds knowledge that is not well linked.\nLevel 1 (1 to 3): copies or rewords parts of the extracts.\nAll 20 marks are for AO3. Work with both extracts and your own knowledge, and answer the view in the question."
+   }
+  ]
+ },
  "1C.1": {
   "green": [
    {
@@ -2574,6 +2964,318 @@ const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
     "marks": 20,
     "tier": "red",
     "modelAnswer": "• Source 1: private, frank, shows fear for the future from strength\n• One minister\n• Source 2: public, claims credit for the movement\n• Exaggerates loss of control\n• Together: agree on economy, differ on who had the upper hand\n• Knowledge: debt crisis, emergency, Berlin Wall, secret talks\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.1.1": {
+  "green": [
+   {
+    "q": "Outline two features of the Holy Roman Empire.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Emperor\n• Seven electors\n• Hundreds of states\n• Free cities\n• Imperial Diet",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two complaints about the clergy in Germany.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Absence\n• Pluralism\n• Poor training\n• Wealth\n• Women\n• Simony",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ways in which the papacy took money from Germany.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Indulgences\n• Annates from new bishops\n• Fees for permissions\n• Taxes\n• Legal costs",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three groups in German society around 1515.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Princes\n• Prince-bishops\n• Knights\n• City patricians\n• Craftsmen\n• Parish clergy\n• Peasants",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Emperor found it hard to govern the Empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Elected\n• No army or tax\n• Size\n• Princes\n• Other wars\n• Weak institutions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was resentment of the papacy in Germany.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Money\n• Italian popes\n• No strong ruler\n• Legal cases\n• National feeling",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why humanism was important in Germany.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Greek and Hebrew\n• Universities\n• Criticism of abuses\n• Printing\n• Erasmus and Hutten",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the sale of indulgences was controversial by 1517.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tetzel's claims\n• Albrecht's debt\n• Rome's needs\n• Fear of purgatory\n• Repentance forgotten",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Church in Germany was in urgent need of reform in the years before 1517.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: absence, wealth, indulgences\n• Against: devotion, building, reformers inside\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a satire by a humanist scholar, printed at Strasbourg in 1511 (adapted). \"The monks count the knots in their belts and call it holiness. They bray the psalms like donkeys, and believe that the ears of the saints are charmed.\"\nSource 2: From the will of a merchant of Nuremberg, 1514. \"I leave one hundred gulden for Masses for my soul, twenty for candles before the Virgin, and fifty for the sermon which is given each week in our church, which I have loved.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate attitudes to the Church in Germany before 1517? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: clever, for educated readers, meant to mock\n• Shows humanist criticism\n• Source 2: private and legal, shows real devotion and support for preaching\n• One rich man\n• Together: criticism and piety side by side\n• Knowledge: Erasmus, endowed preachers, pilgrimages, Gravamina\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.1.2": {
+  "green": [
+   {
+    "q": "Outline two influences on the young Luther.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Strict friars\n• St Paul\n• St Augustine\n• Staupitz\n• Visit to Rome\n• Humanist Greek texts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two main ideas of Luther by 1520.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Faith alone\n• Scripture alone\n• Priesthood of all believers\n• Two or three sacraments\n• Attack on papal authority",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why Frederick the Wise protected Luther.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pride in his university\n• Fair trial in Germany\n• Dislike of Rome's money\n• Influence of Spalatin",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events from the Ninety-Five Theses to excommunication.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Theses, 1517\n• Heidelberg, 1518\n• Cajetan, 1518\n• Leipzig, 1519\n• Exsurge Domine, 1520\n• Three pamphlets, 1520\n• Burning of the bull\n• Decet, 1521",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Luther wrote the Ninety-Five Theses.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tetzel\n• Pastoral worry\n• Belief about repentance\n• Money to Rome\n• Wish for debate",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Leipzig debate was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Eck's skill\n• Hus\n• Councils can be wrong\n• Scripture alone\n• More fame",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the papacy failed to silence Luther before 1521.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Imperial election\n• Frederick\n• Slow start\n• Printing\n• Support in the cities",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Luther's writings of 1520 had such an effect.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• German\n• Short\n• Attack on Rome\n• Appeal to nobles\n• Clear beliefs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The printing press was the main reason for the impact of Luther's protest in the years 1517 to 1521.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: speed, German, pictures\n• Against: message, Frederick, papal errors, grievances\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From an account written by Luther to a friend, October 1518 (adapted). \"He told me not to dispute but to say one word: I recant. He would have me believe him against the scriptures, and laughed when I spoke of faith.\"\nSource 2: From a letter by a member of the cardinal's household, October 1518. \"The friar has deep eyes and strange ideas in his head. My lord was ordered to hear a submission and not to hold a school. He offered kindness and was answered with quotations.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the reasons for the failure of the talks between Luther and Cardinal Cajetan in 1518? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: one side, close in time, shows his sense of injustice\n• Wishes to win support\n• Source 2: other side, shows limits on Cajetan's orders\n• Loyal servant\n• Together: different aims for the meeting\n• Knowledge: orders from Rome, Frederick, authority of the Pope, Unigenitus\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.1.3": {
+  "green": [
+   {
+    "q": "Outline two beliefs of the Lutheran Church by 1530.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Justification by faith\n• Scripture\n• Two sacraments\n• Real Presence\n• Bread and wine for all\n• Married clergy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two demands in the Twelve Articles.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Choice of pastor\n• Fair tithe\n• End of serfdom\n• Use of woods and rivers\n• Fair rents and dues",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two results of Luther's stay in the Wartburg.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• New Testament in German\n• Changes went ahead without him\n• Radicals gained\n• He became a hero",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three ways in which Lutheran ideas were taught.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• German Bible\n• Sermons\n• Catechisms\n• Hymns\n• German Mass\n• Schools\n• Pamphlets and pictures\n• Visitations",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Luther opposed the Peasants' War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Obedience to rulers\n• Misuse of his ideas\n• Müntzer\n• Fear for reform\n• Reliance on princes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Philip Melanchthon was important to Lutheranism.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Loci Communes\n• Augsburg Confession\n• Education\n• Moderation\n• Friend and aide of Luther",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Luther returned to Wittenberg in 1522.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Carlstadt\n• Riots over images\n• Zwickau prophets\n• Council's request\n• Danger to reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the affair of Philip of Hesse damaged Lutheranism.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bigamy a crime\n• Luther's advice\n• Lie\n• Hold for Charles\n• Split League",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Peasants' War was a disaster for the Lutheran Reformation.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: lost support, deaths, dependence\n• Against: princes joined, order, towns\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a pamphlet by Luther, May 1525 (adapted). \"Let everyone who can strike, slay and stab, in secret or in the open, and remember that nothing can be more poisonous than a rebel. It is just as when one must kill a mad dog.\"\nSource 2: From a letter by a pastor in Thuringia to a friend, July 1525. \"They ask me why the Doctor praised freedom in one year and the hangman in the next. I tell them that he meant freedom of the soul. They answer that it was not their souls that were taken to Frankenhausen.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate Luther's response to the Peasants' War? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: Luther's own words, angry, meant to act on princes\n• Appeared as the slaughter began\n• Source 2: private, shows lost trust in a village\n• One pastor\n• Together: principle and its price\n• Knowledge: Admonition to Peace, Müntzer, up to 100,000 dead, duty to rulers\n• Judgement on the enquiry",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
+   }
+  ]
+ },
+ "2B.1.4": {
+  "green": [
+   {
+    "q": "Outline two reasons why princes became Lutheran.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Belief\n• Church land\n• Control of the clergy\n• Independence from the Emperor\n• Example of others",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two problems that kept Charles V away from Germany.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Wars with France\n• Turks\n• Revolts in Spain\n• Italy\n• Size of his lands",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two terms of the Peace of Augsburg.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lutheranism legal\n• Ruler chooses the faith\n• Right to move away\n• Church land taken by 1552 kept\n• Bishops who converted lost their lands",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three key events in the spread and survival of Lutheranism.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Speyer, 1526\n• Protest, 1529\n• Augsburg Confession, 1530\n• Schmalkaldic League, 1531\n• Regensburg, 1541\n• Mühlberg, 1547\n• Interim, 1548\n• Passau, 1552\n• Peace, 1555",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the attempts at religious agreement failed between 1526 and 1541.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mass\n• Papal authority\n• Hard-liners\n• Distrust\n• Politics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Schmalkaldic League was formed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Augsburg, 1530\n• Threat of force\n• Defence\n• Philip of Hesse\n• Political liberty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Charles V could not keep his victory of 1547.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Interim\n• Fear of his power\n• Quarrel with Pope\n• Maurice\n• France\n• Lack of money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the papacy was slow to respond to the Lutheran challenge.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Italian politics\n• Sack of Rome\n• Fear of councils\n• Quarrels with Charles\n• Underestimated it",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Lutheranism survived in the years 1521 to 1555 mainly because of the problems of Charles V.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: France, Turks, absence\n• Against: princes, cities, ideas, weak papacy\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Lutheran prince to his son, 1531. \"If they take our lands for this faith, let them. I have read the gospel for myself, and I would sooner be a poor Christian than a rich servant of Rome.\"\nSource 2: From a report by an envoy of Ferdinand of Austria, 1534. \"In the duchy they preach against greed on Sunday, and on Monday the duke's men count the silver from the convents. I have seen the lists. The poor box has not grown, but the stables have.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nHow far could the historian make use of Sources 1 and 2 together to investigate the motives of the princes who supported Lutheranism? Explain your answer, using both sources, the information given about them and your own knowledge of the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Source 1: private, sincere in tone, by a prince\n• May wish to be remembered well\n• Source 2: hostile Catholic agent, claims to have seen evidence\n• Together: belief and profit side by side\n• Knowledge: Hesse's university and hospitals, Saxony, Württemberg 1534, risk of outlawry\n• Judgement on the enquiry",
     "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions from both sources together, weighs their limits in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions from both sources, sets them in context and weighs their reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions, adds context, and judges the usefulness of the sources with some reasons.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the sources come from.\nLevel 1 (1 to 3): copies or rewords the sources.\nAll 20 marks are for AO2. Use the two sources together for the enquiry in the question."
    }
   ]

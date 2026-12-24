@@ -1,0 +1,73 @@
+# State control and popular resistance in England, 1509-88
+## green
+@history-ocr-alevel/Y107.2.green 15,16
+@history-ocr-alevel/Y107.3.green 3,5,6
+@history-aqa-alevel/1C.2.green 5,12
+@history-aqa-alevel/1C.3.green 6,11,14
+@history-aqa-alevel/1C.4.green 6,7
+Where did the Council of the North usually meet? | York | Durham | Carlisle | Lincoln
+What did the Marcher Council control? | Wales and the borders | Cornwall and Devon | Kent and Sussex | The Scottish islands
+Which noble family dominated Northumberland? | The Percys | The Howards | The Seymours | The Cecils
+What was a "muster"? | A gathering of local men to check weapons and train | A tax on wool that was paid at the ports each year | A meeting of bishops that dealt with heresy cases | A fair at which farm workers were hired for a year
+Which tree did Kett's rebels meet under? | The Oak of Reformation | The Yew of Norfolk | The Elm of Liberty | The Ash of the Commons
+What was a House of Correction, or Bridewell? | A place where vagrants were punished and made to work | A school for the sons of poor nobles and clergy | A court that dealt with quarrels over land in Wales | A hospital for soldiers who had been hurt in war
+Which law of 1601 was built on earlier Tudor poor laws of 1572 and 1576? | The Elizabethan Poor Law | The Act of Uniformity | The Statute of Artificers | The Treason Act
+What did rebels of 1536 carry on their banners? | The Five Wounds of Christ | The Tudor rose and crown | The arms of the King of Spain | The Dragon of Wales
+## amber
+@history-aqa-alevel/1C.2.amber 5,12
+@history-aqa-alevel/1C.3.amber 4,5,6
+@history-aqa-alevel/1C.4.amber 5,18
+@history-ocr-alevel/Y107.3.amber 6,7,8,9
+How did the Acts of Union of 1536 and 1543 change Wales? | English law, counties and seats in Parliament replaced the old system of lordships | Wales became a separate kingdom with its own Parliament, coins and army | Welsh lords were given complete control over law and taxes on their own lands | The Marcher Council was closed and power passed to the bishops of Wales
+Why was the Council of the North made permanent after 1537? | The Pilgrimage of Grace had shown that the Crown needed a closer hold on the region | The King of Scotland had asked for a body that could settle quarrels at the border | The northern nobles had asked for it, since they wished to pay more in royal taxes | The Archbishop of York had died, and there was nobody left to run the northern Church
+Why did the Crown still need the nobility to control the counties? | Nobles had land, tenants and local respect, and there was no standing army | Nobles were the only people who were allowed by law to read royal orders | Nobles had been given the right to choose which laws would apply to them | Nobles paid the wages of all the soldiers who served in the royal army
+How did the work of JPs grow in the Tudor period? | They were given many new duties, from wages and vagrants to recusants | They lost their duties one by one as judges were sent from London | They became paid officials who lived at court and rarely saw their county | They were limited to murder cases and had no other business to deal with
+What was the job of a Lord Lieutenant under Elizabeth? | To organise the defence and the militia of a county | To collect tithes from farmers for the parish clergy | To run the queen's household when she was on progress | To speak for the county's merchants in foreign ports
+What did the harsh Vagrancy Act of 1547 allow? | Vagrants could be made slaves for two years | Vagrants could be sent to colonies in America | Vagrants could be given land of their own to farm | Vagrants could be made to join the royal navy
+How had towns such as Norwich dealt with poverty by the 1570s? | They made lists of the poor, raised a rate and set people to work | They shut their gates to everybody who had been born outside the walls | They closed their markets so that the poor would go elsewhere for food | They asked the monasteries to take the poor and to give them lodging
+Why did resistance to Tudor rule decline between 1570 and 1588? | Landowners were tied to the Crown, poor relief had spread and memories of 1569 were strong | Taxes had been abolished, land had been shared out and prices had fallen in each year | A large royal army had been placed in every county and had taken away all weapons | The people had been given the vote and could remove the government without violence
+What did the Amicable Grant and the subsidy of 1523 show about taxation? | People would resist when demands were heavy and came too often | People would pay any sum as long as the king asked for it himself | People believed that only the clergy should have to pay for wars | People refused all taxes, so that Henry had to end his wars at once
+## red
+@history-aqa-alevel/1C.2.red 6
+@history-aqa-alevel/1C.3.red 5
+@history-ocr-alevel/Y107.3.red 4,5
+Which rising came closest to changing royal policy? | The Pilgrimage of Grace, since the Crown was outnumbered and had to negotiate | Kett's rebellion, since the king agreed to all its demands and shared out the land | Wyatt's rebellion, since it forced Mary to give up her marriage to Philip of Spain | The Northern Rebellion, since it freed Mary Stuart and brought back the Mass
+Why did rebels so often claim to be loyal to the monarch? | They believed that bad advisers were to blame, and open treason was sinful and dangerous | They had been told by the monarch in secret to rise against the Privy Council | They did not know who the monarch was, because news took many years to reach them | They had been paid by the Council, which wished to test how loyal the people were
+Which best explains the failure of Tudor popular risings? | They were regional, had limited aims and trusted royal promises, while the elite stayed loyal | They were led by foreign soldiers, who went home when their wages were no longer paid | They took place only in winter, when no roads could be used and when food was short | They were planned by the Crown, which always knew the names of the leaders in advance
+How did control of the regions change from 1509 to 1588? | It moved from great nobles towards councils, JPs and lieutenants tied to the Crown | It moved from royal officials to great nobles, who ruled whole regions as they wished | It moved from laymen to bishops, who took charge of justice, taxes and defence | It moved from the counties to London, so that no local officials were needed at all
+What does the change in poor laws between 1531 and 1576 show? | Punishment went on, but the state began to accept a duty to provide relief and work | Punishment ended, as the state gave all beggars free land and houses in the towns | Relief ended, as the state now believed that all poverty was caused by laziness | Nothing changed, as each law simply repeated the words of the one before it
+Which overall judgement on order and resistance is best supported? | The Tudors were at times badly shaken, but no rising removed a ruler or lasted for long | The Tudors were never challenged, since the people had no reason to be unhappy | The Tudors lost control of the North and the West for most of the period | The Tudors were saved each time by armies sent by the Holy Roman Emperor
+## w-green
+O4 | duties of JPs in Tudor England. | Local justice; Wages; Poor relief; Vagrants; Recusants; Repair of roads
+O4 | causes of poverty in Tudor England. | Population; Prices; Enclosure; End of the monasteries; Bad harvests
+O4 | punishments for beggars and vagrants. | Whipping; Stocks; Branding; Slavery law of 1547; House of Correction
+O6 | risings between 1536 and 1569. | Lincolnshire, 1536; Pilgrimage of Grace, 1536; Western Rebellion, 1549; Kett, 1549; Lady Jane Grey, 1553; Wyatt, 1554; Northern Rebellion, 1569
+## w-amber
+@history-aqa-alevel/1C.2.w-amber 2
+@history-ocr-alevel/Y107.3.w-amber 4
+P10 | Explain why the Crown needed to strengthen its control over Wales and the North. | Distance; Border; Great lords; Different laws; Pilgrimage of Grace; Scotland
+P10 | Explain why there were so few popular risings between 1570 and 1588. | Failure of 1569; JPs and lieutenants; Poor relief; Better harvests; Fear of Spain
+## w-red
+E25 | Religion was the main cause of resistance to Tudor rule in the years 1509 to 1588. | For: 1536, 1549 in the West, 1569; Against: 1525, Kett, Wyatt, taxes; Judgement
+E25 | The nobility were essential to Tudor control of England in the years 1509 to 1588. | For: lieutenants, Shrewsbury in 1536, land; Against: JPs, councils, Percys as a danger; Judgement
+## practice
+O4 | demands of the rebels of 1536. | Save monasteries; End new taxes; Remove Cromwell; Parliament in the North; Heresy stopped
+O4 | actions by which the Crown ended risings. | Promises; Pardons; Loyal nobles; Foreign soldiers in 1549; Executions
+O4 | ways in which the poor were helped. | Charity; Almshouses; Parish collections; Work; Town schemes such as Norwich
+O4 | reasons for resistance to taxes in the 1520s. | Heavy subsidy of 1523; Amicable Grant had no consent; Loss of work in cloth; Failure in France
+O6 | officials and bodies that kept order in Tudor England. | Privy Council; Council of the North; Marcher Council; Lord Lieutenants; JPs; Sheriffs; Constables
+O6 | laws about the poor from 1531 to 1576. | 1531: licences to beg; 1536: parish alms; 1547: slavery; 1552: registers; 1563: fines for refusing to give; 1572: compulsory rate; 1576: work and Houses of Correction
+O6 | reasons why Tudor rebellions failed. | Limited aims; Regional; Trust in promises; Noble loyalty; Superior force; Few links between groups; Foreign help absent
+P10 | Explain why there was so much unrest in 1549. | Prayer Book; Enclosure; Prices; Somerset's promises; Weak local control
+P10 | Explain why the power of JPs grew under the Tudors. | Cheap; Local knowledge; New laws; Loyalty of gentry; Decline of great nobles
+P10 | Explain why the Northern Rebellion of 1569 failed. | Few joined; Mary Stuart moved; No Spanish help; Royal army; Poor plan
+P10 | Explain why attitudes to the poor began to change by the 1570s. | Numbers; Fear; Towns' example; Humanist ideas; Failure of harsh laws
+E25 | The Pilgrimage of Grace was the only serious popular threat to the Tudors in the years 1509 to 1588. | For: size, class range, aims; Against: 1549, 1554, 1569; Judgement
+E25 | Fear, and not concern, shaped Tudor laws on the poor in the years 1509 to 1588. | Fear: vagrants, riots; Concern: Christian duty, relief, towns; Judgement
+E25 | Tudor control of the North was weak in the years 1509 to 1588. | For: 1536, 1569, Percys; Against: Council, few risings, elite; Judgement
+E25 | Economic problems caused more unrest than political ambition in the years 1509 to 1588. | Economic: 1525, 1549; Political: 1553, 1554, 1569; Judgement
+E25 | JPs were the key to Tudor control of the localities in the years 1509 to 1588. | For: duties, number; Against: unpaid, lax, councils and nobles; Judgement
+E25 | Resistance to taxation was a greater problem than religious rebellion for the Tudors in the years 1509 to 1588. | Tax: 1523 to 1525, 1536; Religion: 1536, 1549, 1569; Judgement
+E25 | Local authorities did more than central government to help the poor in the years 1509 to 1588. | Local: London, Norwich; Central: laws of 1572, 1576; Judgement
+E25 | Rebellions achieved nothing in the years 1509 to 1588. | For: defeats, executions; Against: 1525, fall of Somerset, slower change; Judgement
+E25 | The years 1536 to 1554 were the most dangerous for the Tudor monarchy in the period 1509 to 1588. | For: five risings, child and woman rulers; Against: 1569, plots, Spain; Judgement

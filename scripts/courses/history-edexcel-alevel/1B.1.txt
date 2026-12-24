@@ -1,0 +1,61 @@
+# Monarchy and government in England, 1509-88
+## green
+@history-aqa-alevel/1C.2.green 2,8,10
+@history-ocr-alevel/Y106.3.green 16,18
+@history-aqa-alevel/1C.3.green 1,2,12,13
+@history-aqa-alevel/1C.4.green 1,15
+@history-ocr-alevel/Y107.2.green 6,8,9,10,18
+Who was the first queen to rule England in her own right for any length of time? | Mary I | Elizabeth I | Anne Boleyn | Catherine Parr
+What does "King-in-Parliament" mean? | The highest law came from monarch, Lords and Commons acting together | The monarch was obliged to attend each debate held in the Commons | The monarch was elected by the two houses at the start of each reign | Parliament could rule without any monarch in a time of emergency
+Which law of 1533 said that England was an "empire" with no judge above its king? | The Act in Restraint of Appeals | The Act of Six Articles | The Treason Act | The Act of Uniformity
+What was the job of the royal Secretary under Cromwell and later Cecil? | To manage the monarch's letters, business and Council | To collect the taxes that were owed by the clergy | To command the royal army when it fought abroad | To keep the accounts of the king's private kitchens
+## amber
+@history-aqa-alevel/1C.2.amber 3,6,9,13
+@history-ocr-alevel/Y106.4.amber 14,20
+@history-aqa-alevel/1C.3.amber 11,12,13
+@history-aqa-alevel/1C.4.amber 1,2
+@history-ocr-alevel/Y107.2.amber 10,11,16,18,20
+Why were Parliaments before 1529 less important than later ones? | They met rarely, and mostly to grant taxes for war | They met each year but were never asked to pass laws | They were made up only of bishops and royal servants | They had been banned by Henry VII and met in secret
+How did popular views of Henry VIII and Mary I differ at the start of each reign? | Both were welcomed, but Mary's marriage plan soon cost her support | Both were hated, but Henry's marriage plan soon won him support | Henry was unknown to the people, while Mary was feared as a tyrant | Henry was thought too old to rule, while Mary was thought too young
+Why was it a problem that Mary and Elizabeth were women, in the eyes of many at the time? | Rule was seen as a man's role, and a husband might take control | The law of England said that no woman could own land or a title | The Pope had ruled that women could not be crowned in a church | Parliament could not meet while there was a woman on the throne
+How did Elizabeth turn her sex to political advantage? | She presented herself as a virgin queen who was married to her kingdom | She handed all military and religious decisions to her male relations | She promised that only women would be given posts at her court | She refused to appear in public, so that no one could judge her
+## red
+@history-aqa-alevel/1C.2.red 1,2
+@history-ocr-alevel/Y107.2.red 1,2
+Which best explains the greater role of Parliament by 1588? | Rulers needed statute law for changes in religion, succession and tax | Members had fought a war to win the right to meet when they wished | Rulers had lost the power to call Parliament and to send it home | Members were by then elected by all adult men in each county
+Which best compares Wolsey, Cromwell and Burghley? | Wolsey relied on the king's favour and Church office, while the other two worked more through Council and statute | Wolsey worked mainly through Parliament, while the other two avoided it and governed through the Church and its courts | All three were great nobles by birth, who had inherited their places on the Council from their fathers and grandfathers | All three were dismissed and executed, since no Tudor minister was able to keep the trust of the ruler for long
+How far did the disputed successions of 1547 to 1558 weaken the monarchy? | They caused short crises, but the lawful heir and the machinery of government survived | They ended royal power, which passed to a council elected by Parliament until 1558 | They had no effect at all, because each new ruler was an adult with a clear claim | They led to a long civil war between the supporters of Lady Jane Grey and of Mary
+Which is the best argument that personal monarchy still mattered most in 1588? | Policy depended on winning the queen's agreement, as the delay over Mary Stuart shows | Policy was made by a vote in the Commons, which the queen had to accept without delay | Policy was fixed by a written constitution, which no monarch was permitted to change | Policy was set by the Archbishop of Canterbury, who had to approve each of the laws
+What does the career of William Cecil suggest about Tudor government? | It worked best when a trusted minister led a small, professional Council | It worked best when no minister served for more than a few months | It worked best when the ruler took no interest in the daily business | It worked best when great nobles were left to govern by themselves
+Which overall judgement on government from 1509 to 1588 is best supported? | It became more national and more based on law, but it still rested on the monarch's will | It became less national and less based on law, as the monarch's will counted for nothing | It stayed exactly as it had been, with the same offices, courts and use of Parliament | It was turned into a modern democracy, with parties, ministries and regular elections
+## w-green
+O4 | personal qualities of Henry VIII as a ruler. | Love of glory; Confidence; Little interest in paperwork; Quick to turn on servants; Strong image
+O4 | reasons why the succession was disputed in 1553. | Mary was Catholic; Edward's "Devise"; Northumberland's ambition; Act of 1544; Doubts about her birth
+O4 | duties of the Privy Council under Elizabeth. | Advice; Daily government; Letters to counties; Defence; Watching for plots
+O6 | chief ministers and advisers of the Tudors between 1509 and 1588. | Wolsey; Cromwell; Somerset; Northumberland; Gardiner; Burghley; Walsingham; Leicester
+## w-amber
+@history-ocr-alevel/Y107.2.w-amber 1,3,4
+@history-aqa-alevel/1C.2.w-amber 3
+## w-red
+E25 | The role of Parliament was transformed in the years 1509 to 1588. | For: 1530s, statute, religion, confidence; Against: called by ruler, short, prerogative; Judgement
+E25 | Tudor government depended more on ministers than on monarchs in the years 1509 to 1588. | Ministers: Wolsey, Cromwell, Burghley; Monarchs: dismissal, policy, court; Judgement
+## practice
+O4 | changes in government made in the 1530s. | Smaller Privy Council; Court of Augmentations; Secretary's role; Use of statute; Wales and the North
+O4 | difficulties that Mary I faced as queen. | Gender; Religion; Marriage; Large Council; Inherited debt
+@history-ocr-alevel/Y107.2.practice 1
+O4 | ways in which a Tudor monarch could control Parliament. | Call and dismiss; Speaker; Councillors in the Commons; Veto; Royal speeches
+O6 | important Acts of Parliament from 1509 to 1588. | Appeals, 1533; Supremacy, 1534; Succession, 1544; Uniformity, 1549 and 1552; Repeals under Mary; Settlement, 1559; Laws against Catholics, 1571 to 1585
+@history-ocr-alevel/Y107.2.w-green 4
+@history-ocr-alevel/Y107.2.practice 5
+P10 | Explain why Wolsey was able to dominate government until 1529. | King's trust; Hard work; Offices; Church power; No rival
+P10 | Explain why Mary I was able to defeat the attempt to change the succession in 1553. | Lawful claim; Tudor loyalty; Support in East Anglia; Council changed sides; Speed
+@history-ocr-alevel/Y107.2.practice 8,9
+E25 | Thomas Cromwell did more than any other minister to change English government in the years 1509 to 1588. | For: statute, Council, supremacy; Against: Wolsey, Burghley, king's role; Judgement
+E25 | Being a woman weakened the authority of Tudor monarchs in the years 1553 to 1588. | For: Wyatt, marriage, Knox; Against: Elizabeth's image, 1553, ministers; Judgement
+E25 | Disputes over the succession were the greatest danger to Tudor monarchs in the years 1509 to 1588. | For: break with Rome, 1553, Mary Stuart; Against: religion, rebellion, foreign war; Judgement
+E25 | Parliament was little more than a tool of the Crown in the years 1509 to 1588. | For: calls, management, votes; Against: 1523, 1555, Wentworth, marriage; Judgement
+E25 | Tudor monarchs were popular with their people in the years 1509 to 1588. | For: 1509, 1553, Elizabeth; Against: 1525, 1536, 1549, burnings; Judgement
+E25 | The years 1529 to 1540 changed English government more than any other part of the period 1509 to 1588. | For: supremacy, statute, Council; Against: limits, 1559, growth under Burghley; Judgement
+E25 | Henry VIII was a stronger ruler than Elizabeth I. | Henry: supremacy, fear; Elizabeth: long peace, Council; Weaknesses of both; Judgement
+E25 | The Privy Council was the most important part of Tudor government in the years 1540 to 1588. | For: daily rule, 1547 to 1553, Burghley; Against: monarch, court, Parliament; Judgement
+E25 | Conflict between Crown and Parliament grew steadily in the years 1529 to 1588. | For: marriage, religion, free speech; Against: shared aims, management; Judgement

@@ -1,0 +1,55 @@
+# Religious changes in England, 1509-88
+## green
+@history-aqa-alevel/1C.2.green 13,15,16
+@history-ocr-alevel/Y106.4.green 14,18
+@history-ocr-alevel/EQ.2.green 1,2,3,6,7,8
+@history-ocr-alevel/Y107.1.green 1,2,3,4,7,10,13,16
+Who were the "seminary priests"? | English Catholics trained abroad and sent home in secret | Protestant teachers who worked in the new grammar schools | Monks who were allowed to stay in England after 1540 | Priests who wrote the Book of Common Prayer with Cranmer
+## amber
+@history-aqa-alevel/1C.2.amber 8,10,14
+@history-ocr-alevel/EQ.2.amber 1,3,8,12
+@history-ocr-alevel/Y107.1.amber 1,2,4,5,7,11,14,19
+How did Anne Boleyn help the spread of reform? | She owned reforming books, protected reformers and helped men like Cranmer to rise | She closed the monasteries herself and gave all of their wealth to the poor of London | She persuaded the Pope to allow an English Bible in return for the king's obedience | She wrote the first Protestant prayer book, which was used in churches until 1549
+What was the general state of the English Church before 1529? | Most people supported it, though some criticised wealthy or absent clergy | Most people had stopped going to church and had become followers of Luther | It had been closed by order of the Pope after the failure of the king's war | It was already independent of Rome and used only the English language
+Where did Catholic belief last longest under Elizabeth? | In the North, in Lancashire and in the homes of some gentry families | In London, in Kent and among the merchants of the south-east ports | In the universities, where all the teachers had to be Catholic priests | In the royal court, where Mass was said each day for the whole Council
+What part did Catholic nobles play in keeping the old faith alive? | They sheltered priests and protected tenants, but few of them supported rebellion | They raised a large army each year and controlled the whole of the north until 1588 | They paid for new monasteries to be built in secret on their lands in the south | They became Protestant ministers so that they could change the Church from inside
+What was the main demand of the Presbyterians? | A Church run by elected elders and ministers and not by bishops | A return to the authority of the Pope over the English clergy | A Church in which the queen would lead the services in person | A law to close all churches so that people would worship at home
+## red
+@history-aqa-alevel/1C.2.red 3,8
+@history-ocr-alevel/EQ.2.red 1,2
+@history-ocr-alevel/Y107.1.red 3,8
+How far had England become Protestant by 1588? | Most people conformed and anti-Catholic feeling was strong, but deep understanding of the faith was uneven | Everyone had become a convinced Puritan, so that the government no longer needed laws about religion | Hardly anyone had accepted the new faith, and most parishes still held the Latin Mass in the open | The country was divided into separate Catholic and Protestant counties, each with its own bishops
+Which best explains why religious change met so little successful resistance? | Obedience to the Crown, gradual steps and gains in land made most people accept it | Each change was put to a national vote, and nobody wished to oppose the majority | The changes affected only the clergy, so that ordinary people did not notice them | The Pope had approved each step, so that Catholics had no reason to complain
+Which was the most lasting religious change made in the years 1509 to 1588? | The settlement of 1559, which gave the Church of England a form that survived | The Act of Six Articles, which kept the Mass in all churches until 1588 | The return to Rome in 1554, which made England Catholic for the rest of the period | The Prayer Book of 1549, which was used without any change until the Armada
+What does the survival of recusancy show? | Laws could enforce outward behaviour more easily than they could change belief | Laws had no effect, because the government had stopped trying to enforce them | Most of the population had joined a secret army that was led by the Jesuits | Priests from abroad had converted the queen's Council to the Catholic faith
+## w-green
+O4 | steps by which Henry VIII ended the Pope's power in England. | Submission of the Clergy, 1532; Appeals, 1533; Supremacy, 1534; Oath; Dissolution
+O4 | features of popular Catholicism in 1509. | Mass; Saints and shrines; Pilgrimages; Guilds and chantries; Prayers for the dead
+O4 | Protestant influences in England between 1509 and 1547. | Luther's books; Tyndale; Anne Boleyn; Cromwell; Cranmer
+O6 | changes in official religion between 1529 and 1563. | Supremacy; Ten Articles; Six Articles; Prayer Books of 1549 and 1552; Return to Rome, 1554; Settlement, 1559; Thirty-Nine Articles, 1563
+## w-amber
+@history-ocr-alevel/Y107.1.w-amber 1,2,3
+@history-aqa-alevel/1C.2.w-amber 4
+## w-red
+E25 | Religious change in England was imposed from above in the years 1509 to 1588. | For: acts, royal wishes, commissioners; Against: Lollards, Protestant towns, Puritans; Judgement
+E25 | Catholicism in England had been destroyed by 1588. | For: laws, conformity, 1569; Against: recusants, priests, gentry houses; Judgement
+## practice
+O4 | terms of the religious settlement of 1559 to 1563. | Supreme Governor; Prayer Book; Fines for absence; Royal Injunctions; Thirty-Nine Articles
+@history-ocr-alevel/EQ.2.w-green 2,3
+O4 | effects of the Jesuit mission of 1580. | Campion and Persons; Printed books; Harsher law of 1581; Executions; Stronger faith in gentry homes
+O6 | ways in which Puritans tried to change the Church under Elizabeth. | Vestments; Prophesyings; Admonition to Parliament, 1572; Cartwright; Classes; Bill and Book, 1587
+O6 | reasons why Catholicism survived in some areas. | Distance; Old priests; Gentry; Weak JPs; Seminary priests; Few preachers; Family tradition
+@history-ocr-alevel/Y107.1.practice 6
+P10 | Explain why Anne Boleyn was important to the Reformation. | King's love; Reforming ideas; Cranmer; Hurry of 1532 to 1533; Elizabeth
+P10 | Explain why Protestantism advanced so quickly under Edward VI. | Young king; Somerset and Northumberland; Cranmer; Foreign reformers; Land
+P10 | Explain why Mary I failed to make England Catholic for good. | Short reign; No heir; Burnings; Spain; Land not returned
+@history-ocr-alevel/Y107.1.practice 9
+E25 | Henry VIII's changes to the Church were political and not religious. | Political: annulment, money, power; Religious: Bible, articles, king's views; Judgement
+E25 | The reign of Edward VI saw the most important religious changes of the years 1509 to 1588. | For: prayer books, chantries, clergy; Against: 1534, 1559, short reign; Judgement
+E25 | Most English people were Catholic at heart until at least 1570. | For: 1536, 1549, 1553, visitations; Against: conformity, south-east, new generation; Judgement
+E25 | Elizabeth's settlement was a compromise that pleased nobody. | For: Puritans, Catholics; Against: lasted, conformity; Judgement
+E25 | Puritans posed a greater challenge than Catholics to the Elizabethan Church in the years 1558 to 1588. | Puritans: Parliament, clergy; Catholics: plots, priests, Pope; Judgement
+E25 | Archbishop Cranmer did more than any monarch to make England Protestant in the years 1509 to 1588. | For: prayer books, marriage; Against: Henry, Edward, Elizabeth; Judgement
+E25 | The Catholic nobility did little to protect their faith in the years 1536 to 1588. | For: loyalty, conformity; Against: 1569, shelter of priests; Judgement
+E25 | Fear of foreign Catholic powers shaped English religious policy in the years 1529 to 1588. | For: Charles V, 1539, 1570, Spain; Against: monarchs' beliefs, money, order; Judgement
+E25 | The dissolution of the monasteries did more than any other event to weaken Catholicism in England. | For: land, monks, symbols; Against: chantries, 1559, time; Judgement
