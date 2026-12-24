@@ -1,0 +1,64 @@
+# Economic Change in Germany and West Germany
+## green
+@history-ocr-alevel/Y314.2.green 8,10,13-16,18
+@1G.3.green 2,10,11,14,16,18,20
+What does "Gründerzeit" describe? | The boom of new companies around 1871 to 1873 | The years of hunger at the end of the First World War | The rebuilding of cities by the Allies after 1945 | The plan to make Germany ready for war in four years
+Which two industries did Germany lead the world in by 1914? | Chemicals and electrical goods | Cotton and shipbuilding | Tobacco and diamonds | Oil and rubber
+What was the Reich Food Estate, set up in 1933? | The Nazi body that controlled farm prices and output | The charity that fed children after the First World War | The estate where Hitler grew food for the leadership | The office that shared out Marshall Aid to farmers
+What did the Hereditary Farm Law of 1933 do? | It stopped family farms from being sold or divided | It gave every worker in the towns a small farm | It broke up all of the large estates in the East | It let foreign settlers buy farms at low prices
+What was the European Coal and Steel Community of 1951? | Shared control of coal and steel by six states | A German plan to buy up the mines in France | A union of miners from Britain and Germany | An Allied order to close the Ruhr's factories
+What was the CAP? | A system that supported farm prices in the EEC | A tax on cars brought in after the oil crisis | A plan to join West Germany's banks to those of the USA | A ban on food imports passed by Bismarck in 1879
+## amber
+@history-ocr-alevel/Y314.2.amber 10,15,17
+@1G.3.amber 4,7,10-13,15,16,19
+What helped German industry to grow so fast after 1871? | Ruhr coal, big banks, railways and good technical education | Cheap cotton from colonies and a very large merchant navy | High wages, short hours and a lack of any foreign trade | Free gifts of machines from Britain and the United States
+Why did the French payment of five billion francs matter after 1871? | It fed a boom that ended in the crash of 1873 | It paid for all the building of the High Seas Fleet | It was used to buy out the farms of the Junkers | It was given to the workers as a yearly pension
+Why did grain farmers want tariffs in the 1870s? | Cheap grain was arriving from Russia and America | German harvests had failed for ten years in a row | They wished to sell more of their grain to Britain | The army had stopped buying from German farms
+How did the naval programme after 1898 affect the economy? | It gave steel orders but put great strain on the budget | It cost very little and allowed the state to cut taxes | It took so many workers that the Ruhr mines had to close | It ended the need for private firms such as Krupp
+Why did farmers suffer again after 1927? | World food prices fell and many were deep in debt | Good land had been taken away under the Dawes Plan | The state had banned the use of any farm machinery | Workers had left the towns and taken over the farms
+What was the purpose of rearmament and public works after 1933? | To create jobs at first, and to prepare for war above all | To pay back reparations, and to help trade with Britain | To raise wages quickly, and to give more power to unions | To move industry away from the towns and into villages
+How did Marshall Aid help West Germany? | It paid for imports and raw materials and built confidence | It paid for the whole of the rebuilding of every single city | It was a loan that had to be repaid in gold within a year | It bought weapons for the first divisions of the Bundeswehr
+How did farming change in West Germany after 1950? | Farms became larger and more mechanised, with far fewer workers | Farms became smaller, as land was shared out among the refugees | Farms were joined into collectives that were run by the state | Farms were given up, and almost all food came from the USA
+## red
+@1G.3.red 5,10
+@history-ocr-alevel/Y314.2.red 8
+How should the period 1873 to 1896 be described? | Prices fell and confidence was low, but output still grew | Output fell each year, and most factories closed for good | Growth was faster than at any other time in German history | Farming did well while industry was in complete collapse
+Which best explains why industry recovered quickly after both world wars? | Skilled workers, plant and know-how had survived the fighting | The victors had given back all the land that had been taken | Farms had grown rich and could lend money to the factories | Governments had forbidden any contact with foreign countries
+Which is the best comparison of the economy in 1913 and 1938? | Both were strong in industry, but by 1938 the state set its goals | Both were free markets, but by 1938 the farms produced much more | Both relied on exports, but by 1938 trade was much more open | Both were planned from Berlin, but by 1938 private firms had gone
+What was the main cost of Nazi economic policy? | It could be kept going only by conquest and plunder | It left most Germans without jobs until the war began | It made Germany depend on American loans once again | It gave farmers so much money that the towns starved
+How far was the "miracle" really a surprise? | Less than it seemed, since industry and skills were already strong | Entirely, since West Germany had no factories left by 1948 | Not at all, since output had kept rising through 1945 to 1947 | Entirely, since the Allies had stopped all trade with Germany
+What was the main continuity in farm policy from 1879 to 1990? | Governments protected farmers from the full force of world prices | Governments let small farms go under to keep food as cheap as possible | Governments shared out land so that each family had the same amount | Governments left farming alone because it had so few voters
+Which overall judgement on 1871 to 1990 is best supported? | Industry was a lasting strength, while politics decided how well it was used | Industry was always weak, while farming paid for each period of growth | Growth was steady throughout, while war and politics made no difference | Growth came only from foreign loans, while German firms did little themselves
+## w-green
+O4 | reasons why German industry grew quickly after 1871. | Coal; Railways; Banks; Education; Population; Tariffs
+O4 | effects of the tariffs of 1879. | Dearer bread; Junkers helped; Steel protected; Liberals split; Income for the Reich
+O4 | features of the Nazi economy. | Public works; Rearmament; Autarky; Four-Year Plan; Control of wages
+O6 | economic turning points between 1871 and 1973. | Crash 1873; Tariffs 1879; Inflation 1923; Depression 1929; Four-Year Plan 1936; New currency 1948; EEC 1957; Oil crisis 1973
+## w-amber
+P10 | Explain why West German exports grew so quickly in the 1950s. | Korea; Quality; Low wages; Undervalued mark; European markets
+P10 | Explain why Germany became a great industrial power by 1914. | Coal and steel; New industries; Banks; Schools; Railways
+P10 | Explain why German farming needed help from the state after 1879. | Cheap imports; Debts; Poor soils; Junker influence; Food supply
+P10 | Explain why the Nazis wanted Germany to be self-sufficient. | Blockade memory; War plans; Lack of currency; Ideology; Synthetic goods
+## w-red
+E25 | War did more than anything else to shape the German economy in the years 1871 to 1990. | For: 1914 to 1923, rearmament, 1945; Against: resources, technology, tariffs, EEC; Judgement
+E25 | The years 1949 to 1973 were the most successful in the economic history of Germany and West Germany from 1871 to 1990. | For: growth, jobs, exports; Against: 1896 to 1914, new industries, base already strong; Judgement
+## practice
+O4 | problems of the German economy in 1923. | Hyperinflation; Ruhr lost; Strikes; Savings gone; Barter
+O4 | ways in which West Germany worked with other European economies. | Coal and Steel Community; EEC; CAP; Exports; Guest workers
+@1G.3.practice 4,10
+O6 | industries important to Germany between 1871 and 1990. | Coal; Steel; Chemicals; Electrical goods; Shipbuilding; Cars; Machine tools
+P10 | Explain why the boom of 1871 to 1873 ended in a crash. | Too much credit; French payment; Weak firms; Vienna; Panic
+P10 | Explain why the Four-Year Plan did not reach its targets. | Oil; Ore; Costs; Rival offices; Time
+P10 | Explain why the oil crisis of 1973 ended the years of fast growth. | Prices; Imports; Unemployment; World slump; Older industries
+P10 | Explain why membership of the EEC suited West Germany. | Markets; Trust; Farm support; Exports; France
+E25 | Tariffs were the most important economic decision of the years 1871 to 1914. | For: alliance of steel and rye, prices; Against: railways, banks, navy; Judgement
+E25 | Governments did more harm than good to the German economy in the years 1914 to 1945. | For: war finance, inflation, 1936; Against: Dawes, jobs, Speer; Judgement
+E25 | Farming was a burden on the German economy in the years 1871 to 1990. | For: tariffs, CAP costs; Against: food supply, modernised farms; Judgement
+E25 | The recovery of West Germany after 1948 was made in Germany. | For: Erhard, skills, savings; Against: Marshall Aid, Korea, trade; Judgement
+E25 | Hyperinflation in 1923 did more lasting damage than the Depression. | For: savings, memory; Against: unemployment, end of democracy; Judgement
+E25 | The Nazis had rescued the German economy by 1939. | For: jobs, output; Against: debt, shortages, war aims; Judgement
+E25 | Big business was the main winner from economic change in the years 1871 to 1990. | For: cartels, Nazi orders, miracle; Against: workers' wages, farmers, 1945; Judgement
+E25 | Foreign trade mattered more than home demand in German economic growth. | For: exports before 1914, EEC; Against: railways, housing, consumers; Judgement
+E25 | Coal and steel were the foundation of German economic strength throughout the years 1871 to 1990. | For: Ruhr, arms, 1951; Against: chemicals, cars, decline after 1960; Judgement
+E25 | Economic success kept German governments in power in the years 1871 to 1990. | For: Hitler, Adenauer, fall of Weimar; Against: 1918, Bismarck, Brandt; Judgement
+E25 | European co-operation was the greatest change in the German economy in the years 1871 to 1990. | For: end of tariffs, shared steel; Against: 1948, move from farms, Nazi planning; Judgement

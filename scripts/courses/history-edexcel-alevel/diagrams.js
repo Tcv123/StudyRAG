@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E3721', 'Social change', [['1883', 'Sickness', 'insurance'], ['1908', 'Women can', 'join parties'], ['1919', 'Women', 'vote'], ['1933', 'Unions', 'closed'], ['1952', 'Burden', 'sharing'], ['1977', 'Marriage', 'law']]),
+  line('E3722', 'Economic change', [['1873', 'Crash', ' '], ['1879', 'Tariffs', ' '], ['1923', 'Hyper-', 'inflation'], ['1936', 'Four-Year', 'Plan'], ['1948', 'Deutschmark', ' '], ['1957', 'EEC', ' ']]),
+  line('E3723', 'The Second Reich, 1871 to 1879', [['1871', 'Empire', 'founded'], ['1873', 'May', 'Laws'], ['1874', 'Army', 'vote'], ['1875', 'War in', 'Sight'], ['1878', 'Socialists', 'banned'], ['1879', 'Tariffs', 'passed']]),
+  line('E3724', 'Birth of a republic', [['Jul 1917', 'Peace', 'Resolution'], ['Mar 1918', 'Spring', 'Offensive'], ['Oct 1918', 'Prince Max', 'Chancellor'], ['Nov 1918', 'Kaiser', 'goes'], ['Jan 1919', 'Rising and', 'election'], ['Aug 1919', 'Weimar', 'constitution']]),
+  line('E3725', 'The Nazi dictatorship', [['Jan 1933', 'Hitler', 'Chancellor'], ['Mar 1933', 'Enabling', 'Act'], ['Jul 1933', 'One-party', 'state'], ['Jun 1934', 'Long', 'Knives'], ['Aug 1934', 'Führer;', 'army oath'], ['Sep 1935', 'Nuremberg', 'Laws']]),
+  line('E3726', 'West Germany, 1949 to 1960', [['1949', 'Basic', 'Law'], ['1952', 'Israel', 'agreement'], ['1955', 'NATO;', 'sovereignty'], ['1956', 'KPD', 'banned'], ['1957', 'CDU', 'majority'], ['1959', 'Bad', 'Godesberg']]),
+  line('E3727', 'Reunification', [['Sep 1989', 'Hungary opens', 'border'], ['Oct 1989', 'Leipzig', 'march'], ['Nov 1989', 'Wall', 'opens'], ['Mar 1990', 'Free', 'election'], ['Jul 1990', 'One', 'currency'], ['Oct 1990', 'Unity', ' ']]),
   line('E3811', 'The status of the peasantry', [['1861', 'Serfs', 'freed'], ['1906', 'Stolypin’s', 'decree'], ['1917', 'Decree on', 'Land'], ['1929', 'Mass', 'collectivisation'], ['1932', 'Passports', 'denied'], ['1964', 'Farm', 'pensions']]),
   line('E3812', 'Feeding Russia', [['1891', 'Famine', ' '], ['1913', 'Record', 'harvest'], ['1921', 'Famine', 'after war'], ['1932', 'Famine in', 'Ukraine'], ['1954', 'Virgin', 'Lands'], ['1972', 'US grain', 'bought']]),
   line('E3813', 'Alexander II, 1855 to 1870', [['1856', 'Treaty of', 'Paris'], ['1861', 'Serfs', 'freed'], ['1863', 'Polish', 'rising'], ['1864', 'Zemstva', 'and courts'], ['1866', 'Karakozov', 'shoots'], ['1870', 'Town', 'councils']]),

@@ -1,0 +1,51 @@
+# Establishing Democracy in West Germany, 1949 to 1960
+## green
+@history-ocr-alevel/Y221.4.green 1,2,5,6,9-11,13,15,16
+@1G.1.green 13,19,20
+What did the letters KPD stand for? | Communist Party of Germany | Conservative People's Party | Catholic Party of Germany | Peasants' Party of Germany
+How large was the majority by which Adenauer was elected Chancellor in September 1949? | One vote | Ten votes | Forty votes | A hundred votes
+What was the Occupation Statute of 1949? | The rules that kept some powers in Allied hands | The law that made Bonn the capital for ever | The treaty that gave the Saarland back | The plan that divided Berlin into zones
+What was the Bundeswehr, set up in 1955? | The West German army | The West German railway | The West German central bank | The West German secret police
+With which country did West Germany sign a compensation agreement in 1952? | Israel | Austria | Japan | Greece
+Which court was set up to protect the Basic Law? | The Federal Constitutional Court | The People's Court in Berlin | The Nuremberg Tribunal | The Court of the Bundesrat
+Which neo-Nazi party was banned in 1952? | The SRP | The FDP | The CSU | The DAF
+## amber
+@history-ocr-alevel/Y221.4.amber 1-5,10-15,20
+@1G.1.amber 15,16
+What did the Petersberg Agreement of November 1949 give West Germany? | Fewer factories pulled down, and its own consular links abroad | Full control of its army, and a seat in the United Nations | The return of all its lost land, and an end to the occupation | Free gifts of oil and coal, and a loan from the Soviet Union
+How did the CDU differ from the old Centre Party? | It brought Protestants and Catholics together in one party | It would accept only Catholics from the south as members | It wanted the Church to run the government of West Germany | It was led by trade unions and wanted to nationalise industry
+What did the "131 Law" of 1951 allow? | Most officials dismissed after the war could return to state jobs | Most teachers over the age of 60 could retire with a full pension | Most refugees from the East could go back to their old homes | Most trade unions could own shares in the firms of their members
+Why was Hans Globke a controversial figure? | Adenauer's closest official had written a commentary on the Nuremberg Laws | Adenauer's finance minister had been a leading member of the Communists | Adenauer's rival for the leadership had fought in the French Resistance | Adenauer's ambassador in Moscow had been a spy for the government in East Berlin
+What did Adenauer bring back from his visit to Moscow in September 1955? | A promise to release the last German prisoners of war | A treaty to unite the two Germanies within five years | An agreement to end the building of nuclear weapons | A loan to rebuild the cities of the Ruhr and the Rhine
+Why was the Central Office at Ludwigsburg set up in 1958? | To find and prepare cases against Nazi criminals | To plan the movement of guest workers to factories | To check the loyalty of teachers and civil servants | To run elections in all of the West German states
+## red
+@history-ocr-alevel/Y221.4.red 1,2,4-6
+Which best explains why denazification was wound down after 1949? | Voters and leaders wanted to move on, and skilled officials were needed | The Allies had found that no Nazis had survived the end of the war | The courts had already tried every member of the Nazi Party by then | The SPD had threatened to leave government unless it was brought to an end
+What price did West Germany pay for bringing back former officials? | Stability came at the cost of justice and of trust among the young | Stability was lost, because the officials plotted against the state | The economy collapsed, because the officials had no useful skills | The Allies came back, because they no longer trusted the government
+How far did the SPD help to make democracy secure? | It opposed Adenauer firmly but accepted the rules of the system | It refused to sit in the Bundestag until it had won an election | It joined with the Communists and called for a general strike | It supported Adenauer in everything, so there was no opposition
+How successful was Adenauer's policy towards the East by 1960? | It won Western trust, but brought unity no closer | It won unity for Germany, but lost Western trust | It ended the Cold War, but only by leaving NATO | It gained land in Poland, but lost West Berlin
+Which overall judgement on 1949 to 1960 is best supported? | Democracy took root because it worked well and paid well | Democracy survived only because Allied troops enforced it | Democracy was weak, and extremists gained in every election | Democracy existed in name, but Adenauer ruled as a dictator
+## w-green
+@history-ocr-alevel/Y221.4.w-green 1-3
+O6 | steps by which West Germany won back its sovereignty and place in the world. | Petersberg 1949; Coal and Steel 1951; Israel 1952; NATO 1955; Bundeswehr 1955; Saarland 1957; EEC 1957
+## w-amber
+@history-ocr-alevel/Y221.4.w-amber 1,4
+P10 | Explain why the makers of the Basic Law gave the Chancellor a stronger position. | Weimar; Vote of no confidence; President weak; Stable coalitions; Hitler
+P10 | Explain why West Germany was slow to deal with its Nazi past in the 1950s. | Officials needed; Votes; Cold War; Silence; Amnesties
+## w-red
+E25 | Adenauer was mainly responsible for the success of democracy in West Germany in the years 1949 to 1960. | For: West, stability, compensation; Against: Basic Law, Erhard, SPD, Allies; Judgement
+V20 | the attitudes of West Germans to democracy and to the Nazi past in the 1950s ~ From the diary of a young American teacher working in a school in Hesse, March 1953. "The election posters are up and nobody looks at them. My landlady votes for 'the old gentleman' because the shops are full. In class I asked for ten words on democracy. I had 'order', 'work', 'Bonn', and from the back 'the Americans'. The history master stops at Bismarck. He told me with a smile that there is never enough time in the year. Later the caretaker said that the master had lost his post in 1945 and had it back in 1951. The boys know this. They say it in the same voice in which they tell me the football scores." | Enquiry 1: support based on prosperity; little interest; loyalty to Adenauer. Enquiry 2: silence in schools; former Nazis back in posts; young people know. Origin: outsider, private and observant; may expect too much; one school. Knowledge: 131 Law, 1953 election, opinion polls showing slow growth of support for democracy
+## practice
+@history-ocr-alevel/Y221.4.practice 1,3,4,8,10,12,14,17
+O4 | reasons why extremist parties did badly in the 1950s. | Five per cent rule; Bans; Jobs; Cold War; Memory
+O6 | people important in West Germany between 1949 and 1960. | Adenauer; Erhard; Schumacher; Ollenhauer; Heuss; Globke; Brandt
+P10 | Explain why rearmament caused argument in West Germany. | War memories; Unity; Churches; SPD; Cold War
+E25 | The Basic Law was the main reason why West Germany was a stable democracy by 1960. | For: chancellor, court, five per cent; Against: miracle, Adenauer, Allies; Judgement
+E25 | Denazification had failed by 1960. | For: Globke, 131 Law, judges; Against: no Nazi revival, bans, Ludwigsburg; Judgement
+E25 | The SPD was an effective opposition in the years 1949 to 1960. | For: co-determination, debate, Bad Godesberg; Against: three defeats, unity policy; Judgement
+E25 | Voters chose prosperity and not Adenauer in the elections of 1953 and 1957. | For: Erhard, pensions; Against: Moscow visit, foreign policy, "No Experiments"; Judgement
+E25 | West Germany was not a fully independent state in the years 1949 to 1960. | For: Statute, troops, Berlin; Against: 1955, EEC, own policy; Judgement
+E25 | Democracy in West Germany was not strong until it had been tested by a change of government. | For: CDU always in power; Against: courts, press, elections, parties; Judgement
+E25 | The compensation agreement with Israel was Adenauer's greatest moral achievement. | For: opposition in his own party, payments; Against: other victims ignored, Globke; Judgement
+V20 | reasons for support for Adenauer and criticisms made of his government in 1957 ~ From a letter by a retired railwayman in Bielefeld, an SPD voter, to his son in Canada, September 1957. "So he has done it again, and this time with more than half. My own sister voted for him. She said, 'He got the prisoners home, and he raised my pension.' What can I say to that? Your mother says it too, but quietly. Ollenhauer is an honest man and nobody can remember what he looks like. I do not like the old fox. He says that we Social Democrats would be the end of Germany, and then goes to Mass. The gentlemen round him are the same gentlemen as before. But there is meat on Wednesdays, and you will not make a revolution with that." | Enquiry 1: prisoners of war 1955, pensions 1957, prosperity, weak opponent. Enquiry 2: attacks on the SPD, former Nazis around him. Origin: private letter by an opponent, so his admission of Adenauer's strengths is convincing. Knowledge: 50.2 per cent, "No Experiments", pension reform January 1957
+V20 | the integration of refugees and the social problems of West Germany in the early 1950s ~ From a report by a Lutheran social worker in Schleswig-Holstein, winter 1950. "Camp IV holds 312 persons from Pomerania and East Prussia, among them 97 children. Eleven families have found rooms in the village since spring. The farmers say that strangers eat and do not own. At the pump I heard a girl from Königsberg called a Polack. The men want work, and there is none here; those who hear from cousins in the Ruhr pack in a night. The new refugee party held a meeting in the hut and was cheered. I believe that the cheering will stop on the day when each of these families has its own key." | Enquiry 1: camps, few homes, local hostility, moves to the Ruhr. Enquiry 2: housing shortage, no rural jobs, protest party; hope that prosperity will calm it. Origin: a professional, detailed and sympathetic, reporting to a church body that gives help. Knowledge: expellees about a third of the state's people, BHE party, Equalisation of Burdens 1952
