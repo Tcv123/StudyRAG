@@ -1,0 +1,81 @@
+# The Irish Land Issue, 1870 to 1882
+## green
+@history-ocr-alevel/Y316.4.green 10,13,14
+@history-ocr-alevel/Y316.1.green 13
+@history-aqa-alevel/1F.4.green 18
+What was the "Ulster custom"? | A tenant's right to stay if rent was paid, and to sell the interest in the farm | A landlord's right to raise rent each year, and to choose the tenant's religion | A tenant's right to vote in secret, and to refuse to pay tithes to the Church | A landlord's right to take part of the crop, and to keep any new buildings
+Who was the British Prime Minister who passed the Land Act of 1870? | William Gladstone | Benjamin Disraeli | Lord Salisbury | Lord Palmerston
+What did the word "boycotting" mean when it was first used in 1880? | Refusing all dealings with a person | Burning the crops of a landlord | Paying rent only once every year | Marching to the house of an agent
+In which county was Captain Boycott a land agent? | Mayo | Cork | Antrim | Wexford
+Who became Chief Secretary for Ireland in 1880? | William Forster | Arthur Balfour | George Wyndham | John Morley
+What nickname was given to Forster? | "Buckshot" | "Bloody" | "Captain Moonlight" | "Honest"
+Where was Parnell held in prison from October 1881? | Kilmainham Gaol, Dublin | The Tower of London | Carrickfergus Castle | Cork City Gaol
+What did the No Rent Manifesto of 1881 tell tenants to do? | Pay no rent until their leaders were freed | Pay half their rent to the Land League | Pay rent only to landlords who lived in Ireland | Pay their rent to the courts and not to agents
+What was agreed in the Kilmainham "Treaty" of 1882? | Help with rent arrears in return for calming the violence | A parliament in Dublin in return for giving up the land | The end of all evictions in return for higher rents | The release of all Fenians in return for an oath to the Queen
+Who was murdered in Phoenix Park on 6 May 1882? | Lord Frederick Cavendish and Thomas Burke | William Forster and Captain Boycott | Lord Mountmorres and Michael Davitt | Isaac Butt and Lord Leitrim
+Which group carried out the Phoenix Park murders? | The Invincibles | The Whiteboys | The Volunteers | The Ribbonmen
+Who organised the Ladies' Land League in 1881? | Anna Parnell | Constance Markievicz | Maud Gonne | Hanna Sheehy-Skeffington
+Which act of 1882 dealt with tenants who owed back rent? | The Arrears Act | The Encumbered Estates Act | The Coercion Act | The Ashbourne Act
+What replaced the Land League in October 1882? | The Irish National League | The United Irish League | The Gaelic League | The Irish Volunteers
+Who was "Captain Moonlight"? | A name used for those who made violent attacks at night | The landlord who was shot on his way home from a dance | The leader of the police force in the county of Galway | A character in a play about the Land League
+## amber
+@history-ocr-alevel/Y316.4.amber 12-14
+@history-ocr-alevel/Y316.1.amber 9
+@history-ocr-alevel/Y316.3.amber 12,13
+Why did Gladstone turn to Irish land in 1870? | He believed that fair treatment of tenants would weaken support for violence | He wanted to win back Irish landlords who had joined the Conservatives | He had been told by the Queen to give every Irish tenant a farm to own | He needed to raise money from Irish rents to pay for the British army
+What did tenants' leaders call for at the land conference in Dublin in 1870? | Secure tenure at fair rents, on the lines of the Ulster custom | The removal of all Protestants from farms in the west of Ireland | The return of the Irish Parliament that had met before the Union | The end of farming in Ireland and free passage to the United States
+Why did farm prices fall in the late 1870s? | Cheap grain and meat from America were reaching European markets | A tax had been placed on food that was sold from Ireland to Britain | Landlords had stopped selling food so as to force up the rent | Most of the farms in Ireland had switched from food to flax
+Why did 1879 bring back memories of the Great Famine? | The potato crop failed in the west, and rents could not be paid | The blight killed a million people, and the workhouses were closed | The government began to export maize, and closed its soup kitchens | The landlords all fled to London, and left the farms without seed
+What was the "New Departure" of 1878 to 1879? | Fenians agreed to work with Parnell on land and self-government | Fenians agreed to give up all politics and to leave for America | Landlords agreed to work with Davitt on a scheme to sell farms | Liberals agreed to work with Parnell on a law to end the Union
+Why was Davitt's own life important to his cause? | His family had been evicted when he was a child in Mayo | His family had owned a great estate that he gave away | His father had been a judge who had sent tenants to prison | His brother had been the agent of Captain Boycott
+Why did the League prefer boycotting to violence? | It put strong pressure on people while staying close to the law | It was the only method that had been approved by the government | It allowed tenants to go on trading with landlords in secret | It had worked well in Ulster in the days of the Great Famine
+What happened when Captain Boycott's crops needed gathering in 1880? | Orangemen from Ulster did the work, guarded by about a thousand troops | His old tenants came back to work once the rent had been lowered | The Land League brought the crops in and sold them to pay for the poor | The crops were burned by the police, so that no one could steal them
+Why did Forster want tougher powers in 1881? | Outrages in the countryside had risen sharply, and juries would not convict | Outrages in the countryside had ended, and he wanted to reward the police | Ulster had formed an army, and he needed to seize its weapons quickly | Parnell had left for America, and he wanted to stop him from coming home
+Why did Parnell say that the 1881 Act should be tested in the courts? | He wanted to keep both moderates and radicals behind him | He had not read the act and wanted more time to study it | He believed that every tenant in Ireland should lose the case | He had promised Gladstone that he would praise it in public
+Which tenants were left out of the Land Act of 1881? | Those who were behind with their rent, and leaseholders | Those who lived in Ulster, and all Protestant farmers | Those who farmed more than one acre, and all widows | Those who had voted Liberal, and members of the League
+Why did Forster resign in May 1882? | He would not accept the release of Parnell | He had been wounded in Phoenix Park | He had been found to own Irish land | He wanted Home Rule to be granted at once
+Why did some League supporters attack the Kilmainham agreement? | They thought that Parnell had given up the land struggle too soon | They thought that Parnell had asked for far too much from Gladstone | They wanted Forster to return and take charge of the land courts | They wanted all arrears of rent to be paid to the landlords at once
+How did the Phoenix Park murders affect Parnell? | He was shocked and offered to resign, but he kept his leading position | He was arrested for the murders, and he spent the next ten years in prison | He praised the killers in public, and he lost the support of the Church | He fled to America, and he took no more part in Irish politics
+## red
+@history-ocr-alevel/Y316.4.red 3,7
+Which best explains the limits of the 1870 Act? | It respected property rights, and so it did not stop rents from rising | It respected tenants' rights, and so landlords refused to take any rent | It was meant only for Ulster, and so it did nothing for the other provinces | It was meant to last only one year, and so few people had heard about it
+How far was the Land War a success for tenants? | It won fair rents and security, though not yet ownership of the land | It won ownership of the land for all, though rents were still very high | It won nothing at all, since each demand was thrown out by Parliament | It won Home Rule, though tenants still had no security on their farms
+What was the most important result of the 1881 Act? | It ended the landlord's complete control over his own property | It ended all violence in the countryside from the day it was passed | It ended the payment of rent, and made all farmers into owners | It ended emigration, and brought families back from America
+Which best describes the role of violence in the Land War? | The League disowned it, but the fear of it made the government listen | The League planned all of it, and it was carried out by paid soldiers | It did not occur, since every one of the meetings was peaceful | It was the work of landlords only, who attacked their own tenants
+What did land do for the Home Rule movement? | It gave a political cause the support of ordinary farming families | It took away its leaders, who gave up politics to become farmers | It drove away the Church, which had always supported the landlords | It made it less popular in America, where most people owned no land
+How should Gladstone's Irish policy of 1880 to 1882 be judged? | It mixed coercion and concession, and each made the other less effective | It used only force, and it brought peace to Ireland for a generation | It used only kindness, and it won over the whole of the Land League | It avoided Ireland, since the government was busy with affairs abroad
+Whose part in the Land War is most often overlooked? | The women of the Ladies' Land League, who ran it while the men were in gaol | The landlords of the League, who paid the rent of the poorest of the tenants | The soldiers of the League, who won a string of battles against the police | The bishops of the League, who wrote the terms of the Land Act of 1881
+Which overall judgement on the land issue from 1870 to 1882 is best supported? | Organised mass action won what a well-meant law had failed to give | A well-meant law of 1870 gave tenants everything that they had needed | Landlords gave way of their own free will once prices had recovered | British politicians acted only after they had been defeated in battle
+## w-green
+@history-ocr-alevel/Y316.4.practice 1
+O4 | terms of the Land Act of 1881. | Fair rent; Fixity of tenure; Free sale; Land court; Loans to buy
+O4 | terms or limits of the Land Act of 1870. | Compensation; Improvements; Ulster custom; Loans; No rent control
+O6 | key people in the Land War. | Davitt; Parnell; Gladstone; Forster; Boycott; Anna Parnell; Dillon; Cavendish
+## w-amber
+@history-ocr-alevel/Y316.4.w-amber 2
+P10 | Explain why the Land Act of 1870 failed to settle the land question. | Rents; Evictions; Leases; Depression; Few loans used
+P10 | Explain why Gladstone passed a second Land Act in 1881. | Land War; Bessborough; Violence; 1870 failure; Win moderates
+P10 | Explain why Parnell and Gladstone made the Kilmainham agreement. | Violence; Prison; Arrears; Parnell's control; Cost of coercion
+## w-red
+E25 | The Land League was the main reason for the Land Act of 1881. | For: mass action, boycotts, disorder; Against: Gladstone's beliefs, 1870 failure, depression; Judgement
+V20 | the methods used by the Land League and their effects on those who opposed it ~ From the diary of a shopkeeper's wife in a small town in County Mayo, November 1880. "Mr Burke took the Walshes' farm on Monday. By Wednesday nobody knew him. He came in for tea and candles, and James looked at the wall and said that we had none, with the candles hanging over his head. At Mass there were three empty benches about the family. The smith will not shoe his horse. A man from the League called to say that it was handsomely done, and that they were all to be neighbours again as soon as the farm was given up, and that nobody was to lay a finger on him. I was sorry for the little girls. But we have forty families in our book and he is one." | Enquiry 1: shunning in shop, church and forge; order from the League; no violence. Enquiry 2: isolation, pressure on children, shopkeepers join from fear for trade. Origin: private diary, sees both sides; one town. Knowledge: Parnell's Ennis speech September 1880, Captain Boycott, land grabbers
+## practice
+@history-ocr-alevel/Y316.4.practice 5,11
+@history-aqa-alevel/1G.1.practice 11
+@history-ocr-alevel/Y316.1.practice 15
+O4 | events of the Land War between 1879 and 1882. | Irishtown; League founded; Boycott; Coercion; Land Act; Kilmainham; Phoenix Park
+O4 | methods used by the government against the Land League. | Trial of leaders; Coercion Act; Arrests; Ban; Troops at evictions
+O4 | effects of the farming depression of the late 1870s in Ireland. | Lower prices; Rent arrears; Evictions; Hunger in west; Less seasonal work
+O6 | demands and slogans of Irish tenants. | Fair rent; Fixity; Free sale; Land for the people; No rent; Compensation; Hold the harvest
+P10 | Explain why Parnell became president of the Land League. | Davitt; Mass support; Home Rule; America; New Departure
+P10 | Explain why the No Rent Manifesto had little success. | Land Act popular; Church; Leaders in gaol; Fear of eviction; League banned
+E25 | Gladstone's land reforms of 1870 and 1881 were failures. | For: 1870 weak, arrears, violence; Against: three Fs, rents cut; Judgement
+E25 | Michael Davitt was more important than Parnell in the Land War. | For: founder, organiser, ideas; Against: Parliament, leadership, Kilmainham; Judgement
+E25 | Economic depression was the main cause of the Land War. | For: 1879 harvest, prices; Against: Davitt, old grievances, New Departure; Judgement
+E25 | Coercion did more harm than good in Ireland in the years 1880 to 1882. | For: martyrs, violence up; Against: order, League broken; Judgement
+E25 | The Kilmainham agreement was a victory for Parnell. | For: release, arrears, leadership; Against: land war ended, critics; Judgement
+E25 | Irish landlords were the victims of the land agitation of 1879 to 1882. | For: boycott, murders, lost rent; Against: evictions, long power; Judgement
+E25 | The Land War was more about nationalism than about rent. | For: Parnell, Fenians, America; Against: harvests, aims, calm after 1881; Judgement
+E25 | Violence achieved more than peaceful protest in the land struggle of 1879 to 1882. | For: fear, 1881 Act; Against: boycott, meetings, Phoenix Park; Judgement
+V20 | the reasons for the eviction of tenants and the resistance to it ~ From a report by a sub-inspector of the Royal Irish Constabulary in County Galway, June 1880. "The sheriff attended with sixty of my men. The tenant, Mary Fahy, a widow, owes three gales of rent, which the agent says has not been raised since 1866. She says she could pay it if beasts were at the price they were. The chapel bell was rung as we came in sight and I counted some three hundred people, women in front. We were called a number of things and there were stones, though small ones. The furniture was out by one o'clock. I have to report that it was all back in by dark, and the widow with it, and that nobody in the parish is able to say how." | Enquiry 1: arrears, fall in cattle prices, landlord claims rent is fair. Enquiry 2: warning bell, crowd, women in front, return to the house, silence. Origin: police report, fairly neutral and dry; relies on agent for rent. Knowledge: evictions rose in 1879 to 1880, League support, Compensation Bill rejected by the Lords
+V20 | Gladstone's reasons for the Land Act of 1881 and the opposition to it ~ From a letter by a Liberal landowner in the House of Lords to his son, August 1881. "It has passed. I sat through it and held my tongue. The Prime Minister tells us that the thing is just, and that if we do not give the Irish farmer law he will go on giving us murder. Both may be so. But a court is now to tell a man what rent he may ask for his own field, and I should like to know at which field it is to stop. Argyll has left the Cabinet over it. The Tories growled and then let it through, for not one of them would care to govern Ireland without it. You had better not count upon the Tipperary rents for your debts." | Enquiry 1: justice, wish to replace violence with law. Enquiry 2: property rights, fear for England, Argyll, Tory dislike but no alternative. Origin: private, by one with land at stake; frank on his own interest. Knowledge: three Fs, Bessborough Commission, Land War

@@ -1,0 +1,47 @@
+# Irish Nationalism: From Agitation to Civil War
+## green
+@history-ocr-alevel/Y316.1.green 5,7,8,10-13,15-17,19,20
+@history-ocr-alevel/Y316.2.green 6,11
+Who were the Irish Volunteers of 1778 to 1782? | A part-time force, mostly Protestant, which pressed for free trade and more freedom | A secret army of Catholic farmers, which planned to drive out all of the landlords | A French force that landed in the west to help the rebels of the United Irishmen | A group of priests who raised money for schools and for the relief of the poor
+Which politician gave his name to the Irish Parliament of 1782 to 1800? | Henry Grattan | Henry Flood | Robert Emmet | Charles Stewart Parnell
+What was the Tithe War of the 1830s about? | Payments that Catholics had to make to the Church of Ireland | Rents that were raised on all farms during the great potato famine | Taxes that were placed on Irish linen when it was sold in England | Fees that parents had to pay at the new national schools
+Which two sides fought in the Irish Civil War of 1922 to 1923? | Supporters and opponents of the Anglo-Irish Treaty | The Catholics of the south and the Protestants of Ulster | The British army and the Irish Republican Army | The Irish Citizen Army and the Royal Irish Constabulary
+Who was killed in an ambush in County Cork in August 1922? | Michael Collins | Éamon de Valera | Arthur Griffith | John Redmond
+Who led the opponents of the Treaty in the Dáil? | Éamon de Valera | Michael Collins | William Cosgrave | James Craig
+## amber
+@history-ocr-alevel/Y316.1.amber 4-10,12-14,16,18
+@history-ocr-alevel/Y316.2.amber 14,16
+Why did Irish Protestants form a nationalist movement in the 1770s? | They resented British limits on their trade and their Parliament | They wanted to share power equally with the Catholic majority | They hoped to join the French in a war against Britain | They wished to move the Parliament from Dublin to Belfast
+What were the limits of the freedom won in 1782? | The British still chose the government, and Catholics had no seats | The Irish Parliament could not meet unless the King was in Dublin | The Irish had to pay for all of the British army and the navy | The Volunteers had to be led by officers sent out from London
+What difference did 1798 make to nationalism? | It gave it martyrs, but split Protestants and Catholics further apart | It gave it a parliament, and brought Protestants and Catholics together | It ended it for a century, since all its leaders had gone over to the Crown | It had no effect, since the rising was not known about outside Wexford
+What was Isaac Butt's idea of Home Rule? | An Irish parliament for Irish affairs within the United Kingdom | A fully separate republic with its own army and foreign policy | A return to the old laws that had been made before the year 1782 | A union of Ireland and Scotland under one shared parliament
+Why did partition leave nationalists bitter? | It cut off six counties with a large Catholic minority | It gave the whole of Ireland to the Ulster Unionists | It put Dublin under the direct rule of the army | It took away the vote from Catholics in the south
+Why did the Civil War break out in June 1922? | Republicans held the Four Courts, and the new government attacked them | British troops had tried to retake Dublin after the Treaty was signed | Ulster Unionists had marched south to seize the border counties | The Catholic Church had called on the people to reject the Treaty
+## red
+@history-ocr-alevel/Y316.1.red 2,3,5,8,9
+How did the leadership of Irish nationalism change between 1774 and 1870? | From Protestant gentlemen to a mass movement of mainly Catholic people | From Catholic bishops to a small club of Protestant landowners in Ulster | From poor farmers to officers of the British army serving in Ireland | From trade unionists in Dublin to the mill owners of the city of Belfast
+Why should Ulster Unionism be studied alongside nationalism? | Each grew in response to the other, and both shaped partition | Both wanted the same thing, and they were led by the same men | Both were ended by the Act of Union, and neither came back | Each ignored the other, and they had no contact before 1922
+What was the main weakness of armed risings before 1916? | They were small, badly planned and easily watched by the government | They were too large to be fed, and had no enemy that they could fight | They were led by the Church, which would not allow the use of arms | They were paid for by Britain, which could stop them when it wished
+What does the Civil War show about nationalism by 1922? | Its unity had rested on a shared enemy and not on a shared aim | Its leaders had agreed on every matter until Britain interfered | Its supporters had lost all interest in the idea of a republic | Its main quarrel had always been about the ownership of land
+Which overall judgement on nationalism from 1774 to 1923 is best supported? | Mass pressure and the threat of force worked best when used together | Peaceful methods alone had won every gain by the year of 1885 | Force alone had won every gain, and politicians achieved nothing | Nationalists gained nothing at all in the whole of the period
+## w-green
+@history-ocr-alevel/Y316.1.w-green 2,4
+O4 | reasons for the growth of the Irish Volunteers after 1778. | War with America; Fear of France; Trade limits; Troops away; Patriotism
+O4 | features of Ulster Unionism by 1914. | Carson; Covenant; UVF; Guns; Conservative support
+## w-amber
+@history-ocr-alevel/Y316.1.w-amber 1,3,4
+P10 | Explain why there was civil war in Ireland in 1922. | Treaty; Oath; Partition; Four Courts; Personal rivalries
+## w-red
+E25 | Leadership was the most important reason for the success of Irish nationalist movements in the years 1774 to 1923. | For: O'Connell, Parnell, Collins; Against: famine, land, British errors, war; Judgement
+E25 | Irish nationalism was transformed in the years 1912 to 1923. | For: Sinn Féin, republic, partition; Against: older roots, 1798, IRB, land and Home Rule; Judgement
+## practice
+@history-ocr-alevel/Y316.1.practice 3,5-8
+O4 | gains made by the Irish Parliament between 1778 and 1782. | Free trade; Own laws; Relief for Catholics; Judges; Confidence
+O4 | arguments for and against the Treaty in 1921 to 1922. | Stepping stone; War threat; Oath; Partition; Republic
+O4 | effects of the First World War on Irish nationalism. | Volunteers split; Rising; Conscription; Sinn Féin; Delay to Home Rule
+O6 | organisations important in the history of Irish nationalism. | Volunteers; United Irishmen; Repeal Association; Young Ireland; IRB; Land League; Irish Party; Sinn Féin; IRA
+@history-ocr-alevel/Y316.1.practice 9-12,14-16
+E25 | The achievements of the Volunteers in 1782 were more apparent than real. | For: London chose ministers, Catholics left out; Against: free trade, own laws, example; Judgement
+E25 | Ulster Unionism did more than Irish nationalism to decide the settlement of 1920 to 1922. | For: six counties, UVF; Against: IRA, Sinn Féin, Dominion status; Judgement
+E25 | Young Ireland had more influence after its failure than before it. | For: ideas, exiles, IRB; Against: the Nation, 1848 as a farce; Judgement
+E25 | The IRB was the most important of all Irish nationalist organisations. | For: 1867, 1916, Collins; Against: small numbers, Parnell, Sinn Féin; Judgement

@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 36.2.1
+Who was the best-known leader of the United Irishmen? ~~ Wolfe Tone.
+What did Daniel O'Connell campaign for in the 1840s? ~~ Repeal of the Union.
+Which newspaper was founded by Young Ireland in 1842? ~~ The Nation.
+What did the Fenians want? ~~ An independent republic won by force.
+What was the secret society behind the Fenian movement called? ~~ The Irish Republican Brotherhood.
+Who founded the Home Rule movement in 1870? ~~ Isaac Butt.
+Who founded the Land League with Parnell as its president? ~~ Michael Davitt.
+Which organisation, founded in 1893, worked to save the Irish language? ~~ The Gaelic League.
+Who founded Sinn Féin in 1905? ~~ Arthur Griffith.
+Who read out the proclamation of the Irish Republic in 1916? ~~ Patrick Pearse.
+What was the parliament set up by Sinn Féin in January 1919 called? ~~ Dáil Éireann.
+Who directed intelligence for the IRA in the war of 1919 to 1921? ~~ Michael Collins.
+Who became leader of the Ulster Unionists in 1910? ~~ Sir Edward Carson.
+What was formed in January 1913 to resist Home Rule by force? ~~ The Ulster Volunteer Force.
+Who were the Irish Volunteers of 1778 to 1782? ~~ A part-time force, mostly Protestant, which pressed for free trade and more freedom.
+Which politician gave his name to the Irish Parliament of 1782 to 1800? ~~ Henry Grattan.
+What was the Tithe War of the 1830s about? ~~ Payments that Catholics had to make to the Church of Ireland.
+Which two sides fought in the Irish Civil War of 1922 to 1923? ~~ Supporters and opponents of the Anglo-Irish Treaty.
+Who was killed in an ambush in County Cork in August 1922? ~~ Michael Collins.
+Who led the opponents of the Treaty in the Dáil? ~~ Éamon de Valera.
+How did O'Connell use "moral force"? ~~ He organised huge peaceful meetings and used the threat of numbers.
+Why did O'Connell call off the Clontarf meeting in 1843? ~~ Peel banned it, and he would not risk bloodshed.
+How did Young Ireland differ from O'Connell? ~~ It stressed culture and nationality for all faiths, and some of its members accepted force.
+Why did the rising of 1848 fail? ~~ The people were weak from famine, and it had few arms and little planning.
+Why did the Fenian rising of 1867 matter although it failed? ~~ It created martyrs and convinced Gladstone that Ireland needed reform.
+What was the "New Departure" of 1879? ~~ Fenians, land reformers and Parnell's party agreed to work together.
+How did Parnell make the Irish party powerful? ~~ He gave it discipline, delayed business in Parliament and held the balance in 1885.
+Why was the Gaelic Revival important for politics? ~~ It taught a generation that Ireland was a separate nation with its own language and past.
+Why was the Easter Rising of 1916 planned? ~~ Republicans believed that England's difficulty in war was Ireland's opportunity.
+Why did public feeling turn towards Sinn Féin after 1916? ~~ The executions, arrests and later the threat of conscription angered many people.
+
+## 36.2.2
+Which Act joined Ireland to Great Britain from 1801? ~~ The Act of Union.
+Which system of elementary schools was set up in 1831? ~~ National Schools.
+Which grant to a Catholic college did Peel increase in 1845? ~~ Maynooth.
+Which Church lost its official position in 1869? ~~ The Church of Ireland.
+What were the "three Fs" of 1881? ~~ Fair rent, fixity of tenure and free sale.
+Which act of 1903 helped tenants to buy their farms with government loans? ~~ Wyndham's Act.
+Which Prime Minister brought in the third Home Rule Bill in 1912? ~~ H. H. Asquith.
+Which act of 1920 set up two parliaments in Ireland? ~~ The Government of Ireland Act.
+Which Prime Minister negotiated the treaty of 1921? ~~ David Lloyd George.
+What was a Coercion Act? ~~ A law giving extra powers against disorder.
+Which Prime Minister created the Union in 1800? ~~ William Pitt.
+Which Prime Minister said that he would "kill Repeal" by banning Clontarf? ~~ Robert Peel.
+Which Chief Secretary was known as "Bloody Balfour"? ~~ Arthur Balfour.
+How many Irish MPs sat at Westminster after 1801? ~~ 100.
+What was the Maynooth Grant of 1845 for? ~~ Training Catholic priests at a college.
+Which party did Gladstone lead? ~~ Liberals.
+What was the Royal Irish Constabulary? ~~ The armed police force in most of Ireland.
+What did the Protection of Person and Property Act of 1881 allow? ~~ Arrest and imprisonment without trial.
+What was formed on 6 December 1922? ~~ The Irish Free State.
+Why did Gladstone's Home Rule Bill of 1886 fail in the Commons? ~~ Over 90 Liberals voted with the Conservatives against it.
+Why was the Act of Union passed? ~~ The rising of 1798 and the war with France made Britain fear for its safety.
+How was the Union pushed through the Irish Parliament? ~~ Peerages, jobs and money were used, and Catholics were led to expect emancipation.
+How did the Whigs reform Ireland in the 1830s? ~~ National Schools, changes to Church, tithes, police, poor relief and town councils.
+What was the aim of Gladstone's first reforms in Ireland? ~~ To remove Irish grievances and so win consent to the Union.
+Why was the Land Act of 1870 limited? ~~ It gave payment for improvements, but did not stop rises in rent or evictions for unpaid rent.
+Why did land purchase mostly end the land question? ~~ By 1921 most farmers owned or were buying their land.
+What was the third Home Rule Bill meant to do? ~~ Create an Irish parliament with limited powers, while London kept defence and foreign policy.
+Why was Home Rule not put into effect in 1914? ~~ It was suspended because of the war, and Ulster's position had not been settled.
+What did the Government of Ireland Act of 1920 do? ~~ It partitioned Ireland and offered each part a Home Rule parliament.
+How did reform and coercion go together? ~~ Governments often passed a harsh law against disorder beside a law to remove a grievance.
+
+## 36.2.3
+Who founded the Catholic Association in 1823? ~~ Daniel O'Connell.
+What was the "Catholic rent"? ~~ A penny a month paid by ordinary people.
+What was O'Connell's profession? ~~ Barrister.
+Whom did O'Connell defeat in that by-election? ~~ Vesey Fitzgerald.
+Who was Prime Minister when emancipation was passed? ~~ The Duke of Wellington.
+Which Home Secretary changed his mind and brought in the emancipation bill? ~~ Robert Peel.
+Which voters lost the vote in 1829? ~~ Forty-shilling freeholders.
+What nickname did O'Connell win from his supporters? ~~ The Liberator.
+Which Irish parliament won more freedom to make laws in 1782? ~~ Grattan's Parliament.
+Who wrote "An Argument on Behalf of the Catholics of Ireland" in 1791? ~~ Wolfe Tone.
+Which body campaigned for Catholic rights in the early 1790s? ~~ The Catholic Committee.
+Which law of 1793 gave some Catholics the vote? ~~ The Catholic Relief Act.
+Which Lord Lieutenant was called back to London in 1795 after supporting emancipation? ~~ Fitzwilliam.
+Which king refused to allow Catholic emancipation in 1801? ~~ George III.
+What were the Penal Laws? ~~ Laws that took away rights from Catholics in Ireland.
+Which act of 1778 let Catholics take long leases on land? ~~ Gardiner's Relief Act.
+What was the veto question that split Catholics after 1808? ~~ Whether the Crown could reject the choice of bishops.
+What was the Catholic Board of 1811? ~~ A body of leading Catholics that organised petitions.
+Why did Wellington agree to Catholic emancipation in 1829? ~~ He feared civil war in Ireland after O'Connell's victory.
+Why had the campaign for Catholic rights been weak before 1823? ~~ It was led by a few better-off people who sent polite petitions.
+Why was the penny rent so clever? ~~ It raised money and made even poor people feel part of the movement.
+What part did priests play? ~~ They collected the rent, spread the message and led voters to the polls.
+How did the government respond to the Association at first? ~~ It banned it in 1825, but O'Connell simply set up a new one.
+Why did the Waterford election of 1826 matter? ~~ Tenants voted against their landlord's candidate and showed that they could be organised.
+Why did the Clare election create a crisis? ~~ O'Connell had won, but as a Catholic he could not take the oath to sit in Parliament.
+Why were the Brunswick Clubs a danger to the government? ~~ They showed that many Protestants would resist, so that civil conflict seemed possible.
+How did George IV react to emancipation? ~~ He resisted, wept and gave way only when his ministers threatened to resign.
+What were the limits of emancipation for O'Connell's supporters? ~~ Many small farmers lost the vote, and rents, tithes and poverty were unchanged.
+Why was Grattan's Parliament limited in practice? ~~ London still chose the ministers and used jobs and money to manage its votes.
+Why did the recall of Fitzwilliam matter? ~~ It ended Catholic hopes that emancipation would come from the government.
+
+## 36.2.4
+Which industry made Belfast famous besides shipbuilding? ~~ Linen.
+Which Belfast shipyard built the Titanic? ~~ Harland and Wolff.
+Which textile was Ulster's most important product by 1850? ~~ Linen.
+Which crop was linen made from? ~~ Flax.
+What was the "wet spinning" process, used from the late 1820s? ~~ Soaking flax in hot water so that fine yarn could be spun by machine.
+Which Belfast family rebuilt its burnt cotton mill as a flax-spinning mill around 1830? ~~ Mulholland.
+Which was the first railway in Ulster, opened in 1839? ~~ Belfast to Lisburn.
+What did the Belfast Harbour Commissioners do in the 1840s? ~~ Cut a deep, straight channel to the sea.
+What was the new cut known as the Victoria Channel for? ~~ To let large ships reach the town at all states of the tide.
+What was made from the mud dug out of the harbour? ~~ Queen's Island, later used for shipbuilding.
+Which iron shipbuilder set up a yard on Queen's Island in 1853? ~~ Robert Hickson.
+Who became Hickson's manager in 1854? ~~ Edward Harland.
+What was the firm of Charles Connell and Sons known for? ~~ Building wooden ships in Belfast.
+Which disease killed many people in Belfast in 1832 and again in 1848 to 1849? ~~ Cholera.
+Who did most of the work in the spinning mills? ~~ Women and children.
+What was handloom weaving? ~~ Making cloth at home on a loom worked by hand.
+What was the Orange Order? ~~ A Protestant society which held marches each July.
+Why did Ulster industrialise? ~~ It had linen skills, capital, a good port and access to British coal and markets.
+Why did linen replace cotton in Belfast from about 1830? ~~ Lancashire undersold local cotton, and flax could now be machine-spun.
+Why was Ulster's farming background useful to the linen trade? ~~ Farm families already grew flax and knew how to spin and weave it.
+What was the effect of machine spinning on farm families? ~~ They lost the income that women had earned from spinning at home.
+Why did the power loom come late to Ulster linen? ~~ Handloom weavers were very cheap, and linen thread snapped easily.
+How did the port help industry to grow? ~~ It brought in coal, iron and flax cheaply, and took linen out.
+Why had Belfast's harbour needed improving? ~~ The Lagan was shallow and winding, so ships had to unload downstream.
+Why was Ulster's shipbuilding a surprising success? ~~ It had neither coal nor iron of its own.
+What did early railways do for Ulster? ~~ They linked Belfast with market towns such as Lisburn, Portadown and Armagh.
+Why were living conditions in Belfast so poor? ~~ Houses, drains and water could not keep up with the rise in population.
+How did mill work harm health? ~~ Flax dust damaged the lungs, and spinners stood barefoot in hot water.
+What effect did the Famine have on Belfast? ~~ Hungry and sick people crowded in, and fever spread through the town.
+Why did work in Ulster become divided by religion? ~~ Skilled trades were passed on through Protestant families and networks.
+
+## 36.2.5
+What was the main food of the Irish poor before the Famine? ~~ Potatoes.
+What caused the potato crop to fail from 1845? ~~ A fungus-like disease called blight.
+Which year is remembered as "Black '47"? ~~ 1847.
+Which Prime Minister bought maize from America in 1845 to 1846? ~~ Robert Peel.
+What did a "middleman" do? ~~ Rented land from a landlord and let it out in smaller pieces.
+What was conacre? ~~ A small plot rented for one crop.
+Which newspaper was founded by Young Ireland in 1842? ~~ The Nation.
+How large a plot did many of the poorest Irish families grow potatoes on before 1845? ~~ Less than an acre.
+What was the Devon Commission of 1843 to 1845? ~~ An inquiry into landholding in Ireland.
+What was "Peel's brimstone"? ~~ The nickname for the maize that he had bought.
+Who was the Treasury official in charge of relief? ~~ Charles Trevelyan.
+Which British Prime Minister took office in the summer of 1846? ~~ Lord John Russell.
+What was the Gregory clause of 1847? ~~ People with more than a quarter of an acre could not get relief.
+Which act of 1849 made it easier to sell bankrupt estates? ~~ Encumbered Estates Act.
+Which religious group was well known for running soup kitchens in the Famine? ~~ Quakers.
+What were "coffin ships"? ~~ Crowded emigrant ships on which many people died.
+Which writer accused Britain of causing the Famine on purpose? ~~ John Mitchel.
+Why did the population rise so fast before 1845? ~~ Potatoes fed a family from a small plot, so people could marry young.
+Why was the system of small plots dangerous? ~~ Families depended on one crop and had no savings if it failed.
+How did the end of the French wars affect Ireland after 1815? ~~ Farm prices fell, rents stayed high and many turned from crops to cattle.
+How did the government respond to the Famine under Peel? ~~ He bought maize, set up public works and repealed the Corn Laws.
+What was wrong with relief under Russell's government? ~~ It relied too much on public works, local rates and the free market.
+What was the "Gregory clause"? ~~ A family with more than a quarter of an acre could not get relief unless it gave up the land.
+Why did the Famine become so important to nationalism? ~~ Many believed that Britain had let people starve while food left the ports.
+How did emigration affect Irish politics? ~~ It created communities abroad that sent money and kept anger against Britain alive.
+Why did the rising of 1848 fail? ~~ The people were weak from famine, and it had few arms and little planning.
+Why was the west of Ireland hit hardest? ~~ Families there lived on tiny plots and ate little except potatoes.
+Why had landlords allowed farms to be divided into tiny plots? ~~ More tenants meant more rent, and at first more votes.
+Why did the winter of 1846 to 1847 prove so terrible? ~~ The crop had failed almost completely, and relief works paid too little.
+Why were the public works a poor form of relief? ~~ Starving people had to do heavy work for wages that lagged behind prices.
+
+## 36.2.6
+What was a landlord who lived away from his Irish estate called? ~~ An absentee.
+What does "eviction" mean? ~~ Removing a tenant from land or home.
+What new word came from the treatment of an agent in Mayo in 1880? ~~ Boycott.
+Who founded the Land League with Parnell as its president? ~~ Michael Davitt.
+Which Irish organisation was founded in 1879 to fight for tenants? ~~ The Land League.
+What was the "Ulster custom"? ~~ A tenant's right to stay if rent was paid, and to sell the interest in the farm.
+Who was the British Prime Minister who passed the Land Act of 1870? ~~ William Gladstone.
+What did the word "boycotting" mean when it was first used in 1880? ~~ Refusing all dealings with a person.
+Who became Chief Secretary for Ireland in 1880? ~~ William Forster.
+What nickname was given to Forster? ~~ "Buckshot".
+Where was Parnell held in prison from October 1881? ~~ Kilmainham Gaol, Dublin.
+What did the No Rent Manifesto of 1881 tell tenants to do? ~~ Pay no rent until their leaders were freed.
+What was agreed in the Kilmainham "Treaty" of 1882? ~~ Help with rent arrears in return for calming the violence.
+Who was murdered in Phoenix Park on 6 May 1882? ~~ Lord Frederick Cavendish and Thomas Burke.
+Which group carried out the Phoenix Park murders? ~~ The Invincibles.
+Who organised the Ladies' Land League in 1881? ~~ Anna Parnell.
+Which act of 1882 dealt with tenants who owed back rent? ~~ The Arrears Act.
+What replaced the Land League in October 1882? ~~ The Irish National League.
+Who was "Captain Moonlight"? ~~ A name used for those who made violent attacks at night.
+What set off the Land War of 1879? ~~ Bad harvests, falling prices and fear of eviction.
+How did the Land League fight landlords? ~~ By refusing unfair rents, supporting evicted families and shunning those who took their land.
+Why did Parnell link land with Home Rule? ~~ Land brought mass support to a political cause that alone excited few poor farmers.
+What was the "New Departure" of 1879? ~~ Fenians, land reformers and Parnell's party agreed to work together.
+Why was the Land Act of 1870 limited? ~~ It gave payment for improvements, but did not stop rises in rent or evictions for unpaid rent.
+How did the Land Act of 1881 change landlord and tenant relations? ~~ Courts could now fix rents, so the landlord was no longer sole master of his land.
+Why did Gladstone turn to Irish land in 1870? ~~ He believed that fair treatment of tenants would weaken support for violence.
+What did tenants' leaders call for at the land conference in Dublin in 1870? ~~ Secure tenure at fair rents, on the lines of the Ulster custom.
+Why did farm prices fall in the late 1870s? ~~ Cheap grain and meat from America were reaching European markets.
+Why did 1879 bring back memories of the Great Famine? ~~ The potato crop failed in the west, and rents could not be paid.
+What was the "New Departure" of 1878 to 1879? ~~ Fenians agreed to work with Parnell on land and self-government.
+
+## 36.2.7
+Which strike or lockout shook Dublin in 1913? ~~ The lockout of James Larkin's union.
+Where was James Larkin born? ~~ Liverpool.
+Which strike did Larkin lead in 1907? ~~ The Belfast dock strike.
+What did NUDL stand for? ~~ National Union of Dock Labourers.
+Which union did Larkin found, which began work in January 1909? ~~ Irish Transport and General Workers' Union.
+Who was the best-known employer in the lockout of 1913? ~~ William Martin Murphy.
+Which company of Murphy's was hit by a strike on 26 August 1913? ~~ The Dublin United Tramway Company.
+Which newspaper did Murphy own? ~~ Irish Independent.
+What was the name of Larkin's newspaper? ~~ The Irish Worker.
+Which building was the headquarters of the ITGWU? ~~ Liberty Hall.
+What did employers ask workers to sign in 1913? ~~ A promise to leave or never join the ITGWU.
+What happened in Sackville Street on 31 August 1913? ~~ Police charged a crowd with batons.
+Which body was formed in November 1913 to protect workers? ~~ The Irish Citizen Army.
+Which former army officer helped to train the Citizen Army? ~~ Captain Jack White.
+Which British body sent food ships to Dublin in 1913? ~~ Trades Union Congress.
+Who led the ITGWU after Larkin left for America in 1914? ~~ James Connolly.
+What was a "sympathetic strike"? ~~ A strike by workers in support of others in dispute.
+What were many of Dublin's poorest families living in? ~~ Single rooms in old houses called tenements.
+Who helped to run the soup kitchen at Liberty Hall? ~~ Constance Markievicz.
+How long did the Dublin lockout last? ~~ About five months.
+Why was there little socialism in Irish politics? ~~ Outside Belfast and Dublin there was little industry, and land and nation came first.
+Why were Dublin's unskilled workers so easy to exploit? ~~ There were far more people looking for work than there were jobs.
+What was unusual about the Belfast strike of 1907? ~~ It brought Catholic and Protestant workers together for a time.
+How did the authorities respond to the Belfast strike of 1907? ~~ They brought in troops, and two people were shot dead in the Falls area.
+Why did police unrest in Belfast in 1907 alarm the government? ~~ Policemen complained of low pay and extra duty while guarding the strike.
+Why did Larkin break with the NUDL? ~~ Its leader in Britain, James Sexton, disliked his costly and unofficial strikes.
+What was "Larkinism"? ~~ Militant action by unskilled workers, with solidarity between trades.
+What was syndicalism? ~~ The belief that workers could take power through unions and mass strikes.
+Why did Murphy oppose the ITGWU so strongly? ~~ He thought that its methods would take control of business from owners.
+What did the Church do when strikers' children were to be sent to England? ~~ Priests stopped many of them, fearing for their Catholic faith.
+
 ## 35.2.1
 Which War Secretary reformed the army between 1868 and 1874? ~~ Edward Cardwell.
 What practice did Cardwell end in 1871? ~~ The buying of officers' ranks.

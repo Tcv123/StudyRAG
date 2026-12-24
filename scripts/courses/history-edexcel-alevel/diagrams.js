@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E3621', 'Irish nationalism', [['1782', 'Grattan\'s', 'Parliament'], ['1798', 'United Irish', 'rising'], ['1829', 'Emancipation', ' '], ['1886', 'First Home', 'Rule Bill'], ['1916', 'Easter', 'Rising'], ['1922', 'Civil War', ' ']]),
+  line('E3622', 'The British reaction', [['1801', 'Act of', 'Union'], ['1845', 'Maynooth', 'Grant'], ['1881', 'Coercion', 'and land'], ['1886', 'Gladstone\'s', 'Home Rule'], ['1914', 'Act passed,', 'suspended'], ['1921', 'The Treaty', ' ']]),
+  line('E3623', 'Towards emancipation', [['1778', 'First Relief', 'Act'], ['1782', 'Laws made', 'in Dublin'], ['1793', 'Catholics', 'get the vote'], ['1823', 'Catholic', 'Association'], ['1828', 'Clare', 'election'], ['1829', 'Emancipation', ' ']]),
+  line('E3624', 'Industrial Ulster', [['1828', 'York Street', 'mill burns'], ['1839', 'Railway to', 'Lisburn'], ['1847', 'Harbour', 'Commissioners'], ['1849', 'Victoria', 'Channel'], ['1853', 'Hickson\'s', 'iron ships'], ['1854', 'Harland', 'arrives']]),
+  line('E3625', 'The Irish Famine', [['1845', 'Blight', 'arrives'], ['1846', 'Crop fails;', 'Russell'], ['Summer 1847', 'Soup', 'kitchens'], ['Late 1847', 'Relief from', 'Irish rates'], ['1848', 'Blight', 'returns'], ['1849', 'Encumbered', 'Estates Act']]),
+  line('E3626', 'The land issue', [['1870', 'First Land', 'Act'], ['1879', 'Land League', ' '], ['1880', 'Captain', 'Boycott'], ['Aug 1881', 'Second Land', 'Act'], ['May 1882', 'Kilmainham', ' '], ['May 1882', 'Phoenix', 'Park']]),
+  line('E3627', 'Union militancy', [['1907', 'Belfast', 'dock strike'], ['1909', 'ITGWU', ' '], ['26 Aug 1913', 'Tram strike', ' '], ['Sep 1913', 'Employers\'', 'pledge'], ['Nov 1913', 'Citizen', 'Army'], ['Early 1914', 'Workers', 'return']]),
   line('E3521', 'Organising the military', [['1795', 'Duke of York', 'in command'], ['1832', 'Navy', 'reformed'], ['1855', 'War Office', 'united'], ['1871', 'Purchase', 'ended'], ['1908', 'Territorial', 'Force'], ['1916', 'Conscription', ' ']]),
   line('E3522', 'Weapons, money, people', [['1799', 'Income', 'tax'], ['1807', 'Rockets at', 'Copenhagen'], ['1859', 'Armstrong', 'gun'], ['1884', 'Maxim', 'gun'], ['1916', 'First', 'tanks'], ['1918', 'Rationing', ' ']]),
   line('E3523', 'The French Wars', [['1793', 'War with', 'France'], ['1798', 'The', 'Nile'], ['1805', 'Trafalgar', ' '], ['1808', 'Peninsular War', 'begins'], ['1813', 'Vitoria', ' '], ['1815', 'Waterloo', ' ']]),

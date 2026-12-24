@@ -1,0 +1,49 @@
+# The British Reaction: From Resistance to Acceptance
+## green
+@history-ocr-alevel/Y316.3.green 1,3,7,9,10,12,13,16-18,20
+@history-ocr-alevel/Y316.2.green 14-16
+How many Irish MPs sat at Westminster after 1801? | 100 | 50 | 200 | 300
+What was the Maynooth Grant of 1845 for? | Training Catholic priests at a college | Building a harbour in County Kildare | Feeding the poor in the potato famine | Paying landlords who had lost rent
+Which party did Gladstone lead? | Liberals | Conservatives | Unionists | Labour
+What was the Royal Irish Constabulary? | The armed police force in most of Ireland | A volunteer army raised in Ulster | The court that fixed fair rents | A union of Dublin policemen
+What did the Protection of Person and Property Act of 1881 allow? | Arrest and imprisonment without trial | The sale of land to tenants with state loans | The election of county councils in Ireland | The teaching of Irish in national schools
+What was formed on 6 December 1922? | The Irish Free State | The Irish Republic | The United Kingdom | The Dáil
+## amber
+@history-ocr-alevel/Y316.3.amber 3,5,6,9,11,12,14,16-18,20
+@history-ocr-alevel/Y316.2.amber 2
+Why did George III's attitude matter in 1801? | He refused emancipation, so Pitt's promise to Catholics was not kept | He insisted on emancipation, so Protestants would not accept the Union | He wished to be King of Ireland alone, so the Union was put off for years | He sold the Irish Parliament building, so the members had nowhere to meet
+Why did the Maynooth Grant cause a storm in Britain? | Many Protestants would not have the state support Catholic teaching | Many Catholics did not want their priests to be educated in Ireland | Most MPs thought that the money should be spent on the Irish railways | Most Irish landlords wanted the college to be moved to London
+How did Peel try to deal with O'Connell's Repeal movement? | He banned Clontarf, but also tried to win over moderate Catholics | He gave way to it, and then set up a separate parliament in Dublin | He ignored it, and hoped that the Famine would bring it to an end | He sent O'Connell to Australia, and closed all of the Catholic churches
+Why did the Conservatives use coercion in 1887? | To break the Plan of Campaign against rents | To stop Ulster from arming against Home Rule | To force farmers to join the British army | To make Irish MPs return to Westminster
+Why did Asquith's government go slowly over Ulster in 1912 to 1914? | He hoped that both sides would compromise before force was needed | He secretly wanted Ulster to defeat the bill that he had brought in | He had promised the King that he would not mention Ireland again | He did not know that Ulster had raised a volunteer army of its own
+Why were the executions of 1916 a mistake for Britain? | They turned unpopular rebels into heroes | They led Ulster to join the republicans | They were carried out against the King's orders | They made the Americans leave the war
+What did British policy look like in 1920? | Force through the Black and Tans, along with a plan for two parliaments | Complete withdrawal of all the troops and police from the whole island | A new Act of Union, with more Irish members sitting at Westminster | An offer of a full republic to Sinn Féin, which refused to accept it
+Why did Lloyd George agree to talks in July 1921? | The war was costly, unpopular in Britain and criticised in America | The IRA had captured Dublin Castle and most of the large towns | Ulster had asked to be ruled by the Dáil instead of London | The King had ordered the army to leave Ireland within a week
+## red
+@history-ocr-alevel/Y316.3.red 2,3,5,8,9
+Which best describes British policy towards Ireland from 1801 to 1885? | A mixture of force and reform inside a Union that was not to be questioned | A steady plan to give Ireland its freedom as soon as it was ready for it | Complete neglect, with no law about Ireland passed during those years | Constant war, with a large army in the field in every single year
+What was new about British policy in 1885 to 1886? | A leading party now accepted that Ireland should govern itself | A leading party now said that all Irish landlords must leave | Both parties now agreed on a plan to divide the island in two | Both parties now agreed to end every special law about Ireland
+How far did party politics shape British policy? | Often strongly, since Irish votes and the "Orange card" could win or lose power | Hardly at all, since both parties always voted together on questions about Ireland | Completely, since no British politician ever cared about conditions in Ireland | Only after 1914, since there were no Irish MPs in the Commons before the war
+Which best compares Pitt in 1800 and Lloyd George in 1921? | Pitt sought safety through union, and Lloyd George through separation with ties | Pitt sought safety through separation, and Lloyd George through a closer union | Both wanted a republic, but were stopped by the King and the House of Lords | Both wanted to keep the Irish Parliament, but needed support from Ulster
+Which overall judgement on the British reaction to nationalism is best supported? | Concessions usually came late, and so earned little gratitude | Concessions usually came early, and so removed most grievances | Britain never made any concessions, and so lost Ireland by force | Britain made every concession at once, and so was thought weak
+## w-green
+@history-ocr-alevel/Y316.3.w-green 1,3
+O4 | methods of coercion used by British governments in Ireland. | Arrest without trial; Bans on meetings; Troops; Special courts; Curfews
+O6 | British leaders who dealt with Ireland. | Pitt; Wellington; Peel; Russell; Gladstone; Salisbury; Balfour; Asquith; Lloyd George
+## w-amber
+@history-ocr-alevel/Y316.3.w-amber 2,4
+P10 | Explain why Peel increased the Maynooth Grant in 1845. | Priests; Repeal; Moderate Catholics; Poor college; Peace
+P10 | Explain why Gladstone combined reform with coercion in 1881. | Violence; Land League; Party; Order first; Fair rents
+## w-red
+E25 | British governments responded to Irish nationalism more with force than with reform in the years 1774 to 1923. | For: 1798, 1881, 1920; Against: 1829, land acts, 1914, Treaty; Judgement
+E25 | Gladstone's conversion to Home Rule was the most important change in British policy towards Ireland in the years 1774 to 1923. | For: end of consensus, split; Against: 1800, land purchase, 1921; Judgement
+## practice
+@history-ocr-alevel/Y316.3.practice 1,2,5,7,8
+O4 | reforms made for Irish Catholics between 1829 and 1869. | Emancipation; Schools; Tithe Act; Maynooth; Church disestablished
+O4 | ways in which Lloyd George dealt with Ireland. | Black and Tans; 1920 Act; Truce; Treaty; Threat of war
+P10 | Explain why the third Home Rule Bill was not put into effect. | War; Ulster; Suspensory Act; Easter Rising; 1918 election
+@history-ocr-alevel/Y316.3.practice 9-13,15,17,18
+E25 | British governments acted on Ireland only when they were afraid. | For: 1782, 1829, 1881, 1921; Against: Church Act, 1903, Balfour; Judgement
+E25 | Pitt's failure to deliver Catholic emancipation in 1801 poisoned the Union. | For: broken promise, O'Connell; Against: land, Famine, tithes; Judgement
+E25 | Asquith's handling of Ireland did more harm than that of any other Prime Minister in the years 1801 to 1922. | For: Ulster drift, 1916; Against: Russell, Pitt, Lloyd George; Judgement
+E25 | The Treaty of 1921 was a success for British policy. | For: links kept, war ended, Ulster safe; Against: Union lost, Civil War, partition; Judgement
