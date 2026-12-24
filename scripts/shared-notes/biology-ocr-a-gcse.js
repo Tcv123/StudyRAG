@@ -8,7 +8,7 @@ module.exports = {
   swap: require('./biology-swaps'),
   pages: [
     { id: 'B1.1', sections: ['S B1.1 # Eukaryotic', 'S B1.1 # Animal Cell', 'S B1.1 # Plant Cell', 'S B1.1 # Prokaryotic', 'S B1.1 # Specialised', 'C B1 # Microscopes', 'C B1 # Practical: Using', 'S B1.1 # Required'], swap: [['the formula in section 5', 'the magnification formula']] },
-    { id: 'B1.2', sections: ['C B1 # DNA Structure', 'Q 4.6 # DNA Structure and Protein > Protein synthesis', 'S B1.2 # Enzymes', 'S B1.2 # The Lock', 'C B1 # Factors Affecting', 'C B1 # Enzymes in Digestion', 'C B1 # Calculating', 'C B1 # Practical: pH', 'S B1.2 # Required'] },
+    { id: 'B1.2', sections: ['C B1 # DNA Structure', 'Q 4.6 # DNA Structure and Protein > Protein synthesis', 'S B1.2 # Enzymes', 'S B1.2 # The Lock', 'C B1 # Factors Affecting', 'C B1 # Enzymes in Digestion', 'C B1 # Calculating', 'C B1 # Practical: pH', 'S B1.2 # Required'], swap: [[/ \(Higher\)/g, '']] },
     { id: 'B1.3', sections: ['C B1 # Respiration', 'C B1 # Uses of Energy', 'S B1.3 # Anaerobic', 'S B1.3 # Exercise', 'C B1 # Investigating', 'S B1.3 # Metabolism', 'Q 4.2 # The Human Digestive > Food molecules and digestion', 'S B1.3 # Required'] },
     { id: 'B1.4', sections: ['C B1 # Photosynthesis', 'C B1 # Stages', 'E 6 # Leaf Structure', 'S B1.4 # Uses', 'C B1 # Limiting', 'C B1 # The Inverse', 'C B1 # Using Limiting', 'C B1 # Practical: Light', 'S B1.4 # Required'] },
     { id: 'B2.1', sections: ['C B2 # Transport Across', 'C B2 # Practical: Osmosis', 'C B2 # The Cell Cycle', 'C B2 # Mitosis', 'C B2 # Purposes', 'C B2 # Specialised', 'C B2 # Stem Cells', 'S B2.1 # Stem Cells', 'S B2.1 # Required'] },

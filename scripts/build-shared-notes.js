@@ -28,6 +28,14 @@ const unnumbered = h => h.replace(/^\s*(?:[A-Z]{0,3}\d+(?:\.\d+)*[a-z]?[.:)]?)\s
 const LAST = /^(common mistakes|common errors|summary|key points|exam technique|exam-style|quick check|practice)/i;
 const rank = t => [/^(summary|key points)/i, /^common/i, /^exam/i, /^(quick check|practice)/i].findIndex(r => r.test(t));
 
+// References to the numbering of the page a section came from.
+const STALE = [
+  [/<div class="[^"]*">\s*<strong>Summary of Topic \d+:[\s\S]*?<\/div>/g, ''],
+  [/General exam tips for [A-Z]{0,2}\d[\d.]*/g, 'General exam tips'],
+  [/ \(see (?:<[^>]+>)?B?\d+\.\d+(?:<\/[^>]+>)?\)/g, ''],
+  [/ \(covered in more detail in Topic \d+\)/g, ''],
+  [/ See (?:<[^>]+>)?section B?\d+\.\d+(?:<\/[^>]+>)?\./g, ''],
+];
 const cache = {};
 function read(file) {
   if (cache[file]) return cache[file];
@@ -66,7 +74,7 @@ function buildPage(cfg, page) {
   }
   const ordered = [...out.filter(s => !LAST.test(s.plain)), ...out.filter(s => LAST.test(s.plain)).sort((a, b) => rank(a.plain) - rank(b.plain))];
   let body = ordered.map((s, i) => `<h2>${i + 1}. ${s.title}</h2>\n${s.html}`).join('\n\n');
-  for (const [from, to] of [...(cfg.swap || []), ...(page.swap || [])]) {
+  for (const [from, to] of [...STALE, ...(cfg.swap || []), ...(page.swap || [])]) {
     const has = from instanceof RegExp ? from.test(body) : body.includes(from);
     if (!has) { if ((page.swap || []).some(p => p[0] === from)) fail(`not found: ${from}`); continue; }
     body = from instanceof RegExp ? body.replace(from, to) : body.split(from).join(to);
