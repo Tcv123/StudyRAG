@@ -97,6 +97,7 @@ module.exports = {
   subject: 'History', board: 'Edexcel', level: 'alevel', levelName: 'A-level', code: '9HI0',
   colours: ['#b45309', '#92400e', '#78350f', '#fef3c7', '#fffbeb'],
   topics: {
+    ...list('32', 'The Golden Age of Spain', ['The Reach of Spanish Power', 'Military and Financial Power', 'The Inquisition and the Jews, 1478–92', 'Charles I and the Comuneros, 1516–29', 'The Price Revolution, c1500–70', 'Enforcing Orthodoxy, 1558–70', 'The Revolt of Aragon, 1590–93']),
     ...list('36.2', 'Ireland and the Union', ['Irish Nationalism', 'The British Reaction', 'Towards Emancipation, 1774–1830', 'Industrial Ulster, 1825–55', 'The Irish Famine, 1843–51', 'The Land Issue, 1870–82', 'Union Militancy, 1907–14']),
     ...list('35.2', 'The British at War', ['Organising the Military', 'Weapons, Money and the People', 'Britain and the French Wars, 1793–1815', 'The Crimean War, 1854–56', 'The Second Boer War, 1899–1902', 'Trench Warfare, 1914–18', 'The War in the Air, 1914–18']),
     ...list('37.2', 'Germany 1871–1990', ['Social Change', 'Economic Change', 'Ruling the Second Reich, 1871–79', 'The Birth of Democratic Germany, 1917–19', 'Building the Nazi Dictatorship, 1933–35', 'Establishing Democracy in the FRG, 1949–60', 'Reunification, 1989–90']),

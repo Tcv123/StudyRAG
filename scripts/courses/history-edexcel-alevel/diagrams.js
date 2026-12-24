@@ -3,6 +3,13 @@ const { chain } = require('../sociology-aqa-alevel/diagrams.js');
 const recolour = svg => svg.replace(/#115e59/g, '#92400e').replace(/#ccfbf1/g, '#fef3c7');
 const line = (key, title, items) => [key, recolour(chain(`hist_${key}`, `Timeline: ${title}`, items))];
 module.exports = Object.fromEntries([
+  line('E321', 'The reach of Spanish power', [['1492', 'Granada and', 'the Caribbean'], ['1504', 'Naples', ' '], ['1519', 'Charles', 'Emperor'], ['1535', 'Tunis and', 'Milan'], ['1571', 'Lepanto', ' '], ['1580', 'Portugal', ' ']]),
+  line('E322', 'Military and financial power', [['1503', 'Córdoba wins', 'in Italy'], ['1528', 'Doria joins', 'Charles'], ['1545', 'Potosí', 'silver'], ['1557', 'Payments', 'suspended'], ['1588', 'The', 'Armada'], ['1590', 'Millones', 'tax']]),
+  line('E323', 'The Inquisition and the Jews', [['1478', 'Papal bull', ' '], ['1481', 'First burnings', 'in Seville'], ['1483', 'Torquemada', ' '], ['1485', 'Arbués', 'murdered'], ['Jan 1492', 'Granada', 'falls'], ['Mar 1492', 'Expulsion', 'ordered']]),
+  line('E324', 'Charles and the Comuneros', [['1517', 'Charles', 'arrives'], ['1520', 'Revolt', ' '], ['Apr 1521', 'Villalar', ' '], ['1522', 'Return and', 'pardon'], ['1526', 'Marries', 'Isabella'], ['1529', 'Leaves for', 'Italy']]),
+  line('E325', 'The price revolution', [['1502', 'First grain', 'price limit'], ['1539', 'Tasa becomes', 'regular'], ['1545', 'Potosí', ' '], ['1548', 'Cortes', 'complains'], ['1556', 'Azpilcueta', ' '], ['1569', 'Mercado', ' ']]),
+  line('E326', 'Enforcing orthodoxy', [['1558', 'Protestant', 'groups found'], ['1559', 'Autos, Index,', 'Carranza'], ['Jan 1567', 'Morisco', 'decree'], ['Dec 1568', 'Granada', 'revolt'], ['1569', 'Don John', ' '], ['1570', 'Moriscos', 'scattered']]),
+  line('E327', 'The revolt of Aragon', [['Apr 1590', 'Pérez', 'escapes'], ['May 1591', 'First riot', ' '], ['Sep 1591', 'Second riot', ' '], ['Nov 1591', 'Army enters', 'Zaragoza'], ['Dec 1591', 'Justicia', 'beheaded'], ['1592', 'Cortes of', 'Tarazona']]),
   line('E3621', 'Irish nationalism', [['1782', 'Grattan\'s', 'Parliament'], ['1798', 'United Irish', 'rising'], ['1829', 'Emancipation', ' '], ['1886', 'First Home', 'Rule Bill'], ['1916', 'Easter', 'Rising'], ['1922', 'Civil War', ' ']]),
   line('E3622', 'The British reaction', [['1801', 'Act of', 'Union'], ['1845', 'Maynooth', 'Grant'], ['1881', 'Coercion', 'and land'], ['1886', 'Gladstone\'s', 'Home Rule'], ['1914', 'Act passed,', 'suspended'], ['1921', 'The Treaty', ' ']]),
   line('E3623', 'Towards emancipation', [['1778', 'First Relief', 'Act'], ['1782', 'Laws made', 'in Dublin'], ['1793', 'Catholics', 'get the vote'], ['1823', 'Catholic', 'Association'], ['1828', 'Clare', 'election'], ['1829', 'Emancipation', ' ']]),

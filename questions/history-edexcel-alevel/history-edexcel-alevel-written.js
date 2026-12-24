@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "32.1": {
+  "green": [
+   {
+    "q": "Outline two lands ruled by the Spanish crown by 1598.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Castile\n• Aragon\n• Naples\n• Milan\n• Portugal\n• New Spain\n• Peru",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two aims of Philip II's foreign policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Inheritance\n• Faith\n• Mediterranean\n• Reputation\n• Trade",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two gains made by Philip II from the union with Portugal.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lisbon\n• Ships\n• Brazil\n• Spice trade\n• Unity",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in Spain's struggle in the Mediterranean between 1559 and 1580.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Djerba\n• Malta\n• Alpujarras\n• Cyprus\n• Lepanto\n• Tunis\n• Truce",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Ferdinand fought in Italy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sicily\n• Naples\n• France\n• Trade\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Philip II was able to take over Portugal.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Claim\n• Sebastian\n• Nobles\n• Alba\n• Bribes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Battle of Lepanto was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Morale\n• Slaves freed\n• Myth broken\n• Limits",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Philip II wanted peace with France in 1559.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bankruptcy\n• Protestants\n• Mediterranean\n• Marriage",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Marriage and inheritance did more than war to extend Spanish power in the years 1474 to 1598.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: 1469, Charles, Portugal claim\n• Against: Naples, Granada, Mexico, Milan\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Spanish power in Europe reached its height in the reign of Charles I.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Pavia, Milan, Empire\n• Against: Lepanto, Portugal, 1541\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "32.2": {
+  "green": [
+   {
+    "q": "Outline two features of Spanish military power.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tercios\n• Spanish Road\n• Galleys\n• Fleets\n• Money",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two taxes and other sources of income used by Philip II.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Alcabala\n• Silver\n• Church\n• Millones\n• Juros",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why American silver mattered to the crown.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Potosí\n• Loans\n• Fifth\n• War",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three commanders and battles in the growth of Spanish power.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Córdoba\n• Cerignola\n• Pavia\n• Doria\n• Alba\n• Parma\n• Lepanto\n• Don John\n• Armada",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Charles was often short of money.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wars\n• Loans\n• Exemptions\n• Inflation\n• Interest",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Philip II was so often short of money.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Interest\n• Exemptions\n• Netherlands\n• Armada",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Spanish Armada failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Plan\n• Parma\n• Guns\n• Weather\n• Santa Cruz's death",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Spanish army was so successful for much of the sixteenth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tercios\n• Training\n• Commanders\n• Spanish Road\n• Experience",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"American silver was the main foundation of Spanish power in the years 1474 to 1598.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: credit, wars after 1550\n• Against: Castilian taxes, tercios, inheritance\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Spain was stronger on land than at sea in the years 1474 to 1598.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Pavia, Alba, Parma, Armada\n• Against: Lepanto, Tunis, treasure fleets\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "32.3": {
+  "green": [
+   {
+    "q": "Outline two features of the Spanish Inquisition.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Royal\n• Secret evidence\n• Conversos\n• Autos de fe",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the expulsion of the Jews.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Exile\n• Conversions\n• Lost skills\n• Suffering",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two restrictions placed on Jews in Castile by 1483.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Badges\n• Quarters\n• Jobs\n• Andalusia\n• Debts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the treatment of Jews and conversos between 1478 and 1492.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Bull\n• Seville\n• Torquemada\n• Edict of Grace\n• Arbués\n• La Guardia\n• Expulsion",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Jews were expelled from Spain in 1492.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Conversos\n• Inquisition\n• Victory\n• Uniformity\n• Popular feeling",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Inquisition was set up in Castile.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Conversos\n• Seville\n• Friars\n• Control\n• Faith",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why convivencia broke down.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• 1391\n• Conversos\n• War\n• Preachers\n• Crown",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was opposition to the Inquisition in Aragon.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fueros\n• Castilians\n• Secrecy\n• Conversos in office\n• Confiscation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Inquisition was set up mainly to increase the power of the crown.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: royal control, both kingdoms, property\n• Against: faith, Seville, fear of Judaisers\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Jewish cloth merchant from a town in Castile, written in Naples to a cousin, winter 1492. \"You ask why we did not do as Uncle did and take the water. He says that it is only water. He has kept the house and the vines, and he cannot now eat with us or speak of my father. We sold ours to a neighbour for an ass and as much cloth as it could bear. He was ashamed, and he still would not give more, for he knew the day as well as we did. The roads were full. People of the villages came out and wept, and begged us to be baptised, and sold us water. At the port the captain asked for the price a second time. We buried Mother on the sand. I have the key of the house, and I do not know why I brought it.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons why Jews left Spain in 1492 and the conditions of their departure. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: refusal to give up faith and family, conversion as the other choice. Enquiry 2: forced sale at low price, crowded roads, mixed reaction, cheating by captains, deaths. Origin: exile, private, soon after\n• One family's journey. Knowledge: edict of March 1492, no gold or silver, July deadline, numbers debated",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "32.4": {
+  "green": [
+   {
+    "q": "Outline two lands that Charles inherited or won by 1519.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Castile\n• Aragon\n• Naples\n• Netherlands\n• Austria\n• Empire",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two causes of the revolt of the Comuneros.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Foreigners\n• Taxes\n• Absence\n• Offices\n• Cortes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two mistakes made by Charles in Spain between 1517 and 1520.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Foreigners\n• Language\n• Money\n• Departure",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps taken to restore royal authority between 1521 and 1529.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Villalar\n• Executions\n• Pardon\n• Residence\n• Spanish\n• Council of Finance\n• Marriage\n• Cortes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Comuneros were defeated.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Nobles\n• Divided towns\n• Concessions\n• Villalar\n• Leadership",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Castile accepted Charles after 1522.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Pardons\n• Language\n• Marriage\n• Offices\n• Empire",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the revolt of the Comuneros began in 1520.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Taxes\n• Foreigners\n• Departure\n• Offices\n• 1504 to 1516",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Charles was able to leave Spain safely in 1529.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Empress Isabella\n• Nobles\n• Councils\n• Cobos\n• Loyal towns",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The revolt of the Comuneros was caused mainly by the actions of Charles's foreign advisers.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Chièvres, Croy, posts\n• Against: taxes, towns' decline, absence, older disputes\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a wool dealer in Segovia to his partner in Burgos, June 1520. \"Our two members came home from the Cortes on Tuesday, and by Wednesday one of them was dead. He had sworn to us in March that he would vote no money, and then he voted it, and it is known that he was given an office for his trouble. I do not defend what was done. He was dragged through the streets by men who card my own wool. But I will say what they shouted, which was that the king has gone to buy himself an empire with our purses, and left a Dutchman to mind us. Nobody has cried out against the king's own person. They say that he is young. Lock up your warehouse, and do not send me anything by way of Medina.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for opposition to Charles and the attitudes of the towns towards the Cortes. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: tax for the Empire, foreign regent, absence\n• King himself excused. Enquiry 2: members expected to obey towns' orders, bribery punished by death. Origin: trader with property to lose, private\n• No friend of the violence but understands it. Knowledge: Cortes of Santiago and Corunna, Adrian, Segovia May 1520, Medina burned in August",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "32.5": {
+  "green": [
+   {
+    "q": "Outline two reasons why American silver mattered to the crown.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Potosí\n• Loans\n• Fifth\n• War",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the New World on the Spanish economy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Silver\n• Prices\n• Seville\n• Credit\n• Emigration",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two causes of the rise in prices in sixteenth-century Spain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Population\n• Silver\n• Demand from Indies\n• Poor harvests\n• Borrowing",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three groups affected by the price rise.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Labourers\n• Widows\n• Landowners\n• Merchants\n• Weavers\n• Clergy\n• Soldiers\n• Crown",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why prices rose in Spain in the first half of the sixteenth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Population\n• Farming\n• Gold\n• Indies demand\n• Royal spending",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the grain price controls of the crown had limited success.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Harvests\n• Hoarding\n• Evasion\n• Less grown\n• Exemptions",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Spanish cloth makers faced difficulties by the 1560s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• High costs\n• Foreign cloth\n• Taxes\n• Wool exports\n• Changing rules",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the ideas of Azpilcueta were important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Value of money\n• Silver\n• Comparison with France\n• Salamanca\n• Early theory",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"American treasure was the main cause of the price revolution in Spain in the years 1500 to 1570.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Azpilcueta, Seville first, 1550s\n• Against: population, harvests, timing\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a petition by the wool carders of a town in Castile to the town council, 1551. \"When our fathers entered this trade, a day's pay bought bread for five and left something for shoes. It is now the same work and half as much again in coin, and it does not buy the bread. We ask that the price of the loaf be cried in the market and kept to. We are told that this has been done, and it is true, and on the day it was done there was no bread. Some say that it is the treasure of the Indies, but none of us has seen any of it. We say that it is the Genoese and those with full barns. We are honest men, and we have begun to send our children to the door of the convent.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effects of rising prices on ordinary people and the explanations that were given for them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: wages up less than bread, shortages, begging by children. Enquiry 2: blame placed on hoarders and foreigners, with treasure as rumour. Origin: workers seeking help, so stress hardship\n• Real detail on wages. Knowledge: tasa of 1539, Azpilcueta 1556, population growth, 1540s poor law debate",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "32.6": {
+  "green": [
+   {
+    "q": "Outline two measures taken against heresy in 1558 to 1559.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trials\n• Index\n• Study abroad\n• Books",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two effects of the revolt of the Alpujarras.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Deaths\n• Moved\n• Silk\n• Fear\n• Cost",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two parts of Morisco life attacked by the decree of 1567.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Arabic\n• Dress\n• Names\n• Baths\n• Weddings\n• Dances",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the enforcement of orthodoxy between 1558 and 1570.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Cells found\n• Book law\n• Autos\n• Index\n• Carranza\n• Decree\n• Revolt\n• Dispersal",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Protestantism failed to take root in Spain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Inquisition\n• Early action\n• Few printers\n• Reform\n• Loyalty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the policy towards the Moriscos failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Few priests\n• Force\n• Distrust\n• Language\n• Revolt",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Moriscos of Granada rebelled in 1568.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• 1567 law\n• Silk\n• Land\n• Inquisition\n• Ottomans",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Inquisition arrested Archbishop Carranza.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rivalry\n• Valdés\n• Writings\n• Fear\n• Mary's England",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Philip II exaggerated the threat of heresy in Spain in the years 1558 to 1570.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: tiny groups, faction, Carranza\n• Against: Germany, France, Moriscos, Ottomans\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a statement by a Morisco silk weaver from the Albaicín in Granada, taken down by a notary in 1569. \"He says that he was baptised as a child and has always paid what was asked. He says that a man came to the house and counted the women's cloaks, and told them that they had a year in which to wear them out. His mother is seventy and has no Castilian, and she stopped going to the market, for fear of opening her mouth. The baths were pulled down. He was told that he must leave his door open on Fridays. He says that the tax on silk had gone up twice before this and that nobody took to the hills for a tax. Asked whether he knew the men who had come by night at Christmas, he says that they called out in the street for people to join them and that no one in his quarter opened a door.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the impact of the decree of 1567 and the reasons for the Morisco revolt. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: dress, language, baths, open doors, fear among the old. Enquiry 2: customs more than taxes\n• But the city did not rise. Origin: statement to officials in wartime, so he stresses loyalty and denies contact\n• Details of daily life convincing. Knowledge: Deza, January 1567, Christmas Eve 1568, Alpujarras",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "32.7": {
+  "green": [
+   {
+    "q": "Outline three stages in the career of Antonio Pérez.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Father\n• Secretary\n• Eboli\n• Escobedo\n• Arrest\n• Escape\n• Aragon\n• Exile",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the government of Aragon before 1591.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Justicia\n• Cortes\n• Fueros\n• Viceroy\n• Manifestación",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two changes made by the Cortes of Tarazona.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Viceroy\n• Justicia\n• Majority votes\n• Extradition\n• Order",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three stages of the revolt of Aragon.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Escape\n• Heresy charge\n• May riot\n• Almenara\n• September riot\n• Army\n• Execution\n• Tarazona",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was a revolt in Aragon in 1591.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fueros\n• Pérez\n• Inquisition\n• Viceroy\n• Disorder",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Philip II did not end the privileges of Aragon.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Law\n• Promise\n• Netherlands\n• Limits\n• Success of small changes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Antonio Pérez was so dangerous to Philip II.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Secrets\n• Escobedo\n• Papers\n• Fueros\n• Enemies abroad",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the revolt of Aragon collapsed so quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Little support\n• Weak leaders\n• Army size\n• Lanuza fled\n• No foreign help",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The revolt of Aragon was caused mainly by the actions of Philip II.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Almenara, Inquisition, viceroy plan\n• Against: Pérez, Ribagorza, propaganda\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a doctor in Zaragoza to his brother in Huesca, September 1591. \"They came to move him from the Justicia's prison to the Aljafería at eleven, with the viceroy, the inquisitors and all the officers in their chains, so that everyone should see that it was lawful. That was the mistake. There were students and farm workers and half the lackeys of the gentry, and someone cried, 'Long live liberty!' Then there were guns. The mules were shot in their harness. I dressed wounds until night. They brought Pérez out and carried him through the streets, and he bowed to right and left like a bridegroom. I asked one lad with a broken arm which of the fueros had been broken. He said that he could not name it, but that he was from here and the others were not.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons for the riot of 24 September 1591 and the behaviour of the crowd. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Enquiry 1: fear for liberties, transfer to the Inquisition, local pride. Enquiry 2: students, workers, nobles' servants\n• Armed\n• Hero worship of Pérez. Origin: eyewitness who treated the wounded, private, a little mocking\n• Class feeling. Knowledge: May riot, Almenara, escape to France",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "36.2.1": {
   "green": [
    {

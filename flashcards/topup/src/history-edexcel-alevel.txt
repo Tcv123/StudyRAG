@@ -2,6 +2,230 @@ deck: History|Edexcel|alevel
 # Edexcel A-level History (9HI0).
 # Made by scripts/build-course.js from scripts/courses/history-edexcel-alevel/.
 
+## 32.1
+Which countries signed the Treaty of Tordesillas in 1494? ~~ Spain and Portugal.
+Which king of France was Charles's great rival? ~~ Francis I.
+Which North African city did Charles capture in 1535? ~~ Tunis.
+Which Ottoman ally raided the coasts of Spain and Italy? ~~ Barbarossa.
+Which Italian duchy did Charles take over in 1535? ~~ Milan.
+Which peace ended the war between Spain and France in 1559? ~~ Cateau-Cambrésis.
+Which naval battle did a Holy League win against the Ottomans in October 1571? ~~ Lepanto.
+Which kingdom did Philip gain in 1580? ~~ Portugal.
+Who led the army that took Lisbon in 1580? ~~ The Duke of Alba.
+Which islands in Asia were colonised by Spain from 1565? ~~ The Philippines.
+Which kingdom did Ferdinand add to his lands in 1512? ~~ Navarre.
+Which Italian kingdom had Ferdinand won by 1504? ~~ Naples.
+Which order of knights did Charles place on Malta in 1530? ~~ The Knights of St John.
+Which queen of England did Philip marry in 1554? ~~ Mary Tudor.
+Where did Charles suffer a disaster at sea and on land in 1541? ~~ Algiers.
+Which lands of Charles did not pass to Philip in 1556? ~~ Austria and the title of Holy Roman Emperor.
+Which Spanish city was the gateway to the New World? ~~ Seville.
+How did the Treaty of Tordesillas help Spain? ~~ It gave Spain the right to most of the lands to the west.
+What was the aim of Ferdinand's foreign policy? ~~ To protect Aragon's interests in Italy and to surround France with allies.
+Why did Charles fight so many wars with France? ~~ Both rulers claimed lands in Italy and Burgundy, and France felt surrounded.
+What were Philip's main aims in foreign policy? ~~ To keep what he had inherited and to defend the Catholic faith.
+Why did France cease to be a serious rival after 1559? ~~ It was weakened by civil wars of religion and by young or weak kings.
+What were the results of Lepanto? ~~ It raised morale and checked the Ottomans, but they soon rebuilt their fleet.
+Why did Philip make truces with the Ottomans from 1577 to 1580? ~~ Both sides had greater worries elsewhere and could not afford the war.
+Why did Philip have a good claim to Portugal? ~~ His mother was a Portuguese princess, and he was the grandson of King Manuel.
+What did Philip gain from Portugal? ~~ An Atlantic fleet, Lisbon and an empire in Brazil, Africa and Asia.
+How did Philip win acceptance in Portugal? ~~ He promised to respect its laws and offices, and used bribes as well as force.
+Why did Philip intervene in France in the 1590s? ~~ He wanted to stop the Protestant Henry of Navarre from becoming king.
+How did Philip use marriage in his foreign policy? ~~ He linked himself in turn with Portugal, England, France and Austria.
+Why was Naples so useful to Spain? ~~ It supplied grain, taxes and a base against France and the Ottomans.
+
+## 32.2
+Where was a mountain of silver found in 1545? ~~ Potosí in Bolivia.
+Who commanded the fleet of the Holy League in 1571? ~~ Don John of Austria.
+Who commanded the Armada of 1588? ~~ The Duke of Medina Sidonia.
+Which Spanish port did Drake attack in 1587? ~~ Cádiz.
+How many times did Philip's government declare bankruptcy? ~~ Four, counting 1560.
+What was the millones? ~~ A new tax agreed in 1590 on basic foods.
+What was the alcabala? ~~ A sales tax.
+What nickname was given to the general Gonzalo de Córdoba? ~~ The Great Captain.
+What was a tercio? ~~ A Spanish infantry unit of pikemen and men with firearms.
+Which Genoese admiral joined Charles's side in 1528? ~~ Andrea Doria.
+What was a galley? ~~ A long ship moved mainly by oars.
+What were juros? ~~ Government bonds that paid a yearly income.
+What share of American silver did the crown normally claim? ~~ One fifth.
+What was the subsidio? ~~ A tax on the clergy, paid to help with war against Muslims.
+Which kingdom paid the largest share of the crown's costs? ~~ Castile.
+Which chemical was used to separate silver from its ore? ~~ Mercury.
+Which duke commanded Spanish troops in Flanders from 1567? ~~ Alba.
+What powerful type of ship did Philip gain from Portugal in 1580? ~~ Ocean-going galleons.
+What was a suspension of payments, such as that of 1557? ~~ The crown stopped paying its bankers and changed the terms of its debts.
+Who was "El Gran Capitán"? ~~ Gonzalo de Córdoba, who won Naples for Ferdinand.
+How did silver change the Spanish empire? ~~ It made the crown much richer and brought in more settlers.
+How were Charles's wars paid for? ~~ By Castilian taxes, American silver and loans at high interest.
+Why was Spain's army respected? ~~ Its tercios were experienced, trained units of pikemen and gunners.
+Why did the Armada fail? ~~ It could not link up with Parma's army, and guns, fireships and storms broke it up.
+What were the effects of the Armada's failure on Spain? ~~ It hurt prestige and cost a fortune, but Spain rebuilt its navy and fought on.
+What was the "Spanish Road"? ~~ The land route by which soldiers marched from Italy to the Netherlands.
+What effect did mutinies have on the Spanish army? ~~ They lost time and trust and turned even loyal provinces against Spain.
+Why was Parma so successful between 1579 and 1587? ~~ He combined skilful sieges with generous terms and good relations with southern nobles.
+Why did the government suspend payments to bankers? ~~ War had pledged future income, so it forced lenders to accept new terms.
+How did Philip try to raise money by unusual means? ~~ He sold offices, noble status, common land and rights over villages.
+
+## 32.3
+Who became the first Inquisitor General in 1483? ~~ Tomás de Torquemada.
+What were conversos? ~~ Jews who had become Christians, and their descendants.
+What does the word "convivencia" refer to? ~~ Christians, Muslims and Jews living side by side.
+What was an auto de fe? ~~ A public ceremony at which the Inquisition announced sentences.
+Which country did many Jews first go to in 1492? ~~ Portugal.
+What was a sanbenito? ~~ A garment worn by people punished by the Inquisition.
+What was the Suprema? ~~ The council that directed the Inquisition.
+Which pope allowed the new Inquisition in 1478? ~~ Sixtus IV.
+What was a "Judaiser"? ~~ A convert accused of keeping Jewish customs in secret.
+Which inquisitor was murdered in Zaragoza in 1485? ~~ Pedro Arbués.
+What was the case of the "Holy Child" of La Guardia, 1490 to 1491? ~~ A false tale that Jews and conversos had killed a Christian child.
+How long were Jews given to leave or convert? ~~ About four months.
+What were Jews not allowed to take with them? ~~ Gold, silver and coins.
+Who was Isaac Abravanel? ~~ A Jewish financier who served the crown and chose exile.
+What did the king of Portugal do in 1497? ~~ He forced the Jews in his kingdom to be baptised.
+What choice was given to Jews in March 1492? ~~ To be baptised or to leave Spain.
+Why was the Inquisition useful to the crown? ~~ It was a royal body that acted in both Castile and Aragon.
+Why had many Jews converted before 1469? ~~ Attacks in 1391 and later laws made life as a Jew dangerous.
+Why did old Christians resent conversos? ~~ Some had risen to high office and wealth, and their faith was doubted.
+How did the Inquisition begin a case? ~~ It offered a period of grace and then took in secret accusations.
+What made the Inquisition so feared? ~~ Suspects were not told who had accused them, and their goods could be seized.
+Why did the expulsion of 1492 target Jews who had not converted? ~~ The Inquisition said that they encouraged conversos to return to their old faith.
+Why was the new Inquisition unusual? ~~ The crown, and not the bishops or the Pope, chose the inquisitors.
+What was the Edict of Grace? ~~ A period in which people could confess and receive lighter punishment.
+Why was a secret accusation so dangerous to the accused? ~~ They were not told who had spoken, and so they could not easily reply.
+Why did Sixtus IV protest in 1482? ~~ He had heard that innocent people were being condemned for their wealth.
+Why did Aragon resist the new Inquisition? ~~ It broke local laws and was seen as control from Castile.
+What was the effect of the murder of Arbués? ~~ It turned opinion against the conversos and helped the Inquisition.
+What had been done to separate Jews from Christians by 1480? ~~ They had to live in separate quarters and wear a badge.
+What official reason did the edict of 1492 give? ~~ Contact with Jews was leading converts back to their old faith.
+
+## 32.4
+Which title did Charles win in 1519? ~~ Holy Roman Emperor.
+What was the revolt of the Comuneros? ~~ A rising of Castilian towns in 1520 to 1521.
+Where were the Comuneros defeated in April 1521? ~~ Villalar.
+Who was Charles's most important secretary in Spain? ~~ Francisco de los Cobos.
+Whom did Charles marry in 1526? ~~ Isabella of Portugal.
+Who was Charles's mother, who was still queen in name? ~~ Joanna.
+Which young foreigner was made Archbishop of Toledo in 1517? ~~ Guillaume de Croy.
+Who was left as regent in Castile in 1520? ~~ Adrian of Utrecht.
+Which city led the Comunero revolt? ~~ Toledo.
+Who was the best-known leader of the Comuneros, executed in 1521? ~~ Juan de Padilla.
+What was the Holy Junta? ~~ The council set up by the rebel towns.
+Which council was set up in 1523? ~~ The Council of Finance.
+Who was Charles's chief adviser when he came to Spain in 1517? ~~ The lord of Chièvres.
+Which cardinal ruled Castile until Charles arrived? ~~ Cisneros.
+Which market town was burned in August 1520? ~~ Medina del Campo.
+Who held out in Toledo after the defeat of 1521? ~~ María Pacheco, the widow of Padilla.
+Why was Charles unpopular when he arrived in Spain in 1517? ~~ He was a foreigner who gave high offices to his Flemish advisers.
+What did the towns object to in 1520? ~~ A new grant of tax for a king who was leaving Spain.
+Why did the nobles turn against the Comuneros? ~~ The revolt spread to their lands and became a social threat.
+What was the Germanía? ~~ A brotherhood of craftsmen that attacked nobles and their Muslim workers.
+How did Charles treat Spain after his return in 1522? ~~ He pardoned most rebels, learned the language and used Spaniards.
+How was Charles's Spanish monarchy governed? ~~ By councils for different areas and subjects, with letters to an often absent king.
+Who ruled Spain as regent during many of Charles's absences? ~~ His wife Isabella and later his son Philip.
+Why did the Cortes of 1520 cause such anger? ~~ Members were pressed and bribed to grant money for Charles's journey to Germany.
+What did the Comuneros ask for? ~~ Fewer foreign officials, lower taxes and a stronger voice for the Cortes.
+Why did the rebels fail to use Joanna? ~~ She would not sign their documents or put herself at the head of the revolt.
+How did the Germanía differ from the Comunero revolt? ~~ It was led by craftsmen and was more openly a social conflict.
+What did Cobos achieve in government? ~~ He built up a team of trained secretaries and managed royal finance.
+Why did Charles call the Cortes to Santiago in 1520? ~~ He was close to the port from which he meant to sail.
+Why was the title of Emperor a problem for Castilians? ~~ They feared that Castile would pay for interests in Germany.
+
+## 32.5
+Where was a mountain of silver found in 1545? ~~ Potosí in Bolivia.
+What was the alcabala? ~~ A sales tax.
+What was the "price revolution"? ~~ A long rise in prices during the sixteenth century.
+Which scholar linked prices to the amount of money in 1556? ~~ Martín de Azpilcueta.
+Which writer published a book on trade and contracts in 1569? ~~ Tomás de Mercado.
+What was the tasa? ~~ A legal maximum price for grain.
+What was the Mesta? ~~ The guild of sheep owners in Castile.
+Which region of Spain felt the rise in prices first? ~~ Andalusia.
+Which foreign bankers lent large sums to Charles? ~~ The Fuggers of Augsburg.
+What does "inflation" mean? ~~ A general rise in prices.
+What happened to the population of Castile between about 1530 and 1570? ~~ It grew strongly.
+Which goods rose in price fastest? ~~ Food, above all grain.
+What did the Cortes of 1548 want to ban? ~~ The export of Castilian cloth.
+Which officials carried letters of credit between the great fairs? ~~ Merchants and bankers.
+Which town was famous for its trade fairs? ~~ Medina del Campo.
+What were censos? ~~ Loans secured on land or property.
+What new metal ore process of the 1550s raised silver output in Mexico? ~~ Using mercury to refine the ore.
+How did silver change the Spanish empire? ~~ It made the crown much richer and brought in more settlers.
+How did silver and gold affect prices in Spain? ~~ Prices rose, because there was more money to spend.
+Why did Spanish farming come under strain by the 1550s? ~~ Population and prices grew faster than the supply of grain.
+How did trade with the Indies affect Seville? ~~ It grew quickly, as all ships to and from the New World had to use it.
+Why did prices rise in sixteenth-century Spain? ~~ Population growth raised demand, and silver increased the supply of money.
+Why did farming fail to meet Spain's needs by the 1580s? ~~ Poor soil, heavy taxes, debt and price limits discouraged farmers.
+Why did Spanish industry struggle to compete? ~~ High prices made its goods dearer than those from northern Europe.
+Why was the economy of Castile unbalanced? ~~ Wool exports were favoured over farming and the making of cloth.
+What does the word "juros" mean? ~~ Bonds that paid interest out of royal income.
+What did Azpilcueta notice about money? ~~ Where money was plentiful it bought less than where it was scarce.
+How did population growth push up prices? ~~ More people wanted food, but farms could not produce much more.
+Why could Spanish farms not feed the growing population easily? ~~ Much land was poor and dry, and new fields gave lower harvests.
+How did demand from the New World affect prices? ~~ Settlers paid high prices for wine, oil and cloth shipped from Seville.
+
+## 32.6
+What were Moriscos? ~~ Muslims who had been baptised as Christians, and their descendants.
+Which archbishop of Toledo was arrested for heresy in 1559? ~~ Carranza.
+Where were groups of Protestants found in 1557 to 1558? ~~ Seville and Valladolid.
+What was a sanbenito? ~~ A garment worn by people punished by the Inquisition.
+What was the Index? ~~ A list of banned books.
+What were the statutes of purity of blood? ~~ Rules that barred people of Jewish or Muslim descent from many posts.
+What was the Suprema? ~~ The council that directed the Inquisition.
+Who commanded the army that ended the revolt in Granada? ~~ Don John of Austria.
+Who was Inquisitor General from 1547 to 1566? ~~ Fernando de Valdés.
+Which former royal preacher was executed at Valladolid in May 1559? ~~ Agustín Cazalla.
+What did a law of 1558 threaten for bringing in banned books? ~~ Death.
+What did a royal order of November 1559 stop most Spaniards from doing? ~~ Studying at foreign universities.
+Who was captain-general of Granada when the revolt began? ~~ The Marquis of Mondéjar.
+Who presided over the royal court in Granada and enforced the decree of 1567? ~~ Pedro de Deza.
+What name was taken by the first leader chosen by the Morisco rebels? ~~ Aben Humeya.
+Which craft was the main source of Morisco wealth in Granada? ~~ Silk.
+How did Philip see his role in religion? ~~ He believed that he must defend the Catholic faith in all of his lands.
+How did Philip react to the discovery of Protestants in 1558 to 1559? ~~ He backed quick trials, burnings and strict control of books and travel.
+Why was Archbishop Carranza's case so important? ~~ It showed that nobody was safe and that king and Pope could clash over justice.
+Why did Philip delay before he published the decrees of Trent? ~~ He wanted to protect royal rights over the Spanish Church.
+How did Philip treat the Moriscos before 1568? ~~ He let the Church press for real conversion and banned their old customs.
+Why did efforts to convert the Moriscos fail? ~~ Preaching was limited, distrust was deep, and force made them cling to their past.
+How did the Inquisition affect daily behaviour? ~~ It punished swearing, bigamy and odd beliefs and taught people correct prayers.
+How large was the Inquisition's staff? ~~ A few judges in each region, helped by lay agents called familiars.
+Why did the Moriscos of Granada rebel in 1568? ~~ Laws were enforced against their language, dress and customs.
+What happened to the Moriscos after the revolt? ~~ About 80,000 were moved from Granada to other parts of Castile.
+Why did the discovery of Protestants alarm Charles in retirement? ~~ He feared that heresy would divide Spain as it had divided Germany.
+Why was Valdés eager to uncover heresy in 1558? ~~ He had lost favour at court, and success would restore his position.
+What was the effect of the great autos de fe of 1559? ~~ They destroyed Spain's small Protestant groups and warned everyone else.
+Why was the Index of 1559 damaging to Spanish thought? ~~ It banned works by Erasmus and even some by respected Catholic writers.
+
+## 32.7
+Which royal secretary fled to Aragon in 1590? ~~ Antonio Pérez.
+Whose murder in 1578 caused a scandal at court? ~~ Juan de Escobedo.
+What was the chief judge who protected the laws of Aragon called? ~~ The Justiciar.
+Which kingdoms made up the Crown of Aragon in Spain? ~~ Aragon, Catalonia and Valencia.
+What were the fueros? ~~ The traditional laws and liberties of Aragon.
+What is the capital of Aragon? ~~ Zaragoza.
+What was the right of manifestación? ~~ A person could be held safely in the Justicia's prison and not the king's.
+Which royal agent was attacked in Zaragoza in May 1591 and later died? ~~ The Marquis of Almenara.
+Why had Almenara been sent to Aragon in 1588? ~~ To argue for the king's right to appoint a non-Aragonese viceroy.
+What charge was brought against Pérez by the Inquisition? ~~ Heresy.
+What was the Aljafería in Zaragoza? ~~ A palace used by the Inquisition, with its own prison.
+Who commanded the royal army that entered Aragon in 1591? ~~ Alonso de Vargas.
+Which Justicia was beheaded in December 1591? ~~ Juan de Lanuza.
+How old was the Justicia when he was executed? ~~ In his twenties.
+Where did the Cortes meet in 1592 to settle Aragon? ~~ Tarazona.
+Which ruler first gave Pérez shelter at Pau, in Béarn? ~~ Catherine of Bourbon, sister of Henry IV.
+Why was Pérez arrested in 1579? ~~ He was linked to the murder of Escobedo and had deceived the king.
+What caused the Revolt of Aragon in 1591? ~~ Pérez claimed the protection of its laws, and the crown tried to use the Inquisition.
+How did Philip settle Aragon after the revolt? ~~ He sent an army and punished leaders, but kept most of its laws with some changes.
+Why did provincial feeling remain strong? ~~ Each kingdom had its own laws, language, taxes and officials.
+Why was Ferdinand's power limited in Aragon? ~~ Its kingdoms had strong privileges and parliaments that he had to respect.
+How did Ferdinand govern Aragon when he was away? ~~ Through viceroys and a council that travelled with the court.
+Why did Pérez go to Aragon after his escape? ~~ His family came from there, and its laws could protect him from the king.
+Why did Philip turn to the Inquisition in 1591? ~~ It was the one court that could act in Aragon in spite of the fueros.
+Why did crowds in Zaragoza defend Pérez? ~~ They were told that handing him over would destroy their liberties.
+What had been happening in the county of Ribagorza before 1590? ~~ Violent disputes between the Duke of Villahermosa and his vassals.
+Why were many Aragonese suspicious of Castile by 1590? ~~ They feared that Philip meant to rule them through Castilian officials.
+Why did the revolt get so little support outside Zaragoza? ~~ Many towns and nobles stayed loyal or waited, and peasants had other quarrels.
+Why did Catalonia and Valencia not join in? ~~ They saw no direct threat to their own laws and distrusted Pérez.
+How did Philip explain his army's entry into Aragon? ~~ He said that it was on its way to France and would restore the courts.
+
 ## 36.2.1
 Who was the best-known leader of the United Irishmen? ~~ Wolfe Tone.
 What did Daniel O'Connell campaign for in the 1840s? ~~ Repeal of the Union.

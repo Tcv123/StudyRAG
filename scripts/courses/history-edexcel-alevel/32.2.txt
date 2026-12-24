@@ -1,0 +1,75 @@
+# Military and Financial Power
+## green
+@history-ocr-alevel/Y206.4.green 17
+@history-ocr-alevel/Y208.3.green 5,10,11
+@history-ocr-alevel/Y208.1.green 11-13
+What nickname was given to the general Gonzalo de Córdoba? | The Great Captain | The Iron Duke | The Prudent King | The Sea Beggar
+What was a tercio? | A Spanish infantry unit of pikemen and men with firearms | A fast Spanish warship rowed by a crew of prisoners | A tax on silver that was paid by miners in Peru | A royal council that dealt with matters of war
+Which Genoese admiral joined Charles's side in 1528? | Andrea Doria | Christopher Columbus | Ambrogio Spinola | Don John of Austria
+What was a galley? | A long ship moved mainly by oars | A fort built to defend a harbour | A cannon that was pulled by horses | A cargo ship with four tall masts
+What were juros? | Government bonds that paid a yearly income | Soldiers who had sworn loyalty to the king | Judges who dealt with cases about taxes | Silver coins that were minted in Mexico
+What share of American silver did the crown normally claim? | One fifth | One half | All of it | One hundredth
+What was the subsidio? | A tax on the clergy, paid to help with war against Muslims | A gift of land to soldiers who had served for twenty years | A loan without interest, made by the bankers of Genoa | A payment to widows whose husbands had died at sea
+Which kingdom paid the largest share of the crown's costs? | Castile | Aragon | Valencia | Catalonia
+Which chemical was used to separate silver from its ore? | Mercury | Sulphur | Lime | Ammonia
+Which duke commanded Spanish troops in Flanders from 1567? | Alba | Medina Sidonia | Infantado | Gandía
+About how many ships sailed in the Armada of 1588? | 130 | 13 | 500 | 1,000
+What powerful type of ship did Philip gain from Portugal in 1580? | Ocean-going galleons | River gunboats | Fire ships | Oared galleys
+What was a suspension of payments, such as that of 1557? | The crown stopped paying its bankers and changed the terms of its debts | The crown stopped paying its soldiers and sent them back to their homes | The bankers stopped lending and closed all of their offices in Spain | The Cortes stopped all taxes until the king had returned to Castile
+## amber
+@history-ocr-alevel/Y206.4.amber 7,15,18
+@history-ocr-alevel/Y208.3.amber 2,10,11
+@history-ocr-alevel/Y208.4.amber 1,16,18
+@history-ocr-alevel/Y208.1.amber 13,19
+@history-ocr-alevel/Y206.1.amber 17
+How did Gonzalo de Córdoba change Spanish armies? | He combined pikes, firearms and field defences in flexible units | He gave up infantry, and put all of his trust in heavy cavalry | He replaced soldiers with sailors who had been trained to fight on land | He hired only Swiss troops, and sent the Spaniards back home
+Why was Doria's change of side in 1528 so important? | It gave Charles a strong galley fleet and the use of Genoa and its bankers | It gave Charles a base in Venice and the use of the Ottoman navy in winter | It gave Charles control of the Atlantic and all of the trade with the Indies | It gave Charles a claim to the French throne and an army in Provence
+Why did Spain need two kinds of fleet by the 1580s? | Galleys suited the Mediterranean, but the Atlantic needed sailing ships | Galleys suited the Atlantic, but the Mediterranean needed sailing ships | One fleet was needed for war, and the other had to carry the king | One fleet was Catholic, and the other was hired from Protestant states
+Why was Castile taxed more heavily than Aragon? | Its Cortes was weaker, and its people had fewer legal protections | Its Cortes had asked to pay more, and its people were all wealthy | Its towns had been fined for ever after the revolt of the Comuneros | Its king had given Aragon to the Pope, so that no tax could be raised
+Why were juros harmful in the long run? | They used up future income and drew money away from trade | They could be bought only by foreigners, who left with the silver | They paid no interest, so the people who bought them lost it all | They were made of poor silver, which drove good coins away
+Why did silver not solve the crown's money problems? | Spending on war rose faster, and much silver was promised to bankers in advance | Spending on war fell quickly, and the silver was left unused in the ports | The silver belonged to the Church, and the king had no right to touch it | The silver was of poor quality, and bankers outside Spain would not accept it
+What did the millones tax of 1590 show? | Failure in 1588 had to be paid for by new taxes on basic foods in Castile | Failure in 1588 had brought peace, and so taxes on food could be cut | Victory in 1588 had made the crown rich, and so gifts were given to towns | Victory in 1588 had made the nobles agree to pay all of the taxes
+Why did mutinies matter so much in Flanders? | Unpaid troops stopped campaigns and turned towns against Spain | Unpaid troops marched to Madrid and took the king as a prisoner | Well-paid troops refused to go home and settled on Dutch farms | Well-paid troops joined the English and sailed against Cádiz
+## red
+@history-ocr-alevel/Y206.4.red 7,8
+@history-ocr-alevel/Y208.1.red 5,6
+@history-aqa-alevel/1B.4.red 8
+What was the main link between military and financial power? | Armies depended on credit, and credit depended on taxes and silver | Armies paid for themselves, and so finance did not affect the wars | Armies were paid by nobles, and so the crown had no need of taxes | Armies were paid by the Pope, and so the crown was never in debt
+Which was the greatest weakness of Spain's military system? | Fighting on several fronts with money that arrived late or not at all | Fighting with soldiers who had never been trained to use firearms | Fighting under commanders who were always chosen from other countries | Fighting only in summer, while its enemies could fight throughout the year
+Did Spain have a truly great navy before 1580? | It was strong in galleys, but it relied on hired and seized ships in the Atlantic | It was strong in the Atlantic, but it had no ships in the Mediterranean at all | It had the largest ocean fleet in the world, and it had no need of any allies | It had no ships of any sort, and it depended on the English for its defence
+Who carried the heaviest burden of Spanish power? | The ordinary taxpayers of Castile | The nobles of Catalonia and Valencia | The bankers of Genoa and Augsburg | The merchants of Lisbon and Porto
+Which overall judgement on Spanish power from 1474 to 1598 is best supported? | Its armies were usually better than the finances that supported them | Its finances were usually better than the armies that they supported | Its navy was always stronger than its army, and it was cheaper to keep | Its armies and finances were both weak, and it survived through luck
+## w-green
+@history-ocr-alevel/Y208.3.practice 1
+@history-ocr-alevel/Y208.1.w-green 3
+@history-ocr-alevel/Y206.4.w-green 2
+O6 | commanders and battles in the growth of Spanish power. | Córdoba; Cerignola; Pavia; Doria; Alba; Parma; Lepanto; Don John; Armada
+## w-amber
+@history-ocr-alevel/Y206.4.w-amber 2
+@history-ocr-alevel/Y208.1.w-amber 3
+@history-ocr-alevel/Y208.3.w-amber 2
+P10 | Explain why the Spanish army was so successful for much of the sixteenth century. | Tercios; Training; Commanders; Spanish Road; Experience
+## w-red
+E25 | American silver was the main foundation of Spanish power in the years 1474 to 1598. | For: credit, wars after 1550; Against: Castilian taxes, tercios, inheritance; Judgement
+E25 | Spain was stronger on land than at sea in the years 1474 to 1598. | For: Pavia, Alba, Parma, Armada; Against: Lepanto, Tunis, treasure fleets; Judgement
+## practice
+@history-ocr-alevel/Y206.1.practice 10
+@history-ocr-alevel/Y206.3.practice 2
+@history-ocr-alevel/Y206.4.practice 10
+O4 | types of ships used by Spain in the sixteenth century. | Galleys; Galleons; Carracks; Treasure fleets; Portuguese ships
+O4 | difficulties in paying for Spain's wars. | Debt; Juros; Late silver; Exempt nobles; Bankruptcies
+O4 | improvements made to the Spanish army between 1495 and 1536. | Pikes; Firearms; Tercios; Permanent garrisons; Better officers
+O6 | sources of money for the Spanish crown. | Alcabala; Servicio; Silver; Cruzada; Subsidio; Millones; Juros; Loans
+P10 | Explain why the Spanish crown had to suspend payments to its bankers several times. | War; Interest; Late silver; Weak taxes; Short loans
+E25 | The tercios were the main reason for Spanish military success in the years 1495 to 1598. | For: Pavia, St Quentin; Against: commanders, money, divided enemies; Judgement
+E25 | Financial weakness was the main reason why Spain failed to achieve its aims in the years 1516 to 1598. | For: mutinies, 1575, 1596; Against: distance, religion, enemies; Judgement
+E25 | Isabella and Ferdinand laid the foundations of Spanish military power. | For: Granada, Córdoba, taxes; Against: Charles's tercios, silver, Doria; Judgement
+E25 | Allies and foreign bankers mattered more than Spanish resources in the years 1516 to 1598. | For: Doria, Genoa, Fuggers; Against: Castile, silver, tercios; Judgement
+E25 | The Battle of Lepanto was the most important Spanish military success in the years 1474 to 1598. | For: Ottoman myth broken; Against: fleet rebuilt, Pavia, Granada; Judgement
+E25 | Castile was ruined by the cost of empire in the years 1516 to 1598. | For: alcabala, millones, juros; Against: growth to 1570s, population, prices; Judgement
+E25 | The defeat of the Armada shows that Spain had never been a naval power. | For: seized ships, tactics; Against: Lepanto, 1580s rebuilding, fleets; Judgement
+E25 | Philip II managed the crown's money worse than Charles I did. | For: four suspensions, millones; Against: inherited debt, 1557; Judgement
+E25 | Good commanders mattered more than money to Spanish success in the years 1495 to 1598. | For: Córdoba, Alba, Parma; Against: 1576, silver; Judgement
+E25 | Spain's military power had been broken by 1598. | For: Armada, Dutch, Cádiz; Against: army feared, new fleet, France; Judgement
+E25 | The need to pay for war changed the government of Castile in the years 1474 to 1598. | For: Council of Finance, Cortes, taxes; Against: nobles still exempt, old methods; Judgement
+E25 | Holding the seas was more important to Spain than winning on land in the years 1492 to 1598. | For: silver, Naples, Ottomans; Against: Pavia, Flanders, Portugal; Judgement
