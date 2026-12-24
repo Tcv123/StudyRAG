@@ -1,0 +1,28 @@
+g What does the unified atomic mass unit, u, equal? || One twelfth of the mass of a carbon-12 atom || The mass of one hydrogen molecule || One sixteenth of the mass of a carbon atom || The mass of one electron
+g Which region of the binding energy curve do fission fuels come from? || High nucleon numbers || Low nucleon numbers || Close to iron-56 || Nucleon number 1
+g What is always conserved in fission and fusion? || Mass–energy || Rest mass alone || Kinetic energy alone || The number of nuclei
+g What does E = mc² show about a hot body? || It has slightly more mass than when it is cold || It has slightly less mass than when it is cold || It has no mass once all its heat is lost || Its mass does not depend on its energy
+g What is the approximate energy equal to 1 u? || 931 MeV || 9.31 MeV || 1.66 MeV || 0.511 MeV
+r Deuterium has a binding energy of 1.1 MeV per nucleon and helium-4 has 7.1 MeV per nucleon. How much energy is released when two deuterium nuclei make one helium-4? || 24 MeV || 6.0 MeV || 12 MeV || 28 MeV
+r A star loses 4.0 × 10⁹ kg of mass each second. What is its power output? || 3.6 × 10²⁶ W || 1.2 × 10¹⁸ W || 3.6 × 10¹⁷ W || 4.4 × 10⁻⁸ W
+r ⁷₃Li has a nuclear mass of 7.0144 u. (Proton 1.0073 u, neutron 1.0087 u, 1 u = 931 MeV.) What is its binding energy per nucleon? || 5.6 MeV || 39 MeV || 13 MeV || 8.8 MeV
+wg 2 State what is meant by the mass defect of a nucleus. || The difference between the mass of the separate nucleons; and the smaller mass of the nucleus
+p 1 State State the meaning of c in E = mc². || The speed of light in a vacuum
+p 2 Calculate A nuclear reaction reduces the total mass by 3.5 × 10⁻²⁹ kg. Calculate the energy released in MeV. || E = 3.5 × 10⁻²⁹ × (3.00 × 10⁸)² = 3.15 × 10⁻¹² J; ÷ 1.60 × 10⁻¹³ = 20 MeV
+p 3 Explain Explain why a helium nucleus has less mass than two protons and two neutrons. || Energy is released when the nucleons come together; This energy equals the binding energy; By E = mc² the loss of energy means a loss of mass
+p 3 Calculate The binding energy per nucleon of nickel-62 is 8.79 MeV. Calculate the mass defect of the nucleus in u. (1 u = 931 MeV) || Binding energy = 62 × 8.79 = 545 MeV; Mass defect = 545 ÷ 931; = 0.585 u
+p 4 Calculate A nucleus of ²³⁹Pu with a binding energy of 7.56 MeV per nucleon absorbs a neutron and splits into nuclei of nucleon numbers 134 and 103, with 3 neutrons. Their binding energies are 8.4 and 8.6 MeV per nucleon. Calculate the energy released. || Binding energy before = 239 × 7.56 = 1807 MeV; Free neutrons have no binding energy; Binding energy after = 134 × 8.4 + 103 × 8.6 = 2011 MeV; Energy released = 204 MeV
+p 5 Calculate The Sun turns hydrogen into helium: four protons (1.00728 u each) become one helium-4 nucleus (4.00151 u) and two positrons (0.00055 u each). Calculate the energy released in MeV, and the percentage of the mass that is changed to energy. (1 u = 931 MeV) || Mass before = 4.02912 u; Mass after = 4.00261 u; Loss = 0.02651 u; Energy = 24.7 MeV; Percentage = 0.02651 ÷ 4.02912 = 0.66%
+p 6 Explain Use the graph of binding energy per nucleon against nucleon number to explain why both fission and fusion can release energy, and compare the energy released for each kilogram of fuel. || The curve rises steeply at low nucleon numbers, peaks near iron-56 and falls slowly after that; Energy is released when nucleons move to a higher binding energy per nucleon; Fusion joins light nuclei and moves up the steep side; Fission splits a heavy nucleus into two nuclei nearer the peak; The rise for each nucleon is much larger in fusion than the roughly 1 MeV in fission; So fusion gives several times more energy for each kilogram, although both give far more than burning fuel
+p 6 Discuss A student says: "In nuclear reactions mass is lost and energy is created." Discuss this statement, using the ideas of conservation of mass–energy and binding energy. || Mass and energy are equivalent, linked by E = mc²; The total mass–energy is conserved; The rest mass of the products is less than that of the starting nuclei; The difference appears as kinetic energy of the products and as photons; The products have more binding energy, which means their nucleons have a lower total energy; So energy is not created but transferred, and it has a mass that goes with it
+c What is binding energy? ~~ The energy needed to separate a nucleus into its protons and neutrons.
+c What is a mass defect? ~~ The mass of the separate nucleons minus the mass of the nucleus.
+c How do you find the energy released from binding energies? ~~ Total binding energy after − total binding energy before.
+c Why does fusion give more energy per kilogram than fission? ~~ The binding energy curve is steeper at low nucleon numbers, so the gain per nucleon is larger.
+c What is 1 u in kilograms? ~~ 1.66 × 10⁻²⁷ kg
+c Why is iron-56 so stable? ~~ It has almost the highest binding energy per nucleon.
+c How do you find a mass defect in u from an energy in MeV? ~~ Divide by 931.
+c What is conserved in every nuclear reaction? ~~ Mass–energy, charge, nucleon number and momentum.
+c What happens to the binding energy per nucleon in fission? ~~ It rises by about 1 MeV for each nucleon.
+c What form does the energy released in fission take? ~~ Mostly kinetic energy of the two fragments and the neutrons, plus gamma photons.
+c What is the binding energy of a single neutron? ~~ Zero, because it is not bound to anything.

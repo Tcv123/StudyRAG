@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.1 — Basic Physics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Basic Physics</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 1: Newtonian Physics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>, but every other topic uses it. You need to work with SI units, check equations using units, add and resolve vectors, and use density, moments and the conditions for equilibrium.</p>
+
+<h2>1. SI Base Units</h2>
+<p>The International System of Units (SI) defines seven base quantities, each with a base unit. These form the foundation of all physical measurement. Every other unit in physics can be derived from combinations of these seven.</p>
+<table>
+  <tr><th>Base Quantity</th><th>SI Base Unit</th><th>Symbol</th></tr>
+  <tr><td>Mass</td><td>kilogram</td><td>kg</td></tr>
+  <tr><td>Length</td><td>metre</td><td>m</td></tr>
+  <tr><td>Time</td><td>second</td><td>s</td></tr>
+  <tr><td>Electric current</td><td>ampere</td><td>A</td></tr>
+  <tr><td>Temperature</td><td>kelvin</td><td>K</td></tr>
+  <tr><td>Amount of substance</td><td>mole</td><td>mol</td></tr>
+  <tr><td>Luminous intensity</td><td>candela</td><td>cd</td></tr>
+</table>
+
+<p>Note that the kilogram is the only base unit with a prefix. The base unit of mass is <strong>not</strong> the gram. This matters when converting: 1 g = 10<sup>-3</sup> kg, not 1 kg = 10<sup>-3</sup> g.</p>
+
+<h2>2. Derived Units</h2>
+<p>Derived units are combinations of base units. They can always be expressed in terms of kg, m, s, A, K, mol. Being able to derive the base units of any quantity is essential for checking equations.</p>
+<table>
+  <tr><th>Quantity</th><th>Unit</th><th>Symbol</th><th>In Base Units</th></tr>
+  <tr><td>Force</td><td>newton</td><td>N</td><td>kg m s<sup>-2</sup></td></tr>
+  <tr><td>Energy</td><td>joule</td><td>J</td><td>kg m<sup>2</sup> s<sup>-2</sup></td></tr>
+  <tr><td>Power</td><td>watt</td><td>W</td><td>kg m<sup>2</sup> s<sup>-3</sup></td></tr>
+  <tr><td>Pressure</td><td>pascal</td><td>Pa</td><td>kg m<sup>-1</sup> s<sup>-2</sup></td></tr>
+  <tr><td>Charge</td><td>coulomb</td><td>C</td><td>A s</td></tr>
+  <tr><td>Potential difference</td><td>volt</td><td>V</td><td>kg m<sup>2</sup> s<sup>-3</sup> A<sup>-1</sup></td></tr>
+  <tr><td>Resistance</td><td>ohm</td><td>&Omega;</td><td>kg m<sup>2</sup> s<sup>-3</sup> A<sup>-2</sup></td></tr>
+  <tr><td>Frequency</td><td>hertz</td><td>Hz</td><td>s<sup>-1</sup></td></tr>
+</table>
+
+<h3>How to Derive Base Units</h3>
+<p>Start from a defining equation and substitute until only base units remain.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Show that the volt has base units kg m<sup>2</sup> s<sup>-3</sup> A<sup>-1</sup>.<br><br>
+V = W / Q (energy per unit charge)<br>
+W is in joules: J = N m = (kg m s<sup>-2</sup>)(m) = kg m<sup>2</sup> s<sup>-2</sup><br>
+Q is in coulombs: C = A s<br>
+So V = kg m<sup>2</sup> s<sup>-2</sup> / (A s) = <strong>kg m<sup>2</sup> s<sup>-3</sup> A<sup>-1</sup></strong>
+</div>
+
+<h3>Homogeneity of Units (Dimensional Analysis)</h3>
+<div class="definition"><strong>Homogeneity:</strong> An equation is homogeneous if the units on the left-hand side are identical to the units on the right-hand side. Every valid physics equation must be homogeneous, though a homogeneous equation is not necessarily correct (it could have a wrong numerical factor or missing terms).</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Check whether E<sub>k</sub> = &frac12;mv<sup>2</sup> is homogeneous.<br><br>
+LHS: E<sub>k</sub> is in joules = kg m<sup>2</sup> s<sup>-2</sup><br>
+RHS: &frac12; is dimensionless, m is in kg, v<sup>2</sup> is in (m s<sup>-1</sup>)<sup>2</sup> = m<sup>2</sup> s<sup>-2</sup><br>
+So RHS = kg &times; m<sup>2</sup> s<sup>-2</sup> = <strong>kg m<sup>2</sup> s<sup>-2</sup></strong><br>
+LHS = RHS, so the equation is homogeneous.
+</div>
+
+<div class="exam-tip">Dimensional analysis can help you spot errors in your working or eliminate wrong answers in multiple choice. If the units don't match on both sides, the equation (or your rearrangement of it) must be wrong. However, it cannot detect missing dimensionless constants like &frac12; or 2&pi;.</div>
+
+<h2>3. SI Prefixes</h2>
+<p>Prefixes allow us to express very large or very small quantities conveniently. You must be able to convert between prefixed and standard form rapidly in exam calculations.</p>
+<table>
+  <tr><th>Prefix</th><th>Symbol</th><th>Factor</th><th>Example</th></tr>
+  <tr><td>tera</td><td>T</td><td>10<sup>12</sup></td><td>1 THz = 10<sup>12</sup> Hz (infrared frequencies)</td></tr>
+  <tr><td>giga</td><td>G</td><td>10<sup>9</sup></td><td>1 GW = 10<sup>9</sup> W (power station output)</td></tr>
+  <tr><td>mega</td><td>M</td><td>10<sup>6</sup></td><td>1 M&Omega; = 10<sup>6</sup> &Omega; (high resistance)</td></tr>
+  <tr><td>kilo</td><td>k</td><td>10<sup>3</sup></td><td>1 km = 10<sup>3</sup> m</td></tr>
+  <tr><td>centi</td><td>c</td><td>10<sup>-2</sup></td><td>1 cm = 10<sup>-2</sup> m</td></tr>
+  <tr><td>milli</td><td>m</td><td>10<sup>-3</sup></td><td>1 mA = 10<sup>-3</sup> A</td></tr>
+  <tr><td>micro</td><td>&mu;</td><td>10<sup>-6</sup></td><td>1 &mu;m = 10<sup>-6</sup> m (cell biology scale)</td></tr>
+  <tr><td>nano</td><td>n</td><td>10<sup>-9</sup></td><td>1 nm = 10<sup>-9</sup> m (visible light wavelengths)</td></tr>
+  <tr><td>pico</td><td>p</td><td>10<sup>-12</sup></td><td>1 pF = 10<sup>-12</sup> F (small capacitors)</td></tr>
+  <tr><td>femto</td><td>f</td><td>10<sup>-15</sup></td><td>1 fm = 10<sup>-15</sup> m (nuclear radius)</td></tr>
+</table>
+
+<div class="exam-tip">When converting squared or cubed units, remember to apply the power to the prefix too. For example, 1 cm<sup>2</sup> = (10<sup>-2</sup> m)<sup>2</sup> = 10<sup>-4</sup> m<sup>2</sup>, not 10<sup>-2</sup> m<sup>2</sup>. Similarly, 1 mm<sup>3</sup> = (10<sup>-3</sup> m)<sup>3</sup> = 10<sup>-9</sup> m<sup>3</sup>. This is one of the most common unit conversion errors in exams.</div>
+
+<div style="background:#faf5ff; border-left:4px solid #7c3aed; padding:14px 18px; border-radius:6px; margin:14px 0;">
+<strong style="color:#7c3aed;">Real-World Application:</strong> SI units and prefixes are essential in engineering and medicine. A dosimetry error in 2000 at a Panama hospital, where radiation doses were calculated incorrectly because shielding-block data were entered into the treatment-planning software in an unsupported way, resulted in several patient deaths. In aerospace, the Mars Climate Orbiter was lost in 1999 because one engineering team used imperial units while another used SI units. These cases demonstrate why rigorous unit handling is critical.
+</div>
+
+<h2>4. Scalars and Vectors</h2>
+<div class="definition"><strong>Scalar:</strong> A quantity with magnitude only. Examples: mass, temperature, speed, energy, distance, time, power, pressure.<br><strong>Vector:</strong> A quantity with both magnitude and direction. Examples: force, velocity, displacement, acceleration, momentum, weight, electric field strength.</div>
+
+<h3>Resolving Vectors</h3>
+<p>Any vector can be resolved into two perpendicular components. If the vector F makes angle &theta; with the horizontal:</p>
+<ul>
+  <li>Horizontal component: F<sub>x</sub> = F cos&theta;</li>
+  <li>Vertical component: F<sub>y</sub> = F sin&theta;</li>
+</ul>
+<p>The magnitude of the resultant: R = &radic;(F<sub>x</sub><sup>2</sup> + F<sub>y</sub><sup>2</sup>). The angle: &theta; = tan<sup>-1</sup>(F<sub>y</sub>/F<sub>x</sub>).</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 464 280" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="210" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Resolving a Force into Components</text>
+  <defs>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker>
+  </defs>
+  <circle cx="100" cy="210" r="4" fill="#1a1a2e"/>
+  <line x1="100" y1="210" x2="330" y2="80" stroke="#1a73e8" stroke-width="3" marker-end="url(#arrB)"/>
+  <text x="230" y="130" font-family="system-ui" font-size="14" fill="#1a73e8" font-weight="700">F</text>
+  <line x1="100" y1="210" x2="330" y2="210" stroke="#DC2626" stroke-width="2" marker-end="url(#arrR)"/>
+  <text x="215" y="235" text-anchor="middle" font-family="system-ui" font-size="12" fill="#DC2626" font-weight="600">Fx = F cos theta</text>
+  <line x1="330" y1="210" x2="330" y2="82" stroke="#16A34A" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="370" y="148" font-family="system-ui" font-size="12" fill="#16A34A" font-weight="600">Fy = F sin theta</text>
+  <path d="M140,210 A40,40 0 0,0 130,190" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <text x="148" y="200" font-family="system-ui" font-size="12" fill="#D97706" font-weight="600">theta</text>
+  <line x1="322" y1="210" x2="322" y2="202" stroke="#64748b" stroke-width="1"/>
+  <line x1="322" y1="202" x2="330" y2="202" stroke="#64748b" stroke-width="1"/>
+  <text x="210" y="270" text-anchor="middle" font-family="system-ui" font-size="11" fill="#64748b">R = sqrt(Fx2 + Fy2), theta = tan-1(Fy / Fx)</text>
+</svg>
+</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A force of 50 N acts at 35&deg; above the horizontal. Find its horizontal and vertical components.<br><br>
+F<sub>x</sub> = 50 cos 35&deg; = 50 &times; 0.8192 = <strong>41.0 N</strong><br>
+F<sub>y</sub> = 50 sin 35&deg; = 50 &times; 0.5736 = <strong>28.7 N</strong><br><br>
+Check: &radic;(41.0<sup>2</sup> + 28.7<sup>2</sup>) = &radic;(1681 + 823) = &radic;(2504) = 50.0 N &#10004;
+</div>
+
+<h3>Adding Vectors</h3>
+<p>Vectors are added tip-to-tail. For calculation: resolve each vector into components, add the x-components and y-components separately, then recombine.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Two forces act on an object: 30 N east and 40 N north. Find the resultant.<br><br>
+R<sub>x</sub> = 30 N, R<sub>y</sub> = 40 N<br>
+R = &radic;(30<sup>2</sup> + 40<sup>2</sup>) = &radic;(900 + 1600) = &radic;2500 = <strong>50 N</strong><br>
+&theta; = tan<sup>-1</sup>(40/30) = tan<sup>-1</sup>(1.333) = <strong>53.1&deg; north of east</strong>
+</div>
+
+<div class="exam-tip">When resolving forces on an inclined plane, resolve parallel and perpendicular to the slope (not horizontal and vertical). The component of weight parallel to the slope is mg sin&theta;, and perpendicular is mg cos&theta;, where &theta; is the angle of the slope.</div>
+
+<h2>5. Density</h2>
+
+<div class="definition">
+    <strong>Density</strong> — Mass per unit volume: ρ = m/V, measured in kg m⁻³.
+</div>
+
+<ul>
+    <li>1 g cm⁻³ = 1000 kg m⁻³.</li>
+    <li>For a <strong>regular solid</strong>, measure its sides with a rule, vernier callipers or a micrometer and calculate the volume.</li>
+    <li>For an <strong>irregular solid</strong>, find the volume of water it displaces in a measuring cylinder.</li>
+    <li>Measure the mass with a balance.</li>
+</ul>
+
+<div class="exam-tip">The volume of a sphere or wire uses the radius squared or cubed. A small error in the diameter makes a large error in the density, so measure it in several places and take a mean.</div>
+
+<h2>6. Moments</h2>
+<div class="definition"><strong>Moment:</strong> The turning effect of a force about a pivot. Moment = F &times; d, where d is the perpendicular distance from the line of action of the force to the pivot. Units: N m.</div>
+
+<h3>Principle of Moments</h3>
+<p>For a body in rotational equilibrium, the sum of clockwise moments about any point equals the sum of anticlockwise moments about that same point.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A uniform beam of length 4.0 m and weight 200 N is supported at both ends. A 500 N load is placed 1.0 m from end A. Find the reaction forces at A and B.<br><br>
+Taking moments about A (eliminating R<sub>A</sub>):<br>
+Clockwise moments = Anticlockwise moments about A:<br>
+500 &times; 1.0 + 200 &times; 2.0 = R<sub>B</sub> &times; 4.0<br>
+500 + 400 = 4.0 R<sub>B</sub><br>
+R<sub>B</sub> = 900 / 4.0 = <strong>225 N</strong><br><br>
+Resolving vertically: R<sub>A</sub> + R<sub>B</sub> = 500 + 200<br>
+R<sub>A</sub> = 700 - 225 = <strong>475 N</strong>
+</div>
+
+<h3>Couples</h3>
+<p>A couple is a pair of equal and opposite forces whose lines of action do not coincide. A couple produces a pure turning effect (torque) with no resultant linear force.</p>
+<div class="equation">Torque of a couple = F &times; d</div>
+<p>where d is the perpendicular distance between the lines of action of the forces. A couple causes rotation without translation.</p>
+
+<p><strong>Real-world application:</strong> Turning a steering wheel, opening a tap, and using a screwdriver all involve couples. In engineering, torque wrenches are used to apply a precise couple to bolts, which is critical in aircraft assembly and engine construction.</p>
+
+<h3>Equilibrium</h3>
+<p>For a body to be in static equilibrium:</p>
+<ul>
+  <li>The resultant force in any direction is zero (translational equilibrium): &Sigma;F = 0</li>
+  <li>The resultant moment about any point is zero (rotational equilibrium): &Sigma;M = 0</li>
+</ul>
+
+<h3>Centre of gravity and stability</h3>
+
+<div class="definition">
+    <strong>Centre of gravity</strong> — The point at which the whole weight of a body can be taken to act.
+</div>
+
+<ul>
+    <li>In a <strong>uniform cylinder, sphere or cuboid beam</strong> it is at the centre.</li>
+    <li>A body <strong>topples</strong> when the vertical line through its centre of gravity falls outside its base.</li>
+    <li>A <strong>low</strong> centre of gravity and a <strong>wide</strong> base make a body more stable.</li>
+</ul>
+
+<p>For a block of width w and height h on a rough slope, toppling starts when tan θ = w/h.</p>
+
+<h2>7. Practical work: finding an unknown mass</h2>
+
+<ol>
+    <li>Balance a metre rule on a pivot by itself. The balance point is its centre of gravity.</li>
+    <li>Keep the pivot there, so that the weight of the rule has no moment.</li>
+    <li>Hang a known mass M on one side and the unknown mass m on the other.</li>
+    <li>Move one until the rule is level, then measure both distances from the pivot.</li>
+    <li>Use Mx = my, so <strong>m = Mx/y</strong>.</li>
+    <li>Repeat for other distances. A graph of y against x is a straight line of gradient M/m.</li>
+</ol>
+
+</div>
+</body>
+</html>

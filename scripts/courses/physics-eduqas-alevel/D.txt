@@ -1,0 +1,98 @@
+g What is true when the Earth is in thermal equilibrium? || Power absorbed from the Sun = power radiated away || Power absorbed from the Sun is zero || Its temperature is the same everywhere || It radiates no energy at night
+g What does Archimedes' principle say? || Upthrust = weight of fluid displaced || Upthrust = weight of the object || Upthrust = volume of the object || Upthrust = mass of fluid × depth
+g Which reaction chain powers the Sun? || Proton–proton chain || Uranium fission || Alpha decay || Carbon burning in oxygen
+g What is the unit of intensity? || W m⁻² || J m⁻² || W m || J s
+g Which equation gives the power available in wind? || ½ρAv³ || ½ρAv² || ρAv || ½ρA²v³
+g What does a photovoltaic cell do? || Turns light into electrical energy || Turns heat into light || Turns wind into electrical energy || Stores hydrogen as fuel
+g What energy change happens as water falls in a hydroelectric station? || Potential energy to kinetic energy || Kinetic energy to potential energy || Chemical energy to kinetic energy || Nuclear energy to heat
+g What is enrichment of uranium? || Raising the proportion of uranium-235 || Raising the proportion of uranium-238 || Turning uranium into plutonium || Removing waste from used fuel
+g What is breeding in nuclear power? || Making fissile fuel such as Pu-239 from U-238 || Making more U-235 by fusion || Joining two light nuclei together || Slowing neutrons with graphite
+g What are the products of a hydrogen fuel cell? || Water, electrical energy and heat || Carbon dioxide and electrical energy || Methane and water || Oxygen and hydrogen
+g What does U stand for in P = UAΔθ? || Heat transfer (U) value of the structure || Internal energy of the structure || Potential difference across it || Uranium content of the fuel
+g What does a small U value mean? || Good insulation || Poor insulation || A thin wall || A hot room
+g What is a greenhouse gas? || A gas that absorbs infrared from the Earth || A gas that absorbs all visible light || A gas that reflects sunlight into space || A gas that is given out only by plants
+g What does the fusion triple product include? || Density, confinement time and temperature || Mass, volume and pressure || Voltage, current and time || Energy, mass and charge
+g What does the melting of floating icebergs do directly to the sea level? || Almost nothing || Raises it a great deal || Lowers it a great deal || Raises it by the iceberg's height
+a The wind speed doubles. What happens to the power available to a turbine? || It becomes eight times larger || It becomes four times larger || It doubles || It becomes sixteen times larger
+a What power is available in a 10 m s⁻¹ wind through an area of 500 m²? (ρ = 1.2 kg m⁻³) || 300 kW || 30 kW || 600 kW || 3.0 kW
+a A solar panel of area 1.6 m² gives 240 W in sunlight of 1000 W m⁻². What is its efficiency? || 15% || 24% || 38% || 7%
+a What power is conducted through a 2.0 m² window 4.0 mm thick with a 5.0 K difference across it? (k = 1.0 W m⁻¹ K⁻¹) || 2.5 kW || 25 W || 0.63 kW || 40 W
+a A wall has U = 0.30 W m⁻² K⁻¹ and area 40 m². What power is lost for a difference of 15 K? || 180 W || 12 W || 600 W || 0.11 W
+a Water of mass 5.0 × 10⁸ kg falls 300 m. How much energy is transferred? || 1.5 × 10¹² J || 1.5 × 10¹¹ J || 4.9 × 10⁹ J || 1.5 × 10⁹ J
+a The Earth radiates with a mean temperature of about 288 K. What is the peak wavelength? (W = 2.90 × 10⁻³ m K) || 10 μm || 500 nm || 100 μm || 1.0 μm
+a A planet is moved to twice its distance from the Sun. What happens to the intensity of sunlight? || It falls to a quarter || It falls to a half || It falls to an eighth || It stays the same
+a What fraction of a block of ice (920 kg m⁻³) floating in sea water (1030 kg m⁻³) is below the surface? || 89% || 11% || 50% || 92%
+a Two layers of a wall are in contact and heat flows steadily through them. What is the same for both? || The rate of heat transfer || The temperature difference || The temperature gradient || The conductivity
+a Why does melting land ice raise the sea level? || Its water was not displacing any sea before || Ice is denser than sea water || Land ice is warmer than sea ice || It makes the sea bed sink
+a A pumped storage station uses 1.0 GWh to pump water up and gives back 0.75 GWh. Why is it still useful? || It stores energy for times of high demand || It makes more energy than it uses || It uses no electricity from the grid || It releases no heat to its surroundings
+a Which problem is shared by wind and solar power? || Their output changes with the weather || They give out carbon dioxide as they run || They need enriched fuel || They work only next to the sea
+r Sunlight of 1370 W m⁻² reaches the Earth and 30% is reflected. What is the mean power absorbed over the whole surface? || 240 W m⁻² || 960 W m⁻² || 340 W m⁻² || 480 W m⁻²
+r What temperature would a black body Earth have if it absorbed a mean of 240 W m⁻²? (σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴) || 255 K || 288 K || 303 K || 273 K
+r Why can a wind turbine never take all of the energy from the wind? || The air would have to stop behind the blades || The blades would melt from friction || Wind has only potential energy || The generator would spin backwards
+r A 10 cm layer of brick (k = 0.60) and a 5.0 cm layer of foam (k = 0.030) are in contact, in W m⁻¹ K⁻¹. The total difference is 22 K. What is the drop across the foam? || 20 K || 2.0 K || 11 K || 7.3 K
+r A tidal barrage encloses an area of 2.0 × 10⁷ m² with a tidal range of 6.0 m. How much energy could one emptying release? (ρ = 1030 kg m⁻³) || 3.6 × 10¹² J || 7.3 × 10¹² J || 1.2 × 10¹² J || 1.2 × 10¹¹ J
+r Why is it hard to keep fusion going on Earth? || Hot plasma must be held long enough at high density || Deuterium is far too rare to be collected || Fusion takes in more energy than it can ever release || Fusion makes a chain reaction that is too fast
+r A house loses heat at 3.0 kW with single glazing (U = 5.6). Windows account for 1.0 kW. What is the total loss with U = 1.4 glazing? || 2.25 kW || 0.75 kW || 2.0 kW || 2.75 kW
+r The mean temperature of the Earth's surface rises from 288 K to 290 K. By how much does the power it radiates rise? || 2.8% || 0.7% || 1.4% || 5.6%
+r Which statement about fuel cells and greenhouse gases is best? || They help only if the hydrogen is made with little CO₂ || They always give out CO₂ as they run || They take CO₂ out of the air as they run || They give no benefit, as water vapour is their only fuel
+wg 2 State Archimedes' principle. || The upthrust on a body in a fluid; equals the weight of the fluid it displaces
+wg 2 State what is meant by the U value of a wall. || The rate of heat transfer through each square metre; for each kelvin of temperature difference across it
+wg 3 State the three quantities in the fusion triple product and why it must be large. || Density of the plasma; Confinement time; Temperature, which must together be large enough for fusion to give out more energy than is put in
+wg 2 State what is meant by a renewable source of energy, with an example. || One that is replaced naturally as fast as it is used; For example wind, solar, tidal or hydroelectric
+wa 4 Explain how rising levels of carbon dioxide raise the mean temperature of the Earth. || Sunlight passes through the atmosphere and warms the surface; The surface radiates infrared of longer wavelength, near 10 μm; Carbon dioxide absorbs this and radiates some of it back down; Less power leaves than arrives, so the temperature rises until the two balance again
+wa 4 A wind turbine has blades 40 m long and an efficiency of 35%. Calculate its output in a 12 m s⁻¹ wind. (ρ = 1.2 kg m⁻³) || A = π × 40² = 5030 m²; Available power = ½ × 1.2 × 5030 × 12³ = 5.2 × 10⁶ W; Output = 0.35 × 5.2 × 10⁶; = 1.8 MW
+wa 4 Compare the effect on sea level of melting an iceberg and melting ice on land. || A floating iceberg displaces its own weight of water; When it melts, its water fills almost the same volume that was displaced, so the level hardly changes; Ice on land displaces no sea water; When it melts and runs into the sea it adds to the volume, so the level rises
+wr 6 Compare wind, solar and tidal energy as ways to supply electricity in the UK. || Wind power is ½ρAv³, so output changes greatly with wind speed; The UK is windy, especially offshore; Solar output depends on intensity, area and efficiency (about 20%) and is low in winter and zero at night; Tidal barrages use the potential energy of water, and their output times can be predicted years ahead; There are few good sites for barrages, they cost a lot and can harm estuaries; None gives out CO₂ in use, but all need storage or backup, such as pumped storage
+wr 6 Discuss the advantages and difficulties of using nuclear fission and fusion to meet future energy needs. || Both release millions of times more energy per kilogram than burning fuel, with no CO₂ in use; Fission is proven technology that gives a steady output; It needs enriched U-235 or fuel bred from U-238, and makes long-lived radioactive waste; Fusion fuel is plentiful and makes less long-lived waste; Fusion needs temperatures near 10⁸ K, so nuclei can overcome their repulsion, and the plasma must be held by magnetic fields; The triple product needed for steady net energy is very hard to reach, so fusion power stations are not yet available
+p 1 State State the name of the process that releases energy in the Sun's core. || Nuclear fusion (the proton–proton chain)
+p 1 State State one advantage of tidal power over wind power. || Tides can be predicted
+p 2 Calculate The Sun radiates 3.8 × 10²⁶ W. Mars is 2.3 × 10¹¹ m away. Calculate the intensity of sunlight at Mars. || I = P ÷ (4πr²) = 3.8 × 10²⁶ ÷ (4π × (2.3 × 10¹¹)²); = 570 W m⁻²
+p 2 Explain Explain why thick curtains reduce the heat lost through a window. || They trap a layer of still air; Air is a poor conductor, so the U value is lower
+p 3 Calculate A loft has an area of 60 m². Insulation cuts its U value from 2.3 to 0.16 W m⁻² K⁻¹. Calculate the energy saved in one day when the temperature difference is 12 K. || Drop in power = (2.3 − 0.16) × 60 × 12 = 1540 W; Time = 86 400 s; Energy = 1.3 × 10⁸ J
+p 3 Describe Describe how a hydrogen fuel cell works. || Hydrogen is fed to one electrode and splits into protons and electrons; The electrons flow through the outside circuit as a current; Protons pass through the electrolyte and join with oxygen and electrons at the other electrode to make water
+p 4 Calculate A hydroelectric station has a head of 120 m and an output of 45 MW. Its efficiency is 88%. Calculate the mass of water that must flow each second. || Input power = 45 ÷ 0.88 = 51 MW; Power = (mass per second) × gh; gh = 9.81 × 120 = 1177 J kg⁻¹; Mass per second = 4.3 × 10⁴ kg s⁻¹
+p 4 Derive Show that the power available in wind of speed v through an area A is ½ρAv³. || In a time t, air of length vt passes through the area; Its mass is ρAvt; Its kinetic energy is ½(ρAvt)v²; Dividing by t gives P = ½ρAv³
+p 4 Explain Explain why the best temperature estimate for an Earth with no atmosphere is about 255 K, yet the real mean temperature is about 288 K. || With no atmosphere, the absorbed power (about 240 W m⁻²) would equal σT⁴; This gives 255 K; The real atmosphere has greenhouse gases that absorb infrared from the surface; They radiate some of it back, so the surface must be hotter for the power leaving to balance the power arriving
+p 5 Calculate A room has a brick wall of area 12 m² and thickness 0.22 m (k = 0.70 W m⁻¹ K⁻¹), covered on the inside by 0.050 m of foam (k = 0.030 W m⁻¹ K⁻¹). The inside surface is at 20 °C and the outside surface at 2 °C. Calculate the rate of heat loss and the temperature where the layers meet. || Heat flow is the same in both layers; Δθ = (P ÷ A)(0.22 ÷ 0.70 + 0.050 ÷ 0.030); 18 = (P ÷ A) × 1.98, so P ÷ A = 9.1 W m⁻²; P = 110 W; Drop across the foam = 9.1 × 1.67 = 15 °C, so the join is at 5 °C
+p 5 Evaluate A town needs 20 MW on average. Evaluate whether solar panels with an efficiency of 20% could supply this, if the mean sunlight over a year is 110 W m⁻². || Output for each square metre = 0.20 × 110 = 22 W; Area = 20 × 10⁶ ÷ 22 = 9.1 × 10⁵ m², just under 1 km²; This is possible in area terms, using roofs and fields; Output is low in winter and zero at night, when demand may be high; So storage or another supply is needed
+p 6 Explain Explain the evidence and the physics behind the claim that burning fossil fuels is causing sea levels to rise. || Burning fossil fuels adds CO₂ to the atmosphere, and measured levels have risen since the industrial revolution; CO₂ absorbs infrared from the Earth's surface and radiates some back; Less energy leaves than arrives, so the mean temperature rises; Land ice in glaciers and ice sheets melts and adds water to the sea; Sea water also expands as it warms; Floating ice makes little direct difference, by Archimedes' principle, though its loss means that less sunlight is reflected
+c What is the thermal equilibrium of the Earth? ~~ The power absorbed from the Sun equals the power radiated into space.
+c Why does the Earth radiate infrared but the Sun mostly visible light? ~~ By Wien's law, the cooler Earth (about 288 K) has a much longer peak wavelength (about 10 μm).
+c How does CO₂ warm the Earth? ~~ It absorbs infrared from the surface and radiates some of it back down.
+c State Archimedes' principle. ~~ The upthrust on a body equals the weight of the fluid it displaces.
+c Why does melting land ice raise the sea level? ~~ It adds water that was not displacing any sea before.
+c Why does a melting iceberg hardly change the sea level? ~~ It already displaces its own weight of water.
+c What is the proton–proton chain? ~~ The fusion steps in the Sun that turn four protons into a helium-4 nucleus, releasing energy.
+c What is the intensity at a distance r from a point source? ~~ I = P/(4πr²)
+c What does a photovoltaic cell do? ~~ It turns light directly into electrical energy.
+c What is the power available in wind? ~~ P = ½ρAv³
+c Name factors that limit a wind turbine's efficiency. ~~ Air must keep moving behind the blades, friction and generator losses, and it must stop in very high or low winds.
+c How does pumped storage work? ~~ Spare electricity pumps water uphill. The water falls through turbines when demand is high.
+c What is the energy available from a tidal barrage? ~~ mgh, where h is half the tidal range (the fall of the centre of gravity).
+c What is an advantage of tidal power? ~~ Its output can be predicted.
+c What is enrichment? ~~ Raising the proportion of U-235 in uranium fuel.
+c What is breeding? ~~ U-238 absorbs a neutron and decays to Pu-239, which can be used as fuel.
+c What is the fusion triple product? ~~ Density × confinement time × temperature. It must be above a set value for fusion to give out net energy.
+c Why does fusion need a very high temperature? ~~ Nuclei need enough kinetic energy to overcome their repulsion and get close enough for the strong force.
+c How is a fusion plasma held? ~~ By strong magnetic fields, as it is too hot to touch any container.
+c What goes into and comes out of a hydrogen fuel cell? ~~ In: hydrogen and oxygen. Out: water, electrical energy and heat.
+c When do fuel cells cut greenhouse gas emissions? ~~ When their hydrogen is made without releasing CO₂, for example with renewable electricity.
+c Give the thermal conduction equation. ~~ ΔQ/Δt = −kA(Δθ/Δx)
+c What does the minus sign mean in the conduction equation? ~~ Heat flows towards the lower temperature.
+c What is the equation that uses a U value? ~~ P = UAΔθ
+c What is the same in two layers of a wall in contact? ~~ The rate of heat transfer.
+c Why does double glazing cut heat loss? ~~ The trapped gas between the panes is a very poor conductor.
+c Name two non-renewable energy sources. ~~ Fossil fuels (coal, oil, gas) and uranium.
+a What is the main component of natural uranium? || Uranium-238 || Uranium-235 || Plutonium-239 || Uranium-233
+a Which change would raise the temperature of the Earth? || Less infrared escaping to space || More sunlight reflected by ice || A thinner layer of greenhouse gases || A greater distance from the Sun
+r A photovoltaic cell cannot use photons of energy below 1.1 eV. What is the longest wavelength it can use? || 1.1 μm || 1.8 μm || 0.55 μm || 0.89 μm
+wa 3 A concrete floor of area 20 m² and thickness 0.15 m (k = 1.2 W m⁻¹ K⁻¹) has a temperature difference of 6.0 K across it. Calculate the rate of heat transfer and state how doubling the thickness would change it. || Temperature gradient = 6.0 ÷ 0.15 = 40 K m⁻¹; Rate = 1.2 × 20 × 40 = 960 W; Doubling the thickness would halve it to 480 W
+p 1 State State what is meant by the enrichment of uranium. || Raising the proportion of the fissile isotope uranium-235 in the fuel
+p 1 State State why a hydrogen fuel cell gives out no carbon dioxide as it runs. || Its only chemical product is water
+p 2 Calculate The Earth's surface has a mean temperature of 288 K. Calculate the power radiated from each square metre, treating it as a black body. (σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴) || P/A = σT⁴ = 5.67 × 10⁻⁸ × 288⁴; = 390 W m⁻²
+p 2 Calculate An iceberg of mass 5.0 × 10⁷ kg floats in sea water of density 1030 kg m⁻³. Calculate the volume of water it displaces. || Mass of water displaced = mass of iceberg; V = 5.0 × 10⁷ ÷ 1030 = 4.9 × 10⁴ m³
+p 3 Explain Explain how a pumped storage station helps a grid that has many wind turbines. || Wind output does not match demand; When there is spare power, water is pumped to a high reservoir and stores potential energy; When demand is high or wind is low, the water falls through turbines and generates electricity within seconds
+p 3 Calculate A plasma in a test reactor has a density of 1.0 × 10²⁰ m⁻³, a temperature of 1.5 × 10⁸ K and a confinement time of 0.80 s. Calculate the triple product and compare it with the value of about 3 × 10²⁸ m⁻³ s K needed for ignition. || Triple product = 1.0 × 10²⁰ × 0.80 × 1.5 × 10⁸; = 1.2 × 10²⁸ m⁻³ s K; This is less than half of the value needed, so the plasma cannot heat itself
+p 4 Explain Explain what is meant by breeding fuel in a nuclear reactor and why it could be useful. || Most natural uranium is U-238, which does not undergo fission easily; A U-238 nucleus absorbs a neutron and becomes U-239; This decays by two beta decays to plutonium-239, which is fissile; So far more energy could be obtained from the same uranium, although plutonium must be kept secure
+p 4 Calculate A tidal barrage encloses 1.5 × 10⁷ m² of water with a tidal range of 7.0 m. Calculate the energy available when the basin empties, and the mean power over 6.0 hours at 30% efficiency. (ρ = 1030 kg m⁻³) || Mass = 1.5 × 10⁷ × 7.0 × 1030 = 1.08 × 10¹¹ kg; The centre of gravity falls 3.5 m; Energy = 1.08 × 10¹¹ × 9.81 × 3.5 = 3.7 × 10¹² J; Mean power = 0.30 × 3.7 × 10¹² ÷ 21 600 = 52 MW
+c What is the main difficulty in making fusion power? ~~ Keeping a dense plasma hot enough for long enough to release more energy than is put in.

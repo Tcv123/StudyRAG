@@ -1,0 +1,24 @@
+g Which equation gives the capacitance of a parallel plate capacitor with a vacuum between its plates? || C = ε₀A/d || C = ε₀d/A || C = Ad/ε₀ || C = ε₀/(Ad)
+g What is the net charge on a charged capacitor? || Zero || +Q || +2Q || −Q
+g What does a dielectric do when it fills the gap between the plates? || Increases the capacitance || Decreases the capacitance || Makes the capacitance zero || Lets charge flow across the gap
+g How is the electric field between parallel plates best described? || Uniform, with E = V/d || Radial, with E = V/r || Uniform, with E = Vd || Zero at all points
+g How do capacitors in parallel combine? || C = C₁ + C₂ || 1/C = 1/C₁ + 1/C₂ || C = C₁C₂ || C = C₁ − C₂
+r A capacitor discharges to 37% of its charge in 12 s. How long does it take to fall to 5.0%? || 36 s || 24 s || 89 s || 60 s
+r A charged capacitor is cut off from its supply and the gap between its plates is doubled. What happens to the energy stored? || It doubles || It halves || It stays the same || It becomes four times larger
+r A 10 μF capacitor charges through 200 kΩ from a 9.0 V supply. What is the p.d. across it after 2.0 s? || 5.7 V || 3.3 V || 9.0 V || 4.5 V
+r A 6.0 μF and a 3.0 μF capacitor are in series across 12 V. What is the p.d. across the 3.0 μF one? || 8.0 V || 4.0 V || 6.0 V || 12 V
+r A graph of ln Q against t for a discharging capacitor has gradient −0.25 s⁻¹. R is 40 kΩ. What is C? || 100 μF || 10 μF || 160 μF || 6.3 μF
+c What is the net charge on a capacitor? ~~ Zero. The plates have equal and opposite charges.
+c Give the equation for a parallel plate capacitor without a dielectric. ~~ C = ε₀A/d
+c What does a dielectric do? ~~ It increases the capacitance compared with a vacuum between the plates.
+c What is the field between parallel plates? ~~ Uniform, with E = V/d.
+c Give three equations for the energy in a capacitor. ~~ U = ½QV = ½CV² = ½Q²/C
+c How do capacitors in series combine? ~~ 1/C = 1/C₁ + 1/C₂
+c How do capacitors in parallel combine? ~~ C = C₁ + C₂
+c What is the equation for a charging capacitor? ~~ Q = Q₀(1 − e^(−t/RC))
+c What fraction of its charge does a capacitor lose in one time constant? ~~ About 63%, leaving 37%.
+c How do you find RC from a graph of ln Q against t? ~~ The gradient is −1/RC.
+c Why does the current fall as a capacitor charges? ~~ The p.d. across the capacitor rises, so less p.d. is left across the resistor.
+c What is the same for capacitors in series? ~~ The charge on each one.
+c What is the initial current when a capacitor charged to V discharges through R? ~~ V/R
+c Is a capacitor's stored energy equal to the energy supplied by the battery? ~~ No. The battery supplies QV and the capacitor stores ½QV. The rest heats the resistor.

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.5 — Lasers</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.5 Lasers</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3: Light, Nuclei and Options</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 3</strong>. You need stimulated emission, population inversion, how three-level and four-level lasers work, the structure of a laser, and why semiconductor lasers are so useful.</p>
+
+<h2>1. Three things that can happen to an atom</h2>
+
+<p>Take an atom with a ground state E₁ and an excited state E₂. A photon that matches the gap has energy <strong>hf = E₂ − E₁</strong>.</p>
+
+<table>
+    <tr><th>Process</th><th>What happens</th></tr>
+    <tr><td><strong>Absorption</strong></td><td>An atom in the lower state takes in a photon and rises to the higher state</td></tr>
+    <tr><td><strong>Spontaneous emission</strong></td><td>An excited atom drops by itself, at a random time, and gives out a photon in a random direction</td></tr>
+    <tr><td><strong>Stimulated emission</strong></td><td>A passing photon of the right energy makes an excited atom drop, and a second photon comes out</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Stimulated emission</strong> — The emission of a photon from an excited atom, triggered by a passing photon whose energy equals the gap between the two levels.
+</div>
+
+<p>The new photon has the same <strong>frequency</strong>, the same <strong>phase</strong>, the same <strong>direction</strong> and the same <strong>polarisation</strong> as the first one.</p>
+
+<p>So one photon becomes two, two become four, and so on. This is why light in a laser is <strong>amplified</strong>. The word laser stands for <em>light amplification by stimulated emission of radiation</em>.</p>
+
+<div class="exam-tip">In an answer, say that the passing photon is <strong>not absorbed</strong>. After stimulated emission there are two photons.</div>
+
+<h2>2. Population inversion</h2>
+
+<div class="definition">
+    <strong>Population inversion</strong> — A situation where more atoms are in a higher energy state than in a lower one.
+</div>
+
+<p>A photon passing through the material can be absorbed by an atom in the lower state or can stimulate an atom in the higher state. Both are equally likely for each atom.</p>
+
+<ul>
+    <li>Normally almost all atoms are in the <strong>lower</strong> state, so absorption wins and the light gets weaker.</li>
+    <li>For amplification there must be <strong>more atoms in the higher state</strong>.</li>
+</ul>
+
+<h3>Why two levels are not enough</h3>
+
+<p>Pumping puts energy in to raise atoms to a higher state. With only two levels, the same photons that pump atoms up also <strong>stimulate</strong> excited atoms to drop. Once half of the atoms are excited, the two processes balance. So the best you can do is equal numbers, and there is <strong>no population inversion</strong>.</p>
+
+<h2>3. The three-level laser</h2>
+
+<ol>
+    <li><strong>Pumping</strong> raises atoms from the ground state (E₁) to a high state (E₃).</li>
+    <li>They drop very quickly from E₃ to a middle state (E₂). This state lasts a <strong>long</strong> time, which is why it is called metastable.</li>
+    <li>Atoms collect in E₂ until there are more there than in the ground state.</li>
+    <li>Stimulated emission takes place from <strong>E₂ to E₁</strong>.</li>
+</ol>
+
+<p>The ground state starts full, so <strong>more than half</strong> of all the atoms must be pumped up before there is a population inversion. This needs a lot of power.</p>
+
+<h2>4. The four-level laser</h2>
+
+<ol>
+    <li>Pumping raises atoms from the ground state (E₁) to E₄.</li>
+    <li>They drop very quickly to a long-lived state, E₃.</li>
+    <li>Stimulated emission takes place from <strong>E₃ to E₂</strong>.</li>
+    <li>Atoms drop very quickly from E₂ to the ground state, so E₂ stays <strong>almost empty</strong>.</li>
+</ol>
+
+<p>Because the lower laser level is nearly empty, only a few atoms are needed in E₃ for a population inversion. So a four-level laser needs <strong>much less pumping</strong> than a three-level laser.</p>
+
+<table>
+    <tr><th></th><th>Three-level</th><th>Four-level</th></tr>
+    <tr><td><strong>Laser transition</strong></td><td>E₂ to E₁ (ground state)</td><td>E₃ to E₂</td></tr>
+    <tr><td><strong>Lower laser level</strong></td><td>Full at the start</td><td>Almost empty</td></tr>
+    <tr><td><strong>Atoms to be pumped</strong></td><td>More than half</td><td>Only a few</td></tr>
+    <tr><td><strong>Efficiency</strong></td><td>Lower</td><td>Higher</td></tr>
+</table>
+
+<div class="exam-tip">When you draw these, label the pumping arrow, the fast drops and the laser transition. State which level must live long and which must empty fast.</div>
+
+<h3>Ways of pumping</h3>
+
+<ul>
+    <li><strong>Optical pumping:</strong> light from a flash tube or another laser.</li>
+    <li><strong>Electrical pumping:</strong> a current through a gas or a semiconductor. Electrons collide with atoms and excite them.</li>
+</ul>
+
+<h2>5. The structure of a laser</h2>
+
+<p>A laser has an <strong>amplifying medium</strong> between two parallel mirrors.</p>
+
+<table>
+    <tr><th>Part</th><th>Job</th></tr>
+    <tr><td><strong>Amplifying medium</strong></td><td>The material with the population inversion</td></tr>
+    <tr><td><strong>Pump</strong></td><td>Supplies the energy that keeps the inversion going</td></tr>
+    <tr><td><strong>Mirror reflecting 100%</strong></td><td>Sends all the light back through the medium</td></tr>
+    <tr><td><strong>Mirror reflecting about 99%</strong></td><td>Lets a small part out as the laser beam</td></tr>
+</table>
+
+<h3>How the beam builds up</h3>
+
+<ol>
+    <li>A few photons are emitted spontaneously along the axis.</li>
+    <li>They cause stimulated emission, so the light grows <strong>exponentially</strong> as it crosses the medium.</li>
+    <li>The mirrors send it back and forth many times, and it grows on each trip.</li>
+    <li>Light in other directions leaves through the sides and is lost. So the beam is narrow.</li>
+    <li>The brightness settles when the gain in one round trip equals the losses, which include the beam that gets out.</li>
+</ol>
+
+<p><strong>Example.</strong> In a laser cavity 20 cm long, light makes a round trip of 0.40 m. The time taken is 0.40 ÷ (3.00 × 10⁸) = <strong>1.3 ns</strong>.</p>
+
+<h2>6. What is special about laser light</h2>
+
+<ul>
+    <li><strong>Coherent:</strong> all in phase.</li>
+    <li><strong>Monochromatic:</strong> very nearly one wavelength.</li>
+    <li><strong>Collimated:</strong> the beam hardly spreads.</li>
+    <li><strong>Intense:</strong> the power falls on a very small area.</li>
+</ul>
+
+<h2>7. Semiconductor lasers</h2>
+
+<p>A semiconductor (diode) laser works across a thin layer where electrons drop between two energy bands. Current through the diode pumps it.</p>
+
+<p><strong>Advantages over other lasers:</strong></p>
+
+<ul>
+    <li>very <strong>small</strong></li>
+    <li><strong>cheap</strong> to make in large numbers</li>
+    <li><strong>easy to use</strong>, from a low-voltage supply</li>
+    <li>much <strong>more efficient</strong> at turning electrical energy into light.</li>
+</ul>
+
+<p><strong>Uses:</strong> reading CDs, DVDs and Blu-ray discs, sending data along optical fibres, laser printers, barcode scanners and laser pointers.</p>
+
+<h2>8. Working out the numbers</h2>
+
+<p><strong>Example.</strong> A laser gives 2.0 mW of light at 633 nm. The two levels are at 20.66 eV and 18.70 eV.</p>
+
+<ol>
+    <li>Gap = 1.96 eV = 1.96 × 1.60 × 10⁻¹⁹ = 3.14 × 10⁻¹⁹ J</li>
+    <li>λ = hc/E = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ ÷ 3.14 × 10⁻¹⁹ = <strong>633 nm</strong></li>
+    <li>Photons per second = 2.0 × 10⁻³ ÷ 3.14 × 10⁻¹⁹ = <strong>6.4 × 10¹⁵</strong></li>
+</ol>
+
+<p>If it uses 12 W of electrical power, its efficiency is 0.0020 ÷ 12 = 0.017%. A semiconductor laser can be more than 30% efficient.</p>
+
+<h3>Safety</h3>
+
+<p>A laser beam stays narrow, and the eye focuses it to a tiny spot on the retina. Never look into the beam, keep shiny surfaces out of its path, and put up a warning sign.</p>
+
+</div>
+</body>
+</html>

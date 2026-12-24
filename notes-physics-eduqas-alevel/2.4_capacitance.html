@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.4 — Capacitance</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Capacitance</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 2: Electricity and the Universe</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need the parallel plate capacitor, stored energy, capacitors in combination, and charging and discharging through a resistor.</p>
+
+<h3>What a capacitor does</h3>
+
+<p>A simple capacitor is a pair of equal parallel metal plates with a vacuum or air between them. It stores <strong>energy</strong> by moving charge from one plate to the other. The plates have charges of <strong>+Q and −Q</strong>, so the net charge is <strong>zero</strong>.</p>
+
+<h2>1. Capacitance</h2>
+
+<div class="definition"><strong>Capacitance (C):</strong> The charge stored per unit potential difference across a capacitor. C = Q/V. Units: F (farads). 1 F = 1 C V<sup>-1</sup>. Typical values are in the &mu;F (10<sup>-6</sup>), nF (10<sup>-9</sup>), or pF (10<sup>-12</sup>) range.</div>
+
+<h3>Parallel Plate Capacitor</h3>
+<div class="equation">C = &epsilon;<sub>0</sub>&epsilon;<sub>r</sub>A / d</div>
+<ul>
+  <li>&epsilon;<sub>0</sub> = permittivity of free space = 8.85 &times; 10<sup>-12</sup> F m<sup>-1</sup></li>
+  <li>&epsilon;<sub>r</sub> = relative permittivity (dielectric constant) of the material between the plates</li>
+  <li>A = area of overlap of the plates (m<sup>2</sup>)</li>
+  <li>d = separation of the plates (m)</li>
+</ul>
+<p>A dielectric material placed between the plates increases capacitance by a factor of &epsilon;<sub>r</sub>. The dielectric reduces the electric field inside the capacitor because its molecules become polarised and partially cancel the applied field.</p>
+
+<h3>Capacitors in Series and Parallel</h3>
+<table>
+  <tr><th>Arrangement</th><th>Rule</th><th>Effect</th></tr>
+  <tr><td>Series</td><td>1/C<sub>total</sub> = 1/C<sub>1</sub> + 1/C<sub>2</sub> + ...</td><td>Total capacitance decreases (always less than smallest individual C)</td></tr>
+  <tr><td>Parallel</td><td>C<sub>total</sub> = C<sub>1</sub> + C<sub>2</sub> + ...</td><td>Total capacitance increases</td></tr>
+</table>
+
+<div class="exam-tip">Capacitors in series/parallel combine the OPPOSITE way to resistors. Capacitors in series use the reciprocal rule (like resistors in parallel). Capacitors in parallel add directly (like resistors in series). This is because adding capacitors in parallel increases the total plate area, while series decreases effective capacitance.</div>
+
+<h3>Energy Stored in a Capacitor</h3>
+<div class="equation">E = &frac12;QV = &frac12;CV<sup>2</sup> = &frac12;Q<sup>2</sup>/C</div>
+<p>The energy stored equals the area under the Q-V graph (which is a straight line through the origin with gradient C). The factor of &frac12; arises because the average voltage during charging is V/2.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A 470 &mu;F capacitor is charged to 12 V. Calculate (a) the charge stored, (b) the energy stored. The capacitor is then disconnected and connected across a 1000 &mu;F uncharged capacitor. Find (c) the final voltage across both capacitors, (d) the energy lost.<br><br>
+<strong>Solution:</strong><br>
+(a) Q = CV = 470 &times; 10<sup>-6</sup> &times; 12 = <strong>5.64 &times; 10<sup>-3</sup> C</strong> (5.64 mC)<br>
+(b) E = &frac12;CV<sup>2</sup> = &frac12; &times; 470 &times; 10<sup>-6</sup> &times; 12<sup>2</sup> = <strong>0.0338 J</strong> (33.8 mJ)<br>
+(c) Charge is conserved: Q<sub>total</sub> = 5.64 &times; 10<sup>-3</sup> C. C<sub>total</sub> = 470 + 1000 = 1470 &mu;F.<br>
+V<sub>final</sub> = Q/C<sub>total</sub> = 5.64 &times; 10<sup>-3</sup> / 1470 &times; 10<sup>-6</sup> = <strong>3.84 V</strong><br>
+(d) E<sub>final</sub> = &frac12;C<sub>total</sub>V<sup>2</sup> = &frac12; &times; 1470 &times; 10<sup>-6</sup> &times; 3.84<sup>2</sup> = 0.0108 J<br>
+Energy lost = 0.0338 &minus; 0.0108 = <strong>0.0230 J</strong> (23.0 mJ, dissipated as heat in the connecting wires)
+</div>
+
+<h3>Charging and Discharging Through a Resistor</h3>
+<p>The charge, voltage, and current change exponentially:</p>
+
+<p><strong>Discharging:</strong></p>
+<div class="equation">Q = Q<sub>0</sub>e<sup>&minus;t/RC</sup> &nbsp;&nbsp; V = V<sub>0</sub>e<sup>&minus;t/RC</sup> &nbsp;&nbsp; I = I<sub>0</sub>e<sup>&minus;t/RC</sup></div>
+
+<p><strong>Charging:</strong></p>
+<div class="equation">Q = Q<sub>0</sub>(1 &minus; e<sup>&minus;t/RC</sup>) &nbsp;&nbsp; V = V<sub>0</sub>(1 &minus; e<sup>&minus;t/RC</sup>)</div>
+<p>Current during charging still decays exponentially: I = I<sub>0</sub>e<sup>&minus;t/RC</sup> (highest at the start, falls to zero as the capacitor becomes fully charged).</p>
+
+<h3>Time Constant</h3>
+<div class="equation">&tau; = RC</div>
+<p>The time constant is the time for the charge (or voltage) to fall to 1/e (&asymp; 37%) of its initial value during discharge, or to rise to (1 &minus; 1/e) &asymp; 63% of its final value during charging. After 5&tau;, the capacitor is considered fully charged or discharged (&lt; 1% remaining or &gt; 99% charged).</p>
+
+<div class="exam-tip">To find &tau; from a discharge graph, read off the time when the value drops to 37% of the initial value. To linearise the data, plot ln(V) against t &mdash; the gradient is &minus;1/RC and the y-intercept is ln(V<sub>0</sub>).</div>
+
+<h3>A quick guide to the equations</h3>
+
+<table>
+    <tr><th>Quantity</th><th>Equation</th></tr>
+    <tr><td><strong>Capacitance</strong></td><td>C = Q/V</td></tr>
+    <tr><td><strong>Parallel plates, no dielectric</strong></td><td>C = ε₀A/d</td></tr>
+    <tr><td><strong>Field between the plates</strong></td><td>E = V/d</td></tr>
+    <tr><td><strong>Energy</strong></td><td>U = ½QV = ½CV² = ½Q²/C</td></tr>
+    <tr><td><strong>Charging</strong></td><td>Q = Q₀(1 − e^(−t/RC))</td></tr>
+    <tr><td><strong>Discharging</strong></td><td>Q = Q₀e^(−t/RC)</td></tr>
+</table>
+
+<div class="exam-tip">A battery supplies QV but the capacitor stores only ½QV. The other half heats the resistance of the circuit.</div>
+
+<h2>2. Practical work: Capacitor Charge and Discharge</h2>
+
+<svg viewBox="0 0 580 280" style="max-width:600px; display:block; margin:16px auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs><marker id="rp9arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker></defs>
+  <text x="290" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Capacitor Charge and Discharge</text>
+  <rect x="20" y="60" width="60" height="40" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="50" y="78" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">DC Supply</text>
+  <line x1="80" y1="70" x2="150" y2="70" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="160" cy="70" r="3" fill="#1a1a2e"/>
+  <circle cx="185" cy="55" r="3" fill="#1a1a2e"/>
+  <circle cx="185" cy="85" r="3" fill="#1a1a2e"/>
+  <line x1="163" y1="70" x2="185" y2="55" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="200" y="52" font-family="system-ui" font-size="8" fill="#16A34A">Charge</text>
+  <text x="200" y="90" font-family="system-ui" font-size="8" fill="#DC2626">Discharge</text>
+  <line x1="185" y1="55" x2="250" y2="55" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="250" y1="55" x2="250" y2="70" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="235" y="70" width="30" height="50" rx="4" fill="#e8f0fe" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="250" y="92" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e" font-weight="600">R</text>
+  <line x1="250" y1="120" x2="250" y2="150" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="230" y1="150" x2="270" y2="150" stroke="#1a1a2e" stroke-width="2.5"/>
+  <line x1="230" y1="162" x2="270" y2="162" stroke="#1a1a2e" stroke-width="2.5"/>
+  <text x="280" y="160" font-family="system-ui" font-size="10" fill="#1a1a2e" font-weight="600">C</text>
+  <line x1="250" y1="162" x2="250" y2="200" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="250" y1="200" x2="50" y2="200" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="50" y1="200" x2="50" y2="100" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="270" y1="156" x2="340" y2="156" stroke="#1a1a2e" stroke-width="1"/>
+  <rect x="340" y="130" width="80" height="50" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="380" y="152" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Voltmeter /</text>
+  <text x="380" y="164" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8">Datalogger</text>
+  <line x1="380" y1="180" x2="380" y2="200" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="380" y1="200" x2="250" y2="200" stroke="#1a1a2e" stroke-width="1"/>
+  <rect x="440" y="55" width="120" height="100" rx="4" fill="#fff" stroke="#1a73e8" stroke-width="1"/>
+  <text x="500" y="72" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8" font-weight="600">ln(V) vs t</text>
+  <line x1="460" y1="140" x2="460" y2="80" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="460" y1="140" x2="545" y2="140" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="465" y1="85" x2="540" y2="135" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="455" y="78" font-family="system-ui" font-size="8" fill="#1a1a2e">ln(V)</text>
+  <text x="548" y="147" font-family="system-ui" font-size="8" fill="#1a1a2e">t</text>
+  <text x="500" y="118" font-family="system-ui" font-size="8" fill="#DC2626">gradient = &minus;1/RC</text>
+</svg>
+
+<h3>Apparatus</h3>
+<ul>
+  <li>Capacitor (e.g. 470 &mu;F or 1000 &mu;F electrolytic)</li>
+  <li>Resistor (e.g. 10 k&Omega; or 100 k&Omega; &mdash; chosen so &tau; = RC is several seconds)</li>
+  <li>DC power supply (e.g. 6 V)</li>
+  <li>Two-way switch (DPDT) for charge/discharge</li>
+  <li>Voltmeter or datalogger with voltage sensor (across the capacitor)</li>
+  <li>Stopwatch (if not using a datalogger)</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+  <li>Connect the circuit as shown. Set the switch to the charge position and let the capacitor fully charge to V<sub>0</sub>.</li>
+  <li><strong>Discharging:</strong> Switch to discharge. Record voltage V at regular time intervals (e.g. every 5 s, or use a datalogger for continuous recording).</li>
+  <li>Continue recording until V drops below 10% of V<sub>0</sub>.</li>
+  <li>Plot V vs t (gives an exponential decay curve). Plot ln(V) vs t (gives a straight line with gradient = &minus;1/RC).</li>
+  <li>Calculate &tau; = RC = &minus;1/gradient and compare with the theoretical value.</li>
+</ol>
+
+<h3>Safety</h3>
+<ul>
+  <li>Use low voltages (&le; 6 V). Ensure electrolytic capacitors are connected with correct polarity.</li>
+  <li>Discharge the capacitor fully before handling. Large capacitors can deliver a painful shock.</li>
+</ul>
+
+<h3>Sources of Error &amp; Improvements</h3>
+<table>
+<tr><th>Source of Error</th><th>Type</th><th>Improvement</th></tr>
+<tr><td>Voltmeter draws current, reducing effective R</td><td>Systematic</td><td>Use a high-impedance voltmeter or datalogger</td></tr>
+<tr><td>Timing is difficult if RC is too small</td><td>Random</td><td>Choose R and C to give &tau; = 10&ndash;60 s; use a datalogger</td></tr>
+<tr><td>Component tolerances differ from labelled values</td><td>Systematic</td><td>Measure R and C independently; compare theoretical and experimental &tau;</td></tr>
+<tr><td>Leakage current in the capacitor</td><td>Systematic</td><td>Use a high-quality capacitor; take readings quickly</td></tr>
+</table>
+
+<div class="exam-tip">The ln(V) vs t graph linearises the exponential. If it is a straight line, the discharge is exponential, confirming V = V<sub>0</sub>e<sup>&minus;t/RC</sup>. The time constant can also be read directly from the V vs t graph as the time at which V = 0.37V<sub>0</sub>.</div>
+
+
+
+
+
+<div style="background:#f0f7ff; border:2px solid #1a73e8; border-radius:12px; padding:24px; margin:32px 0;">
+
+</div>
+
+<h2>3. Practical work: energy stored in a capacitor</h2>
+
+<ol>
+    <li>Charge a large capacitor to a measured p.d. V.</li>
+    <li>Discharge it through a joulemeter, or through a low-power heater in thermal contact with a small block.</li>
+    <li>Repeat for a range of p.d.s.</li>
+    <li>Plot the energy against V². It should be a straight line through the origin with gradient <strong>½C</strong>.</li>
+</ol>
+
+</div>
+</body>
+</html>

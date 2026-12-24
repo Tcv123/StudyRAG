@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.2 — Resistance</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 Resistance</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 2: Electricity and the Universe</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need potential difference, Ohm's law, power, resistivity, how resistance changes with temperature, and superconductors.</p>
+
+<div class="definition">
+    <strong>Potential difference</strong> — The energy transferred from electrical to other forms per unit charge passing between two points. 1 V = 1 J C⁻¹.
+</div>
+
+<h2>1. Resistance</h2>
+<div class="definition"><strong>Resistance (R):</strong> The opposition to the flow of current through a component. R = V / I. Units: ohm (&Omega;). 1 &Omega; = 1 V A<sup>-1</sup>.</div>
+
+<h3>Ohm's Law</h3>
+<div class="definition"><strong>Ohm's Law:</strong> The current through a conductor is directly proportional to the potential difference across it, provided physical conditions (temperature, etc.) remain constant. A conductor obeying this law is called an <strong>ohmic conductor</strong> and has a constant resistance.</div>
+
+<p>Ohm's Law is only valid when the temperature and other physical conditions are constant. A graph of I against V for an ohmic conductor is a straight line through the origin, and the resistance equals 1/gradient.</p>
+
+<h3>I-V Characteristics</h3>
+<table>
+  <tr><th>Component</th><th>I-V Graph Shape</th><th>Description</th></tr>
+  <tr><td><strong>Ohmic resistor</strong> (e.g. wire at constant temperature)</td><td>Straight line through the origin</td><td>Resistance is constant. Current is proportional to PD. Gradient = 1/R.</td></tr>
+  <tr><td><strong>Filament lamp</strong></td><td>Curved line (S-shape through origin)</td><td>Resistance increases as temperature increases (the filament gets hotter at higher currents). The gradient decreases at higher PD. The curve is symmetrical about the origin.</td></tr>
+  <tr><td><strong>Semiconductor diode</strong></td><td>Virtually zero current in reverse; exponential increase above ~0.6 V in forward bias</td><td>Very high resistance in reverse direction. Low resistance in forward direction once the threshold voltage (~0.6 V for silicon) is exceeded. Below the threshold, there is negligible current.</td></tr>
+  <tr><td><strong>Thermistor (NTC)</strong></td><td>&mdash;</td><td>Resistance <strong>decreases</strong> as temperature increases. At higher temperatures, more electrons gain enough energy to escape from atoms, increasing the number of charge carriers.</td></tr>
+  <tr><td><strong>LDR</strong> (Light Dependent Resistor)</td><td>&mdash;</td><td>Resistance <strong>decreases</strong> as light intensity increases. Photons release electrons from atoms in the semiconductor, increasing n (number density of charge carriers).</td></tr>
+</table>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 250" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="300" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">I-V Characteristic Graphs</text>
+
+  
+  <g transform="translate(30,35)">
+    <line x1="70" y1="150" x2="170" y2="150" stroke="#1a1a2e" stroke-width="1.2"/>
+    <line x1="70" y1="150" x2="70" y2="40" stroke="#1a1a2e" stroke-width="1.2"/>
+    <text x="170" y="165" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">V</text>
+    <text x="60" y="45" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">I</text>
+    <line x1="20" y1="185" x2="160" y2="55" stroke="#1a73e8" stroke-width="2.5"/>
+    <text x="95" y="195" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">Ohmic Conductor</text>
+    <text x="95" y="207" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">Straight line, R constant</text>
+  </g>
+
+  
+  <g transform="translate(210,35)">
+    <line x1="70" y1="150" x2="170" y2="150" stroke="#1a1a2e" stroke-width="1.2"/>
+    <line x1="70" y1="150" x2="70" y2="40" stroke="#1a1a2e" stroke-width="1.2"/>
+    <text x="170" y="165" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">V</text>
+    <text x="60" y="45" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">I</text>
+    <path d="M20,185 Q40,170 55,158 Q65,152 70,150 Q80,143 100,120 Q130,80 155,65" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+    <text x="95" y="195" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="600">Filament Lamp</text>
+    <text x="95" y="207" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">Curved, R increases with T</text>
+  </g>
+
+  
+  <g transform="translate(390,35)">
+    <line x1="70" y1="150" x2="170" y2="150" stroke="#1a1a2e" stroke-width="1.2"/>
+    <line x1="70" y1="150" x2="70" y2="40" stroke="#1a1a2e" stroke-width="1.2"/>
+    <text x="170" y="165" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">V</text>
+    <text x="60" y="45" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">I</text>
+    <line x1="20" y1="150" x2="110" y2="150" stroke="#16A34A" stroke-width="2.5"/>
+    <path d="M110,150 Q115,148 120,142 Q130,120 140,70 Q145,50 148,40" fill="none" stroke="#16A34A" stroke-width="2.5"/>
+    <line x1="110" y1="150" x2="110" y2="158" stroke="#D97706" stroke-width="1"/>
+    <text x="110" y="168" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">~0.6V</text>
+    <text x="95" y="195" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="600">Diode</text>
+    <text x="95" y="207" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">Forward bias above threshold</text>
+  </g>
+</svg>
+</div>
+
+<h3>Microscopic Explanation of Resistance</h3>
+<p>In a metal, free electrons move through a lattice of positive metal ions. When a potential difference is applied, the electrons drift towards the positive terminal. As they travel, they collide with the vibrating lattice ions, transferring kinetic energy to them. This is the microscopic origin of resistance.</p>
+<ul>
+  <li>At higher temperatures, the ions vibrate with greater amplitude, so collisions are more frequent and resistance increases.</li>
+  <li>In an NTC thermistor, higher temperature frees more charge carriers from atoms, and this increase in n outweighs the increased collision rate, so overall resistance decreases.</li>
+</ul>
+
+<div class="exam-tip">Be careful with thermistor types. In this course a thermistor is the NTC type. The physical reason is that more charge carriers are released at higher temperatures, and this effect dominates over the increased lattice vibrations. Always state the mechanism in terms of charge carriers for full marks.</div>
+
+<h3>How a current heats a metal</h3>
+
+<ol>
+    <li>The p.d. makes free electrons accelerate between collisions.</li>
+    <li>In each collision with an ion, an electron passes on some of its kinetic energy.</li>
+    <li>The ions vibrate more, which means that the metal's <strong>temperature rises</strong>.</li>
+    <li>Larger vibrations make collisions more frequent, so the <strong>resistance rises</strong> too.</li>
+</ol>
+
+<h2>2. Resistivity</h2>
+<div class="equation">&rho; = RA / L</div>
+<ul>
+  <li>&rho; = resistivity (&Omega; m) &mdash; a property of the <em>material</em>, not the particular sample</li>
+  <li>R = resistance (&Omega;)</li>
+  <li>A = cross-sectional area (m<sup>2</sup>)</li>
+  <li>L = length (m)</li>
+</ul>
+
+<p>Resistivity is an intrinsic property: it depends on the material and temperature, but not on the dimensions of the conductor. Rearranging gives R = &rho;L/A, which shows that a longer wire has more resistance, and a thicker wire has less resistance.</p>
+
+<table>
+  <tr><th>Material</th><th>Resistivity (&Omega; m)</th><th>Classification</th></tr>
+  <tr><td>Copper</td><td>~1.7 &times; 10<sup>-8</sup></td><td>Good conductor</td></tr>
+  <tr><td>Constantan</td><td>~4.9 &times; 10<sup>-7</sup></td><td>Resistive alloy</td></tr>
+  <tr><td>Silicon</td><td>~2.3 &times; 10<sup>3</sup></td><td>Semiconductor</td></tr>
+  <tr><td>Glass</td><td>~10<sup>10</sup>&ndash;10<sup>14</sup></td><td>Insulator</td></tr>
+  <tr><td>Rubber</td><td>~10<sup>13</sup></td><td>Insulator</td></tr>
+</table>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A constantan wire has length 0.75 m and diameter 0.28 mm. Calculate its resistance. (&rho;<sub>constantan</sub> = 4.9 &times; 10<sup>-7</sup> &Omega; m)<br><br>
+<strong>Solution:</strong><br>
+First convert the diameter: d = 0.28 mm = 0.28 &times; 10<sup>-3</sup> m = 2.8 &times; 10<sup>-4</sup> m<br>
+A = &pi;(d/2)<sup>2</sup> = &pi; &times; (1.4 &times; 10<sup>-4</sup>)<sup>2</sup> = &pi; &times; 1.96 &times; 10<sup>-8</sup> = 6.16 &times; 10<sup>-8</sup> m<sup>2</sup><br>
+R = &rho;L/A = (4.9 &times; 10<sup>-7</sup> &times; 0.75) / (6.16 &times; 10<sup>-8</sup>)<br>
+R = 3.67 &times; 10<sup>-7</sup> / 6.16 &times; 10<sup>-8</sup> = <strong>6.0 &Omega;</strong> (2 s.f.)
+</div>
+
+<h3>Effect of Temperature on Metals</h3>
+<p>For metals, resistivity (and therefore resistance) increases approximately linearly with temperature. As temperature rises:</p>
+<ol>
+  <li>The positive metal ions vibrate with greater amplitude.</li>
+  <li>Conduction electrons collide more frequently with the lattice ions.</li>
+  <li>The mean drift velocity decreases for a given potential difference.</li>
+  <li>The number of charge carriers stays roughly constant.</li>
+</ol>
+
+<h3>Superconductors</h3>
+<div class="definition"><strong>Superconductor:</strong> A material whose resistivity drops to exactly zero when cooled below a critical temperature (also called the transition temperature, T<sub>c</sub>). Below T<sub>c</sub>, current flows without any energy dissipation and can persist indefinitely in a closed loop.</div>
+
+<p><strong>Applications of superconductors:</strong></p>
+<ul>
+  <li><strong>MRI scanners</strong> &mdash; superconducting magnets produce strong, stable magnetic fields for medical imaging</li>
+  <li><strong>Particle accelerators</strong> (e.g. the LHC at CERN) &mdash; superconducting magnets steer and focus particle beams</li>
+  <li><strong>Maglev trains</strong> &mdash; superconducting electromagnets create levitation and propulsion</li>
+  <li><strong>Power cables</strong> &mdash; zero-resistance transmission eliminates energy losses (experimental)</li>
+</ul>
+
+<p><strong>Limitations:</strong> Current superconductors require cooling to very low temperatures (e.g. liquid helium at 4 K for conventional superconductors, liquid nitrogen at 77 K for some high-temperature superconductors). The cooling is expensive and energy-intensive, limiting widespread use.</p>
+
+<div class="exam-tip">Be precise: a superconductor has exactly zero resistance below T<sub>c</sub>, not "very low" resistance. This is a quantum mechanical effect (Cooper pairing of electrons) and is fundamentally different from simply cooling a normal conductor.</div>
+
+<h3>Superconductors: what Eduqas expects</h3>
+
+<ul>
+    <li>The <strong>superconducting transition temperature</strong> is the temperature at which the resistance falls suddenly to zero.</li>
+    <li><strong>Most metals</strong> become superconductors, but only a few degrees above absolute zero (−273 °C).</li>
+    <li><strong>High-temperature superconductors</strong> have transition temperatures above the boiling point of nitrogen (<strong>−196 °C</strong>). Liquid nitrogen is cheap, so they are easier to use.</li>
+    <li>Uses: the strong magnets in <strong>MRI scanners</strong> and <strong>particle accelerators</strong>.</li>
+</ul>
+
+<div class="exam-tip">Not every material becomes a superconductor. Write "most metals", not "all metals".</div>
+
+<h2>3. Electrical Power and Energy</h2>
+
+<div class="definition"><strong>Electrical power (P):</strong> The rate at which energy is transferred by an electrical component. Units: W (watts). 1 W = 1 J s<sup>-1</sup>.</div>
+
+<div class="equation">P = IV</div>
+<p>Using V = IR, we can derive two alternative forms:</p>
+<div class="equation">P = I<sup>2</sup>R = V<sup>2</sup>/R</div>
+
+<h3>Energy Transferred</h3>
+<div class="equation">E = Pt = IVt = I<sup>2</sup>Rt = V<sup>2</sup>t/R</div>
+<p>Units: J (joules). In domestic contexts, energy is often quoted in kilowatt-hours (kWh):</p>
+<div class="equation">1 kWh = 1000 W &times; 3600 s = 3.6 &times; 10<sup>6</sup> J = 3.6 MJ</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A 60 W filament lamp operates at 230 V mains. Calculate: (a) the current through the lamp, (b) the resistance of the filament when operating, (c) the energy used in 8.0 hours, in kWh and joules.<br><br>
+<strong>Solution:</strong><br>
+(a) I = P / V = 60 / 230 = <strong>0.26 A</strong><br>
+(b) R = V / I = 230 / 0.26 = <strong>880 &Omega;</strong> (or R = V<sup>2</sup>/P = 230<sup>2</sup>/60 = 880 &Omega;)<br>
+(c) E = Pt = 60 &times; 10<sup>-3</sup> kW &times; 8.0 h = <strong>0.48 kWh</strong><br>
+In joules: E = 0.48 &times; 3.6 &times; 10<sup>6</sup> = <strong>1.73 &times; 10<sup>6</sup> J</strong> (1.7 MJ)
+</div>
+
+<div class="exam-tip">Choose the power formula based on what you know. If you know I and R but not V, use P = I<sup>2</sup>R. If you know V and R but not I, use P = V<sup>2</sup>/R. This avoids unnecessary intermediate calculations and reduces rounding errors.</div>
+
+<h2>4. Practical work: resistance and temperature</h2>
+
+<ol>
+    <li>Wind a long, thin insulated copper wire into a coil. Put it in a beaker of ice and water with a thermometer.</li>
+    <li>Measure the resistance with an ohmmeter, or measure V and I and calculate it.</li>
+    <li>Heat slowly. Stir, and take readings every 10 °C up to 100 °C.</li>
+    <li>Plot R against θ. For a metal it is a <strong>straight line</strong> with a positive intercept, R₀.</li>
+</ol>
+
+<h2>5. Practical work: Determination of Resistivity of a Wire</h2>
+
+<svg viewBox="0 0 620 260" style="max-width:600px; display:block; margin:16px auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="rp5arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker>
+  </defs>
+  <text x="310" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Determination of Resistivity of a Wire</text>
+  
+  <rect x="20" y="60" width="60" height="40" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="50" y="78" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">DC Power</text>
+  <text x="50" y="89" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Supply</text>
+  
+  <line x1="35" y1="60" x2="35" y2="40" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="35" y1="40" x2="130" y2="40" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <circle cx="160" cy="40" r="18" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="160" y="45" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a73e8" font-weight="700">A</text>
+  <line x1="178" y1="40" x2="220" y2="40" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <polygon points="220,33 240,37 240,43 220,47" fill="#16A34A" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="230" y="28" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">Clip</text>
+  
+  <line x1="240" y1="40" x2="500" y2="40" stroke="#D97706" stroke-width="2.5"/>
+  
+  <rect x="240" y="48" width="260" height="10" rx="2" fill="#fef3c7" stroke="#D97706" stroke-width="0.8"/>
+  <line x1="270" y1="48" x2="270" y2="58" stroke="#D97706" stroke-width="0.5"/>
+  <line x1="300" y1="48" x2="300" y2="58" stroke="#D97706" stroke-width="0.5"/>
+  <line x1="330" y1="48" x2="330" y2="58" stroke="#D97706" stroke-width="0.5"/>
+  <line x1="360" y1="48" x2="360" y2="58" stroke="#D97706" stroke-width="0.5"/>
+  <line x1="390" y1="48" x2="390" y2="58" stroke="#D97706" stroke-width="0.5"/>
+  <line x1="420" y1="48" x2="420" y2="58" stroke="#D97706" stroke-width="0.5"/>
+  <line x1="450" y1="48" x2="450" y2="58" stroke="#D97706" stroke-width="0.5"/>
+  <line x1="480" y1="48" x2="480" y2="58" stroke="#D97706" stroke-width="0.5"/>
+  <text x="370" y="75" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">Metre ruler</text>
+  
+  <polygon points="420,33 440,37 440,43 420,47" fill="#16A34A" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="430" y="28" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">Clip (move)</text>
+  
+  <line x1="440" y1="40" x2="500" y2="40" stroke="#D97706" stroke-width="2.5" opacity="0.3"/>
+  <line x1="430" y1="40" x2="430" y2="10" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="430" y1="10" x2="560" y2="10" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="560" y1="10" x2="560" y2="200" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="560" y1="200" x2="65" y2="200" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="65" y1="200" x2="65" y2="100" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <line x1="240" y1="40" x2="240" y2="140" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="240" y1="140" x2="300" y2="140" stroke="#1a1a2e" stroke-width="1"/>
+  <circle cx="330" cy="140" r="18" fill="#fff" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="330" y="145" text-anchor="middle" font-family="system-ui" font-size="14" fill="#DC2626" font-weight="700">V</text>
+  <line x1="348" y1="140" x2="430" y2="140" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="430" y1="140" x2="430" y2="40" stroke="#1a1a2e" stroke-width="1"/>
+  
+  <line x1="240" y1="90" x2="430" y2="90" stroke="#D97706" stroke-width="1" marker-start="url(#rp5arr)" marker-end="url(#rp5arr)"/>
+  <text x="335" y="105" text-anchor="middle" font-family="system-ui" font-size="11" fill="#D97706" font-weight="600">L (vary this)</text>
+  <text x="370" y="38" font-family="system-ui" font-size="9" fill="#1a1a2e">Constantan wire</text>
+  
+  <rect x="20" y="130" width="90" height="35" rx="5" fill="#fef3c7" stroke="#D97706" stroke-width="1"/>
+  <text x="65" y="147" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">Micrometer:</text>
+  <text x="65" y="158" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">measure d</text>
+</svg>
+
+<h3>Apparatus</h3>
+<ul>
+  <li>Constantan wire (SWG 28 or 32, taped to a metre ruler)</li>
+  <li>Crocodile clips (one fixed, one moveable along the wire)</li>
+  <li>DC power supply (low voltage, e.g. 1&ndash;2 V)</li>
+  <li>Ammeter (in series)</li>
+  <li>Voltmeter (in parallel across the wire section)</li>
+  <li>Metre ruler</li>
+  <li>Micrometer screw gauge (to measure wire diameter)</li>
+  <li>Switch (to prevent heating between readings)</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+  <li>Tape the constantan wire along a metre ruler. Connect crocodile clips at the ends of the section to be tested.</li>
+  <li>Connect the ammeter in series and the voltmeter in parallel across the wire between the clips.</li>
+  <li>Measure the wire diameter d with a micrometer at several points (at least 6 readings at different positions and orientations). Calculate the mean diameter and cross-sectional area A = &pi;(d/2)<sup>2</sup>.</li>
+  <li>Set the moveable clip to give a length L (e.g. start at 0.100 m).</li>
+  <li>Switch on, quickly read V and I, then switch off (to prevent heating). Calculate R = V/I.</li>
+  <li>Move the clip to increase L in steps (e.g. 0.100 m increments up to 1.000 m). Record V and I at each length.</li>
+  <li>Plot R (y-axis) against L (x-axis). This should be a straight line through the origin.</li>
+  <li>Gradient = &rho;/A, so resistivity &rho; = gradient &times; A.</li>
+</ol>
+
+<h3>Safety</h3>
+<ul>
+  <li>Use a low voltage and switch off between readings to prevent the wire heating up (which would change its resistance).</li>
+  <li>Do not touch the wire while current is flowing &mdash; it may become hot.</li>
+  <li>Ensure all connections are secure to avoid sparking.</li>
+</ul>
+
+<h3>Analysis</h3>
+<p>From R = &rho;L/A, a graph of R vs L is a straight line through the origin with gradient = &rho;/A.</p>
+<p>Therefore &rho; = gradient &times; A. The accepted value for constantan is approximately 4.9 &times; 10<sup>-7</sup> &Omega; m.</p>
+<p>If the line does not pass through the origin, this suggests a systematic error (e.g. contact resistance at the clips, which adds a constant offset to all R values).</p>
+
+<h3>Sources of Error &amp; Improvements</h3>
+<table>
+<tr><th>Source of Error</th><th>Type</th><th>Improvement</th></tr>
+<tr><td>Wire heats up during measurement, changing resistance</td><td>Systematic</td><td>Use low current; switch off between readings; allow cooling time</td></tr>
+<tr><td>Wire diameter varies along its length</td><td>Random</td><td>Measure diameter at multiple points and orientations; take a mean</td></tr>
+<tr><td>Contact resistance at crocodile clips</td><td>Systematic (gives R vs L graph a y-intercept)</td><td>Ensure clips are clean and tightly attached; the y-intercept represents contact resistance</td></tr>
+<tr><td>Parallax error reading the ruler for L</td><td>Random</td><td>Read the ruler from directly above; use a set square</td></tr>
+<tr><td>Wire may not be perfectly straight</td><td>Systematic</td><td>Tape the wire firmly along the ruler; do not stretch it</td></tr>
+</table>
+
+<div class="exam-tip">The biggest percentage uncertainty is usually in the diameter measurement. Since A = &pi;d<sup>2</sup>/4, the percentage uncertainty in A is <strong>twice</strong> the percentage uncertainty in d. Always state that you measure the diameter at multiple points and orientations and take a mean. Constantan is chosen because its resistivity barely changes with temperature, minimising heating errors.</div>
+
+
+
+
+
+<div style="background:#f0f7ff; border:2px solid #1a73e8; border-radius:12px; padding:24px; margin:32px 0;">
+
+</div>
+
+
+
+</div>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.7 — Using Radiation to Investigate Stars</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.7 Using Radiation to Investigate Stars</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 2: Electricity and the Universe</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to explain the spectrum of a star and use three laws to find its temperature, luminosity, size and distance. You do <strong>not</strong> need stellar magnitudes.</p>
+
+<h2>1. The spectrum of a star</h2>
+
+<p>A star's spectrum has two parts.</p>
+
+<ol>
+    <li>A <strong>continuous emission spectrum</strong>, with all wavelengths, from the <strong>dense gas of its surface</strong>.</li>
+    <li>A <strong>line absorption spectrum</strong>: dark lines made as the light passes through the <strong>thin gas of its atmosphere</strong>.</li>
+</ol>
+
+<h3>How the dark lines form</h3>
+
+<ul>
+    <li>Atoms have fixed energy levels. An atom absorbs a photon only if the photon's energy equals the gap between two levels.</li>
+    <li>The atom soon gives out a photon again, but in a <strong>random direction</strong>.</li>
+    <li>So less light of that wavelength carries on towards us, and we see a <strong>dark line</strong>.</li>
+    <li>Each element has its own set of lines. Matching the lines to laboratory spectra shows <strong>which elements</strong> are in the star's atmosphere.</li>
+</ul>
+
+<div class="exam-tip">The lines are dark only by comparison. Some light of that wavelength still reaches us.</div>
+
+<h2>2. Black bodies</h2>
+
+<div class="definition">
+    <strong>Black body</strong> — A body that absorbs <strong>all</strong> the electromagnetic radiation that falls on it. It is also the best possible emitter at each wavelength.
+</div>
+
+<p>Stars are very good approximations to black bodies. The graph of intensity against wavelength:</p>
+
+<ul>
+    <li>has <strong>one smooth peak</strong></li>
+    <li>rises steeply on the short-wavelength side and falls more slowly on the long-wavelength side</li>
+    <li>gets <strong>higher at every wavelength</strong> as the temperature rises</li>
+    <li>has its peak at a <strong>shorter wavelength</strong> as the temperature rises.</li>
+</ul>
+
+<p>A cool star (3000 K) looks red. A star like the Sun (5800 K) looks white to yellow. A very hot star (20 000 K) looks blue.</p>
+
+<p>Temperatures must be in kelvin: <strong>T/K = θ/°C + 273.15</strong>.</p>
+
+<h2>3. Wien's Displacement Law</h2>
+
+<div class="definition">
+    <strong>Wien's displacement law:</strong> The peak wavelength of the radiation emitted by a black body is inversely proportional to its absolute (surface) temperature.
+</div>
+
+<div class="equation">&#955;<sub>max</sub> T = 2.898 &#215; 10&#8315;&#179; m K</div>
+
+<p>This means hotter stars emit radiation with a shorter peak wavelength (appearing bluer), while cooler stars have a longer peak wavelength (appearing redder).</p>
+
+<div class="worked-example">
+A star has a surface temperature of 25 000 K. What is its peak wavelength and what colour does it appear?<br><br>
+&#955;<sub>max</sub> = 2.898 &#215; 10&#8315;&#179; / 25 000 = 1.16 &#215; 10&#8315;&#8311; m = <strong>116 nm</strong><br><br>
+This is in the ultraviolet. The star would appear <strong>blue-white</strong> because although the peak is in the UV, it still emits plenty of visible light at the blue end of the spectrum.
+</div>
+
+<h2>4. Stefan&#8211;Boltzmann Law</h2>
+
+<div class="definition">
+    <strong>Stefan&#8211;Boltzmann law:</strong> The total luminosity of a star (modelled as a black body) is proportional to the fourth power of its surface temperature and to its surface area.
+</div>
+
+<div class="equation">L = 4&#960;r&#178;&#963;T&#8308;</div>
+
+<p>where:</p>
+<ul>
+    <li><strong>L</strong> = luminosity (W)</li>
+    <li><strong>r</strong> = radius of the star (m)</li>
+    <li><strong>&#963;</strong> = Stefan&#8211;Boltzmann constant = 5.67 &#215; 10&#8315;&#8312; W m&#8315;&#178; K&#8315;&#8308;</li>
+    <li><strong>T</strong> = surface temperature (K)</li>
+</ul>
+
+<p>The T&#8308; dependence means that a small increase in temperature leads to a dramatic increase in luminosity. Doubling the temperature increases the luminosity by a factor of 2&#8308; = 16.</p>
+
+<div class="worked-example">
+A red giant has surface temperature 3500 K and luminosity 400 L&#9737;. Estimate its radius in terms of solar radii. (Sun: T = 5800 K, R&#9737; = 6.96 &#215; 10&#8312; m)<br><br>
+Using L = 4&#960;r&#178;&#963;T&#8308;, the ratio of luminosities gives:<br>
+L<sub>giant</sub>/L&#9737; = (r<sub>giant</sub>/R&#9737;)&#178; &#215; (T<sub>giant</sub>/T&#9737;)&#8308;<br>
+400 = (r<sub>giant</sub>/R&#9737;)&#178; &#215; (3500/5800)&#8308;<br>
+400 = (r<sub>giant</sub>/R&#9737;)&#178; &#215; 0.1327<br>
+(r<sub>giant</sub>/R&#9737;)&#178; = 400/0.1327 = 3014<br>
+r<sub>giant</sub>/R&#9737; = &#8730;3014 = <strong>55 R&#9737;</strong><br><br>
+The red giant is 55 times larger than the Sun, which explains why it appears in the upper right of the HR diagram (cool but very luminous due to its large surface area).
+</div>
+
+<div class="exam-tip">
+    You can combine Wien's law and Stefan&#8211;Boltzmann law to determine both the temperature and radius of a star from its spectrum and luminosity. First use Wien's law with the peak wavelength to find T, then use Stefan-Boltzmann to find r.
+</div>
+
+<h2>5. The inverse square law</h2>
+
+<div class="definition">
+    <strong>Intensity</strong> — The power received per unit area, at right angles to the radiation. Its unit is W m⁻².
+</div>
+
+<p>At a distance R, the star's luminosity P has spread over a sphere of area 4πR², so <strong>I = P/(4πR²)</strong>.</p>
+
+<ul>
+    <li>Twice as far away: a quarter of the intensity.</li>
+    <li>Three times as far away: a ninth of the intensity.</li>
+</ul>
+
+<h2>6. Putting the laws together</h2>
+
+<table>
+    <tr><th>To find</th><th>Measure or use</th></tr>
+    <tr><td><strong>Temperature</strong></td><td>Peak wavelength, with λmax = W/T</td></tr>
+    <tr><td><strong>Luminosity</strong></td><td>Intensity at Earth and distance, with P = 4πR²I</td></tr>
+    <tr><td><strong>Radius</strong></td><td>Luminosity and temperature, with P = 4πr²σT⁴</td></tr>
+    <tr><td><strong>Distance</strong></td><td>Luminosity and intensity, with R = √(P/4πI)</td></tr>
+</table>
+
+<p><strong>Example.</strong> A star has a peak wavelength of 970 nm. Its intensity at Earth is 2.0 × 10⁻⁹ W m⁻² and it is 2.4 × 10¹⁸ m away.</p>
+
+<ol>
+    <li>T = 2.90 × 10⁻³ ÷ 970 × 10⁻⁹ = <strong>2990 K</strong></li>
+    <li>P = 4π × (2.4 × 10¹⁸)² × 2.0 × 10⁻⁹ = <strong>1.4 × 10²⁹ W</strong></li>
+    <li>A = P ÷ (σT⁴) = 1.4 × 10²⁹ ÷ (5.67 × 10⁻⁸ × 2990⁴) = 3.2 × 10²² m²</li>
+    <li>r = √(A/4π) = <strong>5.0 × 10¹⁰ m</strong>, about 70 times the radius of the Sun. The star is a red giant.</li>
+</ol>
+
+<div class="exam-tip">Keep the two distances apart. The <strong>radius of the star</strong> goes in Stefan's law. The <strong>distance to the star</strong> goes in the inverse square law.</div>
+
+<h2>7. Multiwavelength astronomy</h2>
+
+<p>Different processes give out different wavelengths, so looking at one region in several ways shows more than visible light does.</p>
+
+<table>
+    <tr><th>Region</th><th>What it shows</th></tr>
+    <tr><td><strong>Radio and microwave</strong></td><td>Cool hydrogen gas, and fast electrons in magnetic fields</td></tr>
+    <tr><td><strong>Infrared</strong></td><td>Warm dust, and stars forming inside dust clouds</td></tr>
+    <tr><td><strong>Visible</strong></td><td>Ordinary stars</td></tr>
+    <tr><td><strong>Ultraviolet</strong></td><td>Very hot young stars</td></tr>
+    <tr><td><strong>X-ray and gamma</strong></td><td>Gas at millions of kelvin, for example falling towards a black hole</td></tr>
+</table>
+
+<p>The Earth's atmosphere absorbs most X-rays, ultraviolet and much infrared, so many of these telescopes are in space.</p>
+
+</div>
+</body>
+</html>

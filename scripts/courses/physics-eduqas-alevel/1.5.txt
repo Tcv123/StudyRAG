@@ -1,0 +1,28 @@
+a An angle of 60° is how many radians? || π/3 || π/6 || π/2 || 2π/3
+a A wheel turns 8.0 times each second. What is its angular velocity? || 50 rad s⁻¹ || 8.0 rad s⁻¹ || 25 rad s⁻¹ || 0.79 rad s⁻¹
+a A 0.30 kg bung moves in a circle of radius 0.70 m at 4.0 rad s⁻¹. What is the centripetal force? || 3.4 N || 0.84 N || 1.2 N || 4.8 N
+a The speed of a body in a circle doubles and the radius stays the same. What happens to the centripetal force? || It becomes four times larger || It becomes twice as large || It stays the same || It becomes half as large
+r A 60 kg person stands on the equator, where the radius is 6.4 × 10⁶ m. How much smaller is the contact force than their weight because of the Earth's rotation? || 2.0 N || 0.034 N || 12 N || 588 N
+r A ball on a string moves in a vertical circle at constant speed. Where is the tension greatest? || At the bottom, where it exceeds the weight || At the top, where the weight adds to it || At the sides, where the weight has no effect || Nowhere, as it is the same all the way round
+r Two coins sit on a turntable at 5 cm and 10 cm from the centre. As the speed rises, which slides first and why? || The outer one, as it needs more force || The inner one, as it needs more force || The outer one, as its angular velocity is greater || Both together, as ω is the same
+r A car of mass 900 kg goes over a hump of radius 40 m. At what speed does it just leave the road? || 20 m s⁻¹ || 14 m s⁻¹ || 28 m s⁻¹ || 390 m s⁻¹
+r A 0.10 kg mass on a string of breaking force 25 N moves in a horizontal circle of radius 0.50 m. What is the greatest angular velocity? || 22 rad s⁻¹ || 11 rad s⁻¹ || 500 rad s⁻¹ || 35 rad s⁻¹
+r Which quantity is constant for a body moving in a circle at constant speed? || Kinetic energy || Velocity || Acceleration || Momentum
+r A geared pair of wheels touch at their rims without slipping. Wheel P has twice the radius of wheel Q. How do they compare? || Q has twice the angular velocity of P || Q has half the angular velocity of P || Q has twice the rim speed of P || Both have the same angular velocity
+wg 2 Define the radian. || The angle at the centre of a circle made by an arc; whose length is equal to the radius of the circle
+wg 2 Explain why a body moving in a circle at constant speed is accelerating. || Velocity is a vector and its direction keeps changing; A change in velocity means there is an acceleration, which points towards the centre
+wa 4 A 0.25 kg ball on a string of length 0.80 m moves in a vertical circle. Its speed at the bottom is 5.0 m s⁻¹. Calculate the tension at the bottom. || Centripetal force = mv²/r = 0.25 × 5.0² ÷ 0.80 = 7.8 N; At the bottom T − mg = mv²/r; T = 7.8 + 0.25 × 9.81; T = 10 N
+wa 3 A satellite dish turns through 0.90 rad in 45 s. A bolt is 1.6 m from the axis. Calculate the angular velocity and the speed of the bolt. || ω = 0.90 ÷ 45 = 0.020 rad s⁻¹; v = ωr = 0.020 × 1.6; v = 0.032 m s⁻¹
+wa 4 A mass on a string moves in a horizontal circle so that the string makes an angle θ with the vertical. Explain what provides the centripetal force and show that tan θ = v²/(rg). || The horizontal component of the tension, T sin θ, provides the centripetal force; T sin θ = mv²/r; Vertically the forces balance, T cos θ = mg; Dividing gives tan θ = v²/(rg)
+wr 6 Discuss the forces on a car as it goes round a level bend. Explain what provides the centripetal force, what happens if the car goes too fast, and how the greatest safe speed depends on the radius and the mass of the car. || The car needs a resultant force towards the centre of the bend; Friction between the tyres and the road provides it; The force needed is mv²/r, so it rises with the square of the speed; If friction cannot supply it the car skids in a wider path; Largest friction is roughly proportional to the weight, so μmg = mv²/r and the mass cancels; The greatest safe speed rises with the square root of the radius and falls on a wet or icy road
+wr 6 Describe an experiment with a rubber bung whirled on a string to test F = mω²r. Include the measurements, the graph and the main uncertainty. || Pass the string through a glass or plastic tube and hang a known weight from the lower end; The hanging weight provides the tension, which is close to the centripetal force; Keep the radius constant with a marker on the string just below the tube; Time 20 revolutions to find the period and then ω = 2π/T; Repeat for different weights and plot F against ω², which should be a straight line through the origin with gradient mr; The main uncertainty is keeping the radius steady and the string is not quite horizontal
+c Convert degrees to radians. ~~ Multiply by π/180.
+c How many radians are there in one full circle? ~~ 2π
+c What is the equation for centripetal acceleration in terms of ω? ~~ a = ω²r
+c Why does the centripetal force do no work? ~~ It is always at right angles to the velocity.
+c What happens to a body if the centripetal force disappears? ~~ It carries on in a straight line along the tangent.
+c What is the equation for centripetal force in terms of ω? ~~ F = mω²r
+c What provides the centripetal force on a mass whirled on a string? ~~ The tension in the string.
+c At the top of a vertical circle, which forces point to the centre? ~~ Both the weight and the tension (or contact force).
+c Two points on a rotating disc are at different radii. What is the same for both? ~~ Their angular velocity, period and frequency.
+c What does "centripetal" mean? ~~ Towards the centre of the circle.

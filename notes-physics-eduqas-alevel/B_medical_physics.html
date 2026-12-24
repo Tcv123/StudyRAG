@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas B — Medical Physics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>B Medical Physics</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3 option (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is <strong>Option B</strong> in <strong>Component 3, Section B</strong>. You study only one of the four options. You need X-rays, ultrasound, magnetic resonance imaging, the use of radioactive tracers, and the effects of radiation on the body.</p>
+
+<h2>1. X-ray imaging</h2>
+<h3>Producing X-rays</h3>
+<p>In an X-ray tube, electrons are released from a heated filament and accelerated through a high p.d. to a tungsten anode. They stop suddenly. About 1% of their energy becomes X-rays and the rest becomes heat.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 312" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="X-ray spectrum from a tungsten anode" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar11k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar11b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar11r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar11g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar11o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="300.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">X-ray spectrum from a tungsten anode</text>
+<line x1="70.0" y1="270.0" x2="560.0" y2="270.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar11k)"/><line x1="70.0" y1="270.0" x2="70.0" y2="40.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar11k)"/><text x="315.0" y="302" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">Photon energy / keV</text><text x="36" y="155.0" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,36,155.0)">Intensity</text><polyline points="93.5,267.3 94.7,266.9 95.8,266.5 97.0,266.0 98.2,265.4 99.4,264.9 100.5,264.3 101.7,263.6 102.9,262.9 104.1,262.2 105.2,261.4 106.4,260.5 107.6,259.6 108.8,258.7 110.0,257.7 111.1,256.7 112.3,255.6 113.5,254.5 114.7,253.3 115.8,252.1 117.0,250.8 118.2,249.4 119.3,248.1 120.5,246.6 121.7,245.2 122.9,243.6 124.1,242.1 125.2,240.4 126.4,238.8 127.6,237.1 128.8,235.3 129.9,233.5 131.1,231.7 132.3,229.9 133.4,228.0 134.6,226.0 135.8,224.1 137.0,222.1 138.1,220.0 139.3,218.0 140.5,215.9 141.7,213.8 142.8,211.7 144.0,209.5 145.2,207.4 146.4,205.2 147.6,203.0 148.7,200.8 149.9,198.6 151.1,196.4 152.2,194.3 153.4,192.1 154.6,189.9 155.8,187.7 156.9,185.5 158.1,183.4 159.3,181.2 160.5,179.1 161.7,177.0 162.8,174.9 164.0,172.9 165.2,170.8 166.3,168.9 167.5,166.9 168.7,165.0 169.9,163.1 171.1,161.2 172.2,159.4 173.4,157.6 174.6,155.9 175.8,154.2 176.9,152.6 178.1,151.0 179.3,149.5 180.4,148.0 181.6,146.6 182.8,145.2 184.0,143.9 185.1,142.7 186.3,141.5 187.5,140.3 188.7,139.2 189.9,138.2 191.0,137.2 192.2,136.3 193.4,135.4 194.6,134.6 195.7,133.9 196.9,133.2 198.1,132.5 199.2,131.9 200.4,131.4 201.6,130.9 202.8,130.5 203.9,130.1 205.1,129.8 206.3,129.5 207.5,129.3 208.7,129.1 209.8,129.0 211.0,128.9 212.2,128.9 213.3,128.9 214.5,128.9 215.7,129.0 216.9,129.1 218.1,129.3 219.2,129.5 220.4,129.7 221.6,129.9 222.8,130.2 223.9,130.5 225.1,130.9 226.3,131.3 227.5,131.7 228.6,132.1 229.8,132.5 231.0,133.0 232.1,133.5 233.3,134.0 234.5,134.6 235.7,135.1 236.8,135.7 238.0,136.3 239.2,136.8 240.4,137.5 241.5,138.1 242.7,138.7 243.9,139.4 245.1,140.0 246.2,140.7 247.4,141.4 248.6,142.0 249.8,142.7 251.0,143.4 252.1,144.1 253.3,144.8 254.5,145.5 255.7,146.3 256.8,147.0 258.0,147.7 259.2,148.5 260.4,149.2 261.5,149.9 262.7,150.7 263.9,151.4 265.0,152.2 266.2,152.9 267.4,153.7 268.6,154.4 269.8,155.2 270.9,155.9 272.1,156.7 273.3,157.4 274.4,158.2 275.6,159.0 276.8,159.7 278.0,160.5 279.1,161.2 280.3,162.0 281.5,162.8 282.7,163.5 283.9,164.3 285.0,165.1 286.2,165.8 287.4,166.6 288.6,167.3 289.7,168.1 290.9,168.9 292.1,169.6 293.2,170.4 294.4,171.2 295.6,171.9 296.8,172.7 297.9,173.5 299.1,174.2 300.3,175.0 301.5,175.8 302.6,176.5 303.8,177.3 305.0,178.1 306.2,178.8 307.4,179.6 308.5,180.4 309.7,181.1 310.9,181.9 312.1,182.7 313.2,183.4 314.4,184.2 315.6,185.0 316.8,185.7 317.9,186.5 319.1,187.3 320.3,188.0 321.5,188.8 322.6,189.6 323.8,190.3 325.0,191.1 326.2,191.9 327.3,192.6 328.5,193.4 329.7,194.2 330.9,194.9 332.0,195.7 333.2,196.4 334.4,197.2 335.5,197.9 336.7,198.6 337.9,199.0 339.1,198.7 340.2,196.7 341.4,191.7 342.6,181.6 343.8,165.1 344.9,142.8 346.1,118.4 347.3,98.2 348.5,88.9 349.6,94.1 350.8,112.1 352.0,137.3 353.2,162.6 354.3,183.1 355.5,197.2 356.7,205.6 357.9,210.1 359.1,212.5 360.2,213.8 361.4,214.8 362.6,215.6 363.8,216.4 364.9,217.1 366.1,217.9 367.3,218.7 368.4,219.4 369.6,220.2 370.8,221.0 372.0,221.7 373.2,222.5 374.3,223.1 375.5,223.6 376.7,223.6 377.9,222.6 379.0,219.7 380.2,214.0 381.4,205.2 382.6,194.1 383.7,183.0 384.9,175.4 386.1,174.1 387.2,179.7 388.4,190.6 389.6,203.6 390.8,215.5 392.0,224.6 393.1,230.6 394.3,234.2 395.5,236.3 396.6,237.6 397.8,238.5 399.0,239.3 400.2,240.1 401.3,240.9 402.5,241.7 403.7,242.4 404.9,243.2 406.1,244.0 407.2,244.7 408.4,245.5 409.6,246.2 410.8,247.0 411.9,247.8 413.1,248.5 414.3,249.3 415.4,250.1 416.6,250.8 417.8,251.6 419.0,252.4 420.1,253.1 421.3,253.9 422.5,254.7 423.7,255.4 424.9,256.2 426.0,257.0 427.2,257.7 428.4,258.5 429.6,259.3 430.7,260.0 431.9,260.8 433.1,261.6 434.2,262.3 435.4,263.1 436.6,263.9 437.8,264.6 438.9,265.4 440.1,266.2 441.3,266.9 442.5,267.7 443.7,268.5 444.8,269.2 446.0,270.0" fill="none" stroke="#1a73e8" stroke-width="2"/><polyline points="93.5,268.5 94.7,268.3 95.8,268.1 97.0,267.8 98.2,267.5 99.4,267.2 100.5,266.9 101.7,266.5 102.9,266.1 104.1,265.7 105.2,265.3 106.4,264.9 107.6,264.4 108.8,263.9 110.0,263.4 111.1,262.8 112.3,262.2 113.5,261.6 114.7,261.0 115.8,260.4 117.0,259.7 118.2,259.0 119.3,258.3 120.5,257.5 121.7,256.8 122.9,256.0 124.1,255.2 125.2,254.3 126.4,253.5 127.6,252.6 128.8,251.7 129.9,250.8 131.1,249.9 132.3,248.9 133.4,248.0 134.6,247.0 135.8,246.0 137.0,245.0 138.1,244.0 139.3,242.9 140.5,241.9 141.7,240.9 142.8,239.8 144.0,238.8 145.2,237.7 146.4,236.6 147.6,235.6 148.7,234.5 149.9,233.5 151.1,232.4 152.2,231.4 153.4,230.3 154.6,229.3 155.8,228.3 156.9,227.2 158.1,226.2 159.3,225.2 160.5,224.3 161.7,223.3 162.8,222.4 164.0,221.4 165.2,220.5 166.3,219.6 167.5,218.8 168.7,217.9 169.9,217.1 171.1,216.3 172.2,215.5 173.4,214.8 174.6,214.1 175.8,213.4 176.9,212.7 178.1,212.1 179.3,211.5 180.4,210.9 181.6,210.4 182.8,209.8 184.0,209.4 185.1,208.9 186.3,208.5 187.5,208.1 188.7,207.7 189.9,207.4 191.0,207.1 192.2,206.9 193.4,206.6 194.6,206.4 195.7,206.2 196.9,206.1 198.1,206.0 199.2,205.9 200.4,205.8 201.6,205.8 202.8,205.8 203.9,205.8 205.1,205.9 206.3,206.0 207.5,206.1 208.7,206.2 209.8,206.3 211.0,206.5 212.2,206.7 213.3,206.9 214.5,207.2 215.7,207.4 216.9,207.7 218.1,208.0 219.2,208.3 220.4,208.6 221.6,209.0 222.8,209.3 223.9,209.7 225.1,210.1 226.3,210.5 227.5,210.9 228.6,211.3 229.8,211.7 231.0,212.2 232.1,212.6 233.3,213.1 234.5,213.6 235.7,214.0 236.8,214.5 238.0,215.0 239.2,215.5 240.4,216.0 241.5,216.5 242.7,217.1 243.9,217.6 245.1,218.1 246.2,218.7 247.4,219.2 248.6,219.7 249.8,220.3 251.0,220.8 252.1,221.4 253.3,221.9 254.5,222.5 255.7,223.0 256.8,223.6 258.0,224.1 259.2,224.7 260.4,225.3 261.5,225.8 262.7,226.4 263.9,227.0 265.0,227.5 266.2,228.1 267.4,228.7 268.6,229.2 269.8,229.8 270.9,230.4 272.1,230.9 273.3,231.5 274.4,232.1 275.6,232.7 276.8,233.2 278.0,233.8 279.1,234.4 280.3,235.0 281.5,235.5 282.7,236.1 283.9,236.7 285.0,237.3 286.2,237.8 287.4,238.4 288.6,239.0 289.7,239.5 290.9,240.1 292.1,240.7 293.2,241.3 294.4,241.8 295.6,242.4 296.8,243.0 297.9,243.6 299.1,244.1 300.3,244.7 301.5,245.3 302.6,245.9 303.8,246.4 305.0,247.0 306.2,247.6 307.4,248.2 308.5,248.7 309.7,249.3 310.9,249.9 312.1,250.5 313.2,251.0 314.4,251.6 315.6,252.2 316.8,252.8 317.9,253.3 319.1,253.9 320.3,254.5 321.5,255.1 322.6,255.6 323.8,256.2 325.0,256.8 326.2,257.4 327.3,257.9 328.5,258.5 329.7,259.1 330.9,259.7 332.0,260.2 333.2,260.8 334.4,261.4 335.5,262.0 336.7,262.5 337.9,263.1 339.1,263.7 340.2,264.3 341.4,264.8 342.6,265.4 343.8,266.0 344.9,266.6 346.1,267.1 347.3,267.7 348.5,268.3 349.6,268.9 350.8,269.4 352.0,270.0" fill="none" stroke="#D97706" stroke-width="2"/><text x="347.3" y="74" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">characteristic lines</text><text x="234.5" y="120" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="600">80 kV</text><text x="196.9" y="194" text-anchor="middle" font-family="system-ui" font-size="11" fill="#D97706" font-weight="600">60 kV</text><text x="436.6" y="230" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">maximum</text><text x="436.6" y="242" text-anchor="start" font-family="system-ui" font-size="10" fill="#1a1a2e">photon energy</text><line x1="464.8" y1="248.0" x2="448.4" y2="267.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar11k)"/><line x1="164.0" y1="270.0" x2="164.0" y2="275.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="164.0" y="287" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">20</text><line x1="258.0" y1="270.0" x2="258.0" y2="275.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="258.0" y="287" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">40</text><line x1="352.0" y1="270.0" x2="352.0" y2="275.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="352.0" y="287" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">60</text><line x1="446.0" y1="270.0" x2="446.0" y2="275.0" stroke="#1a1a2e" stroke-width="1.5"/><text x="446.0" y="287" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">80</text>
+</svg><p style="font-size:0.9rem;color:#475569;">At 60 kV the electrons do not have enough energy to produce the tungsten lines shown.</p></div>
+<ul>
+  <li><strong>Continuous spectrum:</strong> electrons slow down by different amounts when they pass near nuclei, so photons of many energies are produced.</li>
+  <li><strong>Characteristic lines:</strong> an incoming electron knocks out an inner electron from a tungsten atom. An outer electron drops into the space and emits a photon with a definite energy. The lines depend only on the anode material.</li>
+  <li><strong>Maximum photon energy:</strong> one electron gives all its kinetic energy to one photon.</li>
+</ul>
+<div class="equation">E<sub>max</sub> = eV&emsp;&emsp;&emsp;&emsp;λ<sub>min</sub> = hc / (eV)</div>
+<div class="worked-example"><strong>Worked example:</strong> A tube works at 80 kV. E<sub>max</sub> = 80 keV = 1.28 × 10<sup>−14</sup> J. λ<sub>min</sub> = 6.63 × 10<sup>−34</sup> × 3.00 × 10<sup>8</sup> ÷ 1.28 × 10<sup>−14</sup> = <strong>1.6 × 10<sup>−11</sup> m</strong>.</div>
+<h3>The rotating-anode tube</h3>
+<ul>
+  <li>The anode <strong>rotates</strong> at about 3000 revolutions per minute, so the heat is spread over a ring and the anode does not melt.</li>
+  <li>The target surface is <strong>bevelled</strong> (at an angle). A large area is heated, but the source seen from the patient is small, so the image is sharp.</li>
+  <li>The tube is evacuated so the electrons do not hit gas atoms. It is surrounded by lead with a window for the beam.</li>
+</ul>
+<h3>Controlling the beam</h3>
+<table>
+  <tr><th>To change</th><th>Do this</th><th>Effect</th></tr>
+  <tr><td>Intensity</td><td>Increase the tube current (hotter filament)</td><td>More electrons each second, so more photons. Energies stay the same</td></tr>
+  <tr><td>Intensity and energy</td><td>Increase the tube voltage</td><td>More photons, a higher maximum energy, and new lines may appear</td></tr>
+  <tr><td>Low-energy photons</td><td>Put an aluminium filter in the beam</td><td>Removes photons that would only be absorbed by the skin, so the patient's dose is lower</td></tr>
+  <tr><td>Sharpness</td><td>Small source, patient close to the detector and far from the tube, patient still, a lead grid to stop scattered X-rays</td><td>Less blur</td></tr>
+  <tr><td>Contrast</td><td>Choose a suitable tube voltage; use a contrast medium</td><td>Bigger difference between tissues</td></tr>
+  <tr><td>Dose</td><td>Short exposure, small beam area, intensifying screens or a flat panel detector</td><td>Less harm</td></tr>
+</table>
+<h3>Attenuation</h3>
+<div class="equation">I = I<sub>0</sub> e<sup>−μx</sup>&emsp;&emsp;&emsp;&emsp;μ<sub>m</sub> = μ / ρ</div>
+<p>μ is the <strong>linear attenuation coefficient</strong> (m<sup>−1</sup>) and μ<sub>m</sub> is the <strong>mass attenuation coefficient</strong> (m<sup>2</sup> kg<sup>−1</sup>). Both depend on the photon energy and the material.</p>
+<div class="definition"><strong>Half-value thickness:</strong> the thickness of material that reduces the intensity of the beam to half. x<sub>½</sub> = ln 2 / μ.</div>
+<div class="worked-example"><strong>Worked example:</strong> For 60 keV X-rays in bone, μ = 60 m<sup>−1</sup>. x<sub>½</sub> = 0.693 ÷ 60 = <strong>0.012 m</strong>. After 30 mm of bone, I/I<sub>0</sub> = e<sup>−60 × 0.030</sup> = <strong>0.17</strong>.</div>
+<p>Bone has a high proton number and a high density, so it absorbs far more than soft tissue. This gives good contrast. Soft tissues have similar values of μ, so they are hard to tell apart.</p>
+<div class="definition"><strong>Contrast medium:</strong> a substance with a high proton number, such as barium, that absorbs X-rays strongly. A <strong>barium meal</strong> is swallowed so that the outline of the stomach or gut shows up.</div>
+<h3>Detecting the image</h3>
+<p><strong>Flat panel detector.</strong> X-rays hit a <strong>scintillator</strong> (such as caesium iodide), which gives out light. <strong>Photodiode pixels</strong> turn the light into charge. The charge is read electronically, row by row, to make a digital image.</p>
+<p>Compared with photographic film, it needs a <strong>lower dose</strong>, gives an image at once, can be stored, copied and enhanced by computer, and needs no chemicals.</p>
+<p><strong>Intensifying screen.</strong> Film detects X-rays poorly. Sheets of fluorescent material on both sides of the film give out many light photons for each X-ray photon, and these expose the film. The exposure time and the dose are much lower.</p>
+<p><strong>Fluoroscopic image intensifier.</strong> Used for moving images. X-rays hit a fluorescent screen, and the light releases electrons from a photocathode. The electrons are accelerated and focused on to a smaller screen, which gives a much brighter image. The dose is lower for an examination that lasts several minutes.</p>
+<h3>The CT scanner</h3>
+<ol>
+  <li>The patient lies in a ring. An <strong>X-ray tube moves around</strong> the patient and sends out a <strong>narrow, monochromatic beam</strong>.</li>
+  <li>An <strong>array of detectors</strong> on the other side measures the intensity from many angles.</li>
+  <li>A <strong>computer</strong> works out how much each small part of the slice absorbs, and draws a cross-section. Many slices make a three-dimensional image.</li>
+</ol>
+<p>Compared with an ordinary X-ray image, CT shows soft tissues well and nothing overlaps. But the <strong>dose is much higher</strong> and it costs more. Compared with MR, CT is quicker, cheaper and better for bone, but it uses ionising radiation.</p>
+
+<h3>X-rays for treatment and for pictures</h3>
+
+<table>
+    <tr><th></th><th>Diagnosis</th><th>Therapy</th></tr>
+    <tr><td><strong>Tube p.d.</strong></td><td>About 30 to 100 kV</td><td>Several MV</td></tr>
+    <tr><td><strong>Photon energy</strong></td><td>Low, so that tissues absorb by different amounts</td><td>High, to kill cancer cells deep in the body</td></tr>
+    <tr><td><strong>Aim</strong></td><td>Contrast with the lowest dose</td><td>A large dose in the tumour, a small dose elsewhere</td></tr>
+</table>
+
+<ul>
+    <li><strong>Attenuation:</strong> I = I₀e^(−μx). μ is larger for bone than for soft tissue, which gives contrast.</li>
+    <li><strong>Fluoroscopy</strong> gives moving pictures, using an image intensifier so that the dose rate can be low.</li>
+    <li><strong>Digital detectors</strong> need a smaller dose than film and give a picture at once.</li>
+    <li><strong>Radiotherapy</strong> aims beams from several directions that cross at the tumour.</li>
+</ul>
+
+<div class="exam-tip">The power in the beam is only about 1% of the electrical power. Nearly all the rest heats the target.</div>
+
+<h2>2. Ultrasound imaging</h2>
+<div class="definition"><strong>Ultrasound:</strong> sound with a frequency above 20 kHz. Medical imaging uses about 1 to 15 MHz.</div>
+<h3>Making and detecting it</h3>
+<p>A <strong>piezoelectric crystal</strong> changes shape when a potential difference is applied, and produces a potential difference when it is squeezed. A short alternating p.d. at the crystal's <strong>resonant frequency</strong> makes it vibrate and send out a pulse. When the echo comes back the crystal vibrates and makes a p.d. that can be recorded.</p>
+<ul>
+  <li>The crystal is half a wavelength thick so that it resonates.</li>
+  <li><strong>Backing material</strong> damps the vibration quickly, so the pulses are short. Short pulses give better resolution along the beam.</li>
+  <li>The same crystal sends and receives. The gap between pulses must be long enough for echoes to return.</li>
+</ul>
+<h3>Acoustic impedance</h3>
+<div class="equation">Z = ρc</div>
+<p>Z is the <strong>acoustic impedance</strong> in kg m<sup>−2</sup> s<sup>−1</sup>, ρ is the density of the medium and c is the speed of sound in it. At a boundary between two media:</p>
+<div class="equation">I<sub>r</sub> / I<sub>i</sub> = [ (Z<sub>2</sub> − Z<sub>1</sub>) / (Z<sub>2</sub> + Z<sub>1</sub>) ]<sup>2</sup></div>
+<div class="worked-example"><strong>Worked example:</strong> Muscle has Z = 1.70 × 10<sup>6</sup> and bone has Z = 6.40 × 10<sup>6</sup> kg m<sup>−2</sup> s<sup>−1</sup>. I<sub>r</sub>/I<sub>i</sub> = (4.70 ÷ 8.10)<sup>2</sup> = <strong>0.34</strong>, so 34% is reflected.</div>
+<div class="worked-example"><strong>Worked example:</strong> Air has Z = 430 and skin has Z = 1.6 × 10<sup>6</sup> kg m<sup>−2</sup> s<sup>−1</sup>. I<sub>r</sub>/I<sub>i</sub> = 0.999. Almost all of the ultrasound is reflected and none gets into the body. A <strong>coupling gel</strong> with nearly the same Z as skin removes the air, so nearly all of it is transmitted.</div>
+<div class="definition"><strong>Attenuation:</strong> the loss of intensity as the wave travels, because energy is absorbed and scattered. It is greater at higher frequencies.</div>
+<p>A higher frequency has a shorter wavelength and gives a <strong>better resolution</strong>, but it is attenuated more and does not go as deep. A lower frequency is used for deep organs.</p>
+<h3>A-scan and B-scan</h3>
+<table>
+  <tr><th>A-scan (amplitude)</th><th>B-scan (brightness)</th></tr>
+  <tr><td>Echo strength is plotted against time</td><td>Echo strength is shown as the brightness of a dot</td></tr>
+  <tr><td>One transducer, one direction</td><td>A row of transducers, or one that is moved, builds up a two-dimensional image</td></tr>
+  <tr><td>Used to measure depth, for example the length of an eyeball</td><td>Used to see a fetus, the heart or other organs</td></tr>
+</table>
+<div class="worked-example"><strong>Worked example:</strong> In an A-scan of an eye the echoes from the front and back of the lens are 4.8 μs apart. The speed of sound in the lens is 1640 m s<sup>−1</sup>. The pulse crosses the lens twice, so thickness = ½ × 1640 × 4.8 × 10<sup>−6</sup> = 3.9 × 10<sup>−3</sup> m = <strong>3.9 mm</strong>.</div>
+<p><strong>Advantages:</strong> no ionising radiation and no known harm, real-time moving images, good for soft tissue, cheap and portable. <strong>Disadvantages:</strong> cannot pass through bone or gas (so no use for the lungs), resolution is poorer than an X-ray image, and the operator needs skill.</p>
+
+<h3>Doppler ultrasound: blood flow</h3>
+
+<p>Ultrasound reflected from moving blood cells changes in frequency.</p>
+
+<p><strong>Δf/f₀ = 2v cos θ ÷ c</strong></p>
+
+<ul>
+    <li>v is the speed of the blood and c is the speed of ultrasound in tissue.</li>
+    <li>θ is the angle between the beam and the direction of flow.</li>
+    <li>The <strong>2</strong> is there because the shift happens twice: once when the cells receive the wave and once when they reflect it.</li>
+</ul>
+
+<p><strong>Example.</strong> f₀ = 5.0 MHz, Δf = 1.5 kHz, θ = 60° and c = 1540 m s⁻¹.</p>
+
+<p>v = 1540 × 1500 ÷ (2 × 5.0 × 10⁶ × cos 60°) = <strong>0.46 m s⁻¹</strong></p>
+
+<h2>3. Magnetic resonance (MR) scanner</h2>
+<ol>
+  <li>The patient lies inside a <strong>superconducting magnet</strong>, which makes a very strong uniform magnetic field.</li>
+  <li>Hydrogen nuclei (single protons) in the body have a property called spin. They line up with the field. Most are parallel to it.</li>
+  <li>The protons <strong>precess</strong> (wobble) about the field lines at a frequency that depends on the field strength.</li>
+  <li><strong>Gradient coils</strong> add a field that changes from place to place. Only protons in one thin slice precess at the chosen frequency, so the slice can be selected.</li>
+  <li>Short pulses of <strong>radio frequency (RF)</strong> at this precession frequency excite the protons, and they flip into the higher energy spin state.</li>
+  <li>When the pulse ends the protons <strong>de-excite</strong> and give out RF signals.</li>
+  <li>Coils detect the signals. A computer uses their strength, frequency and timing to build an image of the slice, and moves on to the next small region.</li>
+</ol>
+<p><strong>Advantages:</strong> no ionising radiation, excellent contrast between soft tissues such as brain and muscle, and images in any plane. <strong>Disadvantages:</strong> very expensive, slow and noisy, uncomfortable for people who fear small spaces, poor for bone, and dangerous for people with pacemakers or some metal implants.</p>
+
+<h3>The Larmor frequency</h3>
+
+<p>Protons precess at the <strong>Larmor frequency</strong>: <strong>f = 42.6 × 10⁶ B</strong>.</p>
+
+<p>In a 1.5 T scanner, f = 42.6 × 10⁶ × 1.5 = <strong>64 MHz</strong>. This is a radio frequency, and its photons have far too little energy to ionise.</p>
+
+<ol>
+    <li>A pulse at exactly this frequency makes the protons <strong>resonate</strong> and flip.</li>
+    <li>After the pulse they return to their first state. The time this takes is the <strong>relaxation time</strong>.</li>
+    <li>Relaxation times are different in different tissues, which gives <strong>contrast</strong>.</li>
+    <li><strong>Gradient coils</strong> make B slightly different at each place, so the frequency tells the computer <strong>where</strong> the signal came from.</li>
+</ol>
+
+<h2>4. Radiation and the body</h2>
+
+<p>Ionising radiation can break chemical bonds in cells and damage DNA.</p>
+
+<ul>
+    <li><strong>Large doses</strong> kill cells quickly and cause burns and radiation sickness.</li>
+    <li><strong>Small doses</strong> may cause a change in DNA that leads to cancer years later.</li>
+</ul>
+
+<p>Alpha radiation does the most damage inside the body, because it is very ionising. From outside, it is stopped by the skin.</p>
+
+<div class="definition">
+    <strong>Absorbed dose (D)</strong> — Energy absorbed per kilogram. Unit: gray (Gy), 1 Gy = 1 J kg⁻¹.
+</div>
+
+<div class="definition">
+    <strong>Equivalent dose (H)</strong> — H = D × W<sub>R</sub>. It takes account of the type of radiation. Unit: sievert (Sv).
+</div>
+
+<div class="definition">
+    <strong>Effective dose (E)</strong> — E = Σ H × W<sub>T</sub>. It takes account of which tissues were hit. Unit: sievert (Sv).
+</div>
+
+<table>
+    <tr><th>Radiation</th><th>Radiation weighting factor, W<sub>R</sub></th></tr>
+    <tr><td><strong>X-rays, gamma, beta</strong></td><td>1</td></tr>
+    <tr><td><strong>Alpha</strong></td><td>20</td></tr>
+</table>
+
+<p><strong>Example.</strong> A 0.80 kg organ absorbs 0.040 J of alpha radiation. Its tissue weighting factor is 0.12.</p>
+
+<ol>
+    <li>D = 0.040 ÷ 0.80 = <strong>0.050 Gy</strong></li>
+    <li>H = 0.050 × 20 = <strong>1.0 Sv</strong></li>
+    <li>E = 1.0 × 0.12 = <strong>0.12 Sv</strong></li>
+</ol>
+
+<div class="exam-tip">Watch the units. Absorbed dose is in gray. The other two are in sievert.</div>
+
+<h2>5. Radionuclide imaging</h2>
+<div class="definition"><strong>Tracer:</strong> a radioactive substance put into the body and followed from outside. It is joined to a compound that collects in one organ.</div>
+<p>A good tracer emits only gamma radiation (which escapes from the body and ionises little), has a half-life long enough for the scan but no longer, and has a gamma energy that the detector handles well.</p>
+<table>
+  <tr><th>Nuclide</th><th>Emits</th><th>Half-life</th><th>Gamma energy</th><th>Used for</th></tr>
+  <tr><td>Technetium-99m</td><td>Gamma only</td><td>6.0 hours</td><td>140 keV</td><td>Bones, heart, brain, lungs: it can be joined to many compounds</td></tr>
+  <tr><td>Iodine-131</td><td>Beta-minus and gamma</td><td>8.0 days</td><td>360 keV</td><td>Thyroid imaging and treatment, because the thyroid takes in iodine</td></tr>
+  <tr><td>Indium-111</td><td>Gamma only</td><td>2.8 days</td><td>170 and 250 keV</td><td>Labelling white blood cells and antibodies to find infection and tumours</td></tr>
+</table>
+<h3>The molybdenum–technetium generator</h3>
+<p>Technetium-99m decays too quickly to be transported far. Hospitals receive a generator that holds <strong>molybdenum-99</strong> (half-life 66 hours), which decays to technetium-99m. Salt solution is passed through and washes out only the technetium. One generator supplies a hospital for about a week.</p>
+<h3>PET scans</h3>
+<ol>
+  <li>The patient is given a tracer that emits <strong>positrons</strong>, such as fluorine-18 joined to glucose. Active cells such as tumours take in more glucose.</li>
+  <li>Each positron soon meets an electron and they <strong>annihilate</strong>. Two gamma photons of 511 keV are made, and they travel in <strong>opposite directions</strong>.</li>
+  <li>A ring of detectors picks up both photons at almost the same time. The nucleus was on the line between the two detectors, and the small time difference helps to show where.</li>
+  <li>A computer builds up a map of activity. PET shows how the body is <strong>working</strong>, not only its structure.</li>
+</ol>
+<h3>Physical, biological and effective half-life</h3>
+<div class="definition"><strong>Physical half-life, T<sub>P</sub>:</strong> the time for half of the radioactive nuclei to decay.</div>
+<div class="definition"><strong>Biological half-life, T<sub>B</sub>:</strong> the time for the body to remove half of the substance.</div>
+<div class="definition"><strong>Effective half-life, T<sub>E</sub>:</strong> the time for the activity in the body to halve because of both processes.</div>
+<div class="equation">1/T<sub>E</sub> = 1/T<sub>B</sub> + 1/T<sub>P</sub></div>
+<div class="worked-example"><strong>Worked example:</strong> Technetium-99m has T<sub>P</sub> = 6.0 h, and one compound has T<sub>B</sub> = 24 h. 1/T<sub>E</sub> = 1/24 + 1/6.0 = 0.208, so T<sub>E</sub> = <strong>4.8 h</strong>. The effective half-life is always shorter than both of the others.</div>
+<h3>The gamma camera</h3>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 600 255" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="Gamma camera" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar12k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar12b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar12r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar12g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar12o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="300.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Gamma camera</text>
+<rect x="130" y="60" width="40" height="44" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><rect x="174" y="60" width="40" height="44" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><rect x="218" y="60" width="40" height="44" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><rect x="262" y="60" width="40" height="44" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><rect x="306" y="60" width="40" height="44" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><rect x="350" y="60" width="40" height="44" rx="4" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/><text x="405" y="86.0" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">Photomultiplier tubes</text><rect x="130" y="108" width="260" height="22" rx="4" fill="#bbf7d0" stroke="#16A34A" stroke-width="1.5"/><text x="405" y="123.0" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">Scintillator (sodium iodide)</text><rect x="130.0" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="149.4" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="168.8" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="188.2" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="207.6" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="227.0" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="246.39999999999998" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="265.79999999999995" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="285.2" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="304.6" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="324.0" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="343.4" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="362.79999999999995" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><rect x="382.2" y="134" width="8" height="34" rx="0" fill="#64748b" stroke="#475569" stroke-width="1.5"/><text x="405" y="155.0" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">Lead collimator</text><rect x="130" y="205" width="260" height="34" rx="16" fill="#fee2e2" stroke="#DC2626" stroke-width="1.5"/><text x="405" y="226" text-anchor="start" font-family="system-ui" font-size="11" fill="#1a1a2e">Patient with tracer</text><line x1="260.0" y1="212.0" x2="260.0" y2="125.0" stroke="#DC2626" stroke-width="1.6" marker-end="url(#ar12r)"/><line x1="195.0" y1="212.0" x2="144.0" y2="166.0" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#ar12r)"/><text x="120" y="192" text-anchor="end" font-family="system-ui" font-size="10" fill="#DC2626">absorbed</text><line x1="260.0" y1="58.0" x2="260.0" y2="42.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar12k)"/><text x="260" y="38" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">to computer</text>
+</svg></div>
+<ul>
+  <li>The <strong>collimator</strong> is a lead plate with thousands of parallel holes. Only photons travelling straight along the holes get through, so each point on the crystal matches one point in the patient.</li>
+  <li>The <strong>scintillator</strong> (a sodium iodide crystal) gives out a flash of light for each gamma photon.</li>
+  <li><strong>Photomultiplier tubes</strong> turn each flash into an electrical pulse. Light releases electrons from a <strong>photocathode</strong>. They are accelerated to a series of <strong>dynodes</strong>, each at a higher potential. Each electron releases several more, so a large pulse reaches the anode.</li>
+  <li>A computer uses the size of the pulses from the different tubes to work out where the flash was, and builds the image.</li>
+</ul>
+
+<h3>Why technetium-99m is a good tracer</h3>
+
+<ul>
+    <li>It gives out <strong>gamma</strong> only, which passes out of the body to the detector.</li>
+    <li>Its half-life is about <strong>6 hours</strong>: long enough for the scan, short enough to keep the dose low.</li>
+    <li>Its photon energy (140 keV) is easy to detect.</li>
+    <li>It can be joined to different chemicals that collect in different organs.</li>
+</ul>
+
+<h2>6. Comparing imaging methods</h2>
+<table>
+  <tr><th>Method</th><th>Resolution</th><th>Convenience</th><th>Safety</th></tr>
+  <tr><td>X-ray</td><td>High (about 0.1 mm); good for bone</td><td>Quick and cheap</td><td>Small dose of ionising radiation</td></tr>
+  <tr><td>CT</td><td>High (about 0.5 mm); good for bone and soft tissue</td><td>Quick, but the machine is large and expensive</td><td>High dose of ionising radiation</td></tr>
+  <tr><td>Ultrasound</td><td>Lower (about 1 mm); soft tissue</td><td>Cheap, portable, moving images</td><td>No known risk; safe for a fetus</td></tr>
+  <tr><td>MR</td><td>High (about 1 mm); excellent for soft tissue</td><td>Slow, noisy, very expensive</td><td>No ionising radiation; not for some implants</td></tr>
+  <tr><td>Gamma camera</td><td>Low (about 5 to 10 mm); shows function</td><td>Tracer must be prepared</td><td>Ionising radiation from inside the body</td></tr>
+  <tr><td>PET</td><td>Low (about 5 mm); shows function</td><td>Very expensive, tracer has a short life</td><td>Ionising radiation from inside the body</td></tr>
+  <tr><td>Endoscope</td><td>Very high, in colour</td><td>Can also take samples or treat</td><td>No radiation; small risk of damage or infection</td></tr>
+</table>
+
+
+
+</div>
+</body>
+</html>

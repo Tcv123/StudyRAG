@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.3 — D.C. Circuits</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 D.C. Circuits</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 2: Electricity and the Universe</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need the rules for current and p.d. in circuits, combined resistance, potential dividers, e.m.f. and internal resistance.</p>
+
+<h3>Two conservation laws</h3>
+
+<table>
+    <tr><th>Rule</th><th>Reason</th></tr>
+    <tr><td>The current from the source equals the sum of the currents in parallel branches</td><td>Conservation of <strong>charge</strong></td></tr>
+    <tr><td>The p.d.s across components in series add up to the supply p.d.</td><td>Conservation of <strong>energy</strong></td></tr>
+    <tr><td>The p.d.s across components in parallel are equal</td><td>Both ends are joined to the same two points</td></tr>
+</table>
+
+<h2>1. Series and Parallel Circuits</h2>
+
+<h3>Series Circuits</h3>
+<ul>
+  <li>Same current through all components: I<sub>total</sub> = I<sub>1</sub> = I<sub>2</sub> = ...</li>
+  <li>PDs add up: V<sub>total</sub> = V<sub>1</sub> + V<sub>2</sub> + ...</li>
+  <li>Resistances add: R<sub>total</sub> = R<sub>1</sub> + R<sub>2</sub> + ...</li>
+  <li>The total resistance is always greater than the largest individual resistance.</li>
+</ul>
+
+<h3>Parallel Circuits</h3>
+<ul>
+  <li>Same PD across each branch: V<sub>total</sub> = V<sub>1</sub> = V<sub>2</sub> = ...</li>
+  <li>Currents add up: I<sub>total</sub> = I<sub>1</sub> + I<sub>2</sub> + ...</li>
+  <li>Reciprocal of resistances add: 1/R<sub>total</sub> = 1/R<sub>1</sub> + 1/R<sub>2</sub> + ...</li>
+  <li>The total resistance is always less than the smallest individual resistance.</li>
+</ul>
+
+<h4>Shortcut for Two Resistors in Parallel</h4>
+<div class="equation">R<sub>total</sub> = (R<sub>1</sub> &times; R<sub>2</sub>) / (R<sub>1</sub> + R<sub>2</sub>)</div>
+<p>This "product over sum" formula only works for exactly two resistors. For more, use the reciprocal formula.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 560 280" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="280" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Series and Parallel Circuits</text>
+
+  
+  <text x="145" y="42" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="600">Series</text>
+  <line x1="40" y1="80" x2="40" y2="180" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="40" y1="80" x2="80" y2="80" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="53" y1="72" x2="53" y2="88" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="60" y1="76" x2="60" y2="84" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="56" y="68" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">+</text>
+  <line x1="80" y1="80" x2="100" y2="80" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="100" y="68" width="50" height="24" rx="3" fill="none" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="125" y="84" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">R1</text>
+  <line x1="150" y1="80" x2="180" y2="80" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="180" y="68" width="50" height="24" rx="3" fill="none" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="205" y="84" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8">R2</text>
+  <line x1="230" y1="80" x2="260" y2="80" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="260" y1="80" x2="260" y2="180" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="260" y1="180" x2="40" y2="180" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="150" y="60" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">I (same throughout)</text>
+  <text x="145" y="210" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">V = V1 + V2</text>
+  <text x="145" y="225" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">R = R1 + R2</text>
+
+  
+  <text x="420" y="42" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="600">Parallel</text>
+  <line x1="310" y1="70" x2="310" y2="200" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="310" y1="70" x2="360" y2="70" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="323" y1="62" x2="323" y2="78" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="330" y1="66" x2="330" y2="74" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="360" y1="70" x2="520" y2="70" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="310" y1="200" x2="520" y2="200" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="400" y1="70" x2="400" y2="110" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="375" y="110" width="50" height="24" rx="3" fill="none" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="400" y="126" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">R1</text>
+  <line x1="400" y1="134" x2="400" y2="200" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="400" y="165" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">I1</text>
+  <line x1="480" y1="70" x2="480" y2="110" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="455" y="110" width="50" height="24" rx="3" fill="none" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="480" y="126" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">R2</text>
+  <line x1="480" y1="134" x2="480" y2="200" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="480" y="165" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">I2</text>
+  <line x1="520" y1="70" x2="520" y2="200" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="440" y="58" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">Same V across each</text>
+  <text x="420" y="230" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">I = I1 + I2</text>
+  <text x="420" y="245" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">1/R = 1/R1 + 1/R2</text>
+</svg>
+</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A 6.0 &Omega; resistor and a 12 &Omega; resistor are connected in parallel. This combination is then connected in series with a 4.0 &Omega; resistor. Calculate the total resistance.<br><br>
+<strong>Solution:</strong><br>
+Step 1 &mdash; Parallel combination:<br>
+R<sub>parallel</sub> = (6.0 &times; 12) / (6.0 + 12) = 72 / 18 = 4.0 &Omega;<br>
+Step 2 &mdash; Series with 4.0 &Omega;:<br>
+R<sub>total</sub> = 4.0 + 4.0 = <strong>8.0 &Omega;</strong>
+</div>
+
+<h2>2. Potential Dividers</h2>
+<p>A potential divider consists of two (or more) resistors in series connected across a supply voltage. The output voltage is taken across one of the resistors.</p>
+
+<div class="equation">V<sub>out</sub> = V<sub>in</sub> &times; R<sub>2</sub> / (R<sub>1</sub> + R<sub>2</sub>)</div>
+
+<p>This formula comes directly from the fact that in a series circuit the PD across each resistor is proportional to its resistance (since V = IR and I is the same for both).</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 380 260" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="190" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Potential Divider</text>
+  <line x1="80" y1="45" x2="80" y2="230" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="80" y1="45" x2="250" y2="45" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="250" y1="45" x2="250" y2="70" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="225" y="70" width="50" height="28" rx="3" fill="none" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="250" y="88" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="600">R1</text>
+  <line x1="250" y1="98" x2="250" y2="130" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="225" y="130" width="50" height="28" rx="3" fill="none" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="250" y="148" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="600">R2</text>
+  <line x1="250" y1="158" x2="250" y2="230" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="80" y1="230" x2="250" y2="230" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="72" y1="120" x2="88" y2="120" stroke="#1a1a2e" stroke-width="2.5"/>
+  <line x1="75" y1="130" x2="85" y2="130" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="68" y="118" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">+</text>
+  <text x="68" y="134" text-anchor="end" font-family="system-ui" font-size="9" fill="#1a1a2e">-</text>
+  <text x="50" y="128" text-anchor="end" font-family="system-ui" font-size="10" fill="#1a1a2e">Vin</text>
+  <line x1="250" y1="117" x2="330" y2="117" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="250" y1="230" x2="330" y2="230" stroke="#16A34A" stroke-width="1.5"/>
+  <circle cx="330" cy="117" r="3" fill="#16A34A"/>
+  <circle cx="330" cy="230" r="3" fill="#16A34A"/>
+  <text x="345" y="178" font-family="system-ui" font-size="12" fill="#16A34A" font-weight="600">Vout</text>
+  <text x="290" y="178" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">(across R2)</text>
+  <text x="190" y="253" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Vout = Vin x R2 / (R1 + R2)</text>
+</svg>
+</div>
+
+<h3>Sensor Circuits Using Potential Dividers</h3>
+<p>Potential dividers with variable resistors (thermistors, LDRs) can be used as sensor circuits. The key is understanding which resistor V<sub>out</sub> is measured across:</p>
+
+<table>
+  <tr><th>Sensor</th><th>Condition Change</th><th>V<sub>out</sub> across sensor</th><th>V<sub>out</sub> across fixed resistor</th></tr>
+  <tr><td>NTC Thermistor</td><td>Temperature rises</td><td>Decreases (R<sub>thermistor</sub> falls)</td><td>Increases</td></tr>
+  <tr><td>NTC Thermistor</td><td>Temperature falls</td><td>Increases (R<sub>thermistor</sub> rises)</td><td>Decreases</td></tr>
+  <tr><td>LDR</td><td>Light increases</td><td>Decreases (R<sub>LDR</sub> falls)</td><td>Increases</td></tr>
+  <tr><td>LDR</td><td>Light decreases</td><td>Increases (R<sub>LDR</sub> rises)</td><td>Decreases</td></tr>
+</table>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> An LDR (resistance 2.0 k&Omega; in bright light, 50 k&Omega; in darkness) is connected in series with a 10 k&Omega; fixed resistor across a 5.0 V supply. V<sub>out</sub> is measured across the fixed resistor. Calculate V<sub>out</sub> in bright light and in darkness.<br><br>
+<strong>Solution:</strong><br>
+In bright light: R<sub>LDR</sub> = 2.0 k&Omega;<br>
+V<sub>out</sub> = 5.0 &times; 10 / (2.0 + 10) = 50 / 12 = <strong>4.2 V</strong><br><br>
+In darkness: R<sub>LDR</sub> = 50 k&Omega;<br>
+V<sub>out</sub> = 5.0 &times; 10 / (50 + 10) = 50 / 60 = <strong>0.83 V</strong><br><br>
+So V<sub>out</sub> across the fixed resistor is high in bright light and low in darkness. This could trigger an alarm system to switch on lights when it gets dark (using a comparator circuit).
+</div>
+
+<div class="exam-tip">Think carefully about which resistor V<sub>out</sub> is measured across. If V<sub>out</sub> is across the thermistor, then V<sub>out</sub> decreases when temperature increases. If V<sub>out</sub> is across the fixed resistor, V<sub>out</sub> increases. A common mistake is to assume the output always increases with the condition &mdash; it depends on which resistor you take the output across.</div>
+
+<div class="exam-tip"><strong>Exam Tip (Loading Effect):</strong> The potential divider equation only applies when no current is drawn from the output terminals. If a load (e.g. a voltmeter or another component) is connected across V<sub>out</sub>, it acts in parallel with R<sub>2</sub>, reducing the effective resistance and therefore reducing V<sub>out</sub> below the calculated value. This is called the "loading effect."</div>
+
+<h2>3. EMF and Internal Resistance</h2>
+<div class="definition"><strong>Electromotive force (EMF, &epsilon;):</strong> The total energy transferred per unit charge by the source in driving charge around a complete circuit. Units: V. <em>EMF is NOT a force</em> despite the name &mdash; it is an energy per unit charge.</div>
+
+<div class="definition"><strong>Internal resistance (r):</strong> The resistance of the source itself (the battery, cell, or power supply). Energy is dissipated inside the source as thermal energy whenever current flows.</div>
+
+<div class="equation">&epsilon; = I(R + r) = V + Ir</div>
+<ul>
+  <li>&epsilon; = EMF of the source (V)</li>
+  <li>I = current in the circuit (A)</li>
+  <li>R = total external (load) resistance (&Omega;)</li>
+  <li>r = internal resistance of the source (&Omega;)</li>
+  <li>V = terminal PD (= IR, the PD across the external resistance)</li>
+  <li>Ir = "lost volts" (energy wasted per unit charge inside the source)</li>
+</ul>
+
+<p>The terminal PD (V) is always less than the EMF when current flows, because of the voltage drop across the internal resistance. When no current flows (open circuit), V = &epsilon; exactly.</p>
+
+<h3>Graphical Determination of EMF and r</h3>
+<p>From V = &epsilon; &minus; Ir, a graph of V (y-axis) against I (x-axis) gives:</p>
+<ul>
+  <li><strong>y-intercept = &epsilon;</strong> (this is the EMF)</li>
+  <li><strong>gradient = &minus;r</strong> (the magnitude of the gradient is the internal resistance)</li>
+  <li><strong>x-intercept = &epsilon;/r</strong> (this would be the short-circuit current when V = 0)</li>
+</ul>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 400 280" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="200" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Terminal PD vs Current (Finding EMF and r)</text>
+  <defs><marker id="aIR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker></defs>
+  
+  <line x1="60" y1="240" x2="370" y2="240" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#aIR)"/>
+  <line x1="60" y1="240" x2="60" y2="40" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#aIR)"/>
+  <text x="370" y="258" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">I / A</text>
+  <text x="55" y="38" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">V / V</text>
+  
+  <line x1="60" y1="70" x2="340" y2="220" stroke="#1a73e8" stroke-width="2.5"/>
+  
+  <line x1="55" y1="70" x2="65" y2="70" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="50" y="74" text-anchor="end" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="600">&epsilon;</text>
+  
+  <line x1="120" y1="105" x2="120" y2="165" stroke="#D97706" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="120" y1="165" x2="220" y2="165" stroke="#D97706" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="170" y="155" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">&Delta;I</text>
+  <text x="108" y="140" text-anchor="end" font-family="system-ui" font-size="9" fill="#D97706">&Delta;V</text>
+  <text x="200" y="130" font-family="system-ui" font-size="10" fill="#D97706" font-weight="600">gradient = &minus;r</text>
+  
+  <circle cx="80" cy="82" r="3" fill="#1a73e8"/><circle cx="120" cy="105" r="3" fill="#1a73e8"/>
+  <circle cx="160" cy="123" r="3" fill="#1a73e8"/><circle cx="200" cy="145" r="3" fill="#1a73e8"/>
+  <circle cx="240" cy="168" r="3" fill="#1a73e8"/><circle cx="280" cy="190" r="3" fill="#1a73e8"/>
+  <circle cx="320" cy="210" r="3" fill="#1a73e8"/>
+</svg>
+</div>
+
+<div class="exam-tip">To find &epsilon; and r experimentally, plot V against I. The y-intercept gives &epsilon; and the gradient gives &minus;r. A common mistake is to just measure V with a voltmeter when no current flows and assume that is &epsilon; &mdash; but even a voltmeter draws a tiny current, so graphical extrapolation is more accurate. You can also rearrange to &epsilon; = V + Ir: plot &epsilon; vs I where &epsilon; is calculated from each pair of V and I readings to check for consistency.</div>
+
+<h3>Cells in series</h3>
+
+<p>For cells in series, facing the same way, add the e.m.f.s and add the internal resistances. If one cell is reversed, subtract its e.m.f. but still <strong>add</strong> its internal resistance.</p>
+
+<h2>4. Practical work: Investigation of EMF and Internal Resistance</h2>
+
+<svg viewBox="0 0 520 300" style="max-width:600px; display:block; margin:16px auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="rp6arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+  </defs>
+  <text x="260" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">EMF and Internal Resistance of a Cell</text>
+  
+  <rect x="40" y="80" width="60" height="100" rx="6" fill="#fef3c7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="70" y="125" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706" font-weight="600">Cell</text>
+  <text x="70" y="140" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">&epsilon;, r</text>
+  <text x="55" y="77" font-family="system-ui" font-size="12" fill="#DC2626" font-weight="700">+</text>
+  <text x="75" y="77" font-family="system-ui" font-size="12" fill="#1a73e8" font-weight="700">&minus;</text>
+  
+  <line x1="55" y1="80" x2="55" y2="50" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="55" y1="50" x2="180" y2="50" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <circle cx="200" cy="50" r="3" fill="#1a1a2e"/>
+  <line x1="200" y1="50" x2="220" y2="40" stroke="#1a1a2e" stroke-width="2"/>
+  <circle cx="225" cy="50" r="3" fill="#1a1a2e"/>
+  <text x="212" y="35" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Switch</text>
+  
+  <line x1="225" y1="50" x2="290" y2="50" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="310" cy="50" r="18" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="310" y="55" text-anchor="middle" font-family="system-ui" font-size="14" fill="#1a73e8" font-weight="700">A</text>
+  
+  <line x1="328" y1="50" x2="380" y2="50" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="380" y="35" width="80" height="30" rx="5" fill="#e8f0fe" stroke="#1a1a2e" stroke-width="1.5"/>
+  <polyline points="385,50 395,38 405,62 415,38 425,62 435,38 445,62 455,50" fill="none" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="420" y1="30" x2="420" y2="70" stroke="#16A34A" stroke-width="1.5" marker-end="url(#rp6arr)"/>
+  <text x="420" y="82" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">Variable R</text>
+  
+  <line x1="460" y1="50" x2="480" y2="50" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="480" y1="50" x2="480" y2="230" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="480" y1="230" x2="55" y2="230" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="55" y1="230" x2="55" y2="180" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <line x1="100" y1="130" x2="160" y2="130" stroke="#1a1a2e" stroke-width="1"/>
+  <circle cx="180" cy="130" r="18" fill="#fff" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="180" y="135" text-anchor="middle" font-family="system-ui" font-size="14" fill="#DC2626" font-weight="700">V</text>
+  <line x1="198" y1="130" x2="240" y2="130" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="240" y1="130" x2="240" y2="50" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="100" y1="130" x2="100" y2="230" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="180" y="110" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Across cell terminals</text>
+  
+  <rect x="300" y="170" width="160" height="80" rx="6" fill="#fff" stroke="#1a73e8" stroke-width="1"/>
+  <text x="380" y="190" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">Graph: V vs I</text>
+  <line x1="320" y1="240" x2="320" y2="200" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="320" y1="240" x2="440" y2="240" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="325" y1="205" x2="435" y2="235" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="315" y="198" font-family="system-ui" font-size="8" fill="#1a73e8">&epsilon;</text>
+  <text x="445" y="243" font-family="system-ui" font-size="8" fill="#1a1a2e">I</text>
+  <text x="315" y="248" font-family="system-ui" font-size="8" fill="#1a1a2e">V</text>
+  <text x="370" y="218" font-family="system-ui" font-size="8" fill="#DC2626">gradient = &minus;r</text>
+</svg>
+
+<h3>Apparatus</h3>
+<ul>
+  <li>Cell or battery (e.g. 1.5 V AA cell)</li>
+  <li>Variable resistor (rheostat) or set of fixed resistors of different values</li>
+  <li>Ammeter (in series)</li>
+  <li>Voltmeter (in parallel across the cell terminals)</li>
+  <li>Switch</li>
+  <li>Connecting leads</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+  <li>Connect the cell in series with the switch, ammeter, and variable resistor. Connect the voltmeter across the cell terminals (not across the resistor).</li>
+  <li>Close the switch and record the voltmeter reading (V, terminal PD) and ammeter reading (I).</li>
+  <li>Adjust the variable resistor to change the current. Record at least 6&ndash;8 pairs of V and I values across a wide range of currents.</li>
+  <li>Open the switch between readings to prevent the cell from running down and heating up.</li>
+  <li>Plot a graph of V (y-axis) against I (x-axis).</li>
+  <li>The y-intercept = EMF (&epsilon;). The gradient = &minus;r (negative of internal resistance).</li>
+</ol>
+
+<h3>Safety</h3>
+<ul>
+  <li>Do not short-circuit the cell (i.e. do not set R = 0) &mdash; this draws very high current and may cause overheating.</li>
+  <li>Use a switch and open it between readings to prevent the cell from heating up and running down.</li>
+  <li>Handle cells carefully; do not connect in reverse or puncture them.</li>
+</ul>
+
+<h3>Analysis</h3>
+<p>From &epsilon; = V + Ir, rearranging: V = &epsilon; &minus; Ir. This has the form y = mx + c:</p>
+<ul>
+  <li><strong>y-intercept = &epsilon;</strong> (EMF of the cell)</li>
+  <li><strong>gradient = &minus;r</strong> (negative of internal resistance)</li>
+</ul>
+<p>Typical values: &epsilon; &asymp; 1.5 V for an AA cell, r &asymp; 0.5&ndash;1.5 &Omega;.</p>
+
+<h3>Sources of Error &amp; Improvements</h3>
+<table>
+<tr><th>Source of Error</th><th>Type</th><th>Improvement</th></tr>
+<tr><td>Cell runs down during experiment (EMF decreases)</td><td>Systematic</td><td>Take readings quickly; open the switch between readings; use a fresh cell</td></tr>
+<tr><td>Cell heats up at high currents, changing r</td><td>Systematic</td><td>Keep currents moderate; allow cooling between readings</td></tr>
+<tr><td>Voltmeter draws a small current (reads slightly less than true EMF)</td><td>Systematic</td><td>Use a high-resistance voltmeter (digital voltmeter preferred)</td></tr>
+<tr><td>Contact resistance in connections</td><td>Systematic</td><td>Use clean, tight connections; solder if possible</td></tr>
+<tr><td>Limited range of I values</td><td>Random</td><td>Use a wide range of resistor values to get a good spread of data points</td></tr>
+</table>
+
+<div class="exam-tip">The EMF is the y-intercept (not any single voltmeter reading). The internal resistance is the magnitude of the gradient. A steeper negative gradient means higher internal resistance. If asked how to find &epsilon; without drawing a graph, measure V when I = 0 (open circuit) &mdash; but in practice the voltmeter draws a tiny current, so graphical extrapolation is more accurate.</div>
+
+
+
+</div>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.4 — Photons</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4 Photons</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3: Light, Nuclei and Options</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 3</strong>. You need the photon, the photoelectric effect, atomic spectra and energy levels, and the wave behaviour of particles.</p>
+
+<h2>1. The Photoelectric Effect</h2>
+<div class="definition"><strong>Photoelectric effect:</strong> The emission of electrons from a metal surface when electromagnetic radiation of sufficiently high frequency is incident on it. The emitted electrons are called photoelectrons.</div>
+
+<h3>Key Observations</h3>
+<ol>
+  <li>No electrons are emitted below a certain <strong>threshold frequency</strong> (f<sub>0</sub>), regardless of intensity.</li>
+  <li>Emission is <strong>instantaneous</strong> above the threshold frequency (no time delay).</li>
+  <li>Increasing intensity increases the <strong>number</strong> of photoelectrons emitted per second (the photocurrent), not their maximum kinetic energy.</li>
+  <li>Increasing frequency increases the <strong>maximum kinetic energy</strong> of photoelectrons.</li>
+  <li>Below the threshold frequency, even extremely intense light produces zero photoelectrons.</li>
+</ol>
+
+<h3>Why Wave Theory Fails</h3>
+<p>Classical wave theory predicts that energy is spread continuously across the wavefront. This would mean:</p>
+<ul>
+  <li>Any frequency should eventually cause emission if intense enough (wrong).</li>
+  <li>There should be a time delay as the electron gradually absorbs energy (wrong).</li>
+  <li>Increasing intensity should increase kinetic energy (wrong).</li>
+</ul>
+<p>The photoelectric effect provided strong evidence for the particle nature of light.</p>
+
+<div class="definition"><strong>Photon:</strong> A quantum (discrete packet) of electromagnetic energy. Each photon has energy E = hf = hc/&lambda;, where h is the Planck constant (6.63 &times; 10<sup>-34</sup> J s). Light consists of a stream of photons; intensity is proportional to the number of photons per second.</div>
+
+<h3>Einstein's Photoelectric Equation</h3>
+<div class="equation">hf = &phi; + E<sub>k(max)</sub></div>
+<div class="equation">hf = hf<sub>0</sub> + &frac12;mv<sub>max</sub><sup>2</sup></div>
+<ul>
+  <li><strong>&phi;</strong> = work function (minimum energy needed to free an electron from the surface), units: J or eV</li>
+  <li><strong>f<sub>0</sub></strong> = threshold frequency: &phi; = hf<sub>0</sub></li>
+  <li><strong>E<sub>k(max)</sub></strong> = maximum kinetic energy of emitted photoelectron</li>
+  <li>The equation is one-photon-one-electron: each photon interacts with one electron</li>
+</ul>
+
+<div class="definition"><strong>Electronvolt (eV):</strong> The energy gained by an electron accelerated through a potential difference of 1 V. 1 eV = 1.60 &times; 10<sup>-19</sup> J. This is a convenient unit for atomic-scale energies.</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> UV light of wavelength 250 nm is incident on a zinc surface with work function 4.3 eV. Calculate whether photoelectrons are emitted and, if so, their maximum kinetic energy.<br><br>
+Photon energy: E = hc/&lambda; = (6.63 &times; 10<sup>-34</sup> &times; 3.0 &times; 10<sup>8</sup>) / (250 &times; 10<sup>-9</sup>)<br>
+E = 7.96 &times; 10<sup>-19</sup> J = 7.96 &times; 10<sup>-19</sup> / 1.60 &times; 10<sup>-19</sup> = <strong>4.97 eV</strong><br><br>
+Since 4.97 eV > 4.3 eV (work function), photoelectrons ARE emitted.<br>
+E<sub>k(max)</sub> = hf - &phi; = 4.97 - 4.3 = <strong>0.67 eV</strong> = 1.07 &times; 10<sup>-19</sup> J
+</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Calculate the threshold frequency for a metal with work function 2.2 eV.<br><br>
+&phi; = hf<sub>0</sub><br>
+f<sub>0</sub> = &phi;/h = (2.2 &times; 1.60 &times; 10<sup>-19</sup>) / (6.63 &times; 10<sup>-34</sup>) = <strong>5.31 &times; 10<sup>14</sup> Hz</strong><br>
+This corresponds to green/yellow light (&lambda; = c/f = 565 nm).
+</div>
+
+<div class="exam-tip">A graph of E<sub>k(max)</sub> vs f is a straight line with gradient = h (Planck constant), x-intercept = f<sub>0</sub> (threshold frequency), and y-intercept = -&phi; (negative work function). Different metals give parallel lines (same gradient h) with different intercepts.</div>
+
+<p><strong>Real-world application:</strong> The photoelectric effect is used in solar cells (photovoltaic cells) to generate electricity, in CCD sensors in digital cameras, in photoelectron spectroscopy for surface analysis, and in automatic door sensors.</p>
+
+<h3>Measuring the maximum kinetic energy</h3>
+
+<ol>
+    <li>Light falls on a metal surface in a vacuum photocell. Electrons cross to a collecting electrode.</li>
+    <li>Apply a p.d. that opposes them, and raise it until the current just falls to zero.</li>
+    <li>This is the <strong>stopping p.d.</strong>, V. Then <strong>Ek max = eV</strong>.</li>
+    <li>Repeat for several frequencies and plot Ek max against f.</li>
+</ol>
+
+<table>
+    <tr><th>Feature of the graph</th><th>Meaning</th></tr>
+    <tr><td><strong>Gradient</strong></td><td>The Planck constant, h</td></tr>
+    <tr><td><strong>Intercept on the f axis</strong></td><td>Threshold frequency</td></tr>
+    <tr><td><strong>Intercept on the energy axis</strong></td><td>−φ</td></tr>
+</table>
+
+<div class="exam-tip">Brighter light of the same frequency gives <strong>more</strong> electrons each second. It does not change their maximum kinetic energy.</div>
+
+<h2>2. The electromagnetic spectrum in photon energies</h2>
+
+<table>
+    <tr><th>Region</th><th>Typical wavelength</th><th>Typical photon energy</th></tr>
+    <tr><td><strong>Radio</strong></td><td>1 m or more</td><td>10⁻⁶ eV or less</td></tr>
+    <tr><td><strong>Microwave</strong></td><td>1 cm</td><td>10⁻⁴ eV</td></tr>
+    <tr><td><strong>Infrared</strong></td><td>10 μm</td><td>0.1 eV</td></tr>
+    <tr><td><strong>Visible</strong></td><td>400 to 700 nm</td><td>1.8 to 3.1 eV</td></tr>
+    <tr><td><strong>Ultraviolet</strong></td><td>100 nm</td><td>12 eV</td></tr>
+    <tr><td><strong>X-ray</strong></td><td>0.1 nm</td><td>12 keV</td></tr>
+    <tr><td><strong>Gamma</strong></td><td>1 pm</td><td>1 MeV</td></tr>
+</table>
+
+<h2>3. Energy Levels and Photon Emission</h2>
+<p>Electrons in atoms occupy discrete energy levels (n = 1, 2, 3...). The ground state (n = 1) has the lowest (most negative) energy. Energy levels are quantised — only certain specific energies are allowed.</p>
+
+<h3>Photon Emission</h3>
+<p>When an electron transitions from a higher energy level (E<sub>2</sub>) to a lower one (E<sub>1</sub>), a photon is emitted with energy exactly equal to the difference between the two levels:</p>
+<div class="equation">&Delta;E = E<sub>2</sub> &minus; E<sub>1</sub> = hf = hc/&lambda;</div>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 480 300" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="240" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Hydrogen Atom Energy Levels</text>
+  <defs>
+    <marker id="arrowRed32b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker>
+    <marker id="arrowBlue32b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+    <marker id="arrowGreen32b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker>
+  </defs>
+  
+  <line x1="100" y1="260" x2="300" y2="260" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="90" y="264" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">n=1</text>
+  <text x="310" y="264" font-family="system-ui" font-size="10" fill="#64748b">-13.6 eV (ground state)</text>
+
+  <line x1="100" y1="180" x2="300" y2="180" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="90" y="184" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">n=2</text>
+  <text x="310" y="184" font-family="system-ui" font-size="10" fill="#64748b">-3.4 eV</text>
+
+  <line x1="100" y1="130" x2="300" y2="130" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="90" y="134" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">n=3</text>
+  <text x="310" y="134" font-family="system-ui" font-size="10" fill="#64748b">-1.51 eV</text>
+
+  <line x1="100" y1="95" x2="300" y2="95" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="90" y="99" text-anchor="end" font-family="system-ui" font-size="11" fill="#1a1a2e">n=4</text>
+  <text x="310" y="99" font-family="system-ui" font-size="10" fill="#64748b">-0.85 eV</text>
+
+  <line x1="100" y1="55" x2="300" y2="55" stroke="#1a1a2e" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="310" y="59" font-family="system-ui" font-size="10" fill="#64748b">0 eV (ionisation / free)</text>
+
+  
+  <line x1="160" y1="133" x2="160" y2="257" stroke="#DC2626" stroke-width="2" marker-end="url(#arrowRed32b)"/>
+  <text x="140" y="200" text-anchor="end" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="600">12.1 eV</text>
+  <path d="M165,195 Q170,190 175,195 Q180,200 185,195 Q190,190 195,195 Q200,200 205,195" fill="none" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="210" y="199" font-family="system-ui" font-size="9" fill="#DC2626">photon</text>
+
+  <line x1="230" y1="183" x2="230" y2="257" stroke="#1a73e8" stroke-width="2" marker-end="url(#arrowBlue32b)"/>
+  <text x="248" y="225" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">10.2 eV</text>
+
+  <line x1="130" y1="133" x2="130" y2="177" stroke="#16A34A" stroke-width="2" marker-end="url(#arrowGreen32b)"/>
+  <text x="112" y="160" text-anchor="end" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="600">1.9 eV</text>
+
+  <text x="240" y="288" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">Photon energy = E(higher) - E(lower) = hf = hc/lambda</text>
+</svg>
+</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Calculate the wavelength of a photon emitted when an electron in hydrogen drops from n=3 to n=2.<br><br>
+&Delta;E = E<sub>3</sub> - E<sub>2</sub> = (-1.51) - (-3.4) = 1.89 eV<br>
+Convert to joules: 1.89 &times; 1.60 &times; 10<sup>-19</sup> = 3.024 &times; 10<sup>-19</sup> J<br>
+&lambda; = hc/E = (6.63 &times; 10<sup>-34</sup> &times; 3.0 &times; 10<sup>8</sup>) / 3.024 &times; 10<sup>-19</sup><br>
+&lambda; = <strong>6.58 &times; 10<sup>-7</sup> m = 658 nm</strong> (red light — this is the H-alpha line)
+</div>
+
+<h3>Photon Absorption</h3>
+<p>An atom can absorb a photon <strong>only if</strong> the photon energy exactly matches the difference between two energy levels. The electron is then promoted (excited) to the higher level. If the photon energy does not match any transition, it passes through without being absorbed.</p>
+
+<h3>Line Spectra</h3>
+<ul>
+  <li><strong>Emission spectrum:</strong> Bright coloured lines on a dark background. Produced when excited atoms de-excite. Each line corresponds to a specific electron transition downward. Different elements produce different patterns of lines.</li>
+  <li><strong>Absorption spectrum:</strong> Dark lines on a continuous spectrum background. Produced when white light passes through a cool gas. Each dark line corresponds to a frequency absorbed by the gas, which matches an emission line.</li>
+  <li><strong>Continuous spectrum:</strong> Produced by hot, dense objects (e.g. a filament lamp, the Sun's core). Contains all wavelengths.</li>
+</ul>
+
+<p><strong>Real-world application:</strong> Absorption spectra of starlight reveal the chemical composition of stellar atmospheres. The dark Fraunhofer lines in the solar spectrum show the presence of hydrogen, helium, sodium, calcium, and many other elements. This is how helium was first discovered — in the Sun's spectrum before it was found on Earth.</p>
+
+<h3>Ionisation and Excitation</h3>
+<div class="definition"><strong>Excitation:</strong> When an electron absorbs energy and moves to a higher energy level within the atom. The atom remains neutral. Can be caused by photon absorption or by collisions with other particles (e.g. in a gas discharge tube).<br><br>
+<strong>Ionisation:</strong> When an electron gains enough energy to escape the atom entirely (reach E = 0 or above). The ionisation energy of hydrogen from the ground state is 13.6 eV.</div>
+
+<div class="exam-tip">In fluorescent tubes, mercury atoms are excited by electron collisions. When they de-excite, they emit UV photons. These UV photons hit the phosphor coating on the inside of the tube, which absorbs the UV and re-emits visible light. This is why the phosphor coating glows.</div>
+
+<h2>4. Wave-Particle Duality</h2>
+<div class="definition"><strong>Wave-particle duality:</strong> Light and matter exhibit both wave-like and particle-like behaviour, depending on the experiment. Light shows wave behaviour in diffraction and interference, and particle behaviour in the photoelectric effect. Electrons show particle behaviour in collisions and wave behaviour in electron diffraction.</div>
+
+<h3>de Broglie Wavelength</h3>
+<p>Every moving particle has an associated wavelength, proposed by de Broglie in 1924:</p>
+<div class="equation">&lambda; = h / p = h / (mv)</div>
+<ul>
+  <li>&lambda; = de Broglie wavelength (m)</li>
+  <li>h = Planck constant (6.63 &times; 10<sup>-34</sup> J s)</li>
+  <li>p = momentum (kg m s<sup>-1</sup>)</li>
+  <li>m = mass (kg), v = velocity (m s<sup>-1</sup>)</li>
+</ul>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Calculate the de Broglie wavelength of an electron accelerated through a PD of 5.0 kV.<br><br>
+Kinetic energy gained: E<sub>k</sub> = eV = 1.60 &times; 10<sup>-19</sup> &times; 5000 = 8.0 &times; 10<sup>-16</sup> J<br>
+E<sub>k</sub> = &frac12;mv<sup>2</sup>, so v = &radic;(2E<sub>k</sub>/m) = &radic;(2 &times; 8.0 &times; 10<sup>-16</sup> / 9.109 &times; 10<sup>-31</sup>)<br>
+v = 4.19 &times; 10<sup>7</sup> m s<sup>-1</sup><br>
+&lambda; = h/(mv) = 6.63 &times; 10<sup>-34</sup> / (9.109 &times; 10<sup>-31</sup> &times; 4.19 &times; 10<sup>7</sup>)<br>
+&lambda; = <strong>1.74 &times; 10<sup>-11</sup> m = 0.017 nm</strong><br><br>
+This is smaller than atomic spacing (~0.1 nm), so electron diffraction by crystals is observable.
+</div>
+
+<p><strong>Evidence for electron waves:</strong> In 1927, Davisson and Germer fired electrons at a nickel crystal and observed a diffraction pattern, confirming de Broglie's hypothesis. The spacing of the diffraction maxima matched predictions using &lambda; = h/mv.</p>
+
+<div class="exam-tip">Larger objects have extremely tiny de Broglie wavelengths. A tennis ball (mass ~0.06 kg, v ~50 m/s) has &lambda; ~ 10<sup>-34</sup> m, far too small to observe any wave effects. Wave-particle duality is only significant at the atomic/subatomic scale where &lambda; is comparable to the size of the objects or gaps involved.</div>
+
+<p><strong>Real-world application:</strong> Electron microscopes use the wave nature of electrons. Because high-energy electrons have much shorter wavelengths than visible light, electron microscopes can resolve structures down to ~0.1 nm — about 1000 times better than optical microscopes. This is essential for imaging individual atoms, viruses, and nanostructures.</p>
+
+<h3>Evidence from electron diffraction</h3>
+
+<p>Electrons fired through a thin layer of <strong>graphite</strong> make rings on a fluorescent screen. The atoms act like a diffraction grating. A higher accelerating p.d. gives the electrons more momentum and a shorter wavelength, so the <strong>rings get smaller</strong>.</p>
+
+<p>An electron accelerated through a p.d. V has momentum p = √(2meV), so <strong>λ = h/√(2meV)</strong>.</p>
+
+<h3>Radiation pressure</h3>
+
+<p>Photons have momentum <strong>p = h/λ</strong>, so light pushes on any surface that absorbs or reflects it.</p>
+
+<ul>
+    <li><strong>Absorbed:</strong> each photon gives up momentum h/λ.</li>
+    <li><strong>Reflected straight back:</strong> the momentum change is 2h/λ, so the pressure is doubled.</li>
+</ul>
+
+<p>For a beam of power P, the force is <strong>P/c</strong> if absorbed and <strong>2P/c</strong> if reflected.</p>
+
+<h2>5. Practical work: finding h with LEDs</h2>
+
+<ol>
+    <li>Connect an LED in series with a protective resistor to a variable supply. Put a voltmeter across the LED.</li>
+    <li>Raise the p.d. slowly from zero until the LED only just lights. Look through a dark tube to judge this.</li>
+    <li>Record the p.d. V and the maker's value for the wavelength λ.</li>
+    <li>Repeat for LEDs of several colours.</li>
+    <li>At this p.d. <strong>eV ≈ hc/λ</strong>. Plot V against 1/λ. The gradient is <strong>hc/e</strong>, so h = gradient × e/c.</li>
+</ol>
+
+<p>The main uncertainty is deciding when the LED starts to glow.</p>
+
+</div>
+</body>
+</html>

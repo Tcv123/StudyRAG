@@ -1,0 +1,42 @@
+g Which equation gives the force on a wire at angle θ to a magnetic field? || F = BIl sin θ || F = BIl cos θ || F = BIl tan θ || F = BI ÷ (l sin θ)
+g What is the shape of the magnetic field lines round a long straight wire? || Circles centred on the wire || Straight lines along the wire || Lines spreading out from the wire || Parallel lines at right angles to the wire
+g What is the field like inside a long solenoid? || Uniform and along its axis || Zero at every point || Circular round its axis || Strongest close to its ends
+g Which equation gives the field at the centre of a long solenoid? || B = μ₀nI || B = μ₀I/(2πa) || B = μ₀nI/(2π) || B = μ₀I/n
+g In B = μ₀nI, what does n mean? || Turns per unit length || The total number of turns || Free electrons per unit volume || The number of layers of wire
+g What does an iron core do to a solenoid's field? || Makes it much stronger || Makes it much weaker || Makes it zero || Reverses its direction
+g What is the Hall voltage proportional to, for a fixed current? || The magnetic flux density || The square of the flux density || The inverse of the flux density || The length of the sample
+g Two parallel wires carry currents in the same direction. What do they do? || Attract each other || Repel each other || Have no effect on each other || Turn to lie at right angles
+g When is the force on a moving charge in a magnetic field zero? || When it moves parallel to the field || When it moves at right angles to the field || When it moves at 45° to the field || When it moves very quickly
+a What is the flux density 0.050 m from a long wire carrying 10 A? (μ₀ = 4π × 10⁻⁷ H m⁻¹) || 4.0 × 10⁻⁵ T || 2.5 × 10⁻⁴ T || 1.3 × 10⁻⁴ T || 4.0 × 10⁻⁷ T
+a A solenoid has 800 turns in 0.40 m and carries 1.5 A. What is the field inside? || 3.8 × 10⁻³ T || 1.5 × 10⁻³ T || 6.0 × 10⁻⁴ T || 3.0 × 10³ T
+a A 0.20 m wire carrying 6.0 A lies at 30° to a field of 0.50 T. What is the force on it? || 0.30 N || 0.60 N || 0.52 N || 0.15 N
+a A Hall probe reads 24 mV in a field of 60 mT. What does it read in a field of 0.10 T with the same current? || 40 mV || 14 mV || 0.24 mV || 144 mV
+a Ions pass undeflected through crossed fields of 6.0 × 10⁴ V m⁻¹ and 0.20 T. What is their speed? || 3.0 × 10⁵ m s⁻¹ || 1.2 × 10⁴ m s⁻¹ || 3.3 × 10⁻⁶ m s⁻¹ || 6.0 × 10⁵ m s⁻¹
+a The distance from a long straight wire is tripled. What happens to the flux density? || It falls to a third || It falls to a ninth || It triples || It stays the same
+a What makes particles gain energy in a cyclotron? || The electric field between the dees || The magnetic field through the dees || Collisions with gas in the dees || The pull of the outer wall
+r An electron moves at 3.0 × 10⁷ m s⁻¹ at right angles to a field of 2.0 mT. What is the radius of its path? || 8.5 cm || 17 cm || 4.3 cm || 0.85 mm
+r The speed of a proton in a cyclotron doubles. What happens to the time for each half turn? || It stays the same || It doubles || It halves || It falls to a quarter
+r Two long wires 0.10 m apart carry 5.0 A each in opposite directions. What is the field midway between them? || 4.0 × 10⁻⁵ T || Zero || 2.0 × 10⁻⁵ T || 1.0 × 10⁻⁵ T
+r A slice of semiconductor of width 5.0 mm has a drift velocity of 40 m s⁻¹ in a field of 0.15 T. What is the Hall voltage? || 30 mV || 6.0 V || 1.2 mV || 0.75 mV
+r Why must the magnetic field be raised in a synchrotron as particles gain energy? || To keep the radius of their path constant || To give the particles more kinetic energy || To stop the particles giving out radiation || To make up for a loss of charge
+r An alpha particle and a proton enter the same field at the same speed. How do the radii of their paths compare? || The alpha's is twice the proton's || The alpha's is half the proton's || The alpha's is four times the proton's || They are the same
+wg 2 State what is meant by the Hall effect. || When a current-carrying conductor is at right angles to a magnetic field; A p.d. appears across it, at right angles to both the current and the field
+wg 2 State how the magnetic flux density near a long straight wire depends on the current and the distance. || It is proportional to the current; It is inversely proportional to the distance from the wire
+wg 2 State what is meant by a magnetic flux density of 1 tesla. || A force of 1 N acts on each metre of a wire that carries a current of 1 A; The wire is at right angles to the field
+wa 4 Explain how the Hall voltage arises in a slice of semiconductor and show that V_H = Bvd, where d is the width of the slice. || Charge carriers moving at speed v in a field B feel a force Bqv; They gather on one side, which sets up an electric field across the slice; In the steady state the electric and magnetic forces balance, qE = Bqv; E = V_H ÷ d, so V_H = Bvd
+wr 6 Compare how a linear accelerator, a cyclotron and a synchrotron accelerate charged particles. || In each, an electric field does the work and an alternating p.d. gives the particles energy many times; In a linac the particles pass in a straight line through tubes that get longer because the particles spend equal times in each; In a cyclotron a constant magnetic field bends the particles in semicircles inside two dees; Their radius grows as they speed up, while the frequency stays constant; In a synchrotron the radius is fixed, so the magnetic field and the frequency must rise as the particles speed up; Synchrotrons reach the highest energies, but charged particles moving in circles radiate energy, which linacs avoid
+wr 6 Describe how to use a Hall probe to investigate how the flux density near a long straight wire varies with distance. Include calibration and the graph. || Calibrate the probe in a known field, such as inside a solenoid where B = μ₀nI, or check that it reads zero away from the wire; Keep the current in the probe and in the wire constant; Hold the probe so that the field passes at right angles through its slice; Measure the reading at a range of distances from the centre of the wire; Subtract the reading with the wire's current off to allow for the Earth's field; Plot B against 1/a, which should be a straight line through the origin of gradient μ₀I/2π
+c What is the force on a wire in a magnetic field? ~~ F = BIl sin θ, where θ is the angle between the wire and the field.
+c How do you use Fleming's left-hand rule? ~~ First finger: field. Second finger: current. Thumb: force.
+c What is the field near a long straight wire? ~~ B = μ₀I/(2πa), in circles round the wire.
+c What is the field inside a long solenoid? ~~ B = μ₀nI, uniform and along the axis.
+c Why does the Hall voltage appear? ~~ The magnetic force pushes charge carriers to one side until the electric force balances it.
+c Do parallel currents attract or repel? ~~ Same direction: attract. Opposite directions: repel.
+c What is the radius of the path of a charge in a magnetic field? ~~ r = mv/(Bq)
+c Why does a magnetic field not change the speed of a charge? ~~ The force is always at right angles to the velocity, so it does no work.
+c What speed passes undeflected through crossed electric and magnetic fields? ~~ v = E/B
+c What is the frequency of a cyclotron? ~~ f = Bq/(2πm). It does not depend on speed.
+c Why do the tubes in a linear accelerator get longer? ~~ The particles get faster but must spend the same time in each tube.
+c What two things must rise in a synchrotron as the particles speed up? ~~ The magnetic flux density and the frequency of the accelerating p.d.
+c How can the force on a current in a field be measured? ~~ Put the wire between magnets on a balance. The change in reading × g gives the force.
+g Which device measures magnetic flux density directly? || Hall probe || Ammeter || Thermocouple || Light gate

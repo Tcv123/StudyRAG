@@ -11142,6 +11142,20 @@ window.SUBJECTS = [
   {
     name: 'Physics', icon: '⚛️',
     boards: [
+      // ── Eduqas A-level Physics A420. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'Eduqas', specCode: 'A420', level: 'alevel',
+        officialPageUrl: 'https://www.eduqas.co.uk/qualifications/physics-asa-level/',
+        papers: [
+          {"id": "phys-eduqas-a420-2025-c1", "year": "June 2025", "paperName": "Component 1 — Newtonian Physics", "paperCode": "A420U10-1", "totalMarks": 100, "durationMins": 135, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U10-1-ms.pdf"},
+          {"id": "phys-eduqas-a420-2025-c2", "year": "June 2025", "paperName": "Component 2 — Electricity and the Universe", "paperCode": "A420U20-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U20-1-ms.pdf"},
+          {"id": "phys-eduqas-a420-2025-c3", "year": "June 2025", "paperName": "Component 3 — Light, Nuclei and Options", "paperCode": "A420U30-1", "totalMarks": 120, "durationMins": 135, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A420U30-1-ms.pdf"},
+          {"id": "phys-eduqas-a420-2024-c1", "year": "June 2024", "paperName": "Component 1 — Newtonian Physics", "paperCode": "A420U10-1", "totalMarks": 100, "durationMins": 135, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A420U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A420U10-1-ms.pdf"},
+          {"id": "phys-eduqas-a420-2024-c2", "year": "June 2024", "paperName": "Component 2 — Electricity and the Universe", "paperCode": "A420U20-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A420U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A420U20-1-ms.pdf"},
+          {"id": "phys-eduqas-a420-2024-c3", "year": "June 2024", "paperName": "Component 3 — Light, Nuclei and Options", "paperCode": "A420U30-1", "totalMarks": 120, "durationMins": 135, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A420U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A420U30-1-ms.pdf"},
+          {"id": "phys-eduqas-a420-2023-c1", "year": "June 2023", "paperName": "Component 1 — Newtonian Physics", "paperCode": "A420U10-1", "totalMarks": 100, "durationMins": 135, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a420u10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a420u10-1-ms.pdf"},
+          {"id": "phys-eduqas-a420-2023-c2", "year": "June 2023", "paperName": "Component 2 — Electricity and the Universe", "paperCode": "A420U20-1", "totalMarks": 100, "durationMins": 120, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a420u20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a420u20-1-ms.pdf"},
+          {"id": "phys-eduqas-a420-2023-c3", "year": "June 2023", "paperName": "Component 3 — Light, Nuclei and Options", "paperCode": "A420U30-1", "totalMarks": 120, "durationMins": 135, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a420u30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a420u30-1-ms.pdf"},
+        ] },
       // ── AQA GCSE Physics 8463 (level: gcse) — QP/MS links from AQA's 8463 assessment-resources page, every one checked to return a PDF on 2026-10-20.
       // All 16 papers (June 2022 to June 2025, both tiers) carry questions + markSchemes transcribed from the
       // official QP/MS (wording paraphrased), browsable per question on mark-schemes.html.

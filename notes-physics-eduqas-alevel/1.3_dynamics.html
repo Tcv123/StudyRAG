@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.3 — Dynamics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Dynamics</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 1: Newtonian Physics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need Newton's laws, free body diagrams, momentum, and elastic and inelastic collisions in <strong>one dimension</strong>.</p>
+
+<h2>1. Newton's Laws of Motion</h2>
+
+<div class="definition"><strong>Newton's First Law:</strong> An object remains at rest or continues to move at constant velocity unless acted on by a resultant external force. This defines inertia — the tendency of an object to resist changes in its motion.</div>
+
+<div class="definition"><strong>Newton's Second Law:</strong> The rate of change of momentum of an object is directly proportional to the resultant force acting on it and takes place in the direction of that force. For constant mass: F = ma.</div>
+
+<div class="definition"><strong>Newton's Third Law:</strong> If object A exerts a force on object B, then object B exerts an equal and opposite force on object A. The two forces: (1) are equal in magnitude, (2) opposite in direction, (3) the same type of force, (4) act on different objects, (5) exist simultaneously.</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A 1200 kg car accelerates from rest to 25 m s<sup>-1</sup> in 8.0 s. Calculate the resultant force, assuming it is constant.<br><br>
+a = (v - u)/t = (25 - 0)/8.0 = 3.125 m s<sup>-2</sup><br>
+F = ma = 1200 &times; 3.125 = <strong>3750 N</strong> (= 3.8 kN to 2 s.f.)
+</div>
+
+<div class="exam-tip">Newton's third law pairs must act on DIFFERENT objects and be the SAME type of force. Weight (Earth pulls object) and normal contact force (table pushes object) are NOT a third law pair because both act on the same object. The third law pair to the weight is the gravitational pull of the object on the Earth.</div>
+
+<h3>Newton's third law pairs</h3>
+
+<div class="definition">
+    <strong>Newton's third law</strong> — If body A exerts a force on body B, then B exerts an equal and opposite force on A.
+</div>
+
+<p>The two forces in a pair:</p>
+
+<ul>
+    <li>are equal in size and opposite in direction</li>
+    <li>are the same <strong>type</strong> of force</li>
+    <li>act on <strong>different</strong> bodies.</li>
+</ul>
+
+<div class="exam-tip">The weight of a book and the contact force from the table are <strong>not</strong> a third law pair. They act on the same body and are different types of force.</div>
+
+<h3>Free body diagrams</h3>
+
+<p>A free body diagram shows <strong>one</strong> body and all the forces acting <strong>on</strong> it. Draw each force as an arrow from where it acts, and label it. Leave out the forces that the body puts on other things.</p>
+
+<h2>2. Momentum and Impulse</h2>
+<div class="equation">p = mv</div>
+<p>Momentum is a vector quantity. Units: kg m s<sup>-1</sup> or N s.</p>
+
+<div class="definition"><strong>Conservation of linear momentum:</strong> In a closed system where no external resultant force acts, the total momentum before an event equals the total momentum after the event. This applies to all collisions and explosions.</div>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 200" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Conservation of Momentum in a Collision</text>
+  <defs>
+    <marker id="aMom" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker>
+  </defs>
+  <text x="130" y="50" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">Before</text>
+  <rect x="50" y="70" width="60" height="50" rx="4" fill="#1a73e8" opacity="0.8"/>
+  <text x="80" y="100" text-anchor="middle" font-family="system-ui" font-size="12" fill="#fff" font-weight="600">m1</text>
+  <line x1="115" y1="95" x2="155" y2="95" stroke="#1a1a2e" stroke-width="2" marker-end="url(#aMom)"/>
+  <text x="135" y="88" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">u1</text>
+  <rect x="165" y="70" width="60" height="50" rx="4" fill="#DC2626" opacity="0.8"/>
+  <text x="195" y="100" text-anchor="middle" font-family="system-ui" font-size="12" fill="#fff" font-weight="600">m2</text>
+  <text x="195" y="142" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">u2 = 0</text>
+  <text x="260" y="100" text-anchor="middle" font-family="system-ui" font-size="20" fill="#D97706">--></text>
+  <text x="390" y="50" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">After</text>
+  <rect x="300" y="70" width="60" height="50" rx="4" fill="#1a73e8" opacity="0.8"/>
+  <text x="330" y="100" text-anchor="middle" font-family="system-ui" font-size="12" fill="#fff" font-weight="600">m1</text>
+  <line x1="365" y1="95" x2="390" y2="95" stroke="#1a1a2e" stroke-width="2" marker-end="url(#aMom)"/>
+  <text x="378" y="88" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">v1</text>
+  <rect x="410" y="70" width="60" height="50" rx="4" fill="#DC2626" opacity="0.8"/>
+  <text x="440" y="100" text-anchor="middle" font-family="system-ui" font-size="12" fill="#fff" font-weight="600">m2</text>
+  <line x1="475" y1="95" x2="505" y2="95" stroke="#1a1a2e" stroke-width="2" marker-end="url(#aMom)"/>
+  <text x="492" y="88" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">v2</text>
+  <text x="260" y="170" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" font-weight="600">m1 u1 + m2 u2 = m1 v1 + m2 v2</text>
+  <text x="260" y="190" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">Total momentum before = Total momentum after (no external forces)</text>
+</svg>
+</div>
+
+<h3>Impulse</h3>
+<div class="equation">Impulse = F&Delta;t = &Delta;p = mv &minus; mu</div>
+<p>Impulse equals the change in momentum. On a force-time graph, impulse is the area under the curve. Units: N s = kg m s<sup>-1</sup>.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A 0.45 kg football moving at 12 m s<sup>-1</sup> is kicked and its velocity changes to 20 m s<sup>-1</sup> in the same direction. The foot is in contact with the ball for 0.05 s. Find the average force exerted.<br><br>
+Impulse = &Delta;p = m(v - u) = 0.45 &times; (20 - 12) = 0.45 &times; 8 = 3.6 N s<br>
+F = &Delta;p / &Delta;t = 3.6 / 0.05 = <strong>72 N</strong>
+</div>
+
+<p><strong>Real-world application:</strong> Car crumple zones and airbags increase the time of collision, reducing the force on the occupants (same impulse but over a longer time). Similarly, catching a cricket ball by moving your hands backward extends the stopping time, reducing the impact force.</p>
+
+<h3>Types of Collision</h3>
+<table>
+  <tr><th>Type</th><th>Momentum Conserved?</th><th>Kinetic Energy Conserved?</th><th>Example</th></tr>
+  <tr><td>Elastic</td><td>Yes</td><td>Yes</td><td>Atomic/molecular collisions, Newton's cradle (approximately)</td></tr>
+  <tr><td>Inelastic</td><td>Yes</td><td>No (KE lost to heat, sound, deformation)</td><td>Most real-world collisions</td></tr>
+  <tr><td>Perfectly inelastic</td><td>Yes</td><td>No (objects stick together, maximum KE loss)</td><td>Bullet embedding in a block</td></tr>
+  <tr><td>Explosion</td><td>Yes (total = 0 if from rest)</td><td>No (KE increases, from internal energy)</td><td>Cannon recoil, fireworks</td></tr>
+</table>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A 10 g bullet travelling at 400 m s<sup>-1</sup> embeds in a stationary 2.0 kg wooden block. Find the velocity of the block+bullet after impact and the kinetic energy lost.<br><br>
+Conservation of momentum: m<sub>1</sub>u<sub>1</sub> = (m<sub>1</sub> + m<sub>2</sub>)v<br>
+0.010 &times; 400 = (0.010 + 2.0) &times; v<br>
+4.0 = 2.01 &times; v<br>
+v = 4.0 / 2.01 = <strong>1.99 m s<sup>-1</sup></strong><br><br>
+KE before = &frac12;(0.010)(400<sup>2</sup>) = 800 J<br>
+KE after = &frac12;(2.01)(1.99<sup>2</sup>) = 3.98 J<br>
+KE lost = 800 - 3.98 = <strong>796 J</strong> (99.5% lost — perfectly inelastic)
+</div>
+
+<h2>3. Practical work: Newton's second law</h2>
+
+<ol>
+    <li>Join a trolley or glider to a hanging mass with a string over a pulley. The weight of the hanging mass is the accelerating force.</li>
+    <li>Keep the <strong>total mass</strong> constant by moving masses from the trolley to the hanger.</li>
+    <li>Find the acceleration with two light gates, or with one light gate and the distance from rest: a = v²/(2x).</li>
+    <li>Repeat for different forces.</li>
+    <li>Plot a against F. It should be a straight line through the origin with gradient <strong>1/(total mass)</strong>.</li>
+</ol>
+
+<p>A line that misses the origin shows friction. Tilt the track slightly to make up for it, or use an air track.</p>
+
+</div>
+</body>
+</html>

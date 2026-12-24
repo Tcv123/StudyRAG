@@ -1,0 +1,90 @@
+g What is the equation for the e.m.f. of a coil rotating in a uniform field? || V = ωBAN sin ωt || V = BAN sin ωt || V = ωBAN || V = BAN cos ωt
+g What is the r.m.s. value of an alternating p.d. of peak value V₀? || V₀/√2 || V₀√2 || V₀/2 || 2V₀
+g What is the reactance of an inductor? || ωL || 1/(ωL) || L/ω || ω/L
+g What is the reactance of a capacitor? || 1/(ωC) || ωC || C/ω || ω/C
+g What is the phase of the current in a pure inductor? || It lags the p.d. by 90° || It leads the p.d. by 90° || It is in phase with the p.d. || It lags the p.d. by 180°
+g What is the phase of the current in a pure capacitor? || It leads the p.d. by 90° || It lags the p.d. by 90° || It is in phase with the p.d. || It leads the p.d. by 180°
+g What is the mean power dissipated in a pure capacitor? || Zero || I²X || V²/X || ½IV
+g What is the unit of reactance? || Ω || H || F || Hz
+g What is impedance? || Z = V(rms)/I(rms) for the whole circuit || The resistance of the wires alone || The reactance of the inductor alone || The power divided by the current
+g What does the time-base of an oscilloscope set? || The time for each horizontal division || The volts for each vertical division || The brightness of the trace || The frequency of the supply
+g What is true at resonance in a series RLC circuit? || X_L = X_C || X_L = R || X_C = R || X_L = 0
+g What is the impedance of a series RLC circuit at resonance? || R || Zero || X_L + X_C || 2X_L
+g What is the Q factor of a series RLC circuit at resonance? || V_L/V_R || V_R/V_L || V_L × V_R || V_C/V_L
+g What does a high Q factor mean? || A sharp resonance curve || A broad resonance curve || A low resonance frequency || A large resistance
+a Mains electricity has an r.m.s. value of 230 V. What is its peak value? || 325 V || 163 V || 460 V || 230 V
+a A 0.50 H inductor is used at 50 Hz. What is its reactance? || 157 Ω || 25 Ω || 0.0064 Ω || 79 Ω
+a A 20 μF capacitor is used at 50 Hz. What is its reactance? || 159 Ω || 1000 Ω || 6.3 mΩ || 318 Ω
+a A series circuit has R = 30 Ω, X_L = 70 Ω and X_C = 30 Ω. What is its impedance? || 50 Ω || 130 Ω || 70 Ω || 104 Ω
+a An alternating current of peak value 3.0 A flows in a 10 Ω resistor. What is the mean power? || 45 W || 90 W || 30 W || 21 W
+a What is the resonance frequency when L = 0.10 H and C = 1.0 μF? || 503 Hz || 3160 Hz || 1010 Hz || 1.6 kHz
+a What happens to the reactance of a capacitor when the frequency is doubled? || It halves || It doubles || It stays the same || It falls to a quarter
+a An oscilloscope trace has a peak 3.0 divisions above the centre at 5.0 V per division. What is the r.m.s. value? || 10.6 V || 15 V || 21 V || 7.5 V
+a One cycle takes 4.0 divisions at 2.0 ms per division. What is the frequency? || 125 Hz || 250 Hz || 500 Hz || 8.0 Hz
+a A coil of 100 turns and area 0.020 m² turns at 50 rad s⁻¹ in a 0.10 T field. What is the peak e.m.f.? || 10 V || 0.20 V || 7.1 V || 63 V
+a At resonance V_L = 60 V and V_R = 5.0 V. What is the Q factor? || 12 || 0.083 || 300 || 55
+a In an RC series circuit V_R = 3.0 V and V_C = 4.0 V (r.m.s.). What is the supply p.d.? || 5.0 V || 7.0 V || 1.0 V || 3.5 V
+a In a series circuit R = 40 Ω and X_L = 40 Ω, with no capacitor. What is the phase angle? || 45° || 90° || 0° || 30°
+a How should the p.d. of an inductor be drawn on a phasor diagram? || 90° ahead of the current || 90° behind the current || In line with the current || Opposite to the current
+a How does an oscilloscope show a steady d.c. voltage with the time-base on? || A horizontal line away from the centre || A vertical line through the centre || A sine curve of constant height || A single dot at the centre
+r A coil has a resistance of 6.0 Ω and a reactance of 8.0 Ω at 50 Hz. What current flows with a 20 V r.m.s. supply at 50 Hz? || 2.0 A || 1.4 A || 3.3 A || 2.5 A
+r What mean power is dissipated in a series circuit of R = 6.0 Ω and X_L = 8.0 Ω with 20 V r.m.s. across it? || 24 W || 40 W || 67 W || 56 W
+r The frequency is above the resonance frequency of a series RLC circuit. What is the phase of the current? || It lags the supply p.d. || It leads the supply p.d. || It is in phase with the supply p.d. || It is always 90° ahead
+r The resistance in a series RLC circuit is halved. What happens at resonance? || The current and the Q factor both double || The resonance frequency doubles || The current doubles and the Q factor halves || The Q factor and frequency stay the same
+r A circuit with L = 25 mH must resonate at 2.0 kHz. What value of C is needed? || 0.25 μF || 3.2 μF || 10 nF || 0.0032 F
+r At resonance, the p.d. across the capacitor can be larger than the supply p.d. How is this possible? || V_L and V_C are in antiphase and cancel || The capacitor makes extra energy each cycle || The resistor supplies the extra p.d. || The supply p.d. rises at resonance
+r A series circuit has L = 0.20 H, R = 10 Ω and resonates at 80 Hz. What is its Q factor? || 10 || 1.6 || 0.10 || 63
+r A coil's frequency of rotation doubles. How do the peak e.m.f. and period change? || The e.m.f. doubles and the period halves || Both double || The e.m.f. halves and the period doubles || The e.m.f. stays the same and the period halves
+r A resistor gives out 50 W on a 10 V d.c. supply. What is its mean power on an a.c. supply of peak value 10 V? || 25 W || 50 W || 35 W || 100 W
+r A lamp is in series with a capacitor and an a.c. supply. The frequency is raised. What happens to the lamp? || It gets brighter, as X_C falls || It gets dimmer, as X_C rises || It stays the same, as V is constant || It goes out, as no charge can cross
+wg 2 State what is meant by the r.m.s. value of an alternating current. || The value of the steady direct current; that would dissipate the same mean power in a resistor
+wg 2 State what is meant by the impedance of a circuit. || The r.m.s. p.d. across the circuit divided by the r.m.s. current; It is measured in ohms
+wg 3 State the phase of the current relative to the p.d. for a resistor, an inductor and a capacitor. || Resistor: in phase; Inductor: current lags the p.d. by 90°; Capacitor: current leads the p.d. by 90°
+wg 2 State what is meant by the Q factor of a series RLC circuit. || The p.d. across the inductor (or capacitor) divided by the p.d. across the resistor; at the resonance frequency
+wa 4 A coil of N turns and area A turns at angular velocity ω in a uniform field B. Show that the e.m.f. is ωBAN sin ωt and state its peak and r.m.s. values. || The flux linkage at time t is BAN cos ωt; By Faraday's law the e.m.f. is minus its rate of change, which is ωBAN sin ωt; Peak value ωBAN; r.m.s. value ωBAN/√2
+wa 4 A 100 Ω resistor and a 10 μF capacitor are in series with a 12 V r.m.s., 200 Hz supply. Calculate the reactance, the impedance and the current. || X_C = 1 ÷ (2π × 200 × 10 × 10⁻⁶) = 80 Ω; Z = √(100² + 80²); = 128 Ω; I = 12 ÷ 128 = 94 mA
+wa 3 Explain why the mean power in a pure inductor is zero. || The current and the p.d. are 90° out of phase; For half of the time the inductor takes energy from the supply and stores it in its magnetic field; For the other half it returns the same energy, so the mean is zero
+wr 6 Explain, using phasors and reactance, how the current in a series RLC circuit changes as the frequency is raised from a low value to a high value. || At low frequencies X_C = 1/(ωC) is large, so the impedance is large and the current is small; Here the current leads the supply p.d.; As the frequency rises, X_C falls and X_L = ωL rises; V_L and V_C point in opposite directions on the phasor diagram, so they partly cancel; When X_L = X_C they cancel fully, Z = R, and the current is a maximum and in phase with the supply; Above this frequency X_L is larger, so the impedance rises, the current falls and it lags the p.d.
+wr 6 Discuss how the resistance, inductance and capacitance of a series circuit affect the frequency and the sharpness of its resonance, and why this matters in tuning a radio. || Resonance is at f₀ = 1 ÷ (2π√(LC)), which does not depend on R; Changing C (or L) changes the frequency that is picked out; Q = ω₀L ÷ R, so a small resistance gives a large Q; A large Q gives a tall, narrow resonance curve; The radio then responds strongly to one station and weakly to others close by; If Q is too large, the edges of the band that carries the sound may be cut
+p 1 State State the relationship between the peak value and the r.m.s. value of a sinusoidal current. || I(rms) = I₀ ÷ √2
+p 1 State State the phase difference between the p.d.s across the inductor and the capacitor in a series RLC circuit. || 180° (π rad), they are in antiphase
+p 2 Calculate Calculate the reactance of a 40 mH inductor at 1.5 kHz. || X = 2πfL = 2π × 1500 × 0.040; = 380 Ω
+p 2 Calculate An a.c. supply has a peak p.d. of 17 V. Calculate the mean power dissipated in a 24 Ω resistor connected across it. || V(rms) = 17 ÷ √2 = 12 V; P = 12² ÷ 24 = 6.0 W
+p 3 Calculate A capacitor passes a current of 0.15 A r.m.s. when a 12 V r.m.s., 50 Hz supply is across it. Calculate its capacitance. || X = 12 ÷ 0.15 = 80 Ω; C = 1 ÷ (2π × 50 × 80); = 4.0 × 10⁻⁵ F (40 μF)
+p 3 Describe Describe how to use an oscilloscope to measure the r.m.s. value and frequency of an alternating p.d. || Measure the height from peak to trough in divisions and multiply by the volts per division; Halve it to get the peak value and divide by √2; Measure the length of one or more cycles, multiply by the time-base setting to get the period, and use f = 1/T
+p 4 Calculate A series circuit has R = 50 Ω, L = 0.12 H and C = 15 μF, with a 50 Hz supply. Calculate the impedance and the phase angle between the supply p.d. and the current. || X_L = 2π × 50 × 0.12 = 38 Ω; X_C = 1 ÷ (2π × 50 × 15 × 10⁻⁶) = 212 Ω; Z = √(50² + 174²) = 180 Ω; tan φ = 174 ÷ 50, so φ = 74°, with the current ahead of the supply p.d.
+p 4 Explain Explain why a capacitor lets an alternating current flow in a circuit but blocks a direct current. || With a d.c. supply the capacitor charges until its p.d. equals the supply, and the current stops; With a.c. the p.d. keeps changing; So the capacitor keeps charging and discharging, and charge flows to and from the plates; No charge crosses the gap, but there is a current in the rest of the circuit
+p 5 Calculate A series circuit has L = 50 mH, C = 2.0 μF and R = 20 Ω. It is connected to a 5.0 V r.m.s. supply of variable frequency. Calculate the resonance frequency, the current at resonance and the Q factor. || f₀ = 1 ÷ (2π√(0.050 × 2.0 × 10⁻⁶)); = 503 Hz; I = 5.0 ÷ 20 = 0.25 A; X_L = 2π × 503 × 0.050 = 158 Ω; Q = 158 ÷ 20 = 7.9
+p 5 Calculate A generator coil has 250 turns, each of area 0.012 m², in a field of 0.15 T. It turns 50 times a second. Calculate the peak e.m.f., the r.m.s. e.m.f. and the mean power it delivers to a 60 Ω resistor. Ignore the coil's resistance. || ω = 2π × 50 = 314 rad s⁻¹; Peak = 314 × 0.15 × 0.012 × 250 = 141 V; r.m.s. = 100 V; P = V² ÷ R = 100² ÷ 60; = 167 W
+p 6 Describe Describe an experiment to find how the current in a series RLC circuit varies with frequency, and how to find the resonance frequency and the Q factor from the results. || Connect R, L and C in series with a signal generator and measure the current with an a.c. ammeter, or the p.d. across R with an oscilloscope; Keep the output p.d. of the generator constant; Change the frequency in steps and take more readings near the peak; Plot current against frequency; The resonance frequency is where the current is greatest; At this frequency measure V_L (or V_C) and V_R, and Q = V_L ÷ V_R
+p 6 Explain Explain, with the help of a phasor diagram, how the p.d.s across R, L and C in series combine to give the supply p.d. || The current is the same in every part, so it is used as the reference phasor; V_R is drawn in line with the current; V_L is drawn 90° ahead of the current; V_C is drawn 90° behind the current, opposite to V_L; The net reactive p.d. is V_L − V_C; By Pythagoras, V² = V_R² + (V_L − V_C)², and tan φ = (V_L − V_C) ÷ V_R
+p 6 Compare Compare the behaviour of a resistor, an inductor and a capacitor when each is connected to an a.c. supply whose frequency is slowly increased. || The resistor's current does not depend on frequency and is in phase with the p.d.; The inductor's reactance, ωL, rises with frequency, so its current falls; Its current lags the p.d. by 90°; The capacitor's reactance, 1/(ωC), falls as frequency rises, so its current rises; Its current leads the p.d. by 90°; Only the resistor dissipates energy on average, as the others store it and give it back each cycle
+p 2 Explain Explain why an alternating current heats a resistor even though its mean value is zero. || The power is I²R; This is positive whichever way the current flows, so the mean power is not zero
+c What is the flux linkage of a coil rotating in a uniform field? ~~ BAN cos ωt
+c What is the e.m.f. of a coil rotating in a uniform field? ~~ V = ωBAN sin ωt
+c What is the r.m.s. e.m.f. of a rotating coil? ~~ ωBAN/√2
+c Define the r.m.s. value of a current. ~~ The steady current that would give the same mean power in a resistor.
+c How are peak and r.m.s. values linked? ~~ I₀ = √2 × I(rms) and V₀ = √2 × V(rms)
+c How do you find mean power in an a.c. circuit? ~~ Use r.m.s. values: P = IV = I²R = V²/R, for the resistance only.
+c What is the reactance of an inductor? ~~ X_L = ωL = 2πfL
+c What is the reactance of a capacitor? ~~ X_C = 1/(ωC) = 1/(2πfC)
+c What is the phase of the current in an inductor? ~~ It lags the p.d. by 90°.
+c What is the phase of the current in a capacitor? ~~ It leads the p.d. by 90°.
+c Why is the mean power in an inductor zero? ~~ It stores energy in its magnetic field and gives it all back each cycle.
+c What is impedance? ~~ Z = V(rms)/I(rms), in ohms.
+c Give the impedance of a series RLC circuit. ~~ Z = √(R² + (X_L − X_C)²)
+c How do you find the phase angle in a series RLC circuit? ~~ tan φ = (X_L − X_C)/R
+c What is a phasor? ~~ A rotating arrow whose length is the peak (or r.m.s.) value and whose angle is the phase.
+c Which way do V_L and V_C point on a phasor diagram? ~~ In opposite directions: V_L 90° ahead of the current, V_C 90° behind.
+c What is the condition for resonance in a series RLC circuit? ~~ X_L = X_C, so ω²LC = 1.
+c What are the impedance and phase at resonance? ~~ Z = R (its lowest value) and the current is in phase with the supply p.d.
+c Define the Q factor at resonance. ~~ Q = V_L/V_R = V_C/V_R = ω₀L/R
+c How does the Q factor affect the resonance curve? ~~ A high Q gives a tall, sharp peak. A low Q gives a low, broad one.
+c Does the resistance change the resonance frequency of a series RLC circuit? ~~ No, but it changes the height and sharpness of the peak.
+c What does the Y-gain of an oscilloscope set? ~~ The number of volts for each vertical division.
+c How do you find frequency from an oscilloscope trace? ~~ Divisions in one cycle × time-base gives the period. Then f = 1/T.
+c How does a series RLC circuit pick out one radio station? ~~ C is changed until the resonance frequency matches the station, so that signal gives the largest current.
+c What happens to X_C as the frequency falls to zero? ~~ It becomes extremely large, so a capacitor blocks d.c.
+c What happens to X_L as the frequency rises? ~~ It rises in proportion.
+c How is an RC series circuit's supply p.d. found from V_R and V_C? ~~ V = √(V_R² + V_C²)
+c Why can V_C be larger than the supply p.d. at resonance? ~~ V_L and V_C are equal and opposite at every moment, so they cancel in the total.

@@ -1,0 +1,35 @@
+g What is heat, in physics? || Energy moving because of a temperature difference || Energy stored inside a hot body || The total kinetic energy of the molecules || A measure of how fast molecules move
+g What is true when two bodies are in thermal equilibrium? || No net heat flows between them || They have the same internal energy || They have the same heat capacity || No molecules move in either body
+g Which equation is the first law of thermodynamics? || ΔU = Q − W || ΔU = W ÷ Q || Q = ΔU − W || W = Q + ΔU
+g In ΔU = Q − W, what does W stand for? || The work done by the system || The work done on the system || The heat given to the system || The weight of the system
+g What does the area under a p–V graph give? || The work done || The heat supplied || The internal energy || The temperature change
+g Which equation gives the work done by a gas at constant pressure? || W = pΔV || W = VΔp || W = p ÷ ΔV || W = nRΔT
+g What is the internal energy of an ideal monatomic gas? || U = (3/2)nRT || U = (1/2)nRT || U = nRT || U = (3/2)pT
+a A gas expands from 2.0 × 10⁻³ m³ to 5.0 × 10⁻³ m³ at 1.0 × 10⁵ Pa. How much work does it do? || 300 J || 500 J || 200 J || 700 J
+a A gas takes in 400 J of heat and does 150 J of work. What is ΔU? || +250 J || +550 J || −250 J || −550 J
+a A gas is squeezed so that 80 J of work is done on it, and it gives out 30 J of heat. What is ΔU? || +50 J || +110 J || −50 J || −110 J
+a What is the internal energy of 2.0 mol of helium at 300 K? (R = 8.31 J mol⁻¹ K⁻¹) || 7.5 kJ || 5.0 kJ || 2.5 kJ || 3.7 kJ
+a Why is W usually ignored when a solid is heated? || Its volume hardly changes || Its pressure is always zero || Its molecules do not move || Its temperature stays constant
+a How much heat raises 0.80 kg of aluminium by 25 K? (c = 900 J kg⁻¹ K⁻¹) || 18 kJ || 22 kJ || 29 kJ || 720 J
+a The temperature of an ideal gas stays constant while it expands. What is true? || Q = W and ΔU = 0 || Q = 0 and ΔU = W || W = 0 and ΔU = Q || Q = ΔU and W is negative
+a A gas is heated at constant volume. What is true? || All the heat becomes internal energy || All the heat becomes work done || The internal energy stays the same || The gas does positive work
+a Which statement about absolute zero is correct? || The internal energy is at its minimum || All of the molecules have no energy at all || The pressure of any solid becomes zero || The internal energy becomes negative
+a A block at 80 °C touches a block at 20 °C. What decides the direction of heat flow? || The temperatures of the blocks || The masses of the blocks || The internal energies of the blocks || The heat capacities of the blocks
+r A gas goes round a closed cycle and does 200 J of net work. What is the net heat supplied? || 200 J || 0 J || −200 J || 400 J
+r 0.50 mol of a monatomic gas is heated at constant pressure from 300 K to 400 K. How much heat is supplied? (R = 8.31 J mol⁻¹ K⁻¹) || 1040 J || 623 J || 416 J || 208 J
+r On a p–V graph a gas goes from (1 × 10⁵ Pa, 4 × 10⁻³ m³) in a straight line to (3 × 10⁵ Pa, 2 × 10⁻³ m³). How much work is done on the gas? || 400 J || 200 J || 600 J || 800 J
+r A 50 W heater warms 0.20 kg of a metal from 20 °C to 60 °C in 80 s. The accepted c is 460 J kg⁻¹ K⁻¹. What fraction of the energy was lost? || 8% || 20% || 50% || 92%
+r A monatomic gas at 2.0 × 10⁵ Pa fills 3.0 × 10⁻³ m³. What is its internal energy? || 900 J || 600 J || 400 J || 1800 J
+r A gas expands quickly so that no heat enters. What happens to its temperature? || It falls, as the gas does work || It rises, as the molecules spread out || It stays the same, as Q is zero || It falls, as heat is lost to the air
+wa 4 A cylinder holds 0.040 mol of a monatomic gas at 290 K. It takes in 60 J of heat and does 25 J of work. Calculate the final temperature. (R = 8.31 J mol⁻¹ K⁻¹) || ΔU = Q − W = 60 − 25 = 35 J; ΔU = (3/2)nRΔT; ΔT = 35 ÷ (1.5 × 0.040 × 8.31) = 70 K; Final temperature = 360 K
+wr 6 Describe how to measure the specific heat capacity of a metal block with an electrical heater. Include the measurements, the graph and how heat losses are dealt with. || Put a heater and a thermometer in holes in the block, with a little oil for good contact; Measure the mass of the block and lag it with insulation; Record the current, the potential difference and the temperature at regular times; Energy supplied = IVt and Q = mcΔθ; Plot temperature against time, so the gradient is IV ÷ (mc) and c = IV ÷ (m × gradient); Use the early straight part of the graph, because heat losses rise as the block gets hotter and make c come out too large
+c What is the first law of thermodynamics? ~~ ΔU = Q − W, where Q is heat supplied to the system and W is work done by it.
+c What does a negative W mean? ~~ Work is done on the system, for example when a gas is compressed.
+c What does a negative Q mean? ~~ Heat leaves the system.
+c Why is it wrong to say that a body contains heat? ~~ Heat is energy in transit. A body has internal energy.
+c How do you find the work done when the pressure changes? ~~ Find the area under the p–V graph.
+c What is specific heat capacity? ~~ The heat needed to raise the temperature of 1 kg of a substance by 1 K.
+c What is the internal energy of an ideal monatomic gas in terms of p and V? ~~ U = (3/2)pV, because pV = nRT.
+c Why does an ideal gas have no potential energy between its molecules? ~~ There are no forces between the molecules, apart from in collisions.
+c How can absolute zero be estimated in a laboratory? ~~ Plot pressure (or volume) against temperature for a fixed mass of gas and extend the line back to zero.
+c What is the net change in internal energy for a gas taken round a closed cycle? ~~ Zero, because it returns to the same temperature.

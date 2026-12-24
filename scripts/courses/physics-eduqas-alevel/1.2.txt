@@ -1,0 +1,31 @@
+g What is mean speed? || Total distance travelled ÷ total time taken || Total displacement ÷ total time taken || Change in velocity ÷ total time taken || Total time taken ÷ total distance travelled
+g What is instantaneous velocity? || The rate of change of displacement at one moment || The total displacement divided by the total time || The greatest velocity reached during the motion || The rate of change of distance over a whole journey
+g What does a horizontal line on a velocity–time graph show? || Constant velocity || Constant acceleration || An object at rest || Increasing displacement at a rising rate
+g What is terminal velocity? || The constant velocity reached when drag balances weight || The velocity of an object just as it hits the ground || The highest velocity possible in a vacuum || The velocity at which weight becomes zero
+g What is the acceleration of a falling object at the moment it is released from rest in air? || g, because there is no drag yet || Zero, because it is not yet moving || Less than g, because of the drag || More than g, because drag is small
+g Which equation links v, u, a and x without time? || v² = u² + 2ax || v = u + at || x = ut + ½at² || x = ½(u + v)t
+a The gradient of a displacement–time graph falls steadily to zero. What is the object doing? || Slowing down until it stops || Moving at a steady speed || Speeding up from rest || Moving back to its start
+r A ball is thrown horizontally at 12 m s⁻¹ from a height of 20 m. What is its speed as it lands? (g = 9.81 m s⁻²) || 23 m s⁻¹ || 20 m s⁻¹ || 12 m s⁻¹ || 32 m s⁻¹
+r A car brakes from 30 m s⁻¹ at 6.0 m s⁻² after a reaction time of 0.60 s. What is the total stopping distance? || 93 m || 75 m || 18 m || 168 m
+r An object falls through air. Which statement about its velocity–time graph is correct? || The gradient starts at g and falls to zero || The gradient starts at zero and rises to g || The gradient stays equal to g all the way || The gradient starts at g and becomes negative
+r A stone is dropped down a well and the splash is heard 2.0 s later. Ignoring the time for sound to travel, how deep is the water surface? || 20 m || 10 m || 39 m || 4.9 m
+wg 2 Explain what is meant by the independence of the vertical and horizontal motion of a projectile. || The horizontal velocity stays constant because no horizontal force acts; The vertical motion has the constant acceleration g and is not affected by the horizontal velocity
+wr 6 Describe an experiment to measure g by free fall. Include the measurements, the graph you would plot and one source of error. || Hold a steel ball with an electromagnet above a trapdoor or use light gates; Measure the height h from the bottom of the ball to the trapdoor with a metre rule; An electronic timer starts when the ball is released and stops when it hits the trapdoor; Repeat for several heights and take mean times; Plot h against t², or 2h against t², and use the gradient, as h = ½gt² means the gradient is ½g; A delay in the magnet releasing the ball makes t too large, so g comes out too small
+c What is the definition of acceleration? ~~ The rate of change of velocity, in m s⁻².
+c How do you find instantaneous speed from a curved distance–time graph? ~~ Draw a tangent at that time and find its gradient.
+c How do you find displacement from a curved velocity–time graph? ~~ Estimate the area under the curve, for example by counting squares.
+c Derive x = ½(u + v)t. ~~ Displacement is the area under the v–t graph. For uniform acceleration this is a trapezium with sides u and v and width t.
+c Derive x = ut + ½at². ~~ Put v = u + at into x = ½(u + v)t.
+c Why does a skydiver's acceleration fall before terminal velocity? ~~ Drag grows with speed, so the resultant force (weight − drag) gets smaller.
+c A ball is dropped and an identical ball is thrown horizontally from the same height. Which lands first? ~~ They land together, because the vertical motion is the same for both.
+c How do you find the landing speed of a projectile? ~~ Find the horizontal and vertical velocities, then use Pythagoras.
+c What is the vertical velocity of a projectile at its highest point? ~~ Zero. The horizontal velocity is unchanged.
+c What sign should you give g if upwards is positive? ~~ Negative: −9.81 m s⁻².
+c What does a negative velocity mean on a velocity–time graph? ~~ The object is moving in the opposite direction to the one chosen as positive.
+c Which graph should you plot to find g from drop heights and times? ~~ h against t². The gradient is ½g.
+c What does a straight line on a displacement–time graph show? ~~ Constant velocity, equal to the gradient.
+c How does air resistance change the path of a projectile? ~~ It lowers the maximum height and the range, and the path is no longer symmetrical.
+c What is displacement? ~~ The distance moved in a straight line in a stated direction. It is a vector.
+c What are the initial velocity components of a projectile launched at speed u and angle θ? ~~ Horizontal u cos θ, vertical u sin θ.
+c What is the drop time for a height h from rest? ~~ t = √(2h/g)
+c Why can the equations of motion not be used for a skydiver? ~~ The acceleration is not constant, because the drag changes with speed.

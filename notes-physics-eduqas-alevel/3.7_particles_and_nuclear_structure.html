@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.7 — Particles and Nuclear Structure</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.7 Particles and Nuclear Structure</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3: Light, Nuclei and Options</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 3</strong>. You need the nuclear atom, the quark and lepton model, the four interactions, and how to use conservation laws in particle reactions.</p>
+
+<h2>1. The nuclear atom</h2>
+
+<h3>Rutherford's alpha scattering</h3>
+
+<p>Geiger and Marsden, working for Rutherford, fired alpha particles at very thin gold foil in a vacuum.</p>
+
+<table>
+    <tr><th>Observation</th><th>Conclusion</th></tr>
+    <tr><td>Most went <strong>straight through</strong></td><td>Most of the atom is empty space</td></tr>
+    <tr><td>A few were deflected through <strong>large angles</strong></td><td>There is a small, charged nucleus</td></tr>
+    <tr><td>Very few came <strong>almost straight back</strong></td><td>The nucleus holds nearly all of the mass and is tiny</td></tr>
+</table>
+
+<h3>Why the older model failed</h3>
+
+<p>In the older model, positive charge was spread through the whole atom. The largest electric field would then be at the surface, where r is about 10⁻¹⁰ m.</p>
+
+<p>In a nuclear atom an alpha particle can get within about 10⁻¹⁴ m of the same charge. The force depends on 1/r², so it can be about (10⁻¹⁰/10⁻¹⁴)² = <strong>10⁸ times larger</strong>. Only a force this large can turn back a fast alpha particle.</p>
+
+<h2>2. Atomic Structure</h2>
+<div class="definition"><strong>Atom:</strong> A nucleus (protons + neutrons) surrounded by orbiting electrons. The nucleus contains almost all the mass but occupies a tiny fraction of the volume (~10<sup>-15</sup> m diameter vs ~10<sup>-10</sup> m for the atom). The nucleus is therefore approximately 10<sup>5</sup> times smaller than the atom.</div>
+
+<table>
+  <tr><th>Particle</th><th>Relative Charge</th><th>Relative Mass</th><th>Absolute Charge / C</th><th>Rest Mass / kg</th></tr>
+  <tr><td>Proton</td><td>+1</td><td>1</td><td>+1.60 &times; 10<sup>-19</sup></td><td>1.673 &times; 10<sup>-27</sup></td></tr>
+  <tr><td>Neutron</td><td>0</td><td>1</td><td>0</td><td>1.675 &times; 10<sup>-27</sup></td></tr>
+  <tr><td>Electron</td><td>-1</td><td>1/1836</td><td>-1.60 &times; 10<sup>-19</sup></td><td>9.109 &times; 10<sup>-31</sup></td></tr>
+</table>
+
+<h3>Notation</h3>
+<p>A nuclide is written as <sup>A</sup><sub>Z</sub>X, where A = mass number (protons + neutrons), Z = atomic number (protons). The number of neutrons N = A - Z.</p>
+
+<div class="definition"><strong>Isotopes:</strong> Atoms of the same element (same Z) with different numbers of neutrons (different A). They have identical chemical properties (same electron configuration) but different physical properties (e.g. density, stability, nuclear behaviour).</div>
+
+<p><strong>Real-world application:</strong> Isotopes have widespread medical and industrial uses. Carbon-14 is used in radiocarbon dating of archaeological artefacts. Iodine-131 is used to treat thyroid cancer. Uranium-235 and Uranium-238 are isotopes with very different nuclear properties — only U-235 undergoes thermal neutron fission.</p>
+
+<h3>Particles in this course</h3>
+
+<p>Matter is made of <strong>quarks</strong> and <strong>leptons</strong>, in three generations.</p>
+
+<table>
+    <tr><th>Generation</th><th>Leptons</th><th>Quarks</th></tr>
+    <tr><td><strong>First</strong></td><td>Electron (e⁻), electron neutrino (νₑ)</td><td>Up (u), down (d)</td></tr>
+    <tr><td><strong>Second</strong></td><td>Muon (μ⁻), muon neutrino</td><td>Charm (c), strange (s)</td></tr>
+    <tr><td><strong>Third</strong></td><td>Tau (τ⁻), tau neutrino</td><td>Top (t), bottom (b)</td></tr>
+</table>
+
+<p>Eduqas questions use only <strong>first generation</strong> particles in calculations: u, d, e⁻, νₑ and their antiparticles.</p>
+
+<ul>
+    <li>Up quark: charge <strong>+⅔e</strong>. Down quark: charge <strong>−⅓e</strong>.</li>
+    <li>Every particle has an <strong>antiparticle</strong> of the same mass and opposite charge.</li>
+    <li>Quarks and antiquarks are <strong>never found alone</strong>.</li>
+</ul>
+
+<h3>Hadrons</h3>
+
+<table>
+    <tr><th>Type</th><th>Made of</th><th>Examples</th></tr>
+    <tr><td><strong>Baryon</strong></td><td>Three quarks</td><td>Proton (uud), neutron (udd)</td></tr>
+    <tr><td><strong>Antibaryon</strong></td><td>Three antiquarks</td><td>Antiproton</td></tr>
+    <tr><td><strong>Meson</strong></td><td>A quark and an antiquark</td><td>Pions</td></tr>
+</table>
+
+<ul>
+    <li>π⁺ is an up quark and an anti-down quark.</li>
+    <li>π⁻ is a down quark and an anti-up quark.</li>
+    <li>π⁰ is an up or down quark with its own antiquark.</li>
+</ul>
+
+<h3>Checking Quark Compositions</h3>
+<div class="worked-example">
+<strong>Worked Example:</strong> Verify the quark compositions and properties of key particles.<br><br>
+<strong>Proton (uud):</strong><br>
+Charge = +2/3 + 2/3 - 1/3 = +1 &#10004;<br>
+Baryon number = +1/3 + 1/3 + 1/3 = +1 &#10004;<br>
+Strangeness = 0 + 0 + 0 = 0 &#10004;<br><br>
+
+<strong>Neutron (udd):</strong><br>
+Charge = +2/3 - 1/3 - 1/3 = 0 &#10004;<br>
+Baryon number = +1/3 + 1/3 + 1/3 = +1 &#10004;<br><br>
+
+<strong>&pi;<sup>+</sup> pion (u<span style="text-decoration:overline;">d</span>):</strong><br>
+Charge = +2/3 + 1/3 = +1 &#10004; (the antiquark <span style="text-decoration:overline;">d</span> has charge +1/3)<br>
+Baryon number = +1/3 - 1/3 = 0 &#10004; (mesons have B = 0)<br><br>
+
+<strong>K<sup>+</sup> kaon (u<span style="text-decoration:overline;">s</span>):</strong><br>
+Charge = +2/3 + 1/3 = +1 &#10004;<br>
+Strangeness = 0 + (+1) = +1 &#10004; (anti-strange has strangeness +1)
+</div>
+
+<h2>3. Antiparticles</h2>
+<div class="definition"><strong>Antiparticle:</strong> Every particle has a corresponding antiparticle with the same mass and rest energy but opposite charge, baryon number, lepton number, and strangeness. Predicted by Dirac (1928) and confirmed by Anderson's discovery of the positron (1932).</div>
+<table>
+  <tr><th>Particle</th><th>Antiparticle</th><th>Notes</th></tr>
+  <tr><td>Electron (e<sup>-</sup>)</td><td>Positron (e<sup>+</sup>)</td><td>First antiparticle discovered (Anderson, 1932)</td></tr>
+  <tr><td>Proton (p)</td><td>Antiproton (<span style="text-decoration:overline;">p</span>)</td><td>Charge = -1, baryon number = -1</td></tr>
+  <tr><td>Neutron (n)</td><td>Antineutron (<span style="text-decoration:overline;">n</span>)</td><td>Same charge (0) but opposite baryon number</td></tr>
+  <tr><td>Neutrino (&nu;<sub>e</sub>)</td><td>Antineutrino (<span style="text-decoration:overline;">&nu;</span><sub>e</sub>)</td><td>Opposite lepton number</td></tr>
+</table>
+
+<h3>Pair Production and Annihilation</h3>
+<p><strong>Annihilation:</strong> A particle meets its antiparticle, both are destroyed, and their mass-energy is converted into two gamma photons (two photons are needed to conserve momentum).</p>
+<div class="equation">Minimum energy of each photon: E<sub>photon</sub> = m<sub>0</sub>c<sup>2</sup></div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Calculate the minimum energy and wavelength of photons produced when an electron and positron annihilate at rest.<br><br>
+Rest energy of electron = m<sub>e</sub>c<sup>2</sup> = 9.109 &times; 10<sup>-31</sup> &times; (3.0 &times; 10<sup>8</sup>)<sup>2</sup> = 8.20 &times; 10<sup>-14</sup> J = 0.511 MeV<br><br>
+Each photon carries at least this energy: E = 0.511 MeV = 8.20 &times; 10<sup>-14</sup> J<br><br>
+Wavelength: &lambda; = hc/E = (6.63 &times; 10<sup>-34</sup> &times; 3.0 &times; 10<sup>8</sup>) / 8.20 &times; 10<sup>-14</sup> = <strong>2.43 &times; 10<sup>-12</sup> m</strong><br>
+This is in the gamma ray region of the EM spectrum.
+</div>
+
+<p><strong>Pair production:</strong> A photon with sufficient energy creates a particle-antiparticle pair. The photon must have energy of at least 2m<sub>0</sub>c<sup>2</sup>. This usually occurs near a nucleus (to conserve momentum — the nucleus recoils to absorb the excess momentum).</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Calculate the minimum photon energy for electron-positron pair production.<br><br>
+E<sub>min</sub> = 2m<sub>e</sub>c<sup>2</sup> = 2 &times; 0.511 MeV = <strong>1.022 MeV</strong><br><br>
+The corresponding minimum frequency: f = E/h = 1.022 &times; 10<sup>6</sup> &times; 1.6 &times; 10<sup>-19</sup> / 6.63 &times; 10<sup>-34</sup> = 2.47 &times; 10<sup>20</sup> Hz (gamma ray)
+</div>
+
+<p><strong>Real-world application:</strong> PET (Positron Emission Tomography) scanners exploit electron-positron annihilation. A radioactive tracer emits positrons which annihilate with electrons in the body, producing pairs of gamma photons detected by the scanner. This is used to image brain activity, detect cancers, and monitor heart function.</p>
+
+<h2>4. The four interactions</h2>
+
+<table>
+    <tr><th>Interaction</th><th>Felt by</th><th>Range</th><th>Notes</th></tr>
+    <tr><td><strong>Gravitational</strong></td><td>All matter</td><td>Infinite</td><td>Far too weak to notice between particles</td></tr>
+    <tr><td><strong>Weak</strong></td><td>All leptons and quarks</td><td>Very short</td><td>The only one that can change a quark's type</td></tr>
+    <tr><td><strong>Electromagnetic</strong></td><td>Charged particles</td><td>Infinite</td><td>Also felt by neutral hadrons, as quarks are charged</td></tr>
+    <tr><td><strong>Strong</strong></td><td>Quarks, and so hadrons</td><td>Short</td><td>Holds quarks and nuclei together</td></tr>
+</table>
+
+<h2>5. Conservation laws</h2>
+
+<p>Every reaction conserves:</p>
+
+<ul>
+    <li><strong>charge</strong></li>
+    <li><strong>lepton number:</strong> +1 for a lepton, −1 for an antilepton</li>
+    <li><strong>baryon number:</strong> +1 for a baryon, −1 for an antibaryon, so ⅓ for each quark.</li>
+</ul>
+
+<p><strong>Example.</strong> Beta decay: n → p + e⁻ + an electron antineutrino.</p>
+
+<table>
+    <tr><th></th><th>Before</th><th>After</th></tr>
+    <tr><td><strong>Charge</strong></td><td>0</td><td>+1 − 1 + 0 = 0</td></tr>
+    <tr><td><strong>Baryon number</strong></td><td>1</td><td>1 + 0 + 0 = 1</td></tr>
+    <tr><td><strong>Lepton number</strong></td><td>0</td><td>0 + 1 − 1 = 0</td></tr>
+</table>
+
+<p>This is why an antineutrino must be made as well as an electron.</p>
+
+<h3>How to spot the weak interaction</h3>
+
+<p>A reaction is weak if:</p>
+
+<ul>
+    <li>a <strong>neutrino</strong> or antineutrino takes part, or</li>
+    <li>a quark <strong>changes type</strong>, for example d → u in beta decay.</li>
+</ul>
+
+<p>A reaction that makes a <strong>photon</strong> is electromagnetic. A quick reaction in which hadrons only rearrange or make quark–antiquark pairs is <strong>strong</strong>.</p>
+
+<div class="exam-tip">For a full mark answer, give the reason: "a neutrino takes part, so it is weak", not only the name.</div>
+
+</div>
+</body>
+</html>

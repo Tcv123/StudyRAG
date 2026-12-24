@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.8 — Thermal Physics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.8 Thermal Physics</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 1: Newtonian Physics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need the meaning of internal energy, heat and work, the first law of thermodynamics, work done on a p–V graph, and specific heat capacity.</p>
+
+<h2>1. Internal energy</h2>
+
+<div class="definition">
+    <strong>Internal energy</strong> — The sum of the kinetic and potential energies of all the molecules in a system.
+</div>
+
+<ul>
+    <li><strong>Absolute zero</strong> (0 K) is the temperature at which the internal energy is a <strong>minimum</strong>. It is not true that molecules have no energy at all.</li>
+    <li>An <strong>ideal monatomic gas</strong> has no potential energy between its molecules, so its internal energy is all kinetic: <strong>U = (3/2)nRT</strong>.</li>
+    <li>For a fixed amount of ideal gas, U depends only on <strong>temperature</strong>.</li>
+</ul>
+
+<h2>2. Heat and work</h2>
+
+<div class="definition">
+    <strong>Heat</strong> — Energy in transit between a system and its surroundings because of a <strong>temperature difference</strong>.
+</div>
+
+<ul>
+    <li>A body does not contain heat. It contains internal energy.</li>
+    <li>If no heat flows between two systems in contact, they are in <strong>thermal equilibrium</strong> and at the same temperature.</li>
+    <li><strong>Work</strong> is also energy in transit. A gas does work when it expands and pushes something back.</li>
+</ul>
+
+<h2>3. The first law of thermodynamics</h2>
+<div class="definition"><strong>System:</strong> the matter that we are studying, such as the gas in a cylinder.</div>
+<div class="definition"><strong>Internal energy, U:</strong> the sum of the randomly distributed kinetic and potential energies of all the particles. For an ideal gas it depends only on temperature.</div>
+<div class="equation">Q = ΔU + W</div>
+<table>
+  <tr><th>Symbol</th><th>Meaning</th><th>Positive when</th></tr>
+  <tr><td>Q</td><td>Energy transferred <strong>to</strong> the system by heating</td><td>Heat goes in</td></tr>
+  <tr><td>ΔU</td><td>Increase in internal energy</td><td>Temperature rises</td></tr>
+  <tr><td>W</td><td>Work done <strong>by</strong> the system</td><td>The gas expands</td></tr>
+</table>
+<div class="exam-tip">Decide the sign of each quantity before you put numbers in. If a gas is compressed, W is negative. If heat leaves, Q is negative.</div>
+<div class="worked-example"><strong>Worked example:</strong> A gas is given 500 J by heating and does 200 J of work. ΔU = Q − W = 500 − 200 = <strong>+300 J</strong>, so the temperature rises.</div>
+
+<h3>The first law in Eduqas's form</h3>
+
+<p><strong>ΔU = Q − W</strong></p>
+
+<table>
+    <tr><th>Symbol</th><th>Positive</th><th>Negative</th></tr>
+    <tr><td><strong>ΔU</strong></td><td>Internal energy rises</td><td>Internal energy falls</td></tr>
+    <tr><td><strong>Q</strong></td><td>Heat enters the system</td><td>Heat leaves the system</td></tr>
+    <tr><td><strong>W</strong></td><td>The system does work (expands)</td><td>Work is done on the system (compressed)</td></tr>
+</table>
+
+<div class="exam-tip">Write down the sign of Q and W before you put numbers in. Most lost marks come from the sign of W.</div>
+
+<h2>4. Work done by a gas</h2>
+
+<ul>
+    <li>At <strong>constant pressure</strong>: W = pΔV.</li>
+    <li>If the pressure changes, W is the <strong>area under the p–V graph</strong>.</li>
+    <li>At <strong>constant volume</strong>: W = 0, so ΔU = Q.</li>
+    <li>In a <strong>closed cycle</strong> the gas returns to its first temperature, so ΔU = 0 and the net heat in equals the net work done, which is the area of the loop.</li>
+</ul>
+
+<p><strong>Example.</strong> 0.50 mol of a monatomic gas is heated at constant pressure from 300 K to 400 K.</p>
+
+<ol>
+    <li>ΔU = (3/2) × 0.50 × 8.31 × 100 = 623 J</li>
+    <li>W = pΔV = nRΔT = 0.50 × 8.31 × 100 = 416 J</li>
+    <li>Q = ΔU + W = <strong>1040 J</strong></li>
+</ol>
+
+<p><strong>Solids and liquids</strong> hardly change volume, so W is usually negligible and Q = ΔU.</p>
+
+<h3>Specific Heat Capacity</h3>
+<div class="definition"><strong>Specific heat capacity (c):</strong> The energy required to raise the temperature of 1 kg of a substance by 1 K (or 1 &deg;C). Units: J kg<sup>-1</sup> K<sup>-1</sup>.</div>
+<div class="equation">Q = mc&Delta;&theta;</div>
+<ul>
+  <li>Q = energy transferred (J)</li>
+  <li>m = mass (kg)</li>
+  <li>c = specific heat capacity (J kg<sup>-1</sup> K<sup>-1</sup>)</li>
+  <li>&Delta;&theta; = change in temperature (K or &deg;C &mdash; both work since the intervals are equal)</li>
+</ul>
+
+<table>
+  <tr><th>Substance</th><th>Specific heat capacity (J kg<sup>-1</sup> K<sup>-1</sup>)</th></tr>
+  <tr><td>Water</td><td>4200</td></tr>
+  <tr><td>Aluminium</td><td>900</td></tr>
+  <tr><td>Copper</td><td>390</td></tr>
+  <tr><td>Iron/Steel</td><td>450</td></tr>
+  <tr><td>Air</td><td>~1000</td></tr>
+</table>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A 2.0 kW kettle contains 1.5 kg of water at 20 &deg;C. How long does it take to heat the water to 100 &deg;C? Assume all energy goes into heating the water (no losses).<br><br>
+<strong>Solution:</strong><br>
+Q = mc&Delta;&theta; = 1.5 &times; 4200 &times; (100 &minus; 20) = 1.5 &times; 4200 &times; 80 = 504000 J<br>
+P = Q/t, so t = Q/P = 504000 / 2000 = <strong>252 s</strong> (about 4.2 minutes)<br>
+In practice it takes longer because energy is lost to the surroundings and to heating the kettle itself.
+</div>
+
+<h2>5. Practical work: specific heat capacity of a solid</h2>
+
+<ol>
+    <li>Put an electrical heater and a thermometer into holes in a metal block. A drop of oil gives good thermal contact.</li>
+    <li>Measure the mass and wrap the block in insulation.</li>
+    <li>Switch on. Record the current, the p.d. and the temperature every minute.</li>
+    <li>Plot temperature against time. In the straight part, IV = mc × gradient, so <strong>c = IV ÷ (m × gradient)</strong>.</li>
+    <li>Heat losses make c come out too <strong>large</strong>. Use the early part of the graph, where the losses are smallest.</li>
+</ol>
+
+<h2>6. Practical work: estimating absolute zero</h2>
+
+<ol>
+    <li>Put a sealed flask of air in a water bath, joined to a pressure gauge.</li>
+    <li>Stir, wait for the readings to settle, and record the pressure at temperatures from 0 °C to 100 °C.</li>
+    <li>Plot pressure against temperature in °C and draw the best straight line.</li>
+    <li>Extend the line back to zero pressure. It meets the temperature axis at about <strong>−273 °C</strong>.</li>
+</ol>
+
+<p>The line is extended a long way beyond the data, so a small change in gradient makes a large change in the answer. Use as wide a range of temperatures as you can.</p>
+
+</div>
+</body>
+</html>

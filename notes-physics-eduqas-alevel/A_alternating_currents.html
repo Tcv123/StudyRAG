@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas A — Alternating Currents</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>A Alternating Currents</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3 option (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is <strong>Option A</strong> in <strong>Component 3, Section B</strong>. You study only one of the four options. You need the rotating coil, rms values, the oscilloscope, reactance, phasors, and resonance in LCR circuits.</p>
+
+<h2>1. The rotating coil</h2>
+
+<p>A flat coil of N turns and area A rotates at angular velocity ω in a uniform field B.</p>
+
+<ul>
+    <li>Flux linkage: <strong>BAN cos ωt</strong></li>
+    <li>Induced e.m.f.: <strong>V = ωBAN sin ωt</strong></li>
+    <li>Peak e.m.f.: <strong>V₀ = ωBAN</strong></li>
+</ul>
+
+<table>
+    <tr><th>Change</th><th>Effect on the peak e.m.f.</th><th>Effect on the frequency</th></tr>
+    <tr><td>Double B, A or N</td><td>Doubles</td><td>None</td></tr>
+    <tr><td>Double the speed of rotation</td><td>Doubles</td><td>Doubles</td></tr>
+</table>
+
+<p><strong>Example.</strong> A coil of 200 turns and area 0.012 m² turns 50 times a second in a field of 0.15 T.</p>
+
+<p>V₀ = 2π × 50 × 0.15 × 0.012 × 200 = <strong>113 V</strong></p>
+
+<h2>2. Describing an alternating current</h2>
+
+<div class="definition">
+    <strong>Frequency</strong> — The number of complete cycles per second. f = 1/T.
+</div>
+
+<div class="definition">
+    <strong>Peak value</strong> — The greatest size of the current or p.d. in a cycle.
+</div>
+
+<div class="definition">
+    <strong>Root mean square (rms) value</strong> — The steady current or p.d. that would give the same mean power in the same resistor.
+</div>
+
+<p>For a sine wave: <strong>V<sub>rms</sub> = V₀/√2</strong> and <strong>I<sub>rms</sub> = I₀/√2</strong>.</p>
+
+<p>The mean of an alternating current over a cycle is zero, so the ordinary mean is no use. Squaring makes every value positive. That is why we square, take the mean, and then take the square root.</p>
+
+<h3>Mean power in a resistor</h3>
+
+<p><strong>P = I<sub>rms</sub> V<sub>rms</sub> = I<sub>rms</sub>²R = V<sub>rms</sub>²/R</strong></p>
+
+<p>The mean power is <strong>half</strong> the peak power.</p>
+
+<p><strong>Example.</strong> UK mains is 230 V rms. The peak is 230 × √2 = <strong>325 V</strong>. A 1.2 kΩ resistor across it takes 230² ÷ 1200 = <strong>44 W</strong>.</p>
+
+<div class="exam-tip">Meters show rms values. Use rms for power, and peak values when you ask if a component will break down.</div>
+
+<h2>3. Using an oscilloscope</h2>
+
+<p>An oscilloscope draws a graph of p.d. (up) against time (across).</p>
+
+<table>
+    <tr><th>Control</th><th>What it sets</th></tr>
+    <tr><td><strong>Y-gain</strong></td><td>Volts per division</td></tr>
+    <tr><td><strong>Time base</strong></td><td>Seconds per division</td></tr>
+</table>
+
+<ul>
+    <li><strong>Frequency:</strong> count the divisions for one or more full cycles, multiply by the time base, and use f = 1/T.</li>
+    <li><strong>Peak p.d.:</strong> measure from top to bottom of the trace, halve it, and multiply by the Y-gain.</li>
+    <li><strong>Direct p.d.:</strong> gives a flat line, moved up or down.</li>
+    <li><strong>Current:</strong> put a known resistor in series. Measure the p.d. across it and use I = V/R.</li>
+    <li><strong>Phase difference:</strong> show two traces at once. Phase angle = (time gap ÷ period) × 360°.</li>
+</ul>
+
+<p><strong>Example.</strong> One cycle covers 5.0 divisions at 2.0 ms per division. T = 10 ms, so f = <strong>100 Hz</strong>. The trace is 6.0 divisions from top to bottom at 5.0 V per division, so V₀ = 15 V and V<sub>rms</sub> = <strong>10.6 V</strong>.</p>
+
+<h2>4. &#9879; Oscilloscope Skills: Measuring an AC Supply</h2>
+
+<svg viewBox="0 0 580 300" style="max-width:600px; display:block; margin:16px auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="rp11arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker>
+    <marker id="rp11arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+  </defs>
+  <text x="290" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">AC Characteristics with an Oscilloscope</text>
+  
+  <rect x="30" y="100" width="70" height="50" rx="6" fill="#fef3c7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="65" y="122" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706">AC Supply</text>
+  <path d="M45,138 Q55,128 65,138 Q75,148 85,138" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <line x1="100" y1="115" x2="180" y2="115" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="100" y1="140" x2="180" y2="140" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <rect x="180" y="55" width="300" height="200" rx="10" fill="#e8eef6" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="330" y="48" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Oscilloscope</text>
+  <rect x="200" y="70" width="200" height="150" rx="5" fill="#1a1a2e"/>
+  
+  <line x1="200" y1="95" x2="400" y2="95" stroke="#334155" stroke-width="0.5"/>
+  <line x1="200" y1="120" x2="400" y2="120" stroke="#334155" stroke-width="0.5"/>
+  <line x1="200" y1="145" x2="400" y2="145" stroke="#16A34A" stroke-width="0.8" stroke-dasharray="4,4"/>
+  <line x1="200" y1="170" x2="400" y2="170" stroke="#334155" stroke-width="0.5"/>
+  <line x1="200" y1="195" x2="400" y2="195" stroke="#334155" stroke-width="0.5"/>
+  <line x1="225" y1="70" x2="225" y2="220" stroke="#334155" stroke-width="0.5"/>
+  <line x1="250" y1="70" x2="250" y2="220" stroke="#334155" stroke-width="0.5"/>
+  <line x1="275" y1="70" x2="275" y2="220" stroke="#334155" stroke-width="0.5"/>
+  <line x1="300" y1="70" x2="300" y2="220" stroke="#334155" stroke-width="0.5"/>
+  <line x1="325" y1="70" x2="325" y2="220" stroke="#334155" stroke-width="0.5"/>
+  <line x1="350" y1="70" x2="350" y2="220" stroke="#334155" stroke-width="0.5"/>
+  <line x1="375" y1="70" x2="375" y2="220" stroke="#334155" stroke-width="0.5"/>
+  
+  <path d="M210,145 Q230,80 260,145 Q290,210 320,145 Q350,80 380,145" fill="none" stroke="#16A34A" stroke-width="2.5"/>
+  
+  <line x1="405" y1="82" x2="405" y2="145" stroke="#D97706" stroke-width="1.5" marker-start="url(#rp11arr)" marker-end="url(#rp11arr)"/>
+  <text x="420" y="100" font-family="system-ui" font-size="9" fill="#D97706" font-weight="600">V0</text>
+  
+  <line x1="232" y1="222" x2="352" y2="222" stroke="#1a73e8" stroke-width="1.5" marker-start="url(#rp11arrB)" marker-end="url(#rp11arrB)"/>
+  <text x="292" y="237" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8" font-weight="600">T (one period)</text>
+  
+  <circle cx="440" cy="100" r="15" fill="#d1d5db" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="440" y="125" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">Y-Gain (V/div)</text>
+  <circle cx="440" cy="175" r="15" fill="#d1d5db" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="440" y="200" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">Time base (s/div)</text>
+  <text x="290" y="278" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">f = 1/T &nbsp;&nbsp; Vrms = V0 / &radic;2</text>
+</svg>
+
+<h3>Apparatus</h3>
+<p>Oscilloscope (CRO or digital), AC signal generator or low-voltage AC supply, connecting leads.</p>
+
+<h3>Method</h3>
+<ol>
+  <li>Connect the AC supply to the Y-input of the oscilloscope.</li>
+  <li>Adjust the time base (s/div) until 1&ndash;3 complete cycles are visible.</li>
+  <li>Adjust the Y-gain (V/div) so the wave fills most of the screen.</li>
+  <li>Measure V<sub>0</sub>: count divisions from the centre line to the peak &times; Y-gain setting.</li>
+  <li>Measure T: count divisions for one complete cycle &times; time base setting.</li>
+  <li>Calculate f = 1/T and V<sub>rms</sub> = V<sub>0</sub>/&radic;2.</li>
+</ol>
+
+<h3>Sources of Error &amp; Improvements</h3>
+<table>
+<tr><th>Source of Error</th><th>Type</th><th>Improvement</th></tr>
+<tr><td>Difficult to read exact divisions (trace width)</td><td>Random</td><td>Use cursor measurements on a digital oscilloscope; maximise Y-gain</td></tr>
+<tr><td>Calibration of Y-gain or time base may be off</td><td>Systematic</td><td>Calibrate using a known signal; check with multimeter</td></tr>
+<tr><td>AC frequency may drift</td><td>Random</td><td>Use a stable signal generator; take multiple readings</td></tr>
+</table>
+
+<div class="exam-tip">V<sub>rms</sub> is the DC equivalent voltage that delivers the same power: V<sub>rms</sub> = V<sub>0</sub>/&radic;2. The oscilloscope displays V<sub>0</sub> (peak), while an AC multimeter reads V<sub>rms</sub>. For UK mains: V<sub>rms</sub> = 230 V, V<sub>0</sub> = 325 V, f = 50 Hz, T = 20 ms.</div>
+
+<h2>5. Reactance</h2>
+
+<div class="definition">
+    <strong>Reactance</strong> — V<sub>rms</sub> ÷ I<sub>rms</sub> for a capacitor or an inductor. It is measured in ohms.
+</div>
+
+<table>
+    <tr><th>Component</th><th>Reactance</th><th>As the frequency rises</th></tr>
+    <tr><td><strong>Inductor</strong></td><td>X<sub>L</sub> = ωL</td><td>Reactance <strong>rises</strong></td></tr>
+    <tr><td><strong>Capacitor</strong></td><td>X<sub>C</sub> = 1/(ωC)</td><td>Reactance <strong>falls</strong></td></tr>
+    <tr><td><strong>Resistor</strong></td><td>R</td><td>No change</td></tr>
+</table>
+
+<p>L is the <strong>inductance</strong>, in henry (H).</p>
+
+<ul>
+    <li>A changing current in an <strong>inductor</strong> induces an e.m.f. that opposes the change. A higher frequency means a faster change and more opposition.</li>
+    <li>A <strong>capacitor</strong> charges and discharges in each cycle. At a high frequency the charge moves more often, so the current is larger.</li>
+</ul>
+
+<p><strong>Example.</strong> At 50 Hz a 0.20 H inductor has X<sub>L</sub> = 2π × 50 × 0.20 = <strong>63 Ω</strong>. A 47 μF capacitor has X<sub>C</sub> = 1 ÷ (2π × 50 × 47 × 10⁻⁶) = <strong>68 Ω</strong>.</p>
+
+<h2>6. Phase</h2>
+
+<table>
+    <tr><th>Component</th><th>Phase of the p.d. compared with the current</th></tr>
+    <tr><td><strong>Resistor</strong></td><td>In phase</td></tr>
+    <tr><td><strong>Inductor</strong></td><td>p.d. <strong>leads</strong> the current by 90°</td></tr>
+    <tr><td><strong>Capacitor</strong></td><td>p.d. <strong>lags</strong> the current by 90°</td></tr>
+</table>
+
+<p>A way to remember it is <strong>CIVIL</strong>: in a <strong>C</strong>apacitor, <strong>I</strong> comes before <strong>V</strong>; <strong>V</strong> comes before <strong>I</strong> in an inductor (<strong>L</strong>).</p>
+
+<h3>Why no mean power is taken</h3>
+
+<p>In a pure capacitor or inductor, the p.d. and current are 90° out of phase. For a quarter of a cycle, energy flows into the component. In the next quarter the same energy flows back. So the <strong>mean power over a cycle is zero</strong>. In an LCR circuit only the <strong>resistor</strong> transfers energy to heat.</p>
+
+<h2>7. Adding p.d.s with phasors</h2>
+
+<div class="definition">
+    <strong>Phasor</strong> — A rotating arrow that stands for an alternating quantity. Its length is the size and its angle is the phase.
+</div>
+
+<p>In a <strong>series</strong> circuit the current is the same everywhere, so use it as the reference direction.</p>
+
+<ol>
+    <li>Draw <strong>V<sub>R</sub></strong> along the current direction.</li>
+    <li>Draw <strong>V<sub>L</sub></strong> at 90° ahead, pointing up.</li>
+    <li>Draw <strong>V<sub>C</sub></strong> at 90° behind, pointing down.</li>
+    <li>V<sub>L</sub> and V<sub>C</sub> are in opposite directions, so subtract them.</li>
+    <li>Add the rest by Pythagoras.</li>
+</ol>
+
+<table>
+    <tr><th>Circuit</th><th>Total p.d.</th><th>Impedance</th></tr>
+    <tr><td><strong>RC</strong></td><td>V² = V<sub>R</sub>² + V<sub>C</sub>²</td><td>Z² = R² + X<sub>C</sub>²</td></tr>
+    <tr><td><strong>RL</strong></td><td>V² = V<sub>R</sub>² + V<sub>L</sub>²</td><td>Z² = R² + X<sub>L</sub>²</td></tr>
+    <tr><td><strong>RCL</strong></td><td>V² = V<sub>R</sub>² + (V<sub>L</sub> − V<sub>C</sub>)²</td><td>Z² = R² + (X<sub>L</sub> − X<sub>C</sub>)²</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Impedance</strong> — Z = V<sub>rms</sub> ÷ I<sub>rms</sub> for a whole circuit, in ohms.
+</div>
+
+<p>Phase angle between the supply p.d. and the current: <strong>tan φ = (X<sub>L</sub> − X<sub>C</sub>)/R</strong>.</p>
+
+<div class="exam-tip">Do not add the meter readings as ordinary numbers. The p.d.s across L and C can each be <strong>larger</strong> than the supply p.d.</div>
+
+<p><strong>Example.</strong> A 40 Ω resistor, X<sub>L</sub> = 63 Ω and X<sub>C</sub> = 33 Ω are in series with 12 V rms.</p>
+
+<ol>
+    <li>Z = √(40² + 30²) = <strong>50 Ω</strong></li>
+    <li>I = 12 ÷ 50 = <strong>0.24 A</strong></li>
+    <li>V<sub>R</sub> = 9.6 V, V<sub>L</sub> = 15.1 V and V<sub>C</sub> = 7.9 V</li>
+    <li>Check: √(9.6² + 7.2²) = 12 V</li>
+</ol>
+
+<h2>8. Resonance in a series LCR circuit</h2>
+
+<p>At low frequencies X<sub>C</sub> is large. At high frequencies X<sub>L</sub> is large. In between, there is one frequency where they are <strong>equal</strong>.</p>
+
+<ol>
+    <li>X<sub>L</sub> = X<sub>C</sub>, so ωL = 1/(ωC).</li>
+    <li>So ω² = 1/(LC), and the resonance frequency is <strong>f₀ = 1/(2π√(LC))</strong>.</li>
+</ol>
+
+<p>At resonance:</p>
+
+<ul>
+    <li>V<sub>L</sub> and V<sub>C</sub> are equal and opposite, so they <strong>cancel</strong></li>
+    <li>the impedance is at its <strong>lowest</strong>, Z = R</li>
+    <li>the current is at its <strong>greatest</strong>, I = V/R</li>
+    <li>the supply p.d. and current are <strong>in phase</strong>.</li>
+</ul>
+
+<h3>The Q factor</h3>
+
+<div class="definition">
+    <strong>Q factor</strong> — How many times larger the p.d. across the inductor (or capacitor) is than the p.d. across the resistor, at resonance.
+</div>
+
+<p><strong>Q = V<sub>L</sub>/V<sub>R</sub> = V<sub>C</sub>/V<sub>R</sub> = ω₀L/R = 1/(ω₀CR)</strong></p>
+
+<ul>
+    <li>A <strong>low resistance</strong> gives a high Q.</li>
+    <li>A <strong>high Q</strong> gives a tall, narrow, sharp resonance curve.</li>
+    <li>A <strong>low Q</strong> gives a low, wide curve.</li>
+</ul>
+
+<p><strong>Example.</strong> L = 2.0 mH, C = 5.0 nF, R = 20 Ω.</p>
+
+<ol>
+    <li>f₀ = 1 ÷ (2π√(2.0 × 10⁻³ × 5.0 × 10⁻⁹)) = <strong>50 kHz</strong></li>
+    <li>Q = 2π × 50 300 × 2.0 × 10⁻³ ÷ 20 = <strong>32</strong></li>
+</ol>
+
+<h3>Where it is used</h3>
+
+<p>A radio aerial picks up many stations. A tuning circuit with a <strong>variable capacitor</strong> is set to resonate at one station's frequency. A high Q means a sharp curve, so neighbouring stations are kept out.</p>
+
+<h2>9. Practical work: resonance curve</h2>
+
+<ol>
+    <li>Connect a signal generator to a resistor, inductor and capacitor in series.</li>
+    <li>Put an oscilloscope across the resistor. The p.d. there is proportional to the current.</li>
+    <li>Keep the supply p.d. constant and change the frequency in steps.</li>
+    <li>Take more readings near the peak.</li>
+    <li>Plot current against frequency. Read off f₀ and compare it with 1/(2π√(LC)).</li>
+</ol>
+
+</div>
+</body>
+</html>

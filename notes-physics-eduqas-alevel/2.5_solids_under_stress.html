@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.5 — Solids Under Stress</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.5 Solids Under Stress</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 2: Electricity and the Universe</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need Hooke's law, stress, strain and the Young modulus, and the behaviour of metals, brittle materials and rubber explained by their structure.</p>
+
+<h2>1. Hooke's Law and Springs</h2>
+<div class="definition"><strong>Hooke's Law:</strong> The extension of a spring is directly proportional to the applied force, provided the limit of proportionality is not exceeded.</div>
+<div class="equation">F = kx</div>
+<ul>
+  <li>F = force (N)</li>
+  <li>k = spring constant (N m<sup>-1</sup>) — a measure of stiffness (higher k = stiffer spring)</li>
+  <li>x = extension (or compression) from natural length (m)</li>
+</ul>
+
+<h3>Elastic Potential Energy</h3>
+<div class="equation">E<sub>e</sub> = &frac12;Fx = &frac12;kx<sup>2</sup></div>
+<p>This is the area under the force-extension graph (a triangle for a Hookean spring). This only applies up to the limit of proportionality.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A spring with k = 40 N m<sup>-1</sup> is stretched by 0.15 m. Calculate (a) the force, (b) the elastic PE stored.<br><br>
+(a) F = kx = 40 &times; 0.15 = <strong>6.0 N</strong><br>
+(b) E<sub>e</sub> = &frac12;kx<sup>2</sup> = &frac12; &times; 40 &times; 0.15<sup>2</sup> = &frac12; &times; 40 &times; 0.0225 = <strong>0.45 J</strong>
+</div>
+
+<h3>Springs in Series and Parallel</h3>
+<table>
+  <tr><th>Arrangement</th><th>Combined Spring Constant</th><th>Effect</th></tr>
+  <tr><td>Series</td><td>1/k<sub>total</sub> = 1/k<sub>1</sub> + 1/k<sub>2</sub></td><td>Softer overall (lower k, greater extension for same force)</td></tr>
+  <tr><td>Parallel</td><td>k<sub>total</sub> = k<sub>1</sub> + k<sub>2</sub></td><td>Stiffer overall (higher k, less extension for same force)</td></tr>
+</table>
+
+<div class="exam-tip">Springs in series/parallel combine the OPPOSITE way to resistors. Springs in series are like resistors in parallel (reciprocals add). Springs in parallel are like resistors in series (values add directly).</div>
+
+<h3>Loading and Unloading</h3>
+<ul>
+  <li>Below the <strong>elastic limit</strong>: the material returns to its original length when the force is removed. No permanent deformation. Energy is fully recoverable.</li>
+  <li>Beyond the <strong>elastic limit</strong>: permanent (plastic) deformation occurs. The material does not fully return to its original length.</li>
+  <li>For a <strong>rubber band</strong>, the loading and unloading curves do not follow the same path (hysteresis). The area between the curves represents energy dissipated as heat.</li>
+  <li>For a <strong>metal wire</strong> below the elastic limit, loading and unloading curves overlap — all stored elastic energy is recovered.</li>
+</ul>
+
+<h2>2. Stress, Strain, and Young's Modulus</h2>
+
+<div class="definition"><strong>Tensile stress (&sigma;):</strong> Force per unit cross-sectional area. &sigma; = F / A. Units: Pa (N m<sup>-2</sup>).</div>
+<div class="definition"><strong>Tensile strain (&epsilon;):</strong> Extension per unit original length. &epsilon; = &Delta;L / L. No units (dimensionless ratio).</div>
+<div class="definition"><strong>Young's modulus (E):</strong> The ratio of stress to strain within the proportional region. E = &sigma; / &epsilon; = (FL) / (A&Delta;L). Units: Pa. This is a material property independent of the specimen dimensions.</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A steel wire of length 2.0 m and diameter 0.50 mm supports a load of 80 N. The wire extends by 1.6 mm. Calculate (a) the stress, (b) the strain, (c) the Young modulus.<br><br>
+(a) A = &pi;(d/2)<sup>2</sup> = &pi;(0.25 &times; 10<sup>-3</sup>)<sup>2</sup> = 1.963 &times; 10<sup>-7</sup> m<sup>2</sup><br>
+&sigma; = F/A = 80 / 1.963 &times; 10<sup>-7</sup> = <strong>4.08 &times; 10<sup>8</sup> Pa = 408 MPa</strong><br><br>
+(b) &epsilon; = &Delta;L/L = 1.6 &times; 10<sup>-3</sup> / 2.0 = <strong>8.0 &times; 10<sup>-4</sup></strong> (dimensionless)<br><br>
+(c) E = &sigma;/&epsilon; = 4.08 &times; 10<sup>8</sup> / 8.0 &times; 10<sup>-4</sup> = <strong>5.1 &times; 10<sup>11</sup> Pa = 510 GPa</strong><br>
+(Note: typical steel is ~200 GPa; this high value suggests the measurement has errors)
+</div>
+
+<h3>Stress-Strain Graphs</h3>
+<table>
+  <tr><th>Feature</th><th>Description</th></tr>
+  <tr><td>Limit of proportionality</td><td>Beyond this, stress is no longer proportional to strain (Hooke's law fails)</td></tr>
+  <tr><td>Elastic limit</td><td>Beyond this, permanent deformation occurs on unloading</td></tr>
+  <tr><td>Yield point</td><td>A small increase in stress causes a large increase in strain (material flows)</td></tr>
+  <tr><td>Ultimate tensile stress (UTS)</td><td>The maximum stress a material can withstand</td></tr>
+  <tr><td>Fracture point</td><td>The stress at which the material breaks</td></tr>
+</table>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 480 320" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="240" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Stress-Strain Graph (Ductile Material e.g. Copper)</text>
+  <line x1="60" y1="280" x2="450" y2="280" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="60" y1="280" x2="60" y2="40" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="255" y="305" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">Strain</text>
+  <text x="30" y="160" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" transform="rotate(-90,30,160)">Stress</text>
+  <path d="M60,280 L170,130" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
+  <path d="M170,130 Q185,108 200,100 Q220,90 240,88" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
+  <path d="M240,88 Q260,86 290,72 Q330,55 360,55" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
+  <path d="M360,55 Q380,55 400,65 Q420,80 430,100" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
+  <circle cx="170" cy="130" r="4" fill="#16A34A"/>
+  <line x1="170" y1="130" x2="170" y2="50" stroke="#16A34A" stroke-width="0.8" stroke-dasharray="3,3"/>
+  <text x="170" y="45" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A" font-weight="600">Limit of</text>
+  <text x="170" y="55" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A" font-weight="600">proportionality</text>
+  <circle cx="200" cy="100" r="4" fill="#D97706"/>
+  <line x1="200" y1="100" x2="200" y2="63" stroke="#D97706" stroke-width="0.8" stroke-dasharray="3,3"/>
+  <text x="200" y="73" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706" font-weight="600">Elastic limit</text>
+  <circle cx="240" cy="88" r="4" fill="#DC2626"/>
+  <text x="248" y="105" font-family="system-ui" font-size="9" fill="#DC2626" font-weight="600">Yield point</text>
+  <circle cx="360" cy="55" r="4" fill="#1a73e8"/>
+  <line x1="360" y1="55" x2="360" y2="38" stroke="#1a73e8" stroke-width="0.8" stroke-dasharray="3,3"/>
+  <text x="360" y="35" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8" font-weight="600">UTS</text>
+  <circle cx="430" cy="100" r="5" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <line x1="425" y1="95" x2="435" y2="105" stroke="#DC2626" stroke-width="2"/>
+  <text x="438" y="90" font-family="system-ui" font-size="9" fill="#DC2626" font-weight="600">Fracture</text>
+  <text x="115" y="220" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b" transform="rotate(-52,115,220)">Linear (Hooke's Law)</text>
+  <text x="310" y="130" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">Plastic region</text>
+</svg>
+</div>
+
+<h3>Material Behaviour</h3>
+<table>
+  <tr><th>Material Type</th><th>Characteristics</th><th>Example</th><th>Application</th></tr>
+  <tr><td><strong>Ductile</strong></td><td>Large plastic deformation before fracture. Can be drawn into wires. Clear yield point.</td><td>Copper, mild steel, aluminium</td><td>Electrical wiring, car body panels</td></tr>
+  <tr><td><strong>Brittle</strong></td><td>Little/no plastic deformation. Fractures suddenly. Straight stress-strain line until snap.</td><td>Glass, ceramics, cast iron</td><td>Windows, pottery, engine blocks</td></tr>
+  <tr><td><strong>Polymeric</strong></td><td>Very large strains possible. Behaviour depends on type.</td><td>Rubber (elastic), polythene (plastic)</td><td>Tyres, packaging</td></tr>
+</table>
+
+<p><strong>Real-world application:</strong> Aircraft fuselage panels use aluminium alloys (ductile — they deform rather than shatter on impact). Bridge cables use high-tensile steel (high UTS). Bone is a composite material — it has properties of both brittle (ceramic-like mineral) and tough (collagen fibres) materials.</p>
+
+<div class="exam-tip">The area under a stress-strain graph = energy stored per unit volume (J m<sup>-3</sup>). The area under a force-extension graph = energy stored or work done (J). The gradient of the linear region of a stress-strain graph gives the Young modulus. Know these three facts — they come up frequently.</div>
+
+
+
+
+<div style="background:#f0f7ff; border:2px solid #1a73e8; border-radius:12px; padding:24px; margin:32px 0;">
+
+</div>
+
+<h2>3. Three types of solid</h2>
+
+<table>
+    <tr><th>Type</th><th>Structure</th><th>Examples</th></tr>
+    <tr><td><strong>Crystalline</strong></td><td>Particles in a regular pattern with long-range order. Metals are made of many small crystals (grains).</td><td>Copper, steel, salt</td></tr>
+    <tr><td><strong>Amorphous</strong></td><td>No long-range order</td><td>Glass, many ceramics</td></tr>
+    <tr><td><strong>Polymeric</strong></td><td>Long chain molecules</td><td>Rubber, polythene</td></tr>
+</table>
+
+<h2>4. Metals: elastic, then plastic</h2>
+
+<ul>
+    <li><strong>Elastic strain:</strong> the bonds between ions stretch, and the ions return to their places when the force is removed.</li>
+    <li><strong>Plastic strain:</strong> the ions move to new places and do not return.</li>
+</ul>
+
+<div class="definition">
+    <strong>Dislocation</strong> — A fault in the crystal, such as an extra half plane of ions, that can move when the metal is under stress.
+</div>
+
+<ol>
+    <li>At the edge of an extra half plane, only one row of bonds has to break at a time.</li>
+    <li>The dislocation moves one step, and the process repeats until it reaches the edge of the crystal.</li>
+    <li>The planes have now slipped past each other. This needs a much <strong>lower stress</strong> than sliding a whole plane at once.</li>
+</ol>
+
+<p><strong>Making a metal stronger</strong> means stopping dislocations from moving:</p>
+
+<ul>
+    <li>add <strong>foreign atoms</strong> (alloying), which distort the pattern</li>
+    <li>have more <strong>grain boundaries</strong>, by making the grains smaller</li>
+    <li><strong>work harden</strong> the metal, so that dislocations get tangled together.</li>
+</ul>
+
+<p><strong>Ductile fracture:</strong> past the maximum force, one part of the wire gets thinner. This is <strong>necking</strong>. The stress there rises, the neck gets thinner still, and the metal breaks.</p>
+
+<h2>5. Brittle materials such as glass</h2>
+
+<ul>
+    <li>Glass obeys Hooke's law right up to the point where it <strong>breaks</strong>. It has no plastic region.</li>
+    <li>Its surface has tiny <strong>cracks</strong>. Stress is concentrated at the tip of a crack, so bonds break there and the crack spreads quickly. This is <strong>crack propagation</strong>.</li>
+    <li>Cracks make the breaking stress much lower than the strength of the bonds would suggest.</li>
+</ul>
+
+<p><strong>Ways to raise the breaking stress:</strong></p>
+
+<ul>
+    <li><strong>Thin glass fibres</strong> have very few surface cracks.</li>
+    <li><strong>Toughened glass</strong> is cooled quickly on the outside, which leaves the surface in <strong>compression</strong>. Cracks cannot open until this is overcome.</li>
+    <li><strong>Prestressed concrete</strong> is held in compression by steel cables that were stretched first.</li>
+</ul>
+
+<h2>6. Rubber</h2>
+
+<ul>
+    <li>Hooke's law is obeyed only <strong>approximately</strong>, and only at the start.</li>
+    <li>Its Young modulus is <strong>low</strong>. The long molecules are tangled, and a small force straightens them by turning about their bonds. The random thermal motion of the molecules pulls them back.</li>
+    <li>When the molecules are nearly straight, the bonds themselves must stretch, and the rubber gets much stiffer.</li>
+    <li>The unloading curve lies <strong>below</strong> the loading curve. This is <strong>hysteresis</strong>. The area between the curves is the energy transferred to <strong>heat</strong> in each cycle.</li>
+</ul>
+
+<div class="exam-tip">A car tyre gets warm because of hysteresis: it is squashed and released on every turn of the wheel.</div>
+
+<h2>7. Practical work: Determination of Young Modulus of a Wire</h2>
+
+<svg viewBox="0 0 620 280" style="max-width:600px; display:block; margin:16px auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="rp4arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker>
+  </defs>
+  <text x="310" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Determination of Young Modulus of a Wire</text>
+  <rect x="20" y="40" width="540" height="10" rx="2" fill="#94a3b8" stroke="#1a1a2e" stroke-width="1"/>
+  <rect x="30" y="30" width="30" height="20" rx="3" fill="#6b7280" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="45" y="27" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">Clamp</text>
+  <line x1="120" y1="50" x2="120" y2="210" stroke="#16A34A" stroke-width="2"/>
+  <text x="120" y="230" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">Reference</text>
+  <text x="120" y="241" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">wire</text>
+  <line x1="200" y1="50" x2="200" y2="210" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="200" y="230" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Test wire</text>
+  <rect x="100" y="200" width="120" height="20" rx="3" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="160" y="214" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Vernier scale</text>
+  <line x1="80" y1="50" x2="80" y2="210" stroke="#D97706" stroke-width="1" marker-start="url(#rp4arr)" marker-end="url(#rp4arr)"/>
+  <text x="65" y="130" text-anchor="end" font-family="system-ui" font-size="11" fill="#D97706" font-weight="600">L</text>
+  <circle cx="480" cy="50" r="12" fill="none" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="480" cy="50" r="2" fill="#1a1a2e"/>
+  <text x="480" y="30" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Pulley</text>
+  <line x1="200" y1="210" x2="380" y2="210" stroke="#DC2626" stroke-width="1.5"/>
+  <path d="M380,210 Q430,210 480,62" fill="none" stroke="#DC2626" stroke-width="1.5"/>
+  <line x1="492" y1="50" x2="500" y2="50" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="500" y1="50" x2="500" y2="160" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="486" y="160" width="28" height="40" rx="4" fill="#fde68a" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="500" y="177" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">Slotted</text>
+  <text x="500" y="188" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a1a2e">masses</text>
+  <rect x="290" y="100" width="90" height="45" rx="6" fill="#fef3c7" stroke="#D97706" stroke-width="1"/>
+  <text x="335" y="118" text-anchor="middle" font-family="system-ui" font-size="9" fill="#D97706" font-weight="600">Micrometer</text>
+  <text x="335" y="130" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">Measure wire</text>
+  <text x="335" y="140" text-anchor="middle" font-family="system-ui" font-size="8" fill="#D97706">diameter d</text>
+  <line x1="290" y1="122" x2="210" y2="130" stroke="#D97706" stroke-width="0.8" stroke-dasharray="3,3" marker-end="url(#rp4arr)"/>
+  <text x="160" y="260" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">Extension e read from vernier</text>
+</svg>
+
+<h3>Apparatus</h3>
+<ul>
+  <li>Long thin copper or steel wire (at least 2 m) and reference wire of same material</li>
+  <li>Vernier scale (to measure extension to 0.1 mm)</li>
+  <li>Micrometer screw gauge (to measure wire diameter to 0.01 mm)</li>
+  <li>Metre ruler/tape measure (for original length L)</li>
+  <li>Slotted masses and hanger, pulley, G-clamp, safety goggles</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+  <li>Clamp both wires to the same rigid support. Reference wire carries a small fixed mass. Test wire passes over pulley with mass hanger.</li>
+  <li>Measure original length L of test wire from clamp to vernier marker.</li>
+  <li>Measure diameter d with micrometer at several points and orientations. Calculate mean d and area A = &pi;(d/2)<sup>2</sup>.</li>
+  <li>Record initial vernier reading (with hanger only, no added masses).</li>
+  <li>Add masses in equal increments (e.g. 100 g). After each, read vernier. Extension e = new reading - initial.</li>
+  <li>Continue up to safe maximum (do not exceed elastic limit).</li>
+  <li>Unload in reverse to check for permanent deformation (loading and unloading should overlap).</li>
+  <li>Plot stress (&sigma; = F/A) vs strain (&epsilon; = e/L). Gradient of linear region = Young modulus E.</li>
+</ol>
+
+<h3>Safety</h3>
+<ul>
+  <li><strong>Wear safety goggles</strong> — wire may snap under tension</li>
+  <li>Place cushion beneath masses; stand to the side, not below the wire</li>
+  <li>Do not exceed elastic limit</li>
+</ul>
+
+<h3>Sources of Error and Improvements</h3>
+<table>
+<tr><th>Source of Error</th><th>Type</th><th>Improvement</th></tr>
+<tr><td>Wire diameter varies along length</td><td>Random</td><td>Measure at several positions and orientations; take mean</td></tr>
+<tr><td>Extension very small (fractions of mm)</td><td>Random</td><td>Use long wire (2+ m) to maximise extension; use vernier scale</td></tr>
+<tr><td>Wire not initially straight (kinks)</td><td>Systematic</td><td>Pre-load with small mass before recording initial length</td></tr>
+<tr><td>Thermal expansion</td><td>Systematic</td><td>Reference wire compensates for temperature changes</td></tr>
+<tr><td>Parallax reading vernier</td><td>Random</td><td>Use travelling microscope for greater precision</td></tr>
+</table>
+
+<div class="exam-tip">The reference wire compensates for thermal expansion and building vibrations. The biggest uncertainty is usually the diameter — since area depends on d<sup>2</sup>, a 1% error in d causes a 2% error in A and hence E. Always state you measure diameter at multiple points and orientations.</div>
+
+<h2>8. Practical work: rubber band</h2>
+
+<ol>
+    <li>Hang a rubber band from a clamp and measure its length.</li>
+    <li>Add weights one at a time and record the extension, then take them off one at a time.</li>
+    <li>Plot force against extension for loading and unloading on the same axes.</li>
+    <li>Count squares to estimate the area of the loop. This is the energy lost as heat.</li>
+</ol>
+
+<p>Wear eye protection, as the band may snap.</p>
+
+</div>
+</body>
+</html>

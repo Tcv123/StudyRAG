@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.1 — Conduction of Electricity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Conduction of Electricity</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 2: Electricity and the Universe</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need the meaning of charge and current, how metals conduct, and the equation I = nAve.</p>
+
+<h2>1. Charge, Current, and Potential Difference</h2>
+
+<div class="definition"><strong>Electric current (I):</strong> The rate of flow of charge past a point in a circuit. Measured in amperes (A).<br>
+<strong>Equation:</strong> I = Q / t &nbsp; or equivalently &nbsp; Q = It<br>
+<strong>Charge (Q):</strong> Measured in coulombs (C). The elementary charge (charge on one electron or proton) is e = 1.60 &times; 10<sup>-19</sup> C.</div>
+
+<p><strong>Conventional current</strong> flows from the positive terminal to the negative terminal (historically defined before the discovery of the electron). In metallic conductors, it is actually negatively charged electrons that move in the opposite direction (from negative to positive).</p>
+
+<p><strong>Charge carriers:</strong> In metals the charge carriers are delocalised (free) electrons. In electrolytes, the charge carriers are positive and negative ions. In semiconductors, charge is carried by electrons and "holes" (vacancies where electrons are missing).</p>
+
+<div class="definition"><strong>Potential difference (V):</strong> The energy transferred per unit charge passing between two points in a circuit. V = W / Q. Units: V (volts). 1 V = 1 J C<sup>-1</sup>.<br>
+<strong>Potential difference</strong> is sometimes called "voltage." It is always measured between two points.</div>
+
+<h3>Number of Charge Carriers</h3>
+<p>If N electrons pass a point in time t, the total charge is Q = Ne, so the current is:</p>
+<div class="equation">I = Ne / t</div>
+
+<h3>The Drift Velocity Equation</h3>
+<p>In a conductor of cross-sectional area A carrying current I, with n charge carriers per unit volume each of charge q, the drift velocity v is given by:</p>
+<div class="equation">I = nAqv</div>
+<ul>
+  <li>n = number density of charge carriers (m<sup>-3</sup>)</li>
+  <li>A = cross-sectional area of the conductor (m<sup>2</sup>)</li>
+  <li>q = charge on each carrier (C) (for electrons, q = e = 1.60 &times; 10<sup>-19</sup> C)</li>
+  <li>v = mean drift velocity (m s<sup>-1</sup>)</li>
+</ul>
+
+<p>In metals, n is very large (approximately 10<sup>28</sup> to 10<sup>29</sup> m<sup>-3</sup>), so the drift velocity is very small (typically less than 1 mm s<sup>-1</sup>) even for substantial currents. Semiconductors have a much smaller n, so for the same current and area, the drift velocity must be larger.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A copper wire has a cross-sectional area of 1.0 &times; 10<sup>-6</sup> m<sup>2</sup> and carries a current of 3.0 A. Copper has a free-electron number density of 8.5 &times; 10<sup>28</sup> m<sup>-3</sup>. Calculate the drift velocity of the electrons.<br><br>
+<strong>Solution:</strong><br>
+I = nAqv, so v = I / (nAq)<br>
+v = 3.0 / (8.5 &times; 10<sup>28</sup> &times; 1.0 &times; 10<sup>-6</sup> &times; 1.60 &times; 10<sup>-19</sup>)<br>
+v = 3.0 / (8.5 &times; 10<sup>28</sup> &times; 1.6 &times; 10<sup>-25</sup>)<br>
+v = 3.0 / 13600 = 2.2 &times; 10<sup>-4</sup> m s<sup>-1</sup> (about 0.22 mm s<sup>-1</sup>)<br><br>
+This is extremely slow. The electric signal, however, travels at close to the speed of light because the electric field propagates almost instantaneously through the wire, pushing all electrons simultaneously.
+</div>
+
+<div class="exam-tip">You might wonder how a lamp lights up instantly if drift velocity is so slow. The answer is that the electric field travels through the conductor at nearly the speed of light. When the circuit is completed, all the free electrons throughout the wire begin drifting almost simultaneously, so current flows everywhere in the circuit almost instantly.</div>
+
+<h2>2. Deriving I = nAve</h2>
+
+<p>Eduqas can ask for this derivation. Learn the steps.</p>
+
+<ol>
+    <li>In a time t, each free electron drifts a distance <strong>vt</strong> along the wire.</li>
+    <li>So the electrons that pass a point in this time come from a length vt, which has a volume <strong>Avt</strong>.</li>
+    <li>There are n free electrons in each cubic metre, so <strong>nAvt</strong> electrons pass.</li>
+    <li>Each has a charge e, so the charge that passes is <strong>Q = nAvte</strong>.</li>
+    <li>Current is charge per second: <strong>I = Q/t = nAve</strong>.</li>
+</ol>
+
+<div class="exam-tip">n is the number of free electrons <strong>per unit volume</strong>. It is not the number of moles or the total number of electrons.</div>
+
+<h2>3. What the equation tells you</h2>
+
+<table>
+    <tr><th>Change</th><th>Effect on drift velocity</th></tr>
+    <tr><td>Current doubles</td><td>v doubles</td></tr>
+    <tr><td>Diameter doubles, same current</td><td>A is 4 times larger, so v falls to a quarter</td></tr>
+    <tr><td>Wire gets thinner part way along</td><td>I stays the same, so v rises in the thin part</td></tr>
+    <tr><td>Material with fewer free electrons</td><td>v is larger for the same I and A</td></tr>
+</table>
+
+<p><strong>Example.</strong> A copper wire of area 1.5 mm² carries 6.0 A. Copper has 8.5 × 10²⁸ free electrons per m³.</p>
+
+<p>v = 6.0 ÷ (8.5 × 10²⁸ × 1.5 × 10⁻⁶ × 1.60 × 10⁻¹⁹) = <strong>2.9 × 10⁻⁴ m s⁻¹</strong></p>
+
+<p>This is less than a millimetre every three seconds.</p>
+
+<h3>Why does a lamp light at once?</h3>
+
+<p>There are free electrons in <strong>every part</strong> of the circuit already. When the switch closes, an electric field is set up along the whole wire almost at once. All the free electrons start to drift together, so the ones in the lamp do not have to come from the switch.</p>
+
+<h3>Drift and random motion</h3>
+
+<p>Free electrons move randomly at very high speeds, about 10⁶ m s⁻¹, and keep colliding with the vibrating ions. This random motion has no overall direction. The drift velocity is a tiny average movement added on top of it.</p>
+
+<h2>4. Estimating n for a metal</h2>
+
+<p>If each atom gives one free electron, n is the number of atoms in a cubic metre:</p>
+
+<p><strong>n = (density ÷ molar mass) × N<sub>A</sub></strong></p>
+
+<p>For copper: (8960 ÷ 0.0635) × 6.02 × 10²³ = 8.5 × 10²⁸ m⁻³.</p>
+
+</div>
+</body>
+</html>

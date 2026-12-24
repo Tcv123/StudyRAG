@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas D — Energy and the Environment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>D Energy and the Environment</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3 option (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is <strong>Option D</strong> in <strong>Component 3, Section B</strong>. You study only one of the four options. You need the physics of the Earth's temperature, renewable and nuclear energy, fuel cells, and heat conduction through buildings.</p>
+
+<h2>1. The Earth's thermal equilibrium</h2>
+
+<p>The Earth keeps a steady mean temperature when it <strong>radiates energy at the same rate as it absorbs it</strong>.</p>
+
+<h3>Radiation from the Sun</h3>
+
+<p>The Sun is close to a black body at about 5800 K. By Wien's law its peak is at 2.90 × 10⁻³ ÷ 5800 = 500 nm, in the visible region. The Earth is at about 290 K, so it radiates in the <strong>infrared</strong>, with a peak near 10 μm.</p>
+
+<div class="definition">
+    <strong>Solar constant</strong> — The power from the Sun that falls on each square metre at right angles to the rays, just outside the Earth's atmosphere. It is about 1.36 kW m⁻².
+</div>
+
+<h3>Estimating the Earth's temperature</h3>
+
+<ol>
+    <li>The Earth blocks a circle of sunlight, of area πR².</li>
+    <li>It reflects about 30%, so it absorbs 0.70 × 1360 × πR².</li>
+    <li>It radiates over its whole surface, 4πR², by Stefan's law: σT⁴ × 4πR².</li>
+    <li>Make these equal: T⁴ = 0.70 × 1360 ÷ (4 × 5.67 × 10⁻⁸).</li>
+    <li>So T = <strong>255 K</strong>, or about −18 °C.</li>
+</ol>
+
+<p>The real mean is about 288 K. The difference is the <strong>greenhouse effect</strong>.</p>
+
+<h3>The greenhouse effect</h3>
+
+<ol>
+    <li>Most sunlight passes through the atmosphere and warms the surface.</li>
+    <li>The warm surface gives out <strong>infrared</strong>.</li>
+    <li>Carbon dioxide, water vapour and methane absorb some of this infrared.</li>
+    <li>They radiate it again in all directions, and some returns to the surface.</li>
+    <li>The surface must get warmer until the energy leaving again equals the energy arriving.</li>
+</ol>
+
+<p>More carbon dioxide from burning fuels raises the temperature at which this balance happens.</p>
+
+<h3>Sea level and Archimedes' principle</h3>
+
+<div class="definition">
+    <strong>Archimedes' principle</strong> — The upthrust on a body in a fluid equals the weight of the fluid it displaces.
+</div>
+
+<ul>
+    <li><strong>Floating ice:</strong> it already displaces its own weight of water. When it melts, the sea level hardly changes.</li>
+    <li><strong>Ice on land:</strong> when it melts, water is <strong>added</strong> to the sea, so the level rises.</li>
+    <li>Warm water also <strong>expands</strong>, which raises the level more.</li>
+    <li>Less ice means less reflected sunlight, so more is absorbed and warming speeds up.</li>
+</ul>
+
+<p><strong>Example.</strong> Ice has a density of 920 kg m⁻³ and sea water 1030 kg m⁻³. The part of an iceberg below the surface is 920 ÷ 1030 = <strong>89%</strong>.</p>
+
+<h2>2. Solar power</h2>
+
+<ul>
+    <li><strong>Intensity</strong> falls with distance from the Sun: I = P/(4πR²).</li>
+    <li><strong>Photovoltaic cells</strong> turn light straight into electrical energy, with an efficiency of about 20%.</li>
+    <li>Output depends on the angle of the Sun, the weather and the time of day.</li>
+</ul>
+
+<p><strong>Example.</strong> A house has 16 m² of panels, 18% efficient, in sunlight of 600 W m⁻². Output = 0.18 × 600 × 16 = <strong>1.7 kW</strong>.</p>
+
+<h2>3. Wind power</h2>
+
+<p>The kinetic energy of the air that reaches a turbine each second is <strong>½ρAv³</strong>.</p>
+
+<p><strong>Where it comes from:</strong> in one second a cylinder of air of length v and area A arrives. Its mass is ρAv and its kinetic energy is ½(ρAv)v².</p>
+
+<ul>
+    <li>Twice the <strong>wind speed</strong> gives <strong>eight</strong> times the power.</li>
+    <li>Twice the <strong>blade length</strong> gives <strong>four</strong> times the power.</li>
+</ul>
+
+<p>A turbine cannot take all of it, because the air must keep moving to get out of the way.</p>
+
+<p><strong>Example.</strong> Blades 40 m long, wind of 11 m s⁻¹ and air of 1.2 kg m⁻³ carry ½ × 1.2 × π × 40² × 11³ = 4.0 MW. At 40% efficiency the output is <strong>1.6 MW</strong>.</p>
+
+<h2>4. Water power</h2>
+
+<table>
+    <tr><th>Type</th><th>Energy source</th><th>Notes</th></tr>
+    <tr><td><strong>Hydroelectric</strong></td><td>Water falling from a high lake: P = mass per second × gh</td><td>Quick to start, but valleys are flooded</td></tr>
+    <tr><td><strong>Tidal barrage</strong></td><td>Water held at high tide, falling through turbines</td><td>Reliable, but changes the habitat</td></tr>
+    <tr><td><strong>Tidal stream</strong></td><td>Kinetic energy of moving water, ½ρAv³</td><td>Water is dense, so the turbines can be small</td></tr>
+    <tr><td><strong>Pumped storage</strong></td><td>Water pumped uphill when demand is low</td><td>A <strong>store</strong>, not a source of energy</td></tr>
+</table>
+
+<p>For a tidal barrage of area A and tidal range h, the centre of gravity of the water falls ½h. The energy per tide is <strong>½ρAgh²</strong>.</p>
+
+<p><strong>Example.</strong> 50 m³ of water falls 120 m each second at 85% efficiency. P = 0.85 × 50 000 × 9.81 × 120 = <strong>50 MW</strong>.</p>
+
+<h2>5. Nuclear fission</h2>
+
+<ul>
+    <li>Natural uranium has only <strong>0.7%</strong> uranium-235. The rest is uranium-238.</li>
+    <li><strong>Enrichment</strong> raises the share of U-235 to about 3 to 5%, so that a chain reaction can keep going. It uses the small difference in mass, for example in gas centrifuges.</li>
+    <li><strong>Breeding:</strong> U-238 absorbs a neutron and becomes U-239. After two beta decays it is <strong>plutonium-239</strong>, which can also be used as fuel.</li>
+</ul>
+
+<p><strong>Problems:</strong> waste stays radioactive for thousands of years, and enriched uranium or plutonium could be used in weapons.</p>
+
+<h2>6. Nuclear fusion</h2>
+
+<p>The easiest reaction to use is <strong>deuterium + tritium → helium-4 + neutron + 17.6 MeV</strong>.</p>
+
+<p>The nuclei repel each other, so the fuel must be a <strong>plasma</strong> at more than 10⁸ K. A magnetic field holds it away from the walls.</p>
+
+<div class="definition">
+    <strong>Fusion triple product</strong> — nTτ_E: number density × temperature × confinement time. It must be above about 3 × 10²⁸ s K m⁻³ for the plasma to heat itself.
+</div>
+
+<p><strong>Confinement time</strong> is the energy stored in the plasma divided by the power it loses.</p>
+
+<p><strong>Example.</strong> n = 1.0 × 10²⁰ m⁻³, T = 1.5 × 10⁸ K and τ = 1.2 s. The product is <strong>1.8 × 10²⁸</strong>, which is not yet enough.</p>
+
+<h2>7. Fuel cells</h2>
+
+<p>A hydrogen fuel cell joins hydrogen and oxygen to make water, and gives electrical energy directly.</p>
+
+<ol>
+    <li>At the anode, hydrogen splits into protons and electrons.</li>
+    <li>Protons pass through a membrane. The electrons go round the outside circuit and do useful work.</li>
+    <li>At the cathode, protons, electrons and oxygen make <strong>water</strong>.</li>
+</ol>
+
+<ul>
+    <li><strong>Benefits:</strong> no carbon dioxide where they are used, few moving parts, and higher efficiency than a petrol engine.</li>
+    <li><strong>Problems:</strong> hydrogen is hard to store. Most of it is made from natural gas today, which gives out carbon dioxide.</li>
+</ul>
+
+<h2>8. Heat conduction</h2>
+
+<p><strong>ΔQ/Δt = −AK Δθ/Δx</strong></p>
+
+<ul>
+    <li>K is the <strong>thermal conductivity</strong>, in W m⁻¹ K⁻¹.</li>
+    <li>Δθ/Δx is the <strong>temperature gradient</strong>.</li>
+    <li>The minus sign shows that heat flows from hot to cold.</li>
+</ul>
+
+<p>In a <strong>steady state</strong> the same heat flows each second through every layer. So the temperature falls most across the layer with the <strong>lowest</strong> conductivity.</p>
+
+<p><strong>Example.</strong> A window of 2.0 m² has glass 4.0 mm thick with K = 1.0 W m⁻¹ K⁻¹. If the glass surfaces differ by 0.50 °C, the rate of heat flow is 1.0 × 2.0 × 0.50 ÷ 0.0040 = <strong>250 W</strong>.</p>
+
+<h3>U values</h3>
+
+<div class="definition">
+    <strong>U value</strong> — The rate of heat flow through each square metre of a wall or window for each degree of temperature difference. Unit: W m⁻² K⁻¹.
+</div>
+
+<p><strong>ΔQ/Δt = UAΔθ</strong></p>
+
+<table>
+    <tr><th>Part of a house</th><th>Typical U value / W m⁻² K⁻¹</th></tr>
+    <tr><td><strong>Single glazing</strong></td><td>5</td></tr>
+    <tr><td><strong>Double glazing</strong></td><td>1.5 to 3</td></tr>
+    <tr><td><strong>Solid brick wall</strong></td><td>2</td></tr>
+    <tr><td><strong>Insulated cavity wall</strong></td><td>0.3</td></tr>
+    <tr><td><strong>Insulated loft</strong></td><td>0.15</td></tr>
+</table>
+
+<p><strong>A low U value means good insulation.</strong> Still air has a very low conductivity, so foam, wool and double glazing work by trapping it.</p>
+
+<p><strong>Example.</strong> A house has 100 m² of wall with U = 2.0 W m⁻² K⁻¹. It is 20 °C inside and 5 °C outside.</p>
+
+<ol>
+    <li>Loss now: 2.0 × 100 × 15 = 3000 W</li>
+    <li>With cavity insulation, U = 0.30: loss = 450 W</li>
+    <li>Saving: <strong>2550 W</strong></li>
+</ol>
+
+<div class="exam-tip">For two or more layers, the temperature difference to use is the one across <strong>that layer</strong>, not the whole wall.</div>
+
+</div>
+</body>
+</html>

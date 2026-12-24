@@ -1,0 +1,961 @@
+deck: Physics|Eduqas|alevel
+
+## 1.1
+How do you resolve a force F at angle θ to the horizontal? ~~ Horizontal component = F cos θ; vertical component = F sin θ.
+What does the prefix "p" (pico) represent, and convert 470 pF to farads? ~~ Pico = 10^-12, so 470 pF = 4.70 × 10^-10 F.
+Give the SI prefixes pico, nano, micro, milli, kilo, mega, giga and tera as powers of ten. ~~ p = 10^-12, n = 10^-9, µ = 10^-6, m = 10^-3, k = 10^3, M = 10^6, G = 10^9, T = 10^12.
+What two conditions must be met for an object to be in equilibrium? ~~ The resultant force is zero and the resultant moment about any point is zero.
+Express the newton in SI base units. ~~ N = kg m s^-2 (from F = ma).
+What is the centre of mass? ~~ The single point through which the whole weight of an object can be taken to act.
+What is the difference between distance and displacement? ~~ Distance is a scalar (total path length); displacement is a vector (straight-line distance in a given direction from the start).
+How do you find the resultant of two non-perpendicular vectors? ~~ Draw a scale diagram (tip to tail) and measure the resultant, or use the cosine rule for its magnitude and the sine rule for its direction.
+Give three examples each of scalar and vector quantities. ~~ Scalars: mass, speed, energy. Vectors: velocity, force, acceleration.
+Give the SI prefixes from pico to tera. ~~ p 10^-12, n 10^-9, µ 10^-6, m 10^-3, k 10^3, M 10^6, G 10^9, T 10^12.
+What is terminal velocity? ~~ The constant maximum velocity reached when the drag force equals the driving force (e.g. weight), so the resultant force and acceleration are zero.
+How do you find the component of a weight parallel to a slope? ~~ mg sin θ, where θ is the angle of the slope to the horizontal.
+How can homogeneity show an equation might be correct? ~~ If the units on both sides match, it could be correct (though constants cannot be checked). If they don't match, it is definitely wrong.
+What is the centre of gravity and how can it be found for a lamina? ~~ The point where the weight appears to act. Hang the lamina from two points and draw plumb lines; they cross at the centre of gravity.
+Define density. ~~ Mass per unit volume: ρ = m/V, units kg m^-3.
+What is the component of weight acting down a slope at angle θ? ~~ mg sin θ down the slope; the component perpendicular to the slope is mg cos θ.
+State the unit of the kelvin and how it relates to Celsius. ~~ The kelvin is the SI unit of temperature: T(K) = θ(°C) + 273 (more precisely 273.15).
+What is the principle of moments? ~~ For an object in equilibrium, the sum of clockwise moments about any point equals the sum of anticlockwise moments about that point.
+Give the base units of the volt. ~~ V = W A^-1 = J s^-1 A^-1 = kg m^2 s^-3 A^-1.
+What does it mean for forces to be in equilibrium in terms of a vector diagram? ~~ The forces form a closed triangle (or polygon) when drawn tip to tail, so the resultant is zero.
+What is the difference between a derived unit and a base unit? ~~ Base units are defined independently (e.g. kg, m, s); derived units are combinations of base units (e.g. N = kg m s^-2).
+What is the moment of a force about a point? ~~ Force × perpendicular distance from the point.
+Where is the centre of gravity of a uniform cylinder? ~~ At the mid-point of its axis.
+What is the horizontal component of a force F that acts at angle θ to the horizontal? ~~ F cos θ.
+What is the difference between a scalar and a vector quantity? ~~ Vectors have both magnitude and direction; scalars have magnitude only.
+What is the SI unit of mass? ~~ kilogram.
+What are the SI base units for mass, length, and time? ~~ kg, m, s.
+What prefix represents 10⁻³? ~~ milli.
+What does the prefix "mega" represent? ~~ 10⁶.
+What is the SI unit of density? ~~ kg/m³.
+
+## 1.2
+What is the definition of acceleration? ~~ The rate of change of velocity, in m s⁻².
+How do you find instantaneous speed from a curved distance–time graph? ~~ Draw a tangent at that time and find its gradient.
+How do you find displacement from a curved velocity–time graph? ~~ Estimate the area under the curve, for example by counting squares.
+Derive x = ½(u + v)t. ~~ Displacement is the area under the v–t graph. For uniform acceleration this is a trapezium with sides u and v and width t.
+Derive x = ut + ½at². ~~ Put v = u + at into x = ½(u + v)t.
+Why does a skydiver's acceleration fall before terminal velocity? ~~ Drag grows with speed, so the resultant force (weight − drag) gets smaller.
+A ball is dropped and an identical ball is thrown horizontally from the same height. Which lands first? ~~ They land together, because the vertical motion is the same for both.
+How do you find the landing speed of a projectile? ~~ Find the horizontal and vertical velocities, then use Pythagoras.
+What is the vertical velocity of a projectile at its highest point? ~~ Zero. The horizontal velocity is unchanged.
+What sign should you give g if upwards is positive? ~~ Negative: −9.81 m s⁻².
+What does a negative velocity mean on a velocity–time graph? ~~ The object is moving in the opposite direction to the one chosen as positive.
+Which graph should you plot to find g from drop heights and times? ~~ h against t². The gradient is ½g.
+What does a straight line on a displacement–time graph show? ~~ Constant velocity, equal to the gradient.
+How does air resistance change the path of a projectile? ~~ It lowers the maximum height and the range, and the path is no longer symmetrical.
+What is displacement? ~~ The distance moved in a straight line in a stated direction. It is a vector.
+What are the initial velocity components of a projectile launched at speed u and angle θ? ~~ Horizontal u cos θ, vertical u sin θ.
+What is the drop time for a height h from rest? ~~ t = √(2h/g)
+Why can the equations of motion not be used for a skydiver? ~~ The acceleration is not constant, because the drag changes with speed.
+What does the gradient of a velocity–time graph represent? ~~ Acceleration.
+What does the area under a velocity–time graph represent? ~~ Displacement.
+Write the four SUVAT equations. ~~ v = u + at; s = (u + v)t/2; s = ut + ½at^2; v^2 = u^2 + 2as.
+What conditions are needed for the SUVAT equations to apply? ~~ The acceleration must be constant (uniform).
+What is thinking distance and braking distance? ~~ Thinking distance: distance travelled during reaction time (speed × reaction time). Braking distance: distance travelled while braking to a stop.
+What factors affect braking distance? ~~ Speed, vehicle mass, condition of brakes and tyres, and road surface (wet or icy).
+Why do horizontal and vertical motion of a projectile get treated separately? ~~ They are independent: horizontal velocity is constant (ignoring air resistance) while vertical motion has constant acceleration g.
+What is the difference between speed and velocity? ~~ Speed is a scalar (rate of change of distance); velocity is a vector (rate of change of displacement).
+State Hubble's law. ~~ v = H0 d: the recession speed of a galaxy is proportional to its distance.
+How is the motion of a projectile analysed? ~~ Horizontal velocity is constant; vertical motion has constant acceleration g. They are treated independently and linked by time.
+What is mean speed? ~~ Total distance travelled ÷ total time taken.
+What is instantaneous velocity? ~~ The rate of change of displacement at one moment.
+
+## 1.3
+What must be true of the two forces in a Newton's third law pair? ~~ They are equal in size, opposite in direction, the same type of force, and act on different bodies.
+What does a free body diagram show? ~~ All the forces acting on one body, and none of the forces it puts on other bodies.
+How is force linked to momentum? ~~ Force is the rate of change of momentum: F = Δp/Δt.
+Two trolleys at rest are pushed apart by a spring. What is their total momentum afterwards? ~~ Zero. Their momenta are equal and opposite.
+What is the difference between elastic and inelastic collisions? ~~ Kinetic energy is conserved in an elastic collision. Some of it is lost in an inelastic one. Momentum is conserved in both.
+Why is kinetic energy not conserved in inelastic collisions? ~~ Some kinetic energy is transferred to other forms such as heat, sound and deformation.
+Give the kinetic energy in terms of momentum. ~~ E_k = p^2/(2m).
+What is drag and how does it depend on speed? ~~ A resistive force on an object moving through a fluid; it increases with speed (roughly ∝ v^2 at high speed).
+State Newton's first law. ~~ An object remains at rest or moves with constant velocity unless acted on by a resultant force.
+How is momentum conserved in an explosion from rest? ~~ The total momentum before is zero, so the fragments move off with equal and opposite momenta.
+What is upthrust? ~~ The upward force on an object in a fluid, equal to the weight of fluid displaced (Archimedes' principle).
+State Newton's second law in terms of momentum. ~~ The resultant force equals the rate of change of momentum: F = Δ(mv)/Δt.
+State the tension in a string at the top of a vertical circle. ~~ T = mv^2/r − mg.
+What does the area under a force–time graph represent? ~~ The impulse, which equals the change in momentum.
+Why do crumple zones and airbags reduce injury? ~~ They increase the time over which the momentum changes, so the force (F = Δp/Δt) on the occupants is reduced.
+Describe how to investigate a collision using light gates. ~~ Use trolleys on a friction-compensated track with interrupt cards. Light gates record speeds before and after, then compare total momentum before and after.
+Define impulse and its unit. ~~ Impulse = FΔt = change in momentum, with units N s (equivalent to kg m s^-1).
+In a perfectly inelastic collision, what is conserved? ~~ Momentum and total energy are conserved, but kinetic energy is not; the objects stick together.
+How is a 2D collision momentum problem solved? ~~ Resolve momenta into two perpendicular directions and apply conservation of momentum separately in each direction.
+Define momentum. ~~ Momentum p = mv, a vector measured in kg m s^-1.
+Why does a gun recoil? ~~ The bullet gains forward momentum; by conservation of momentum the gun gains equal backward momentum.
+A 2 kg ball moving at 3 m s^-1 hits a wall and rebounds at 2 m s^-1. What is the change in momentum? ~~ Δp = 2 × (−2) − 2 × 3 = −10 kg m s^-1 (magnitude 10 kg m s^-1, directed away from the wall).
+What is the relationship between power and force and velocity? ~~ P = Fv for a constant force acting at constant velocity.
+What is the SI unit of momentum? ~~ kg·m/s.
+What is the principle of conservation of momentum? ~~ Total momentum before a collision equals total momentum after, in a closed system.
+What is Newton's third law of motion? ~~ When body A exerts a force on body B, body B exerts an equal and opposite force on body A.
+What is the unit of momentum? ~~ kg m s⁻¹.
+What is the equation for momentum? ~~ p = mv.
+What is impulse? ~~ Force × time (FΔt), which equals the change in momentum.
+What is terminal velocity? ~~ The constant velocity when drag force equals the driving force (or weight), so resultant force is zero.
+
+## 1.4
+What is the work–energy relationship? ~~ Fx = ½mv² − ½mu²: the work done equals the change in kinetic energy.
+How much work does a force do at right angles to the motion? ~~ None, because cos 90° = 0.
+What is the equation for the elastic potential energy of a spring? ~~ E = ½kx²
+Why is Δh, not the length of the slope, used in mgΔh? ~~ Only the vertical movement is in the direction of the weight.
+What is a dissipative force? ~~ One that transfers energy out of a system, such as friction or drag.
+How are power, force and velocity linked? ~~ P = Fv
+Why is the efficiency of a real machine always below 100%? ~~ Dissipative forces such as friction transfer some energy to the surroundings.
+What does the area under a force–distance graph give? ~~ The work done.
+A car doubles its speed. What happens to its kinetic energy? ~~ It becomes four times larger, because kinetic energy depends on v².
+State the principle of conservation of energy. ~~ Energy cannot be created or destroyed, only transferred from one form to another.
+A block slides down a slope with no friction. How is its final speed found? ~~ ½mv² = mgΔh, so v = √(2gΔh).
+How do you find the friction force from energies? ~~ Divide the energy lost by the distance moved.
+What is one kilowatt-hour in joules? ~~ 3.6 × 10⁶ J
+What is the gravitational potential energy of two masses? ~~ E = −GMm/r (zero at infinity).
+Define work done. ~~ Work = force × distance moved in the direction of the force: W = FΔs cos θ.
+Define power and give two expressions for it. ~~ Power is the rate of doing work: P = ΔW/Δt, and for a constant driving force P = Fv.
+Define efficiency. ~~ Efficiency = useful output power (or energy) ÷ input power (or energy), often expressed as a percentage.
+State the relationship between the change in gravitational potential energy and height. ~~ ΔE_p = mgΔh.
+What is the force–extension graph area equal to? ~~ The work done in stretching (the elastic potential energy stored, if within the elastic limit).
+What is meant by work done by a constant force? ~~ Force × distance moved in the direction of the force.
+What do friction and drag do to a moving system? ~~ Transfer energy out of it, mainly as heat.
+What is the equation for kinetic energy? ~~ ½mv².
+What is the equation for work done? ~~ W = Fs cos θ.
+What is the formula for gravitational potential energy near Earth's surface? ~~ mgh.
+What is kinetic energy? ~~ Energy due to motion: Ek = ½mv².
+What is the unit of work done? ~~ joule.
+Define power. ~~ The rate of doing work or transferring energy.
+What is the equation for power? ~~ P = E/t.
+What is the unit of power? ~~ Watt.
+What is efficiency defined as? ~~ (Useful output energy / Total input energy) × 100%.
+
+## 1.5
+Convert degrees to radians. ~~ Multiply by π/180.
+How many radians are there in one full circle? ~~ 2π
+What is the equation for centripetal acceleration in terms of ω? ~~ a = ω²r
+Why does the centripetal force do no work? ~~ It is always at right angles to the velocity.
+What happens to a body if the centripetal force disappears? ~~ It carries on in a straight line along the tangent.
+What is the equation for centripetal force in terms of ω? ~~ F = mω²r
+What provides the centripetal force on a mass whirled on a string? ~~ The tension in the string.
+At the top of a vertical circle, which forces point to the centre? ~~ Both the weight and the tension (or contact force).
+Two points on a rotating disc are at different radii. What is the same for both? ~~ Their angular velocity, period and frequency.
+What does "centripetal" mean? ~~ Towards the centre of the circle.
+State the relationship between linear speed and angular speed. ~~ v = ωr.
+State the relationship between angular velocity and period. ~~ ω = 2π/T = 2πf.
+State the centripetal force formula in two forms. ~~ F = mv^2/r = mω^2r, directed towards the centre of the circle.
+Give the relationship between linear and angular velocity. ~~ v = ωr.
+What is the radian? ~~ The angle subtended at the centre of a circle by an arc equal in length to the radius. 2π rad = 360°.
+What is the period of rotation related to angular velocity? ~~ T = 2π/ω.
+At what point in a vertical loop is the tension in a string greatest? ~~ At the bottom, where T = mg + mv^2/r (tension must supply the centripetal force as well as balance weight).
+Define the radian. ~~ The angle subtended by an arc length equal to the radius; 2π rad = 360°.
+What is the minimum speed at the top of a vertical circle for the string to stay taut? ~~ v = √(gr), when tension is zero and gravity alone provides the centripetal force.
+What is the resultant force on an object moving at constant speed in a circle? ~~ A centripetal force of mv^2/r directed towards the centre.
+What is the frequency of rotation of an object with ω = 4π rad s^-1? ~~ f = ω/2π = 2 Hz.
+Why do passengers feel pushed outwards on a roundabout? ~~ Their inertia tends to keep them moving in a straight line; the seat or wall provides the inward centripetal force, which they feel as an outward push.
+What is a conical pendulum? ~~ A mass on a string moving in a horizontal circle. The horizontal component of tension provides the centripetal force; the vertical component balances weight.
+What is the equation for angular velocity? ~~ ω = θ/t.
+What is the relationship between angular velocity and linear speed for circular motion? ~~ v = rω.
+What is the direction of centripetal acceleration? ~~ Towards the centre of the circle.
+Define angular velocity (ω). ~~ The rate of change of angle, ω = 2πf.
+What provides the centripetal force for a car going around a bend? ~~ Friction between tyres and road.
+What is the angular velocity ω of an object moving in a circle? ~~ Both v/r and 2πf.
+What is the centripetal acceleration of an object moving in a circle of radius 0.5 m with angular velocity 4 rad/s? ~~ 8 m/s².
+
+## 1.6
+Define simple harmonic motion. ~~ Motion in which the acceleration is proportional to the displacement from a fixed point and always points towards that point.
+What does the ε mean in x = A cos(ωt + ε)? ~~ The phase constant. It fixes the displacement at t = 0.
+What does a graph of acceleration against displacement look like for SHM? ~~ A straight line through the origin with gradient −ω².
+What is the maximum speed in SHM? ~~ Aω, at the equilibrium position.
+Why should a car suspension be close to critical damping? ~~ The car returns to its normal height quickly after a bump without bouncing.
+Give two useful examples of resonance. ~~ Tuning a radio circuit, and heating food in a microwave oven.
+Where should resonance be avoided? ~~ In bridges and buildings, where large oscillations could cause damage.
+What does extra damping do to a resonance curve? ~~ The peak is lower and broader, and moves to a slightly lower frequency.
+Give the defining equation of SHM. ~~ a = −ω^2x.
+Give the displacement equation for SHM starting from maximum displacement. ~~ x = A cos ωt.
+Give the maximum speed in SHM. ~~ v_max = ωA, at the equilibrium position.
+Where in SHM is velocity maximum and acceleration zero? ~~ At the equilibrium position (x = 0).
+What is the phase relationship between displacement, velocity and acceleration in SHM? ~~ Velocity leads displacement by π/2; acceleration is in antiphase with displacement (π out of phase).
+What is the total energy of a simple harmonic oscillator? ~~ E = ½mω^2A^2, which is constant for undamped motion.
+Describe the energy changes in an undamped oscillator. ~~ Energy is continuously transferred between kinetic and potential; total energy is constant. KE is maximum at equilibrium, PE is maximum at maximum displacement.
+Write the maximum acceleration in SHM. ~~ a_max = ω^2A.
+Describe free oscillations. ~~ Oscillations at the natural frequency with no external driving force and no energy loss.
+What is critical damping? ~~ Damping that returns the system to equilibrium in the shortest possible time without oscillating (e.g. car suspension).
+What are forced oscillations? ~~ Oscillations caused by an external periodic driving force; the system oscillates at the driving frequency.
+How does increasing damping affect the resonance curve? ~~ The peak amplitude decreases, the peak becomes broader, and the resonant frequency shifts slightly lower.
+Describe how to investigate SHM using a mass on a spring. ~~ Displace the mass and time 10 oscillations with a fiducial marker. Repeat for different masses and plot T^2 against m; the gradient is 4π^2/k.
+How does the period of a mass-spring system change if the mass is quadrupled? ~~ T ∝ √m, so the period doubles.
+What is the small-angle approximation needed for simple pendulum SHM? ~~ sin θ ≈ θ (in radians) for angles below about 10°, so restoring force is proportional to displacement.
+What is the phase relationship between driver and oscillator at resonance? ~~ The oscillator lags the driver by π/2.
+How do buildings in earthquake zones reduce resonance damage? ~~ Dampers (e.g. tuned mass dampers or shock absorbers) absorb energy and reduce the amplitude of oscillation.
+What happens to the energy in a damped oscillation? ~~ It is gradually transferred to the surroundings as heat, so the amplitude decreases.
+Sketch kinetic and potential energy against displacement for SHM. ~~ KE is an inverted parabola (maximum at x = 0); PE is a parabola (maximum at ±A); their sum is a constant horizontal line.
+What is the natural frequency of an oscillator? ~~ The frequency at which it oscillates freely when displaced and released without any driving force.
+What is simple harmonic motion (SHM)? ~~ Motion where acceleration is proportional to displacement and directed towards the equilibrium position.
+What is the equation for the period of a mass-spring system? ~~ T = 2π√(m/k).
+
+## 1.7
+How is molar mass linked to relative molecular mass? ~~ M = Mr/1000 kg mol⁻¹
+What links the gas constant and the Boltzmann constant? ~~ k = R/N<sub>A</sub>
+Write the kinetic theory pressure equation using density. ~~ p = ⅓ρc², where c² is the mean square speed.
+What is Boyle's law? ~~ For a fixed mass of gas at constant temperature, pV = constant.
+Describe how to investigate Boyle's law. ~~ Trap air in a tube using oil; change the pressure with a pump and read pressure and volume. Plot p against 1/V for a straight line through the origin.
+What is Brownian motion evidence for? ~~ The random motion of smoke particles shows they are being hit by fast-moving, randomly moving air molecules, supporting the kinetic model.
+What is Charles's law? ~~ For a fixed mass of gas at constant pressure, V/T = constant.
+State the equation for mean kinetic energy of a gas molecule. ~~ (1/2)m(c_rms)^2 = (3/2)kT.
+What is the radioactive decay equation in terms of activity? ~~ A = A0 e^(−λt), and A = λN.
+What is the pressure law? ~~ For a fixed mass of gas at constant volume, p/T = constant.
+State the Boltzmann constant. ~~ k = R/N<sub>A</sub> ≈ 1.38 × 10^-23 J K^-1.
+What is the mean kinetic energy of an ideal gas molecule? ~~ ½m<c^2> = (3/2)kT.
+What is the root mean square speed? ~~ The square root of the mean of the squares of the molecular speeds; c_rms = √(3kT/m).
+What is the Chandrasekhar limit? ~~ 1.44 solar masses: the maximum mass of a white dwarf, above which electron degeneracy pressure cannot prevent further collapse.
+Why do gases exert pressure? ~~ Molecules collide with the walls and change momentum; the rate of change of momentum per unit area is the pressure.
+What causes an emission line spectrum? ~~ Electrons in atoms of a hot, low-pressure gas drop between discrete energy levels, emitting photons of specific wavelengths.
+State Boyle's law, Charles's law and the pressure law. ~~ Boyle: pV = constant (constant T). Charles: V/T = constant (constant p). Pressure law: p/T = constant (constant V).
+State the kinetic theory equation for pressure. ~~ pV = (1/3)Nm(c_rms)^2.
+Why does an ideal gas obey pV = NkT? ~~ Molecules move randomly with negligible volume and no intermolecular forces except in collisions, so pressure comes only from collisions with the walls.
+What is the Boltzmann constant in terms of R and N<sub>A</sub>? ~~ k = R/N<sub>A</sub> ≈ 1.38 × 10^-23 J K^-1.
+State the relationship between mean molecular kinetic energy and temperature. ~~ (1/2)m(c_rms)^2 = (3/2)kT.
+Why must gas laws use temperature in kelvin? ~~ The relationships are proportional only on an absolute scale, where zero means minimum energy.
+What does "ideal gas" mean? ~~ A gas that obeys pV = NkT exactly: molecules have negligible volume and no intermolecular forces except during elastic collisions.
+Calculate the number of molecules in 1.0 m^3 of gas at 1.0 × 10^5 Pa and 300 K. ~~ N = pV/(kT) = (1.0 × 10^5 × 1.0)/(1.38 × 10^-23 × 300) ≈ 2.4 × 10^25.
+State the ideal gas equation. ~~ PV = nRT.
+What is the Boltzmann constant? ~~ The gas constant per molecule (k = R/Nₐ).
+What is the average kinetic energy of a gas molecule at 300 K? (k = 1.38 × 10⁻²³ J/K) ~~ 6.21 × 10⁻²¹ J.
+What is the kinetic theory equation for pressure? ~~ pV = (1/3)Nm<c²>.
+What assumptions does the kinetic theory of ideal gases make? ~~ Molecules are point particles, collisions are elastic, no intermolecular forces except during collisions, random motion.
+What is the relationship between pressure and volume at constant temperature for an ideal gas? ~~ p ∝ 1/V (Boyle's law).
+
+## 1.8
+What is the first law of thermodynamics? ~~ ΔU = Q − W, where Q is heat supplied to the system and W is work done by it.
+What does a negative W mean? ~~ Work is done on the system, for example when a gas is compressed.
+What does a negative Q mean? ~~ Heat leaves the system.
+Why is it wrong to say that a body contains heat? ~~ Heat is energy in transit. A body has internal energy.
+How do you find the work done when the pressure changes? ~~ Find the area under the p–V graph.
+What is specific heat capacity? ~~ The heat needed to raise the temperature of 1 kg of a substance by 1 K.
+What is the internal energy of an ideal monatomic gas in terms of p and V? ~~ U = (3/2)pV, because pV = nRT.
+Why does an ideal gas have no potential energy between its molecules? ~~ There are no forces between the molecules, apart from in collisions.
+How can absolute zero be estimated in a laboratory? ~~ Plot pressure (or volume) against temperature for a fixed mass of gas and extend the line back to zero.
+What is the net change in internal energy for a gas taken round a closed cycle? ~~ Zero, because it returns to the same temperature.
+What is absolute zero? ~~ 0 K (−273 °C), the lowest possible temperature, where particles have minimum kinetic energy.
+Describe how to measure the specific heat capacity of a metal block. ~~ Heat a block of known mass with an electric heater, measuring V, I and time. Record the temperature rise; c = VIt/(mΔθ). Insulate the block to reduce heat loss.
+Define specific heat capacity. ~~ The energy needed to raise the temperature of 1 kg of a substance by 1 K: E = mcΔθ.
+Define internal energy. ~~ The sum of the randomly distributed kinetic and potential energies of all the particles in a system.
+What happens to the internal energy of an ideal gas as temperature increases? ~~ It increases, because the internal energy of an ideal gas is entirely kinetic and proportional to T.
+State the first law of thermodynamics. ~~ Q = ΔU + W: heat supplied = increase in internal energy + work done by the system.
+How can energy transferred be found from a heating curve? ~~ Flat sections: E = mL (change of state). Sloping sections: E = mcΔθ.
+What happens in an isothermal change? ~~ Temperature is constant, so ΔU = 0, Q = W and pV = constant.
+What is the internal energy of a system? ~~ The sum of the random kinetic and potential energies of all its molecules.
+What happens in an adiabatic change? ~~ No heat transfer, so ΔU = −W and pV^γ = constant.
+How is work found from a p–V diagram? ~~ It is the area under the line. For a cycle it is the area of the loop.
+Which is steeper on a p–V diagram, an adiabatic or an isothermal curve? ~~ The adiabatic curve.
+What is heat, in physics? ~~ Energy moving because of a temperature difference.
+What is true when two bodies are in thermal equilibrium? ~~ No net heat flows between them.
+What does the area under a p–V graph give? ~~ The work done.
+What is the internal energy of an ideal monatomic gas? ~~ U = (3/2)nRT.
+What stays constant in an isothermal change? ~~ Temperature.
+What is true of an adiabatic change? ~~ No heat enters or leaves the gas.
+What does the area of the loop on a p–V diagram represent? ~~ The net work done in one cycle.
+What is the equation for internal energy? ~~ Internal energy = sum of kinetic and potential energies of all molecules.
+
+## 2.1
+What is the equation for current in terms of charge? ~~ I = ΔQ/Δt
+What is the size of the charge on an electron? ~~ 1.60 × 10⁻¹⁹ C
+What is I = nAve used for? ~~ It links the current in a wire to the drift velocity of its free electrons.
+Why is the drift velocity higher in a thin part of a wire? ~~ The current is the same everywhere, so if A is smaller v must be larger.
+How do you find charge from a current–time graph? ~~ Find the area under the graph.
+How many electrons pass a point each second when the current is I? ~~ I ÷ e
+Why is conventional current opposite to electron flow? ~~ Conventional current is the direction positive charge would move. Electrons are negative.
+What is a typical value of n for a metal? ~~ About 10²⁸ to 10²⁹ free electrons per cubic metre.
+What volume of wire holds the electrons that pass a point in time t? ~~ Avt
+What conservation law explains why current is the same all round a series circuit? ~~ Conservation of charge.
+What is one ampere in terms of coulombs? ~~ One coulomb per second.
+What is a typical drift velocity in a copper wire? ~~ A fraction of a millimetre per second.
+Give the equation linking current to charge-carrier density. ~~ I = nAvq, where n is the number density of charge carriers, A the cross-sectional area, v the drift velocity and q the charge per carrier.
+Define the coulomb. ~~ The charge that passes a point when a current of 1 A flows for 1 s.
+Why is the drift velocity in a metal wire very small? ~~ The number density of free electrons is very high (about 10^28 m^-3), so only a small drift velocity is needed for typical currents.
+State the equation for charge flowing in a current. ~~ ΔQ = IΔt.
+Define the volt. ~~ One joule of energy transferred per coulomb of charge: 1 V = 1 J C^-1.
+Give the equation for current in terms of drift velocity. ~~ I = nqvA.
+What does n mean in I = nAve? ~~ Free electrons per unit volume.
+What is one ampere equal to? ~~ One coulomb per second.
+What is conduction in a metal? ~~ A slow drift of free electrons.
+What is electric current? ~~ The rate of flow of charge: I = ΔQ/Δt.
+What is the SI unit of electric charge? ~~ coulomb.
+What is the unit of electric current? ~~ Ampere.
+Define electric current. ~~ The rate of flow of charge.
+What is the equation relating charge, current, and time? ~~ Q = It.
+What is the charge carrier in a metallic conductor? ~~ Free electrons.
+How many electrons make up a charge of 1.0 C? ~~ 6.25 × 10¹⁸.
+What length of wire holds the electrons that pass a point in time t, if the drift velocity is v? ~~ vt.
+Why can the electrons in a perfect insulator not carry a current? ~~ They are bound to their atoms.
+
+## 2.2
+What is the volt in terms of joules and coulombs? ~~ One joule per coulomb (V = J C⁻¹).
+Define potential difference. ~~ The energy transferred per unit charge between two points: V = W/Q.
+Sketch/describe the I–V characteristic of an ohmic conductor. ~~ A straight line through the origin: current is directly proportional to pd at constant temperature.
+Define resistance. ~~ The ratio of pd across a component to the current through it: R = V/I.
+State the power equations for an electrical component. ~~ P = VI = I^2R = V^2/R.
+Why does the resistance of a metal increase with temperature? ~~ The positive ions vibrate more, so the free electrons collide with them more often, reducing the drift velocity for a given pd.
+What is a superconductor? ~~ A material whose resistivity falls to zero below its critical temperature, so current can flow with no energy loss.
+Describe how to determine the resistivity of a wire. ~~ Measure the diameter with a micrometer at several points; measure R for different lengths l using an ammeter and voltmeter. Plot R against l; resistivity = gradient × cross-sectional area.
+Give two uses of superconductors. ~~ Strong magnetic fields (MRI scanners, particle accelerators) and lossless power transmission cables.
+What is the I–V characteristic of a filament lamp and why? ~~ An S-shaped curve through the origin: as current increases, the filament heats up, so ion vibrations increase and resistance rises.
+Describe the I–V characteristic of an LED. ~~ No current until the threshold pd is reached in forward bias (about 1.5–3 V depending on colour), then current rises steeply; no current in reverse bias.
+Define intensity of a wave. ~~ Power per unit area: I = P/A, with units W m^-2. I ∝ amplitude^2.
+How does n (charge carrier density) differ between metals, semiconductors and insulators? ~~ Metals have very high n (about 10^28 m^-3), semiconductors much lower and increasing with temperature, and insulators very low.
+What is an ideal voltmeter and ammeter? ~~ An ideal voltmeter has infinite resistance (draws no current); an ideal ammeter has zero resistance (no pd across it).
+What are the units of resistivity? ~~ Ω m.
+What is potential difference (voltage)? ~~ The energy transferred per unit charge: V = W/Q.
+What is the relationship between voltage, current and resistance? ~~ V = IR.
+What is Ohm's law? ~~ V = IR (for an ohmic conductor at constant temperature).
+What is the unit of resistance? ~~ ohm.
+State Ohm's law. ~~ V is directly proportional to I at constant temperature for an ohmic conductor.
+What is resistance? ~~ The opposition to current flow: R = V/I.
+What is resistivity? ~~ A property of a material: ρ = RA/L.
+What is the equation for electrical power? ~~ P = IV.
+What is the I-V characteristic of an ohmic conductor? ~~ a straight line through the origin.
+What is the equation for resistivity? ~~ ρ = RA/L.
+What is the formula for electrical power? ~~ P = IV.
+What is the unit of resistivity? ~~ Ω·m.
+What is the formula for resistivity? ~~ ρ = RA/L.
+What is the transition temperature of a superconductor? ~~ The temperature at which its resistance falls to zero.
+Why are high-temperature superconductors useful? ~~ They work when cooled with liquid nitrogen.
+
+## 2.3
+Distinguish EMF and potential difference in terms of energy transfer. ~~ EMF: energy transferred to electrical energy per coulomb by a source. Pd: electrical energy transferred to other forms per coulomb by a component.
+Why does the resistance of an NTC thermistor fall as temperature rises? ~~ More charge carriers are released as the temperature rises, which outweighs the increased lattice vibrations.
+Why is the current the same at all points in a series circuit? ~~ Charge is conserved and there is only one path, so the rate of flow of charge is the same everywhere.
+How does the resistance of a thermistor change with temperature? ~~ For an NTC thermistor, resistance decreases as temperature increases because more charge carriers are released.
+State the equation linking EMF, terminal pd and internal resistance. ~~ ε = V + Ir = I(R + r), where V is the terminal pd and Ir is the lost volts.
+Why is pd the same across parallel branches? ~~ Energy is conserved; each coulomb transfers the same energy whichever branch it goes through.
+What does the gradient and y-intercept of a V–I graph for a cell show? ~~ The y-intercept gives the EMF; the gradient is −r (minus the internal resistance).
+What is the equation linking EMF, current, and resistances? ~~ ε = I(R + r).
+How does a potential divider make a sensing circuit? ~~ A sensor such as a thermistor or LDR is paired with a fixed resistor. As the sensor's resistance changes, the output pd changes.
+When is maximum power delivered to an external resistor? ~~ When the load resistance equals the internal resistance of the source (R = r).
+Describe how to measure the EMF and internal resistance of a cell. ~~ Vary an external resistor and record V and I. Plot V against I: the y-intercept is ε and the gradient is −r.
+What is conductance, and how does it combine? ~~ G = 1/R, with unit siemens (S). Conductances in parallel add: G = G1 + G2.
+What conservation laws are Kirchhoff's first and second laws based on? ~~ First law: conservation of charge. Second law: conservation of energy.
+Why does connecting more lamps in parallel to a battery reduce the brightness of each? ~~ The total current increases, so more pd is lost across the internal resistance and the terminal pd falls.
+What is the relationship between EMF, terminal pd and internal resistance? ~~ V = ε − Ir.
+Give the potential divider equation. ~~ V_out = V_in × R2/(R1 + R2), where V_out is taken across R2.
+What is the effect of an LDR in a potential divider as light intensity increases? ~~ Its resistance falls, so the pd across it falls and the pd across the fixed resistor rises.
+Describe how to set up a circuit that turns on a light when it gets dark. ~~ Put an LDR in a potential divider with a fixed resistor and take V_out across the LDR: in the dark its resistance rises, so V_out rises and switches on the lamp circuit.
+What is the total resistance of three 6 Ω resistors in parallel? ~~ 1/R = 1/6 + 1/6 + 1/6 = 1/2, so R = 2 Ω.
+Why does a battery's terminal pd fall when current is drawn? ~~ Some energy per coulomb is transferred inside the battery because of its internal resistance (lost volts = Ir).
+What is a potentiometer? ~~ A variable resistor used as a potential divider with a sliding contact, giving a continuously variable output pd.
+What happens to total resistance when resistors are added in series? ~~ increases.
+What quantity does a potential divider circuit divide? ~~ Voltage.
+How are resistors in series combined? ~~ R_total = R₁ + R₂.
+State Kirchhoff's first law. ~~ The total current entering a junction equals the total current leaving it.
+How are resistors in parallel combined? ~~ 1/R_total = 1/R₁ + 1/R₂ (for two resistors, R_total = R₁R₂/(R₁ + R₂)).
+What is Kirchhoff's first law? ~~ The total current entering a junction equals the total current leaving it.
+What is EMF (electromotive force)? ~~ The energy transferred per unit charge by the power supply: ε = W/Q.
+What is internal resistance? ~~ The resistance within the power supply itself.
+What is a potential divider? ~~ A circuit that produces an output voltage that is a fraction of the input voltage.
+
+## 2.4
+What is the net charge on a capacitor? ~~ Zero. The plates have equal and opposite charges.
+Give the equation for a parallel plate capacitor without a dielectric. ~~ C = ε₀A/d
+What does a dielectric do? ~~ It increases the capacitance compared with a vacuum between the plates.
+What is the field between parallel plates? ~~ Uniform, with E = V/d.
+Give three equations for the energy in a capacitor. ~~ U = ½QV = ½CV² = ½Q²/C
+How do capacitors in series combine? ~~ 1/C = 1/C₁ + 1/C₂
+How do capacitors in parallel combine? ~~ C = C₁ + C₂
+What is the equation for a charging capacitor? ~~ Q = Q₀(1 − e^(−t/RC))
+What fraction of its charge does a capacitor lose in one time constant? ~~ About 63%, leaving 37%.
+How do you find RC from a graph of ln Q against t? ~~ The gradient is −1/RC.
+Why does the current fall as a capacitor charges? ~~ The p.d. across the capacitor rises, so less p.d. is left across the resistor.
+What is the same for capacitors in series? ~~ The charge on each one.
+What is the initial current when a capacitor charged to V discharges through R? ~~ V/R
+Is a capacitor's stored energy equal to the energy supplied by the battery? ~~ No. The battery supplies QV and the capacitor stores ½QV. The rest heats the resistor.
+Describe how capacitors combine in series and in parallel. ~~ Parallel: C = C1 + C2. Series: 1/C = 1/C1 + 1/C2.
+Define the time constant of a capacitor–resistor circuit. ~~ τ = CR: the time for the charge to fall to 1/e (about 37%) of its initial value during discharge.
+Give the energy stored in a capacitor in three forms. ~~ W = ½QV = ½CV^2 = ½Q^2/C.
+Give the discharge equations for a capacitor through a resistor. ~~ Q = Q0 e^(−t/RC); V = V0 e^(−t/RC); I = I0 e^(−t/RC).
+How can you find the time constant from a discharge graph? ~~ Read the time taken for the value to fall to 37% of its initial value, or plot ln V against t; the gradient is −1/RC.
+Define the time constant of an RC circuit. ~~ τ = RC: the time for the charge (or pd or current) to fall to 1/e (about 37%) of its initial value during discharge.
+State the capacitance of a parallel-plate capacitor. ~~ C = Aε0εr/d.
+What does a dielectric do when it fills the gap between the plates? ~~ Increases the capacitance.
+How is the electric field between parallel plates best described? ~~ Uniform, with E = V/d.
+What is the equation for capacitance? ~~ C = Q/V.
+What is the unit of capacitance? ~~ Farad.
+What is the energy stored in a capacitor? ~~ E = ½QV.
+What is a capacitor? ~~ A device that stores charge on two separated conductors.
+What is capacitance? ~~ The charge stored per unit voltage: C = Q/V.
+What is the time constant of an RC circuit? ~~ τ = RC.
+What is the time constant of a capacitor-resistor circuit? ~~ τ = RC.
+
+## 2.5
+What is a crystalline solid? ~~ One whose particles are in a regular, repeating pattern, such as a metal.
+What is an amorphous solid? ~~ One with no long-range order in its particles, such as glass.
+What is a dislocation? ~~ A fault in a crystal, such as an extra half plane of atoms, that can move and let the metal deform.
+How can a metal be made stronger? ~~ Add barriers to dislocations: foreign atoms, more grain boundaries or tangled dislocations.
+How does ductile fracture happen? ~~ The metal necks, the stress in the narrow part rises, and it breaks there.
+How does brittle fracture happen? ~~ A crack at a surface flaw concentrates the stress and spreads quickly through the material.
+Why are thin glass fibres stronger than thick rods? ~~ They have fewer surface cracks.
+How is glass toughened? ~~ Its surface is put into compression, so cracks cannot open easily.
+Why does rubber have a low Young modulus? ~~ Stretching straightens its long tangled molecules instead of stretching the bonds.
+Define the elastic limit. ~~ The maximum stress (or force) a material can take and still return to its original shape when the load is removed.
+Define the yield point. ~~ The point beyond which a material deforms plastically: large extension for little or no extra load.
+What is the breaking stress? ~~ The stress at which a material fractures.
+What does the gradient of a stress–strain graph show? ~~ The Young modulus (in the linear, elastic region).
+What does the area under a force–extension graph represent? ~~ The work done in stretching the material (the elastic strain energy if within the elastic limit).
+Describe how to determine the Young modulus of a wire. ~~ Hang masses from a long, thin wire, measure the extension with a vernier or travelling microscope, and measure the diameter with a micrometer. Plot stress against strain; the gradient is E.
+Why is a long, thin wire used when measuring the Young modulus? ~~ It gives a larger extension (smaller percentage uncertainty) for a given force, and a smaller area gives a larger stress.
+What is the difference between a strong and a stiff material? ~~ Strong: high breaking stress. Stiff: high Young modulus (small strain for a given stress).
+What is the formula for elastic strain energy? ~~ E = ½FΔx (= ½kΔx^2) for a material obeying Hooke's law.
+How does a metal deform plastically at the microscopic level? ~~ Dislocations in the crystal lattice move under stress, allowing planes of atoms to slip past each other.
+What does the area between the loading and unloading curves of a rubber band represent? ~~ The energy dissipated as heat during one loading–unloading cycle (hysteresis).
+What is the spring constant? ~~ Force per unit extension: k = F/Δx, in N m^-1.
+Give the combined spring constant of two springs in series and in parallel. ~~ Series: 1/k = 1/k1 + 1/k2. Parallel: k = k1 + k2.
+What is meant by a stiff material? ~~ One with a high Young modulus; it needs a large stress to produce a given strain.
+What is the ultimate tensile strength? ~~ The maximum stress a material can withstand before it breaks.
+What is meant by a tough material? ~~ One that absorbs a lot of energy before breaking, so it resists crack propagation.
+What happens to a copper wire loaded beyond its elastic limit? ~~ It deforms plastically: it is permanently stretched and does not return to its original length.
+What is the unit of stress? ~~ Pa.
+What is the Young modulus a measure of? ~~ The stiffness of a material.
+What is the unit of the Young modulus? ~~ Pa.
+What is Hooke's law? ~~ F = kx (force is proportional to extension, up to the limit of proportionality).
+
+## 2.6
+Describe the gravitational field lines around a point mass. ~~ Radial lines pointing inwards towards the mass; closer together nearer the mass, showing a stronger field.
+State Newton's law of gravitation in equation form. ~~ F = Gm1m2/r^2, with G = 6.67 × 10^-11 N m^2 kg^-2.
+Define electric field strength. ~~ The force per unit positive charge: E = F/Q, in N C^-1 or V m^-1.
+Define electric potential at a point. ~~ The work done per unit charge in bringing a positive test charge from infinity to that point: V = Q/(4πε0r).
+What is the relationship between field strength and potential gradient? ~~ E = −dV/dr: field strength is minus the potential gradient.
+State the formula for gravitational potential at distance r from a mass M. ~~ V = −GM/r. It is zero at infinity and negative everywhere else.
+What is the gravitational field strength near Earth's surface? ~~ g ≈ 9.81 N kg^-1 (equivalent to m s^-2).
+State the field strength of a radial field. ~~ E = Q/(4πε0r^2).
+What is the uniform electric field strength between parallel plates? ~~ E = V/d.
+What are equipotential surfaces? ~~ Surfaces joining points of equal potential. They are perpendicular to field lines, and no work is done moving along them.
+Define gravitational potential. ~~ The work done per unit mass bringing a small test mass from infinity to that point: V = −GM/r.
+Describe the motion of an electron in a uniform electric field between plates. ~~ It accelerates towards the positive plate; if it enters at right angles to the field it follows a parabolic path.
+What are equipotentials? ~~ Surfaces or lines joining points of equal potential. No work is done moving along them, and they are always perpendicular to field lines.
+What is the relationship between g and gravitational potential? ~~ g = −ΔV/Δr.
+What is electric potential at a point? ~~ The work done per unit charge bringing a positive test charge from infinity: V = Q/(4πε0r).
+Give the gravitational potential energy of a mass m at distance r from M. ~~ E_p = −GMm/r.
+State the electric potential at distance r from a point charge. ~~ V = Q/(4πε0r).
+Describe the path of a charged particle entering a uniform electric field at right angles. ~~ A parabola: constant velocity parallel to the plates and constant acceleration perpendicular to them, towards the oppositely charged plate.
+What is the gravitational field inside a hollow spherical shell? ~~ Zero.
+Define a radial field and a uniform field. ~~ Radial: field lines spread out from a point, so strength falls with distance. Uniform: parallel, equally spaced lines with constant strength (e.g. near Earth's surface).
+What is the gravitational field strength at a height equal to Earth's radius above the surface? ~~ The distance from the centre doubles, so g falls to a quarter: about 2.45 N kg^-1.
+What is the difference between gravitational potential and gravitational potential energy? ~~ Potential is energy per unit mass (J kg^-1) at a point; potential energy is the energy of a specific mass at that point (J).
+Why is the gravitational force always attractive? ~~ Mass is only ever positive, unlike charge, so gravitational forces always attract.
+How does the gravitational force change if the separation between two masses is tripled? ~~ It falls to 1/9 of its original value (inverse square law).
+What is a gravitational field? ~~ A region where a mass experiences a force.
+What is Newton's law of gravitation? ~~ F = GMm/r².
+What is the SI unit of electric field strength? ~~ N C⁻¹ or V m⁻¹.
+What is an electric field? ~~ A region where a charge experiences a force.
+What is Coulomb's law? ~~ F = kQq/r².
+What is the gravitational field strength at distance r from a point mass M? ~~ g = GM/r².
+
+## 2.7
+What are the two parts of a star's spectrum? ~~ A continuous emission spectrum from the dense surface and dark absorption lines from the thin atmosphere.
+How do you find a star's distance from its luminosity and intensity? ~~ d = √(P/(4πI))
+What happens to the peak wavelength if the absolute temperature doubles? ~~ It halves.
+What happens to the power radiated if the absolute temperature doubles? ~~ It becomes 16 times larger.
+Why do hot stars look blue? ~~ Their peak wavelength is short, so they give out more blue light than red.
+What is luminosity? ~~ The total power radiated by a star, in watts.
+What is intensity? ~~ The power received per unit area, in W m⁻².
+What do X-ray images of space show? ~~ Very hot gas, for example around black holes and in supernova remnants.
+What do radio images of space show? ~~ Cool hydrogen gas, and fast electrons moving in magnetic fields.
+Why is infrared used to see star-forming regions? ~~ It passes through the dust that blocks visible light.
+How do absorption lines show which elements a star contains? ~~ Each element absorbs its own set of wavelengths, which can be matched to laboratory spectra.
+Why does an absorbed wavelength look dark even though atoms re-emit it? ~~ They re-emit it in all directions, so little of it carries on towards us.
+Is a star a good black body? ~~ Yes. Stars are very good approximations to black bodies.
+Give the surface area of a star of radius r. ~~ 4πr²
+What does a black body spectrum graph show? ~~ The intensity radiated at each wavelength, for a given temperature.
+How is a temperature in °C changed to kelvin? ~~ Add 273.15.
+How is the radius of a star found from P and T? ~~ A = P/(σT⁴), then r = √(A/4π).
+What is multiwavelength astronomy? ~~ Studying the same region at different wavelengths to see different processes.
+A star is four times further away. How does its intensity change? ~~ It falls to one sixteenth.
+Which measurement of a star gives its temperature? ~~ The peak wavelength of its spectrum.
+Why must temperatures be in kelvin in Stefan's law? ~~ The power is proportional to the fourth power of the absolute temperature.
+What does a line spectrum show about atoms? ~~ That their electrons have fixed energy levels.
+Name a process that gives out X-rays in space. ~~ Gas heated to millions of kelvin as it falls towards a black hole or neutron star.
+What is a black body? ~~ An ideal body that absorbs all radiation falling on it and emits a characteristic spectrum that depends only on its temperature.
+Give Stefan's law. ~~ L = σAT^4, where σ is the Stefan–Boltzmann constant.
+What is Wien's law? ~~ λ_max T = 2.898 × 10^-3 m K.
+What is the inverse square law for intensity from a star? ~~ I = L/(4πd^2).
+How are the radius of a star and its luminosity related? ~~ L = 4πr^2σT^4, so r can be found from luminosity and surface temperature.
+State Wien's displacement law. ~~ λmax T = 2.9 × 10⁻³ m K
+What causes the continuous spectrum of a star? ~~ Its dense surface.
+
+## 2.8
+What is the evidence for dark matter from galaxies? ~~ Stars far from the centre orbit faster than the visible mass can explain.
+Write the equation for the critical density of a flat universe. ~~ ρc = 3H₀²/(8πG)
+How do you find the centre of mass of a two-body system? ~~ m₁r₁ = m₂r₂, with r₁ + r₂ = d.
+What is the period of two bodies in circular orbits about their centre of mass? ~~ T = 2π√(d³/(G(M₁ + M₂)))
+Derive the orbital speed of a satellite. ~~ Set GMm/r^2 = mv^2/r, so v = √(GM/r).
+What is the orbital speed of a satellite at radius r? ~~ v = √(GM/r).
+Give the uses of low (polar) orbits versus geostationary orbits. ~~ Low orbits: imaging, weather, surveillance (they pass over the whole Earth). Geostationary: communications and TV (they stay above one point).
+What is the period of a geostationary satellite? ~~ 24 hours (one sidereal day, about 23 h 56 min), orbiting above the equator in the same direction as Earth rotates.
+Why does a satellite in a lower orbit travel faster? ~~ v = √(GM/r), so a smaller r gives a larger orbital speed.
+What happens to the total energy of a satellite moved to a higher orbit? ~~ Its total energy (−GMm/2r) increases (becomes less negative), so work must be done on it.
+State Kepler's third law for circular orbits. ~~ T^2 = (4π^2/GM)r^3: T^2 is proportional to r^3.
+What is cosmological redshift and how is it calculated? ~~ The stretching of light from distant galaxies by the expansion of space: z = Δλ/λ ≈ v/c.
+Why do astronauts in orbit appear weightless? ~~ They and the spacecraft are both in free fall, accelerating at the same rate towards Earth, so there is no contact force.
+What evidence supports the Big Bang? ~~ The redshift of distant galaxies (expansion) and the cosmic microwave background radiation.
+What is the Doppler equation for light from a receding galaxy? ~~ Δλ/λ ≈ Δf/f ≈ v/c. A redshift (longer wavelength) shows the source is moving away.
+What does Hubble's constant tell us about the universe? ~~ The universe is expanding; 1/H0 estimates its age.
+What is the cosmic microwave background? ~~ Radiation left from the early hot universe, now redshifted to microwave wavelengths, corresponding to about 2.7 K.
+What is dark matter? ~~ Matter that does not emit light, inferred from the gravitational effects (e.g. galaxy rotation curves) that visible matter cannot explain.
+How is the age of the universe estimated from Hubble's law? ~~ t ≈ 1/H0, about 13.7 billion years.
+How can the mass of a planet be found using a moon's orbit? ~~ Measure the orbital radius r and period T; then M = 4π^2r^3/(GT^2).
+What is the Hubble constant's approximate value? ~~ About 70 km s^-1 Mpc^-1 (about 2.3 × 10^-18 s^-1).
+State Hubble's law and how it gives the age of the universe. ~~ v = Hd. If H is constant, age = 1/H.
+Give two pieces of evidence for the Big Bang besides red shift. ~~ Cosmic microwave background radiation at about 2.7 K, and the 3 : 1 mass ratio of hydrogen to helium.
+What provides the centripetal force for a satellite orbiting Earth? ~~ Gravitational attraction.
+What is Hubble's law? ~~ The recessional velocity of a galaxy is proportional to its distance from us.
+What is cosmological redshift? ~~ The stretching of light wavelengths due to the expansion of space.
+What does the light from a galaxy that is moving away from Earth show? ~~ An increase in wavelength.
+State Kepler's third law. ~~ T² is proportional to r³ for orbits around the same central body.
+What is the increase in gravitational potential energy when a 500 kg satellite is raised from Earth's surface to a height equal to Earth's radius? (g = 9.81 m/s², R = 6.4 × 10⁶ m) ~~ 15.7 × 10⁹ J.
+What is the orbital speed of a satellite at radius r from Earth's centre? ~~ v = √(GM/r).
+
+## 3.1
+What does a progressive wave transfer? ~~ Energy, but not matter.
+What is the difference between a displacement–time and a displacement–position graph? ~~ The first shows one particle over time (period). The second shows all particles at one moment (wavelength).
+What is a wavefront? ~~ A line or surface joining points that oscillate in phase.
+How are rays and wavefronts related? ~~ They are at right angles.
+What does antiphase mean? ~~ Half a cycle out of step: a phase difference of π (180°).
+How do you find a phase difference from a distance x? ~~ 2πx/λ radians
+Why does polarisation show that light is a transverse wave? ~~ Only transverse waves can have their oscillations limited to one direction at right angles to travel.
+What happens as one of two crossed polarising filters is turned through 360°? ~~ The light goes from dark to bright and back twice.
+Does the frequency of a wave change when it enters a new medium? ~~ No. The speed and wavelength change.
+Give two examples of longitudinal waves. ~~ Sound and seismic P-waves.
+What is the phase difference between two points on a wave one wavelength apart and half a wavelength apart? ~~ One wavelength apart: 0 (or 2π rad, in phase). Half a wavelength apart: π rad (180°, antiphase).
+What is the equation linking wave speed, frequency and wavelength? ~~ v = fλ.
+What is a phasor? ~~ A rotating arrow whose length is the amplitude and whose angle is the phase, used to add waves with different phases.
+How does intensity relate to amplitude? ~~ Intensity is proportional to amplitude squared: I ∝ A^2.
+Distinguish transverse and longitudinal waves. ~~ Transverse: oscillations perpendicular to the direction of energy transfer. Longitudinal: oscillations parallel to the direction of energy transfer.
+How do you find the resultant amplitude from phasors? ~~ Add the phasors tip to tail; the resultant from start to end gives the amplitude and phase of the combined wave.
+What are the regions of the electromagnetic spectrum in order of decreasing wavelength? ~~ Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays.
+What is plane polarisation? ~~ Oscillations of a transverse wave restricted to one plane.
+What is Malus's law in outline? ~~ When polarised light passes through a polariser, the transmitted intensity varies with the angle between the polarisation direction and the polariser's axis, falling to zero at 90°.
+Give an application of polarisation. ~~ Polaroid sunglasses reduce glare from reflected light; stress analysis in transparent materials.
+What happens when unpolarised light passes through two polarising filters at 90° to each other? ~~ The first filter polarises the light; the second, crossed at 90°, blocks it completely, so no light gets through.
+What is the Doppler effect for sound? ~~ The change in observed frequency when a source moves relative to an observer: higher when approaching, lower when receding.
+What is the frequency of a wave? ~~ The number of complete oscillations per second.
+What is the wavelength of a wave? ~~ The minimum distance between two points in phase.
+What is the amplitude of a wave? ~~ The maximum displacement from the equilibrium position.
+What is a transverse wave? ~~ A wave where oscillations are perpendicular to the direction of travel.
+What is a longitudinal wave? ~~ A wave where oscillations are parallel to the direction of travel.
+What is the period of a wave? ~~ The time taken for one complete oscillation.
+What is the relationship between frequency and period? ~~ f = 1/T.
+Why can sound waves not be polarised? ~~ Their oscillations are along the direction of travel.
+
+## 3.2
+How does the gap width affect diffraction? ~~ If the wavelength is at least as large as the gap, the waves spread in semicircles. If the gap is much larger, they spread very little.
+Why was Young's experiment important in history? ~~ It showed that light interferes, which was strong evidence that light is a wave.
+Why does a grating give sharper bright beams than a double slit? ~~ It has many slits, so light cancels at angles only slightly away from each maximum.
+What effect does a smaller slit spacing d have in a grating? ~~ The orders are further apart.
+What is the distance between neighbouring nodes in a stationary wave? ~~ Half a wavelength.
+How can the speed of sound be found with stationary waves? ~~ Find the lengths of a tube that resonate at a known frequency. Neighbouring resonances differ by λ/2, and v = fλ.
+What is the difference between a node and an antinode? ~~ A node is a point of zero amplitude on a stationary wave; an antinode is a point of maximum amplitude.
+What is the condition for a maximum in a two-slit pattern using phasors? ~~ The phasors from each slit line up (path difference = nλ), giving a large resultant.
+How far apart are adjacent nodes in a stationary wave? ~~ Half a wavelength (λ/2).
+How are nodes and antinodes produced on a stationary wave? ~~ By superposition of two waves of the same frequency travelling in opposite directions. Nodes have destructive interference; antinodes have constructive interference.
+What is the condition for a minimum using path difference? ~~ Path difference = (n + ½)λ, so the phasors point in opposite directions and cancel.
+State three differences between stationary and progressive waves. ~~ Stationary waves store energy (no net transfer), have varying amplitude with nodes/antinodes, and all points between adjacent nodes are in phase. Progressive waves transfer energy, have constant amplitude, and phase varies continuously.
+What is the separation between adjacent nodes? ~~ λ/2.
+State the fringe-spacing equation for a double slit. ~~ λ = xd/L, where x is fringe spacing, d slit separation and L the distance to the screen.
+State the frequency of the first harmonic on a string of length L, tension T and mass per unit length µ. ~~ f = (1/2L)√(T/µ).
+What is the fundamental wavelength for a pipe closed at one end? ~~ λ = 4L: a node at the closed end and an antinode at the open end. Only odd harmonics are present.
+How does the diffraction pattern from a single slit look? ~~ A wide, bright central maximum twice the width of the other maxima, with dimmer, narrower side fringes on either side.
+Why are diffraction gratings better than double slits for measuring wavelength? ~~ The maxima are much brighter and sharper and more widely spaced, so their angles can be measured more precisely.
+How do you find the maximum order visible from a diffraction grating? ~~ Set sin θ = 1: n_max = d/λ, rounded down to a whole number.
+How are stationary waves formed in a closed pipe, and what are the resonant frequencies? ~~ By reflection at the closed end; a node forms there and an antinode at the open end. f = nv/4L for odd n only.
+What is the difference between coherent and in-phase? ~~ Coherent: constant phase difference and the same frequency. In phase: phase difference of zero.
+What is superposition of waves? ~~ The resultant displacement is the vector sum of individual displacements.
+What is constructive interference? ~~ When the resultant amplitude is greater than either individual amplitude due to waves being in phase.
+What is destructive interference? ~~ When waves arrive in antiphase and cancel each other out.
+What is a standing (stationary) wave? ~~ A wave that results from the superposition of two waves of the same frequency travelling in opposite directions.
+What is the path difference for constructive interference? ~~ nλ (a whole number of wavelengths).
+What is meant by coherent sources? ~~ Sources with a constant phase difference and the same frequency.
+What condition is needed for constructive interference? ~~ Path difference = nλ (where n is an integer).
+What is the condition for a stationary wave to form? ~~ Two waves of the same frequency and amplitude travelling in opposite directions.
+What is the equation for a diffraction grating? ~~ d sin θ = nλ.
+
+## 3.3
+State Snell's law in terms of refractive index. ~~ n₁ sin θ₁ = n₂ sin θ₂
+How are n and v linked at a boundary? ~~ n₁v₁ = n₂v₂
+Why does light change direction when it enters glass at an angle? ~~ One end of each wavefront slows down before the other, so the wavefront turns.
+What is the critical angle for a boundary between n₁ and n₂? ~~ sin C = n₂/n₁, where n₁ is the larger.
+What is multimode dispersion? ~~ Light takes paths of different length along a wide fibre, so pulses spread out in time.
+Why does multimode dispersion limit data rates? ~~ Spread pulses overlap, so they must be sent further apart.
+What is a monomode fibre? ~~ A fibre with a core only a few wavelengths wide, so light can take only one path.
+Why do monomode fibres allow higher data rates over longer distances? ~~ Pulses spread very little, so they can be close together.
+Why must the cladding have a lower refractive index than the core? ~~ So that light meeting the boundary can be totally internally reflected.
+How do you find n for a glass block from a graph? ~~ Plot sin θ₁ (air) against sin θ₂ (glass). The gradient is n.
+What happens to the wavelength of light in glass? ~~ It gets shorter: λ/n. The frequency stays the same.
+How long is the longest path along a fibre of length L? ~~ L ÷ sin C
+What happens to light at less than the critical angle in a fibre? ~~ Part of it is refracted into the cladding and lost.
+What is the angle of refraction at the critical angle? ~~ 90°
+Does total internal reflection happen when light goes from air into glass? ~~ No. The light must be going towards the lower refractive index.
+What is the critical angle? ~~ The angle of incidence for which the angle of refraction is 90°: sin C = 1/n (for a boundary with air).
+What is total internal reflection and when does it occur? ~~ All light is reflected at a boundary. It occurs when light goes from a denser to a less dense medium at an angle greater than the critical angle.
+State the refractive index of a material in terms of the speed of light. ~~ n = c/c_s, where c_s is the speed of light in the material.
+What conditions are needed for total internal reflection? ~~ Light travels from a higher to a lower refractive index and the angle of incidence exceeds the critical angle.
+What are material and modal dispersion in optical fibres? ~~ Material dispersion: different wavelengths travel at different speeds. Modal dispersion: rays take different paths, so arrive at different times. Both cause pulse broadening.
+How can modal dispersion be reduced? ~~ Use a very narrow (single-mode) core so light can take only one path.
+What is the difference between coherent and non-coherent fibre bundles? ~~ Coherent: fibres keep the same positions, so they carry an image. Non-coherent: random, so they only carry light.
+What happens to light that meets a glass–air boundary at more than the critical angle? ~~ It is all reflected inside the glass.
+What is the refractive index of a vacuum? ~~ 1.
+What is the equation for refractive index n in terms of wave speeds? ~~ n = c/v.
+What is meant by total internal reflection? ~~ All light is reflected back into the denser medium at a boundary.
+What is Snell's law? ~~ n₁ sin θ₁ = n₂ sin θ₂.
+What is refraction? ~~ The bending of waves as they pass from one medium to another.
+What happens to the critical angle as the cladding's refractive index gets closer to the core's? ~~ It gets closer to 90°.
+How long does light take to travel along the axis of a 10 km fibre of n = 1.5? ~~ 50 μs.
+
+## 3.4
+What does the photon model say about the momentum of light? ~~ A photon has momentum p = h/λ.
+Why does light push harder on a mirror than on a black surface? ~~ The photons bounce back, so their momentum change is twice as large.
+What does electron diffraction show? ~~ That particles have wave properties.
+How can h be found with LEDs? ~~ Measure the p.d. at which each LED just lights. Plot eV against 1/λ. The gradient is hc.
+Give the equation for the speed of an electron accelerated through a p.d. V. ~~ eV = ½mv², so v = √(2eV/m)
+What is the photon energy of green light of wavelength 500 nm? ~~ E = hc/λ = (6.63 × 10^-34 × 3.00 × 10^8)/(500 × 10^-9) ≈ 4.0 × 10^-19 J (about 2.5 eV).
+What evidence shows electrons behave as waves? ~~ Electron diffraction: electrons passed through thin graphite produce rings, a diffraction pattern.
+What is the work function? ~~ The minimum energy needed to remove an electron from the surface of a metal.
+How do you calculate photon energy in eV? ~~ E = hf in joules, divided by 1.6 × 10^-19 to convert to electronvolts.
+Define the electronvolt. ~~ The energy gained by an electron accelerated through a pd of 1 V: 1 eV = 1.60 × 10^-19 J.
+What is the threshold frequency? ~~ The minimum frequency of light that will release photoelectrons from a metal: f0 = φ/h.
+How can the Planck constant be found using LEDs? ~~ Measure the threshold pd V for LEDs of known wavelength λ. Then eV = hc/λ, so plot V against 1/λ; the gradient is hc/e.
+What is meant by excitation and ionisation of an atom? ~~ Excitation: an electron moves to a higher energy level. Ionisation: an electron gains enough energy to be completely removed from the atom.
+How are energy level diagrams used to find emitted wavelengths? ~~ ΔE = hf = hc/λ, where ΔE is the difference between the two energy levels involved.
+What is the work function and threshold frequency? ~~ Work function φ: minimum energy to free an electron from a metal surface. Threshold frequency f0 = φ/h.
+How do line emission spectra provide evidence for discrete energy levels? ~~ Each line has a specific frequency, so photons have specific energies hf = E1 − E2, meaning electrons can only occupy fixed energy levels.
+What is wave–particle duality? ~~ Electromagnetic radiation and matter show both wave properties (diffraction, interference) and particle properties (photoelectric effect, collisions).
+State Einstein's photoelectric equation. ~~ hf = φ + E(k max)
+What is de Broglie's hypothesis? ~~ Particles have a wavelength λ = h/p. For an accelerated electron, λ = h/√(2meV).
+What happens to electron diffraction rings when the speed increases? ~~ The wavelength is shorter, so the rings get smaller.
+What does the gradient of a graph of maximum kinetic energy against frequency show? ~~ The Planck constant.
+What is the de Broglie wavelength? ~~ The wavelength associated with a moving particle, given by λ = h/p.
+What is a photon? ~~ A quantum of electromagnetic radiation.
+What is the threshold frequency of a metal? ~~ The lowest frequency that releases electrons.
+What is the de Broglie wavelength of a particle with momentum p? ~~ h/p.
+What does the photoelectric effect demonstrate? ~~ The particle nature of light.
+What is the photoelectric effect? ~~ Emission of electrons from a metal surface when illuminated by light above a threshold frequency.
+What is the threshold frequency in the photoelectric effect? ~~ The minimum frequency below which no photoelectrons are emitted.
+What is the Planck constant? ~~ A constant relating photon energy and frequency (E = hf).
+What is the work function of a metal? ~~ The minimum energy needed to release an electron from the surface.
+
+## 3.5
+What is stimulated emission? ~~ A photon makes an excited electron drop a level and give out a second, identical photon.
+What is a population inversion? ~~ More electrons in a higher energy level than in a lower one (N₂ > N₁).
+What is pumping? ~~ Feeding energy into the medium to raise electrons and keep up the population inversion.
+Why is a population inversion needed? ~~ So that stimulated emission happens more often than absorption.
+Why can a two-level system not normally lase? ~~ Pumping can make the two populations equal at best, because the pump light also stimulates emission.
+What are the steps in a three-level laser? ~~ Pump from ground to top level, fast drop to a metastable level, stimulated emission to the ground state.
+What are the steps in a four-level laser? ~~ Pump to the top, fast drop to the upper laser level, stimulated emission to the lower laser level, fast drop to ground.
+Why do four-level lasers need less pumping? ~~ The lower laser level is almost empty, so a small number in the upper level gives an inversion.
+What are the mirrors in a laser for? ~~ They send light through the amplifying medium many times. One lets a small part out as the beam.
+Why is laser light coherent? ~~ Each stimulated photon has the same frequency and phase as the photon that caused it.
+What must be true of the energy of the stimulating photon? ~~ It must equal the gap between the two energy levels.
+What is a metastable level? ~~ An excited level in which electrons stay for a relatively long time.
+Give three advantages of semiconductor lasers. ~~ Small, cheap and efficient.
+Where are semiconductor lasers used? ~~ CD and DVD players, optical fibre links, barcode scanners and laser printers.
+How is a semiconductor laser pumped? ~~ By an electric current passed through it.
+What is spontaneous emission? ~~ An excited electron drops by itself at a random time, giving a photon in a random direction.
+How does light energy leave the laser as a beam? ~~ Through the mirror that is only partly reflecting.
+What makes a laser beam narrow? ~~ Only light moving along the axis is reflected back and forth and amplified.
+How do you find the wavelength from the energy gap? ~~ λ = hc/ΔE
+How do you find the number of photons per second in a beam? ~~ Power ÷ energy of one photon.
+What is the maximum efficiency of an optically pumped laser? ~~ Laser photon energy ÷ pump photon energy.
+What happens if N₁ is greater than N₂? ~~ More photons are absorbed than are emitted, so the light gets weaker.
+Why must the pumped level empty quickly? ~~ So electrons reach the upper laser level before they fall back to the ground state.
+Why must the lower laser level empty quickly in a four-level laser? ~~ To keep its population small and keep the inversion.
+What fraction of atoms must leave the ground state in a three-level laser? ~~ More than half.
+In what three ways is a stimulated photon the same as the first photon? ~~ Frequency, phase and direction.
+When does a laser reach a steady output? ~~ When the gain in each round trip equals the losses.
+Does a laser create energy? ~~ No. The energy of the extra photons comes from the pump.
+What does an amplifying medium do? ~~ It holds excited atoms that add identical photons to the light passing through.
+Give one safety rule for lasers. ~~ Never look along the beam or at a mirror-like reflection of it, because it can damage the eye.
+
+## 3.6
+How do you allow for background radiation? ~~ Measure the background count rate with no source and subtract it from each reading.
+What are the half-life forms of the decay equations? ~~ N = N₀(½)^x and A = A₀(½)^x, where x is the number of half-lives (it need not be a whole number).
+What is the becquerel? ~~ One decay per second.
+How do you find λ from a graph of ln A against t? ~~ The gradient is −λ.
+How do dice model radioactive decay? ~~ Each die has the same fixed chance of "decaying" in each throw, so the number left falls exponentially.
+How does gamma intensity change with distance from a point source? ~~ It follows an inverse square law.
+Compare how far alpha, beta and gamma travel in air. ~~ Alpha a few centimetres, beta up to a metre or more, gamma very long distances.
+What are the three types of nuclear radiation and their natures? ~~ Alpha: helium nucleus (2p + 2n). Beta−: fast electron. Gamma: high-frequency electromagnetic radiation.
+Why are some nuclei unstable? ~~ They have an imbalance of protons and neutrons (or are too large), so the strong force cannot hold them stably and they decay to a more stable configuration.
+What stops alpha, beta and gamma radiation? ~~ Alpha: paper or a few cm of air. Beta: a few mm of aluminium. Gamma: several cm of lead (only reduced).
+State the inverse square law for gamma radiation. ~~ I = k/x^2: intensity is inversely proportional to the square of the distance from a point source.
+What is ionising radiation and why is it harmful? ~~ Radiation that removes electrons from atoms, creating ions. This can damage DNA and cause cell mutation or death.
+What is the decay constant? ~~ The probability per unit time that a nucleus will decay: λ = A/N.
+State the equation linking activity and number of nuclei. ~~ A = λN.
+Give the half-life in terms of the decay constant. ~~ t½ = ln 2/λ.
+Write the exponential decay equation for number of undecayed nuclei. ~~ N = N0 e^(−λt).
+What is meant by radioactive decay being random and spontaneous? ~~ Random: you can't predict which nucleus decays next. Spontaneous: decay is unaffected by external conditions such as temperature.
+Give the exponential decay equation for activity. ~~ A = A0 e^(−λt).
+How can you find half-life from a graph of ln A against t? ~~ The gradient is −λ; then t½ = ln 2/λ.
+Describe how to investigate the absorption of gamma radiation by lead. ~~ Measure the background count. Place increasing thicknesses of lead between the source and the GM tube, record count rates and subtract background. Plot ln(count rate) against thickness.
+What is the equation for activity in terms of the decay constant? ~~ A = λN, and the half-life is t½ = ln 2/λ.
+Why is a GM tube placed at a fixed distance from a source? ~~ Count rate depends on distance (inverse square for gamma), so distance must be controlled.
+Why must gamma sources be handled with tongs? ~~ Distance reduces exposure (intensity falls with the inverse square of distance).
+What is the unit of activity? ~~ The becquerel (Bq): one decay per second.
+What happens to the nucleon and proton numbers in alpha decay? ~~ The nucleon number decreases by 4 and the proton number decreases by 2.
+How is a nucleus stabilised after emitting alpha or beta? ~~ It may be left in an excited state and emit a gamma photon to reach its ground state.
+What is an alpha (α) particle? ~~ A helium nucleus (2 protons + 2 neutrons).
+What is a beta-minus (β⁻) particle? ~~ A high-energy electron emitted from the nucleus.
+What is gamma (γ) radiation? ~~ High-energy electromagnetic radiation emitted from the nucleus.
+What is half-life? ~~ The time for the activity (or number of undecayed nuclei) to halve.
+
+## 3.7
+What are the first generation quarks and leptons? ~~ Quarks: up and down. Leptons: electron and electron neutrino.
+How many generations of particles are there? ~~ Three.
+What is an antibaryon made of? ~~ Three antiquarks.
+What are the quark make-ups of the charged pions? ~~ π⁺ is ud̄ and π⁻ is dū.
+Why are quarks never seen alone? ~~ They are always bound in hadrons: baryons, antibaryons and mesons.
+Which interaction can change the flavour of a quark? ~~ Only the weak interaction.
+Which particles experience the strong interaction? ~~ Quarks, and particles made of quarks (hadrons).
+Which interactions have an infinite range? ~~ Gravitational and electromagnetic.
+What three quantities are conserved in particle reactions, as well as energy and momentum? ~~ Charge, lepton number and baryon (quark) number.
+What is a hadron? ~~ A particle made of quarks that feels the strong force: baryons (three quarks) and mesons (quark–antiquark).
+What conclusions came from Rutherford scattering? ~~ Most of the atom is empty space; the nucleus is tiny, dense and positively charged, since a few α particles were deflected through large angles.
+Describe how the strong nuclear force varies with separation. ~~ Repulsive below about 0.5 fm, attractive up to about 3 fm (strongest near 1 fm), and effectively zero beyond about 3 fm.
+Why was the neutrino hypothesised in beta decay? ~~ The emitted beta particles had a continuous range of kinetic energies, so another particle had to carry away the missing energy (and momentum) to conserve energy.
+Write the equation for β+ decay of a proton at the quark level. ~~ u → d + e+ + νe (a proton becomes a neutron, emitting a positron and an electron neutrino).
+What is an antiparticle? ~~ A particle with the same mass but opposite charge and opposite quantum numbers to its partner particle.
+What is a meson and give the quark composition of π+ and K+? ~~ A hadron made of a quark and an antiquark. π+ = u anti-d; K+ = u anti-s.
+What happens when a particle meets its antiparticle? ~~ They annihilate, converting their mass into energy as photons (usually two, to conserve momentum).
+What is the baryon number of a quark, a baryon and a meson? ~~ Quark +1/3 (antiquark −1/3); baryon +1; antibaryon −1; meson 0.
+What did Rutherford scattering show? ~~ The atom has a small, dense, positively charged nucleus, since a few α particles were scattered through large angles.
+Which is the only stable baryon? ~~ The proton. All other baryons eventually decay into protons.
+What is the quark composition of a proton and neutron? ~~ Proton uud; neutron udd.
+Why do high-energy electrons probe nuclear structure? ~~ Their de Broglie wavelength is comparable to nuclear size (about 10^-15 m), and they are unaffected by the strong force.
+What is conserved in all particle interactions? ~~ Charge, baryon number, lepton number (each family), momentum and mass–energy.
+Why can't free quarks be observed? ~~ Quark confinement: the energy needed to separate quarks creates new quark–antiquark pairs instead.
+What was the evidence for quarks from deep inelastic scattering? ~~ High-energy electrons scattering off protons were deflected through large angles, showing point-like charged constituents inside the proton.
+What are quarks? ~~ Fundamental particles that make up hadrons (baryons and mesons).
+How many quarks make up a baryon? ~~ 3.
+What is the total charge of a π⁺ meson (ud̄)? ~~ +1 e.
+What is the baryon number of a proton? ~~ +1.
+What is the lepton number of an electron? ~~ +1.
+
+## 3.8
+What is binding energy? ~~ The energy needed to separate a nucleus into its protons and neutrons.
+What is a mass defect? ~~ The mass of the separate nucleons minus the mass of the nucleus.
+How do you find the energy released from binding energies? ~~ Total binding energy after − total binding energy before.
+Why does fusion give more energy per kilogram than fission? ~~ The binding energy curve is steeper at low nucleon numbers, so the gain per nucleon is larger.
+What is 1 u in kilograms? ~~ 1.66 × 10⁻²⁷ kg
+Why is iron-56 so stable? ~~ It has almost the highest binding energy per nucleon.
+How do you find a mass defect in u from an energy in MeV? ~~ Divide by 931.
+What is conserved in every nuclear reaction? ~~ Mass–energy, charge, nucleon number and momentum.
+What happens to the binding energy per nucleon in fission? ~~ It rises by about 1 MeV for each nucleon.
+What form does the energy released in fission take? ~~ Mostly kinetic energy of the two fragments and the neutrons, plus gamma photons.
+What is the binding energy of a single neutron? ~~ Zero, because it is not bound to anything.
+What is the unified atomic mass unit and its energy equivalent? ~~ 1 u = 1/12 the mass of a carbon-12 atom ≈ 1.661 × 10^-27 kg ≈ 931.5 MeV.
+Describe a chain reaction. ~~ Each fission of U-235 releases 2–3 neutrons, which go on to cause further fissions, so the reaction becomes self-sustaining.
+What is binding energy per nucleon and why is it useful? ~~ The binding energy divided by the number of nucleons. It shows how stable a nucleus is: higher means more stable.
+Why are particle accelerators so large? ~~ Particles need very high energies for small wavelengths and to create massive particles (E = mc^2), which needs long accelerating distances or large rings.
+What is critical mass? ~~ The minimum mass of fuel needed for a self-sustaining chain reaction.
+Where does the energy released in fission and fusion come from? ~~ The products have a higher binding energy per nucleon, so there is a loss in mass and the mass difference is released as energy (E = mc^2).
+What does the unified atomic mass unit, u, equal? ~~ One twelfth of the mass of a carbon-12 atom.
+What is always conserved in fission and fusion? ~~ Mass–energy.
+What does E = mc² show about a hot body? ~~ It has slightly more mass than when it is cold.
+What is the approximate energy equal to 1 u? ~~ 931 MeV.
+What is the equation E = mc²? ~~ Mass-energy equivalence: energy released when mass is converted.
+What is nuclear fission? ~~ A heavy nucleus splitting into two smaller nuclei, releasing energy.
+What is nuclear fusion? ~~ Two light nuclei combining to form a heavier nucleus, releasing energy.
+What is E = mc² used for in nuclear physics? ~~ Relating mass difference (mass defect) to energy released in nuclear reactions.
+Why does nuclear fusion release energy for light nuclei? ~~ The products have higher binding energy per nucleon than the reactants, so mass is converted to energy.
+What is the energy equivalent of 1 atomic mass unit? (1 u = 1.66 × 10⁻²⁷ kg, c = 3 × 10⁸ m/s) ~~ 1.49 × 10⁻¹⁰ J.
+What does the binding energy per nucleon curve tell us about nuclear stability? ~~ Higher binding energy per nucleon means more stable — more energy needed to remove each nucleon.
+What is the mass defect of a nucleus? ~~ The difference between the total mass of individual nucleons and the actual mass of the nucleus.
+Why is it difficult to achieve nuclear fusion on Earth? ~~ Extremely high temperatures (millions of K) are needed to overcome electrostatic repulsion between positive nuclei.
+
+## 3.9
+What is the force on a wire in a magnetic field? ~~ F = BIl sin θ, where θ is the angle between the wire and the field.
+How do you use Fleming's left-hand rule? ~~ First finger: field. Second finger: current. Thumb: force.
+What is the field near a long straight wire? ~~ B = μ₀I/(2πa), in circles round the wire.
+What is the field inside a long solenoid? ~~ B = μ₀nI, uniform and along the axis.
+Why does the Hall voltage appear? ~~ The magnetic force pushes charge carriers to one side until the electric force balances it.
+Do parallel currents attract or repel? ~~ Same direction: attract. Opposite directions: repel.
+What is the radius of the path of a charge in a magnetic field? ~~ r = mv/(Bq)
+Why does a magnetic field not change the speed of a charge? ~~ The force is always at right angles to the velocity, so it does no work.
+What speed passes undeflected through crossed electric and magnetic fields? ~~ v = E/B
+What is the frequency of a cyclotron? ~~ f = Bq/(2πm). It does not depend on speed.
+Why do the tubes in a linear accelerator get longer? ~~ The particles get faster but must spend the same time in each tube.
+What two things must rise in a synchrotron as the particles speed up? ~~ The magnetic flux density and the frequency of the accelerating p.d.
+How can the force on a current in a field be measured? ~~ Put the wire between magnets on a balance. The change in reading × g gives the force.
+Define the tesla. ~~ The magnetic flux density that exerts a force of 1 N on a 1 m wire carrying 1 A at right angles to the field.
+How does a linear accelerator (linac) work? ~~ Charged particles pass through drift tubes connected to an alternating pd; they accelerate across each gap, and tube lengths increase so the timing matches the AC frequency.
+Describe the principle of a velocity selector. ~~ Crossed electric and magnetic fields: particles with v = E/B experience equal and opposite forces and pass through undeflected.
+What is magnetic flux density? ~~ B = F/(IL): the force per unit current per unit length on a wire at right angles to the field, measured in tesla.
+How does a cyclotron work? ~~ A magnetic field makes particles move in semicircles within two dees; an alternating pd across the gap accelerates them each half-turn, so they spiral outwards.
+Give two uses of a Hall effect sensor. ~~ Attitude (tilt) monitoring and measuring rotation speed (tachometer).
+Give the force on a current-carrying wire in a magnetic field. ~~ F = BIl sin θ.
+Why do particle detectors use magnetic fields? ~~ Charged particles curve; the direction of curvature shows the sign of the charge and the radius gives the momentum (r = p/BQ).
+What is the force on a charge moving in a magnetic field? ~~ F = BQv (perpendicular to both v and B), which makes the particle move in a circle of radius r = mv/(BQ).
+What do ε₀ and μ₀ relate to? ~~ ε₀: electric field strength due to a charge in free space. μ₀: magnetic flux density due to a current in a wire in free space.
+What is the radius of the path of a charged particle in a magnetic field? ~~ r = p/(BQ) = mv/(BQ).
+Why doesn't a magnetic field do work on a moving charge? ~~ The force is always perpendicular to the velocity, so it changes direction but not speed or kinetic energy.
+What are the three magnetic lenses in a TEM? ~~ Condenser (parallel beam), objective (first image) and projector (final image).
+What is the shape of the magnetic field lines round a long straight wire? ~~ Circles centred on the wire.
+What does an iron core do to a solenoid's field? ~~ Makes it much stronger.
+What is the Hall voltage proportional to, for a fixed current? ~~ The magnetic flux density.
+What does a Hall effect sensor respond to? ~~ Magnetic flux density.
+
+## 3.10
+Define magnetic flux. ~~ Φ = BA cos θ, where θ is the angle between the field and the normal to the area.
+State Faraday's law. ~~ The induced e.m.f. equals the rate of change of magnetic flux linkage.
+State Lenz's law. ~~ The direction of an induced e.m.f. opposes the change that causes it.
+What e.m.f. is induced in a conductor moving at right angles to a field? ~~ Blv
+Why does Lenz's law follow from conservation of energy? ~~ If the induced current helped the change, energy would come from nowhere.
+When is the e.m.f. in a rotating coil zero? ~~ When the plane of the coil is at right angles to the field, where the flux linkage is a maximum.
+What does the e.m.f. of a rotating coil depend on? ~~ Its position, the flux density, the area, the number of turns and the angular velocity.
+What is the gradient of a flux linkage–time graph? ~~ The size of the induced e.m.f.
+What is one weber? ~~ The flux through 1 m² at right angles to a field of 1 T.
+Why does a magnet fall slowly through a copper pipe? ~~ The changing flux induces currents whose field opposes the magnet's motion.
+What does the area under an e.m.f.–time graph give? ~~ The change in flux linkage.
+How are flux and flux linkage different? ~~ Flux is for one turn. Flux linkage is the flux × the number of turns.
+How is the direction of an induced current in a moving wire found? ~~ Fleming's right-hand rule, or the direction that gives a force opposing the motion.
+Why does no current flow when a coil moves inside a uniform field without turning? ~~ The flux through it does not change.
+How can an induced e.m.f. be doubled? ~~ Double the speed, the flux density, the area or the number of turns.
+Why is there a force on a rod sliding on rails in a field? ~~ The induced current is in the field, so a force acts on it, opposing the motion.
+What is the charge that flows when the flux linkage changes? ~~ Change in flux linkage ÷ resistance.
+What happens to the e.m.f. as a magnet leaves a coil? ~~ It reverses, because the flux linkage is falling.
+Why is a falling magnet's second pulse shorter in time? ~~ It is moving faster as it leaves the coil.
+How much flux links a coil whose plane is parallel to the field? ~~ None, because cos 90° = 0.
+What is flux linkage and how is induced EMF related to it? ~~ Flux linkage = NΦ. The induced EMF = −d(NΦ)/dt.
+Define magnetic flux linkage. ~~ NΦ = BAN cos θ, measured in weber-turns (Wb).
+What is Lenz's law? ~~ The direction of an induced EMF (or current) opposes the change that produced it.
+What is the induced EMF in a straight conductor moving through a field? ~~ ε = Blv, where l is length and v is speed perpendicular to the field.
+Describe the output of an AC generator. ~~ A sinusoidal EMF: ε = BANω sin ωt. Its peak rises with field, area, number of turns and rotation speed.
+State the EMF induced in a coil rotating in a uniform field. ~~ ε = BANω sin ωt.
+What is the unit of magnetic flux? ~~ The weber (Wb): 1 Wb = 1 T m^2.
+What does Faraday's law say that the induced e.m.f. equals? ~~ The rate of change of flux linkage.
+What e.m.f. is induced in a rod of length l that moves at speed v at right angles to a field B? ~~ Blv.
+When is no e.m.f. induced in a coil? ~~ When the flux through it is constant.
+
+## A
+What is the flux linkage of a coil rotating in a uniform field? ~~ BAN cos ωt
+What is the e.m.f. of a coil rotating in a uniform field? ~~ V = ωBAN sin ωt
+What is the r.m.s. e.m.f. of a rotating coil? ~~ ωBAN/√2
+Define the r.m.s. value of a current. ~~ The steady current that would give the same mean power in a resistor.
+How are peak and r.m.s. values linked? ~~ I₀ = √2 × I(rms) and V₀ = √2 × V(rms)
+How do you find mean power in an a.c. circuit? ~~ Use r.m.s. values: P = IV = I²R = V²/R, for the resistance only.
+What is the reactance of an inductor? ~~ X<sub>L</sub> = ωL = 2πfL
+What is the reactance of a capacitor? ~~ X<sub>C</sub> = 1/(ωC) = 1/(2πfC)
+What is the phase of the current in an inductor? ~~ It lags the p.d. by 90°.
+What is the phase of the current in a capacitor? ~~ It leads the p.d. by 90°.
+Why is the mean power in an inductor zero? ~~ It stores energy in its magnetic field and gives it all back each cycle.
+What is impedance? ~~ Z = V(rms)/I(rms), in ohms.
+Give the impedance of a series RLC circuit. ~~ Z = √(R² + (X<sub>L</sub> − X<sub>C</sub>)²)
+How do you find the phase angle in a series RLC circuit? ~~ tan φ = (X<sub>L</sub> − X<sub>C</sub>)/R
+What is a phasor? ~~ A rotating arrow whose length is the peak (or r.m.s.) value and whose angle is the phase.
+Which way do V<sub>L</sub> and V<sub>C</sub> point on a phasor diagram? ~~ In opposite directions: V<sub>L</sub> 90° ahead of the current, V<sub>C</sub> 90° behind.
+What is the condition for resonance in a series RLC circuit? ~~ X<sub>L</sub> = X<sub>C</sub>, so ω²LC = 1.
+What are the impedance and phase at resonance? ~~ Z = R (its lowest value) and the current is in phase with the supply p.d.
+Define the Q factor at resonance. ~~ Q = V<sub>L</sub>/V<sub>R</sub> = V<sub>C</sub>/V<sub>R</sub> = ω₀L/R
+How does the Q factor affect the resonance curve? ~~ A high Q gives a tall, sharp peak. A low Q gives a low, broad one.
+Does the resistance change the resonance frequency of a series RLC circuit? ~~ No, but it changes the height and sharpness of the peak.
+What does the Y-gain of an oscilloscope set? ~~ The number of volts for each vertical division.
+How do you find frequency from an oscilloscope trace? ~~ Divisions in one cycle × time-base gives the period. Then f = 1/T.
+How does a series RLC circuit pick out one radio station? ~~ C is changed until the resonance frequency matches the station, so that signal gives the largest current.
+What happens to X<sub>C</sub> as the frequency falls to zero? ~~ It becomes extremely large, so a capacitor blocks d.c.
+What happens to X<sub>L</sub> as the frequency rises? ~~ It rises in proportion.
+How is an RC series circuit's supply p.d. found from V<sub>R</sub> and V<sub>C</sub>? ~~ V = √(V<sub>R</sub>² + V<sub>C</sub>²)
+Why can V<sub>C</sub> be larger than the supply p.d. at resonance? ~~ V<sub>L</sub> and V<sub>C</sub> are equal and opposite at every moment, so they cancel in the total.
+Give the resonant frequency of an LC circuit. ~~ f₀ = 1/(2π√(LC))
+What is the Q factor? ~~ Q = f₀ ÷ bandwidth, with the bandwidth measured between the 50% energy points.
+
+## B
+What is the attenuation equation for X-rays? ~~ I = I0 e^(−µx), where µ is the attenuation coefficient.
+What is acoustic impedance and why is gel used in ultrasound? ~~ Z = ρc. Gel has an impedance similar to skin, so it removes air (which has a very different Z) and reduces reflection at the skin surface.
+What is acoustic impedance? ~~ Z = ρc: the density of a medium times the speed of sound in it.
+What is absorbed dose and its unit? ~~ Energy absorbed per unit mass of tissue, measured in gray (Gy = J kg^-1).
+How is Doppler ultrasound used to measure blood flow? ~~ Ultrasound reflected from moving red blood cells changes frequency; the frequency shift gives the blood speed: Δf = 2fv cos θ/c.
+Give the equation for the fraction of ultrasound reflected at a boundary. ~~ Ir/Ii = [(Z₂ − Z₁)/(Z₂ + Z₁)]²
+How is effective dose calculated? ~~ Effective dose (Sv) = absorbed dose × radiation weighting factor (quality factor), accounting for the harm caused by different radiations.
+Why is coupling gel used for ultrasound? ~~ It removes the air, which would reflect almost all the ultrasound at the skin.
+What is the difference between an A-scan and a B-scan? ~~ An A-scan is a graph of echo strength against time and gives depths. A B-scan builds up a two-dimensional image from the brightness of echoes.
+What do the gradient coils do in an MR scanner? ~~ They make the field vary with position so that one slice can be selected.
+What signal is detected in an MR scan? ~~ Radio frequency signals given out by hydrogen nuclei (protons) as they de-excite.
+What is the maximum energy of a photon from an X-ray tube? ~~ E = eV, where V is the tube voltage.
+What are the two parts of an X-ray spectrum? ~~ A continuous spectrum from electrons slowing down, and characteristic lines from electrons dropping to inner shells.
+State the equation for the attenuation of X-rays. ~~ I = I₀e^(−μx)
+How are half-value thickness and mass attenuation coefficient found from μ? ~~ x½ = ln 2/μ and μm = μ/ρ
+How does a flat panel detector work? ~~ A scintillator turns X-rays into light, photodiode pixels turn the light into charge, and the charge is read out electronically.
+What are the main parts of a CT scanner? ~~ A moving X-ray tube with a narrow monochromatic beam, an array of detectors, and a computer.
+How does a PET scan find the tracer? ~~ A positron annihilates with an electron to give two gamma photons in opposite directions, and a ring of detectors picks up both.
+Name the main parts of a gamma camera in order. ~~ Lead collimator, scintillator crystal, photomultiplier tubes, computer.
+What unit is used for the energy absorbed per kilogram of tissue? ~~ Gray.
+What unit is used for equivalent dose and effective dose? ~~ Sievert.
+What does fluoroscopy show? ~~ Moving X-ray images in real time.
+What does an A-scan show? ~~ Echo strength against time.
+What property of a crystal is used to produce ultrasound? ~~ The piezoelectric effect.
+What produces the characteristic lines in an X-ray spectrum? ~~ Electrons dropping to inner levels of the anode atoms.
+Why does the anode in an X-ray tube rotate? ~~ To spread the heat over a larger area.
+What does a barium meal do in an X-ray examination? ~~ Improves the contrast of the gut.
+What radiation does technetium-99m emit? ~~ Gamma only.
+What is detected in a PET scan? ~~ Pairs of gamma photons.
+What type of imaging uses high-frequency sound waves reflected off internal structures? ~~ Ultrasound.
+
+## C
+What is the coefficient of restitution in terms of heights? ~~ e = √(h/H), where H is the drop height and h is the bounce height.
+What does e = 1 mean? ~~ A perfectly elastic collision.
+When does an athlete topple? ~~ When the line of action of their weight falls outside their base.
+Write Newton's second law in impulse form. ~~ Ft = mv − mu
+What is the moment of inertia of a solid sphere? ~~ (2/5)mr²
+What is the moment of inertia of a thin spherical shell? ~~ (2/3)mr²
+Give the equation for angular acceleration. ~~ α = (ω₂ − ω₁)/t
+Why does a skater spin faster with arms pulled in? ~~ I falls and Iω is conserved, so ω rises.
+Give Bernoulli's equation as used for sport. ~~ p = p₀ − ½ρv²
+What makes a spinning ball swerve? ~~ Air moves faster on one side, so the pressure there is lower and the ball is pushed that way.
+Give the drag force equation. ~~ F = ½ρv²AC_D
+How can a cyclist lower their drag? ~~ Crouch (smaller area), use smooth shapes (smaller C<sub>D</sub>) or ride behind someone.
+What is the total kinetic energy of a rolling ball? ~~ ½mv² + ½Iω²
+How are v and ω linked for rolling without slipping? ~~ v = ωr
+Why does a follow-through help in a throw or hit? ~~ The force acts for longer, so the impulse and the final speed are larger.
+How do you find a muscle force? ~~ Take moments about the joint: muscle force × its distance = load × its distance.
+What does backspin do to a ball in flight? ~~ Gives it lift, because air moves faster over the top.
+Why is the best launch angle for a shot put less than 45°? ~~ The shot is released above the height at which it lands.
+What is the moment of inertia of an extended object? ~~ I = Σmr², in kg m². It measures how hard it is to change the object's rotation.
+Give the equation for rotational kinetic energy. ~~ E = ½Iω²
+State the four equations for uniform angular acceleration. ~~ ω₂ = ω₁ + αt; θ = ½(ω₁ + ω₂)t; θ = ω₁t + ½αt²; ω₂² = ω₁² + 2αθ
+What do the gradient and area of an ω–t graph give? ~~ Gradient: angular acceleration. Area: angular displacement.
+Give two equations for torque. ~~ T = Fr and T = Iα
+What is angular momentum, and when is it conserved? ~~ Iω. It is conserved when no external torque acts.
+What is the coefficient of restitution? ~~ Relative speed after ÷ relative speed before a collision.
+When does a standing player topple? ~~ When the weight acts outside their base.
+What does Bernoulli's equation say about fast-moving air? ~~ Its pressure is lower.
+What is torque equal to? ~~ Moment of inertia × angular acceleration.
+What is the moment of inertia of a point mass m at a distance r from the axis? ~~ mr².
+What is the unit of angular acceleration? ~~ rad s⁻².
+
+## D
+What is the thermal equilibrium of the Earth? ~~ The power absorbed from the Sun equals the power radiated into space.
+Why does the Earth radiate infrared but the Sun mostly visible light? ~~ By Wien's law, the cooler Earth (about 288 K) has a much longer peak wavelength (about 10 μm).
+How does CO₂ warm the Earth? ~~ It absorbs infrared from the surface and radiates some of it back down.
+State Archimedes' principle. ~~ The upthrust on a body equals the weight of the fluid it displaces.
+Why does melting land ice raise the sea level? ~~ It adds water that was not displacing any sea before.
+Why does a melting iceberg hardly change the sea level? ~~ It already displaces its own weight of water.
+What is the proton–proton chain? ~~ The fusion steps in the Sun that turn four protons into a helium-4 nucleus, releasing energy.
+What is the intensity at a distance r from a point source? ~~ I = P/(4πr²)
+What does a photovoltaic cell do? ~~ It turns light directly into electrical energy.
+What is the power available in wind? ~~ P = ½ρAv³
+Name factors that limit a wind turbine's efficiency. ~~ Air must keep moving behind the blades, friction and generator losses, and it must stop in very high or low winds.
+How does pumped storage work? ~~ Spare electricity pumps water uphill. The water falls through turbines when demand is high.
+What is the energy available from a tidal barrage? ~~ mgh, where h is half the tidal range (the fall of the centre of gravity).
+What is an advantage of tidal power? ~~ Its output can be predicted.
+What is enrichment? ~~ Raising the proportion of U-235 in uranium fuel.
+What is breeding? ~~ U-238 absorbs a neutron and decays to Pu-239, which can be used as fuel.
+What is the fusion triple product? ~~ Density × confinement time × temperature. It must be above a set value for fusion to give out net energy.
+Why does fusion need a very high temperature? ~~ Nuclei need enough kinetic energy to overcome their repulsion and get close enough for the strong force.
+How is a fusion plasma held? ~~ By strong magnetic fields, as it is too hot to touch any container.
+What goes into and comes out of a hydrogen fuel cell? ~~ In: hydrogen and oxygen. Out: water, electrical energy and heat.
+When do fuel cells cut greenhouse gas emissions? ~~ When their hydrogen is made without releasing CO₂, for example with renewable electricity.
+Give the thermal conduction equation. ~~ ΔQ/Δt = −kA(Δθ/Δx)
+What does the minus sign mean in the conduction equation? ~~ Heat flows towards the lower temperature.
+What is the equation that uses a U value? ~~ P = UAΔθ
+What is the same in two layers of a wall in contact? ~~ The rate of heat transfer.
+Why does double glazing cut heat loss? ~~ The trapped gas between the panes is a very poor conductor.
+Name two non-renewable energy sources. ~~ Fossil fuels (coal, oil, gas) and uranium.
+What is the main difficulty in making fusion power? ~~ Keeping a dense plasma hot enough for long enough to release more energy than is put in.
+What is true when the Earth is in thermal equilibrium? ~~ Power absorbed from the Sun = power radiated away.
+What does Archimedes' principle say? ~~ Upthrust = weight of fluid displaced.

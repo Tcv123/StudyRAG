@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.8 — Nuclear Energy</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.8 Nuclear Energy</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3: Light, Nuclei and Options</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 3</strong>. You need E = mc², binding energy, and why fission and fusion release energy.</p>
+
+<h2>1. Mass Defect and Binding Energy</h2>
+
+<div class="definition"><strong>Mass defect (&Delta;m):</strong> The difference between the total mass of the individual separated nucleons and the actual mass of the assembled nucleus.<br>
+<span class="equation">&Delta;m = [Zm<sub>p</sub> + (A &minus; Z)m<sub>n</sub>] &minus; m<sub>nucleus</sub></span><br>
+The mass defect is always positive (the nucleus is lighter than the sum of its parts). The "missing" mass has been converted to binding energy via E = mc<sup>2</sup>.</div>
+
+<div class="definition"><strong>Binding energy (BE):</strong> The minimum energy required to completely separate all the nucleons in a nucleus to infinity. Equivalently, the energy released when individual nucleons come together from infinity to form the nucleus.<br>
+<span class="equation">BE = &Delta;m &times; c<sup>2</sup></span></div>
+
+<h3>Mass-Energy Equivalence</h3>
+<div class="equation">E = mc<sup>2</sup></div>
+<ul>
+  <li>E = energy (J)</li>
+  <li>m = mass (kg)</li>
+  <li>c = speed of light = 3.00 &times; 10<sup>8</sup> m s<sup>&minus;1</sup></li>
+</ul>
+
+<h4>Useful Conversions</h4>
+<table>
+  <tr><th>Quantity</th><th>Value</th></tr>
+  <tr><td>1 atomic mass unit (u)</td><td>1.661 &times; 10<sup>&minus;27</sup> kg</td></tr>
+  <tr><td>1 u in energy</td><td>931.5 MeV (via E = mc<sup>2</sup>)</td></tr>
+  <tr><td>1 eV</td><td>1.60 &times; 10<sup>&minus;19</sup> J</td></tr>
+  <tr><td>1 MeV</td><td>1.60 &times; 10<sup>&minus;13</sup> J</td></tr>
+</table>
+
+<h3>Binding Energy per Nucleon</h3>
+<div class="equation">Binding energy per nucleon = Total binding energy / A</div>
+<p>This is the key measure of nuclear stability. Higher binding energy per nucleon = more stable nucleus = more energy needed to remove each nucleon.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 340" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Binding Energy per Nucleon vs Mass Number</text>
+  <defs><marker id="aNF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker></defs>
+  <line x1="60" y1="290" x2="490" y2="290" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="60" y1="290" x2="60" y2="40" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="275" y="320" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">Mass number (A)</text>
+  <text x="25" y="165" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" transform="rotate(-90,25,165)">BE per nucleon (MeV)</text>
+  
+  <text x="55" y="294" text-anchor="end" font-family="system-ui" font-size="9" fill="#64748b">0</text>
+  <text x="55" y="244" text-anchor="end" font-family="system-ui" font-size="9" fill="#64748b">2</text>
+  <text x="55" y="194" text-anchor="end" font-family="system-ui" font-size="9" fill="#64748b">4</text>
+  <text x="55" y="144" text-anchor="end" font-family="system-ui" font-size="9" fill="#64748b">6</text>
+  <text x="55" y="94" text-anchor="end" font-family="system-ui" font-size="9" fill="#64748b">8</text>
+  
+  <text x="115" y="306" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">50</text>
+  <text x="200" y="306" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">100</text>
+  <text x="310" y="306" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">150</text>
+  <text x="420" y="306" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">200</text>
+  
+  <path d="M70,280 Q75,260 80,220 Q85,170 95,130 Q110,95 130,78 Q155,65 180,62 Q210,60 240,62 Q280,66 330,74 Q380,84 430,96 Q460,105 480,112" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
+  
+  <circle cx="73" cy="263" r="3" fill="#DC2626"/>
+  <text x="73" y="278" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">H-2</text>
+  <circle cx="82" cy="185" r="3" fill="#DC2626"/>
+  <text x="95" y="183" font-family="system-ui" font-size="8" fill="#DC2626">He-4</text>
+  <circle cx="95" cy="125" r="3" fill="#DC2626"/>
+  <text x="95" y="118" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">C-12</text>
+  <circle cx="175" cy="62" r="5" fill="#16A34A"/>
+  <text x="175" y="52" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="700">Fe-56</text>
+  <text x="175" y="42" text-anchor="middle" font-family="system-ui" font-size="8" fill="#16A34A">~8.8 MeV (most stable)</text>
+  <circle cx="460" cy="105" r="3" fill="#DC2626"/>
+  <text x="450" y="120" text-anchor="middle" font-family="system-ui" font-size="8" fill="#DC2626">U-235</text>
+  
+  <path d="M85,240 L140,90" fill="none" stroke="#D97706" stroke-width="2" marker-end="url(#aNF)"/>
+  <text x="80" y="165" font-family="system-ui" font-size="10" fill="#D97706" font-weight="600" transform="rotate(-68,80,165)">FUSION</text>
+  
+  <path d="M440,100 L250,68" fill="none" stroke="#DC2626" stroke-width="2" marker-end="url(#aNF)"/>
+  <text x="370" y="72" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="600">FISSION</text>
+  <text x="260" y="335" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">Both fusion and fission move nuclei towards Fe-56, releasing energy.</text>
+</svg>
+</div>
+
+<h3>Key Features of the Binding Energy Curve</h3>
+<ul>
+  <li>The peak is at <strong>iron-56</strong> (and nickel-62), with BE per nucleon &asymp; 8.8 MeV. Iron-56 is the most stable nucleus.</li>
+  <li><strong>Light nuclei (A &lt; 56):</strong> BE per nucleon increases with A. These nuclei can release energy by <strong>fusion</strong> (combining to form heavier, more stable nuclei).</li>
+  <li><strong>Heavy nuclei (A &gt; 56):</strong> BE per nucleon decreases with A. These nuclei can release energy by <strong>fission</strong> (splitting into lighter, more stable nuclei).</li>
+  <li>Both fusion and fission release energy because the products have higher BE per nucleon than the reactants. The increase in total binding energy equals the energy released.</li>
+  <li>He-4 has an unusually high BE per nucleon for its mass, which explains why alpha particles are so stable and commonly emitted.</li>
+</ul>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Calculate the energy released in the fusion reaction: <sup>2</sup><sub>1</sub>H + <sup>3</sup><sub>1</sub>H &rarr; <sup>4</sup><sub>2</sub>He + <sup>1</sup><sub>0</sub>n.<br>
+Masses: <sup>2</sup>H = 2.01410 u, <sup>3</sup>H = 3.01605 u, <sup>4</sup>He = 4.00260 u, n = 1.00867 u.<br><br>
+<strong>Solution:</strong><br>
+Total mass of reactants = 2.01410 + 3.01605 = 5.03015 u<br>
+Total mass of products = 4.00260 + 1.00867 = 5.01127 u<br>
+Mass defect &Delta;m = 5.03015 &minus; 5.01127 = 0.01888 u<br>
+Energy released = 0.01888 &times; 931.5 = <strong>17.6 MeV</strong><br>
+This is the energy released per fusion event, primarily as kinetic energy of the products.
+</div>
+
+<div class="exam-tip">Energy released = (total BE of products) &minus; (total BE of reactants). If this is positive, energy is released. Alternatively, energy released = (mass of reactants &minus; mass of products) &times; c<sup>2</sup> = &Delta;m &times; c<sup>2</sup>. Both methods give the same answer. Use whichever data the question provides.</div>
+
+<h3>Units for nuclear energy</h3>
+
+<ul>
+    <li><strong>1 u</strong> = 1.66 × 10⁻²⁷ kg, one twelfth of the mass of a carbon-12 atom.</li>
+    <li>A mass loss of 1 u releases about <strong>931 MeV</strong>.</li>
+    <li>1 eV = 1.60 × 10⁻¹⁹ J, so 1 MeV = 1.60 × 10⁻¹³ J.</li>
+</ul>
+
+<h3>A method that always works</h3>
+
+<ol>
+    <li>Write a balanced nuclear equation.</li>
+    <li>Add up the masses on each side, keeping <strong>all</strong> the decimal places.</li>
+    <li>Subtract to find the mass lost, in u.</li>
+    <li>Multiply by 931 to get the energy in MeV.</li>
+</ol>
+
+<p><strong>Example.</strong> Deuterium and tritium fuse: ²H + ³H → ⁴He + n. The masses are 2.01355 u, 3.01550 u, 4.00151 u and 1.00867 u.</p>
+
+<ul>
+    <li>Before: 5.02905 u. After: 5.01018 u.</li>
+    <li>Mass lost: 0.01887 u.</li>
+    <li>Energy: 0.01887 × 931 = <strong>17.6 MeV</strong></li>
+</ul>
+
+<div class="exam-tip">If the table gives <strong>atomic</strong> masses, the electrons are included. Take them off, or check that they cancel.</div>
+
+<h3>Using binding energy instead</h3>
+
+<p>Energy released = total binding energy after − total binding energy before. A free neutron has no binding energy.</p>
+
+<h2>2. Conservation of mass-energy</h2>
+
+<p>Mass and energy are two forms of one conserved quantity. When any system loses energy ΔE, its mass falls by <strong>Δm = ΔE/c²</strong>.</p>
+
+<ul>
+    <li><strong>Chemical reactions:</strong> the change is about one part in 10¹⁰, too small to weigh.</li>
+    <li><strong>Nuclear reactions:</strong> the change is about one part in 1000, so it matters.</li>
+    <li><strong>Particle pairs:</strong> if an electron and a positron meet, all of their mass becomes photon energy.</li>
+</ul>
+
+<h2>3. Nuclear Fission</h2>
+<div class="definition"><strong>Nuclear fission:</strong> The splitting of a heavy nucleus into two smaller daughter nuclei of roughly equal mass, accompanied by the release of neutrons and a large amount of energy (~200 MeV per fission event).</div>
+
+<h3>Induced Fission</h3>
+<p>A thermal (slow) neutron is absorbed by a heavy nucleus (e.g. U-235), forming an unstable compound nucleus (U-236), which then splits. Thermal neutrons are used because they have a much higher probability of being captured than fast neutrons.</p>
+<div class="equation"><sup>235</sup><sub>92</sub>U + <sup>1</sup><sub>0</sub>n &rarr; <sup>236</sup><sub>92</sub>U &rarr; <sup>141</sup><sub>56</sub>Ba + <sup>92</sup><sub>36</sub>Kr + 3<sup>1</sup><sub>0</sub>n + energy</div>
+<p>(Many different product pairs are possible; this is just one example.)</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 240" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Nuclear Fission</text>
+  
+  <circle cx="40" cy="120" r="6" fill="#16A34A"/>
+  <text x="40" y="108" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A">n</text>
+  <line x1="48" y1="120" x2="85" y2="120" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#aNF)"/>
+  
+  <circle cx="120" cy="120" r="28" fill="#1a73e8" opacity="0.7"/>
+  <text x="120" y="116" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fff" font-weight="600">U-235</text>
+  <text x="120" y="130" text-anchor="middle" font-family="system-ui" font-size="8" fill="#fff">absorbs n</text>
+  <line x1="150" y1="120" x2="185" y2="120" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#aNF)"/>
+  
+  <ellipse cx="220" cy="120" rx="30" ry="22" fill="#D97706" opacity="0.6"/>
+  <text x="220" y="116" text-anchor="middle" font-family="system-ui" font-size="9" fill="#fff" font-weight="600">U-236*</text>
+  <text x="220" y="128" text-anchor="middle" font-family="system-ui" font-size="8" fill="#fff">unstable</text>
+  <line x1="252" y1="120" x2="290" y2="120" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#aNF)"/>
+  
+  <circle cx="340" cy="75" r="22" fill="#DC2626" opacity="0.7"/>
+  <text x="340" y="72" text-anchor="middle" font-family="system-ui" font-size="9" fill="#fff" font-weight="600">Ba-141</text>
+  
+  <circle cx="340" cy="170" r="18" fill="#DC2626" opacity="0.7"/>
+  <text x="340" y="168" text-anchor="middle" font-family="system-ui" font-size="9" fill="#fff" font-weight="600">Kr-92</text>
+  
+  <circle cx="400" cy="50" r="5" fill="#16A34A"/><text x="412" y="54" font-family="system-ui" font-size="8" fill="#16A34A">n</text>
+  <circle cx="420" cy="95" r="5" fill="#16A34A"/><text x="432" y="99" font-family="system-ui" font-size="8" fill="#16A34A">n</text>
+  <circle cx="410" cy="200" r="5" fill="#16A34A"/><text x="422" y="204" font-family="system-ui" font-size="8" fill="#16A34A">n</text>
+  <line x1="355" y1="60" x2="393" y2="50" stroke="#16A34A" stroke-width="1"/>
+  <line x1="360" y1="78" x2="413" y2="93" stroke="#16A34A" stroke-width="1"/>
+  <line x1="353" y1="183" x2="403" y2="198" stroke="#16A34A" stroke-width="1"/>
+  <text x="420" y="140" font-family="system-ui" font-size="11" fill="#D97706" font-weight="700">+ ENERGY</text>
+  <text x="420" y="155" font-family="system-ui" font-size="9" fill="#D97706">(~200 MeV)</text>
+  <text x="260" y="232" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">Released neutrons can cause further fission = chain reaction</text>
+</svg>
+</div>
+
+<h3>Chain Reaction</h3>
+<p>Each fission event releases 2&ndash;3 neutrons. These can go on to cause further fission events, creating a chain reaction.</p>
+<ul>
+  <li><strong>Uncontrolled chain reaction:</strong> Every released neutron causes further fission. The number of fissions increases exponentially &mdash; a nuclear explosion.</li>
+  <li><strong>Controlled chain reaction:</strong> On average, exactly one neutron per fission goes on to cause another fission. The power output is steady and constant &mdash; a nuclear reactor.</li>
+  <li><strong>Critical mass:</strong> The minimum mass of fissile material needed to sustain a chain reaction. Below this mass, too many neutrons escape without causing fission.</li>
+</ul>
+
+<h2>4. Nuclear Fusion</h2>
+<div class="definition"><strong>Nuclear fusion:</strong> The joining of two light nuclei to form a heavier nucleus, with a release of energy (because the products have higher binding energy per nucleon than the reactants).</div>
+
+<p>Example (deuterium-tritium fusion):</p>
+<div class="equation"><sup>2</sup><sub>1</sub>H + <sup>3</sup><sub>1</sub>H &rarr; <sup>4</sup><sub>2</sub>He + <sup>1</sup><sub>0</sub>n + 17.6 MeV</div>
+
+<h3>Conditions for Fusion</h3>
+<ul>
+  <li><strong>Extremely high temperature</strong> (~10<sup>7</sup>&ndash;10<sup>8</sup> K) &mdash; needed to give nuclei enough kinetic energy to overcome the electrostatic (Coulomb) repulsion between the positively charged nuclei.</li>
+  <li><strong>High density/pressure</strong> &mdash; increases the probability of collisions between nuclei.</li>
+  <li><strong>Sufficient confinement time</strong> &mdash; the plasma must be contained long enough for a significant number of fusion reactions to occur.</li>
+</ul>
+<p>At these temperatures, matter exists as a <strong>plasma</strong> (a gas of fully ionised atoms &mdash; free nuclei and electrons). The main engineering challenge is confining this plasma. Two approaches are being developed:</p>
+<ul>
+  <li><strong>Magnetic confinement:</strong> A tokamak uses powerful magnetic fields to contain the plasma in a toroidal (doughnut) shape (e.g. ITER, JET).</li>
+  <li><strong>Inertial confinement:</strong> Powerful lasers compress a small pellet of fuel to extreme density and temperature.</li>
+</ul>
+
+<h3>Fusion in Stars</h3>
+<p>Stars are powered by nuclear fusion. In main-sequence stars like the Sun, hydrogen nuclei fuse to form helium via the <strong>proton-proton chain</strong>. The enormous gravitational pressure in the stellar core provides the necessary temperature and density. The star is in <strong>hydrostatic equilibrium</strong>: the outward radiation pressure from fusion balances the inward gravitational force.</p>
+
+<div class="exam-tip">Fusion releases more energy per kilogram of fuel than fission (because the increase in BE per nucleon is greater for light nuclei fusing). However, achieving the conditions for controlled fusion on Earth remains an enormous engineering challenge. Both fission and fusion release energy because the products have higher binding energy per nucleon than the reactants &mdash; both move towards the peak at iron-56.</div>
+
+
+
+</div>
+</body>
+</html>

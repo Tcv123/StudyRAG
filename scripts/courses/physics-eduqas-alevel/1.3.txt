@@ -1,0 +1,5 @@
+c What must be true of the two forces in a Newton's third law pair? ~~ They are equal in size, opposite in direction, the same type of force, and act on different bodies.
+c What does a free body diagram show? ~~ All the forces acting on one body, and none of the forces it puts on other bodies.
+c How is force linked to momentum? ~~ Force is the rate of change of momentum: F = Δp/Δt.
+c Two trolleys at rest are pushed apart by a spring. What is their total momentum afterwards? ~~ Zero. Their momenta are equal and opposite.
+c What is the difference between elastic and inelastic collisions? ~~ Kinetic energy is conserved in an elastic collision. Some of it is lost in an inelastic one. Momentum is conserved in both.

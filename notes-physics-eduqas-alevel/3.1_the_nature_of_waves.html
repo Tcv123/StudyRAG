@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.1 — The Nature of Waves</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 The Nature of Waves</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3: Light, Nuclei and Options</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 3</strong>. You need to describe progressive waves, tell transverse from longitudinal waves, read wave graphs, and use c = fλ.</p>
+
+<div class="definition">
+    <strong>Progressive wave</strong> — A pattern of disturbances that travels through a medium and carries <strong>energy</strong> with it, without moving matter along.
+</div>
+
+<h2>1. Progressive Waves</h2>
+<div class="definition"><strong>Progressive wave:</strong> A wave that transfers energy from one place to another without transferring matter. The oscillations of particles (or fields) propagate outward from the source. Each particle oscillates about its equilibrium position but does not travel with the wave.</div>
+
+<h3>Transverse vs Longitudinal</h3>
+<table>
+  <tr><th>Property</th><th>Transverse Wave</th><th>Longitudinal Wave</th></tr>
+  <tr><td>Oscillation direction</td><td>Perpendicular to the direction of wave travel</td><td>Parallel to the direction of wave travel</td></tr>
+  <tr><td>Examples</td><td>EM waves, water surface waves, waves on a string, S-waves (seismic)</td><td>Sound waves, P-waves (seismic), ultrasound, compression springs</td></tr>
+  <tr><td>Can be polarised?</td><td>Yes</td><td>No</td></tr>
+  <tr><td>Features</td><td>Crests and troughs</td><td>Compressions and rarefactions</td></tr>
+  <tr><td>Requires a medium?</td><td>EM waves: no; mechanical: yes</td><td>Yes (always mechanical)</td></tr>
+</table>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 560 340" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="280" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Transverse vs Longitudinal Waves</text>
+  
+  <text x="30" y="55" font-family="system-ui" font-size="12" fill="#1a73e8" font-weight="700">Transverse Wave</text>
+  <line x1="30" y1="110" x2="530" y2="110" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+  <path d="M30,110 Q70,40 110,110 Q150,180 190,110 Q230,40 270,110 Q310,180 350,110 Q390,40 430,110 Q470,180 510,110" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
+  
+  <line x1="110" y1="110" x2="110" y2="42" stroke="#DC2626" stroke-width="1.5"/>
+  <line x1="105" y1="46" x2="110" y2="36"/><line x1="115" y1="46" x2="110" y2="36"/>
+  <line x1="105" y1="106" x2="110" y2="116"/><line x1="115" y1="106" x2="110" y2="116"/>
+  <text x="85" y="78" text-anchor="end" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="600">A</text>
+  
+  <line x1="30" y1="155" x2="190" y2="155" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="34" y1="150" x2="30" y2="155"/><line x1="34" y1="160" x2="30" y2="155"/>
+  <line x1="186" y1="150" x2="190" y2="155"/><line x1="186" y1="160" x2="190" y2="155"/>
+  <text x="110" y="170" text-anchor="middle" font-family="system-ui" font-size="11" fill="#16A34A" font-weight="600">Wavelength (lambda)</text>
+  
+  <text x="450" y="88" font-family="system-ui" font-size="10" fill="#64748b">Oscillation</text>
+  <line x1="500" y1="92" x2="500" y2="128" stroke="#64748b" stroke-width="1"/>
+  <line x1="497" y1="96" x2="500" y2="92"/><line x1="503" y1="96" x2="500" y2="92"/>
+  <line x1="497" y1="124" x2="500" y2="128"/><line x1="503" y1="124" x2="500" y2="128"/>
+  <text x="470" y="140" font-family="system-ui" font-size="10" fill="#1a1a2e">Wave direction --></text>
+
+  
+  <text x="30" y="210" font-family="system-ui" font-size="12" fill="#D97706" font-weight="700">Longitudinal Wave</text>
+  <g fill="#D97706">
+    <circle cx="40" cy="250" r="3"/><circle cx="50" cy="250" r="3"/><circle cx="58" cy="250" r="3"/>
+    <circle cx="65" cy="250" r="3"/><circle cx="72" cy="250" r="3"/><circle cx="78" cy="250" r="3"/>
+    <circle cx="100" cy="250" r="3"/><circle cx="120" cy="250" r="3"/><circle cx="140" cy="250" r="3"/>
+    <circle cx="158" cy="250" r="3"/><circle cx="166" cy="250" r="3"/><circle cx="173" cy="250" r="3"/>
+    <circle cx="180" cy="250" r="3"/><circle cx="187" cy="250" r="3"/><circle cx="194" cy="250" r="3"/>
+    <circle cx="216" cy="250" r="3"/><circle cx="236" cy="250" r="3"/><circle cx="256" cy="250" r="3"/>
+    <circle cx="274" cy="250" r="3"/><circle cx="282" cy="250" r="3"/><circle cx="289" cy="250" r="3"/>
+    <circle cx="296" cy="250" r="3"/><circle cx="303" cy="250" r="3"/><circle cx="310" cy="250" r="3"/>
+    <circle cx="332" cy="250" r="3"/><circle cx="352" cy="250" r="3"/><circle cx="372" cy="250" r="3"/>
+    <circle cx="390" cy="250" r="3"/><circle cx="398" cy="250" r="3"/><circle cx="405" cy="250" r="3"/>
+    <circle cx="412" cy="250" r="3"/><circle cx="419" cy="250" r="3"/><circle cx="426" cy="250" r="3"/>
+    <circle cx="448" cy="250" r="3"/><circle cx="468" cy="250" r="3"/><circle cx="488" cy="250" r="3"/>
+  </g>
+  <text x="60" y="276" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">C</text>
+  <text x="120" y="276" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">R</text>
+  <text x="176" y="276" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">C</text>
+  <text x="236" y="276" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">R</text>
+  <line x1="40" y1="295" x2="158" y2="295" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="44" y1="290" x2="40" y2="295"/><line x1="44" y1="300" x2="40" y2="295"/>
+  <line x1="154" y1="290" x2="158" y2="295"/><line x1="154" y1="300" x2="158" y2="295"/>
+  <text x="99" y="310" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="600">lambda (C to C)</text>
+  <text x="280" y="330" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">C = Compression, R = Rarefaction. Oscillation is parallel to wave direction.</text>
+</svg>
+</div>
+
+<h3>Wave Properties</h3>
+<ul>
+  <li><strong>Amplitude (A):</strong> Maximum displacement of a particle from its equilibrium position. Related to intensity: I &propto; A<sup>2</sup>. Larger amplitude means more energy.</li>
+  <li><strong>Wavelength (&lambda;):</strong> The minimum distance between two points in phase (e.g. crest to crest, compression to compression). Units: m.</li>
+  <li><strong>Frequency (f):</strong> Number of complete oscillations per second. Units: Hz (s<sup>-1</sup>). Determined by the source and does not change when a wave enters a different medium.</li>
+  <li><strong>Period (T):</strong> Time for one complete oscillation. T = 1/f. Units: s.</li>
+  <li><strong>Wave speed (v):</strong> The speed at which the wave front moves through the medium. Different from the speed of individual particles.</li>
+</ul>
+
+<h3>The Wave Equation</h3>
+<div class="equation">v = f&lambda;</div>
+<p>where v = wave speed (m s<sup>-1</sup>), f = frequency (Hz), &lambda; = wavelength (m). This equation applies to all waves.</p>
+
+<p><strong>Derivation:</strong> In one period T, a wave travels exactly one wavelength &lambda;. Speed = distance/time = &lambda;/T = &lambda; &times; (1/T) = f&lambda;.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A radio station broadcasts at 98.5 MHz. Calculate the wavelength of the signal.<br><br>
+v = c = 3.00 &times; 10<sup>8</sup> m s<sup>-1</sup> (radio waves are EM waves)<br>
+f = 98.5 &times; 10<sup>6</sup> Hz<br>
+&lambda; = v/f = 3.00 &times; 10<sup>8</sup> / 98.5 &times; 10<sup>6</sup> = <strong>3.05 m</strong>
+</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Sound waves of frequency 440 Hz travel at 340 m s<sup>-1</sup> in air. Find the wavelength.<br><br>
+&lambda; = v/f = 340 / 440 = <strong>0.773 m</strong> (about 77 cm)
+</div>
+
+<h3>Intensity</h3>
+<div class="definition"><strong>Intensity:</strong> The power transmitted per unit area perpendicular to the wave direction. I = P/A. Units: W m<sup>-2</sup>. For a point source radiating uniformly: I = P/(4&pi;r<sup>2</sup>), so intensity follows an inverse square law.</div>
+<div class="equation">I &propto; A<sup>2</sup></div>
+<p>Doubling the amplitude quadruples the intensity. This relationship holds for all waves.</p>
+
+<h3>Phase Difference</h3>
+<div class="definition"><strong>Phase difference:</strong> The fraction of a cycle by which one wave leads or lags another. Measured in degrees (0&deg;-360&deg;) or radians (0-2&pi;).</div>
+<ul>
+  <li><strong>In phase:</strong> Phase difference = 0 (or 2&pi;, 4&pi;, ..., i.e. any integer multiple of 2&pi;). Points at the same displacement, moving in the same direction.</li>
+  <li><strong>Antiphase (completely out of phase):</strong> Phase difference = &pi; (or 180&deg;, or any odd multiple of &pi;). Opposite displacements.</li>
+  <li><strong>Quadrature:</strong> Phase difference = &pi;/2 (90&deg;). One wave is at maximum when the other is at zero.</li>
+</ul>
+<div class="equation">Phase difference = (2&pi; / &lambda;) &times; path difference</div>
+<div class="equation">Phase difference (in radians) = (2&pi; / T) &times; time difference</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Two speakers emit sound of wavelength 0.50 m. Point P is 3.25 m from speaker 1 and 4.00 m from speaker 2. What is the phase difference and do the waves interfere constructively or destructively?<br><br>
+Path difference = 4.00 - 3.25 = 0.75 m<br>
+Phase difference = (2&pi; / 0.50) &times; 0.75 = 3&pi; radians = 540&deg;<br>
+3&pi; = &pi; + 2&pi;, which is equivalent to &pi; (antiphase).<br>
+Path difference / &lambda; = 0.75 / 0.50 = 1.5 = (1 + &frac12;)&lambda;<br>
+The waves arrive in <strong>antiphase: destructive interference</strong>.
+</div>
+
+<div class="exam-tip">Coherence does NOT mean the waves are in phase — it means the phase difference is constant over time. Two coherent sources could have a fixed phase difference of, say, &pi;/3. A laser is coherent; a filament lamp is not.</div>
+
+<h3>Two graphs that look the same</h3>
+
+<table>
+    <tr><th>Graph</th><th>What it shows</th><th>What you read from it</th></tr>
+    <tr><td><strong>Displacement against position</strong></td><td>The whole wave at one moment</td><td>Amplitude and <strong>wavelength</strong></td></tr>
+    <tr><td><strong>Displacement against time</strong></td><td>One point as time passes</td><td>Amplitude and <strong>period</strong> (f = 1/T)</td></tr>
+</table>
+
+<div class="exam-tip">Look at the label on the horizontal axis before you read off a wavelength or a period.</div>
+
+<h3>Which way is a point moving?</h3>
+
+<p>Sketch the wave a moment later, moved a little in the direction of travel. See whether the point has gone up or down. A point at a crest or a trough is at rest for an instant.</p>
+
+<h3>Phase</h3>
+
+<ul>
+    <li>Points that oscillate <strong>in phase</strong> are a whole number of wavelengths apart: λ, 2λ, 3λ.</li>
+    <li>Points in <strong>antiphase</strong> are ½λ, 1½λ, 2½λ apart.</li>
+    <li>Phase difference in degrees = (distance apart ÷ λ) × 360.</li>
+</ul>
+
+<h3>Wavefronts</h3>
+
+<div class="definition">
+    <strong>Wavefront</strong> — A surface on which all the points oscillate in phase.
+</div>
+
+<p>The direction of travel is always at <strong>right angles</strong> to the wavefronts. A small source gives circular wavefronts. Far from the source they are almost straight.</p>
+
+<h2>2. Polarisation</h2>
+<div class="definition"><strong>Polarisation:</strong> The restriction of the oscillations of a transverse wave to a single plane. Only transverse waves can be polarised — this is definitive evidence that light is a transverse wave. Longitudinal waves cannot be polarised.</div>
+
+<ul>
+  <li><strong>Unpolarised light:</strong> Oscillations occur in all planes perpendicular to the direction of travel.</li>
+  <li><strong>Plane-polarised light:</strong> Oscillations occur in only one plane.</li>
+  <li>A <strong>polarising filter (Polaroid)</strong> transmits only the component of oscillation parallel to its transmission axis.</li>
+</ul>
+
+<h3>Two Polarising Filters</h3>
+<p>If two polarising filters are aligned (transmission axes parallel), maximum light passes through. If they are crossed (at 90&deg;), no light passes through. At an angle &theta; between the transmission axes:</p>
+<div class="equation">I = I<sub>0</sub> cos<sup>2</sup>&theta;</div>
+<p>This is Malus's Law, where I<sub>0</sub> is the intensity after the first polariser and &theta; is the angle between the polariser and analyser.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Unpolarised light of intensity I<sub>0</sub> passes through two polarising filters with their axes at 30&deg; to each other. What fraction of the original intensity is transmitted?<br><br>
+After the first filter: I<sub>1</sub> = I<sub>0</sub>/2 (unpolarised light loses half its intensity)<br>
+After the second filter: I<sub>2</sub> = I<sub>1</sub> cos<sup>2</sup>30&deg; = (I<sub>0</sub>/2) &times; (&radic;3/2)<sup>2</sup> = (I<sub>0</sub>/2) &times; (3/4)<br>
+I<sub>2</sub> = <strong>3I<sub>0</sub>/8 = 0.375 I<sub>0</sub></strong> (37.5% of the original intensity)
+</div>
+
+<p><strong>Applications of polarisation:</strong></p>
+<ul>
+  <li><strong>Polaroid sunglasses:</strong> Reduce glare from reflected light (light reflected off water/roads is partially polarised horizontally; vertical polarising filters block this).</li>
+  <li><strong>LCD screens:</strong> Use polarising filters and liquid crystals to control light transmission pixel by pixel.</li>
+  <li><strong>Stress analysis:</strong> Transparent materials under stress rotate the plane of polarisation. Viewed between crossed polarisers, stress concentrations show as coloured fringes.</li>
+  <li><strong>3D cinema:</strong> Two images projected with different polarisations; glasses with different polarising filters for each eye.</li>
+</ul>
+
+<div class="exam-tip">The fact that light can be polarised proves it is a transverse wave. Sound cannot be polarised because it is longitudinal. If asked for evidence that electromagnetic waves are transverse, cite polarisation experiments with Polaroid filters or microwave polarisation experiments with a metal grid.</div>
+
+
+
+
+<div style="background:#f0f7ff; border:2px solid #1a73e8; border-radius:12px; padding:24px; margin:32px 0;">
+
+</div>
+
+<h3>What polarisation proves</h3>
+
+<p>Only <strong>transverse</strong> waves can be polarised. In a transverse wave the oscillations can lie in many planes at right angles to the direction of travel. In a longitudinal wave there is only one direction: along the direction of travel.</p>
+
+<h2>3. Practical work: intensity through polarising filters</h2>
+
+<ol>
+    <li>Put a lamp, two polarising filters and a light sensor in a line.</li>
+    <li>Turn one filter in steps of 10° from 0° to 360° and record the intensity each time.</li>
+    <li>The light is brightest when the filters' directions are parallel. It is darkest when they are at 90°.</li>
+    <li>There are <strong>two</strong> bright and two dark positions in each full turn.</li>
+</ol>
+
+<p>Shield the sensor from other light, or take a background reading and subtract it.</p>
+
+</div>
+</body>
+</html>

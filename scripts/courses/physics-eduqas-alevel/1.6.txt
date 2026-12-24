@@ -1,0 +1,8 @@
+c Define simple harmonic motion. ~~ Motion in which the acceleration is proportional to the displacement from a fixed point and always points towards that point.
+c What does the ε mean in x = A cos(ωt + ε)? ~~ The phase constant. It fixes the displacement at t = 0.
+c What does a graph of acceleration against displacement look like for SHM? ~~ A straight line through the origin with gradient −ω².
+c What is the maximum speed in SHM? ~~ Aω, at the equilibrium position.
+c Why should a car suspension be close to critical damping? ~~ The car returns to its normal height quickly after a bump without bouncing.
+c Give two useful examples of resonance. ~~ Tuning a radio circuit, and heating food in a microwave oven.
+c Where should resonance be avoided? ~~ In bridges and buildings, where large oscillations could cause damage.
+c What does extra damping do to a resonance curve? ~~ The peak is lower and broader, and moves to a slightly lower frequency.

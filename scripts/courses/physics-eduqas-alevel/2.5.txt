@@ -1,0 +1,9 @@
+c What is a crystalline solid? ~~ One whose particles are in a regular, repeating pattern, such as a metal.
+c What is an amorphous solid? ~~ One with no long-range order in its particles, such as glass.
+c What is a dislocation? ~~ A fault in a crystal, such as an extra half plane of atoms, that can move and let the metal deform.
+c How can a metal be made stronger? ~~ Add barriers to dislocations: foreign atoms, more grain boundaries or tangled dislocations.
+c How does ductile fracture happen? ~~ The metal necks, the stress in the narrow part rises, and it breaks there.
+c How does brittle fracture happen? ~~ A crack at a surface flaw concentrates the stress and spreads quickly through the material.
+c Why are thin glass fibres stronger than thick rods? ~~ They have fewer surface cracks.
+c How is glass toughened? ~~ Its surface is put into compression, so cracks cannot open easily.
+c Why does rubber have a low Young modulus? ~~ Stretching straightens its long tangled molecules instead of stretching the bonds.

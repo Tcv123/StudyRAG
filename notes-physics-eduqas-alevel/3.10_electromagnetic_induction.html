@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.10 — Electromagnetic Induction</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.10 Electromagnetic Induction</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3: Light, Nuclei and Options</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 3</strong>. You need magnetic flux, Faraday's law and Lenz's law, and the e.m.f. induced in a moving conductor and a rotating coil.</p>
+
+<h3>Magnetic Flux and Flux Linkage</h3>
+<div class="definition"><strong>Magnetic flux (&Phi;):</strong> The total magnetic field passing through an area. &Phi; = BA cos&theta;, where &theta; is the angle between B and the normal to the surface. Units: Wb (webers). 1 Wb = 1 T m<sup>2</sup>.</div>
+
+<div class="definition"><strong>Flux linkage (N&Phi;):</strong> For a coil of N turns, flux linkage = N&Phi; = BAN cos&theta;. Units: Wb (or Wb-turns).</div>
+
+<h3>Electromagnetic Induction</h3>
+
+<div class="definition"><strong>Faraday's Law:</strong> The magnitude of the induced EMF equals the rate of change of flux linkage:<br>
+<span class="equation">&epsilon; = &minus;N &times; d&Phi;/dt = &minus;d(N&Phi;)/dt</span></div>
+
+<div class="definition"><strong>Lenz's Law:</strong> The direction of the induced EMF (and current) is such that it opposes the change in flux that produced it. This is the reason for the negative sign in Faraday's Law and is a consequence of conservation of energy.</div>
+
+<p>For a straight wire of length L moving at velocity v perpendicular to a uniform field B:</p>
+<div class="equation">&epsilon; = BLv</div>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 480 250" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="240" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Electromagnetic Induction</text>
+  <defs>
+    <marker id="aEM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+    <marker id="aEMr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker>
+    <marker id="aEMg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker>
+  </defs>
+  <g font-family="system-ui" font-size="14" fill="#1a73e8" opacity="0.4">
+    <text x="80" y="80">x</text><text x="120" y="80">x</text><text x="160" y="80">x</text><text x="200" y="80">x</text><text x="240" y="80">x</text><text x="280" y="80">x</text><text x="320" y="80">x</text><text x="360" y="80">x</text>
+    <text x="80" y="120">x</text><text x="120" y="120">x</text><text x="160" y="120">x</text><text x="200" y="120">x</text><text x="240" y="120">x</text><text x="280" y="120">x</text><text x="320" y="120">x</text><text x="360" y="120">x</text>
+    <text x="80" y="160">x</text><text x="120" y="160">x</text><text x="160" y="160">x</text><text x="200" y="160">x</text><text x="240" y="160">x</text><text x="280" y="160">x</text><text x="320" y="160">x</text><text x="360" y="160">x</text>
+    <text x="80" y="200">x</text><text x="120" y="200">x</text><text x="160" y="200">x</text><text x="200" y="200">x</text><text x="240" y="200">x</text><text x="280" y="200">x</text><text x="320" y="200">x</text><text x="360" y="200">x</text>
+  </g>
+  <text x="410" y="120" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">B field</text>
+  <text x="410" y="132" font-family="system-ui" font-size="10" fill="#1a73e8">(into page)</text>
+  <rect x="195" y="60" width="10" height="160" rx="2" fill="#D97706" opacity="0.8"/>
+  <text x="185" y="145" text-anchor="end" font-family="system-ui" font-size="10" fill="#D97706" font-weight="600">Wire (L)</text>
+  <line x1="210" y1="140" x2="260" y2="140" stroke="#DC2626" stroke-width="2.5" marker-end="url(#aEMr)"/>
+  <text x="240" y="135" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="600">v</text>
+  <line x1="200" y1="200" x2="200" y2="75" stroke="#16A34A" stroke-width="2" marker-end="url(#aEMg)"/>
+  <text x="200" y="65" text-anchor="middle" font-family="system-ui" font-size="10" fill="#16A34A" font-weight="600">Induced I</text>
+  <text x="240" y="238" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">EMF = BLv (wire length L, speed v, field B)</text>
+</svg>
+</div>
+
+<h3>Faraday's law and Lenz's law in words</h3>
+
+<div class="definition">
+    <strong>Faraday's law</strong> — The induced e.m.f. equals the rate of change of flux linkage.
+</div>
+
+<div class="definition">
+    <strong>Lenz's law</strong> — The induced current flows in a direction that opposes the change that causes it.
+</div>
+
+<p>Together: <strong>E = −N ΔΦ/Δt</strong>. The minus sign stands for Lenz's law.</p>
+
+<p>Lenz's law follows from <strong>conservation of energy</strong>. If the induced current helped the motion, a magnet would speed up by itself and energy would come from nothing.</p>
+
+<h3>Ways to change the flux</h3>
+
+<ul>
+    <li>Change the <strong>flux density</strong>, for example by moving a magnet or changing a current.</li>
+    <li>Change the <strong>area</strong> inside the circuit.</li>
+    <li>Change the <strong>angle</strong> between the coil and the field.</li>
+</ul>
+
+<div class="exam-tip">A large flux does not give an e.m.f. The flux must be <strong>changing</strong>.</div>
+
+<h2>1. A conductor moving through a field</h2>
+
+<p>A straight conductor of length l moves at speed v at right angles to a field B.</p>
+
+<ol>
+    <li>In a time Δt it sweeps out an area lvΔt.</li>
+    <li>The flux cut is ΔΦ = BlvΔt.</li>
+    <li>So the induced e.m.f. is <strong>E = Blv</strong>.</li>
+</ol>
+
+<p><strong>Example.</strong> A plane with a 60 m wingspan flies at 240 m s⁻¹ where the vertical field is 4.5 × 10⁻⁵ T.</p>
+
+<p>E = 4.5 × 10⁻⁵ × 60 × 240 = <strong>0.65 V</strong> between the wing tips.</p>
+
+<p>If the conductor is part of a complete circuit, the current feels a force BIl that <strong>opposes</strong> its motion. Work must be done to keep it moving, and this becomes electrical energy.</p>
+
+<h3>Explaining a magnet falling through a tube</h3>
+
+<ol>
+    <li>The magnet falls through a copper tube, so the flux through each ring of the tube changes.</li>
+    <li>An e.m.f. is induced, and currents flow round the tube.</li>
+    <li>By Lenz's law, these currents make a magnetic field that opposes the motion.</li>
+    <li>So there is an upward force on the magnet, and it falls slowly at a terminal velocity.</li>
+</ol>
+
+<p>A plastic tube is an insulator. No current flows, so the magnet falls freely.</p>
+
+<h2>2. A coil rotating in a field</h2>
+
+<p>When a flat coil of N turns rotates at angular velocity ω, its flux linkage is <strong>BAN cos ωt</strong>, if it starts at right angles to the field.</p>
+
+<p>The size of the induced e.m.f. depends on:</p>
+
+<ul>
+    <li><strong>flux density</strong> B</li>
+    <li><strong>area</strong> A</li>
+    <li><strong>number of turns</strong> N</li>
+    <li><strong>angular velocity</strong> ω</li>
+    <li>the <strong>position</strong> of the coil at that moment.</li>
+</ul>
+
+<table>
+    <tr><th>Coil position</th><th>Flux linkage</th><th>Induced e.m.f.</th></tr>
+    <tr><td>Plane at <strong>right angles</strong> to the field</td><td>Greatest</td><td><strong>Zero</strong></td></tr>
+    <tr><td>Plane <strong>parallel</strong> to the field</td><td>Zero</td><td><strong>Greatest</strong></td></tr>
+</table>
+
+<div class="exam-tip">The e.m.f. is the <strong>gradient</strong> of the flux linkage graph. That is why it is greatest when the flux linkage is zero.</div>
+
+<p>If the coil turns twice as fast, the peak e.m.f. doubles <strong>and</strong> the period halves.</p>
+
+<h3>EMF in a Rotating Coil (AC Generator)</h3>
+<p>A coil of N turns and area A rotating at angular velocity &omega; in a uniform field B generates a sinusoidal EMF:</p>
+<div class="equation">&epsilon; = BAN&omega; sin(&omega;t)</div>
+<p>Peak EMF: &epsilon;<sub>0</sub> = BAN&omega; (when the coil plane is parallel to the field, i.e. the flux linkage is changing most rapidly).</p>
+
+<h2>3. Practical work: Search Coil and Oscilloscope &mdash; Flux Linkage vs Angle</h2>
+
+<svg viewBox="0 0 580 320" style="max-width:600px; display:block; margin:16px auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="rpSCb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+    <marker id="rpSCr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker>
+    <marker id="rpSCo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker>
+  </defs>
+  <text x="290" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Peak EMF from a Search Coil as the Angle Changes</text>
+  
+  <rect x="14" y="118" width="64" height="44" rx="6" fill="#fef3c7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="46" y="136" text-anchor="middle" font-family="system-ui" font-size="8.5" fill="#D97706" font-weight="600">Signal gen.</text>
+  <path d="M26,150 Q36,140 46,150 Q56,160 66,150" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <line x1="78" y1="130" x2="105" y2="130" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="78" y1="152" x2="105" y2="152" stroke="#1a1a2e" stroke-width="1.5"/>
+  
+  <rect x="105" y="80" width="200" height="128" rx="4" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+  <path d="M110,80 A10.5,8 0 0 1 131,80 M131,80 A10.5,8 0 0 1 152,80 M152,80 A10.5,8 0 0 1 173,80 M173,80 A10.5,8 0 0 1 194,80 M194,80 A10.5,8 0 0 1 215,80 M215,80 A10.5,8 0 0 1 236,80 M236,80 A10.5,8 0 0 1 257,80 M257,80 A10.5,8 0 0 1 278,80 M278,80 A10.5,8 0 0 1 299,80" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <path d="M110,208 A10.5,8 0 0 0 131,208 M131,208 A10.5,8 0 0 0 152,208 M152,208 A10.5,8 0 0 0 173,208 M173,208 A10.5,8 0 0 0 194,208 M194,208 A10.5,8 0 0 0 215,208 M215,208 A10.5,8 0 0 0 236,208 M236,208 A10.5,8 0 0 0 257,208 M257,208 A10.5,8 0 0 0 278,208 M278,208 A10.5,8 0 0 0 299,208" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="205" y="62" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a73e8" font-weight="600">Solenoid: alternating field B = B0 sin &omega;t</text>
+  
+  <line x1="118" y1="100" x2="288" y2="100" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#rpSCb)"/>
+  <line x1="226" y1="145" x2="288" y2="145" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#rpSCb)"/>
+  <line x1="118" y1="196" x2="172" y2="196" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#rpSCb)"/>
+  <line x1="232" y1="196" x2="288" y2="196" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#rpSCb)"/>
+  <text x="298" y="149" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="700">B</text>
+  
+  <ellipse cx="205" cy="145" rx="9" ry="34" transform="rotate(-35 205 145)" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+  <ellipse cx="205" cy="145" rx="6" ry="28" transform="rotate(-35 205 145)" fill="none" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="176" y="136" text-anchor="end" font-family="system-ui" font-size="8.5" fill="#DC2626" font-weight="600">search coil</text>
+  <text x="176" y="148" text-anchor="end" font-family="system-ui" font-size="8" fill="#1a1a2e">N turns, area A</text>
+  
+  <line x1="205" y1="145" x2="252.5" y2="111.7" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#rpSCr)"/>
+  <text x="255" y="118" font-family="system-ui" font-size="8" fill="#DC2626">normal to coil</text>
+  <path d="M251,145 A46,46 0 0 0 242.7,118.6" fill="none" stroke="#1a1a2e" stroke-width="1.2"/>
+  <text x="228" y="136" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="700">&theta;</text>
+  
+  <path d="M203,171 L203,232 L330,232 L330,175 L340,175" fill="none" stroke="#1a1a2e" stroke-width="1.2"/>
+  <path d="M213,166 L213,242 L322,242 L322,192 L340,192" fill="none" stroke="#1a1a2e" stroke-width="1.2"/>
+  
+  <rect x="340" y="78" width="225" height="150" rx="10" fill="#e8eef6" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="452" y="70" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Oscilloscope</text>
+  <rect x="355" y="92" width="150" height="120" rx="5" fill="#1a1a2e"/>
+  <line x1="355" y1="112" x2="505" y2="112" stroke="#334155" stroke-width="0.5"/>
+  <line x1="355" y1="132" x2="505" y2="132" stroke="#334155" stroke-width="0.5"/>
+  <line x1="355" y1="152" x2="505" y2="152" stroke="#16A34A" stroke-width="0.8" stroke-dasharray="4,4"/>
+  <line x1="355" y1="172" x2="505" y2="172" stroke="#334155" stroke-width="0.5"/>
+  <line x1="355" y1="192" x2="505" y2="192" stroke="#334155" stroke-width="0.5"/>
+  <line x1="380" y1="92" x2="380" y2="212" stroke="#334155" stroke-width="0.5"/>
+  <line x1="405" y1="92" x2="405" y2="212" stroke="#334155" stroke-width="0.5"/>
+  <line x1="430" y1="92" x2="430" y2="212" stroke="#334155" stroke-width="0.5"/>
+  <line x1="455" y1="92" x2="455" y2="212" stroke="#334155" stroke-width="0.5"/>
+  <line x1="480" y1="92" x2="480" y2="212" stroke="#334155" stroke-width="0.5"/>
+  <path d="M358,152 Q373,72 388,152 Q403,232 418,152 Q433,72 448,152 Q463,232 478,152" fill="none" stroke="#16A34A" stroke-width="2.5"/>
+  <line x1="514" y1="112" x2="514" y2="152" stroke="#D97706" stroke-width="1.5" marker-start="url(#rpSCo)" marker-end="url(#rpSCo)"/>
+  <text x="522" y="130" font-family="system-ui" font-size="9" fill="#D97706" font-weight="600">peak</text>
+  <text x="522" y="143" font-family="system-ui" font-size="9" fill="#D97706" font-weight="600">EMF</text>
+  <text x="452" y="250" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Read peak-to-peak, then halve it</text>
+  <text x="240" y="285" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">N&Phi; = BAN cos&theta; &nbsp;&rarr;&nbsp; peak EMF = B0AN&omega; cos&theta;</text>
+  <text x="240" y="303" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Plot peak EMF against cos&theta;: straight line through the origin</text>
+</svg>
+
+<h3>Apparatus</h3>
+<p>Small search coil (many turns, known area A) on a mount that rotates against a protractor scale, long solenoid or a pair of Helmholtz coils, signal generator to drive the coils, oscilloscope, connecting leads.</p>
+
+<h3>Method</h3>
+<ol>
+  <li>Drive the solenoid from the signal generator so that the field along its axis alternates: B = B<sub>0</sub> sin&omega;t. Fix the frequency and output level and leave them alone for the whole experiment.</li>
+  <li>Sit the search coil at the middle of the solenoid, where the field is most uniform, and connect it across the Y-input of the oscilloscope.</li>
+  <li>Set &theta; = 0&deg;, i.e. the coil turned so that its <em>normal</em> lies along the field. Trim the time base and Y-gain until one or two cycles fill most of the screen.</li>
+  <li>Read the peak-to-peak height of the trace in divisions, convert using the Y-gain and halve it to get the peak EMF.</li>
+  <li>Turn the coil in 10&deg; steps up to 90&deg;, keeping its centre in the same spot, and record the peak EMF at each angle. Repeat each reading and take a mean.</li>
+  <li>Plot peak EMF against cos&theta;.</li>
+</ol>
+
+<h3>Analysis</h3>
+<p>The flux linkage is N&Phi; = BAN cos&theta;, with &theta; measured between the field and the normal to the coil. Substituting B = B<sub>0</sub> sin&omega;t and differentiating gives an induced EMF of peak value B<sub>0</sub>AN&omega; cos&theta;, so the peak EMF is proportional to cos&theta;. The graph of peak EMF against cos&theta; should therefore be a straight line through the origin of gradient B<sub>0</sub>AN&omega;; since &omega; = 2&pi;f, the peak flux density follows as B<sub>0</sub> = gradient/(AN&omega;). As a quick check on the data, cos 60&deg; = 0.5, so turning the coil from 0&deg; to 60&deg; should halve the peak EMF, and at 90&deg; (coil plane along the field) the trace should collapse to zero.</p>
+
+<h3>Safety</h3>
+<ul>
+  <li>Low-voltage supply only; the solenoid can warm up, so switch off between sets of readings.</li>
+  <li>Keep the oscilloscope away from mains voltage and support the coil mount so it cannot topple.</li>
+</ul>
+
+<h3>Sources of Error &amp; Improvements</h3>
+<table>
+<tr><th>Source of Error</th><th>Type</th><th>Improvement</th></tr>
+<tr><td>Protractor zero does not match true &theta; = 0&deg;</td><td>Systematic</td><td>Set zero where the trace is largest; take readings either side of zero and average</td></tr>
+<tr><td>Coil wanders out of the uniform central region as it turns</td><td>Systematic</td><td>Rotate about the coil's own centre; mark its position on the mount</td></tr>
+<tr><td>Thick trace makes the peak hard to judge</td><td>Random</td><td>Measure peak-to-peak over many divisions and halve; use digital cursors</td></tr>
+<tr><td>Signal generator output or frequency drifts</td><td>Random</td><td>Re-take the &theta; = 0&deg; reading at the end as a check</td></tr>
+<tr><td>Stray pick-up in the connecting leads</td><td>Random</td><td>Use short, twisted leads routed away from the supply</td></tr>
+</table>
+
+<div class="exam-tip">The angle in N&Phi; = BAN cos&theta; is between the field and the <em>normal</em> to the coil, not the plane of the coil &mdash; a favourite trap. Note also that the field must be alternating: a stationary coil in a steady field has constant flux linkage and induces no EMF at all.</div>
+
+
+
+
+
+
+
+<div style="background:#f0f7ff; border:2px solid #1a73e8; border-radius:12px; padding:24px; margin:32px 0;">
+
+</div>
+
+
+
+</div>
+</body>
+</html>

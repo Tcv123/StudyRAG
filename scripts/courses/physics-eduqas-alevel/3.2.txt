@@ -1,0 +1,6 @@
+c How does the gap width affect diffraction? ~~ If the wavelength is at least as large as the gap, the waves spread in semicircles. If the gap is much larger, they spread very little.
+c Why was Young's experiment important in history? ~~ It showed that light interferes, which was strong evidence that light is a wave.
+c Why does a grating give sharper bright beams than a double slit? ~~ It has many slits, so light cancels at angles only slightly away from each maximum.
+c What effect does a smaller slit spacing d have in a grating? ~~ The orders are further apart.
+c What is the distance between neighbouring nodes in a stationary wave? ~~ Half a wavelength.
+c How can the speed of sound be found with stationary waves? ~~ Find the lengths of a tube that resonate at a known frequency. Neighbouring resonances differ by λ/2, and v = fλ.

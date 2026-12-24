@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.5 — Circular Motion</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 Circular Motion</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 1: Newtonian Physics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need radians, angular velocity, and the equations for the acceleration and the force on a body moving in a circle at constant speed.</p>
+
+<h3>Radians</h3>
+
+<div class="definition">
+    <strong>Radian</strong> — The angle at the centre of a circle made by an arc equal in length to the radius.
+</div>
+
+<table>
+    <tr><th>Degrees</th><th>Radians</th></tr>
+    <tr><td>360°</td><td>2π</td></tr>
+    <tr><td>180°</td><td>π</td></tr>
+    <tr><td>90°</td><td>π/2</td></tr>
+    <tr><td>57.3°</td><td>1</td></tr>
+</table>
+
+<p>For an arc of length s and radius r, <strong>θ = s/r</strong>. Set your calculator to radians when an equation contains ωt.</p>
+
+<h2>1. Circular Motion</h2>
+<div class="definition"><strong>Uniform circular motion:</strong> Motion in a circle at constant speed. Although the speed is constant, the velocity is continuously changing (because the direction changes), so the object is accelerating. This acceleration is always directed towards the centre of the circle.</div>
+
+<h3>Key Quantities</h3>
+<table>
+  <tr><th>Quantity</th><th>Symbol</th><th>Equation</th><th>Units</th></tr>
+  <tr><td>Angular displacement</td><td>&theta;</td><td>&theta; = s/r (arc length / radius)</td><td>rad</td></tr>
+  <tr><td>Angular velocity</td><td>&omega;</td><td>&omega; = 2&pi;f = 2&pi;/T = v/r = &Delta;&theta;/&Delta;t</td><td>rad s<sup>-1</sup></td></tr>
+  <tr><td>Linear (tangential) speed</td><td>v</td><td>v = &omega;r = 2&pi;r/T</td><td>m s<sup>-1</sup></td></tr>
+  <tr><td>Centripetal acceleration</td><td>a</td><td>a = v<sup>2</sup>/r = &omega;<sup>2</sup>r</td><td>m s<sup>-2</sup></td></tr>
+  <tr><td>Centripetal force</td><td>F</td><td>F = mv<sup>2</sup>/r = m&omega;<sup>2</sup>r</td><td>N</td></tr>
+  <tr><td>Period</td><td>T</td><td>T = 2&pi;r/v = 2&pi;/&omega; = 1/f</td><td>s</td></tr>
+  <tr><td>Frequency</td><td>f</td><td>f = 1/T = &omega;/(2&pi;)</td><td>Hz</td></tr>
+</table>
+
+<p>One complete revolution = 2&pi; radians = 360 degrees. To convert: angle in radians = angle in degrees &times; &pi;/180.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 420 320" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="210" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Circular Motion -- Vectors</text>
+  <defs>
+    <marker id="aCM" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+    <marker id="aCMr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker>
+    <marker id="aCMg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker>
+  </defs>
+  <circle cx="210" cy="170" r="100" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <circle cx="210" cy="170" r="3" fill="#1a1a2e"/>
+  <text x="210" y="162" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a1a2e">Centre</text>
+  <line x1="210" y1="170" x2="310" y2="170" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="260" y="165" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">r</text>
+  
+  <circle cx="210" cy="70" r="8" fill="#1a73e8"/>
+  <line x1="218" y1="70" x2="270" y2="70" stroke="#16A34A" stroke-width="2.5" marker-end="url(#aCMg)"/>
+  <text x="275" y="68" font-family="system-ui" font-size="11" fill="#16A34A" font-weight="600">v</text>
+  <line x1="210" y1="80" x2="210" y2="120" stroke="#DC2626" stroke-width="2.5" marker-end="url(#aCMr)"/>
+  <text x="195" y="110" text-anchor="end" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="600">a, F</text>
+  
+  <circle cx="310" cy="170" r="8" fill="#1a73e8"/>
+  <line x1="310" y1="178" x2="310" y2="230" stroke="#16A34A" stroke-width="2.5" marker-end="url(#aCMg)"/>
+  <text x="322" y="215" font-family="system-ui" font-size="11" fill="#16A34A" font-weight="600">v</text>
+  <line x1="300" y1="170" x2="260" y2="170" stroke="#DC2626" stroke-width="2.5" marker-end="url(#aCMr)"/>
+  <text x="270" y="186" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="600">a, F</text>
+  
+  <circle cx="210" cy="270" r="8" fill="#1a73e8"/>
+  <line x1="202" y1="270" x2="150" y2="270" stroke="#16A34A" stroke-width="2.5" marker-end="url(#aCMg)"/>
+  <text x="145" y="268" text-anchor="end" font-family="system-ui" font-size="11" fill="#16A34A" font-weight="600">v</text>
+  <line x1="210" y1="260" x2="210" y2="220" stroke="#DC2626" stroke-width="2.5" marker-end="url(#aCMr)"/>
+  
+  <text x="210" y="306" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">
+    <tspan fill="#16A34A" font-weight="600">v</tspan> = velocity (tangent) |
+    <tspan fill="#DC2626" font-weight="600">a, F</tspan> = centripetal acceleration/force (towards centre)
+  </text>
+</svg>
+</div>
+
+<p>The centripetal acceleration (and force) is always directed towards the centre of the circle. It is perpendicular to the velocity at all times. Because the force is always perpendicular to the velocity, <strong>no work is done</strong> by the centripetal force, and the kinetic energy (and speed) of the object remains constant.</p>
+
+<div class="exam-tip">Centripetal force is NOT a separate type of force. It is the <em>resultant</em> of real forces (gravity, tension, friction, normal contact) that happen to point towards the centre. Never label "centripetal force" as a separate force on a free body diagram. Instead, identify which real force (or combination of forces) provides the centripetal force.</div>
+
+<h3>Common Examples of Circular Motion</h3>
+<table>
+  <tr><th>Scenario</th><th>What provides the centripetal force</th></tr>
+  <tr><td>Car going around a flat bend</td><td>Friction between tyres and road</td></tr>
+  <tr><td>Car on a banked track</td><td>Horizontal component of the normal reaction force (plus friction if needed)</td></tr>
+  <tr><td>Satellite orbiting Earth</td><td>Gravitational attraction</td></tr>
+  <tr><td>Ball on a string (horizontal circle)</td><td>Horizontal component of tension in the string</td></tr>
+  <tr><td>Electron orbiting a nucleus (classical model)</td><td>Electrostatic (Coulomb) attraction</td></tr>
+</table>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A 0.20 kg ball is attached to a string and moves in a horizontal circle of radius 0.80 m at a speed of 3.0 m s<sup>-1</sup>. Calculate (a) the centripetal acceleration, (b) the centripetal force, (c) the angular velocity.<br><br>
+<strong>Solution:</strong><br>
+(a) a = v<sup>2</sup>/r = (3.0)<sup>2</sup>/0.80 = 9.0/0.80 = <strong>11.25 m s<sup>-2</sup></strong> (11 m s<sup>-2</sup> to 2 s.f.)<br>
+(b) F = ma = 0.20 &times; 11.25 = <strong>2.3 N</strong><br>
+(c) &omega; = v/r = 3.0/0.80 = <strong>3.75 rad s<sup>-1</sup></strong> (3.8 rad s<sup>-1</sup> to 2 s.f.)<br>
+Check: F = m&omega;<sup>2</sup>r = 0.20 &times; (3.75)<sup>2</sup> &times; 0.80 = 0.20 &times; 14.06 &times; 0.80 = 2.25 N. Consistent.
+</div>
+
+<h3>Working out what provides the force</h3>
+
+<p>The centripetal force is <strong>not an extra force</strong>. It is the resultant of the real forces on the body, and it points to the centre.</p>
+
+<table>
+    <tr><th>Situation</th><th>What provides the centripetal force</th></tr>
+    <tr><td>Car on a flat bend</td><td>Friction between the tyres and the road</td></tr>
+    <tr><td>Mass whirled on a string</td><td>Tension (its horizontal part, if the string slopes)</td></tr>
+    <tr><td>Planet or satellite</td><td>Gravitational force</td></tr>
+    <tr><td>Clothes in a spin dryer</td><td>Contact force from the drum</td></tr>
+</table>
+
+<div class="exam-tip">The force is always at right angles to the velocity. It changes the direction of motion but does <strong>no work</strong>, so the kinetic energy stays the same.</div>
+
+<h3>Which equation should I use?</h3>
+
+<table>
+    <tr><th>You know</th><th>Use</th></tr>
+    <tr><td>Speed and radius</td><td>a = v²/r and F = mv²/r</td></tr>
+    <tr><td>Angular velocity and radius</td><td>a = ω²r and F = mω²r</td></tr>
+    <tr><td>Time for one turn</td><td>ω = 2π/T first</td></tr>
+    <tr><td>Turns per second</td><td>ω = 2πf first</td></tr>
+</table>
+
+<p><strong>Example.</strong> A washing machine drum has a radius of 0.25 m and spins at 1200 turns per minute.</p>
+
+<ol>
+    <li>f = 1200 ÷ 60 = 20 Hz</li>
+    <li>ω = 2π × 20 = 126 rad s⁻¹</li>
+    <li>a = ω²r = 126² × 0.25 = <strong>3950 m s⁻²</strong>, about 400 times g</li>
+</ol>
+
+<h3>A mass on a string at an angle</h3>
+
+<p>A mass on a string moves in a <strong>horizontal</strong> circle, and the string makes an angle θ with the vertical.</p>
+
+<ol>
+    <li>Vertically there is no acceleration: <strong>T cos θ = mg</strong>.</li>
+    <li>Horizontally the resultant force is centripetal: <strong>T sin θ = mv²/r</strong>.</li>
+    <li>Divide the second by the first: <strong>tan θ = v²/(rg)</strong>.</li>
+</ol>
+
+<p><strong>Example.</strong> For r = 0.40 m and θ = 30°, v = √(0.40 × 9.81 × tan 30°) = <strong>1.5 m s⁻¹</strong>.</p>
+
+<p>The mass cancels, so a heavier mass at the same speed and radius hangs at the same angle.</p>
+
+<h3>Circles in a vertical plane</h3>
+
+<p>The weight always acts downwards, so the tension or contact force changes round the circle.</p>
+
+<ul>
+    <li><strong>At the bottom:</strong> T − mg = mv²/r, so T = mv²/r + mg. The string is most likely to break here.</li>
+    <li><strong>At the top:</strong> T + mg = mv²/r, so T = mv²/r − mg.</li>
+    <li>The slowest speed at the top with the string still tight is <strong>v = √(gr)</strong>, when T = 0.</li>
+</ul>
+
+<p><strong>Example.</strong> A car goes over a humped bridge of radius 30 m. It just leaves the road when v = √(9.81 × 30) = <strong>17 m s⁻¹</strong>.</p>
+
+<h3>Common mistakes</h3>
+
+<ul>
+    <li>Drawing "centripetal force" as an extra arrow on a free body diagram. Draw only the <strong>real</strong> forces.</li>
+    <li>Using degrees with v = ωr. ω must be in <strong>rad s⁻¹</strong>.</li>
+    <li>Using the diameter in place of the radius.</li>
+    <li>Saying that there is no acceleration because the speed is constant. The <strong>velocity</strong> changes direction, so there is an acceleration.</li>
+</ul>
+
+</div>
+</body>
+</html>

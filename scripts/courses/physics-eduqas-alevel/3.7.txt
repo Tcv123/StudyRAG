@@ -1,0 +1,21 @@
+r A particle reaction is n → p + e⁻ + X. What must X be? || An electron antineutrino || An electron neutrino || A positron || A pion
+r The Δ⁺⁺ baryon has a charge of +2e and contains only first generation quarks. What is it made of? || uuu || uud || ddd || uū
+r Which reaction is not allowed? || p + p → p + p + n || p + n → p + p + π⁻ || p + p → p + n + π⁺ || p + p → p + p + π⁰
+r Which observation shows that a reaction is due to the weak interaction? || A neutrino is involved || A photon is given out || Its total charge is conserved || Only hadrons are involved
+r What is the largest force on an alpha particle at the surface of a gold "plum pudding" atom of radius 1.4 × 10⁻¹⁰ m? (k = 9.0 × 10⁹, Z = 79) || 1.9 × 10⁻⁶ N || 1.9 × 10⁴ N || 9.3 × 10⁻⁷ N || 2.6 × 10⁻¹⁶ N
+r Which particles feel the strong interaction? || Protons and pions || Electrons and neutrinos || Protons and electrons || All particles
+r Which reaction conserves charge, baryon number and lepton number? || p + e⁻ → n + νₑ || p → n + e⁺ + e⁻ || n → p + e⁻ + νₑ || n → p + π⁰
+r A neutral particle decays only into two photons. Which interaction is involved? || Electromagnetic || Weak || Strong || Gravitational
+wa 3 The Δ⁻ baryon has a charge of −e and is made of first generation quarks. Deduce its quark make-up and explain your reasoning. || A baryon has three quarks; First generation quarks are u (+⅔e) and d (−⅓e); Only ddd gives 3 × (−⅓e) = −e
+wa 4 Show that the reaction n → p + e⁻ + ν̄ₑ conserves charge, baryon number and lepton number, and state the interaction involved. || Charge: 0 = (+1) + (−1) + 0; Baryon number: 1 = 1 + 0 + 0; Lepton number: 0 = 0 + 1 + (−1); It is a weak interaction, because a neutrino is involved and a d quark becomes a u quark
+wr 6 Compare the four interactions. Refer to their ranges, the particles that experience them and where each is important. || Gravity acts on all matter, has infinite range and is very weak, so it matters only for large masses such as planets; The weak interaction acts on all leptons and hadrons and has a very short range; It is needed when neutrinos are involved or quarks change flavour, as in beta decay; The electromagnetic interaction acts on all charged particles and has infinite range; It holds atoms together, and photons may be involved; The strong interaction acts only on quarks and hadrons, has a short range and holds nuclei together
+wr 6 Explain how the results of the alpha scattering experiment ruled out the plum pudding model. Use the idea of the largest force on an alpha particle in each model. || In the plum pudding model the positive charge is spread through the whole atom; So the largest force on an alpha particle, at the atom's edge, is tiny because r is about 10⁻¹⁰ m; Alpha particles should all pass through with very small deflections; In the experiment most passed straight through, but about 1 in 8000 came back through more than 90°; This needs a force around 10⁷ times larger or more; That is possible only if the charge and most of the mass are in a nucleus with a radius about 10⁻¹⁴ m or less
+c What are the first generation quarks and leptons? ~~ Quarks: up and down. Leptons: electron and electron neutrino.
+c How many generations of particles are there? ~~ Three.
+c What is an antibaryon made of? ~~ Three antiquarks.
+c What are the quark make-ups of the charged pions? ~~ π⁺ is ud̄ and π⁻ is dū.
+c Why are quarks never seen alone? ~~ They are always bound in hadrons: baryons, antibaryons and mesons.
+c Which interaction can change the flavour of a quark? ~~ Only the weak interaction.
+c Which particles experience the strong interaction? ~~ Quarks, and particles made of quarks (hadrons).
+c Which interactions have an infinite range? ~~ Gravitational and electromagnetic.
+c What three quantities are conserved in particle reactions, as well as energy and momentum? ~~ Charge, lepton number and baryon (quark) number.

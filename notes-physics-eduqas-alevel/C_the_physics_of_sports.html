@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas C — The Physics of Sports</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>C The Physics of Sports</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3 option (choose one)</p>
+
+<h2>What this topic covers</h2>
+
+<p>This is <strong>Option C</strong> in <strong>Component 3, Section B</strong>. You study only one of the four options. You need to use mechanics in sport: stability, impulse, bounce, rotation, projectiles, and forces from the air.</p>
+
+<h2>1. Centre of gravity and stability</h2>
+
+<p>A player or a piece of equipment is stable while the vertical line through its <strong>centre of gravity</strong> falls inside its base.</p>
+
+<ul>
+    <li>Bending the knees <strong>lowers</strong> the centre of gravity.</li>
+    <li>Placing the feet apart makes the base <strong>wider</strong>.</li>
+    <li>A rugby player or wrestler does both, so an opponent must tilt them further before they fall.</li>
+</ul>
+
+<p>A high jumper bends over the bar so that the centre of gravity can pass <strong>below</strong> it. Less energy is needed to clear the same height.</p>
+
+<h3>Moments in the body</h3>
+
+<p>Many joints act as pivots with muscles close by. In equilibrium the clockwise moments equal the anticlockwise moments.</p>
+
+<p><strong>Example.</strong> A forearm is held level. The biceps pulls up 4.0 cm from the elbow. The arm weighs 15 N, acting 16 cm from the elbow, and the hand holds a 40 N weight at 34 cm.</p>
+
+<p>F × 0.040 = 15 × 0.16 + 40 × 0.34, so F = 16.0 ÷ 0.040 = <strong>400 N</strong></p>
+
+<p>The muscle force is ten times the weight held, because the muscle is so close to the pivot.</p>
+
+<h2>2. Impulse</h2>
+
+<p><strong>Ft = mv − mu</strong></p>
+
+<ul>
+    <li><strong>Follow through</strong> with a bat or racket: a longer contact time gives a larger change of momentum.</li>
+    <li><strong>Give</strong> with the hands in a catch, or bend the knees when landing: a longer time gives a smaller force.</li>
+</ul>
+
+<p><strong>Example.</strong> A 0.16 kg cricket ball arrives at 30 m s⁻¹ and leaves at 40 m s⁻¹ the opposite way, after 2.0 ms.</p>
+
+<p>F = 0.16 × (40 + 30) ÷ 0.0020 = <strong>5600 N</strong></p>
+
+<div class="exam-tip">The ball turns round, so <strong>add</strong> the speeds. This is where most marks are lost.</div>
+
+<h2>3. Coefficient of restitution</h2>
+
+<div class="definition">
+    <strong>Coefficient of restitution (e)</strong> — The relative speed after a collision divided by the relative speed before it.
+</div>
+
+<ul>
+    <li>e = 1: no kinetic energy is lost.</li>
+    <li>e = 0: the bodies stay together.</li>
+</ul>
+
+<p>For a ball dropped on the floor, v² = 2gh gives <strong>e = √(h/H)</strong>, where H is the drop height and h is the bounce height.</p>
+
+<p><strong>Example.</strong> A tennis ball is dropped from 2.54 m and bounces to 1.40 m. e = √(1.40 ÷ 2.54) = <strong>0.74</strong>.</p>
+
+<p>The part of the kinetic energy kept is e². Here e² = 0.55, so 45% is transferred to heat and sound.</p>
+
+<h2>4. Moment of inertia</h2>
+<div class="definition"><strong>Moment of inertia, I:</strong> a measure of how hard it is to change an object's rotation. For a point mass m at a distance r from the axis, I = mr<sup>2</sup>. For an extended object, I = Σmr<sup>2</sup>.</div>
+<p>It depends on:</p>
+<ul>
+  <li>the <strong>total mass</strong> of the object;</li>
+  <li><strong>how the mass is spread out</strong> around the axis: mass far from the axis counts for much more, because r is squared;</li>
+  <li>the <strong>position of the axis</strong> of rotation.</li>
+</ul>
+<p>Two wheels of the same mass and radius can have different moments of inertia. A hoop, with all its mass at the rim, has I = MR<sup>2</sup>. A solid disc has only ½MR<sup>2</sup>. Exam questions give you the formula for any shape that needs one.</p>
+<div class="worked-example"><strong>Worked example:</strong> A light rod carries two small 0.40 kg masses, each 0.30 m from the axis at its centre. I = 2 × 0.40 × 0.30<sup>2</sup> = <strong>0.072 kg m<sup>2</sup></strong>. The masses are moved in to 0.15 m. Now I = 0.018 kg m<sup>2</sup>, which is <strong>a quarter</strong> of its first value.</div>
+
+<h3>Moments of inertia in sport</h3>
+
+<table>
+    <tr><th>Object</th><th>Moment of inertia</th></tr>
+    <tr><td><strong>Solid sphere</strong> (snooker ball)</td><td>I = ⅖mr²</td></tr>
+    <tr><td><strong>Thin spherical shell</strong> (football, tennis ball)</td><td>I = ⅔mr²</td></tr>
+</table>
+
+<p>For the same mass and radius, the shell has the larger moment of inertia, because its mass is further from the axis.</p>
+
+<h3>Equations for uniform angular acceleration</h3>
+<div class="equation">ω<sub>2</sub> = ω<sub>1</sub> + αt&emsp;&emsp;&emsp;&emsp;θ = ½(ω<sub>1</sub> + ω<sub>2</sub>)t</div>
+<div class="equation">θ = ω<sub>1</sub>t + ½αt<sup>2</sup>&emsp;&emsp;&emsp;&emsp;ω<sub>2</sub><sup>2</sup> = ω<sub>1</sub><sup>2</sup> + 2αθ</div>
+<div class="worked-example"><strong>Worked example:</strong> A turntable speeds up uniformly from rest to 45 rev min<sup>−1</sup> in 1.5 s. ω<sub>2</sub> = 45 × 2π ÷ 60 = 4.71 rad s<sup>−1</sup>. α = 4.71 ÷ 1.5 = <strong>3.1 rad s<sup>−2</sup></strong>. θ = ½ × 4.71 × 1.5 = 3.53 rad, which is 3.53 ÷ 2π = <strong>0.56 revolutions</strong>.</div>
+
+<h2>5. Torque and angular acceleration</h2>
+<div class="definition"><strong>Torque, T:</strong> the turning effect of a force or couple. The unit is N m.</div>
+<div class="equation">T = Fr&emsp;&emsp;&emsp;&emsp;T = Iα</div>
+<p>In rotating machines there is always a <strong>frictional torque</strong> in the bearings and from air resistance.</p>
+<div class="equation">resultant torque = driving torque − frictional torque = Iα</div>
+<div class="worked-example"><strong>Worked example:</strong> A flywheel with I = 2.5 kg m<sup>2</sup> turns at 80 rad s<sup>−1</sup>. The motor is switched off and it stops in 40 s. α = −80 ÷ 40 = −2.0 rad s<sup>−2</sup>, so the frictional torque is 2.5 × 2.0 = <strong>5.0 N m</strong>. To speed it up at 6.0 rad s<sup>−2</sup> the motor must provide 2.5 × 6.0 + 5.0 = <strong>20 N m</strong>.</div>
+<div class="worked-example"><strong>Worked example:</strong> <strong>A falling mass.</strong> A 0.50 kg mass hangs from a string wound round an axle of radius 0.020 m on a wheel. It falls from rest with acceleration 0.12 m s<sup>−2</sup>. The tension is F = m(g − a) = 0.50 × (9.81 − 0.12) = 4.85 N. The torque is 4.85 × 0.020 = 0.097 N m. α = a/r = 6.0 rad s<sup>−2</sup>. If friction is ignored, I = T/α = <strong>0.016 kg m<sup>2</sup></strong>.</div>
+<div class="exam-tip">In falling mass questions the tension is <strong>not</strong> equal to mg, because the mass is accelerating.</div>
+
+<h2>6. Angular momentum</h2>
+<div class="definition"><strong>Angular momentum:</strong> the product of moment of inertia and angular velocity, Iω. The unit is kg m<sup>2</sup> s<sup>−1</sup> or N m s.</div>
+<div class="definition"><strong>Conservation of angular momentum:</strong> the total angular momentum of a system stays constant if no external torque acts on it.</div>
+<p>A spinning ice skater pulls in their arms. Mass moves closer to the axis, so I falls. No external torque acts, so Iω stays constant and ω rises. The rotational kinetic energy <strong>increases</strong>, because the skater does work to pull the arms in. A diver tucks in to spin quickly and stretches out before entering the water to slow the rotation.</p>
+<div class="worked-example"><strong>Worked example:</strong> A disc with I = 0.030 kg m<sup>2</sup> turns freely at 12 rad s<sup>−1</sup>. A second disc with I = 0.018 kg m<sup>2</sup>, at rest, is dropped on to it and they turn together. 0.030 × 12 = 0.048 × ω, so ω = <strong>7.5 rad s<sup>−1</sup></strong>. The kinetic energy falls from 2.16 J to 1.35 J, because friction between the discs transfers energy by heating.</div>
+<h3>Angular impulse</h3>
+<div class="equation">angular impulse = TΔt = Δ(Iω)&emsp;&emsp;(for constant T)</div>
+<p>It has the same unit as angular momentum. The area under a graph of torque against time is the angular impulse.</p>
+<div class="worked-example"><strong>Worked example:</strong> A brake applies a constant torque of 15 N m for 0.80 s to a wheel with I = 0.40 kg m<sup>2</sup> that turns at 50 rad s<sup>−1</sup>. Change in ω = 15 × 0.80 ÷ 0.40 = 30 rad s<sup>−1</sup>. The new speed is <strong>20 rad s<sup>−1</sup></strong>.</div>
+
+<h3>Spins and somersaults</h3>
+
+<p>With no external torque, <strong>Iω stays constant</strong>.</p>
+
+<ol>
+    <li>A skater pulls in their arms, so I gets smaller.</li>
+    <li>Angular momentum is conserved, so ω gets larger.</li>
+    <li>The kinetic energy ½Iω² <strong>rises</strong>, because the skater's muscles do work as the arms are pulled in.</li>
+</ol>
+
+<p>A diver tucks to turn quickly, then straightens to slow the turn before entering the water.</p>
+
+<h2>7. Energy of a moving, spinning ball</h2>
+
+<p>A rolling ball has two kinds of kinetic energy:</p>
+
+<p><strong>Total = ½mv² + ½Iω²</strong>, and for rolling without slipping, v = rω.</p>
+
+<table>
+    <tr><th>Ball</th><th>Rotational part</th><th>Total kinetic energy</th></tr>
+    <tr><td><strong>Solid sphere</strong></td><td>⅕mv²</td><td>0.7mv²</td></tr>
+    <tr><td><strong>Thin shell</strong></td><td>⅓mv²</td><td>0.83mv²</td></tr>
+</table>
+
+<p><strong>Example.</strong> A solid ball rolls from rest down a slope 0.50 m high. mgh = 0.7mv², so v = √(9.81 × 0.50 ÷ 0.7) = <strong>2.6 m s⁻¹</strong>. A block sliding without friction would reach 3.1 m s⁻¹.</p>
+
+<h2>8. Projectiles in sport</h2>
+
+<ul>
+    <li>Horizontal velocity stays constant: x = ut cos θ.</li>
+    <li>Vertical acceleration is g downwards.</li>
+    <li>From ground level the greatest range is at <strong>45°</strong>.</li>
+    <li>A shot is released above the ground, so its best angle is a little <strong>less</strong> than 45°.</li>
+</ul>
+
+<p><strong>Example.</strong> A ball is kicked at 22 m s⁻¹ at 35° from level ground.</p>
+
+<ol>
+    <li>Vertical velocity: 22 sin 35° = 12.6 m s⁻¹</li>
+    <li>Time in the air: 2 × 12.6 ÷ 9.81 = 2.57 s</li>
+    <li>Range: 22 cos 35° × 2.57 = <strong>46 m</strong></li>
+</ol>
+
+<h2>9. Forces from the air</h2>
+
+<h3>Bernoulli's equation</h3>
+
+<p><strong>p = p₀ − ½ρv²</strong></p>
+
+<p>Here p₀ is the pressure where the air is still. Where air moves <strong>faster</strong>, its pressure is <strong>lower</strong>.</p>
+
+<h3>Lift on a spinning ball</h3>
+
+<ol>
+    <li>A spinning ball drags a thin layer of air round with it.</li>
+    <li>On one side this air moves the same way as the air rushing past, so the air is <strong>faster</strong> and the pressure is <strong>lower</strong>.</li>
+    <li>On the other side the air is slower and the pressure is higher.</li>
+    <li>The pressure difference pushes the ball sideways towards the faster side.</li>
+</ol>
+
+<ul>
+    <li><strong>Backspin</strong> gives an upward force: a golf ball stays in the air for longer.</li>
+    <li><strong>Topspin</strong> gives a downward force: a tennis ball dips into the court.</li>
+    <li><strong>Sidespin</strong> makes a football swerve.</li>
+</ul>
+
+<p>You can also explain it with Newton's third law: the ball pushes air one way, so the air pushes the ball the other way.</p>
+
+<p>A racing car's wing is shaped so that air goes faster <strong>below</strong> it. This gives a downward force, more grip and quicker cornering.</p>
+
+<h3>Drag</h3>
+
+<p><strong>F<sub>D</sub> = ½ρv²AC_D</strong></p>
+
+<ul>
+    <li>ρ is the density of air, A is the area facing the flow and C<sub>D</sub> is the drag coefficient.</li>
+    <li>Twice the speed gives <strong>four</strong> times the drag and needs <strong>eight</strong> times the power, as P = Fv.</li>
+</ul>
+
+<p><strong>Example.</strong> A cyclist moves at 12 m s⁻¹. A = 0.40 m², C<sub>D</sub> = 0.90 and ρ = 1.2 kg m⁻³.</p>
+
+<ol>
+    <li>F = ½ × 1.2 × 12² × 0.40 × 0.90 = <strong>31 N</strong></li>
+    <li>P = 31 × 12 = <strong>370 W</strong></li>
+</ol>
+
+<p>Riders crouch to cut A, and use smooth helmets and tight clothes to cut C<sub>D</sub>. Riding close behind another cyclist lowers the drag too.</p>
+
+<div class="exam-tip">Air resistance makes the path of a ball lower, shorter and not symmetrical. It falls more steeply than it rose.</div>
+
+</div>
+</body>
+</html>

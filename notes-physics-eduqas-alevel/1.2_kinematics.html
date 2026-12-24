@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.2 — Kinematics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Kinematics</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 1: Newtonian Physics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need the definitions of motion, motion graphs, the equations of uniform acceleration, falling with and without air resistance, and projectiles.</p>
+
+<table>
+    <tr><th>Quantity</th><th>Definition</th></tr>
+    <tr><td><strong>Displacement</strong></td><td>Distance moved in a straight line in a stated direction</td></tr>
+    <tr><td><strong>Mean speed</strong></td><td>Total distance ÷ total time</td></tr>
+    <tr><td><strong>Mean velocity</strong></td><td>Total displacement ÷ total time</td></tr>
+    <tr><td><strong>Instantaneous velocity</strong></td><td>Rate of change of displacement at one moment</td></tr>
+    <tr><td><strong>Acceleration</strong></td><td>Rate of change of velocity</td></tr>
+</table>
+
+<h2>1. Kinematics (SUVAT)</h2>
+<div class="definition"><strong>Displacement (s):</strong> Vector distance from start to finish in a specified direction. Units: m.<br><strong>Velocity (v):</strong> Rate of change of displacement. v = ds/dt. Units: m s<sup>-1</sup>.<br><strong>Acceleration (a):</strong> Rate of change of velocity. a = dv/dt. Units: m s<sup>-2</sup>.</div>
+
+<h3>Graphs of Motion</h3>
+<table>
+  <tr><th>Graph</th><th>Gradient gives</th><th>Area under curve gives</th></tr>
+  <tr><td>Displacement-time</td><td>Velocity</td><td>—</td></tr>
+  <tr><td>Velocity-time</td><td>Acceleration</td><td>Displacement</td></tr>
+  <tr><td>Acceleration-time</td><td>—</td><td>Change in velocity</td></tr>
+</table>
+
+<h3>SUVAT Equations (constant acceleration only)</h3>
+<table>
+  <tr><th>Equation</th><th>Missing Variable</th></tr>
+  <tr><td>v = u + at</td><td>s</td></tr>
+  <tr><td>s = ut + &frac12;at<sup>2</sup></td><td>v</td></tr>
+  <tr><td>s = vt &minus; &frac12;at<sup>2</sup></td><td>u</td></tr>
+  <tr><td>v<sup>2</sup> = u<sup>2</sup> + 2as</td><td>t</td></tr>
+  <tr><td>s = &frac12;(u + v)t</td><td>a</td></tr>
+</table>
+
+<p><strong>Derivation of v<sup>2</sup> = u<sup>2</sup> + 2as:</strong> From v = u + at, we get t = (v - u)/a. Substituting into s = &frac12;(u + v)t: s = &frac12;(u + v)(v - u)/a = (v<sup>2</sup> - u<sup>2</sup>)/(2a). Rearranging: v<sup>2</sup> = u<sup>2</sup> + 2as.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A car travelling at 30 m s<sup>-1</sup> brakes with a deceleration of 5.0 m s<sup>-2</sup>. Find (a) the stopping time, (b) the stopping distance.<br><br>
+u = 30 m s<sup>-1</sup>, v = 0, a = -5.0 m s<sup>-2</sup><br><br>
+(a) v = u + at: 0 = 30 + (-5.0)t, so t = 30/5.0 = <strong>6.0 s</strong><br><br>
+(b) v<sup>2</sup> = u<sup>2</sup> + 2as: 0 = 30<sup>2</sup> + 2(-5.0)s<br>
+0 = 900 - 10s, so s = 900/10 = <strong>90 m</strong>
+</div>
+
+<h3>Free Fall</h3>
+<p>An object in free fall near the Earth's surface has acceleration a = g = 9.81 m s<sup>-2</sup> (downward). Air resistance is neglected. All objects fall with the same acceleration regardless of mass (Galileo's insight, confirmed on the Moon where there is no air resistance).</p>
+
+<h3>Where the equations come from</h3>
+
+<ol>
+    <li>Acceleration is constant, so a = (v − u)/t. This gives <strong>v = u + at</strong>.</li>
+    <li>The displacement is the area under the velocity–time graph, a trapezium. This gives <strong>x = ½(u + v)t</strong>.</li>
+    <li>Put v = u + at into the second equation. This gives <strong>x = ut + ½at²</strong>.</li>
+    <li>Remove t from the first two. This gives <strong>v² = u² + 2ax</strong>.</li>
+</ol>
+
+<div class="exam-tip">You can be asked to derive these. Say that the area under a velocity–time graph is the displacement.</div>
+
+<h3>Projectile Motion</h3>
+<p>A projectile has two independent components of motion:</p>
+<ul>
+  <li><strong>Horizontal:</strong> Constant velocity (no horizontal acceleration, ignoring air resistance). s<sub>x</sub> = v<sub>x</sub>t.</li>
+  <li><strong>Vertical:</strong> Constant acceleration due to gravity (a = g = 9.81 m s<sup>-2</sup> downward). Use SUVAT.</li>
+  <li><strong>Time</strong> is the link between the two components — both share the same elapsed time.</li>
+</ul>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 300" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Projectile Motion</text>
+  <defs>
+    <marker id="aB2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+    <marker id="aR2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker>
+    <marker id="aG2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker>
+    <marker id="aD2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker>
+  </defs>
+  <line x1="40" y1="260" x2="490" y2="260" stroke="#1a1a2e" stroke-width="1.5"/>
+  <path d="M60,260 Q100,200 160,130 Q220,60 280,60 Q340,60 400,130 Q460,200 490,260" fill="none" stroke="#1a73e8" stroke-width="2.5" stroke-dasharray="6,3"/>
+  <line x1="60" y1="260" x2="110" y2="210" stroke="#1a1a2e" stroke-width="2" marker-end="url(#aD2)"/>
+  <text x="65" y="225" font-family="system-ui" font-size="10" fill="#1a1a2e" font-weight="600">u</text>
+  <line x1="280" y1="60" x2="330" y2="60" stroke="#DC2626" stroke-width="2" marker-end="url(#aR2)"/>
+  <text x="305" y="52" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626">vx only</text>
+  <line x1="160" y1="130" x2="210" y2="130" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aR2)"/>
+  <line x1="160" y1="130" x2="160" y2="100" stroke="#16A34A" stroke-width="1.5" marker-end="url(#aG2)"/>
+  <line x1="400" y1="130" x2="450" y2="130" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aR2)"/>
+  <line x1="400" y1="130" x2="400" y2="160" stroke="#16A34A" stroke-width="1.5" marker-end="url(#aG2)"/>
+  <line x1="280" y1="80" x2="280" y2="110" stroke="#D97706" stroke-width="2" marker-end="url(#aD2)"/>
+  <text x="295" y="100" font-family="system-ui" font-size="10" fill="#D97706" font-weight="600">g</text>
+  <text x="260" y="285" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">Horizontal velocity (vx) is constant. Vertical velocity (vy) changes due to gravity.</text>
+</svg>
+</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A ball is launched horizontally at 15 m s<sup>-1</sup> from the top of a 20 m high cliff. Find (a) the time to reach the ground, (b) the horizontal distance travelled, (c) the speed on impact.<br><br>
+<strong>(a) Vertical:</strong> s = ut + &frac12;gt<sup>2</sup>. u<sub>y</sub> = 0 (launched horizontally), s = 20 m, g = 9.81 m s<sup>-2</sup><br>
+20 = 0 + &frac12;(9.81)t<sup>2</sup><br>
+t<sup>2</sup> = 40/9.81 = 4.077<br>
+t = <strong>2.02 s</strong><br><br>
+<strong>(b) Horizontal:</strong> x = v<sub>x</sub>t = 15 &times; 2.02 = <strong>30.3 m</strong><br><br>
+<strong>(c)</strong> v<sub>y</sub> = u<sub>y</sub> + gt = 0 + 9.81 &times; 2.02 = 19.8 m s<sup>-1</sup><br>
+v<sub>x</sub> = 15 m s<sup>-1</sup> (unchanged)<br>
+Speed = &radic;(15<sup>2</sup> + 19.8<sup>2</sup>) = &radic;(225 + 392) = &radic;617 = <strong>24.8 m s<sup>-1</sup></strong><br>
+Angle below horizontal = tan<sup>-1</sup>(19.8/15) = 52.8&deg;
+</div>
+
+<div class="exam-tip">For projectiles, always resolve the initial velocity into horizontal (u cos&theta;) and vertical (u sin&theta;) components, then treat each direction separately. Time is the link between the two. At the peak, the vertical velocity is zero but the horizontal velocity is still u cos&theta;. The speed at the peak is NOT zero.</div>
+
+<h2>2. Falling with air resistance</h2>
+
+<ol>
+    <li>At the moment of release there is no drag, so the acceleration is <strong>g</strong>.</li>
+    <li>As the speed rises, the <strong>drag</strong> rises. The resultant force (weight − drag) gets smaller, so the acceleration falls.</li>
+    <li>When <strong>drag = weight</strong> the resultant force is zero. The body falls at its <strong>terminal velocity</strong>.</li>
+</ol>
+
+<p>On a velocity–time graph the gradient starts at 9.81 m s⁻² and falls to zero.</p>
+
+<p>When a parachute opens, the drag is suddenly larger than the weight. The skydiver slows down until the drag equals the weight again, at a much lower terminal velocity.</p>
+
+<div class="exam-tip">Slowing down does not mean moving upwards. The skydiver still falls, but more slowly.</div>
+
+<h2>3. Practical work: Determination of g by Free-Fall</h2>
+
+<svg viewBox="0 0 480 340" style="max-width:600px; display:block; margin:16px auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="rp3arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker>
+  </defs>
+  <text x="240" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Determination of g by Free-Fall</text>
+  <rect x="80" y="290" width="120" height="8" rx="2" fill="#94a3b8" stroke="#1a1a2e" stroke-width="1"/>
+  <rect x="135" y="40" width="8" height="258" fill="#94a3b8" stroke="#1a1a2e" stroke-width="1"/>
+  <rect x="150" y="42" width="50" height="28" rx="5" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="175" y="58" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Electro-</text>
+  <text x="175" y="67" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">magnet</text>
+  <circle cx="175" cy="80" r="8" fill="#6b7280" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="205" y="83" font-family="system-ui" font-size="9" fill="#1a1a2e">Steel ball</text>
+  <line x1="175" y1="90" x2="175" y2="260" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5,5"/>
+  <polygon points="175,268 170,255 180,255" fill="#DC2626"/>
+  <text x="195" y="175" font-family="system-ui" font-size="10" fill="#DC2626">Free fall</text>
+  <line x1="115" y1="80" x2="115" y2="270" stroke="#D97706" stroke-width="1.5" marker-start="url(#rp3arr)" marker-end="url(#rp3arr)"/>
+  <text x="105" y="175" text-anchor="end" font-family="system-ui" font-size="11" fill="#D97706" font-weight="600">h</text>
+  <rect x="155" y="270" width="40" height="6" rx="2" fill="#fde68a" stroke="#1a1a2e" stroke-width="1.5"/>
+  <circle cx="155" cy="273" r="3" fill="#1a1a2e"/>
+  <text x="175" y="300" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Trapdoor switch</text>
+  <rect x="290" y="130" width="100" height="60" rx="8" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="340" y="155" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">Electronic</text>
+  <text x="340" y="168" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">Timer</text>
+  <path d="M200,56 L250,56 L250,130 L290,145" fill="none" stroke="#1a73e8" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="258" y="90" font-family="system-ui" font-size="8" fill="#1a73e8">Start</text>
+  <path d="M195,273 L250,273 L250,190 L290,170" fill="none" stroke="#1a73e8" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="258" y="240" font-family="system-ui" font-size="8" fill="#1a73e8">Stop</text>
+  <rect x="225" y="70" width="8" height="205" rx="1" fill="#fef3c7" stroke="#D97706" stroke-width="0.8"/>
+  <text x="245" y="175" font-family="system-ui" font-size="8" fill="#D97706">Ruler</text>
+</svg>
+
+<h3>Apparatus</h3>
+<ul>
+  <li>Electromagnet connected to a low-voltage supply</li>
+  <li>Steel ball bearing</li>
+  <li>Trapdoor switch (or light gates as alternative)</li>
+  <li>Electronic timer (millisecond precision)</li>
+  <li>Metre ruler or tape measure</li>
+  <li>Retort stand, clamp, cushion/sand tray</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+  <li>Set up the electromagnet at measured height h above the trapdoor. Timer starts when the electromagnet switches off (releasing ball) and stops when ball hits trapdoor.</li>
+  <li>Release the ball. Record time t. Repeat 3-5 times at this height for a mean t.</li>
+  <li>Change h in steps (e.g. 0.2 m to 1.0 m in 0.1 m increments). Repeat timing at each.</li>
+  <li>Measure h from bottom of ball to top of trapdoor.</li>
+  <li>Plot h (y-axis) against t<sup>2</sup> (x-axis). Gradient = g/2, so g = 2 &times; gradient.</li>
+</ol>
+
+<h3>Variables</h3>
+<table>
+  <tr><th>Independent</th><th>Dependent</th><th>Control</th></tr>
+  <tr><td>Height h</td><td>Fall time t</td><td>Same ball, same release mechanism, same measuring technique</td></tr>
+</table>
+
+<h3>Expected Results</h3>
+<p>From h = &frac12;gt<sup>2</sup>, the graph of h vs t<sup>2</sup> is a straight line through the origin with gradient g/2. Expected g = 9.81 m s<sup>-2</sup>.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> The gradient of h vs t<sup>2</sup> is measured as 4.85 m s<sup>-2</sup>. Calculate g and the percentage difference from the accepted value.<br><br>
+g = 2 &times; gradient = 2 &times; 4.85 = <strong>9.70 m s<sup>-2</sup></strong><br>
+% difference = |9.81 - 9.70| / 9.81 &times; 100 = <strong>1.12%</strong> (good accuracy)
+</div>
+
+<h3>Safety</h3>
+<ul>
+  <li>Cushion beneath trapdoor to catch ball</li>
+  <li>Secure retort stand to prevent toppling</li>
+  <li>Low voltage for electromagnet</li>
+</ul>
+
+<h3>Sources of Error and Improvements</h3>
+<table>
+<tr><th>Source of Error</th><th>Type</th><th>Improvement</th></tr>
+<tr><td>Residual magnetism delays ball release</td><td>Systematic (g too low)</td><td>Use light gates or mechanical release instead</td></tr>
+<tr><td>Parallax in height measurement</td><td>Random</td><td>Use set square; view at eye level</td></tr>
+<tr><td>Air resistance on ball</td><td>Systematic (g appears lower)</td><td>Use small, dense ball; keep h relatively short</td></tr>
+<tr><td>Small t at short heights gives large % uncertainty</td><td>Random</td><td>Use larger heights; plot graph to find g from gradient</td></tr>
+</table>
+
+<div class="exam-tip">The electromagnet introduces a systematic error (residual magnetism delays release). This makes t too long and g too low. If the graph of h vs t<sup>2</sup> does not pass through the origin, this indicates a systematic timing error. Light gates avoid this problem entirely.</div>
+
+
+
+
+
+<div style="background:#f0f7ff; border:2px solid #1a73e8; border-radius:12px; padding:24px; margin:32px 0;">
+
+</div>
+
+
+
+</div>
+</body>
+</html>

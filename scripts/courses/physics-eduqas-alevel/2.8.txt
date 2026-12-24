@@ -1,0 +1,6 @@
+wg 3 State Kepler's three laws of planetary motion. || Each planet moves in an ellipse with the Sun at one focus; The line joining a planet to the Sun sweeps out equal areas in equal times; The square of the period is proportional to the cube of the semi-major axis (radius for a circular orbit)
+wg 2 State what is meant by dark matter. || Matter that cannot be seen because it does not give out or absorb electromagnetic radiation; It is known about because of its gravitational effect
+c What is the evidence for dark matter from galaxies? ~~ Stars far from the centre orbit faster than the visible mass can explain.
+c Write the equation for the critical density of a flat universe. ~~ ρc = 3H₀²/(8πG)
+c How do you find the centre of mass of a two-body system? ~~ m₁r₁ = m₂r₂, with r₁ + r₂ = d.
+c What is the period of two bodies in circular orbits about their centre of mass? ~~ T = 2π√(d³/(G(M₁ + M₂)))

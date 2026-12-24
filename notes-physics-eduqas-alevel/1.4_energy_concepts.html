@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.4 — Energy Concepts</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Energy Concepts</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 1: Newtonian Physics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need to calculate work and power, use conservation of energy, and explain how dissipative forces lower the efficiency of a system.</p>
+
+<h2>1. Work, Energy, and Power</h2>
+
+<h3>Work Done</h3>
+<div class="equation">W = Fd cos&theta;</div>
+<p>where &theta; is the angle between the force and the displacement. Units: J (joules). If the force is perpendicular to the displacement, no work is done (cos 90&deg; = 0). Work done against friction is transferred to thermal energy.</p>
+
+<h3>Kinetic Energy and Gravitational Potential Energy</h3>
+<div class="equation">E<sub>k</sub> = &frac12;mv<sup>2</sup></div>
+<div class="equation">&Delta;E<sub>p</sub> = mg&Delta;h</div>
+
+<p><strong>Derivation of E<sub>k</sub> = &frac12;mv<sup>2</sup>:</strong> From W = Fs and F = ma and v<sup>2</sup> = u<sup>2</sup> + 2as (with u = 0): s = v<sup>2</sup>/(2a). So W = ma &times; v<sup>2</sup>/(2a) = &frac12;mv<sup>2</sup>.</p>
+
+<h3>Conservation of Energy</h3>
+<p>Energy cannot be created or destroyed, only transferred between stores. In the absence of friction/air resistance:</p>
+<div class="equation">Loss in GPE = Gain in KE: mg&Delta;h = &frac12;mv<sup>2</sup></div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A roller coaster car (800 kg) descends 25 m from rest. Assuming no friction, find its speed at the bottom.<br><br>
+mgh = &frac12;mv<sup>2</sup> (mass cancels)<br>
+v = &radic;(2gh) = &radic;(2 &times; 9.81 &times; 25) = &radic;490.5 = <strong>22.1 m s<sup>-1</sup></strong> (about 80 km/h)
+</div>
+
+<h3>Power</h3>
+<div class="equation">P = W / t = &Delta;E / t</div>
+<div class="equation">P = Fv</div>
+<p>Units: W (watts) = J s<sup>-1</sup>. The equation P = Fv is useful for finding the driving force at a given speed, or the power needed to maintain a constant speed against resistive forces.</p>
+
+<h3>Efficiency</h3>
+<div class="equation">Efficiency = useful output energy (or power) / total input energy (or power)</div>
+<p>Often expressed as a percentage. Always less than 100% in real systems due to energy dissipation (usually thermal).</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> An electric motor lifts a 50 kg mass through 3.0 m in 4.0 s. The motor draws 500 W from the supply. Calculate the efficiency.<br><br>
+Useful power output = mgh/t = (50 &times; 9.81 &times; 3.0) / 4.0 = 1471.5 / 4.0 = 368 W<br>
+Efficiency = 368 / 500 = 0.736 = <strong>73.6%</strong>
+</div>
+
+<h3>Elastic potential energy</h3>
+
+<p>A stretched or squashed spring of stiffness k stores <strong>E = ½kx²</strong>. The conservation of energy equation can include all three types:</p>
+
+<p><strong>mgΔh + ½kx² + ½mv² = constant</strong>, if no energy is lost.</p>
+
+<h3>The work–energy relationship</h3>
+
+<div class="definition">
+    <strong>Work–energy relationship</strong> — The work done by a resultant force equals the change in kinetic energy: Fx = ½mv² − ½mu².
+</div>
+
+<p>This comes from F = ma and v² = u² + 2ax. It is often the quickest way to find a braking force or a stopping distance.</p>
+
+<p><strong>Example.</strong> A 900 kg car slows from 25 m s⁻¹ to 15 m s⁻¹ in 40 m.</p>
+
+<p>F = ½ × 900 × (25² − 15²) ÷ 40 = <strong>4500 N</strong></p>
+
+<h3>Dissipative forces</h3>
+
+<div class="definition">
+    <strong>Dissipative force</strong> — A force, such as friction or drag, that transfers energy out of a system.
+</div>
+
+<ul>
+    <li>The energy is not destroyed. It becomes internal energy of the surroundings.</li>
+    <li>It lowers the <strong>efficiency</strong>, because less of the energy put in is useful.</li>
+    <li>To find the mean friction force, divide the energy lost by the <strong>distance along the path</strong>.</li>
+</ul>
+
+<div class="exam-tip">In mgΔh use the <strong>vertical</strong> height, not the length of the slope. In work done against friction use the length of the slope.</div>
+
+<p><strong>Example.</strong> A 60 kg skier starts from rest and drops 45 m in height along a 300 m slope. The speed at the bottom is 24 m s⁻¹.</p>
+
+<ol>
+    <li>Potential energy lost: 60 × 9.81 × 45 = 26 500 J</li>
+    <li>Kinetic energy gained: ½ × 60 × 24² = 17 300 J</li>
+    <li>Energy lost to friction and drag: 9200 J</li>
+    <li>Mean resistive force: 9200 ÷ 300 = <strong>31 N</strong></li>
+</ol>
+
+<h3>Force–extension and force–distance graphs</h3>
+
+<p>If the force is not constant, the work done is the <strong>area under the graph</strong> of force against distance. For a spring this is a triangle of area ½Fx. Since F = kx, the area is ½kx².</p>
+
+<p><strong>Example.</strong> A spring with k = 250 N m⁻¹ is squashed by 8.0 cm and fires a 20 g ball straight up.</p>
+
+<ol>
+    <li>Energy stored: ½ × 250 × 0.080² = 0.80 J</li>
+    <li>Greatest speed: v = √(2 × 0.80 ÷ 0.020) = <strong>8.9 m s⁻¹</strong></li>
+    <li>Greatest height: h = 0.80 ÷ (0.020 × 9.81) = <strong>4.1 m</strong>, if no energy is lost</li>
+</ol>
+
+<h3>Choosing between energy and suvat</h3>
+
+<table>
+    <tr><th>Use energy when</th><th>Use suvat when</th></tr>
+    <tr><td>The path is curved or the acceleration changes</td><td>The acceleration is constant</td></tr>
+    <tr><td>You need a speed, height or distance</td><td>You need a <strong>time</strong></td></tr>
+    <tr><td>There is a spring</td><td>The motion is in a straight line or a projectile</td></tr>
+</table>
+
+<h3>Power at a steady speed</h3>
+
+<p>At a steady speed the driving force equals the resistive forces, and <strong>P = Fv</strong>. Drag rises with speed, so a car needs much more power to go a little faster. If the drag is proportional to v², the power is proportional to <strong>v³</strong>.</p>
+
+<p><strong>Example.</strong> A 1200 kg car climbs a slope that rises 1 m for every 20 m along the road, at a steady 15 m s⁻¹. The resistive forces are 400 N.</p>
+
+<ol>
+    <li>Part of the weight along the slope: 1200 × 9.81 ÷ 20 = 589 N</li>
+    <li>Driving force: 589 + 400 = 989 N</li>
+    <li>Power: 989 × 15 = <strong>14.8 kW</strong></li>
+</ol>
+
+<h3>Efficiency</h3>
+
+<p><strong>Efficiency = useful energy transfer ÷ total energy input × 100%</strong>. You can use power in place of energy.</p>
+
+<p><strong>Example.</strong> A motor takes 250 W and lifts a 12 kg load at 1.4 m s⁻¹. The useful power is 12 × 9.81 × 1.4 = 165 W, so the efficiency is <strong>66%</strong>.</p>
+
+<h3>Common mistakes</h3>
+
+<ul>
+    <li>Using mass in place of weight in W = Fx. The lifting force is <strong>mg</strong>.</li>
+    <li>Forgetting to square the speed, or squaring the change in speed. <strong>v² − u²</strong> is not the same as (v − u)².</li>
+    <li>Using the full force when it acts at an angle. Use <strong>F cos θ</strong>, the part along the motion.</li>
+    <li>Saying that energy is "lost". Say where it goes: usually into internal energy of the surfaces and the air.</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+g What unit is used for the energy absorbed per kilogram of tissue? || Gray || Sievert || Becquerel || Watt
+g What unit is used for equivalent dose and effective dose? || Sievert || Gray || Becquerel || Tesla
+g Which equation gives the attenuation of X-rays? || I = I₀e^(−μx) || I = I₀(1 − e^(−μx)) || I = I₀μx || I = I₀/(μx)
+g Which kind of X-rays are used for therapy? || High-energy X-rays || Low-energy X-rays || X-rays with no energy spread || X-rays from an image intensifier
+g What does fluoroscopy show? || Moving X-ray images in real time || A slice made with ultrasound || Sites where a tracer collects || A map of hydrogen nuclei
+g What does an A-scan show? || Echo strength against time || A moving colour picture || A slice through the body || The speed of blood in a vessel
+a What is the Larmor frequency for protons in a field of 1.5 T? (f = 42.6 × 10⁶ B) || 64 MHz || 28 MHz || 43 MHz || 96 MHz
+a What is the equivalent dose when tissue absorbs 2.0 mGy of alpha radiation? (W_R = 20) || 40 mSv || 0.10 mSv || 22 mSv || 2.0 mSv
+a What is the acoustic impedance of tissue of density 1060 kg m⁻³ in which sound travels at 1540 m s⁻¹? || 1.63 × 10⁶ kg m⁻² s⁻¹ || 0.69 kg m⁻² s⁻¹ || 1.45 kg m⁻² s⁻¹ || 2.6 × 10³ kg m⁻² s⁻¹
+a Which scan gives the best image of soft tissue without ionising radiation? || MRI || CT || PET || Fluoroscopy
+a A lung receives an equivalent dose of 5.0 mSv. What is the effective dose? (W_T = 0.12) || 0.60 mSv || 42 mSv || 5.1 mSv || 0.024 mSv
+r Ultrasound of 5.0 MHz meets blood moving at 0.30 m s⁻¹ at 60° to the beam. What is the frequency shift? (c = 1500 m s⁻¹) || 1.0 kHz || 2.0 kHz || 0.50 kHz || 1.7 kHz
+r X-rays pass through 3.0 cm of tissue with μ = 0.50 cm⁻¹. What fraction gets through? || 22% || 78% || 61% || 15%
+r Why is alpha radiation most harmful when its source is inside the body? || It ionises heavily within a very short range || It passes right through the body to other people || It is made of high-frequency photons || It makes other atoms magnetic
+wg 2 State what is meant by absorbed dose and give its unit. || The energy absorbed per kilogram of tissue; Measured in grays (J kg⁻¹)
+wg 3 State what is meant by equivalent dose and effective dose. || Equivalent dose H = D × W_R allows for the type of radiation; Effective dose E = H × W_T allows for the type of tissue; Both are measured in sieverts
+wg 2 State two properties of X-rays. || They are electromagnetic waves of short wavelength (high-energy photons); They ionise atoms and pass through soft tissue more easily than bone
+wa 3 Explain what is meant by the relaxation time in MRI and why it is useful. || After the radio pulse ends, hydrogen nuclei return to their lower energy state and give out radio waves; The time this takes is the relaxation time; It differs between tissues such as fat, muscle and tumours, so it gives contrast in the image

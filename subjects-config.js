@@ -40,7 +40,7 @@
     // OCR B is Twenty First Century (J260).
     'Combined Science':    ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Computer Science':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
-    'Physics':             ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
+    'Physics':             ['AQA', 'Edexcel', 'OCR A', 'OCR B', 'Eduqas'],
     'Economics':           ['AQA', 'Edexcel A', 'Edexcel B', 'OCR'],
     'Geography':           ['AQA', 'Edexcel A', 'Edexcel', 'Eduqas A', 'Eduqas', 'OCR A', 'OCR'],
     'Politics':            ['AQA', 'Edexcel'],
@@ -89,6 +89,7 @@
   const alevelOnlyBoards = {
     'Biology':     ['Edexcel A', 'Edexcel B', 'Eduqas'],
     'Chemistry':   ['Eduqas'],
+    'Physics':     ['Eduqas'],
     'Mathematics': ['OCR B'],
     // A-level History is one OCR course (H505); at GCSE it is OCR A and OCR B.
     'History':     ['OCR'],

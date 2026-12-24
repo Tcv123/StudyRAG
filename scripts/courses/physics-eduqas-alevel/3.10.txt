@@ -1,0 +1,54 @@
+g Which equation gives the magnetic flux through a loop of area A? || Φ = BA cos θ || Φ = B ÷ (A cos θ) || Φ = BA² cos θ || Φ = B²A cos θ
+g In Φ = BA cos θ, which angle is θ? || Between the field and the normal to the loop || Between the field and the plane of the loop || Between the loop and the direction of motion || Between the current and the field
+g What is the unit of magnetic flux? || Wb || T || V || A m
+g What does Faraday's law say that the induced e.m.f. equals? || The rate of change of flux linkage || The total flux through the coil || The flux density × the current || The change in flux × the time taken
+g Which principle does Lenz's law follow from? || Conservation of energy || Conservation of charge || Conservation of momentum || Conservation of mass
+g What e.m.f. is induced in a rod of length l that moves at speed v at right angles to a field B? || Blv || Bl/v || BIl || Bv/l
+g When is no e.m.f. induced in a coil? || When the flux through it is constant || When the flux through it is falling || When the flux through it is rising || When the coil spins in a field
+g When is the e.m.f. in a rotating coil greatest? || When its plane is parallel to the field || When its plane is at right angles to the field || When the flux through it is greatest || When the coil stops for a moment
+a A 1.2 m rod moves at 5.0 m s⁻¹ at right angles to a field of 0.30 T. What e.m.f. is induced? || 1.8 V || 0.36 V || 1.5 V || 7.2 V
+a A coil of 60 turns and area 0.010 m² has its normal at 60° to a field of 0.20 T. What is the flux linkage? || 0.060 Wb || 0.10 Wb || 0.12 Wb || 0.0010 Wb
+a The speed of rotation of a coil in a field is doubled. What happens to the peak e.m.f.? || It doubles || It stays the same || It halves || It becomes four times larger
+a A north pole is pushed towards a coil. What does the near end of the coil become? || A north pole, which repels the magnet || A south pole, which attracts the magnet || A north pole, which attracts the magnet || It stays without any pole
+a The gradient of a flux linkage–time graph is −0.40 Wb s⁻¹. What is the size of the e.m.f.? || 0.40 V || 2.5 V || 0.16 V || 4.0 V
+a A magnet is dropped through a coil joined to a data logger. Why is the second pulse taller than the first? || The magnet is moving faster as it leaves || The magnet is stronger at its upper end || The coil has more turns near its bottom || The magnet slows down inside the coil
+a An aeroplane with a 60 m wingspan flies at 250 m s⁻¹ where the vertical field is 4.0 × 10⁻⁵ T. What is the e.m.f. between its wing tips? || 0.60 V || 0.010 V || 6.0 V || 1.7 V
+a Which change would not raise the e.m.f. in a rotating coil? || Using thicker wire with the same turns || Using a stronger magnetic field || Winding more turns on the coil || Using a coil of larger area
+a A flux of 3.0 mWb links every one of 400 turns. What is the flux linkage? || 1.2 Wb || 7.5 × 10⁻⁶ Wb || 0.13 Wb || 12 Wb
+a A coil is pulled out of a field in half the time. How do the e.m.f. and the total charge that flows compare? || Double the e.m.f., same charge || Double the e.m.f., double the charge || Same e.m.f., half the charge || Half the e.m.f., same charge
+a What must happen for a current, as well as an e.m.f., to be induced? || The circuit must be complete || The field must be uniform || The coil must have an iron core || The coil must have many turns
+r A magnet falls slowly through a copper pipe. Why? || Currents induced in the pipe oppose its motion || Copper is attracted to a magnet || Air is trapped in the pipe below the magnet || The pipe shields the magnet from gravity
+r A rod slides along rails 0.50 m apart at 4.0 m s⁻¹ in a field of 0.60 T. The circuit has a resistance of 2.0 Ω. What force keeps it at a steady speed? || 0.18 N || 0.36 N || 0.60 N || 1.2 N
+r A 200-turn coil of area 5.0 × 10⁻⁴ m² turns through 90° from facing a field of 0.080 T in 0.020 s. What is the mean e.m.f.? || 0.40 V || 0.80 V || 2.0 mV || 1.6 × 10⁻⁴ V
+r A square loop enters a uniform field, moves through it and leaves at a steady speed. When is there a current? || Only while it is entering and leaving || Only while it is completely inside || All the time it is moving || Only at the moment when it stops
+r A coil has a flux linkage NΦ = 0.50 cos(100t) in SI units. What is the peak e.m.f.? || 50 V || 0.50 V || 200 V || 0.0050 V
+r A coil of resistance 5.0 Ω has its flux linkage changed by 0.20 Wb. How much charge flows? || 0.040 C || 1.0 C || 25 C || It depends on the time taken
+r Two identical coils are pulled from a field at the same speed. One has a cut in it. Which needs more force? || The complete coil, as a current flows in it || The cut coil, as no current opposes it || Both the same, as they have equal e.m.f.s || Neither needs any force to move it
+wg 2 Define magnetic flux linkage. || The flux through one turn multiplied by the number of turns; NΦ = BAN cos θ, where θ is the angle between the field and the normal to the coil
+wg 2 State Lenz's law. || The direction of an induced e.m.f. is such that its effects; oppose the change that causes it
+wg 2 State two ways to make the e.m.f. from a rotating coil larger. || Rotate it faster (or use a stronger field); Use more turns or a larger area
+wa 4 A conductor of length l moves at speed v at right angles to a uniform field B. Show that the induced e.m.f. is Blv. || In a time t the conductor moves a distance vt; It sweeps out an area lvt; The flux cut is Blvt; E.m.f. = flux cut ÷ time = Blv
+wa 4 Explain, using Lenz's law and energy, why it is harder to turn a generator when it is supplying a current. || The induced current flows in a magnetic field, so forces act on the coil; By Lenz's law these forces oppose the motion that causes the current; Work must be done against these forces to keep the coil turning; This work is the source of the electrical energy, so more current needs more work
+wa 4 A coil rotates at a steady rate in a uniform magnetic field. Describe how the flux linkage and the e.m.f. change over one turn, starting with the plane of the coil at right angles to the field. || The flux linkage starts at its maximum, and the e.m.f. is zero because the flux is not changing at that moment; After a quarter turn the plane is parallel to the field, the flux linkage is zero and the e.m.f. is at its peak; After half a turn the flux linkage is a maximum in the opposite sense and the e.m.f. is zero; The e.m.f. then has a peak in the opposite direction at three quarters of a turn
+wr 6 Describe an experiment to show Faraday's law and Lenz's law with a coil, a magnet and a data logger. Explain the results you would expect. || Connect the coil to a voltage sensor and data logger; Move the magnet in slowly and then quickly: the faster movement gives a larger e.m.f., as the rate of change of flux linkage is greater; Hold the magnet still inside the coil: there is no e.m.f.; Pull it out: the e.m.f. is reversed because the flux is falling; Use a coil with more turns: the e.m.f. rises in proportion; The direction of the current always makes the coil repel the approaching magnet and attract the leaving one, which is Lenz's law
+p 3 Calculate A metal rod 0.80 m long falls so that it cuts the Earth's horizontal field of 1.9 × 10⁻⁵ T at right angles. Calculate the e.m.f. between its ends after it has fallen 5.0 m from rest. || v = √(2 × 9.81 × 5.0) = 9.9 m s⁻¹; E.m.f. = Blv = 1.9 × 10⁻⁵ × 0.80 × 9.9; = 1.5 × 10⁻⁴ V
+c Define magnetic flux. ~~ Φ = BA cos θ, where θ is the angle between the field and the normal to the area.
+c State Faraday's law. ~~ The induced e.m.f. equals the rate of change of magnetic flux linkage.
+c State Lenz's law. ~~ The direction of an induced e.m.f. opposes the change that causes it.
+c What e.m.f. is induced in a conductor moving at right angles to a field? ~~ Blv
+c Why does Lenz's law follow from conservation of energy? ~~ If the induced current helped the change, energy would come from nowhere.
+c When is the e.m.f. in a rotating coil zero? ~~ When the plane of the coil is at right angles to the field, where the flux linkage is a maximum.
+c What does the e.m.f. of a rotating coil depend on? ~~ Its position, the flux density, the area, the number of turns and the angular velocity.
+c What is the gradient of a flux linkage–time graph? ~~ The size of the induced e.m.f.
+c What is one weber? ~~ The flux through 1 m² at right angles to a field of 1 T.
+c Why does a magnet fall slowly through a copper pipe? ~~ The changing flux induces currents whose field opposes the magnet's motion.
+c What does the area under an e.m.f.–time graph give? ~~ The change in flux linkage.
+c How are flux and flux linkage different? ~~ Flux is for one turn. Flux linkage is the flux × the number of turns.
+c How is the direction of an induced current in a moving wire found? ~~ Fleming's right-hand rule, or the direction that gives a force opposing the motion.
+c Why does no current flow when a coil moves inside a uniform field without turning? ~~ The flux through it does not change.
+c How can an induced e.m.f. be doubled? ~~ Double the speed, the flux density, the area or the number of turns.
+c Why is there a force on a rod sliding on rails in a field? ~~ The induced current is in the field, so a force acts on it, opposing the motion.
+c What is the charge that flows when the flux linkage changes? ~~ Change in flux linkage ÷ resistance.
+c What happens to the e.m.f. as a magnet leaves a coil? ~~ It reverses, because the flux linkage is falling.
+c Why is a falling magnet's second pulse shorter in time? ~~ It is moving faster as it leaves the coil.
+c How much flux links a coil whose plane is parallel to the field? ~~ None, because cos 90° = 0.

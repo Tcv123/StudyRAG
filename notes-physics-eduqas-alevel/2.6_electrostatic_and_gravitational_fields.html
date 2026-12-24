@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.6 — Electrostatic and Gravitational Fields</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.6 Electrostatic and Gravitational Fields</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 2: Electricity and the Universe</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 2</strong>. You need to compare electric and gravitational fields, and use field strength, potential and potential energy for points and spheres.</p>
+
+<h2>1. Gravitational Fields</h2>
+
+<div class="definition"><strong>Gravitational field:</strong> A region of space in which a mass experiences a force due to the presence of another mass. All objects with mass create a gravitational field around them. Gravity is always attractive &mdash; there is no gravitational repulsion.</div>
+
+<h3>Newton's Law of Gravitation</h3>
+<div class="equation">F = &minus;GMm / r<sup>2</sup></div>
+<ul>
+  <li>F = gravitational force between two point masses (N)</li>
+  <li>G = gravitational constant = 6.67 &times; 10<sup>-11</sup> N m<sup>2</sup> kg<sup>-2</sup></li>
+  <li>M, m = masses of the two objects (kg)</li>
+  <li>r = distance between the centres of mass (m)</li>
+  <li>The negative sign indicates the force is attractive (directed inward)</li>
+</ul>
+<p>This is an inverse square law: doubling the distance reduces the force by a factor of four.</p>
+
+<h3>Gravitational Field Strength</h3>
+<div class="definition"><strong>Gravitational field strength (g):</strong> The gravitational force per unit mass experienced by a small test mass placed at that point. g = F/m. Units: N kg<sup>-1</sup> (equivalently, m s<sup>-2</sup>).</div>
+
+<p><strong>Radial field</strong> (point or spherical mass):</p>
+<div class="equation">g = GM / r<sup>2</sup></div>
+<p>Field strength follows an inverse square law. Field lines point radially inward towards the mass. The field is non-uniform (g decreases with distance).</p>
+
+<p><strong>Uniform field:</strong> Near the Earth's surface, g is approximately constant at 9.81 N kg<sup>-1</sup>. Field lines are parallel, equally spaced, and directed downward.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 220" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Gravitational Field Lines</text>
+  <defs>
+    <marker id="aGF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+  </defs>
+  
+  <text x="135" y="42" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="600">Radial Field (point mass)</text>
+  <circle cx="135" cy="125" r="18" fill="#1a73e8"/>
+  <text x="135" y="130" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fff" font-weight="600">M</text>
+  <line x1="135" y1="50" x2="135" y2="105" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="135" y1="200" x2="135" y2="145" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="50" y1="125" x2="115" y2="125" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="220" y1="125" x2="155" y2="125" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="75" y1="65" x2="123" y2="113" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="195" y1="65" x2="147" y2="113" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="75" y1="185" x2="123" y2="137" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="195" y1="185" x2="147" y2="137" stroke="#1a73e8" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <text x="135" y="212" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">g = GM/r&sup2; (inverse square law)</text>
+  
+  <text x="395" y="42" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="600">Uniform Field (near surface)</text>
+  <rect x="305" y="190" width="180" height="15" fill="#e8eef6" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="395" y="200" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">Earth's surface</text>
+  <line x1="325" y1="55" x2="325" y2="185" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="355" y1="55" x2="355" y2="185" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="385" y1="55" x2="385" y2="185" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="415" y1="55" x2="415" y2="185" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="445" y1="55" x2="445" y2="185" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <line x1="465" y1="55" x2="465" y2="185" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aGF)"/>
+  <text x="395" y="212" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">g &asymp; 9.81 N/kg (constant, parallel lines)</text>
+</svg>
+</div>
+
+<h3>Gravitational Potential</h3>
+<div class="definition"><strong>Gravitational potential (V<sub>g</sub>):</strong> The work done per unit mass in bringing a small test mass from infinity to that point. V<sub>g</sub> is always negative (since gravity is attractive and we define V<sub>g</sub> = 0 at infinity). Units: J kg<sup>-1</sup>.</div>
+<div class="equation">V<sub>g</sub> = &minus;GM / r</div>
+
+<p><strong>Gravitational potential energy (E<sub>p</sub>):</strong> The potential energy of a mass m at a point where the gravitational potential is V<sub>g</sub>:</p>
+<div class="equation">E<sub>p</sub> = mV<sub>g</sub> = &minus;GMm / r</div>
+
+<p><strong>The relationship between g and V<sub>g</sub>:</strong></p>
+<div class="equation">g = &minus;dV<sub>g</sub>/dr</div>
+<p>The field strength is the negative gradient of the potential. On a V<sub>g</sub>-r graph, g at any point equals the magnitude of the gradient of the tangent. Equipotential surfaces are perpendicular to field lines.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Calculate the gravitational potential and gravitational field strength at the surface of the Earth. (M<sub>E</sub> = 5.97 &times; 10<sup>24</sup> kg, R<sub>E</sub> = 6.37 &times; 10<sup>6</sup> m)<br><br>
+<strong>Solution:</strong><br>
+V<sub>g</sub> = &minus;GM/r = &minus;(6.67 &times; 10<sup>-11</sup> &times; 5.97 &times; 10<sup>24</sup>) / (6.37 &times; 10<sup>6</sup>) = <strong>&minus;6.25 &times; 10<sup>7</sup> J kg<sup>-1</sup></strong><br>
+g = GM/r<sup>2</sup> = (6.67 &times; 10<sup>-11</sup> &times; 5.97 &times; 10<sup>24</sup>) / (6.37 &times; 10<sup>6</sup>)<sup>2</sup> = <strong>9.81 N kg<sup>-1</sup></strong> (close to the standard value of 9.81)
+</div>
+
+<h2>2. Electric Fields</h2>
+
+<div class="definition"><strong>Electric field:</strong> A region of space in which a charged particle experiences a force. Electric field lines go from positive to negative charges. Like charges repel; unlike charges attract.</div>
+
+<h3>Coulomb's Law</h3>
+<div class="equation">F = kQ<sub>1</sub>Q<sub>2</sub> / r<sup>2</sup> = Q<sub>1</sub>Q<sub>2</sub> / (4&pi;&epsilon;<sub>0</sub>r<sup>2</sup>)</div>
+<ul>
+  <li>k = 1/(4&pi;&epsilon;<sub>0</sub>) = 8.99 &times; 10<sup>9</sup> N m<sup>2</sup> C<sup>-2</sup></li>
+  <li>&epsilon;<sub>0</sub> = permittivity of free space = 8.85 &times; 10<sup>-12</sup> F m<sup>-1</sup></li>
+  <li>F is positive (repulsion) for like charges, negative (attraction) for unlike charges</li>
+</ul>
+
+<h3>Electric Field Strength</h3>
+<div class="definition"><strong>Electric field strength (E):</strong> The force per unit positive charge at a point. E = F/Q. Units: N C<sup>-1</sup> or V m<sup>-1</sup>.</div>
+
+<p><strong>Radial field</strong> (point charge):</p>
+<div class="equation">E = kQ / r<sup>2</sup> = Q / (4&pi;&epsilon;<sub>0</sub>r<sup>2</sup>)</div>
+
+<p><strong>Uniform field</strong> (between parallel plates):</p>
+<div class="equation">E = V / d</div>
+<p>where V = potential difference between the plates and d = plate separation. The field is uniform (constant E) between the plates, and field lines are straight, parallel, and equally spaced from + plate to &minus; plate.</p>
+
+<h3>Electric Potential</h3>
+<div class="definition"><strong>Electric potential (V<sub>e</sub>):</strong> The work done per unit positive charge in bringing a small positive test charge from infinity to that point. Units: V (or J C<sup>-1</sup>).</div>
+<div class="equation">V<sub>e</sub> = kQ / r = Q / (4&pi;&epsilon;<sub>0</sub>r)</div>
+<p>V<sub>e</sub> is positive near a positive charge and negative near a negative charge. The relationship E = &minus;dV<sub>e</sub>/dr applies (field strength is the negative potential gradient).</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 520 220" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="260" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Electric Field Lines</text>
+  <defs>
+    <marker id="aEF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker>
+  </defs>
+  
+  <text x="135" y="42" text-anchor="middle" font-family="system-ui" font-size="11" fill="#DC2626" font-weight="600">Radial (+Q)</text>
+  <circle cx="135" cy="125" r="18" fill="#DC2626"/>
+  <text x="135" y="130" text-anchor="middle" font-family="system-ui" font-size="10" fill="#fff" font-weight="600">+Q</text>
+  <line x1="135" y1="105" x2="135" y2="50" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="135" y1="145" x2="135" y2="200" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="115" y1="125" x2="50" y2="125" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="155" y1="125" x2="220" y2="125" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="123" y1="113" x2="75" y2="65" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="147" y1="113" x2="195" y2="65" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="123" y1="137" x2="75" y2="185" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="147" y1="137" x2="195" y2="185" stroke="#DC2626" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <text x="135" y="212" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">Lines radiate outward from +</text>
+  
+  <text x="395" y="42" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a73e8" font-weight="600">Uniform (parallel plates)</text>
+  <rect x="310" y="55" width="8" height="150" fill="#DC2626" opacity="0.7"/>
+  <text x="306" y="135" text-anchor="end" font-family="system-ui" font-size="12" fill="#DC2626" font-weight="600">+</text>
+  <rect x="472" y="55" width="8" height="150" fill="#1a73e8" opacity="0.7"/>
+  <text x="490" y="135" font-family="system-ui" font-size="12" fill="#1a73e8" font-weight="600">&minus;</text>
+  <line x1="322" y1="80" x2="468" y2="80" stroke="#D97706" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="322" y1="110" x2="468" y2="110" stroke="#D97706" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="322" y1="140" x2="468" y2="140" stroke="#D97706" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <line x1="322" y1="170" x2="468" y2="170" stroke="#D97706" stroke-width="1.5" marker-end="url(#aEF)"/>
+  <text x="395" y="212" text-anchor="middle" font-family="system-ui" font-size="9" fill="#64748b">E = V/d (uniform, constant)</text>
+</svg>
+</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A proton (charge +1.60 &times; 10<sup>-19</sup> C) is placed between two parallel plates separated by 2.0 cm with a PD of 500 V across them. Calculate (a) the electric field strength, (b) the force on the proton, (c) the acceleration of the proton. (m<sub>p</sub> = 1.67 &times; 10<sup>-27</sup> kg)<br><br>
+<strong>Solution:</strong><br>
+(a) E = V/d = 500 / 0.020 = <strong>25000 V m<sup>-1</sup></strong> = 2.5 &times; 10<sup>4</sup> N C<sup>-1</sup><br>
+(b) F = EQ = 25000 &times; 1.60 &times; 10<sup>-19</sup> = <strong>4.0 &times; 10<sup>-15</sup> N</strong><br>
+(c) a = F/m = 4.0 &times; 10<sup>-15</sup> / 1.67 &times; 10<sup>-27</sup> = <strong>2.4 &times; 10<sup>12</sup> m s<sup>-2</sup></strong><br>
+This enormous acceleration illustrates why electric fields are so effective at accelerating charged particles.
+</div>
+
+<h3>Comparison: Gravitational and Electric Fields</h3>
+<table>
+  <tr><th>Property</th><th>Gravitational</th><th>Electric</th></tr>
+  <tr><td>Source</td><td>Mass</td><td>Charge</td></tr>
+  <tr><td>Force law</td><td>F = &minus;GMm/r<sup>2</sup></td><td>F = kQ<sub>1</sub>Q<sub>2</sub>/r<sup>2</sup></td></tr>
+  <tr><td>Nature</td><td>Always attractive</td><td>Attractive or repulsive</td></tr>
+  <tr><td>Field strength</td><td>g = GM/r<sup>2</sup> (N kg<sup>-1</sup>)</td><td>E = kQ/r<sup>2</sup> (N C<sup>-1</sup>)</td></tr>
+  <tr><td>Potential</td><td>V = &minus;GM/r (always negative)</td><td>V = kQ/r (can be + or &minus;)</td></tr>
+  <tr><td>Field strength &harr; potential</td><td>g = &minus;dV/dr</td><td>E = &minus;dV/dr</td></tr>
+  <tr><td>Relative strength</td><td>Very weak</td><td>Very strong (~10<sup>36</sup> times stronger)</td></tr>
+  <tr><td>Shielding</td><td>Cannot be shielded</td><td>Can be shielded (Faraday cage)</td></tr>
+</table>
+
+<div class="exam-tip">Potential is a scalar &mdash; add algebraically with sign. Field strength is a vector &mdash; add using vector rules. When finding the resultant potential at a point due to multiple charges, just add the values (with signs). For field strength, you must resolve into components and add as vectors. A common exam question asks you to find the point where the resultant field is zero between two charges.</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Two point charges, Q<sub>1</sub> = +4.0 nC and Q<sub>2</sub> = &minus;2.0 nC, are separated by 0.30 m. Find the point along the line between them where the electric potential is zero.<br><br>
+<strong>Solution:</strong><br>
+Let the point be at distance x from Q<sub>1</sub> and (0.30 &minus; x) from Q<sub>2</sub>.<br>
+V = kQ<sub>1</sub>/x + kQ<sub>2</sub>/(0.30 &minus; x) = 0<br>
+Q<sub>1</sub>/x = &minus;Q<sub>2</sub>/(0.30 &minus; x)<br>
+4.0/x = 2.0/(0.30 &minus; x)<br>
+4.0(0.30 &minus; x) = 2.0x<br>
+1.2 &minus; 4.0x = 2.0x<br>
+1.2 = 6.0x<br>
+x = <strong>0.20 m</strong> from Q<sub>1</sub> (and 0.10 m from Q<sub>2</sub>)
+</div>
+
+<h3>The full comparison</h3>
+
+<table>
+    <tr><th>Quantity</th><th>Electric field</th><th>Gravitational field</th></tr>
+    <tr><td><strong>Field strength is</strong></td><td>Force per unit positive charge</td><td>Force per unit mass</td></tr>
+    <tr><td><strong>Force between two points</strong></td><td>F = Q₁Q₂/(4πε₀r²)</td><td>F = GM₁M₂/r²</td></tr>
+    <tr><td><strong>Direction</strong></td><td>Attractive or repulsive</td><td>Attractive only</td></tr>
+    <tr><td><strong>Field strength</strong></td><td>E = Q/(4πε₀r²)</td><td>g = GM/r²</td></tr>
+    <tr><td><strong>Potential</strong></td><td>V = Q/(4πε₀r)</td><td>V = −GM/r</td></tr>
+    <tr><td><strong>Potential energy</strong></td><td>Q₁Q₂/(4πε₀r)</td><td>−GM₁M₂/r</td></tr>
+    <tr><td><strong>Change in potential energy</strong></td><td>qΔV</td><td>mΔV</td></tr>
+</table>
+
+<p>You may use 1/(4πε₀) ≈ 9 × 10⁹ F⁻¹ m.</p>
+
+<p>In both, the <strong>field strength is minus the gradient</strong> of the graph of potential against distance.</p>
+
+<h3>Fields from more than one source</h3>
+
+<ul>
+    <li><strong>Field strength is a vector.</strong> Find the field from each charge or mass, then add them as vectors. If they are at right angles, use Pythagoras.</li>
+    <li><strong>Potential is a scalar.</strong> Just add the numbers, with their signs.</li>
+</ul>
+
+<p><strong>Example.</strong> Charges of +2.0 nC and −2.0 nC are 0.20 m apart. At the mid-point:</p>
+
+<ul>
+    <li>V = 9 × 10⁹ × (2.0 × 10⁻⁹ − 2.0 × 10⁻⁹) ÷ 0.10 = <strong>0</strong></li>
+    <li>E = 2 × 9 × 10⁹ × 2.0 × 10⁻⁹ ÷ 0.10² = <strong>3600 N C⁻¹</strong>, pointing towards the negative charge.</li>
+</ul>
+
+<div class="exam-tip">A zero potential does not mean a zero field, as this example shows.</div>
+
+<h3>Field lines and equipotentials</h3>
+
+<ul>
+    <li><strong>Field lines</strong> show the direction of the force on a positive charge or on a mass. For a positive point charge they point outwards.</li>
+    <li>An <strong>equipotential surface</strong> joins points of equal potential. No work is done moving along one.</li>
+    <li>They are always at <strong>right angles</strong> to field lines. Around a point charge or a planet they are spheres.</li>
+    <li>Outside a sphere, the gravitational field is the same as if all its mass were at the <strong>centre</strong>.</li>
+</ul>
+
+<p>Near the Earth's surface g hardly changes, so ΔU = <strong>mgΔh</strong>.</p>
+
+</div>
+</body>
+</html>

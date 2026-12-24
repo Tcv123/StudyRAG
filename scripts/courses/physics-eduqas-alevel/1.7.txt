@@ -1,0 +1,6 @@
+r The rms speed of the molecules of a gas at 20 °C is 500 m s⁻¹. What is it at 200 °C? || 635 m s⁻¹ || 807 m s⁻¹ || 1580 m s⁻¹ || 500 m s⁻¹
+wg 2 State what is meant by the Avogadro constant and the mole. || The Avogadro constant is the number of particles in one mole, 6.02 × 10²³ mol⁻¹; A mole is the amount of substance that contains that number of particles
+wg 3 State three assumptions of the kinetic theory of an ideal gas. || The molecules are in random motion with a range of speeds; The volume of the molecules is negligible compared with the volume of the gas; Collisions are elastic and there are no forces between molecules except in collisions
+c How is molar mass linked to relative molecular mass? ~~ M = Mr/1000 kg mol⁻¹
+c What links the gas constant and the Boltzmann constant? ~~ k = R/N_A
+c Write the kinetic theory pressure equation using density. ~~ p = ⅓ρc², where c² is the mean square speed.

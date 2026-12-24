@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.9 — Magnetic Fields</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.9 Magnetic Fields</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3: Light, Nuclei and Options</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 3</strong>. You need the forces on currents and moving charges, the fields made by wires and solenoids, the Hall voltage, and three kinds of particle accelerator.</p>
+
+<h3>Force on a Current-Carrying Conductor</h3>
+<div class="equation">F = BIL sin&theta;</div>
+<ul>
+  <li>F = force on the conductor (N)</li>
+  <li>B = magnetic flux density (T)</li>
+  <li>I = current through the conductor (A)</li>
+  <li>L = length of conductor in the field (m)</li>
+  <li>&theta; = angle between the current direction and the magnetic field direction</li>
+  <li>Maximum force when &theta; = 90&deg; (I perpendicular to B). Zero force when &theta; = 0&deg; (I parallel to B).</li>
+</ul>
+<p>Direction given by <strong>Fleming's left-hand rule</strong>: thuMb = Motion (force), First finger = Field (B), seCond finger = Current (I).</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 440 240" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="220" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Magnetic Field Around a Current-Carrying Wire</text>
+  <circle cx="180" cy="130" r="14" fill="#1a1a2e"/>
+  <circle cx="180" cy="130" r="4" fill="#16A34A"/>
+  <text x="180" y="108" text-anchor="middle" font-family="system-ui" font-size="9" fill="#16A34A" font-weight="600">I (out of page)</text>
+  <circle cx="180" cy="130" r="30" fill="none" stroke="#1a73e8" stroke-width="1.2"/>
+  <circle cx="180" cy="130" r="50" fill="none" stroke="#1a73e8" stroke-width="1"/>
+  <circle cx="180" cy="130" r="70" fill="none" stroke="#1a73e8" stroke-width="0.8"/>
+  <circle cx="180" cy="130" r="90" fill="none" stroke="#1a73e8" stroke-width="0.6"/>
+  <polygon points="210,128 210,132 214,130" fill="#1a73e8"/>
+  <polygon points="230,128 230,132 234,130" fill="#1a73e8"/>
+  <polygon points="250,128 250,132 254,130" fill="#1a73e8"/>
+  <polygon points="270,128 270,132 274,130" fill="#1a73e8"/>
+  <circle cx="370" cy="130" r="14" fill="#1a1a2e"/>
+  <line x1="363" y1="123" x2="377" y2="137" stroke="#DC2626" stroke-width="2"/>
+  <line x1="377" y1="123" x2="363" y2="137" stroke="#DC2626" stroke-width="2"/>
+  <text x="370" y="108" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626" font-weight="600">I (into page)</text>
+  <text x="220" y="228" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">Right-hand grip rule: thumb = current direction, fingers curl in field direction</text>
+</svg>
+</div>
+
+<h3>When the wire is at an angle</h3>
+
+<p><strong>F = BIl sin θ</strong>, where θ is the angle between the wire and the field. The force is greatest at 90° and <strong>zero</strong> when the wire is parallel to the field.</p>
+
+<h3>Force on a Moving Charge</h3>
+<div class="equation">F = BQv sin&theta;</div>
+<p>A charged particle moving perpendicular to a uniform magnetic field follows a circular path (the magnetic force provides the centripetal force, always perpendicular to velocity):</p>
+<div class="equation">BQv = mv<sup>2</sup>/r &nbsp; &rArr; &nbsp; r = mv / (BQ)</div>
+<p>The radius of the circular path increases with speed or mass, and decreases with stronger field or larger charge. The magnetic force does no work (F is always perpendicular to v), so the speed and KE remain constant.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> An electron (m = 9.11 &times; 10<sup>-31</sup> kg, q = 1.60 &times; 10<sup>-19</sup> C) moves at 2.0 &times; 10<sup>7</sup> m s<sup>-1</sup> perpendicular to a magnetic field of 0.10 T. Calculate the radius of its circular path.<br><br>
+<strong>Solution:</strong><br>
+r = mv/(BQ) = (9.11 &times; 10<sup>-31</sup> &times; 2.0 &times; 10<sup>7</sup>) / (0.10 &times; 1.60 &times; 10<sup>-19</sup>)<br>
+r = (1.822 &times; 10<sup>-23</sup>) / (1.60 &times; 10<sup>-20</sup>) = <strong>1.14 &times; 10<sup>-3</sup> m</strong> (1.1 mm)
+</div>
+
+<h3>Circular motion in a magnetic field</h3>
+
+<p>The force is always at right angles to the velocity, so it is a centripetal force: Bqv = mv²/r.</p>
+
+<ul>
+    <li>Radius: <strong>r = mv/(Bq)</strong>. Faster or heavier particles move in larger circles.</li>
+    <li>Period: <strong>T = 2πm/(Bq)</strong>. It does not depend on the speed.</li>
+</ul>
+
+<h2>1. The Hall voltage</h2>
+
+<ol>
+    <li>A current flows through a thin slice of conductor in a magnetic field at right angles to it.</li>
+    <li>The moving charges feel a force Bqv and collect on <strong>one side</strong> of the slice.</li>
+    <li>This makes an electric field across the slice, which pushes back on other charges.</li>
+    <li>They balance when <strong>Eq = Bqv</strong>. With E = V/d, the <strong>Hall voltage</strong> is V = Bvd.</li>
+    <li>Put v = I/(nAq). For a constant current, the Hall voltage is <strong>proportional to B</strong>.</li>
+</ol>
+
+<p>A <strong>Hall probe</strong> uses this to measure magnetic flux density. It works best with a semiconductor. Semiconductors have a small n, so the drift velocity and the voltage are larger.</p>
+
+<div class="exam-tip">The slice must be at right angles to the field. Turn the probe until its reading is greatest.</div>
+
+<h2>2. Magnetic fields made by currents</h2>
+
+<table>
+    <tr><th>Source</th><th>Shape of the field</th><th>Equation</th></tr>
+    <tr><td><strong>Long straight wire</strong></td><td>Circles round the wire</td><td>B = μ₀I/(2πa)</td></tr>
+    <tr><td><strong>Long solenoid</strong></td><td>Uniform inside, like a bar magnet outside</td><td>B = μ₀nI</td></tr>
+</table>
+
+<ul>
+    <li>a is the distance from the wire, and n is the number of turns <strong>per metre</strong>.</li>
+    <li>Use the <strong>right-hand grip rule</strong> for directions. For a wire, the thumb shows the current and the fingers show the field.</li>
+    <li>An <strong>iron core</strong> makes the field of a solenoid hundreds of times stronger, because the iron becomes magnetised.</li>
+</ul>
+
+<h3>Magnetic Field Patterns</h3>
+<ul>
+  <li><strong>Long straight wire:</strong> Concentric circles centred on the wire. Direction given by the right-hand grip rule.</li>
+  <li><strong>Solenoid:</strong> Uniform field inside (parallel field lines), similar to a bar magnet outside. Field strength inside: B = &mu;<sub>0</sub>nI, where n is the number of turns per unit length.</li>
+</ul>
+
+<div class="equation">B = &mu;<sub>0</sub>nI &nbsp;&nbsp; (inside a solenoid)</div>
+
+
+<div style="margin:20px auto; text-align:center;">
+<svg viewBox="0 0 540 270" style="max-width:600px; width:100%; height:auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <style>text { font-family: system-ui, sans-serif; fill: #1a1a2e; }</style>
+  <text x="270" y="22" text-anchor="middle" font-size="14" font-weight="bold">Magnetic Field Patterns</text>
+
+  
+  <text x="130" y="48" text-anchor="middle" font-size="11" font-weight="bold" fill="#1a73e8">Wire (current into page)</text>
+  
+  <circle cx="130" cy="140" r="8" fill="#1a1a2e" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="125" y1="135" x2="135" y2="145" stroke="white" stroke-width="1.5"/>
+  <line x1="135" y1="135" x2="125" y2="145" stroke="white" stroke-width="1.5"/>
+  
+  <circle cx="130" cy="140" r="30" fill="none" stroke="#1a73e8" stroke-width="1.2"/>
+  <circle cx="130" cy="140" r="55" fill="none" stroke="#1a73e8" stroke-width="1"/>
+  <circle cx="130" cy="140" r="80" fill="none" stroke="#1a73e8" stroke-width="0.8"/>
+  
+  <polygon points="130,110 125,116 135,116" fill="#1a73e8" transform="rotate(15,130,140)"/>
+  <polygon points="130,85 125,91 135,91" fill="#1a73e8" transform="rotate(15,130,140)"/>
+  <text x="130" y="240" text-anchor="middle" font-size="9" fill="#555">Right-hand grip rule:</text>
+  <text x="130" y="253" text-anchor="middle" font-size="9" fill="#555">thumb = current, fingers = field</text>
+
+  
+  <text x="390" y="48" text-anchor="middle" font-size="11" font-weight="bold" fill="#16A34A">Solenoid</text>
+  
+  <rect x="310" y="90" width="160" height="100" fill="none" stroke="#888" stroke-width="1.5" rx="5"/>
+  
+  <ellipse cx="330" cy="140" rx="6" ry="50" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <ellipse cx="360" cy="140" rx="6" ry="50" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <ellipse cx="390" cy="140" rx="6" ry="50" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <ellipse cx="420" cy="140" rx="6" ry="50" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  <ellipse cx="450" cy="140" rx="6" ry="50" fill="none" stroke="#D97706" stroke-width="1.5"/>
+  
+  <line x1="315" y1="120" x2="465" y2="120" stroke="#16A34A" stroke-width="1.5"/>
+  <polygon points="465,120 458,116 458,124" fill="#16A34A"/>
+  <line x1="315" y1="140" x2="465" y2="140" stroke="#16A34A" stroke-width="1.5"/>
+  <polygon points="465,140 458,136 458,144" fill="#16A34A"/>
+  <line x1="315" y1="160" x2="465" y2="160" stroke="#16A34A" stroke-width="1.5"/>
+  <polygon points="465,160 458,156 458,164" fill="#16A34A"/>
+  
+  <text x="300" y="145" text-anchor="end" font-size="14" fill="#DC2626" font-weight="bold">S</text>
+  <text x="480" y="145" font-size="14" fill="#1a73e8" font-weight="bold">N</text>
+  <text x="390" y="240" text-anchor="middle" font-size="9" fill="#555">Uniform field inside, like a bar magnet outside</text>
+  <text x="390" y="255" text-anchor="middle" font-size="9" fill="#555">B = mu0 n I</text>
+</svg>
+</div>
+
+<p>where &mu;<sub>0</sub> is the permeability of free space (4&pi; &times; 10<sup>&minus;7</sup> T m A<sup>&minus;1</sup>).</p>
+
+<h3>Force between two parallel wires</h3>
+
+<p>Each wire lies in the magnetic field of the other, so each feels a force.</p>
+
+<ul>
+    <li>Currents in the <strong>same</strong> direction: the wires <strong>attract</strong>.</li>
+    <li>Currents in <strong>opposite</strong> directions: the wires <strong>repel</strong>.</li>
+</ul>
+
+<p>Force per metre = μ₀I₁I₂/(2πa).</p>
+
+<h2>3. Beams in electric and magnetic fields</h2>
+
+<table>
+    <tr><th></th><th>Uniform electric field</th><th>Uniform magnetic field</th></tr>
+    <tr><td><strong>Force</strong></td><td>F = Eq, along the field</td><td>F = Bqv, at right angles to B and v</td></tr>
+    <tr><td><strong>Path</strong></td><td>Parabola</td><td>Circle</td></tr>
+    <tr><td><strong>Speed</strong></td><td>Changes</td><td>Stays the same</td></tr>
+</table>
+
+<p>If both fields act and the forces cancel, Eq = Bqv. Then only particles with <strong>v = E/B</strong> go straight through.</p>
+
+<h2>4. Particle accelerators</h2>
+
+<table>
+    <tr><th>Accelerator</th><th>How it works</th></tr>
+    <tr><td><strong>Linear accelerator</strong></td><td>Particles pass through a line of tubes joined to an alternating supply. They speed up in each <strong>gap</strong>. Inside a tube there is no field, so they drift at constant speed. The tubes get <strong>longer</strong>, so that the particles spend the same time in each.</td></tr>
+    <tr><td><strong>Cyclotron</strong></td><td>A magnetic field bends particles in half circles inside two hollow D-shaped electrodes. An alternating p.d. speeds them up at each crossing. They spiral outwards.</td></tr>
+    <tr><td><strong>Synchrotron</strong></td><td>Particles go round a ring of <strong>fixed radius</strong>. The magnetic field and the frequency both <strong>rise</strong> as the particles get faster.</td></tr>
+</table>
+
+<ul>
+    <li>Cyclotron frequency: <strong>f = Bq/(2πm)</strong>. It is constant because the period does not depend on speed.</li>
+    <li>Near the speed of light the mass rises, so particles get out of step in a cyclotron. A synchrotron solves this.</li>
+    <li>In each gap a particle gains kinetic energy <strong>qV</strong>.</li>
+</ul>
+
+<div class="exam-tip">Electric fields speed the particles up. Magnetic fields only <strong>bend</strong> them, because the magnetic force does no work.</div>
+
+<h2>5. Practical work: Force on a Current-Carrying Wire</h2>
+
+<svg viewBox="0 0 560 300" style="max-width:600px; display:block; margin:16px auto; background:#f8fafc; border:1px solid #cbd5e1; border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="rp10arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker>
+    <marker id="rp10arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker>
+    <marker id="rp10arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker>
+  </defs>
+  <text x="280" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Force on a Current-Carrying Wire</text>
+  
+  <rect x="150" y="200" width="200" height="15" rx="3" fill="#e2e8f0" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="170" y="215" width="160" height="40" rx="6" fill="#e8f0fe" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="250" y="238" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">Top-Pan Balance</text>
+  
+  <rect x="200" y="130" width="15" height="70" rx="3" fill="#d1d5db" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="207" y="180" text-anchor="middle" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="700">N</text>
+  <rect x="285" y="130" width="15" height="70" rx="3" fill="#d1d5db" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="293" y="180" text-anchor="middle" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="700">S</text>
+  <rect x="200" y="120" width="100" height="15" rx="3" fill="#d1d5db" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="250" y="115" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Magnet (on balance)</text>
+  
+  <line x1="100" y1="170" x2="420" y2="170" stroke="#DC2626" stroke-width="3"/>
+  <line x1="100" y1="150" x2="160" y2="150" stroke="#DC2626" stroke-width="1" marker-end="url(#rp10arrR)"/>
+  <text x="130" y="145" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">I (current)</text>
+  <text x="250" y="195" text-anchor="middle" font-family="system-ui" font-size="9" fill="#DC2626">Stiff copper wire (length L)</text>
+  
+  <line x1="100" y1="170" x2="100" y2="70" stroke="#DC2626" stroke-width="2"/>
+  <line x1="420" y1="170" x2="420" y2="70" stroke="#DC2626" stroke-width="2"/>
+  <rect x="70" y="60" width="380" height="10" rx="2" fill="#94a3b8" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="250" y="55" text-anchor="middle" font-family="system-ui" font-size="9" fill="#1a1a2e">Rigid frame (clamped above)</text>
+  
+  <circle cx="60" cy="70" r="15" fill="#fff" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="60" y="74" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a73e8" font-weight="700">A</text>
+  <line x1="60" y1="85" x2="60" y2="110" stroke="#1a1a2e" stroke-width="1.5"/>
+  <rect x="25" y="110" width="70" height="30" rx="5" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1"/>
+  <text x="60" y="129" text-anchor="middle" font-family="system-ui" font-size="8" fill="#1a73e8">Variable DC</text>
+  <line x1="95" y1="125" x2="420" y2="125" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="420" y1="125" x2="420" y2="70" stroke="#1a1a2e" stroke-width="1"/>
+  
+  <line x1="250" y1="200" x2="250" y2="270" stroke="#D97706" stroke-width="2" marker-end="url(#rp10arrO)"/>
+  <text x="320" y="270" text-anchor="middle" font-family="system-ui" font-size="10" fill="#D97706" font-weight="600">F = BIL (on balance)</text>
+</svg>
+
+<h3>Apparatus</h3>
+<p>Strong horseshoe magnet, stiff copper wire (known length L), top-pan balance (0.01 g), variable DC power supply, ammeter, retort stand and clamps, connecting leads.</p>
+
+<h3>Method</h3>
+<ol>
+  <li>Place the magnet on the top-pan balance. Zero (tare) the balance.</li>
+  <li>Clamp a rigid wire frame so the horizontal section sits in the gap between the poles, perpendicular to B.</li>
+  <li>Set a current I and read the apparent mass change &Delta;m. Calculate force: F = &Delta;m &times; g.</li>
+  <li>Vary current in steps. Record &Delta;m and F at each current.</li>
+  <li>Plot F vs I. Gradient = BL, so B = gradient/L.</li>
+</ol>
+
+<h3>Safety</h3>
+<ul>
+  <li>Keep currents moderate to avoid overheating. Switch off between readings.</li>
+  <li>Strong magnets can pinch fingers. Keep magnets away from electronic devices.</li>
+</ul>
+
+<h3>Sources of Error &amp; Improvements</h3>
+<table>
+<tr><th>Source of Error</th><th>Type</th><th>Improvement</th></tr>
+<tr><td>Wire not perpendicular to B</td><td>Systematic</td><td>Align carefully with a set square</td></tr>
+<tr><td>Non-uniform field</td><td>Systematic</td><td>Keep wire centred in the gap; use a strong magnet</td></tr>
+<tr><td>Balance fluctuations</td><td>Random</td><td>Shield from draughts; average readings</td></tr>
+<tr><td>Connecting leads exert forces</td><td>Systematic</td><td>Arrange leads symmetrically away from magnet</td></tr>
+</table>
+
+<div class="exam-tip">The balance method uses Newton's third law: the force on the wire (F = BIL) produces an equal and opposite reaction force on the magnet, detected by the balance. If the wire is pushed up, the magnet is pushed down, increasing the balance reading.</div>
+
+
+
+
+
+<div style="background:#f0f7ff; border:2px solid #1a73e8; border-radius:12px; padding:24px; margin:32px 0;">
+
+</div>
+
+<h2>6. Practical work: field with a Hall probe</h2>
+
+<ol>
+    <li>Fix a long wire or a solenoid and pass a steady current through it.</li>
+    <li>Set the probe to zero with the current switched off.</li>
+    <li>Hold the probe at right angles to the field and take readings at measured distances.</li>
+    <li>For a wire, plot B against 1/a. For a solenoid, plot B against I. Each is a straight line through the origin.</li>
+</ol>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+g What does the gradient of a graph of maximum kinetic energy against frequency show? || The Planck constant || The work function || The threshold frequency || The speed of light
+c What does the photon model say about the momentum of light? ~~ A photon has momentum p = h/λ.
+c Why does light push harder on a mirror than on a black surface? ~~ The photons bounce back, so their momentum change is twice as large.
+c What does electron diffraction show? ~~ That particles have wave properties.
+c How can h be found with LEDs? ~~ Measure the p.d. at which each LED just lights. Plot eV against 1/λ. The gradient is hc.

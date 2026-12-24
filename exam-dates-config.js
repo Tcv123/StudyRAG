@@ -454,6 +454,12 @@ const EXAM_DATES = {
     { paper: 'Component 2 — Drama', date: '2027-05-20', time: 'AM', duration: '2h' },
     { paper: 'Component 3 — Unseen Texts', date: '2027-05-28', time: 'AM', duration: '2h' },
   ],
+  // Eduqas A-level Physics A420, from Eduqas's final summer 2027 timetable.
+  'Physics_Eduqas|alevel': [
+    { paper: 'Component 1 — Newtonian Physics', date: '2027-05-21', time: 'AM', duration: '2h 15m' },
+    { paper: 'Component 2 — Electricity and the Universe', date: '2027-05-27', time: 'PM', duration: '2h' },
+    { paper: 'Component 3 — Light, Nuclei and Options', date: '2027-06-08', time: 'AM', duration: '2h 15m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

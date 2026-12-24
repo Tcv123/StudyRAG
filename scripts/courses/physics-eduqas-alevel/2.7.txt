@@ -1,0 +1,69 @@
+g What is a black body? || A body that absorbs all the radiation that falls on it || A body that reflects all the radiation that falls on it || A body that gives out no radiation of its own || A body with a temperature of absolute zero
+g What causes the continuous spectrum of a star? || Its dense surface || Its thin atmosphere || Dust between the stars || The Earth's atmosphere
+g What causes the dark lines in a star's spectrum? || Absorption by atoms in the star's atmosphere || Gaps in the light from the star's core || Absorption by atoms in the telescope || Sunspots on the star's surface
+g Which equation is Wien's displacement law? || λmax = W/T || λmax = WT || λmax = σT⁴ || λmax = W/T⁴
+g Which equation is Stefan's law for a star of surface area A? || P = AσT⁴ || P = σT⁴/A || P = AσT || P = AσT²
+g What is the luminosity of a star? || The total power it radiates || The power that reaches each m² on Earth || Its peak wavelength || Its surface temperature
+g What is multiwavelength astronomy? || Studying a region of space at many wavelengths || Using many telescopes at one wavelength || Studying only the visible light of stars || Measuring the wavelength of one spectral line
+g Which equation links intensity I and luminosity P at distance R? || I = P/(4πR²) || I = P/(πR²) || I = 4πR²P || I = P/(4πR)
+g How do you change a temperature in °C to kelvin? || Add 273.15 || Subtract 273.15 || Multiply by 273.15 || Divide by 273.15
+g What can the dark lines in a star's spectrum tell us? || Which elements are in its atmosphere || How far away the star is || How old the universe is || The mass of the star's core
+a The surface temperature of a star is 10 000 K. What is its peak wavelength? (W = 2.90 × 10⁻³ m K) || 290 nm || 29 nm || 2900 nm || 345 nm
+a Star X looks blue and star Y looks red. What does this show? || X has a hotter surface || Y has a hotter surface || X is closer to Earth || Y is a smaller star
+a The distance to a star is three times that of another star of the same luminosity. How does its intensity compare? || One ninth as great || One third as great || Three times as great || One sixth as great
+a A star of luminosity 4.0 × 10²⁶ W is 1.0 × 10¹⁷ m away. What is the intensity at Earth? || 3.2 × 10⁻⁹ W m⁻² || 4.0 × 10⁻⁸ W m⁻² || 3.2 × 10⁸ W m⁻² || 1.3 × 10⁻⁸ W m⁻²
+a A star's temperature stays the same while its radius doubles. What happens to its luminosity? || It becomes four times larger || It becomes twice as large || It stays the same || It becomes sixteen times larger
+a What happens to a black body's spectrum as it gets hotter? || The peak rises and moves to shorter wavelengths || The peak rises and moves to longer wavelengths || The peak falls and moves to shorter wavelengths || The peak rises but its wavelength is unchanged
+r A star has a peak wavelength of 725 nm and radius 7.0 × 10⁹ m. What is its luminosity? (W = 2.90 × 10⁻³ m K, σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴) || 8.9 × 10²⁷ W || 2.2 × 10²⁷ W || 1.4 × 10¹³ W || 8.9 × 10²⁴ W
+r Two stars have the same luminosity. Star P is twice as hot as star Q. What is the ratio of their radii, P to Q? || 1 : 4 || 1 : 2 || 4 : 1 || 1 : 16
+r Which region would X-ray images show best? || Very hot gas near a black hole || Cold dust clouds between stars || Cool hydrogen gas in spiral arms || Planets that reflect starlight
+r Why are infrared images useful for studying places where stars form? || Infrared passes through dust that blocks visible light || Infrared is given out only by newly formed stars || Infrared is stopped less by the Earth's atmosphere than light || Infrared has a shorter wavelength, so images are sharper
+r A star's intensity at Earth and its peak wavelength are known. What else is needed to find its radius? || Its distance from Earth || Its mass || Its age || Its chemical make-up
+r The Sun gives 1370 W m⁻² at the Earth, 1.5 × 10¹¹ m away. What is its luminosity? || 3.9 × 10²⁶ W || 9.7 × 10²⁵ W || 2.6 × 10¹⁵ W || 1.5 × 10²⁷ W
+r A black body cools from 6000 K to 3000 K. What happens to the total power and the peak wavelength? || Power falls to 1/16, wavelength doubles || Power falls to 1/2, wavelength doubles || Power falls to 1/16, wavelength halves || Power falls to 1/4, wavelength doubles
+wg 2 State Stefan's law, giving the meaning of each symbol. || P = AσT⁴, where P is the total power radiated and A is the surface area; T is the absolute temperature and σ is the Stefan constant
+wg 2 State what is meant by a black body. || A body that absorbs all the electromagnetic radiation that falls on it; It is also the best possible emitter at any wavelength for its temperature
+wg 2 State the two parts of a star's spectrum and where each is formed. || A continuous emission spectrum from the dense surface; A line absorption spectrum from the thin atmosphere
+wa 4 Explain how dark lines are formed in the spectrum of a star and what they show. || Light with a continuous spectrum leaves the surface and passes through the cooler atmosphere; Atoms there absorb photons whose energy equals the gap between two energy levels; The atoms give out photons again, but in all directions, so less of that wavelength reaches us; The wavelengths match those of known elements, so they show what is in the atmosphere
+wr 6 Astronomers measure the spectrum of a star and the intensity of its radiation at Earth. The distance to the star is known. Explain how they find its temperature, luminosity and radius. || Plot intensity against wavelength and read off the peak wavelength; Find the temperature from Wien's law, T = W ÷ λmax; Find the total intensity I at Earth, corrected for the atmosphere or measured from space; Find the luminosity from the inverse square law, P = 4πd²I; Rearrange Stefan's law, A = P ÷ (σT⁴); Radius from A = 4πr², treating the star as a spherical black body
+wr 6 Discuss how observing the same galaxy with radio, infrared, visible and X-ray telescopes tells astronomers more than visible light alone. || Different processes and temperatures give out different wavelengths; Radio waves show cool hydrogen gas and fast electrons in magnetic fields; Infrared shows warm dust and passes through dust clouds to show stars forming; Visible light shows ordinary stars; X-rays show very hot gas, for example near black holes or after supernovae; Putting the images together shows structure and events that visible light misses, though X-ray and much infrared work needs telescopes in space
+p 1 State State the relationship between the peak wavelength of a black body and its absolute temperature. || They are inversely proportional (λmax T = constant)
+p 1 State State what is meant by the intensity of radiation from a star at the Earth. || The power received per unit area at right angles to the radiation
+p 2 Calculate A star has a surface temperature of 4500 K. Calculate its peak wavelength. (W = 2.90 × 10⁻³ m K) || λ = 2.90 × 10⁻³ ÷ 4500; = 640 nm
+p 2 Calculate A small lamp radiates 5.0 W equally in all directions. Calculate the intensity 2.0 m away. || I = 5.0 ÷ (4π × 2.0²); = 0.10 W m⁻²
+p 2 Explain Explain why the peak wavelength in a star's spectrum gives its temperature but not its luminosity. || Wien's law links the peak wavelength only to temperature; Luminosity also depends on the surface area of the star
+p 3 Calculate A star has a radius of 9.0 × 10⁸ m and a surface temperature of 7000 K. Calculate its luminosity. (σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴) || A = 4π(9.0 × 10⁸)² = 1.02 × 10¹⁹ m²; P = AσT⁴; = 1.4 × 10²⁷ W
+p 3 Calculate The intensity from a star at the Earth is 2.7 × 10⁻⁸ W m⁻² and its luminosity is 9.6 × 10²⁷ W. Calculate its distance. || d² = P ÷ (4πI); = 9.6 × 10²⁷ ÷ (4π × 2.7 × 10⁻⁸) = 2.8 × 10³⁴ m²; d = 1.7 × 10¹⁷ m
+p 3 Describe Describe how the black body spectra of two stars at 4000 K and 8000 K would differ on the same axes, if the stars are the same size. || Both have a smooth curve with one peak; The 8000 K star has its peak at half the wavelength; Its curve is higher at every wavelength, with 16 times the total area
+p 3 Explain Explain why some astronomy must be done with telescopes in space. || The Earth's atmosphere absorbs most X-rays, ultraviolet and much infrared; These wavelengths show processes that cannot be seen in visible light; A telescope above the atmosphere can detect them
+p 4 Calculate A red giant has a peak wavelength of 970 nm and a luminosity of 1.5 × 10²⁹ W. Calculate its surface temperature and its radius. (W = 2.90 × 10⁻³ m K, σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴) || T = 2.90 × 10⁻³ ÷ 970 × 10⁻⁹ = 2990 K; A = P ÷ (σT⁴) = 1.5 × 10²⁹ ÷ (5.67 × 10⁻⁸ × 2990⁴) = 3.3 × 10²² m²; r = √(A ÷ 4π); = 5.1 × 10¹⁰ m
+p 4 Calculate Star A has twice the surface temperature and three times the radius of star B. Calculate the ratio of their luminosities, and the ratio of their distances if both give the same intensity at Earth. || Luminosity is proportional to r²T⁴; Ratio = 3² × 2⁴ = 144; Intensity is P ÷ (4πd²), so for equal intensities d² is proportional to P; Star A is 12 times as far away
+p 4 Explain The spectrum of a star shows dark lines at the same wavelengths as bright lines in the spectrum of hydrogen in a laboratory. Explain this observation. || Atoms have fixed energy levels; In the laboratory, excited hydrogen atoms fall between levels and give out photons with fixed energies; In the star's atmosphere hydrogen absorbs photons with the same energies; So the dark lines match, which shows there is hydrogen in the star's atmosphere
+p 5 Calculate A star has the same temperature as the Sun and an intensity at Earth of 1.2 × 10⁻⁸ W m⁻². Its distance is 2.0 × 10¹⁷ m. The Sun's luminosity is 3.8 × 10²⁶ W and its radius is 7.0 × 10⁸ m. Calculate the star's luminosity and its radius. || P = 4πd²I; = 4π × (2.0 × 10¹⁷)² × 1.2 × 10⁻⁸ = 6.0 × 10²⁷ W; At the same temperature, P is proportional to r²; (r ÷ 7.0 × 10⁸)² = 6.0 × 10²⁷ ÷ 3.8 × 10²⁶ = 15.9; r = 2.8 × 10⁹ m
+p 5 Evaluate A student says: "The brightest stars in the night sky must be the hottest." Evaluate this claim. || Brightness as seen from Earth depends on the intensity that arrives; Intensity is P ÷ (4πd²), so a near star can look bright even if its luminosity is low; Luminosity depends on both area and T⁴; A cool giant star can be very luminous because of its large area; Temperature is shown by colour (peak wavelength), not by brightness, so the claim is wrong
+p 6 Explain Explain how the spectrum of a star can be used to find its surface temperature and the elements in its atmosphere, and why treating it as a black body is reasonable. || The spectrum is a continuous curve with dark lines; The wavelength of the peak gives the temperature through λmax = W ÷ T; The dark lines are where atoms in the atmosphere absorb photons; Each element absorbs its own set of wavelengths, so lines are matched to laboratory spectra; A black body absorbs all radiation that falls on it; A star is dense and opaque, and the shape of its measured spectrum is very close to the black body curve
+c What are the two parts of a star's spectrum? ~~ A continuous emission spectrum from the dense surface and dark absorption lines from the thin atmosphere.
+c How do you find a star's distance from its luminosity and intensity? ~~ d = √(P/(4πI))
+c What happens to the peak wavelength if the absolute temperature doubles? ~~ It halves.
+c What happens to the power radiated if the absolute temperature doubles? ~~ It becomes 16 times larger.
+c Why do hot stars look blue? ~~ Their peak wavelength is short, so they give out more blue light than red.
+c What is luminosity? ~~ The total power radiated by a star, in watts.
+c What is intensity? ~~ The power received per unit area, in W m⁻².
+c What do X-ray images of space show? ~~ Very hot gas, for example around black holes and in supernova remnants.
+c What do radio images of space show? ~~ Cool hydrogen gas, and fast electrons moving in magnetic fields.
+c Why is infrared used to see star-forming regions? ~~ It passes through the dust that blocks visible light.
+c How do absorption lines show which elements a star contains? ~~ Each element absorbs its own set of wavelengths, which can be matched to laboratory spectra.
+c Why does an absorbed wavelength look dark even though atoms re-emit it? ~~ They re-emit it in all directions, so little of it carries on towards us.
+c Is a star a good black body? ~~ Yes. Stars are very good approximations to black bodies.
+c Give the surface area of a star of radius r. ~~ 4πr²
+c What does a black body spectrum graph show? ~~ The intensity radiated at each wavelength, for a given temperature.
+c How is a temperature in °C changed to kelvin? ~~ Add 273.15.
+c How is the radius of a star found from P and T? ~~ A = P/(σT⁴), then r = √(A/4π).
+c What is multiwavelength astronomy? ~~ Studying the same region at different wavelengths to see different processes.
+c A star is four times further away. How does its intensity change? ~~ It falls to one sixteenth.
+c Which measurement of a star gives its temperature? ~~ The peak wavelength of its spectrum.
+c Why must temperatures be in kelvin in Stefan's law? ~~ The power is proportional to the fourth power of the absolute temperature.
+c What does a line spectrum show about atoms? ~~ That their electrons have fixed energy levels.
+c Name a process that gives out X-rays in space. ~~ Gas heated to millions of kelvin as it falls towards a black hole or neutron star.
+g What does the W stand for in λmax = W/T? || The Wien constant || The power in watts || The width of the peak || The weight of the star
+p 1 State State the shape of the graph of intensity against wavelength for a black body. || A smooth curve that rises steeply to one peak and then falls more slowly at longer wavelengths

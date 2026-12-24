@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.3 — Refraction of Light</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Refraction of Light</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 3: Light, Nuclei and Options</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 3</strong>. You need refractive index, Snell's law, total internal reflection, and how optical fibres carry data.</p>
+
+<h2>1. Refraction</h2>
+<div class="definition"><strong>Refraction:</strong> The change in direction of a wave as it passes from one medium to another, caused by a change in wave speed. The frequency remains constant while the wavelength and speed change.</div>
+
+<h3>Refractive Index</h3>
+<div class="equation">n = c / v</div>
+<p>where c = speed of light in a vacuum (3.00 &times; 10<sup>8</sup> m s<sup>-1</sup>), v = speed of light in the medium. The refractive index is always &ge; 1 (it equals 1 for a vacuum, ~1.0003 for air, ~1.5 for glass, ~1.33 for water, ~2.42 for diamond).</p>
+
+<h3>Snell's Law</h3>
+<div class="equation">n<sub>1</sub> sin&theta;<sub>1</sub> = n<sub>2</sub> sin&theta;<sub>2</sub></div>
+<p>where &theta; is the angle measured from the normal. When light enters a denser medium (higher n), it slows down and bends towards the normal.</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Light passes from air (n = 1.00) into glass (n = 1.52) at an angle of incidence of 40&deg;. Find the angle of refraction.<br><br>
+n<sub>1</sub> sin&theta;<sub>1</sub> = n<sub>2</sub> sin&theta;<sub>2</sub><br>
+1.00 &times; sin 40&deg; = 1.52 &times; sin&theta;<sub>2</sub><br>
+sin&theta;<sub>2</sub> = sin 40&deg; / 1.52 = 0.6428 / 1.52 = 0.4229<br>
+&theta;<sub>2</sub> = sin<sup>-1</sup>(0.4229) = <strong>25.0&deg;</strong><br>
+The light bends towards the normal (as expected, entering a denser medium).
+</div>
+
+<h3>Total Internal Reflection (TIR)</h3>
+<div class="definition"><strong>Total internal reflection:</strong> Occurs when light travelling in a denser medium hits the boundary with a less dense medium at an angle greater than the critical angle. All light is reflected back into the denser medium — no refracted ray exists.</div>
+
+<p>Conditions for TIR:</p>
+<ol>
+  <li>Light must travel from a more optically dense medium to a less optically dense medium (n<sub>1</sub> > n<sub>2</sub>).</li>
+  <li>The angle of incidence must be greater than the critical angle (&theta; > &theta;<sub>c</sub>).</li>
+</ol>
+
+<div class="equation">sin&theta;<sub>c</sub> = n<sub>2</sub> / n<sub>1</sub></div>
+<p>For a medium surrounded by air (n<sub>2</sub> &approx; 1): sin&theta;<sub>c</sub> = 1/n</p>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Calculate the critical angle for light in glass (n = 1.52) meeting an air boundary.<br><br>
+sin&theta;<sub>c</sub> = n<sub>air</sub>/n<sub>glass</sub> = 1.00/1.52 = 0.658<br>
+&theta;<sub>c</sub> = sin<sup>-1</sup>(0.658) = <strong>41.1&deg;</strong><br>
+Any ray hitting the glass-air boundary at more than 41.1&deg; from the normal will be totally internally reflected.
+</div>
+
+<p><strong>Real-world applications of TIR:</strong></p>
+<ul>
+  <li><strong>Optical fibres:</strong> Used in telecommunications (internet data), medical endoscopes, and decorative lighting. The core has a higher n than the cladding, ensuring TIR keeps light trapped in the core.</li>
+  <li><strong>Cladding functions:</strong> Protects the core from damage, prevents signal leakage (crosstalk) between adjacent fibres, and maintains the conditions for TIR.</li>
+  <li><strong>Signal degradation:</strong> Absorption (energy loss to fibre material), dispersion (pulse broadening due to multipath or material dispersion), and scattering at impurities.</li>
+  <li><strong>Prisms in binoculars:</strong> Use TIR instead of mirrors (more efficient, no silvered coating needed).</li>
+</ul>
+
+<div class="exam-tip">In optical fibres, the core has a higher refractive index than the cladding. Without cladding, any contact with another surface could allow light to escape. Signal degradation in fibres is caused by absorption (solved by using very pure glass), modal dispersion (solved by using a narrow core), and material dispersion (solved by using monochromatic light).</div>
+
+<h3>Snell's law in Eduqas's forms</h3>
+
+<table>
+    <tr><th>Form</th><th>When to use it</th></tr>
+    <tr><td><strong>n = c/v</strong></td><td>To find the speed of light in a material</td></tr>
+    <tr><td><strong>n₁v₁ = n₂v₂</strong></td><td>To compare speeds in two materials</td></tr>
+    <tr><td><strong>n₁ sin θ₁ = n₂ sin θ₂</strong></td><td>To find angles at a boundary</td></tr>
+    <tr><td><strong>n₁ sin θc = n₂</strong></td><td>To find the critical angle, with n₁ larger than n₂</td></tr>
+</table>
+
+<h3>Why light bends</h3>
+
+<p>Think of the wavefronts. When one end of a wavefront enters glass it slows down, while the other end is still in air and moves faster. The wavefront swings round, so the direction of travel turns <strong>towards the normal</strong>. The frequency does not change, so the wavelength gets shorter.</p>
+
+<p><strong>Example.</strong> Light in glass (n = 1.52) meets a boundary with water (n = 1.33).</p>
+
+<p>sin θc = 1.33 ÷ 1.52 = 0.875, so θc = <strong>61°</strong></p>
+
+<h2>2. Optical fibres</h2>
+
+<p>A fibre has a thin glass <strong>core</strong> inside a <strong>cladding</strong> of slightly lower refractive index. Light that meets the boundary at more than the critical angle is totally reflected, again and again, along the fibre.</p>
+
+<h3>Multimode fibres and their problem</h3>
+
+<div class="definition">
+    <strong>Multimode dispersion</strong> — The spreading out of a pulse because light takes paths of different lengths along the fibre.
+</div>
+
+<ol>
+    <li>In a thick core, some light goes straight along the axis and some zigzags.</li>
+    <li>The zigzag paths are longer, so this light arrives later.</li>
+    <li>A short pulse becomes a longer one. Pulses that were separate begin to <strong>overlap</strong>, and the data is lost.</li>
+    <li>This limits both the <strong>rate</strong> of sending data and the <strong>distance</strong> it can go.</li>
+</ol>
+
+<p>The longest path is at the critical angle. Its length is L ÷ sin θc, so the time spread is:</p>
+
+<p><strong>Δt = (n₁L/c)(1/sin θc − 1)</strong></p>
+
+<p><strong>Example.</strong> A 2.0 km fibre has a core of n = 1.50 and a critical angle of 80°.</p>
+
+<ol>
+    <li>Straight path: t = 1.50 × 2000 ÷ (3.00 × 10⁸) = 10.0 μs</li>
+    <li>Longest path: 10.0 ÷ sin 80° = 10.15 μs</li>
+    <li>Spread: <strong>0.15 μs</strong></li>
+</ol>
+
+<h3>Monomode fibres</h3>
+
+<p>A <strong>monomode</strong> fibre has a very thin core, only a few wavelengths across. Light can travel only <strong>parallel to the axis</strong>, so there is no multimode dispersion. Pulses can be sent much faster and over much longer distances.</p>
+
+<div class="exam-tip">Say what goes wrong: the pulses <strong>overlap</strong>. "The signal gets weaker" describes absorption, not dispersion.</div>
+
+<h2>3. Practical work: refractive index of a block</h2>
+
+<ol>
+    <li>Put a rectangular block on paper and draw round it.</li>
+    <li>Send a narrow ray of light in at an angle and mark the path in and out with crosses.</li>
+    <li>Take the block away and draw the path inside it. Draw a normal where the ray went in.</li>
+    <li>Measure the angles of incidence and refraction with a protractor.</li>
+    <li>Repeat for at least six angles from 10° to 70°.</li>
+    <li>Plot sin θ₁ against sin θ₂. The gradient is the <strong>refractive index</strong>.</li>
+</ol>
+
+<p>A thin ray, a sharp pencil and large angles all lower the percentage uncertainty.</p>
+
+</div>
+</body>
+</html>

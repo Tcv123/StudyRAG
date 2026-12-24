@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.7 — Kinetic Theory</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1d4ed8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1d4ed8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #eff6ff; border: 1px solid #dbeafe; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.7 Kinetic Theory</h1>
+<p class="spec-ref">Eduqas A-Level Physics (A420) &mdash; Component 1: Newtonian Physics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic is tested in <strong>Component 1</strong>. You need the ideal gas equations, the assumptions of kinetic theory, and the link between temperature and the kinetic energy of molecules.</p>
+
+<h2>1. Gas Laws and the Ideal Gas</h2>
+
+<h3>The Three Gas Laws</h3>
+<table>
+  <tr><th>Law</th><th>Statement</th><th>Equation</th><th>Conditions</th></tr>
+  <tr><td>Boyle's Law</td><td>Pressure is inversely proportional to volume</td><td>pV = constant</td><td>Constant temperature (isothermal) and fixed mass of gas</td></tr>
+  <tr><td>Charles's Law</td><td>Volume is directly proportional to absolute temperature</td><td>V/T = constant</td><td>Constant pressure (isobaric) and fixed mass</td></tr>
+  <tr><td>Pressure Law (Gay-Lussac's)</td><td>Pressure is directly proportional to absolute temperature</td><td>p/T = constant</td><td>Constant volume (isochoric) and fixed mass</td></tr>
+</table>
+
+<p>These combine into the combined gas law:</p>
+<div class="equation">p<sub>1</sub>V<sub>1</sub>/T<sub>1</sub> = p<sub>2</sub>V<sub>2</sub>/T<sub>2</sub></div>
+
+<h3>Ideal Gas Equation</h3>
+<div class="equation">pV = nRT = NkT</div>
+<ul>
+  <li>p = pressure (Pa)</li>
+  <li>V = volume (m<sup>3</sup>)</li>
+  <li>n = number of moles (mol)</li>
+  <li>R = molar gas constant = 8.31 J mol<sup>-1</sup> K<sup>-1</sup></li>
+  <li>N = number of molecules</li>
+  <li>k = Boltzmann constant = 1.38 &times; 10<sup>-23</sup> J K<sup>-1</sup></li>
+  <li>T = absolute temperature (K)</li>
+</ul>
+<p>Relationships: N = nN<sub>A</sub> and k = R/N<sub>A</sub>, where N<sub>A</sub> = 6.02 &times; 10<sup>23</sup> mol<sup>-1</sup> (Avogadro constant).</p>
+<p>Number of moles: n = m/M (mass / molar mass) = N/N<sub>A</sub>.</p>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 450 300" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" xmlns="http://www.w3.org/2000/svg">
+  <text x="220" y="22" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">Pressure-Volume Diagram (Boyle's Law Isotherms)</text>
+  <line x1="60" y1="260" x2="410" y2="260" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="60" y1="260" x2="60" y2="40" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="235" y="285" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e">Volume (V)</text>
+  <text x="30" y="150" text-anchor="middle" font-family="system-ui" font-size="12" fill="#1a1a2e" transform="rotate(-90,30,150)">Pressure (p)</text>
+  
+  <path d="M85,60 Q120,70 160,95 Q220,130 300,155 Q360,168 395,172" fill="none" stroke="#DC2626" stroke-width="2"/>
+  <text x="400" y="170" font-family="system-ui" font-size="10" fill="#DC2626" font-weight="600">T2 (high)</text>
+  
+  <path d="M85,110 Q120,130 160,160 Q220,200 300,225 Q360,238 395,242" fill="none" stroke="#1a73e8" stroke-width="2"/>
+  <text x="400" y="240" font-family="system-ui" font-size="10" fill="#1a73e8" font-weight="600">T1 (low)</text>
+  <text x="220" y="50" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">Each curve is an isotherm (constant T)</text>
+  <text x="220" y="65" text-anchor="middle" font-family="system-ui" font-size="10" fill="#64748b">pV = nRT = constant at fixed T</text>
+</svg>
+</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> A sealed container holds 0.50 mol of an ideal gas at 300 K and 1.0 &times; 10<sup>5</sup> Pa. (a) Calculate the volume of the gas. (b) The gas is heated to 450 K at constant volume. Calculate the new pressure.<br><br>
+<strong>Solution:</strong><br>
+(a) pV = nRT, so V = nRT/p = (0.50 &times; 8.31 &times; 300) / (1.0 &times; 10<sup>5</sup>) = 1246.5 / 100000 = <strong>0.0125 m<sup>3</sup></strong> (12.5 litres)<br>
+(b) At constant volume and fixed n: p<sub>1</sub>/T<sub>1</sub> = p<sub>2</sub>/T<sub>2</sub><br>
+p<sub>2</sub> = p<sub>1</sub> &times; T<sub>2</sub>/T<sub>1</sub> = 1.0 &times; 10<sup>5</sup> &times; 450/300 = <strong>1.5 &times; 10<sup>5</sup> Pa</strong>
+</div>
+
+<div class="exam-tip">Always convert temperature to kelvin (K = &deg;C + 273) and volume to m<sup>3</sup> (1 litre = 10<sup>-3</sup> m<sup>3</sup>, 1 cm<sup>3</sup> = 10<sup>-6</sup> m<sup>3</sup>) before using the ideal gas equation. Pressure must be in Pa (1 atm = 1.013 &times; 10<sup>5</sup> Pa).</div>
+
+<h3>Moles, molecules and mass</h3>
+
+<ul>
+    <li>The <strong>mole</strong> is the amount of substance that contains 6.02 × 10²³ particles. This number per mole is the <strong>Avogadro constant</strong>, N<sub>A</sub>.</li>
+    <li>Molar mass: <strong>M = Mr/1000</strong> in kg mol⁻¹. For example, nitrogen with Mr = 28 has M = 0.028 kg mol⁻¹.</li>
+    <li>Number of moles: <strong>n = total mass ÷ molar mass</strong>.</li>
+    <li>Number of molecules: <strong>N = nN_A</strong>.</li>
+    <li><strong>k = R/N<sub>A</sub></strong>, so nR = Nk and the two forms of the gas equation agree.</li>
+</ul>
+
+<h2>2. Kinetic Theory of Gases</h2>
+
+<h3>Assumptions of the Kinetic Theory (Ideal Gas Model)</h3>
+<ol>
+  <li>The gas contains a <strong>very large number</strong> of molecules in <strong>random</strong> motion.</li>
+  <li>The <strong>volume of the molecules is negligible</strong> compared to the volume of the container.</li>
+  <li>Collisions between molecules and between molecules and the walls are <strong>perfectly elastic</strong> (kinetic energy is conserved).</li>
+  <li>The <strong>time of a collision is negligible</strong> compared to the time between collisions.</li>
+  <li>There are <strong>no intermolecular forces</strong> between molecules except during collisions (no attractive or repulsive forces at a distance).</li>
+</ol>
+
+<h3>Kinetic Theory Equation</h3>
+<div class="equation">pV = &frac13;Nm<span style="text-decoration:overline;">c<sup>2</sup></span></div>
+<p>where m is the mass of one molecule, N is the number of molecules, and <span style="text-decoration:overline;">c<sup>2</sup></span> is the mean square speed of the molecules.</p>
+
+<h3>Root Mean Square (rms) Speed</h3>
+<div class="equation">c<sub>rms</sub> = &radic;<span style="text-decoration:overline;">c<sup>2</sup></span></div>
+<p>The rms speed is NOT the same as the mean speed. It gives more weight to faster molecules. The rms speed is always slightly larger than the mean speed for a Maxwell-Boltzmann distribution.</p>
+
+<h3>Molecular Kinetic Energy and Temperature</h3>
+<p>Combining the kinetic theory equation with the ideal gas equation (pV = NkT = &frac13;Nm<span style="text-decoration:overline;">c<sup>2</sup></span>) gives:</p>
+<div class="equation">&frac12;m<span style="text-decoration:overline;">c<sup>2</sup></span> = <sup>3</sup>&frasl;<sub>2</sub>kT</div>
+<p>This is a profoundly important result: the average translational kinetic energy of a gas molecule is directly proportional to the absolute temperature. This connects the microscopic (molecular KE) to the macroscopic (temperature).</p>
+
+<p>For one mole of gas, the total translational KE is:</p>
+<div class="equation">E<sub>total</sub> = <sup>3</sup>&frasl;<sub>2</sub>nRT = <sup>3</sup>&frasl;<sub>2</sub>NkT</div>
+
+<div class="worked-example">
+<strong>Worked Example:</strong> Calculate (a) the average KE of a nitrogen molecule at 300 K, (b) the rms speed of nitrogen molecules at 300 K. (m<sub>N2</sub> = 28 &times; 1.66 &times; 10<sup>-27</sup> kg = 4.65 &times; 10<sup>-26</sup> kg)<br><br>
+<strong>Solution:</strong><br>
+(a) &frac12;m<span style="text-decoration:overline;">c<sup>2</sup></span> = <sup>3</sup>&frasl;<sub>2</sub>kT = <sup>3</sup>&frasl;<sub>2</sub> &times; 1.38 &times; 10<sup>-23</sup> &times; 300 = <strong>6.21 &times; 10<sup>-21</sup> J</strong><br>
+(b) <span style="text-decoration:overline;">c<sup>2</sup></span> = 3kT/m = (3 &times; 1.38 &times; 10<sup>-23</sup> &times; 300) / (4.65 &times; 10<sup>-26</sup>) = 1.242 &times; 10<sup>-20</sup> / 4.65 &times; 10<sup>-26</sup> = 2.67 &times; 10<sup>5</sup> m<sup>2</sup> s<sup>-2</sup><br>
+c<sub>rms</sub> = &radic;(2.67 &times; 10<sup>5</sup>) = <strong>517 m s<sup>-1</sup></strong><br>
+This is faster than the speed of sound in air (~340 m s<sup>-1</sup>), which makes sense since sound propagates through molecular collisions.
+</div>
+
+<div class="exam-tip">The Boltzmann constant k links microscopic energy to temperature. If a question asks about energy <em>per molecule</em>, use <sup>3</sup>&frasl;<sub>2</sub>kT. If it asks about energy <em>per mole</em>, use <sup>3</sup>&frasl;<sub>2</sub>RT. Remember that temperature must always be in kelvin. Doubling the absolute temperature doubles the average KE, but the rms speed only increases by a factor of &radic;2.</div>
+
+<h3>Summary of Key Equations</h3>
+<table>
+  <tr><th>Quantity</th><th>Equation</th></tr>
+  <tr><td>Circular motion</td><td>a = v<sup>2</sup>/r = &omega;<sup>2</sup>r; &nbsp; F = mv<sup>2</sup>/r = m&omega;<sup>2</sup>r</td></tr>
+  <tr><td>SHM defining equation</td><td>a = &minus;&omega;<sup>2</sup>x</td></tr>
+  <tr><td>SHM displacement</td><td>x = A cos(&omega;t) or x = A sin(&omega;t)</td></tr>
+  <tr><td>SHM velocity</td><td>v = &plusmn;&omega;&radic;(A<sup>2</sup> &minus; x<sup>2</sup>); &nbsp; v<sub>max</sub> = A&omega;</td></tr>
+  <tr><td>Mass-spring period</td><td>T = 2&pi;&radic;(m/k)</td></tr>
+  <tr><td>Simple pendulum period</td><td>T = 2&pi;&radic;(L/g)</td></tr>
+  <tr><td>Specific heat capacity</td><td>Q = mc&Delta;&theta;</td></tr>
+  <tr><td>Specific latent heat</td><td>Q = mL</td></tr>
+  <tr><td>Ideal gas equation</td><td>pV = nRT = NkT</td></tr>
+  <tr><td>Kinetic theory</td><td>pV = &frac13;Nm<span style="text-decoration:overline;">c<sup>2</sup></span></td></tr>
+  <tr><td>Molecular KE</td><td>&frac12;m<span style="text-decoration:overline;">c<sup>2</sup></span> = <sup>3</sup>&frasl;<sub>2</sub>kT</td></tr>
+</table>
+
+
+
+
+<div style="background:#f0f7ff; border:2px solid #1a73e8; border-radius:12px; padding:24px; margin:32px 0;">
+
+</div>
+
+<h3>Using density</h3>
+
+<p>Because Nm/V is the density of the gas, the pressure equation can also be written <strong>p = ⅓ρc²</strong>, where c² with a bar over it is the <strong>mean square speed</strong>.</p>
+
+<h3>Linking temperature and energy</h3>
+
+<ol>
+    <li>Kinetic theory gives pV = ⅓Nm × (mean square speed).</li>
+    <li>The gas equation gives pV = nRT.</li>
+    <li>For one mole, ⅓N<sub>A</sub> m × (mean square speed) = RT.</li>
+    <li>So the total translational kinetic energy of one mole of a monatomic gas is <strong>(3/2)RT</strong>.</li>
+    <li>Divide by N<sub>A</sub>: the mean kinetic energy of one molecule is <strong>(3/2)kT</strong>.</li>
+</ol>
+
+<p>So the <strong>absolute temperature</strong> is proportional to the mean kinetic energy of the molecules.</p>
+
+<div class="exam-tip">Two gases at the same temperature have the same mean kinetic energy per molecule, even if their molecules have different masses. The lighter molecules move faster.</div>
+
+</div>
+</body>
+</html>
