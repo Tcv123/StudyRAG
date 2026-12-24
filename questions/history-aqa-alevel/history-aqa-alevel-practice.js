@@ -2504,6 +2504,762 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "2B.1": {
+  "name": "Wars of the Roses: Origins of the Conflict, 1450–59",
+  "questions": [
+   {
+    "q": "Outline two English losses in France between 1449 and 1453.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Rouen\nFormigny\nNormandy\nCastillon\nGascony\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two powers of a fifteenth-century king.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Choice of advisers\nPatronage\nJustice\nWar\nCalling Parliament\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the first Battle of St Albans.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Somerset, Northumberland and Clifford killed\nKing captured\nSecond protectorate\nDesire for revenge\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two actions of Margaret of Anjou between 1455 and 1459.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Moved court to Midlands\nReplaced officials\nGathered retainers\nGreat council at Coventry\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three noble families involved in the quarrels of the 1450s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "York\nBeaufort\nNeville\nPercy\nStafford\nCourtenay and Bonville\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three problems of royal finance under Henry VI.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "War costs\nLand given away\nHousehold spending\nDebts of about 370,000 pounds\nUnwilling Parliament\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages in York's opposition from 1450 to 1459.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Return from Ireland\nDartford\nFirst protectorate\nSt Albans\nSecond protectorate\nLudford\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the English lost Normandy so quickly.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "French reform\nFew troops\nLack of money\nSomerset's command\nTruce broken at Fougères\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why York became Protector in 1454.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "King's illness\nRank\nFear of Margaret's claim\nSupport of Nevilles\nNeed for order\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why noble feuds were hard to control.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Retainers\nWeak king\nBiased courts\nLand disputes\nCourt links\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Yorkists fled in 1459.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ludford\nTrollope's desertion\nUnwilling to fight the king\nLarger royal army\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The loss of France was the main cause of the crisis of the 1450s.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: blame, debt, York and Somerset\nAgainst: Henry, patronage, feuds\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Richard, Duke of York was motivated only by ambition.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: position, heir, force used\nAgainst: debts, reform programme, no claim until 1460\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Margaret of Anjou did more harm than good to the Lancastrian cause in the 1450s.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: partisan, moved the court\nAgainst: filled a gap, defended heir\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The feud between the Nevilles and the Percies was the most important cause of the fighting.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: allies, St Albans dead\nAgainst: York and Somerset, king\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Bastard feudalism made civil war certain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: retainers, loyalty to lords\nAgainst: worked under strong kings\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Jack Cade's Rebellion was a serious threat to Henry VI's government.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: took London, killed ministers\nAgainst: loyal to king, brief, pardon\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The king's illness in 1453 was the turning point on the road to war.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: protectorate, power gap\nAgainst: 1450, St Albans, 1459\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a letter from the Yorkist lords to the king, May 1455 (adapted). \"We come with no harm to your person, but to remove from about you those by whom your true lords are kept away.\"\nSource B: From an account written for a foreign court, June 1455 (adapted). \"The fight lasted no more than half an hour. When the Duke of Somerset was dead, they cried out that it was enough.\"\nSource C: From a letter by a lord's steward, June 1455. \"My lord's son has asked for the coat that his father wore that day. He will not have it washed.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the first Battle of St Albans, 1455..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: self-justifying, but shows stated aims\nB: outsider, notes that the target was Somerset\nC: private, shows revenge building\nKnowledge: Neville and Percy, end of protectorate\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From an account by the king's chaplain, written after his death (adapted). \"He was a simple man, without any crook of craft or untruth. He was more given to prayer than to the handling of worldly things.\"\nSource B: From a Yorkist chronicle, written in the 1460s (adapted). \"The king was simple and led by covetous counsel, and owed more than he was worth. His debts grew daily, but payment there was none.\"\nSource C: From evidence in a court case, 1450 (adapted). \"The said man declared that the king was a natural fool, and that another king must be ordained.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the character of Henry VI..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: written to show him as holy, but admits lack of interest\nB: hostile and partisan, though debt figures support it\nC: legal record, shows gossip among ordinary people\nKnowledge: patronage, collapse, France\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.2": {
+  "name": "Wars of the Roses: War of the Barons, 1459–61",
+  "questions": [
+   {
+    "q": "Outline two reasons why Calais mattered to the Yorkists.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Garrison\nPort\nClose to Kent\nShips\nMoney from wool merchants\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why York was killed at Wakefield.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Small force\nLeft the castle\nLarger enemy\nPossible trick over truce\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two groups that supported the Lancastrians.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Northern lords\nBeauforts\nTudors in Wales\nMany southern nobles until 1461\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two qualities that helped Edward of March.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Youth and height\nCourage\nSpeed\nPopular in London\nAble general\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leading figures killed in these years.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "York\nRutland\nSalisbury\nBuckingham\nClifford\nNorthumberland\nOwen Tudor\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which the Yorkists justified their actions.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Bad advisers\nYork's descent\nAct of Accord\nLancastrian violence\nLoss of France\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events from the Act of Accord to Towton.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Wakefield\nMortimer's Cross\nSecond St Albans\nLondon refuses Margaret\nEdward proclaimed\nTowton\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Yorkists won the Battle of Northampton.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Grey\nRain and guns\nKentish support\nKing's small army\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Act of Accord failed to bring peace.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Margaret\nPrince's rights\nLoyal nobles\nYork still not king\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Battle of Towton was so important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Size\nDeaths\nEdward's crown\nNorth\nLancastrians not finished\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why most nobles did not welcome York's claim.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Oaths to Henry\nFear of precedent\nYork's manner\nPrince of Wales\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Warwick was the most important person in the Yorkist victory of 1461.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Calais, Northampton, London\nAgainst: lost at St Albans, Edward at Towton\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Parliament of 1459 made civil war certain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: attainders, no way back\nAgainst: already at war, Calais\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"London decided the outcome of the war in 1461.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: refused Margaret, money, proclamation\nAgainst: Towton, leadership\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Margaret of Anjou was a more effective leader than Richard, Duke of York.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: army, Wakefield, St Albans\nAgainst: London, looting\nYork's failure\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Henry VI was no longer important by 1460.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: captive, others ruled\nAgainst: loyalty to him shaped events, Accord\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Edward IV became king by force alone.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Mortimer's Cross, Towton\nAgainst: claim, Accord, London, support\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Wars of the Roses became a dynastic conflict only in 1460.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: York's claim\nAgainst: York as possible heir, 1450s rumours\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a chronicle written by a monk in the Fens (adapted). \"They swept onwards like a whirlwind from the north, and in the impulse of their fury attempted to overrun the whole of England.\"\nSource B: From a letter in the name of the prince to the City of London, 1461 (adapted). \"It has been falsely reported that we mean to destroy your city. None of you shall be robbed, spoiled or wronged.\"\nSource C: From the accounts of a town on the road to London, 1461. \"Paid to men to carry the church plate to the wood, 4 pence. Paid to the same to carry it back, 6 pence, there being less light.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the queen's march south in 1461..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: clerical, frightened, southern prejudice\nB: propaganda, but shows that the fear was known\nC: routine record, reliable on local fear\nKnowledge: looted towns, London's refusal\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a letter by Edward's Chancellor, April 1461 (adapted). \"There was a great conflict, which began with the rising of the sun and lasted until the tenth hour of the night. So many dead bodies were seen as to cover an area six miles long.\"\nSource B: From a newsletter sent to Edward's mother, April 1461 (adapted). \"The heralds have numbered the dead at 28,000 on both sides.\"\nSource C: From a report on bones found near the battlefield in modern times. \"Most of the men had several wounds to the head. Many of these had been given from behind or after they had fallen.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Battle of Towton..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: Yorkist, not a witness, but well informed\nB: official figure, probably too high\nC: archaeology, strong on how men died, small sample\nKnowledge: snow, archers, Norfolk\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.3": {
+  "name": "Wars of the Roses: Triumph of the Yorkists, 1461–71",
+  "questions": [
+   {
+    "q": "Outline two gains made by the Woodville family.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Earl Rivers\nHeirs married\nOffices\nQueen's sons\nInfluence at court\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why Clarence was dangerous.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Heir until 1466\nNeville marriage\nAmbition\nEasily led\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of the agreement between Warwick and Margaret in July 1470.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Henry restored\nAnne Neville to marry the prince\nFrench support\nWar on Burgundy\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the battles of Barnet and Tewkesbury.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Warwick and Montagu dead\nPrince Edward dead\nMargaret captured\nHenry VI killed\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which Edward IV tried to build support after 1461.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "New peers\nPardons\nHastings and Herbert\nLand grants\nVisits to the counties\nTrade\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three foreign rulers who affected English politics in these years.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Louis XI\nCharles of Burgundy\nJames III and his regents\nFrancis of Brittany\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three effects of the wars on society.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Local damage\nLawlessness\nNoble families lost\nTrade upset in 1460s\nMany areas untouched\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Edward IV was able to defeat the Lancastrians in the north by 1465.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Nevilles\nGuns\nScottish truce\nHexham\nLack of French help\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Warwick's rebellion of 1469 failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Could not rule\nDisorder\nLords loyal\nEdward free\nClarence unpopular\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Warwick and Margaret formed an alliance.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Need\nLouis XI\nMarriage\nCommon enemy\nExile\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Edward IV chose an alliance with Burgundy.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cloth trade\nDistrust of France\nMarriage\nHopes of war\nIndependence from Warwick\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Warwick deserves to be called \"the Kingmaker\".\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1461, 1470\nAgainst: Edward's own victories, failure in 1469 and 1471\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Woodville marriage was the greatest mistake of Edward IV's first reign.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Warwick, court divisions\nAgainst: leniency, foreign policy, own following\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Edward IV restored good government in the years 1461 to 1469.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: finance, justice in person, peace\nAgainst: disorder, favourites, tax complaints\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Foreign powers decided who was King of England in the years 1470 to 1471.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Louis, Charles\nAgainst: Montagu, Clarence, battles\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Readeption was bound to fail.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: distrust, Henry's weakness\nAgainst: support for Henry, chance at Barnet\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Wars of the Roses had little effect on ordinary people in the years 1450 to 1471.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: short campaigns, few sieges\nAgainst: looting, disorder, taxes, risings\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Lancastrian weakness was the main reason why Edward IV kept his throne until 1469.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: exile, divided, poor\nAgainst: Edward's work, Nevilles, diplomacy\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From an official account written by a servant of Edward IV, 1471 (adapted). \"He said that he came only to claim his inheritance of York, and so the people let him pass, till he had men enough to say the truth.\"\nSource B: From a chronicle written in Cambridge in the 1470s (adapted). \"Some thought he would be received, and some thought not. What the people looked for was peace, and they had none of either king.\"\nSource C: From a letter by a knight's son who had fought at Barnet, April 1471 (adapted). \"My brother is alive and fares well, and in no peril of death. Nevertheless he is hurt with an arrow on his right arm.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the return of Edward IV in 1471..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official, proud of the trick\nB: more neutral, shows war-weariness\nC: private, from the losing side, limited but honest\nKnowledge: Clarence, Burgundy, Barnet, Tewkesbury\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From the official Yorkist account, 1471 (adapted). \"He took the news to so great despite, ire and indignation that of pure displeasure and melancholy he died.\"\nSource B: From a chronicle of the 1470s (adapted). \"King Henry was put to death in the Tower, the Duke of Gloucester and many others being there. On the morrow his face was open, that every man might see him.\"\nSource C: From the accounts of the Tower, May 1471 (adapted). \"For wax, linen and spices about the burial of Henry of Windsor, and for wages of men carrying torches to St Paul's.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the death of Henry VI..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official, not believable given the timing\nB: closer to general belief, but names Gloucester by rumour\nC: neutral record, confirms public display\nKnowledge: Tewkesbury, end of the male line\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.4": {
+  "name": "Wars of the Roses: Edward IV, 1471–83",
+  "questions": [
+   {
+    "q": "Outline two features of government through the Chamber.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "King's control\nFast\nReceivers\nCash kept in household\nAudited by the king\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of the Treaty of Picquigny.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "75,000 crowns at once\n50,000 a year\nSeven-year truce\nMarriage plan\nEdward to leave\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two powers held by Richard of Gloucester by 1483.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Warden of the West March\nNeville lands\nOffices\nRule in Cumberland\nCommand against Scotland\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two signs of rivalry at court by 1483.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Woodvilles\nHastings\nDorset\nPrince's household\nQuarrel over Calais\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which Edward IV rewarded or controlled the nobility.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Land\nOffices\nMarriages\nAttainders reversed\nRegional commands\nExecution of Clarence\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three features of the economy and of culture in the reign of Edward IV.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Cloth\nHanse treaty, 1474\nCaxton\nSt George's Chapel\nBurgundian fashion\nRecovery of trade\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages in the war with Scotland.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Broken marriage\nRaids in 1480\nAlbany\nGloucester in Edinburgh\nBerwick, 1482\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Clarence was put to death in 1478.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Record\nDisrespect for law\nRumour\nWoodville hostility\nFamily danger\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Gloucester was given so much power in the north.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Loyalty\nScots\nNeville lands\nNeed for order\nDistance\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Edward's foreign policy had failed by 1483.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Arras\nPension\nMarriages\nScottish cost\nDeath of Charles the Bold\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Edward IV rarely called Parliament after 1475.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Pension\nLand\nTrade\nPeace\nAvoid complaints\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Edward IV relied too much on a few great nobles.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Gloucester, Hastings, 1483\nAgainst: worked for 12 years, no other means\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The most important achievement of Edward IV was to restore the finances of the Crown.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: debts paid, Chamber\nAgainst: order, dynasty\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Edward IV's foreign policy after 1471 was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Arras, marriages\nAgainst: pension, peace, Berwick, trade\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Edward IV was lucky rather than skilful.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: rivals dead, French offer\nAgainst: finance, personal rule, 1471\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Woodvilles were a harmful influence on the reign of Edward IV.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: envy, Clarence, council\nAgainst: loyal service, Ludlow, Rivers\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Edward IV must be held responsible for the usurpation of 1483.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: left factions, power of Gloucester\nAgainst: sudden death, Gloucester's choices\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The nobility had been brought under control by 1483.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: peace, Clarence, fewer great estates\nAgainst: Gloucester, retainers, rivalries\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the memoirs of an adviser to Louis XI, 1490s (adapted). \"The King of England was not so fond of hardship as those who had conquered France before him. The king my master sent wine, and pensions to the chief men, and sent them home.\"\nSource B: From an English chronicle by a councillor, 1486 (adapted). \"The king returned with an honourable treaty. Some, however, began to complain, because of the money that had been taken from them for so poor a result.\"\nSource C: From a letter by an English archer, September 1475. \"We were at the taverns of Amiens three days at the French king's cost. I have not loosed one arrow, and I am the richer by a hat.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the expedition to France in 1475..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: French, proud of his master's cunning, written later\nB: insider, admits discontent\nC: private, shows how the war looked to soldiers\nKnowledge: Picquigny, Burgundy, tax\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From the Act of Attainder against Clarence, 1478 (adapted). \"The duke has falsely and untruly published that the king our sovereign lord was a bastard, and not born to reign.\"\nSource B: From a chronicle by a councillor, 1486 (adapted). \"No one argued against the duke but the king, and no one answered the king but the duke. Many people repented of it afterwards, and the king himself as I think.\"\nSource C: From a report by an Italian visitor, 1483 (adapted). \"The queen feared that her children would never come to the throne unless the duke were removed, and she easily persuaded the king.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the fall of Clarence..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: legal case, one-sided but shows charge\nB: eyewitness to the trial, shows unease\nC: repeats rumour against the queen, maybe from her enemies\nKnowledge: 1469 to 1471, Twynho case, manner of death\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.5": {
+  "name": "Wars of the Roses: Downfall of the Yorkist Monarchy, 1483–86",
+  "questions": [
+   {
+    "q": "Outline two possible reasons for the murder of the princes.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Threat to Richard\nFocus for plots\nIllegitimacy not believed\nOthers who might gain\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of Titulus Regius, 1484.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Marriage invalid\nPrinces illegitimate\nClarence's children barred\nRichard the true heir\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of Richard III's Parliament of 1484.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Title confirmed\nBenevolences banned\nBail reform\nAttainders of rebels\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two supporters of Henry Tudor by 1485.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Jasper Tudor\nOxford\nDorset for a time\nYorkist exiles\nFrench crown\nWelsh gentry\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three groups that turned against Richard III.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Woodvilles\nHousehold men\nSouthern gentry\nBuckingham\nStanleys\nLancastrians\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which Richard III tried to win support.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Progress\nLaws\nGifts to nobles\nCouncil of the North\nChurch\nPardon to queen\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events between April and July 1483.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Edward IV dies\nRivers arrested\nProtector\nHastings executed\nDuke of York taken\nSermon at St Paul's\nCoronation\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Lord Hastings was executed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Loyalty to Edward V\nRumour of plot\nGloucester's plans\nFear in council\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Woodvilles failed to keep power in 1483.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Unpopular\nRivers trusted Gloucester\nHastings\nSpeed\nFew great lords\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Buckingham's Rebellion was important even though it failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Exiles\nHenry known\nNortherners in the south\nRichard's insecurity\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Stanleys did not support Richard III at Bosworth.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Family tie\nHostage son\nDistrust\nNorthern rivalry\nHope of reward\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Richard III was a usurper, not a bad king.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: laws, justice, Council of the North\nAgainst: executions, princes, divisions\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Ambition was the main reason why Richard took the throne in 1483.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: speed, illegitimacy claim, Hastings\nAgainst: fear, instability, Woodvilles\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Edward IV's own mistakes caused the fall of his sons.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: factions, Gloucester's power\nAgainst: Gloucester's choice, early death\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Henry Tudor's victory in 1485 was a matter of luck.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: deaths, Stanleys\nAgainst: planning, promise of marriage, French aid\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The disappearance of the princes was the turning point of Richard III's reign.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: rebellion, Henry's chance\nAgainst: heir's death, Stanleys, France\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Richard III never had enough support to rule England.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: south, few nobles in 1485\nAgainst: north, crowned with full attendance\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Foreign help was the main reason for the fall of Richard III.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Brittany, France\nAgainst: English exiles, Stanleys, own errors\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a chronicle by a former councillor, 1486 (adapted). \"King Richard, after receiving many mortal wounds, fell in the field like a brave and most valiant prince.\"\nSource B: From the records of the city of York, August 1485 (adapted). \"King Richard, late mercifully reigning upon us, was through great treason piteously slain and murdered, to the great heaviness of this city.\"\nSource C: From a history written for Henry VII by an Italian, about 1510 (adapted). \"King Richard could have saved himself by flight. But he knew that the people hated him, and he said that on that day he would make an end either of war or of life.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Battle of Bosworth..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: hostile to Richard, so praise is striking\nB: loyal northern city, brave to record it\nC: Tudor view, uses witnesses, but claims hatred\nKnowledge: Stanleys, Northumberland\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a chronicle by a southern churchman, 1486 (adapted). \"He distributed the lands among his northerners, whom he had planted in every part of his dominions, to the disgrace and loudly expressed sorrow of all the people of the south.\"\nSource B: From instructions for the Council in the North, 1484 (adapted). \"The council shall sit once in the quarter at least at York, to hear, examine and order all bills of complaint there before them.\"\nSource C: From a letter by a gentleman of Dorset, 1484. \"We have a new sheriff. He is civil and pays for what he takes, and I could understand one word in three.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Richard III as ruler of the north and the south..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: insider, southern prejudice\nB: official order, shows aims for justice\nC: private, amused, shows the outsider problem\nKnowledge: 1483 rebellion, land grants\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.6": {
+  "name": "Wars of the Roses: End of the Yorkist Dynasty, 1486–99",
+  "questions": [
+   {
+    "q": "Outline two reasons why Perkin Warbeck failed.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Few English supporters\nForeign rulers dropped him\nWeak forces\nGood spies\nPoor leader\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Bosworth did not end the Wars of the Roses at once.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Yorkist claimants\nLovell\nBurgundy\nIreland\nStoke, 1487\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Outline two results of the Battle of Stoke.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lincoln killed\nLovell disappeared\nSimnel in the kitchens\nAttainders\nQueen crowned\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why Warwick's prison did not end the Yorkist threat.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Impostors\nDe la Poles\nMargaret of Burgundy\nDoubt about princes\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the Cornish rebellion of 1497.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Scottish war tax\nAudley\nMarch to London\nBlackheath\nFines\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three stages in the career of Perkin Warbeck.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Ireland, 1491\nFrance\nBurgundy\nDeal\nScotland\nCornwall\nExecution\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three people who helped Henry VII to defeat the Yorkists.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Oxford\nJasper Tudor\nMargaret Beaufort\nSurrey\nElizabeth of York\nBray\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why Henry VII's throne was safer in 1499 than in 1486.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Heirs\nPretenders dead\nForeign treaties\nFewer claimants\nFinance\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Henry VII moved to the north in the spring of 1486.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Richard's supporters\nLovell\nShow himself\nYork\nPardons\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Battle of Stoke was more dangerous than it looked.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trained troops\nHeld-back reserves\nUncertain loyalty\nNew dynasty\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Margaret of Burgundy supported the pretenders.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Yorkist family\nLost trade rights\nHatred of Henry\nPower in Burgundy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Foreign support was the main reason why the pretenders were dangerous.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Burgundy, France, Scotland, Ireland\nAgainst: Yorkist feeling, weak claim\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Luck was the main reason for the survival of the Tudor dynasty in the years 1485 to 1509.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Bosworth, Stoke, one son lived\nAgainst: skill, money, diplomacy\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Yorkist threat was over by 1499.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Warbeck and Warwick executed\nAgainst: Suffolk\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Battle of Stoke, not Bosworth, was the real end of the Wars of the Roses.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: last battle, Lincoln\nAgainst: Warbeck, or 1485 as change of dynasty\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Lambert Simnel was a greater threat to Henry VII than Perkin Warbeck.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: battle on English soil, Lincoln, timing\nAgainst: Warbeck's foreign help, length, Stanley\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Taxation caused Henry VII more trouble than the Yorkists did.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1489, 1497\nAgainst: Stoke, Warbeck, plots\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Henry VII owed his survival to the weakness of his enemies.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: impostors, foreign self-interest\nAgainst: spies, mercy, marriage, money\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The marriage of Henry VII and Elizabeth of York did more than any battle to end the Wars of the Roses.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: united houses, heirs\nAgainst: Yorkist plots went on, Stoke\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From an official account by a royal herald, 1487 (adapted). \"And there was taken the lad that his rebels called King Edward, whose name was indeed John, by a valiant and gentle squire.\"\nSource B: From a history written for Henry VII by an Italian, about 1510 (adapted). \"The battle was fought for more than three hours before it was known which side would win. Those Germans, so practised in warfare, were in the forefront and yielded little to the English.\"\nSource C: From a letter by a Lincolnshire gentleman, July 1487. \"I kept within doors with a flux until the news was certain. I find that many of my neighbours had it also.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the rising of Lambert Simnel..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: eyewitness, gives a different name, shows confusion\nB: later, but used witnesses\nC: private, comic, shows caution of gentry\nKnowledge: Dublin, Lincoln, Oxford\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From Warbeck's confession, 1497 (adapted). \"I was born in the town of Tournai, and my father's name is John Osbeck. Against my will they made me to learn English, and taught me what I should do and say.\"\nSource B: From a report by the Spanish ambassador, January 1500 (adapted). \"England has never before been so tranquil and obedient as at present. There does not remain a drop of doubtful royal blood.\"\nSource C: From a London chronicle, 1499 (adapted). \"He was drawn from the Tower unto Tyburn. There upon a small scaffold he showed to the people that he was a stranger born, and took it on his death to be true.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the end of Perkin Warbeck..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: made in prison and published by the king, but details have been confirmed\nB: reports what Spain wanted to hear before the marriage\nC: eyewitness city record\nKnowledge: Warwick, Catherine of Aragon\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
  "2H.1": {
   "name": "France in Revolution: The Origins of the Revolution, 1774–89",
   "questions": [

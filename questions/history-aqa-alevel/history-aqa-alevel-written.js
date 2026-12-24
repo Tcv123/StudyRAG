@@ -1564,6 +1564,474 @@ const HISTORY_AQA_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "2B.1": {
+  "green": [
+   {
+    "q": "Outline two reasons why Henry VI's government was unpopular in 1450.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Loss of Normandy\n• Suffolk\n• Debts\n• Unfair justice in the counties\n• Grants to favourites",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two features of Jack Cade's Rebellion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Kent\n• Demands for new advisers\n• Entry to London\n• Lord Saye killed\n• Pardon, then Cade killed",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons for the rivalry between York and Somerset.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Normandy\n• Place at court\n• Debts to York\n• Possible heirs to the throne",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three steps towards war between 1453 and 1459.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Gascony\n• King's collapse\n• Protectorate\n• St Albans\n• Loveday\n• Blore Heath and Ludford",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was a crisis in England in 1450.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Normandy\n• Suffolk's fall\n• Debt\n• Cade\n• York's return",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Richard, Duke of York opposed the government.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Debts\n• Somerset\n• Left out of council\n• Claim as heir\n• Genuine complaints",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the first Battle of St Albans was fought.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• End of protectorate\n• Somerset\n• Fear\n• Neville and Percy feud",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why attempts at peace failed after 1455.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Revenge\n• Margaret\n• King's weakness\n• Loveday only for show\n• Armed followers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Henry VI was to blame for the outbreak of the Wars of the Roses.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: weak, generous, lost France, could not control nobles\n• Against: York's ambition, Somerset, Margaret, feuds, debt inherited\n• Judgement: other problems became a war because the king could not deal with them",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the demands of the Kent rebels, June 1450 (adapted). \"The king has had false counsel, for his lands are lost, his goods are lost, the sea is lost, France is lost.\"\nSource B: From a London chronicle, written in the 1450s (adapted). \"The captain rode through the city with a drawn sword and struck London Stone, saying that he was now lord. Then his men began to rob, and the citizens turned from him.\"\nSource C: From a letter by a Norfolk gentleman's servant to his master, August 1450. \"Every man here looks to the Duke of York's coming. Those who were great with Suffolk wear no badge now, and walk close to the wall.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the crisis of 1450..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: rebels' own case, loyal to king but not to advisers\n• B: citizen's view, shows shift in support\n• C: private, shows local effects\n• Knowledge: Suffolk, Saye, Normandy, York's return\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.2": {
+  "green": [
+   {
+    "q": "Outline two terms and effects of the Act of Accord.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Henry king for life\n• York as heir\n• Prince Edward disinherited\n• Margaret raised an army",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons why the Yorkists recovered in 1460.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Calais\n• Kent and London\n• Warwick's sea power\n• Grey's betrayal\n• Propaganda",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two results of the Battle of Towton.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lancastrian nobles killed\n• Edward secure as king\n• Henry's flight to Scotland\n• Northern earls beaten",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three battles between 1459 and 1461 and who won them.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Blore Heath, York\n• Ludford, Lancaster\n• Northampton, York\n• Wakefield, Lancaster\n• Mortimer's Cross, York\n• St Albans, Lancaster\n• Towton, York",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why York claimed the throne in October 1460.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Attainder\n• Descent\n• Control of Henry\n• Failure of protectorates\n• Safety",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Margaret failed to take London in February 1461.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Looting\n• Fear\n• Lack of supplies\n• Edward's approach\n• Citizens' choice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Edward IV was able to become king.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mortimer's Cross\n• London\n• Warwick\n• Henry's breach of the Accord\n• Towton",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the fighting became more savage in these years.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Revenge\n• Attainders\n• Wakefield\n• High stakes\n• No quarter for nobles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Yorkist victory in 1461 was mainly the result of Lancastrian mistakes.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: looting, retreat from London, harsh attainders\n• Against: Edward's skill, Warwick, Calais, London's support, luck at Towton\n• Judgement: mistakes gave the chance, and Edward was quick enough to take it",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From York's claim presented to Parliament, October 1460 (adapted). \"Though right for a time rest and be put to silence, yet it rots not, nor shall it perish.\"\nSource B: From a chronicle by an abbot who was present, 1460s (adapted). \"He walked straight to the king's throne and laid his hand upon the cushion. He stood there and turned to the people, looking for their applause. None came.\"\nSource C: From a letter by a merchant of London, October 1460. \"He came with trumpets and with the whole arms of England upon his banner. My neighbour said, there goes a king, and my wife said, we have one.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying York's claim to the throne in 1460..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: legal and formal, shows basis of claim\n• B: eyewitness, hostile to York's pride, but shows lack of support\n• C: private, shows public loyalty to Henry\n• Knowledge: Act of Accord, attainder of 1459\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.3": {
+  "green": [
+   {
+    "q": "Outline two reasons for the quarrel between Edward IV and Warwick.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Woodville marriage\n• Burgundy or France\n• Loss of influence\n• Marriages of Warwick's daughters",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two Lancastrian resistance in the years 1461 to 1465.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Northern castles\n• Scottish help\n• Hedgeley Moor and Hexham\n• Harlech\n• Henry captured",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons for the failure of the Readeption.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Distrust\n• War with Burgundy\n• Clarence\n• Margaret's delay\n• Edward's return",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three main events from 1469 to 1471.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Edgecote\n• Edward held and freed\n• Losecoat Field\n• Angers\n• Readeption\n• Barnet\n• Tewkesbury",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Warwick rebelled against Edward IV.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lost influence\n• Woodvilles\n• Foreign policy\n• Ambition\n• Clarence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Edward IV was forced to flee in 1470.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Montagu\n• Northern distraction\n• French-backed fleet\n• Few friends\n• Earlier leniency",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Edward IV recovered the throne in 1471.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Burgundy\n• Clarence\n• Speed\n• London\n• Fog at Barnet\n• Tewkesbury",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Woodville marriage caused resentment.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Secrecy\n• Rank\n• Size of family\n• Heirs taken\n• French talks",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Edward IV was responsible for the loss of his own throne in 1470.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: marriage, favourites, leniency, slow reaction\n• Against: Warwick's ambition, Clarence, Louis XI, Montagu\n• Judgement: his choices made an enemy, but few kings had to face a subject as powerful as Warwick",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a chronicle by a London writer, about 1469 (adapted). \"The Earl of Warwick had ever the good voice of the people, because he gave them to eat, and he was greatly loved and thought of.\"\nSource B: From the rebels' statement issued by Warwick and Clarence, July 1469 (adapted). \"The king has turned away the lords of his blood from his secret council, and has taken to him others not of his blood, inclining only to their counsel.\"\nSource C: From a letter by a Milanese envoy, 1464 (adapted). \"The king has married a widow of this land, to the great displeasure of many. The lords are consulting how to annul it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the quarrel between Edward IV and Warwick..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: explains popularity\n• B: propaganda, echoes earlier complaints of 1450\n• C: foreign observer, picks up gossip\n• Knowledge: Woodville gains, Burgundian alliance, Edgecote\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.4": {
+  "green": [
+   {
+    "q": "Outline two ways in which Edward IV increased his income after 1471.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crown lands\n• Chamber\n• French pension\n• Trade\n• Customs\n• Benevolences",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two men on whom Edward IV relied to govern the regions.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gloucester, north\n• Hastings, Midlands\n• Rivers and council, Wales\n• Stanley, north-west",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons for the fall of Clarence.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Earlier treason\n• Quarrels\n• Ankarette Twynho case\n• Rumours about Edward\n• Burgundian marriage plan",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three Edward IV's relations with foreign powers from 1471 to 1483.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Burgundy alliance\n• Invasion, 1475\n• Picquigny\n• Scottish truce, then war\n• Berwick\n• Treaty of Arras",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there was no major rebellion in England between 1471 and 1483.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No rival\n• Lords in regions\n• Pardons\n• Low taxes\n• Fear and respect",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Edward IV signed the Treaty of Picquigny.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Burgundy\n• Money\n• Winter\n• Cost\n• Honour kept",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Edward IV's finances improved.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Chamber\n• Pension\n• Trade\n• Peace",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the death of Edward IV led to a political crisis.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Age of heir\n• Woodvilles\n• Hastings\n• Gloucester\n• No plan accepted by all",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Edward IV was a successful king in the years 1471 to 1483.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: peace, solvency, order, court\n• Against: dependence on a few lords, late foreign failure, factions, succession\n• Judgement: he succeeded while he lived, but his methods needed an adult king",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a chronicle by a member of his council, 1486 (adapted). \"All men wondered that one so fond of company, drinking and pleasure should have a memory so good that he knew the names and lands of almost everyone in every shire.\"\nSource B: From a report by an Italian visitor, 1483 (adapted). \"He was easy of access to his friends and others, even the least notable. He took money from his subjects not by force, but as if they had given it freely.\"\nSource C: From a letter by a Norfolk merchant, 1475. \"He asked me what I would give him, and laid his hand upon my shoulder. It cost me ten pounds, and my wife says that the hand was cheap at five.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the qualities of Edward IV as king..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: insider, balanced, writes after 1485\n• B: visitor at the end of the reign, notes charm\n• C: private, wry, shows benevolences at work\n• Knowledge: Chamber, gentry, 1475\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.5": {
+  "green": [
+   {
+    "q": "Outline two steps by which Gloucester took the throne in 1483.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Stony Stratford\n• Protector\n• Hastings killed\n• Princes in the Tower\n• Declared illegitimate\n• Crowned",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two problems faced by Richard III after 1483.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Princes\n• Buckingham\n• Southern gentry\n• Death of heir\n• Money\n• Henry Tudor",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons for Henry Tudor's victory at Bosworth.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Stanleys\n• Northumberland\n• Oxford's command\n• French troops\n• Richard's charge",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three leading figures in the events of 1483 to 1485.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Edward V\n• Gloucester\n• Rivers\n• Hastings\n• Buckingham\n• Henry Tudor\n• Margaret Beaufort\n• Stanley",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Richard of Gloucester was able to take the throne in 1483.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Speed\n• Woodvilles unpopular\n• Northern army\n• Fear\n• Age of the king",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was a rebellion against Richard III in the autumn of 1483.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Princes\n• Household men\n• Buckingham\n• Margaret Beaufort\n• Woodvilles",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Henry Tudor became a serious threat to Richard III.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Exiles\n• Promise of marriage\n• France\n• No other rival\n• Richard's lack of heir",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Richard III lost the Battle of Bosworth.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Stanleys\n• Northumberland\n• Few nobles\n• Oxford\n• Risky charge",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Richard III was responsible for the downfall of the Yorkist dynasty.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: usurpation, princes, split Yorkists, northerners\n• Against: Edward IV's legacy, Woodvilles, death of heir, France, Stanleys\n• Judgement: the dynasty had survived worse, and it was his seizure of power that divided it",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a report by an Italian who was in London, December 1483 (adapted). \"I have seen men burst into tears when mention was made of him after his removal from men's sight. Already there was a suspicion that he had been done away with.\"\nSource B: From the Act of Parliament confirming Richard's title, 1484 (adapted). \"The said pretended marriage was made without the knowing and assent of the lords of this land, and all their issue have been bastards.\"\nSource C: From a letter by a bishop who travelled with Richard, September 1483 (adapted). \"He contents the people wherever he goes best that ever did prince. Many a poor man that has suffered wrong has been relieved and helped by him.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Richard's seizure of the throne in 1483..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: foreign and close to events, but had limited English\n• B: official case, made after the event\n• C: private letter by a man who gained from Richard\n• Knowledge: princes, Hastings, progress of 1483\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2B.6": {
+  "green": [
+   {
+    "q": "Outline two reasons why Lambert Simnel's rising failed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Few English supporters\n• Foreign troops\n• Real Warwick shown\n• Oxford's men at Stoke",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two foreign rulers who helped Perkin Warbeck.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Charles VIII\n• Margaret of Burgundy\n• Maximilian\n• James IV",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two ways in which Henry VII dealt with Yorkist nobles.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Marriage\n• Pardons\n• Attainders\n• Bonds\n• Surrey's return to favour\n• Execution",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three risings and plots between 1486 and 1499.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Lovell and Stafford\n• Simnel\n• Yorkshire\n• Warbeck\n• Stanley\n• Cornish\n• Tower plot",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Lambert Simnel was a serious threat to Henry VII.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• New king\n• Lincoln\n• Ireland\n• Burgundy\n• German troops\n• Stoke",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the rebellion of 1489 broke out in Yorkshire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tax for Brittany\n• Poor harvest\n• Memory of Richard III\n• Northumberland disliked",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Perkin Warbeck failed to win the throne.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Little English help\n• Foreign rulers changed\n• Henry's spies\n• Poor soldier\n• Doubts over identity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Earl of Warwick was executed in 1499.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Yorkist heir\n• Tower plot\n• Spanish marriage\n• Succession\n• Henry's fears",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Yorkist opposition was never a serious danger to Henry VII in the years 1486 to 1499.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: little English support, impostors, defeats\n• Against: Stoke, foreign help, Stanley, length of Warbeck affair\n• Judgement: dangerous in 1487, and after that mainly costly and worrying",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a letter by Henry VII, July 1493 (adapted). \"Another feigned lad called Perkin Warbeck, born at Tournai in Picardy, has been in Ireland and called himself the second son of our cousin King Edward.\"\nSource B: From Warbeck's proclamation in the north, 1496 (adapted). \"By God's grace we escaped from the Tower of London. Our mortal enemy has by false means obtained the crown, and robs our people by taxes and by other unlawful means.\"\nSource C: From a letter by a merchant of London in Antwerp, 1494. \"He carries himself well, and the Duchess weeps when he enters the room. But our cloth lies in the warehouse, and princes do not pay for that.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the threat from Perkin Warbeck..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: official, dismissive, but shows that he was worried enough to investigate\n• B: propaganda, uses tax complaints\n• C: private, shows trade costs\n• Knowledge: Burgundy embargo, Stanley, Scotland\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
  "2H.1": {
   "green": [
    {
