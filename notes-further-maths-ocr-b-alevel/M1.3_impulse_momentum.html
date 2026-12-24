@@ -1,18 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAG Learning — M1.3: Impulse and Momentum — OCR B Further Maths</title>
+<title>M1.3: Impulse and Momentum | RAG Learning</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
-  .container { max-width: 820px; margin: 0 auto; }
+  .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
   h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
   h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
@@ -26,8 +25,9 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
-  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.05rem; text-align: center; overflow-x: auto; }
-  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
   table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
@@ -38,6 +38,7 @@
   div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
   p, li, td { overflow-wrap: anywhere; }
 }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
 </style>
 </head>
 <body>
@@ -47,100 +48,129 @@
     <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
   </a>
   <span style="color:#999;font-size:14px;">›</span>
-  <a href="../subject-notes/further-maths-ocr-b-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">OCR B Further Maths</a>
+  <a href="../subject-notes/further-maths-ocr-b-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">OCR B (MEI) Further Maths</a>
 </div>
 
-<p class="spec-ref">OCR B A-Level Further Mathematics (MEI, H645) — Mechanics Option Section M1.3</p>
+<p class="spec-ref">OCR A-Level Further Mathematics B (MEI) (H645): Topic M1.3</p>
 <h1>M1.3: Impulse and Momentum</h1>
 
-<h2>1. Momentum and Impulse</h2>
+<h2>1. Momentum and its direction</h2>
+<p>A 3 kg particle that moves to the right at 4 m s⁻¹ has momentum \(+12\) N s. The same particle that moves to the left has momentum \(-12\) N s.</p>
+<p><strong>Always choose a positive direction first.</strong> Then give every velocity a sign.</p>
+<table>
+  <tr><th>Quantity</th><th>Formula</th><th>Scalar or vector?</th></tr>
+  <tr><td>Momentum</td><td>\(m\mathbf v\)</td><td>Vector</td></tr>
+  <tr><td>Impulse</td><td>\(\mathbf Ft\), or \(m\mathbf v-m\mathbf u\)</td><td>Vector</td></tr>
+  <tr><td>Kinetic energy</td><td>\(\tfrac12mv^2\)</td><td>Scalar</td></tr>
+</table>
 
-<div class="definition">
-  <strong>Momentum:</strong> \(\mathbf{p} = m\mathbf{v}\) &nbsp;(kg m/s; vector).<br>
-  <strong>Impulse:</strong> \(\mathbf{J} = \int \mathbf{F}\,dt = \Delta \mathbf{p} = m\mathbf{v} - m\mathbf{u}\) &nbsp;(N s).
-</div>
+<h2>2. The impulse–momentum principle</h2>
+<div class="equation">$$I=Ft=mv-mu$$</div>
+<p>If a constant force \(F\) acts for a time \(t\), its impulse is \(Ft\). This is equal to the change in momentum.</p>
+<div class="example"><strong>Worked example: a constant force</strong><br>A 5 kg box is at rest on a smooth floor. A force of 20 N acts on it for 3 s.<br>\(I=20\times3=60\) N s<br>\(60=5v-0\), so \(v=12\) m s⁻¹.</div>
+<div class="example"><strong>Worked example: a ball that bounces back</strong><br>A 0.2 kg ball hits a wall at 10 m s⁻¹ and returns at 7 m s⁻¹. Take away from the wall as positive.<br>\(I=0.2\times7-0.2\times(-10)=3.4\) N s. The velocities have opposite signs, so the sizes add.</div>
+<h3>When the weight matters</h3>
+<p>In a very short impact, the weight is small next to the impact force, and we ignore its impulse. If the impact lasts longer, use the <strong>resultant</strong> force.</p>
+<div class="example"><strong>Worked example: falling into mud</strong><br>A 2 kg stone hits mud at 7 m s⁻¹ and stops in 0.1 s. Find the average force \(R\) of the mud.<br>Take up as positive: \((R-2\times9.8)\times0.1=0-2\times(-7)=14\)<br>\(R-19.6=140\), so \(R=160\) N (2 s.f.).</div>
+<div class="exam-tip"><strong>Exam tip:</strong> A short time gives a large force. This is why helmets and airbags work: they make the time longer, so the force is smaller for the same change in momentum.</div>
 
-<p>The impulse of a force equals the change in momentum it produces — a direct consequence of \(\mathbf{F} = m\mathbf{a}\) integrated in time.</p>
+<h2>3. Conservation of momentum</h2>
+<div class="definition"><strong>Conservation of momentum:</strong> if no external force acts on a system, its total momentum does not change.</div>
+<p>When two particles collide, each gives the other an impulse of the same size in the opposite direction (Newton's third law). So the total change in momentum is zero.</p>
+<div class="equation">$$m_1u_1+m_2u_2=m_1v_1+m_2v_2$$</div>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 156" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="A direct collision (take one direction as positive)" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar12k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar12b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar12r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar12g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar12o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="320.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">A direct collision (take one direction as positive)</text>
+<line x1="20.0" y1="120.0" x2="300.0" y2="120.0" stroke="#64748b" stroke-width="1.5"/><text x="160" y="40" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">Before</text><circle cx="90.0" cy="98.0" r="22" fill="#bfdbfe" stroke="#1a1a2e" stroke-width="1.5"/><text x="90" y="102" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">m₁</text><circle cx="220.0" cy="98.0" r="22" fill="#fecaca" stroke="#1a1a2e" stroke-width="1.5"/><text x="220" y="102" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">m₂</text><line x1="68.0" y1="64.0" x2="116.0" y2="64.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar12b)"/><text x="92" y="54" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">u₁</text><line x1="200.0" y1="64.0" x2="232.0" y2="64.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar12r)"/><text x="216" y="54" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">u₂</text><line x1="340.0" y1="120.0" x2="620.0" y2="120.0" stroke="#64748b" stroke-width="1.5"/><text x="480" y="40" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">After</text><circle cx="410.0" cy="98.0" r="22" fill="#bfdbfe" stroke="#1a1a2e" stroke-width="1.5"/><text x="410" y="102" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">m₁</text><circle cx="540.0" cy="98.0" r="22" fill="#fecaca" stroke="#1a1a2e" stroke-width="1.5"/><text x="540" y="102" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">m₂</text><line x1="388.0" y1="64.0" x2="436.0" y2="64.0" stroke="#1a73e8" stroke-width="2.5" marker-end="url(#ar12b)"/><text x="412" y="54" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">v₁</text><line x1="520.0" y1="64.0" x2="578.0" y2="64.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ar12r)"/><text x="548" y="54" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">v₂</text><text x="160" y="142" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">speed of approach = u₁ − u₂</text><text x="480" y="142" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e">speed of separation = v₂ − v₁</text>
+</svg></div>
+<p><strong>Method</strong></p>
+<ol>
+  <li>Draw "before" and "after" diagrams.</li>
+  <li>Choose the positive direction.</li>
+  <li>Write the momentum equation, with a sign for each velocity.</li>
+  <li>If an answer is negative, the particle moves in the negative direction.</li>
+</ol>
+<div class="example"><strong>Worked example: particles that join</strong><br>A 3 kg particle at 4 m s⁻¹ hits a 5 kg particle that moves towards it at 2 m s⁻¹. They coalesce (join).<br>\(3\times4+5\times(-2)=8v\), so \(v=0.25\) m s⁻¹ in the direction of the 3 kg particle.</div>
+<div class="example"><strong>Worked example: find a mass</strong><br>P (2 kg) moves at 6 m s⁻¹ and hits Q (\(m\) kg), which is at rest. After the collision, P moves at 1 m s⁻¹ in the same direction and Q at 4 m s⁻¹.<br>\(2\times6=2\times1+4m\), so \(m=2.5\) kg.</div>
+<div class="example"><strong>Worked example: the impulse in a collision</strong><br>In the last example, the impulse on Q is \(2.5\times4-0=10\) N s. The impulse on P is \(2\times1-2\times6=-10\) N s: the same size, in the opposite direction.</div>
+<p><strong>Explosions and guns.</strong> If an object at rest breaks into two parts, the total momentum is still zero. So the parts move in opposite directions, with momentum of the same size.</p>
 
-<h3>Conservation of Momentum</h3>
-<p>For an isolated system (no external forces), total momentum is conserved:</p>
-<div class="equation">\(\sum m_i \mathbf{u}_i = \sum m_i \mathbf{v}_i.\)</div>
+<h2>4. Momentum as a vector</h2>
+<p>In two dimensions, write each velocity with \(\mathbf i\) and \(\mathbf j\) components.</p>
+<div class="equation">$$\mathbf I=m\mathbf v-m\mathbf u$$</div>
+<div class="example"><strong>Worked example: find the new velocity</strong><br>A 0.5 kg ball has velocity \((4\mathbf i-2\mathbf j)\) m s⁻¹. It receives an impulse of \((-3\mathbf i+4\mathbf j)\) N s.<br>\(-3\mathbf i+4\mathbf j=0.5\mathbf v-0.5(4\mathbf i-2\mathbf j)\)<br>\(0.5\mathbf v=-\mathbf i+3\mathbf j\), so \(\mathbf v=(-2\mathbf i+6\mathbf j)\) m s⁻¹.</div>
+<div class="example"><strong>Worked example: size and direction of an impulse</strong><br>A 2 kg particle changes its velocity from \(3\mathbf i\) to \((\mathbf i+2\mathbf j)\) m s⁻¹.<br>\(\mathbf I=2(\mathbf i+2\mathbf j)-2(3\mathbf i)=(-4\mathbf i+4\mathbf j)\) N s<br>Size \(=\sqrt{16+16}=5.66\) N s, at 135° to \(\mathbf i\).</div>
+<div class="example"><strong>Worked example: two particles that join</strong><br>A 2 kg particle with velocity \((3\mathbf i+\mathbf j)\) m s⁻¹ hits a 1 kg particle with velocity \((-3\mathbf i+4\mathbf j)\) m s⁻¹. They coalesce.<br>\(2(3\mathbf i+\mathbf j)+(-3\mathbf i+4\mathbf j)=3\mathbf v\), so \(\mathbf v=(\mathbf i+2\mathbf j)\) m s⁻¹.</div>
+<h3>With angles and no vectors</h3>
+<p>Give the velocities components in two directions at right angles. You can also draw the triangle \(m\mathbf u+\mathbf I=m\mathbf v\) and use the cosine rule.</p>
+<div class="example"><strong>Worked example: a triangle</strong><br>A 0.4 kg ball at 10 m s⁻¹ is hit so that it moves at 10 m s⁻¹ at 60° to its first direction.<br>The momentum is 4 N s before and after, with 60° between them, so the triangle is equilateral. The impulse is 4 N s.</div>
 
-<h2>2. One-Dimensional Collisions</h2>
+<h2>5. Kinetic energy in a collision</h2>
+<p>Momentum is conserved in every collision. Kinetic energy usually is not: some becomes heat and sound.</p>
+<div class="example"><strong>Worked example: energy lost</strong><br>The 3 kg and 5 kg particles above have \(\tfrac12(3)(16)+\tfrac12(5)(4)=34\) J before, and \(\tfrac12(8)(0.0625)=0.25\) J after. The loss is 33.75 J.</div>
+<p>In an explosion, kinetic energy <strong>increases</strong>. The energy comes from the explosive.</p>
 
-<p>Two particles of masses \(m_1, m_2\) travelling along a straight line with velocities \(u_1, u_2\) collide, emerging with velocities \(v_1, v_2\).</p>
+<h2>6. Newton's law of restitution</h2>
+<div class="equation">$$e=\frac{\text{speed of separation}}{\text{speed of approach}}\qquad\qquad v_2-v_1=e(u_1-u_2)$$</div>
+<table>
+  <tr><th>Value</th><th>Name</th><th>What happens</th></tr>
+  <tr><td>\(e=1\)</td><td>Perfectly elastic</td><td>No kinetic energy is lost</td></tr>
+  <tr><td>\(0&lt;e&lt;1\)</td><td>Inelastic</td><td>Some kinetic energy is lost</td></tr>
+  <tr><td>\(e=0\)</td><td>Perfectly inelastic</td><td>The objects do not separate</td></tr>
+</table>
+<p><strong>To solve a direct collision,</strong> write two equations: conservation of momentum and restitution. Then solve them together.</p>
+<div class="example"><strong>Worked example: a direct collision</strong><br>A (2 kg, 6 m s⁻¹) hits B (3 kg, 1 m s⁻¹), which moves in the same direction. \(e=0.5\).<br>Momentum: \(2\times6+3\times1=2v_A+3v_B\), so \(2v_A+3v_B=15\)<br>Restitution: \(v_B-v_A=0.5(6-1)=2.5\)<br>Solve: \(2v_A+3(v_A+2.5)=15\), so \(v_A=1.5\) and \(v_B=4\) m s⁻¹.</div>
+<div class="example"><strong>Worked example: spheres that move towards each other</strong><br>A (1 kg) moves at 5 m s⁻¹ and B (2 kg) moves at 3 m s⁻¹ towards it. \(e=\tfrac14\). Take the direction of A as positive.<br>Momentum: \(5-6=v_A+2v_B\). Speed of approach: \(5+3=8\), so \(v_B-v_A=2\).<br>\(v_A+2(v_A+2)=-1\), so \(v_A=-\tfrac53\) and \(v_B=\tfrac13\) m s⁻¹. Both have reversed.</div>
+<h3>Loss of kinetic energy</h3>
+<div class="example"><strong>Worked example: the kinetic energy lost</strong><br>In the first example, before: \(\tfrac12(2)(36)+\tfrac12(3)(1)=37.5\) J. After: \(\tfrac12(2)(2.25)+\tfrac12(3)(16)=26.25\) J. The loss is 11.25 J.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> In a question with letters, check that your answer for the energy lost has the factor \((1-e^2)\). When \(e=1\) it must be zero.</div>
 
-<div class="equation">\(m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2\) &nbsp;(conservation of momentum)</div>
+<h2>7. Impact with a fixed surface</h2>
+<p>A fixed surface does not move, so the rebound speed is \(e\times\) the impact speed.</p>
+<p>A ball that is dropped from height \(h\) hits the floor at \(\sqrt{2gh}\) and rises to a height of \(e^2h\). After \(n\) bounces, the height is \(e^{2n}h\).</p>
+<div class="example"><strong>Worked example: total distance</strong><br>A ball is dropped from 2 m, with \(e=0.5\). The bounce heights are 0.5, 0.125, … (ratio \(\tfrac14\)).<br>Total distance \(=2+2\times\dfrac{0.5}{1-\frac14}=3.33\) m.</div>
 
-<h3>Newton's Experimental Law of Restitution</h3>
-<div class="definition">
-  For a collision between two bodies along the line of centres:
-  \[\text{speed of separation} = e \times \text{speed of approach}\]
-  i.e. \(v_2 - v_1 = -e(u_2 - u_1)\), where \(0 \le e \le 1\) is the <strong>coefficient of restitution</strong>.
-</div>
-
-<p>\(e = 1\) → <em>perfectly elastic</em> (kinetic energy conserved). \(e = 0\) → <em>perfectly inelastic</em> (objects stick together).</p>
-
-<h3>Kinetic Energy</h3>
-<p>Total KE \(= \tfrac{1}{2}m_1 v_1^2 + \tfrac{1}{2}m_2 v_2^2\). In general, KE is lost in collisions unless \(e = 1\).</p>
-<div class="equation">\(\text{KE lost} = \tfrac{1}{2}\dfrac{m_1 m_2}{m_1 + m_2}(u_1 - u_2)^2\,(1 - e^2)\)</div>
-
-<div class="example">
-  <strong>A 2 kg ball moving at 5 m/s collides with a stationary 3 kg ball. Coefficient of restitution \(e = 0.4\). Find the velocities after the collision.</strong><br>
-  Momentum: \(2(5) + 3(0) = 2v_1 + 3v_2 \Rightarrow 10 = 2v_1 + 3v_2\).<br>
-  Restitution: \(v_2 - v_1 = 0.4(5 - 0) = 2 \Rightarrow v_2 = v_1 + 2\).<br>
-  Substitute: \(10 = 2v_1 + 3(v_1 + 2) = 5v_1 + 6 \Rightarrow v_1 = 0.8\) m/s, \(v_2 = 2.8\) m/s.
-</div>
-
-<h2>3. Collisions with a Smooth Wall</h2>
-
-<p>Impact is perpendicular to the wall, so the parallel component of velocity is unchanged; the perpendicular component reverses and is multiplied by \(e\):</p>
-<div class="equation">\(v_\perp = -e\,u_\perp, \qquad v_\| = u_\|.\)</div>
-
-<p>For a ball bouncing vertically with \(e < 1\), successive heights form a geometric sequence with ratio \(e^2\).</p>
-
-<div class="example">
-  <strong>A ball dropped from height \(h\) bounces to height \(e^2 h\).</strong><br>
-  With \(e\) the coefficient of restitution on a flat floor, if dropped from \(h\), it hits with speed \(v = \sqrt{2gh}\) and leaves with speed \(ev\), reaching height \(h' = (ev)^2 / (2g) = e^2 h\). So successive heights are \(h, e^2 h, e^4 h, \ldots\).
-</div>
-
-<h2>4. Two-Dimensional Collisions (Oblique Impact)</h2>
-
-<p>For a ball hitting a smooth wall obliquely, resolve the velocity into components parallel and perpendicular to the wall:</p>
+<h2>8. Successive direct impacts</h2>
+<p>Take one collision at a time. After each one, ask whether another will follow.</p>
 <ul>
-  <li>Parallel: unchanged.</li>
-  <li>Perpendicular: magnitude multiplied by \(e\), direction reversed.</li>
+  <li>A follows B in the same direction: they collide again only if A is <strong>faster</strong> than B.</li>
+  <li>If B hits a wall and comes back, it meets A again if A is at rest or moves towards the wall.</li>
+  <li>If A moves away from the wall, B catches it only if B is faster.</li>
+  <li>If an answer contains \(e\), use \(0\le e\le1\) to decide on the direction.</li>
 </ul>
+<div class="example"><strong>Worked example: a direction that depends on e</strong><br>A (mass \(m\), speed \(u\)) hits B (mass \(2m\), at rest).<br>\(u=v_A+2v_B\) and \(v_B-v_A=eu\), so \(v_A=\dfrac{u(1-2e)}{3}\) and \(v_B=\dfrac{u(1+e)}{3}\).<br>A bounces back if \(v_A&lt;0\). This means \(e>\tfrac12\).</div>
+<div class="example"><strong>Worked example: three spheres</strong><br>After this, B hits C (mass \(2m\), at rest) with the same \(e\). Then B has velocity \(\tfrac12v_B(1-e)=\dfrac{u(1-e^2)}6\).<br>A hits B again if \(\dfrac{1-2e}3>\dfrac{1-e^2}6\), so \(e^2-4e+1>0\) and \(e&lt;2-\sqrt3\).</div>
 
-<p>For collisions between two spheres, use conservation of momentum <em>along</em> the line of centres (with restitution) and <em>perpendicular</em> to it (unchanged, assuming smooth spheres).</p>
+<h2>9. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Ignoring direction</td><td>Give each velocity a sign</td></tr>
+  <tr><td>\(0.2(10-7)\) for a ball that bounces back</td><td>\(0.2(10+7)\): the direction has changed</td></tr>
+  <tr><td>Forgetting the unit of impulse</td><td>N s</td></tr>
+  <tr><td>Finding \(\mathbf v-\mathbf u\) and stopping</td><td>Multiply by the mass to get the impulse</td></tr>
+  <tr><td>Giving a vector when the question asks for magnitude</td><td>Use Pythagoras' theorem</td></tr>
+</table>
+<p><strong>Assumptions.</strong> We model objects as particles. We ignore air resistance and any external impulse during the collision.</p>
 
-<h2>5. Impulse as a Vector</h2>
-
-<p>In 2D/3D problems, impulse \(\mathbf{J} = \Delta(m\mathbf{v})\) is a vector. Write components separately.</p>
-
-<div class="example">
-  <strong>A ball of mass 0.5 kg has velocity \((4, -3)\) m/s before impact and \((-2, -3)\) m/s after. Find the impulse.</strong><br>
-  \(\mathbf{J} = 0.5((-2, -3) - (4, -3)) = 0.5(-6, 0) = (-3, 0)\) N s.<br>
-  Magnitude: \(|\mathbf{J}| = 3\) N s, directed along the negative \(x\)-axis.
-</div>
-
-<h2>6. Multi-Body Collisions</h2>
-
-<p>With three (or more) bodies, apply conservation of momentum and restitution to each collision in turn, using the post-first-collision velocities as inputs to the next.</p>
-
-<h2>7. Exam Style Strategy</h2>
-<ul>
-  <li>Draw a clear diagram showing velocities before and after, with consistent sign convention.</li>
-  <li>Write momentum conservation and Newton's law of restitution as two equations — solve simultaneously.</li>
-  <li>For oblique impacts, resolve velocities perpendicular and parallel to the relevant surface/line of centres.</li>
-  <li>Check the answer makes physical sense — directions consistent, KE not gained.</li>
-</ul>
+<h2>10. Quick check</h2>
+<ol>
+  <li>A 0.5 kg ball speeds up from 4 to 10 m s⁻¹ in a straight line. Find the impulse.</li>
+  <li>A 60 kg skater at rest pushes a 40 kg skater away at 3 m s⁻¹. Find the speed of the 60 kg skater.</li>
+  <li>A 2 kg particle at rest receives an impulse of \((6\mathbf i-8\mathbf j)\) N s. Find its speed.</li>
+  <li>A 4 kg particle at 5 m s⁻¹ coalesces with a 1 kg particle at rest. Find the speed after.</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) 3 N s. (2) \(60v=40\times3\), so 2 m s⁻¹. (3) \(\mathbf v=3\mathbf i-4\mathbf j\), so 5 m s⁻¹. (4) \(20=5v\), so 4 m s⁻¹.</div>
 
 </div>
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
+  document.addEventListener("DOMContentLoaded", function() {
     renderMathInElement(document.body, {
-      delimiters: [{left: '$$', right: '$$', display: true}, {left: '\\[', right: '\\]', display: true}, {left: '\\(', right: '\\)', display: false}]
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
     });
   });
 </script>

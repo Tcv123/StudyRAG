@@ -1,0 +1,65 @@
+<h2>Why use a non-parametric test?</h2>
+<div class="definition"><strong>Non-parametric test:</strong> a test that does not assume a particular distribution, such as the normal distribution, for the population.</div>
+<p>A \(z\)-test or a \(t\)-test for a mean needs a normal population or a large sample. If the sample is small and you cannot assume a normal population, test the <strong>median</strong> with a non-parametric test instead.</p>
+
+<h2>State the hypotheses</h2>
+<p>The hypotheses are about the <strong>population median</strong>. Define your symbol in context, for example "where \(m\) is the median time for all customers".</p>
+<table>
+  <tr><th>What you are testing</th><th>\(H_0\)</th><th>\(H_1\)</th></tr>
+  <tr><td>The median has increased</td><td>\(m=m_0\)</td><td>\(m&gt;m_0\) (one-tailed)</td></tr>
+  <tr><td>The median has decreased</td><td>\(m=m_0\)</td><td>\(m&lt;m_0\) (one-tailed)</td></tr>
+  <tr><td>The median has changed</td><td>\(m=m_0\)</td><td>\(m\ne m_0\) (two-tailed)</td></tr>
+</table>
+
+<h2>The Wilcoxon signed-rank test for one median</h2>
+<p>This test uses the <strong>sizes</strong> of the differences as well as their signs. It needs one assumption: the population is <strong>symmetrical</strong>.</p>
+<ol>
+  <li>Write \(H_0: m=m_0\) and \(H_1\), where \(m\) is the population median. State the significance level.</li>
+  <li>Find each difference from \(m_0\). Leave out any that are zero and reduce \(n\).</li>
+  <li>Rank the differences by size, ignoring the signs. The smallest has rank 1. Tied values share the mean of their ranks.</li>
+  <li>Add the ranks of the positive differences to get \(W_+\), and of the negative ones to get \(W_-\).</li>
+  <li>Check that \(W_++W_-=\tfrac12n(n+1)\).</li>
+  <li>The test statistic \(T\) is the smaller of the two. For a one-tailed test, make sure that it is on the side that \(H_1\) predicts to be small.</li>
+  <li>Reject \(H_0\) if \(T\le\) the critical value in the tables.</li>
+</ol>
+<div class="example"><strong>Worked example:</strong> A café claims that the median wait is 20 minutes. A customer believes it is longer. The waits, in minutes, on 10 random days are 27, 18, 31, 24, 35, 16, 29, 22, 33 and 25. Test at the 5% level.<br><br>
+\(H_0:m=20\), \(H_1:m&gt;20\), where \(m\) is the population median wait.
+<table>
+  <tr><th>Difference</th><td>7</td><td>−2</td><td>11</td><td>4</td><td>15</td><td>−4</td><td>9</td><td>2</td><td>13</td><td>5</td></tr>
+  <tr><th>Rank</th><td>6</td><td>1.5</td><td>8</td><td>3.5</td><td>10</td><td>3.5</td><td>7</td><td>1.5</td><td>9</td><td>5</td></tr>
+</table>
+\(W_-=1.5+3.5=5\) and \(W_+=50\). Check: \(5+50=55=\tfrac12\times10\times11\).<br>
+For \(n=10\), one-tailed at 5%, the critical value is 10.<br>
+\(5\le10\), so reject \(H_0\). There is sufficient evidence at the 5% level to suggest that the median wait is longer than 20 minutes.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> For most tests you reject \(H_0\) when the statistic is large. For Wilcoxon tests you reject it when the statistic is <strong>small</strong>.</div>
+
+<h2>Why the test works</h2>
+<p>If \(H_0\) is true and the population is symmetrical, a difference of any size is equally likely to be positive or negative. So \(W_+\) and \(W_-\) should be close to each other, near \(\tfrac14n(n+1)\). A very small total on one side is unlikely, so it is evidence against \(H_0\).</p>
+<div class="example"><strong>Worked example:</strong> With \(n=5\), there are \(2^5=32\) equally likely patterns of signs. Only one of them makes every difference positive, so \(P(W_-=0)=\tfrac1{32}=0.031\).<br>
+This is below 5% but above 1%. So with 5 differences a one-tailed test can never reject \(H_0\) at the 1% level, whatever the data.</div>
+
+<h2>Check the assumptions</h2>
+<ul>
+  <li>The sample is <strong>random</strong>, so the values are independent and represent the population.</li>
+  <li>The population is <strong>symmetrical</strong>. A box plot or dot plot of the sample can show whether this is reasonable. If there is strong skew, the test should not be used.</li>
+  <li>The population does not have to be normal. If it is normal, a \(t\)-test or \(z\)-test is better, because it is more likely to detect a real change.</li>
+</ul>
+
+<h2>Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correction</th></tr>
+  <tr><td>Writing hypotheses about the mean or the sample median</td><td>Use the population <strong>median</strong></td></tr>
+  <tr><td>Ranking the values rather than the differences</td><td>Subtract \(m_0\) first, then rank by size</td></tr>
+  <tr><td>Rejecting \(H_0\) because \(T\) is larger than the critical value</td><td>Reject when \(T\) is less than or equal to the critical value</td></tr>
+  <tr><td>Keeping a difference of zero</td><td>Leave it out and reduce \(n\)</td></tr>
+  <tr><td>Writing "the median is longer than 20"</td><td>Write "there is sufficient evidence to suggest that the median is longer than 20", in context</td></tr>
+</table>
+
+<h2>Quick check</h2>
+<ol>
+  <li>A signed-rank test has \(n=12\) and \(W_+=17\). Find \(W_-\).</li>
+  <li>Differences of 3, −3 and 3 would take ranks 4, 5 and 6. What rank is each given?</li>
+  <li>The critical value is 13 and \(T=13\). Do you reject \(H_0\)?</li>
+  <li>State the assumption about the population.</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(78-17=61\). (2) 5 each. (3) Yes, because \(T\le\) the critical value. (4) Its distribution is symmetrical.</div>

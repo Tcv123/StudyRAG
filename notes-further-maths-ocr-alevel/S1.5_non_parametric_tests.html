@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S1.5: Non-parametric Tests | RAG Learning</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-ocr-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">OCR A Further Maths</a>
+</div>
+
+<p class="spec-ref">OCR A-Level Further Mathematics A (H245): Topic S1.5</p>
+<h1>S1.5: Non-parametric Tests</h1>
+
+<h2>1. Why use a non-parametric test?</h2>
+<div class="definition"><strong>Non-parametric test:</strong> a test that does not assume a particular distribution, such as the normal distribution, for the population.</div>
+<p>A \(z\)-test or a \(t\)-test for a mean needs a normal population or a large sample. If the sample is small and you cannot assume a normal population, test the <strong>median</strong> with a non-parametric test instead.</p>
+<table>
+  <tr><th>Data</th><th>Can you assume symmetry?</th><th>Test</th></tr>
+  <tr><td>One sample, or paired data</td><td>No</td><td>Sign test</td></tr>
+  <tr><td>One sample, or paired data</td><td>Yes</td><td>Wilcoxon signed-rank test</td></tr>
+  <tr><td>Two independent samples</td><td>The two distributions have the same shape</td><td>Wilcoxon rank-sum test</td></tr>
+</table>
+<p>Use the test with the most information that your assumptions allow. When a normal model is suitable, the \(t\)-test or \(z\)-test is better still, because it is more likely to detect a real difference.</p>
+
+<h2>2. The sign test</h2>
+<p>If the median is \(m_0\), each value is equally likely to be above or below it. So the number of positive differences is \(X\sim B(n,\tfrac12)\) when \(H_0\) is true. Leave out any difference of zero.</p>
+<div class="example"><strong>Worked example:</strong> A café claims that the median wait is 20 minutes. On 10 random days, 8 waits are longer than this and 2 are shorter. Test at the 5% level whether the median is longer than 20 minutes.<br><br>
+\(H_0:m=20\), \(H_1:m&gt;20\), where \(m\) is the population median wait.<br>
+\(X\sim B(10,\tfrac12)\) and \(P(X\ge8)=\dfrac{45+10+1}{1024}=0.0547\).<br>
+\(0.0547&gt;0.05\), so do not reject \(H_0\). There is insufficient evidence at the 5% level to suggest that the median wait is longer than 20 minutes.</div>
+<p>The sign test makes very few assumptions, but it ignores how far each value is from the median. The next section uses the same café and reaches a different conclusion, because it uses that extra information.</p>
+
+<h2>3. The Wilcoxon signed-rank test for one median</h2>
+<p>This test uses the <strong>sizes</strong> of the differences as well as their signs. It needs one assumption: the population is <strong>symmetrical</strong>.</p>
+<ol>
+  <li>Write \(H_0: m=m_0\) and \(H_1\), where \(m\) is the population median. State the significance level.</li>
+  <li>Find each difference from \(m_0\). Leave out any that are zero and reduce \(n\).</li>
+  <li>Rank the differences by size, ignoring the signs. The smallest has rank 1. Tied values share the mean of their ranks.</li>
+  <li>Add the ranks of the positive differences to get \(W_+\), and of the negative ones to get \(W_-\).</li>
+  <li>Check that \(W_++W_-=\tfrac12n(n+1)\).</li>
+  <li>The test statistic \(T\) is the smaller of the two. For a one-tailed test, make sure that it is on the side that \(H_1\) predicts to be small.</li>
+  <li>Reject \(H_0\) if \(T\le\) the critical value in the tables.</li>
+</ol>
+<div class="example"><strong>Worked example:</strong> A café claims that the median wait is 20 minutes. A customer believes it is longer. The waits, in minutes, on 10 random days are 27, 18, 31, 24, 35, 16, 29, 22, 33 and 25. Test at the 5% level.<br><br>
+\(H_0:m=20\), \(H_1:m&gt;20\), where \(m\) is the population median wait.
+<table>
+  <tr><th>Difference</th><td>7</td><td>−2</td><td>11</td><td>4</td><td>15</td><td>−4</td><td>9</td><td>2</td><td>13</td><td>5</td></tr>
+  <tr><th>Rank</th><td>6</td><td>1.5</td><td>8</td><td>3.5</td><td>10</td><td>3.5</td><td>7</td><td>1.5</td><td>9</td><td>5</td></tr>
+</table>
+\(W_-=1.5+3.5=5\) and \(W_+=50\). Check: \(5+50=55=\tfrac12\times10\times11\).<br>
+For \(n=10\), one-tailed at 5%, the critical value is 10.<br>
+\(5\le10\), so reject \(H_0\). There is sufficient evidence at the 5% level to suggest that the median wait is longer than 20 minutes.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> For most tests you reject \(H_0\) when the statistic is large. For Wilcoxon tests you reject it when the statistic is <strong>small</strong>.</div>
+
+<h2>4. Paired samples</h2>
+<p>When two sets of data come in pairs, such as before and after for the same person, find the difference for each pair. Then use the sign test or the signed-rank test on the differences, with \(H_0\): the median difference is 0.</p>
+<div class="example"><strong>Worked example:</strong> Eight runners record a time, in seconds, before and after a training course. Test at the 5% level whether the course reduces times. Assume that the differences have a symmetrical distribution.
+<table>
+  <tr><th>Before</th><td>62</td><td>58</td><td>71</td><td>66</td><td>60</td><td>69</td><td>64</td><td>73</td></tr>
+  <tr><th>After</th><td>59</td><td>59</td><td>65</td><td>64</td><td>55</td><td>62</td><td>60</td><td>64</td></tr>
+  <tr><th>Before − after</th><td>3</td><td>−1</td><td>6</td><td>2</td><td>5</td><td>7</td><td>4</td><td>9</td></tr>
+  <tr><th>Rank</th><td>3</td><td>1</td><td>6</td><td>2</td><td>5</td><td>7</td><td>4</td><td>8</td></tr>
+</table>
+\(H_0\): the median difference is 0. \(H_1\): the median of (before − after) is greater than 0.<br>
+\(W_-=1\) and \(W_+=35\), so \(T=1\).<br>
+For \(n=8\), one-tailed at 5%, the critical value is 5. \(1\le5\), so reject \(H_0\).<br>
+There is sufficient evidence at the 5% level to suggest that the course reduces times.</div>
+
+<h2>5. The Wilcoxon rank-sum test</h2>
+<p>Use this for two <strong>independent</strong> samples of sizes \(m\) and \(n\), where \(m\le n\). The sizes can be different. Assume that the two populations have distributions of the same shape.</p>
+<ol>
+  <li>Rank <strong>all</strong> the values together, from the smallest.</li>
+  <li>Add the ranks of the smaller sample to get \(R_m\).</li>
+  <li>\(W\) is the smaller of \(R_m\) and \(m(m+n+1)-R_m\).</li>
+  <li>Reject \(H_0\) if \(W\le\) the critical value.</li>
+</ol>
+<div class="example"><strong>Worked example:</strong> Two types of battery are tested. The lives, in hours, are A: 12, 15, 9, 14, 11 and B: 17, 13, 19, 16, 20, 18. Test at the 5% level whether the median lives are different.<br><br>
+\(H_0\): the population medians are equal. \(H_1\): they are not equal.
+<table>
+  <tr><th>Value</th><td>9</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr>
+  <tr><th>Type</th><td>A</td><td>A</td><td>A</td><td>B</td><td>A</td><td>A</td><td>B</td><td>B</td><td>B</td><td>B</td><td>B</td></tr>
+  <tr><th>Rank</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr>
+</table>
+\(R_m=1+2+3+5+6=17\) and \(m(m+n+1)-R_m=5\times12-17=43\), so \(W=17\).<br>
+For \(m=5\), \(n=6\), two-tailed at 5%, the critical value is 18. \(17\le18\), so reject \(H_0\).<br>
+There is sufficient evidence at the 5% level to suggest that the median lives are different.</div>
+
+<h2>6. Large samples: the normal approximation</h2>
+<p>The tables stop at small values of \(n\). For larger samples, the test statistic is approximately normal when \(H_0\) is true.</p>
+<table>
+  <tr><th>Test</th><th>Mean</th><th>Variance</th></tr>
+  <tr><td>Signed-rank, \(T\)</td><td>\(\tfrac14n(n+1)\)</td><td>\(\tfrac1{24}n(n+1)(2n+1)\)</td></tr>
+  <tr><td>Rank-sum, \(W\)</td><td>\(\tfrac12m(m+n+1)\)</td><td>\(\tfrac1{12}mn(m+n+1)\)</td></tr>
+</table>
+<p>The statistic can only take separate values, so use a <strong>continuity correction</strong> of 0.5 towards the mean.</p>
+<div class="example"><strong>Worked example:</strong> A one-tailed signed-rank test with \(n=40\) gives \(T=270\). Test at the 5% level.<br>
+Mean \(=\tfrac14\times40\times41=410\) and variance \(=\dfrac{40\times41\times81}{24}=5535\).<br>
+\(z=\dfrac{270.5-410}{\sqrt{5535}}=-1.88\)<br>
+\(-1.88&lt;-1.645\), so reject \(H_0\).</div>
+<div class="example"><strong>Worked example:</strong> A one-tailed rank-sum test with \(m=12\) and \(n=15\) gives \(W=135\). Test at the 5% level.<br>
+Mean \(=\tfrac12\times12\times28=168\) and variance \(=\dfrac{12\times15\times28}{12}=420\).<br>
+\(z=\dfrac{135.5-168}{\sqrt{420}}=-1.59\)<br>
+\(-1.59&gt;-1.645\), so do not reject \(H_0\).</div>
+
+<h2>7. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correction</th></tr>
+  <tr><td>Writing hypotheses about the mean</td><td>These tests are about the population <strong>median</strong></td></tr>
+  <tr><td>Rejecting \(H_0\) because the statistic is larger than the critical value</td><td>Small values are the unusual ones. Reject when the statistic is less than or equal to the critical value</td></tr>
+  <tr><td>Keeping a difference of zero</td><td>Leave it out and reduce \(n\)</td></tr>
+  <tr><td>Using the rank-sum test for paired data</td><td>Find the differences, then use the signed-rank test</td></tr>
+  <tr><td>Saying that the test "proves" the claim</td><td>Write "there is sufficient evidence to suggest", in context</td></tr>
+</table>
+
+<h2>8. Quick check</h2>
+<ol>
+  <li>A signed-rank test has \(n=12\) and \(W_+=17\). Find \(W_-\).</li>
+  <li>In a sign test with 7 differences, all 7 are positive. Find the one-tailed probability.</li>
+  <li>A rank-sum test has \(m=4\), \(n=7\) and \(R_m=33\). Find \(W\).</li>
+  <li>Which assumption does the signed-rank test need that the sign test does not?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(78-17=61\). (2) \(\left(\tfrac12\right)^7=0.0078\). (3) \(4\times12-33=15\), so \(W=15\). (4) The population is symmetrical.</div>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

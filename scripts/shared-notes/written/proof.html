@@ -1,0 +1,43 @@
+<h2>1. Types of Proof</h2>
+<div class="definition">
+  A <strong>proof</strong> is a sequence of valid deductions from known premises, leading to the conclusion of a theorem.<br>
+  Main strategies in the A-Level syllabus:
+  <ul style="margin-top:6px;">
+    <li><strong>Direct proof (deduction):</strong> a chain of implications.</li>
+    <li><strong>Proof by contradiction:</strong> assume the negation of what you want to prove, reach a contradiction.</li>
+    <li><strong>Proof by exhaustion:</strong> split the domain into finitely many cases and check each.</li>
+    <li><strong>Counter-example:</strong> disprove "\(\forall x, P(x)\)" by exhibiting one \(x\) with \(\neg P(x)\).</li>
+    <li><strong>Mathematical induction:</strong> prove \(P(1)\) then \(P(k)\Rightarrow P(k+1)\).</li>
+  </ul>
+</div>
+
+<h2>2. Direct Proof and Contrapositive</h2>
+<p>To prove \(P\Rightarrow Q\) directly, assume \(P\), deduce \(Q\) using known facts.</p>
+<p>The <strong>contrapositive</strong> of "\(P\Rightarrow Q\)" is "\(\neg Q\Rightarrow\neg P\)". They are logically equivalent, so one can prove the contrapositive instead.</p>
+<div class="example">
+  <strong>Prove: if \(n^2\) is even, then \(n\) is even.</strong><br>
+  Use contrapositive: if \(n\) is odd, then \(n^2\) is odd.<br>
+  Let \(n=2k+1\). Then \(n^2=4k^2+4k+1=2(2k^2+2k)+1\), odd ∎
+</div>
+
+<h2>4. Proof by Contradiction</h2>
+<div class="definition">
+  To prove \(P\) by contradiction: assume \(\neg P\), derive a logical contradiction, conclude \(P\) is true.
+</div>
+
+<div class="example">
+  <strong>Prove \(\sqrt{2}\) is irrational.</strong><br>
+  Suppose \(\sqrt{2}=a/b\) in lowest terms. Then \(a^2=2b^2\), so \(a^2\) even \(\Rightarrow a\) even. Let \(a=2c\): \(4c^2=2b^2\), so \(b^2=2c^2\), hence \(b\) even. But then \(\gcd(a,b)\ge2\), contradicting lowest terms ∎
+</div>
+
+<h2>Counter-examples and exhaustion</h2>
+<p>One counter-example is enough to disprove a statement that claims to be true for <strong>every</strong> value. No number of examples can prove it.</p>
+<div class="example"><strong>Disprove: \(n^2+n+41\) is prime for every positive integer \(n\).</strong><br>
+Take \(n=40\). Then \(n^2+n+41=40(40+1)+41=41(40+1)=41^2\), which is not prime. The statement is true for \(n=1\) to \(39\), so testing small values would have been misleading.</div>
+<p><strong>Exhaustion</strong> means splitting the problem into a small number of cases that cover everything, then proving each one.</p>
+<div class="example"><strong>Prove that no square number leaves a remainder of 2 when it is divided by 3.</strong><br>
+Every integer is \(3k\), \(3k+1\) or \(3k+2\).<br>
+\((3k)^2=3(3k^2)\), remainder 0.<br>
+\((3k+1)^2=3(3k^2+2k)+1\), remainder 1.<br>
+\((3k+2)^2=3(3k^2+4k+1)+1\), remainder 1.<br>
+All of the cases are covered, so the remainder is never 2.</div>

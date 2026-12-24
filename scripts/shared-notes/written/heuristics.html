@@ -1,0 +1,23 @@
+<h2>What an algorithm is</h2>
+<div class="definition"><strong>Algorithm:</strong> a finite sequence of precise steps for solving a problem. The steps must be clear enough for a computer to follow, and the process must stop.</div>
+<div class="definition"><strong>Heuristic:</strong> an algorithm that finds a good solution in a reasonable time, but does not promise the best one. Heuristics are used when checking every possible solution would take far too long.</div>
+<p>First-fit packing is a heuristic. It gives a packing quickly, but another packing may use fewer bins. Bubble sort, shuttle sort and Dijkstra's algorithm are not heuristics, because they always reach the correct answer.</p>
+
+<h2>Shuttle sort</h2>
+<p>Shuttle sort builds up a sorted list from the left. On pass \(k\), take item \(k+1\) and move it left, one swap at a time, until the item on its left is not larger than it.</p>
+<div class="example"><strong>Sort 6, 2, 5, 1 into ascending order.</strong>
+<table>
+  <tr><th>Pass</th><th>List after the pass</th><th>Comparisons</th><th>Swaps</th></tr>
+  <tr><td>Start</td><td>6, 2, 5, 1</td><td></td><td></td></tr>
+  <tr><td>1</td><td>2, 6, 5, 1</td><td>1</td><td>1</td></tr>
+  <tr><td>2</td><td>2, 5, 6, 1</td><td>2</td><td>1</td></tr>
+  <tr><td>3</td><td>1, 2, 5, 6</td><td>3</td><td>3</td></tr>
+</table>
+In total there are 6 comparisons and 5 swaps.</div>
+<p>The most comparisons that shuttle sort can need is \(1+2+\dots+(n-1)=\tfrac12n(n-1)\), the same as bubble sort, so both have order \(n^2\). If the list is nearly in order, shuttle sort needs far fewer, because each item stops as soon as it is in place.</p>
+
+<h2>Compare algorithms</h2>
+<p>The order of an algorithm lets you estimate how the running time grows. If an algorithm of order \(n^k\) takes time \(T\) for size \(n\), then for size \(m\) it takes about \(T\left(\dfrac{m}{n}\right)^k\).</p>
+<div class="example"><strong>Worked example:</strong> A quadratic algorithm takes 0.5 seconds when \(n=1000\). Estimate the time for \(n=20\,000\).<br>
+The size is multiplied by 20, so the time is multiplied by \(20^2=400\). It takes about \(0.5\times400=200\) seconds.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> This is an estimate. It is only reliable for large \(n\), because the smaller terms are ignored, and the time also depends on the data and the computer.</div>

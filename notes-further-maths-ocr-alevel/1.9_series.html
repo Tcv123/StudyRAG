@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1.9: Series | RAG Learning</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 800px; margin: 0 auto; }
+  h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
+  h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
+  p { margin-bottom: 12px; }
+  ul, ol { margin: 10px 0 15px 25px; }
+  li { margin-bottom: 6px; }
+  table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+  th { background: #e8eef6; color: #1e3a5f; font-weight: 600; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+</style>
+</head>
+<body>
+<div class="container">
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;">
+  <a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
+  </a>
+  <span style="color:#999;font-size:14px;">›</span>
+  <a href="../subject-notes/further-maths-ocr-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">OCR A Further Maths</a>
+</div>
+
+<p class="spec-ref">OCR A-Level Further Mathematics A (H245): Topic 1.9</p>
+<h1>1.9: Series</h1>
+
+<h2>1. Sigma Notation</h2>
+<div class="definition">
+  <strong>Sigma notation:</strong> \(\displaystyle\sum_{r=1}^{n} f(r)\) means the sum of \(f(r)\) for \(r = 1, 2, 3, \ldots, n\).
+  <ul style="margin-top:8px;">
+    <li>\(r\) is the <em>index of summation</em></li>
+    <li>\(1\) is the lower limit; \(n\) is the upper limit</li>
+    <li>\(n\) may be a specific number or a general variable</li>
+  </ul>
+</div>
+
+<h3>Basic Properties</h3>
+<div class="equation">
+  $$\sum_{r=1}^{n}[f(r) + g(r)] = \sum_{r=1}^{n}f(r) + \sum_{r=1}^{n}g(r)$$
+</div>
+<div class="equation">
+  $$\sum_{r=1}^{n} c \cdot f(r) = c\sum_{r=1}^{n}f(r) \quad \text{(constant factor)}$$
+</div>
+<div class="equation">
+  $$\sum_{r=1}^{n} k = kn \quad \text{(sum of } n \text{ copies of constant } k\text{)}$$
+</div>
+
+<p>Partial sums: to find \(\displaystyle\sum_{r=m}^{n} f(r)\), compute \(\displaystyle\sum_{r=1}^{n} f(r) - \sum_{r=1}^{m-1} f(r)\).</p>
+
+<h2>2. Standard Results</h2>
+<div class="definition">
+  <strong>The four standard summation formulae (must be memorised):</strong>
+  <table style="margin-top:10px;">
+    <tr><th>Sum</th><th>Formula</th></tr>
+    <tr><td>\(\displaystyle\sum_{r=1}^{n} 1 = n\)</td><td>Trivial</td></tr>
+    <tr><td>\(\displaystyle\sum_{r=1}^{n} r\)</td><td>\(\dfrac{n(n+1)}{2}\)</td></tr>
+    <tr><td>\(\displaystyle\sum_{r=1}^{n} r^2\)</td><td>\(\dfrac{n(n+1)(2n+1)}{6}\)</td></tr>
+    <tr><td>\(\displaystyle\sum_{r=1}^{n} r^3\)</td><td>\(\left[\dfrac{n(n+1)}{2}\right]^2\)</td></tr>
+  </table>
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> These formulae are given in the OCR formulae booklet, but you should recognise them instantly and know how to apply them. Note that \(\sum r^3 = \left(\sum r\right)^2\) — a beautiful identity worth remembering.
+</div>
+
+<h3>Using the Standard Results</h3>
+
+<div class="example">
+  <strong>Example:</strong> Find \(\displaystyle\sum_{r=1}^{n}(3r^2 - 2r + 5)\).<br><br>
+  Split the sum:
+  $$\sum_{r=1}^{n}(3r^2 - 2r + 5) = 3\sum_{r=1}^{n}r^2 - 2\sum_{r=1}^{n}r + 5\sum_{r=1}^{n}1$$
+  $$= 3 \cdot \frac{n(n+1)(2n+1)}{6} - 2 \cdot \frac{n(n+1)}{2} + 5n$$
+  $$= \frac{n(n+1)(2n+1)}{2} - n(n+1) + 5n$$
+  $$= \frac{n}{2}\Big[(n+1)(2n+1) - 2(n+1) + 10\Big]$$
+  $$= \frac{n}{2}\Big[2n^2 + 3n + 1 - 2n - 2 + 10\Big]$$
+  $$= \frac{n}{2}(2n^2 + n + 9)$$
+  $$= \frac{n(2n^2 + n + 9)}{2}$$
+</div>
+
+<div class="example">
+  <strong>Example (partial sum):</strong> Find \(\displaystyle\sum_{r=10}^{20} r^2\).<br><br>
+  $$\sum_{r=10}^{20} r^2 = \sum_{r=1}^{20} r^2 - \sum_{r=1}^{9} r^2$$
+  $$= \frac{20 \cdot 21 \cdot 41}{6} - \frac{9 \cdot 10 \cdot 19}{6}$$
+  $$= \frac{17220}{6} - \frac{1710}{6} = 2870 - 285 = 2585$$
+</div>
+
+<h2>3. Method of Differences</h2>
+<div class="definition">
+  <strong>Method of differences (telescoping):</strong> If the general term \(f(r)\) can be written as \(g(r) - g(r+1)\) (or \(g(r+1) - g(r)\)) for some function \(g\), then the sum telescopes:
+  $$\sum_{r=1}^{n}[g(r) - g(r+1)] = g(1) - g(n+1)$$
+  Most terms cancel when the sum is expanded, leaving only the first few and last few terms.
+</div>
+
+<h3>Setting Up Telescoping via Partial Fractions</h3>
+<p>When the general term involves products of consecutive integers in the denominator, use partial fractions to express it as a difference, then sum by telescoping.</p>
+
+<div class="example">
+  <strong>Example:</strong> Find \(\displaystyle\sum_{r=1}^{n} \frac{1}{r(r+1)}\).<br><br>
+  <strong>Step 1: Partial fractions.</strong><br>
+  \(\dfrac{1}{r(r+1)} = \dfrac{1}{r} - \dfrac{1}{r+1}\)<br><br>
+  <strong>Step 2: Write out the telescoping sum.</strong><br>
+  $$\sum_{r=1}^{n}\left(\frac{1}{r} - \frac{1}{r+1}\right) = \left(\frac{1}{1} - \frac{1}{2}\right) + \left(\frac{1}{2} - \frac{1}{3}\right) + \cdots + \left(\frac{1}{n} - \frac{1}{n+1}\right)$$
+  <br>
+  <strong>Step 3: Cancel telescoping terms.</strong><br>
+  All intermediate terms cancel, leaving:
+  $$= 1 - \frac{1}{n+1} = \frac{n}{n+1}$$
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Find \(\displaystyle\sum_{r=1}^{n} \frac{1}{r(r+2)}\).<br><br>
+  <strong>Step 1:</strong> \(\dfrac{1}{r(r+2)} = \dfrac{A}{r} + \dfrac{B}{r+2}\)<br>
+  \(1 = A(r+2) + Br\)<br>
+  \(r=0: A = \frac{1}{2}\); \(r=-2: B = -\frac{1}{2}\)<br>
+  So \(\dfrac{1}{r(r+2)} = \dfrac{1}{2}\left(\dfrac{1}{r} - \dfrac{1}{r+2}\right)\)<br><br>
+  <strong>Step 2: Telescoping table.</strong><br>
+  $$\sum_{r=1}^{n} = \frac{1}{2}\left[\left(\frac{1}{1} - \frac{1}{3}\right) + \left(\frac{1}{2} - \frac{1}{4}\right) + \left(\frac{1}{3} - \frac{1}{5}\right) + \cdots\right]$$
+  <br>
+  The pattern leaves (writing the last two surviving terms):
+  $$= \frac{1}{2}\left[1 + \frac{1}{2} - \frac{1}{n+1} - \frac{1}{n+2}\right] = \frac{1}{2}\left[\frac{3}{2} - \frac{1}{n+1} - \frac{1}{n+2}\right]$$
+  $$= \frac{3}{4} - \frac{1}{2(n+1)} - \frac{1}{2(n+2)}$$
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> Write out at least the first 3–4 rows AND the last 2–3 rows of the telescoping sum clearly. Show the cancellation explicitly. Examiners award method marks for this clear layout. Common error: forgetting to include the \(\frac{1}{2}\) factor from partial fractions.
+</div>
+
+<h3>Telescoping with Polynomial Terms</h3>
+
+<div class="example">
+  <strong>Example:</strong> Use the fact that \(r(r+1)(r+2) - (r-1)r(r+1) = 3r(r+1)\) to find \(\displaystyle\sum_{r=1}^{n} r(r+1)\).<br><br>
+  Let \(g(r) = r(r+1)(r+2)\). Then:<br>
+  \(g(r) - g(r-1) = r(r+1)(r+2) - (r-1)r(r+1) = r(r+1)\big[(r+2)-(r-1)\big] = 3r(r+1)\)<br><br>
+  So: \(r(r+1) = \frac{1}{3}[g(r) - g(r-1)]\)<br><br>
+  Summing from \(r=1\) to \(n\):
+  $$\sum_{r=1}^{n} r(r+1) = \frac{1}{3}[g(n) - g(0)] = \frac{1}{3}[n(n+1)(n+2) - 0] = \frac{n(n+1)(n+2)}{3}$$
+</div>
+
+<h2>4. Further Manipulation of Sigma Notation</h2>
+<h3>Changing Limits</h3>
+
+<div class="example">
+  <strong>Example:</strong> Find \(\displaystyle\sum_{r=3}^{n}(r^2+1)\) in terms of \(n\).<br><br>
+  $$\sum_{r=3}^{n}(r^2+1) = \sum_{r=1}^{n}(r^2+1) - \sum_{r=1}^{2}(r^2+1)$$
+  $$= \left[\frac{n(n+1)(2n+1)}{6} + n\right] - \left[(1+1)+(4+1)\right]$$
+  $$= \frac{n(n+1)(2n+1)}{6} + n - 7$$
+</div>
+
+<h3>Recognising Standard Forms</h3>
+<p>Always expand brackets and group powers of \(r\) before applying standard results:</p>
+<div class="example">
+  <strong>Example:</strong> Find \(\displaystyle\sum_{r=1}^{n}(2r-1)^2\).<br><br>
+  Expand: \((2r-1)^2 = 4r^2 - 4r + 1\)<br><br>
+  $$\sum_{r=1}^{n}(4r^2 - 4r + 1) = 4 \cdot \frac{n(n+1)(2n+1)}{6} - 4 \cdot \frac{n(n+1)}{2} + n$$
+  $$= \frac{2n(n+1)(2n+1)}{3} - 2n(n+1) + n$$
+  $$= \frac{n}{3}\Big[2(n+1)(2n+1) - 6(n+1) + 3\Big]$$
+  $$= \frac{n}{3}(4n^2 + 6n + 2 - 6n - 6 + 3) = \frac{n(4n^2-1)}{3} = \frac{n(2n-1)(2n+1)}{3}$$
+</div>
+
+<h2>5. Common Exam Question Types</h2>
+<ol>
+  <li><strong>Express and evaluate:</strong> Write an expression in sigma notation, use standard results to find a closed form, then evaluate for a specific \(n\).</li>
+  <li><strong>Partial sum:</strong> Use \(\sum_{r=m}^{n} = \sum_{r=1}^{n} - \sum_{r=1}^{m-1}\).</li>
+  <li><strong>Method of differences:</strong> Given partial fractions form, write telescoping expansion, cancel terms, state final sum.</li>
+  <li><strong>Proof-style:</strong> Show that \(\sum_{r=1}^{n} f(r) = \frac{1}{6}n(n+1)(2n+1)\) etc. by expanding and collecting.</li>
+</ol>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> When using method of differences in an exam, always write the sum as a specific expansion (show rows \(r=1,2,3,\ldots, n-1, n\)) with at least 3–4 rows at the start and end. Never just write the final answer — show the cancellation. The mark scheme specifically looks for this layout.
+</div>
+
+<h2>6. Maclaurin Series</h2>
+<div class="definition">
+  <strong>Maclaurin Series:</strong> If \(f(x)\) is infinitely differentiable at \(x=0\), then:
+  $$f(x) = f(0) + f'(0)x + \frac{f''(0)}{2!}x^2 + \frac{f'''(0)}{3!}x^3 + \cdots = \sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n$$
+</div>
+
+<p>This is a power series expansion about \(x = 0\). The series converges to \(f(x)\) within the <strong>radius of convergence</strong>.</p>
+
+<h2>7. Standard Maclaurin Series (Must Know)</h2>
+<table>
+  <thead>
+    <tr><th>Function</th><th>Maclaurin Series</th><th>Radius of Convergence</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>\(e^x\)</td>
+      <td>\(1 + x + \dfrac{x^2}{2!} + \dfrac{x^3}{3!} + \cdots = \displaystyle\sum_{n=0}^{\infty}\frac{x^n}{n!}\)</td>
+      <td>All \(x\)</td>
+    </tr>
+    <tr>
+      <td>\(\sin x\)</td>
+      <td>\(x - \dfrac{x^3}{3!} + \dfrac{x^5}{5!} - \cdots = \displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n x^{2n+1}}{(2n+1)!}\)</td>
+      <td>All \(x\)</td>
+    </tr>
+    <tr>
+      <td>\(\cos x\)</td>
+      <td>\(1 - \dfrac{x^2}{2!} + \dfrac{x^4}{4!} - \cdots = \displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n x^{2n}}{(2n)!}\)</td>
+      <td>All \(x\)</td>
+    </tr>
+    <tr>
+      <td>\(\ln(1+x)\)</td>
+      <td>\(x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \cdots = \displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n+1}x^n}{n}\)</td>
+      <td>\(-1 < x \leq 1\)</td>
+    </tr>
+    <tr>
+      <td>\((1+x)^n\)</td>
+      <td>\(1 + nx + \dfrac{n(n-1)}{2!}x^2 + \dfrac{n(n-1)(n-2)}{3!}x^3 + \cdots\)</td>
+      <td>\(|x| < 1\) (for non-integer \(n\))</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> These are in the Formulae Booklet — but you must know how to use and manipulate them quickly. The general term pattern is essential for "state the general term" questions.
+</div>
+
+<h3>2.1 Deriving eˣ from First Principles</h3>
+<p>Let \(f(x) = e^x\). Then \(f^{(n)}(x) = e^x\) for all \(n\), so \(f^{(n)}(0) = 1\) for all \(n\). Therefore:
+$$e^x = \sum_{n=0}^{\infty}\frac{x^n}{n!} = 1 + x + \frac{x^2}{2!} + \frac{x^3}{3!} + \cdots$$</p>
+
+<h3>2.2 Deriving sin x and cos x</h3>
+<p>For \(f(x) = \sin x\): derivatives cycle as \(\cos x, -\sin x, -\cos x, \sin x, \ldots\). Evaluating at 0: \(0, 1, 0, -1, 0, 1, \ldots\), giving only odd-power terms with alternating signs.</p>
+
+<h2>8. Deriving Maclaurin Series from Scratch</h2>
+<div class="example">
+  <strong>Example:</strong> Find the first four non-zero terms of the Maclaurin series for \(f(x) = \ln(1+x)\).
+  <br><br>
+  \(f(x) = \ln(1+x)\), \(f(0) = 0\)<br>
+  \(f'(x) = (1+x)^{-1}\), \(f'(0) = 1\)<br>
+  \(f''(x) = -(1+x)^{-2}\), \(f''(0) = -1\)<br>
+  \(f'''(x) = 2(1+x)^{-3}\), \(f'''(0) = 2\)<br>
+  \(f^{(4)}(x) = -6(1+x)^{-4}\), \(f^{(4)}(0) = -6\)<br>
+  <br>
+  $$\ln(1+x) = 0 + x + \frac{-1}{2!}x^2 + \frac{2}{3!}x^3 + \frac{-6}{4!}x^4 + \cdots = x - \frac{x^2}{2} + \frac{x^3}{3} - \frac{x^4}{4} + \cdots$$
+</div>
+
+<h2>9. Combining and Composing Maclaurin Series</h2>
+<p>To find the series of a composite function, substitute one series into another, keeping terms up to the required power.</p>
+
+<div class="example">
+  <strong>Example:</strong> Find the first four non-zero terms of \(e^{\sin x}\).
+  <br><br>
+  We use \(\sin x = x - \dfrac{x^3}{6} + \dfrac{x^5}{120} - \cdots\) and \(e^u = 1 + u + \dfrac{u^2}{2} + \dfrac{u^3}{6} + \cdots\)
+  <br><br>
+  Let \(u = x - \dfrac{x^3}{6} + \cdots\) Then:
+  $$u^2 = \left(x - \frac{x^3}{6}+\cdots\right)^2 = x^2 - \frac{x^4}{3} + \cdots$$
+  $$u^3 = x^3 + \cdots \quad \text{(higher order terms negligible for } \leq x^4)$$
+  $$e^{\sin x} = 1 + \left(x - \frac{x^3}{6}\right) + \frac{1}{2}\left(x^2 - \frac{x^4}{3}\right) + \frac{x^3}{6} + \frac{x^4}{24} + \cdots \quad \left(\text{the } \tfrac{x^4}{24} \text{ comes from } \tfrac{u^4}{24}\right)$$
+  $$= 1 + x + \frac{x^2}{2} + 0 \cdot x^3 - \frac{x^4}{8} + \cdots$$
+  So: \(e^{\sin x} = 1 + x + \dfrac{x^2}{2} - \dfrac{x^4}{8} + \cdots\)
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Find the series for \(\sin(x^2)\) up to the term in \(x^{10}\).
+  <br><br>
+  Replace \(x\) with \(x^2\) in \(\sin x = x - \dfrac{x^3}{6} + \dfrac{x^5}{120} - \cdots\):
+  $$\sin(x^2) = x^2 - \frac{x^6}{6} + \frac{x^{10}}{120} - \cdots$$
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Find the first three non-zero terms of \(\cos^2 x\).
+  <br><br>
+  Use \(\cos 2x = 1 - 2\sin^2 x\), so \(\cos^2 x = \dfrac{1+\cos 2x}{2}\).
+  <br>
+  \(\cos 2x = 1 - \dfrac{(2x)^2}{2!} + \dfrac{(2x)^4}{4!} - \cdots = 1 - 2x^2 + \dfrac{2x^4}{3} - \cdots\)
+  $$\cos^2 x = \frac{1+\cos 2x}{2} = 1 - x^2 + \frac{x^4}{3} - \cdots$$
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> When composing series, work systematically by power of \(x\). Keep track of which terms can contribute to the highest power you need — discard terms that are definitely too high order early to save time.
+</div>
+
+<h2>10. Working with Composite and Product Series</h2>
+<div class="example">
+  <strong>Example:</strong> Find the first four terms of the Maclaurin series for \(e^x \cos x\).
+  <br><br>
+  \(e^x = 1 + x + \dfrac{x^2}{2} + \dfrac{x^3}{6} + \cdots\)
+  <br>
+  \(\cos x = 1 - \dfrac{x^2}{2} + \dfrac{x^4}{24} - \cdots\)
+  <br>
+  Multiply, collecting up to \(x^3\):
+  $$e^x\cos x = \left(1+x+\frac{x^2}{2}+\frac{x^3}{6}+\cdots\right)\left(1-\frac{x^2}{2}+\cdots\right)$$
+  Constant: \(1\)
+  <br>
+  \(x^1\): \(1 \cdot x = x\)
+  <br>
+  \(x^2\): \(\frac{x^2}{2} + 1\cdot(-\frac{x^2}{2}) = 0\)
+  <br>
+  \(x^3\): \(\frac{x^3}{6} + x\cdot(-\frac{x^2}{2}) = \frac{x^3}{6} - \frac{x^3}{2} = -\frac{x^3}{3}\)
+  <br><br>
+  Therefore: \(e^x\cos x = 1 + x - \dfrac{x^3}{3} + \cdots\)
+</div>
+
+<h2>11. Convergence and Limits of Series</h2>
+<div class="definition">
+  A series \(\sum_{r=1}^\infty a_r\) <strong>converges</strong> if the partial sums \(S_n\to L\) as \(n\to\infty\).<br>
+  <strong>Geometric series:</strong> \(\sum_{r=0}^\infty ar^n = \dfrac{a}{1-r}\) for \(|r|<1\); diverges for \(|r|\ge 1\).<br>
+  <strong>Necessary condition:</strong> If \(\sum a_r\) converges, then \(a_r\to 0\). But the converse fails (e.g. harmonic series \(\sum 1/r\) diverges even though \(1/r\to 0\)).
+</div>
+<div class="example">
+  <strong>Example — Sum to infinity:</strong> \(\displaystyle\sum_{r=2}^\infty \dfrac{3}{r(r-1)}\).<br>
+  \(\dfrac{3}{r(r-1)} = 3\left(\dfrac{1}{r-1}-\dfrac{1}{r}\right)\). Sum from 2 to \(\infty\):<br>
+  \(S = 3\left(1 - \lim_{r\to\infty}\dfrac{1}{r}\right) = 3\cdot 1 = 3\).
+</div>
+
+<h2>12. Summary Table</h2>
+<table>
+  <tr><th>Sum</th><th>Closed Form</th><th>Notes</th></tr>
+  <tr><td>\(\displaystyle\sum_{r=1}^{n} k\)</td><td>\(kn\)</td><td>Constant, just multiply by \(n\)</td></tr>
+  <tr><td>\(\displaystyle\sum_{r=1}^{n} r\)</td><td>\(\dfrac{n(n+1)}{2}\)</td><td>Arithmetic series formula</td></tr>
+  <tr><td>\(\displaystyle\sum_{r=1}^{n} r^2\)</td><td>\(\dfrac{n(n+1)(2n+1)}{6}\)</td><td>Three factors in numerator</td></tr>
+  <tr><td>\(\displaystyle\sum_{r=1}^{n} r^3\)</td><td>\(\left[\dfrac{n(n+1)}{2}\right]^2\)</td><td>Square of \(\sum r\)</td></tr>
+  <tr><td>\(\displaystyle\sum_{r=1}^{n} f(r)\) (telescoping)</td><td>\(g(1) - g(n+1)\)</td><td>If \(f(r) = g(r) - g(r+1)\)</td></tr>
+</table>
+
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
+    });
+  });
+</script>
+</body>
+</html>

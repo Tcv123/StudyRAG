@@ -1,18 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAG Learning — M1.1: Dimensional Analysis — OCR B Further Maths</title>
+<title>M1.1: Dimensional Analysis | RAG Learning</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
-  .container { max-width: 820px; margin: 0 auto; }
+  .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
   h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
   h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
@@ -26,8 +25,9 @@
   .definition { background: #e8f0fe; border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
-  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.05rem; text-align: center; overflow-x: auto; }
-  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
+  .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
+  svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
   table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
@@ -38,6 +38,7 @@
   div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
   p, li, td { overflow-wrap: anywhere; }
 }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
 </style>
 </head>
 <body>
@@ -47,102 +48,127 @@
     <span style="width:8px;height:8px;border-radius:50%;background:#2563EB;display:inline-block;"></span> RAG Learning
   </a>
   <span style="color:#999;font-size:14px;">›</span>
-  <a href="../subject-notes/further-maths-ocr-b-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">OCR B Further Maths</a>
+  <a href="../subject-notes/further-maths-ocr-b-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">OCR B (MEI) Further Maths</a>
 </div>
 
-<p class="spec-ref">OCR B A-Level Further Mathematics (MEI, H645) — Mechanics Option Section M1.1</p>
+<p class="spec-ref">OCR A-Level Further Mathematics B (MEI) (H645): Topic M1.1</p>
 <h1>M1.1: Dimensional Analysis</h1>
 
-<h2>1. Base Dimensions</h2>
-
-<div class="definition">
-  In mechanics we use three <strong>base dimensions</strong>:
-  <ul style="margin-top:6px;">
-    <li>Mass — \(M\)</li>
-    <li>Length — \(L\)</li>
-    <li>Time — \(T\)</li>
-  </ul>
-  Every mechanical quantity has dimensions expressible as \(M^a L^b T^c\).
-</div>
-
-<p>We write \([X]\) for the dimensions of a quantity \(X\).</p>
-
-<h2>2. Derived Dimensions</h2>
-
+<h2>1. Dimensions</h2>
+<p>Every quantity in mechanics can be built from three basic quantities: mass (M), length (L) and time (T). Square brackets mean "the dimensions of". For example, \([v]=LT^{-1}\).</p>
 <table>
-  <tr><th>Quantity</th><th>SI unit</th><th>Dimensions</th></tr>
-  <tr><td>Velocity</td><td>m/s</td><td>\(LT^{-1}\)</td></tr>
-  <tr><td>Acceleration</td><td>m/s²</td><td>\(LT^{-2}\)</td></tr>
-  <tr><td>Force</td><td>N = kg·m/s²</td><td>\(MLT^{-2}\)</td></tr>
-  <tr><td>Momentum</td><td>kg·m/s</td><td>\(MLT^{-1}\)</td></tr>
-  <tr><td>Energy / Work</td><td>J = kg·m²/s²</td><td>\(ML^2T^{-2}\)</td></tr>
-  <tr><td>Power</td><td>W = J/s</td><td>\(ML^2T^{-3}\)</td></tr>
-  <tr><td>Pressure</td><td>Pa = N/m²</td><td>\(ML^{-1}T^{-2}\)</td></tr>
-  <tr><td>Angle (rad)</td><td>—</td><td>Dimensionless</td></tr>
-  <tr><td>Angular velocity</td><td>rad/s</td><td>\(T^{-1}\)</td></tr>
+  <tr><th>Quantity</th><th>Formula used</th><th>Dimensions</th><th>SI units</th></tr>
+  <tr><td>Area, volume</td><td>length², length³</td><td>\(L^2,\ L^3\)</td><td>m², m³</td></tr>
+  <tr><td>Velocity</td><td>distance ÷ time</td><td>\(LT^{-1}\)</td><td>m s⁻¹</td></tr>
+  <tr><td>Acceleration</td><td>velocity ÷ time</td><td>\(LT^{-2}\)</td><td>m s⁻²</td></tr>
+  <tr><td>Force</td><td>\(F=ma\)</td><td>\(MLT^{-2}\)</td><td>N</td></tr>
+  <tr><td>Momentum, impulse</td><td>\(mv,\ Ft\)</td><td>\(MLT^{-1}\)</td><td>N s</td></tr>
+  <tr><td>Work, energy</td><td>\(Fs\)</td><td>\(ML^2T^{-2}\)</td><td>J</td></tr>
+  <tr><td>Moment of a force</td><td>\(Fd\)</td><td>\(ML^2T^{-2}\)</td><td>N m</td></tr>
+  <tr><td>Power</td><td>work ÷ time</td><td>\(ML^2T^{-3}\)</td><td>W</td></tr>
+  <tr><td>Pressure</td><td>force ÷ area</td><td>\(ML^{-1}T^{-2}\)</td><td>Pa</td></tr>
+  <tr><td>Density</td><td>mass ÷ volume</td><td>\(ML^{-3}\)</td><td>kg m⁻³</td></tr>
+  <tr><td>Angular speed, frequency</td><td>angle ÷ time</td><td>\(T^{-1}\)</td><td>rad s⁻¹, Hz</td></tr>
+  <tr><td>Spring stiffness</td><td>force ÷ extension</td><td>\(MT^{-2}\)</td><td>N m⁻¹</td></tr>
+  <tr><td>Modulus of elasticity</td><td>a force</td><td>\(MLT^{-2}\)</td><td>N</td></tr>
+</table>
+<p><strong>Dimensionless quantities</strong> have no dimensions. We write \([\theta]=1\). Examples are:</p>
+<ul>
+  <li>pure numbers, such as 2, \(\tfrac12\) and \(\pi\)</li>
+  <li>angles in radians (arc length ÷ radius)</li>
+  <li>the coefficient of friction \(\mu\) and the coefficient of restitution \(e\) (each is a ratio)</li>
+  <li>the values of \(\sin\theta\), \(e^x\) and \(\ln x\). The quantity <strong>inside</strong> these functions must also be dimensionless.</li>
+</ul>
+<h3>How to find the dimensions of a constant</h3>
+<p>Rearrange the formula so that the constant is the subject. Then replace each quantity with its dimensions.</p>
+<div class="example"><strong>Worked example: the gravitational constant</strong><br>Newton's law of gravitation is \(F=\dfrac{Gm_1m_2}{r^2}\). Find \([G]\).<br>\([G]=\dfrac{[F][r]^2}{[m]^2}=\dfrac{MLT^{-2}\times L^2}{M^2}=M^{-1}L^3T^{-2}\)</div>
+<div class="example"><strong>Worked example: the constant in air resistance</strong><br>Air resistance is \(kv^2\). Find \([k]\) and its SI units.<br>\([k]=\dfrac{MLT^{-2}}{L^2T^{-2}}=ML^{-1}\), so the units are kg m⁻¹.</div>
+
+<h2>2. Checking that an equation is consistent</h2>
+<div class="definition"><strong>Dimensional consistency:</strong> every term that is added, subtracted or equated has the same dimensions.</div>
+<p><strong>Method</strong></p>
+<ol>
+  <li>Find the dimensions of each term separately.</li>
+  <li>Ignore pure numbers.</li>
+  <li>Compare. If any term is different, the equation must be <strong>wrong</strong>.</li>
+</ol>
+<div class="example"><strong>Worked example: a consistent equation</strong><br>Show that \(v^2=u^2+2as\) is dimensionally consistent.<br>\([v^2]=[u^2]=(LT^{-1})^2=L^2T^{-2}\)<br>\([2as]=LT^{-2}\times L=L^2T^{-2}\)<br>All three terms have the same dimensions, so the equation is consistent.</div>
+<div class="example"><strong>Worked example: a wrong equation</strong><br>A student writes \(s=ut+\tfrac12at^3\).<br>\([s]=L\) and \([ut]=L\), but \([at^3]=LT^{-2}\times T^3=LT\).<br>The last term is different, so the equation is wrong. It should have \(t^2\).</div>
+<div class="example"><strong>Worked example: an exponential model</strong><br>The speed of a boat is \(v=Ue^{-kt}\). Find \([k]\).<br>The power \(kt\) must be dimensionless, so \([k]\times T=1\) and \([k]=T^{-1}\).</div>
+<h3>What a check cannot show</h3>
+<ul>
+  <li>It cannot find a wrong number, such as \(2\) in place of \(\tfrac12\), or a wrong sign.</li>
+  <li>It cannot tell apart two quantities with the same dimensions, such as energy and moment.</li>
+  <li>So a consistent equation <strong>may</strong> be right, but this is not a proof.</li>
+</ul>
+<div class="exam-tip"><strong>Exam tip:</strong> When a question says "show that", write the dimensions of every term, and finish with a sentence such as "all terms have dimensions \(L^2T^{-2}\), so the equation is consistent".</div>
+
+<h2>3. Predicting a formula</h2>
+<p>Suppose we think that a quantity depends on certain others. We write it as a product of powers and find the powers.</p>
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 648 108" style="max-width: 100%; height: auto; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;" role="img" aria-label="How to predict a formula" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="ar1k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a1a2e"/></marker><marker id="ar1b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#1a73e8"/></marker><marker id="ar1r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#DC2626"/></marker><marker id="ar1g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#16A34A"/></marker><marker id="ar1o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#D97706"/></marker></defs>
+<text x="324.0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" fill="#1a1a2e" font-weight="700">How to predict a formula</text>
+<rect x="10" y="40" width="116" height="54" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/><text x="68" y="62" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">1. Choose</text><text x="68" y="80" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">the variables</text><line x1="126.0" y1="67.0" x2="136.0" y2="67.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar1k)"/><rect x="137" y="40" width="116" height="54" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/><text x="195" y="62" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">2. Write</text><text x="195" y="80" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">a product of powers</text><line x1="253.0" y1="67.0" x2="263.0" y2="67.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar1k)"/><rect x="264" y="40" width="116" height="54" rx="4" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5"/><text x="322" y="62" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">3. Replace</text><text x="322" y="80" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">with M, L and T</text><line x1="380.0" y1="67.0" x2="390.0" y2="67.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar1k)"/><rect x="391" y="40" width="116" height="54" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/><text x="449" y="62" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">4. Compare</text><text x="449" y="80" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">powers of M, L, T</text><line x1="507.0" y1="67.0" x2="517.0" y2="67.0" stroke="#1a1a2e" stroke-width="1.5" marker-end="url(#ar1k)"/><rect x="518" y="40" width="116" height="54" rx="4" fill="#fce7f3" stroke="#db2777" stroke-width="1.5"/><text x="576" y="62" text-anchor="middle" font-family="system-ui" font-size="11" fill="#1a1a2e" font-weight="600">5. Solve</text><text x="576" y="80" text-anchor="middle" font-family="system-ui" font-size="9.5" fill="#1a1a2e">and write the formula</text>
+</svg></div>
+<div class="example"><strong>Worked example: the period of a pendulum</strong><br>The period \(t\) of a pendulum may depend on its mass \(m\), its length \(l\) and \(g\). Find a formula.<br>Let \(t=k\,m^{\alpha}l^{\beta}g^{\gamma}\), where \(k\) is a dimensionless constant.<br>\(T=M^{\alpha}\,L^{\beta}\,(LT^{-2})^{\gamma}=M^{\alpha}L^{\beta+\gamma}T^{-2\gamma}\)<br>M: \(\alpha=0\)<br>T: \(-2\gamma=1\), so \(\gamma=-\tfrac12\)<br>L: \(\beta+\gamma=0\), so \(\beta=\tfrac12\)<br>So \(t=k\sqrt{\dfrac{l}{g}}\). The period does not depend on the mass.</div>
+<div class="example"><strong>Worked example: the speed of a wave on a string</strong><br>The speed \(v\) depends on tension \(F\) and mass per unit length \(\mu\). Let \(v=kF^{a}\mu^{b}\).<br>\(LT^{-1}=(MLT^{-2})^{a}(ML^{-1})^{b}\)<br>M: \(a+b=0\)     L: \(a-b=1\)     T: \(-2a=-1\)<br>So \(a=\tfrac12\), \(b=-\tfrac12\) and \(v=k\sqrt{\dfrac{F}{\mu}}\). The L equation agrees: \(\tfrac12+\tfrac12=1\).</div>
+<h3>Finding the constant</h3>
+<p>The method cannot give \(k\). Use one measurement.</p>
+<div class="example"><strong>Worked example: using data</strong><br>For a pendulum with \(l=0.50\) m, the period is 1.42 s. Find \(k\) (use \(g=9.8\)).<br>\(1.42=k\sqrt{\dfrac{0.50}{9.8}}=0.2259k\), so \(k=6.29\). (Theory gives \(2\pi=6.28\).)</div>
+<h3>Predicting the effect of a change</h3>
+<p>If \(t\propto\sqrt l\), then making \(l\) four times as long doubles the period, because \(\sqrt4=2\). You do not need the value of \(k\).</p>
+<h3>Limits of the method</h3>
+<ul>
+  <li>There are only three equations (M, L and T). With four or more unknown powers, one of them cannot be found without more information.</li>
+  <li>It works only for a <strong>product</strong> of powers. It cannot find a formula with a sum, such as \(ut+\tfrac12at^2\).</li>
+  <li>It cannot find how a quantity depends on an angle, because an angle is dimensionless.</li>
+  <li>You must choose the right variables at the start.</li>
+</ul>
+
+<h2>4. What dimensional analysis cannot do</h2>
+<ul>
+  <li>It cannot find a <strong>dimensionless constant</strong>. A formula could have a factor of \(\tfrac12\) or \(2\pi\) missing and still be consistent.</li>
+  <li>It cannot give a unique answer if there are more unknown powers than equations. In mechanics there are only three equations, one each for M, L and T.</li>
+  <li>It cannot find a formula that is a <strong>sum</strong> of terms, such as \(s=ut+\tfrac12at^2\). It can only check that every term has the same dimensions.</li>
+  <li>The number inside a sine, a logarithm or an exponential has no dimensions. This is a useful check: in \(\cos\omega t\), \(\omega\) must have dimensions \(\mathrm{T^{-1}}\).</li>
+</ul>
+
+<h2>5. Change units</h2>
+<p>Dimensions show how to convert between units. Write the quantity in terms of M, L and T, then change each unit separately.</p>
+<div class="example"><strong>Worked example:</strong> A density is \(2.7\text{ g cm}^{-3}\). Convert it to \(\text{kg m}^{-3}\).<br>
+Density has dimensions \(\mathrm{ML^{-3}}\).<br>
+\(1\text{ g}=10^{-3}\text{ kg}\) and \(1\text{ cm}=10^{-2}\text{ m}\), so \(1\text{ cm}^{-3}=(10^{-2})^{-3}\text{ m}^{-3}=10^6\text{ m}^{-3}\).<br>
+\(2.7\times10^{-3}\times10^6=2700\text{ kg m}^{-3}\)</div>
+
+<h2>6. Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correct idea</th></tr>
+  <tr><td>Writing units (kg, m, s) when asked for dimensions</td><td>Use M, L and T</td></tr>
+  <tr><td>Mixing up mass \(m\) and weight \(W\)</td><td>\([m]=M\) but \([W]=MLT^{-2}\)</td></tr>
+  <tr><td>Giving \(\pi\), \(\mu\) or \(\theta\) dimensions</td><td>They are dimensionless</td></tr>
+  <tr><td>Using \(T\) for both tension and time</td><td>Say which you mean, or use \(F\) for tension</td></tr>
+  <tr><td>Forgetting to multiply powers in \((LT^{-1})^{c}\)</td><td>This is \(L^{c}T^{-c}\)</td></tr>
 </table>
 
-<h2>3. Principle of Dimensional Homogeneity</h2>
-
-<div class="definition">
-  In a valid physical equation, every term must have the <em>same</em> dimensions. Arguments of functions like \(\sin, \cos, \ln, e^x\) must be dimensionless.
-</div>
-
-<p>This gives a quick sanity check on any derived formula.</p>
-
-<div class="example">
-  <strong>Check that \(s = ut + \tfrac{1}{2}at^2\) is dimensionally consistent.</strong><br>
-  \([s] = L\). \([ut] = (LT^{-1})(T) = L\). \([at^2] = (LT^{-2})(T^2) = L\). All terms are \(L\). ✓
-</div>
-
-<h2>4. Finding Unknown Powers in a Formula</h2>
-
-<p>Assume a physical quantity depends as a product of powers of other quantities:</p>
-<div class="equation">\(X = k\,A^a B^b C^c\ldots\) &nbsp;(where \(k\) is dimensionless).</div>
-<p>Equate dimensions of each side, giving a linear system for the powers.</p>
-
-<div class="example">
-  <strong>The period \(T\) of a simple pendulum depends on length \(\ell\), mass \(m\), and gravity \(g\). Find the form of the dependence.</strong><br>
-  Assume \(T = k\,\ell^a m^b g^c\). Dimensions: \(T = L^a \cdot M^b \cdot (LT^{-2})^c = M^b L^{a+c} T^{-2c}\).<br>
-  Match \(T^1 M^0 L^0\):<br>
-  \(-2c = 1 \Rightarrow c = -\tfrac{1}{2}\). \(b = 0\). \(a + c = 0 \Rightarrow a = \tfrac{1}{2}\).<br>
-  So \(T = k\sqrt{\ell/g}\) — the mass does not appear.
-</div>
-
-<h2>5. Limitations</h2>
-
-<ul>
-  <li>Dimensional analysis cannot determine dimensionless constants (like \(k\) in the example above, which is actually \(2\pi\)).</li>
-  <li>It cannot distinguish between quantities of the same dimensions (torque and energy both have \(ML^2T^{-2}\)).</li>
-  <li>It works only for equations built from products of powers — it misses additive terms.</li>
-</ul>
-
-<h2>6. Dimensional Analysis and Constants</h2>
-
-<p>Many physical laws contain constants with specific dimensions.</p>
-<ul>
-  <li>Universal gravitational constant \(G\): \([G] = M^{-1}L^3 T^{-2}\).</li>
-  <li>Coefficient of restitution \(e\): dimensionless.</li>
-  <li>Spring constant \(k\) (Hooke's law): \([k] = MT^{-2}\).</li>
-</ul>
-
-<h2>7. Scaling and Model Similarity</h2>
-
-<p>Dimensional analysis underpins scaling arguments: if a quantity depends only on certain others, models at different scales should have the same dimensionless groups. (Beyond OCR scope, but worth knowing.)</p>
-
-<h2>8. Exam Style Strategy</h2>
-<ul>
-  <li>Always check dimensions before accepting a derived formula.</li>
-  <li>Work in fundamental units (\(M, L, T\)) — don't mix SI units in with dimensions.</li>
-  <li>Remember trig-argument rule: anything inside \(\sin, \cos, \exp, \ln\) must be dimensionless.</li>
-  <li>Set up simultaneous equations carefully for each base dimension.</li>
-</ul>
+<h2>7. Quick check</h2>
+<ol>
+  <li>Find the dimensions of power.</li>
+  <li>Show that \(\dfrac{\lambda x^2}{2l}\) has the dimensions of energy.</li>
+  <li>Pressure in a liquid is \(p=k\rho^{a}g^{b}h^{c}\). Find \(a\), \(b\) and \(c\).</li>
+  <li>Give one thing that dimensional analysis cannot tell you.</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(ML^2T^{-3}\). (2) \(\dfrac{MLT^{-2}\times L^2}{L}=ML^2T^{-2}\). (3) \(a=b=c=1\). (4) The value of a dimensionless constant (or a wrong sign, or how a quantity depends on an angle).</div>
 
 </div>
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
+  document.addEventListener("DOMContentLoaded", function() {
     renderMathInElement(document.body, {
-      delimiters: [{left: '$$', right: '$$', display: true}, {left: '\\[', right: '\\]', display: true}, {left: '\\(', right: '\\)', display: false}]
+      delimiters: [
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
+      ]
     });
   });
 </script>

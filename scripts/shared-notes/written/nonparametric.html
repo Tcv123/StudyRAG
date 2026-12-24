@@ -1,0 +1,109 @@
+<h2>Why use a non-parametric test?</h2>
+<div class="definition"><strong>Non-parametric test:</strong> a test that does not assume a particular distribution, such as the normal distribution, for the population.</div>
+<p>A \(z\)-test or a \(t\)-test for a mean needs a normal population or a large sample. If the sample is small and you cannot assume a normal population, test the <strong>median</strong> with a non-parametric test instead.</p>
+<table>
+  <tr><th>Data</th><th>Can you assume symmetry?</th><th>Test</th></tr>
+  <tr><td>One sample, or paired data</td><td>No</td><td>Sign test</td></tr>
+  <tr><td>One sample, or paired data</td><td>Yes</td><td>Wilcoxon signed-rank test</td></tr>
+  <tr><td>Two independent samples</td><td>The two distributions have the same shape</td><td>Wilcoxon rank-sum test</td></tr>
+</table>
+<p>Use the test with the most information that your assumptions allow. When a normal model is suitable, the \(t\)-test or \(z\)-test is better still, because it is more likely to detect a real difference.</p>
+
+<h2>The sign test</h2>
+<p>If the median is \(m_0\), each value is equally likely to be above or below it. So the number of positive differences is \(X\sim B(n,\tfrac12)\) when \(H_0\) is true. Leave out any difference of zero.</p>
+<div class="example"><strong>Worked example:</strong> A café claims that the median wait is 20 minutes. On 10 random days, 8 waits are longer than this and 2 are shorter. Test at the 5% level whether the median is longer than 20 minutes.<br><br>
+\(H_0:m=20\), \(H_1:m&gt;20\), where \(m\) is the population median wait.<br>
+\(X\sim B(10,\tfrac12)\) and \(P(X\ge8)=\dfrac{45+10+1}{1024}=0.0547\).<br>
+\(0.0547&gt;0.05\), so do not reject \(H_0\). There is insufficient evidence at the 5% level to suggest that the median wait is longer than 20 minutes.</div>
+<p>The sign test makes very few assumptions, but it ignores how far each value is from the median. The next section uses the same café and reaches a different conclusion, because it uses that extra information.</p>
+
+<h2>The Wilcoxon signed-rank test for one median</h2>
+<p>This test uses the <strong>sizes</strong> of the differences as well as their signs. It needs one assumption: the population is <strong>symmetrical</strong>.</p>
+<ol>
+  <li>Write \(H_0: m=m_0\) and \(H_1\), where \(m\) is the population median. State the significance level.</li>
+  <li>Find each difference from \(m_0\). Leave out any that are zero and reduce \(n\).</li>
+  <li>Rank the differences by size, ignoring the signs. The smallest has rank 1. Tied values share the mean of their ranks.</li>
+  <li>Add the ranks of the positive differences to get \(W_+\), and of the negative ones to get \(W_-\).</li>
+  <li>Check that \(W_++W_-=\tfrac12n(n+1)\).</li>
+  <li>The test statistic \(T\) is the smaller of the two. For a one-tailed test, make sure that it is on the side that \(H_1\) predicts to be small.</li>
+  <li>Reject \(H_0\) if \(T\le\) the critical value in the tables.</li>
+</ol>
+<div class="example"><strong>Worked example:</strong> A café claims that the median wait is 20 minutes. A customer believes it is longer. The waits, in minutes, on 10 random days are 27, 18, 31, 24, 35, 16, 29, 22, 33 and 25. Test at the 5% level.<br><br>
+\(H_0:m=20\), \(H_1:m&gt;20\), where \(m\) is the population median wait.
+<table>
+  <tr><th>Difference</th><td>7</td><td>−2</td><td>11</td><td>4</td><td>15</td><td>−4</td><td>9</td><td>2</td><td>13</td><td>5</td></tr>
+  <tr><th>Rank</th><td>6</td><td>1.5</td><td>8</td><td>3.5</td><td>10</td><td>3.5</td><td>7</td><td>1.5</td><td>9</td><td>5</td></tr>
+</table>
+\(W_-=1.5+3.5=5\) and \(W_+=50\). Check: \(5+50=55=\tfrac12\times10\times11\).<br>
+For \(n=10\), one-tailed at 5%, the critical value is 10.<br>
+\(5\le10\), so reject \(H_0\). There is sufficient evidence at the 5% level to suggest that the median wait is longer than 20 minutes.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> For most tests you reject \(H_0\) when the statistic is large. For Wilcoxon tests you reject it when the statistic is <strong>small</strong>.</div>
+
+<h2>Paired samples</h2>
+<p>When two sets of data come in pairs, such as before and after for the same person, find the difference for each pair. Then use the sign test or the signed-rank test on the differences, with \(H_0\): the median difference is 0.</p>
+<div class="example"><strong>Worked example:</strong> Eight runners record a time, in seconds, before and after a training course. Test at the 5% level whether the course reduces times. Assume that the differences have a symmetrical distribution.
+<table>
+  <tr><th>Before</th><td>62</td><td>58</td><td>71</td><td>66</td><td>60</td><td>69</td><td>64</td><td>73</td></tr>
+  <tr><th>After</th><td>59</td><td>59</td><td>65</td><td>64</td><td>55</td><td>62</td><td>60</td><td>64</td></tr>
+  <tr><th>Before − after</th><td>3</td><td>−1</td><td>6</td><td>2</td><td>5</td><td>7</td><td>4</td><td>9</td></tr>
+  <tr><th>Rank</th><td>3</td><td>1</td><td>6</td><td>2</td><td>5</td><td>7</td><td>4</td><td>8</td></tr>
+</table>
+\(H_0\): the median difference is 0. \(H_1\): the median of (before − after) is greater than 0.<br>
+\(W_-=1\) and \(W_+=35\), so \(T=1\).<br>
+For \(n=8\), one-tailed at 5%, the critical value is 5. \(1\le5\), so reject \(H_0\).<br>
+There is sufficient evidence at the 5% level to suggest that the course reduces times.</div>
+
+<h2>The Wilcoxon rank-sum test</h2>
+<p>Use this for two <strong>independent</strong> samples of sizes \(m\) and \(n\), where \(m\le n\). The sizes can be different. Assume that the two populations have distributions of the same shape.</p>
+<ol>
+  <li>Rank <strong>all</strong> the values together, from the smallest.</li>
+  <li>Add the ranks of the smaller sample to get \(R_m\).</li>
+  <li>\(W\) is the smaller of \(R_m\) and \(m(m+n+1)-R_m\).</li>
+  <li>Reject \(H_0\) if \(W\le\) the critical value.</li>
+</ol>
+<div class="example"><strong>Worked example:</strong> Two types of battery are tested. The lives, in hours, are A: 12, 15, 9, 14, 11 and B: 17, 13, 19, 16, 20, 18. Test at the 5% level whether the median lives are different.<br><br>
+\(H_0\): the population medians are equal. \(H_1\): they are not equal.
+<table>
+  <tr><th>Value</th><td>9</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr>
+  <tr><th>Type</th><td>A</td><td>A</td><td>A</td><td>B</td><td>A</td><td>A</td><td>B</td><td>B</td><td>B</td><td>B</td><td>B</td></tr>
+  <tr><th>Rank</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr>
+</table>
+\(R_m=1+2+3+5+6=17\) and \(m(m+n+1)-R_m=5\times12-17=43\), so \(W=17\).<br>
+For \(m=5\), \(n=6\), two-tailed at 5%, the critical value is 18. \(17\le18\), so reject \(H_0\).<br>
+There is sufficient evidence at the 5% level to suggest that the median lives are different.</div>
+
+<h2>Large samples: the normal approximation</h2>
+<p>The tables stop at small values of \(n\). For larger samples, the test statistic is approximately normal when \(H_0\) is true.</p>
+<table>
+  <tr><th>Test</th><th>Mean</th><th>Variance</th></tr>
+  <tr><td>Signed-rank, \(T\)</td><td>\(\tfrac14n(n+1)\)</td><td>\(\tfrac1{24}n(n+1)(2n+1)\)</td></tr>
+  <tr><td>Rank-sum, \(W\)</td><td>\(\tfrac12m(m+n+1)\)</td><td>\(\tfrac1{12}mn(m+n+1)\)</td></tr>
+</table>
+<p>The statistic can only take separate values, so use a <strong>continuity correction</strong> of 0.5 towards the mean.</p>
+<div class="example"><strong>Worked example:</strong> A one-tailed signed-rank test with \(n=40\) gives \(T=270\). Test at the 5% level.<br>
+Mean \(=\tfrac14\times40\times41=410\) and variance \(=\dfrac{40\times41\times81}{24}=5535\).<br>
+\(z=\dfrac{270.5-410}{\sqrt{5535}}=-1.88\)<br>
+\(-1.88&lt;-1.645\), so reject \(H_0\).</div>
+<div class="example"><strong>Worked example:</strong> A one-tailed rank-sum test with \(m=12\) and \(n=15\) gives \(W=135\). Test at the 5% level.<br>
+Mean \(=\tfrac12\times12\times28=168\) and variance \(=\dfrac{12\times15\times28}{12}=420\).<br>
+\(z=\dfrac{135.5-168}{\sqrt{420}}=-1.59\)<br>
+\(-1.59&gt;-1.645\), so do not reject \(H_0\).</div>
+
+<h2>Common mistakes</h2>
+<table>
+  <tr><th>Mistake</th><th>Correction</th></tr>
+  <tr><td>Writing hypotheses about the mean</td><td>These tests are about the population <strong>median</strong></td></tr>
+  <tr><td>Rejecting \(H_0\) because the statistic is larger than the critical value</td><td>Small values are the unusual ones. Reject when the statistic is less than or equal to the critical value</td></tr>
+  <tr><td>Keeping a difference of zero</td><td>Leave it out and reduce \(n\)</td></tr>
+  <tr><td>Using the rank-sum test for paired data</td><td>Find the differences, then use the signed-rank test</td></tr>
+  <tr><td>Saying that the test "proves" the claim</td><td>Write "there is sufficient evidence to suggest", in context</td></tr>
+</table>
+
+<h2>Quick check</h2>
+<ol>
+  <li>A signed-rank test has \(n=12\) and \(W_+=17\). Find \(W_-\).</li>
+  <li>In a sign test with 7 differences, all 7 are positive. Find the one-tailed probability.</li>
+  <li>A rank-sum test has \(m=4\), \(n=7\) and \(R_m=33\). Find \(W\).</li>
+  <li>Which assumption does the signed-rank test need that the sign test does not?</li>
+</ol>
+<div class="example"><strong>Answers:</strong> (1) \(78-17=61\). (2) \(\left(\tfrac12\right)^7=0.0078\). (3) \(4\times12-33=15\), so \(W=15\). (4) The population is symmetrical.</div>

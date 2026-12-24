@@ -1,0 +1,14 @@
+<h2>Independent and interfering float</h2>
+<p>The total float of an activity may be shared with the activities before and after it. Two other floats show how much of it is really its own. For an activity of duration \(d\) from event \(i\) to event \(j\), with early times \(e\) and late times \(l\):</p>
+<table>
+  <tr><th>Float</th><th>Formula</th><th>What it tells you</th></tr>
+  <tr><td>Total</td><td>\(l_j-e_i-d\)</td><td>The longest delay that does not delay the project</td></tr>
+  <tr><td>Independent</td><td>\(e_j-l_i-d\) (0 if this is negative)</td><td>The delay that never affects any other activity</td></tr>
+  <tr><td>Interfering</td><td>total float − independent float</td><td>The part that is shared with other activities</td></tr>
+</table>
+<div class="example"><strong>Worked example:</strong> An activity takes 6 days. The event at its start has early time 5 and late time 7. The event at its end has early time 16 and late time 18.<br>
+Total float \(=18-5-6=7\) days.<br>
+Independent float \(=16-7-6=3\) days.<br>
+Interfering float \(=7-3=4\) days.<br>
+The activity can always be 3 days late without affecting anything else. If it is between 3 and 7 days late, the project still finishes on time, but another activity may lose some of its float.</div>
+<div class="exam-tip"><strong>Exam tip:</strong> For the independent float, assume the worst: the activity before finishes as <strong>late</strong> as possible and the activity after starts as <strong>early</strong> as possible.</div>

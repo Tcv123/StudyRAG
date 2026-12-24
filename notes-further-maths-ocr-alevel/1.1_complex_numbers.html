@@ -1,18 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAG Learning — 1.1: Complex Numbers — OCR A Further Maths</title>
+<title>1.1: Complex Numbers | RAG Learning</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV" crossorigin="anonymous">
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05" crossorigin="anonymous"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #fff; color: #1a1a2e; line-height: 1.7; padding: 40px 20px; }
-  .container { max-width: 820px; margin: 0 auto; }
+  .container { max-width: 800px; margin: 0 auto; }
   h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 10px; margin-bottom: 30px; }
   h2 { font-size: 1.5rem; color: #1e3a5f; margin: 35px 0 15px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
   h3 { font-size: 1.2rem; color: #2563eb; margin: 20px 0 10px 0; }
@@ -27,10 +26,7 @@
   .exam-tip { background: #fff8e1; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .example { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   .equation { background: #f1f5f9; border-radius: 6px; padding: 12px 18px; margin: 12px 0; font-size: 1.1rem; text-align: center; }
-  .warning { background: #fee2e2; border-left: 4px solid #dc2626; padding: 14px 18px; border-radius: 6px; margin: 15px 0; }
   svg text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
-  .diagram { display: flex; justify-content: center; margin: 20px 0; }
   @media print { body { padding: 20px; } .exam-tip, .definition, .example { break-inside: avoid; } h2 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
@@ -42,6 +38,7 @@
   div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
   p, li, td { overflow-wrap: anywhere; }
 }
+  .spec-ref { font-size: 0.85rem; color: #64748b; background: #f8fafc; border: 1px solid #e2e8f0; padding: 6px 12px; border-radius: 4px; display: inline-block; margin-bottom: 20px; }
 </style>
 </head>
 <body>
@@ -54,309 +51,738 @@
   <a href="../subject-notes/further-maths-ocr-notes.html" style="text-decoration:none;color:#0B1E3F;font-size:14px;font-weight:500;">OCR A Further Maths</a>
 </div>
 
-<p class="spec-ref">OCR A-Level Further Mathematics (H245) — Core Pure Section 1.1</p>
+<p class="spec-ref">OCR A-Level Further Mathematics A (H245): Topic 1.1</p>
 <h1>1.1: Complex Numbers</h1>
 
-<h2>1. The Imaginary Unit and Complex Numbers</h2>
-
+<h2>1. Introduction and Definition</h2>
 <div class="definition">
-  <strong>Imaginary unit:</strong> \(i\) is defined so that \(i^2 = -1\), giving \(i = \sqrt{-1}\).<br><br>
-  <strong>Complex number:</strong> a number of the form \(z = a + bi\) where \(a, b \in \mathbb{R}\). The set of all complex numbers is denoted \(\mathbb{C}\).<br><br>
-  <strong>Real part:</strong> \(\operatorname{Re}(z) = a\). &nbsp;&nbsp;<strong>Imaginary part:</strong> \(\operatorname{Im}(z) = b\) (the <em>real</em> coefficient of \(i\), not \(bi\)).
+  <strong>Imaginary unit:</strong> The imaginary unit \(i\) is defined by \(i^2 = -1\), so \(i = \sqrt{-1}\).<br><br>
+  <strong>Complex number:</strong> A complex number has the form \(z = a + bi\) where \(a, b \in \mathbb{R}\). The set of all complex numbers is denoted \(\mathbb{C}\).<br><br>
+  <strong>Real part:</strong> \(\text{Re}(z) = a\)<br>
+  <strong>Imaginary part:</strong> \(\text{Im}(z) = b\) (note: this is the real number \(b\), not \(bi\))
 </div>
 
-<p>Every real number is a complex number with \(\operatorname{Im}(z) = 0\); if \(a = 0\) and \(b \neq 0\), the number \(bi\) is called <em>purely imaginary</em>.</p>
+<p>Every real number is also a complex number with imaginary part zero. Numbers of the form \(bi\) (where \(b \neq 0\)) are called <em>purely imaginary</em>.</p>
 
-<h3>Powers of \(i\)</h3>
+<h3>Powers of i</h3>
 <p>The powers of \(i\) cycle with period 4:</p>
 <table>
-  <tr><th>\(n\)</th><th>\(i^1\)</th><th>\(i^2\)</th><th>\(i^3\)</th><th>\(i^4\)</th><th>\(i^5\)</th><th>\(i^6\)</th></tr>
-  <tr><td>\(i^n\)</td><td>\(i\)</td><td>\(-1\)</td><td>\(-i\)</td><td>\(1\)</td><td>\(i\)</td><td>\(-1\)</td></tr>
+  <tr><th>Power</th><th>\(i^1\)</th><th>\(i^2\)</th><th>\(i^3\)</th><th>\(i^4\)</th><th>\(i^5\)</th></tr>
+  <tr><td>Value</td><td>\(i\)</td><td>\(-1\)</td><td>\(-i\)</td><td>\(1\)</td><td>\(i\)</td></tr>
 </table>
-<p>For \(i^n\): divide \(n\) by 4 and use the remainder — \(0\to1\), \(1\to i\), \(2\to -1\), \(3\to -i\).</p>
+<p>To evaluate \(i^n\): find the remainder when \(n\) is divided by 4 and use the table above.</p>
 
-<h2>2. Arithmetic of Complex Numbers</h2>
+<div class="exam-tip">
+  <strong>Exam tip:</strong> When you see \(\sqrt{-k}\) for \(k > 0\), write it as \(i\sqrt{k}\). Never leave a negative under a square root in your final answer. For example: \(\sqrt{-9} = 3i\), not \(3\sqrt{-1}\).
+</div>
 
+<h2>2. Arithmetic with Complex Numbers</h2>
 <h3>Addition and Subtraction</h3>
-<div class="equation">\((a+bi) \pm (c+di) = (a\pm c) + (b\pm d)i\)</div>
+<p>Add or subtract real and imaginary parts separately:</p>
+<div class="equation">
+  $$(a + bi) \pm (c + di) = (a \pm c) + (b \pm d)i$$
+</div>
 
 <h3>Multiplication</h3>
-<p>Expand using FOIL then substitute \(i^2 = -1\):</p>
-<div class="equation">\((a+bi)(c+di) = (ac - bd) + (ad + bc)i\)</div>
+<p>Expand using FOIL (like with surds), then substitute \(i^2 = -1\):</p>
+<div class="equation">
+  $$(a + bi)(c + di) = ac + adi + bci + bdi^2 = (ac - bd) + (ad + bc)i$$
+</div>
 
-<h3>Complex Conjugate</h3>
-<div class="definition">The <strong>complex conjugate</strong> of \(z = a + bi\) is \(z^* = \bar{z} = a - bi\).</div>
-<p>Key properties:</p>
-<ul>
-  <li>\(z + \bar{z} = 2a = 2\operatorname{Re}(z)\) &nbsp;(real)</li>
-  <li>\(z - \bar{z} = 2bi = 2i\operatorname{Im}(z)\) &nbsp;(purely imaginary)</li>
-  <li>\(z\bar{z} = a^2 + b^2 = |z|^2\) &nbsp;(real and non-negative)</li>
-  <li>\(\overline{z_1 + z_2} = \bar{z_1} + \bar{z_2}\) &nbsp;and&nbsp; \(\overline{z_1 z_2} = \bar{z_1}\,\bar{z_2}\)</li>
-</ul>
+<div class="example">
+  <strong>Example:</strong> Find \((3 + 2i)(1 - 4i)\).<br><br>
+  \((3 + 2i)(1 - 4i) = 3(1) + 3(-4i) + 2i(1) + 2i(-4i)\)<br>
+  \(= 3 - 12i + 2i - 8i^2\)<br>
+  \(= 3 - 10i - 8(-1)\)<br>
+  \(= 3 - 10i + 8 = 11 - 10i\)
+</div>
+
+<h3>The Complex Conjugate</h3>
+
+<div class="definition">
+  <strong>Complex conjugate:</strong> If \(z = a + bi\), then the conjugate is \(z^* = a - bi\) (also written \(\bar{z}\)).<br><br>
+  Key properties:
+  <ul>
+    <li>\(z + z^* = 2a\) (always real)</li>
+    <li>\(z \cdot z^* = a^2 + b^2\) (always real and non-negative)</li>
+    <li>\((z^*)^* = z\)</li>
+    <li>\((z_1 z_2)^* = z_1^* z_2^*\)</li>
+    <li>\((z_1 + z_2)^* = z_1^* + z_2^*\)</li>
+  </ul>
+</div>
 
 <h3>Division</h3>
-<p>Rationalise the denominator by multiplying numerator and denominator by the conjugate of the denominator:</p>
-<div class="equation">\(\dfrac{a+bi}{c+di} = \dfrac{(a+bi)(c-di)}{c^2 + d^2}\)</div>
+<p>To divide complex numbers, multiply both numerator and denominator by the conjugate of the denominator:</p>
+<div class="equation">
+  $$\frac{a+bi}{c+di} = \frac{(a+bi)(c-di)}{(c+di)(c-di)} = \frac{(ac+bd) + (bc-ad)i}{c^2+d^2}$$
+</div>
+<p>The denominator \(c^2 + d^2\) is always real, giving a result in the form \(x + yi\).</p>
 
 <div class="example">
-  <strong>Worked example:</strong> Simplify \(\dfrac{3+2i}{1-i}\).<br>
-  Multiply by \(\dfrac{1+i}{1+i}\): &nbsp; \(\dfrac{(3+2i)(1+i)}{(1-i)(1+i)} = \dfrac{3 + 3i + 2i + 2i^2}{1 - i^2} = \dfrac{1 + 5i}{2} = \tfrac{1}{2} + \tfrac{5}{2}i\).
+  <strong>Example:</strong> Simplify \(\dfrac{3+5i}{1+2i}\).<br><br>
+  Multiply top and bottom by conjugate \((1-2i)\):<br><br>
+  \(\dfrac{(3+5i)(1-2i)}{(1+2i)(1-2i)} = \dfrac{3 - 6i + 5i - 10i^2}{1 - 4i^2} = \dfrac{3 - i + 10}{1 + 4} = \dfrac{13 - i}{5} = \dfrac{13}{5} - \dfrac{1}{5}i\)
 </div>
-
-<h2>3. The Argand Diagram</h2>
-
-<p>Complex numbers are represented as points (or vectors from the origin) in the plane, plotting \(\operatorname{Re}(z)\) horizontally and \(\operatorname{Im}(z)\) vertically.</p>
-
-<div class="diagram">
-<svg width="380" height="300" viewBox="0 0 380 300">
-  <line x1="20" y1="150" x2="360" y2="150" stroke="#1a1a2e" stroke-width="1.5"/>
-  <line x1="190" y1="30"  x2="190" y2="270" stroke="#1a1a2e" stroke-width="1.5"/>
-  <polygon points="360,150 352,146 352,154" fill="#1a1a2e"/>
-  <polygon points="190,30 186,38 194,38"   fill="#1a1a2e"/>
-  <text x="352" y="168" font-size="12">Re</text>
-  <text x="196" y="40"  font-size="12">Im</text>
-  <!-- z = 3 + 2i -->
-  <line x1="190" y1="150" x2="280" y2="90" stroke="#2563eb" stroke-width="2"/>
-  <polygon points="280,90 272,93 276,98" fill="#2563eb"/>
-  <circle cx="280" cy="90" r="3.5" fill="#2563eb"/>
-  <text x="285" y="85" font-size="13" fill="#2563eb">z = 3 + 2i</text>
-  <!-- conjugate -->
-  <line x1="190" y1="150" x2="280" y2="210" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3"/>
-  <circle cx="280" cy="210" r="3.5" fill="#dc2626"/>
-  <text x="285" y="220" font-size="13" fill="#dc2626">z* = 3 − 2i</text>
-  <!-- tick marks -->
-  <line x1="220" y1="148" x2="220" y2="152" stroke="#1a1a2e"/>
-  <line x1="250" y1="148" x2="250" y2="152" stroke="#1a1a2e"/>
-  <line x1="280" y1="148" x2="280" y2="152" stroke="#1a1a2e"/>
-  <text x="216" y="165" font-size="10">1</text>
-  <text x="246" y="165" font-size="10">2</text>
-  <text x="276" y="165" font-size="10">3</text>
-  <line x1="188" y1="120" x2="192" y2="120" stroke="#1a1a2e"/>
-  <line x1="188" y1="90"  x2="192" y2="90"  stroke="#1a1a2e"/>
-  <text x="172" y="124" font-size="10">1</text>
-  <text x="172" y="94"  font-size="10">2</text>
-</svg>
-</div>
-
-<h3>Modulus and Argument</h3>
-<div class="definition">
-  <strong>Modulus:</strong> \(|z| = \sqrt{a^2 + b^2}\) — the distance from the origin to the point \((a, b)\).<br><br>
-  <strong>Argument:</strong> \(\arg z = \theta\) — the angle from the positive real axis, measured anticlockwise. The <em>principal argument</em> is the value with \(-\pi < \theta \le \pi\).
-</div>
-
-<div class="warning">
-  <strong>OCR convention:</strong> OCR uses the principal argument in the range \(-\pi < \arg z \le \pi\). Always state your range and check the quadrant — using \(\arctan(b/a)\) without thinking gives the wrong angle in quadrants 2 and 3.
-</div>
-
-<table>
-  <tr><th>Quadrant</th><th>Signs</th><th>Argument formula</th></tr>
-  <tr><td>1 (top-right)</td><td>\(a>0, b>0\)</td><td>\(\arctan(b/a)\)</td></tr>
-  <tr><td>2 (top-left)</td><td>\(a<0, b>0\)</td><td>\(\pi + \arctan(b/a)\)</td></tr>
-  <tr><td>3 (bottom-left)</td><td>\(a<0, b<0\)</td><td>\(-\pi + \arctan(b/a)\)</td></tr>
-  <tr><td>4 (bottom-right)</td><td>\(a>0, b<0\)</td><td>\(\arctan(b/a)\) (negative)</td></tr>
-</table>
-
-<h2>4. Modulus-Argument and Exponential Form</h2>
-
-<div class="equation">\(z = r(\cos\theta + i\sin\theta) = r\,e^{i\theta}\)</div>
-<p>where \(r = |z|\) and \(\theta = \arg z\). The exponential form follows from <strong>Euler's formula</strong>:</p>
-<div class="equation">\(e^{i\theta} = \cos\theta + i\sin\theta\)</div>
-
-<div class="example">
-  <strong>Convert \(z = -1 + i\sqrt{3}\) to mod-arg form.</strong><br>
-  \(|z| = \sqrt{1 + 3} = 2\). Second quadrant, so \(\arg z = \pi - \arctan(\sqrt{3}/1) = \pi - \pi/3 = 2\pi/3\).<br>
-  So \(z = 2(\cos\tfrac{2\pi}{3} + i\sin\tfrac{2\pi}{3}) = 2e^{i 2\pi/3}\).
-</div>
-
-<h3>Multiplication and Division in Polar/Exponential Form</h3>
-<p>Multiplication adds arguments, division subtracts them:</p>
-<div class="equation">\(r_1 e^{i\theta_1} \cdot r_2 e^{i\theta_2} = r_1 r_2\, e^{i(\theta_1 + \theta_2)}\)</div>
-<div class="equation">\(\dfrac{r_1 e^{i\theta_1}}{r_2 e^{i\theta_2}} = \dfrac{r_1}{r_2}\, e^{i(\theta_1 - \theta_2)}\)</div>
-
-<ul>
-  <li>\(|z_1 z_2| = |z_1||z_2|\), &nbsp;\(\arg(z_1 z_2) = \arg z_1 + \arg z_2\)</li>
-  <li>\(|z_1/z_2| = |z_1|/|z_2|\), &nbsp;\(\arg(z_1/z_2) = \arg z_1 - \arg z_2\)</li>
-</ul>
 
 <div class="exam-tip">
-  <strong>OCR Exam Tip:</strong> Exponential form is usually the cleanest for multiplication, division and powers. Convert to mod-arg form first, then apply the rule, then convert back if needed.
+  <strong>Exam tip:</strong> Always check your division: multiply your answer by the original denominator and verify you get the numerator back. Losing marks on arithmetic in division is very common.
 </div>
 
-<h2>5. De Moivre's Theorem</h2>
+<h2>3. Modulus and Argument</h2>
+<div class="definition">
+  <strong>Modulus:</strong> \(|z| = \sqrt{a^2 + b^2}\) — this is the distance of \(z\) from the origin in the Argand diagram.<br><br>
+  <strong>Argument:</strong> \(\arg(z) = \theta\) where \(\tan\theta = \dfrac{b}{a}\) — this is the angle measured anticlockwise from the positive real axis.<br><br>
+  The <strong>principal argument</strong> satisfies \(-\pi < \arg(z) \leq \pi\).
+</div>
+
+<h3>Argand Diagram</h3>
+<p>A complex number \(z = a + bi\) is represented as a point \((a, b)\) in the complex plane, where the horizontal axis is the real axis and the vertical axis is the imaginary axis.</p>
+
+<svg viewBox="0 0 300 260" width="300" height="260" style="display:block;margin:20px auto;">
+  <!-- Axes -->
+  <line x1="20" y1="130" x2="280" y2="130" stroke="#555" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="150" y1="250" x2="150" y2="20" stroke="#555" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#555"/>
+    </marker>
+    <marker id="arrow2" markerWidth="8" markerHeight="8" refX="3" refY="6" orient="auto">
+      <path d="M0,8 L6,8 L3,0 z" fill="#555"/>
+    </marker>
+  </defs>
+  <!-- Labels -->
+  <text x="285" y="135" font-size="13" fill="#555">Re</text>
+  <text x="155" y="15" font-size="13" fill="#555">Im</text>
+  <!-- Point z = 3 + 2i -->
+  <circle cx="222" cy="90" r="5" fill="#2563eb"/>
+  <!-- Dashed lines -->
+  <line x1="150" y1="90" x2="222" y2="90" stroke="#2563eb" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="222" y1="130" x2="222" y2="90" stroke="#2563eb" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- Line from origin to point -->
+  <line x1="150" y1="130" x2="222" y2="90" stroke="#e11d48" stroke-width="2"/>
+  <!-- Angle arc -->
+  <path d="M 170,130 A 20,20 0 0,0 164,114" stroke="#e11d48" stroke-width="1.5" fill="none"/>
+  <!-- Axis tick labels -->
+  <text x="218" y="148" font-size="12" fill="#555">a</text>
+  <text x="130" y="93" font-size="12" fill="#555">b</text>
+  <!-- z label -->
+  <text x="228" y="86" font-size="13" fill="#2563eb" font-weight="bold">z = a + bi</text>
+  <!-- modulus label -->
+  <text x="172" y="104" font-size="11" fill="#e11d48">|z|</text>
+  <!-- angle label -->
+  <text x="173" y="124" font-size="11" fill="#e11d48">θ</text>
+  <!-- Origin -->
+  <text x="135" y="148" font-size="12" fill="#555">O</text>
+</svg>
+
+<h3>Calculating the Argument Carefully</h3>
+<p>Use \(\tan\theta = b/a\) but you must place the angle in the correct quadrant. Always draw a sketch first:</p>
+
+<table>
+  <tr><th>Quadrant</th><th>Sign of \(a\), \(b\)</th><th>Principal argument range</th><th>Method</th></tr>
+  <tr><td>1st</td><td>\(a>0, b>0\)</td><td>\(0 < \theta \leq \frac{\pi}{2}\)</td><td>\(\theta = \arctan\!\left(\frac{b}{a}\right)\)</td></tr>
+  <tr><td>2nd</td><td>\(a<0, b>0\)</td><td>\(\frac{\pi}{2} < \theta \leq \pi\)</td><td>\(\theta = \pi - \arctan\!\left(\frac{b}{|a|}\right)\)</td></tr>
+  <tr><td>3rd</td><td>\(a<0, b<0\)</td><td>\(-\pi < \theta \leq -\frac{\pi}{2}\)</td><td>\(\theta = -\pi + \arctan\!\left(\frac{|b|}{|a|}\right)\)</td></tr>
+  <tr><td>4th</td><td>\(a>0, b<0\)</td><td>\(-\frac{\pi}{2} < \theta < 0\)</td><td>\(\theta = -\arctan\!\left(\frac{|b|}{a}\right)\)</td></tr>
+</table>
+
+<div class="example">
+  <strong>Example:</strong> Find \(|z|\) and \(\arg(z)\) for \(z = -1 + \sqrt{3}\,i\).<br><br>
+  \(|z| = \sqrt{(-1)^2 + (\sqrt{3})^2} = \sqrt{1+3} = 2\)<br><br>
+  \(z\) is in the second quadrant (\(a < 0, b > 0\)).<br>
+  Reference angle: \(\arctan\!\left(\frac{\sqrt{3}}{1}\right) = \frac{\pi}{3}\)<br>
+  Therefore \(\arg(z) = \pi - \frac{\pi}{3} = \dfrac{2\pi}{3}\)
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> The most common error is computing \(\arctan(b/a)\) and forgetting to adjust for quadrant. Always establish the quadrant FIRST, then compute the reference angle, then adjust.
+</div>
+
+<h3>Modulus-Argument Properties</h3>
+<div class="equation">
+  $$|z_1 z_2| = |z_1||z_2| \qquad \arg(z_1 z_2) = \arg(z_1) + \arg(z_2)$$
+</div>
+<div class="equation">
+  $$\left|\frac{z_1}{z_2}\right| = \frac{|z_1|}{|z_2|} \qquad \arg\!\left(\frac{z_1}{z_2}\right) = \arg(z_1) - \arg(z_2)$$
+</div>
+<p>(Arguments are taken modulo \(2\pi\) to keep them in the principal range \((-\pi, \pi]\).)</p>
+
+<h2>4. Solving Quadratic Equations with Complex Roots</h2>
+<p>When a quadratic \(az^2 + bz + c = 0\) has a negative discriminant (\(b^2 - 4ac < 0\)), the roots are complex conjugates of each other.</p>
+
+<div class="equation">
+  $$z = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$
+</div>
+
+<div class="example">
+  <strong>Worked Example:</strong> Solve \(z^2 + 4z + 13 = 0\).<br><br>
+  Using the quadratic formula with \(a=1, b=4, c=13\):<br><br>
+  $$z = \frac{-4 \pm \sqrt{16 - 52}}{2} = \frac{-4 \pm \sqrt{-36}}{2} = \frac{-4 \pm 6i}{2} = -2 \pm 3i$$<br>
+  So the roots are \(z = -2 + 3i\) and \(z = -2 - 3i\).<br><br>
+  <strong>Verification:</strong> Sum of roots \(= (-2+3i) + (-2-3i) = -4 = -b/a\) ✓<br>
+  Product of roots \(= (-2+3i)(-2-3i) = 4 + 9 = 13 = c/a\) ✓
+</div>
 
 <div class="definition">
-  <strong>De Moivre's theorem:</strong> For any \(n \in \mathbb{Z}\),
-  \[(\cos\theta + i\sin\theta)^n = \cos(n\theta) + i\sin(n\theta)\]
-  Equivalently, \((e^{i\theta})^n = e^{in\theta}\).
+  <strong>Conjugate Root Theorem:</strong> If the coefficients of a polynomial are all real, then complex roots occur in conjugate pairs. That is, if \(z = p + qi\) is a root, then \(z^* = p - qi\) is also a root.
 </div>
 
-<p>This is proved by induction for \(n \ge 0\), and the result for negative \(n\) follows using \((e^{i\theta})^{-1} = e^{-i\theta}\).</p>
+<h2>5. Solving Cubic and Quartic Equations</h2>
+<h3>Cubics with Complex Roots</h3>
+<p>A cubic with real coefficients has either:</p>
+<ul>
+  <li>Three real roots, or</li>
+  <li>One real root and one conjugate pair of complex roots</li>
+</ul>
 
-<h3>Uses of de Moivre</h3>
+<p><strong>Strategy:</strong> If given one complex root \(\alpha\), immediately write down \(\alpha^*\) as another root. The factor \((z - \alpha)(z - \alpha^*)\) is a real quadratic. Divide the cubic by this quadratic (polynomial long division or compare coefficients) to find the third root.</p>
+
+<div class="example">
+  <strong>Example:</strong> Given that \(2 + i\) is a root of \(z^3 - 7z^2 + 17z - 15 = 0\), find all roots.<br><br>
+  Since coefficients are real, \(2 - i\) is also a root.<br><br>
+  Form the quadratic factor:
+  $$(z - (2+i))(z-(2-i)) = (z-2)^2 + 1 = z^2 - 4z + 5$$<br>
+  Divide: \(z^3 - 7z^2 + 17z - 15 \div (z^2 - 4z + 5)\)<br><br>
+  \(z^3 - 7z^2 + 17z - 15 = (z^2 - 4z + 5)(z - 3)\)<br><br>
+  So the three roots are \(z = 2+i,\; z = 2-i,\; z = 3\).
+</div>
+
+<h3>Quartics with Complex Roots</h3>
+<p>A quartic with real coefficients has either:</p>
+<ul>
+  <li>Four real roots</li>
+  <li>Two real roots and one conjugate pair</li>
+  <li>Two conjugate pairs of complex roots</li>
+</ul>
+
+<p><strong>Strategy:</strong> If given one complex root \(\alpha\), use \(\alpha^*\) to form one quadratic factor. Divide the quartic by it to get another quadratic, then solve that for the remaining roots.</p>
+
+<div class="example">
+  <strong>Example:</strong> Given that \(1 + 2i\) is a root of \(z^4 - 2z^3 + 6z^2 - 2z + 5 = 0\), find all roots.<br><br>
+  Conjugate pair: \(1+2i\) and \(1-2i\).<br>
+  Quadratic factor: \((z-1-2i)(z-1+2i) = (z-1)^2 + 4 = z^2 - 2z + 5\)<br><br>
+  Divide: \(z^4 - 2z^3 + 6z^2 - 2z + 5 = (z^2 - 2z + 5)(z^2 + 1)\)<br><br>
+  Solve \(z^2 + 1 = 0 \Rightarrow z^2 = -1 \Rightarrow z = \pm i\)<br><br>
+  All four roots: \(1+2i,\; 1-2i,\; i,\; -i\)
+</div>
+
+<h3>Finding a Root by Substitution</h3>
+<p>If asked to verify or find a complex root directly, substitute into the polynomial and set real and imaginary parts equal to zero. This gives a system of equations.</p>
+
+<div class="example">
+  <strong>Example:</strong> Find \(a\) and \(b\) if \(z = 1 + 2i\) is a root of \(z^2 + az + b = 0\) (where \(a, b \in \mathbb{R}\)).<br><br>
+  Sum of roots: \((1+2i) + (1-2i) = 2 = -a \Rightarrow a = -2\)<br>
+  Product of roots: \((1+2i)(1-2i) = 5 = b \Rightarrow b = 5\)
+</div>
+
+<h2>6. Equating Real and Imaginary Parts</h2>
+<p>Two complex numbers are equal if and only if their real parts are equal AND their imaginary parts are equal:</p>
+<div class="equation">
+  $$a + bi = c + di \iff a = c \text{ and } b = d$$
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Solve \(z^2 = 5 + 12i\).<br><br>
+  Let \(z = x + yi\). Then \((x+yi)^2 = x^2 - y^2 + 2xyi = 5 + 12i\).<br><br>
+  Equating real parts: \(x^2 - y^2 = 5\) ... (1)<br>
+  Equating imaginary parts: \(2xy = 12\), so \(y = \frac{6}{x}\) ... (2)<br><br>
+  Substituting (2) into (1): \(x^2 - \frac{36}{x^2} = 5\)<br>
+  \(x^4 - 5x^2 - 36 = 0 \Rightarrow (x^2 - 9)(x^2 + 4) = 0\)<br>
+  Since \(x \in \mathbb{R}\): \(x^2 = 9 \Rightarrow x = \pm 3\)<br><br>
+  When \(x = 3\): \(y = 2\) → \(z = 3 + 2i\)<br>
+  When \(x = -3\): \(y = -2\) → \(z = -3 - 2i\)
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> When finding square roots of complex numbers by letting \(z = x + yi\) and equating parts, remember that you always get two answers (one the negative of the other). Both must be stated.
+</div>
+
+<h2>7. Argand Diagram Basics</h2>
+<div class="definition">
+  <strong>Argand diagram:</strong> A 2D coordinate system where a complex number \(z = a + bi\) is represented as the point \((a, b)\). The horizontal axis is the <em>real axis</em> and the vertical axis is the <em>imaginary axis</em>. The complex number can also be thought of as the position vector from the origin to the point \((a,b)\).
+</div>
+
+<p>Geometrically:</p>
+<ul>
+  <li>\(|z|\) = distance from the origin to the point</li>
+  <li>\(\arg(z)\) = angle from the positive real axis (anticlockwise positive)</li>
+  <li>\(z^*\) = reflection of \(z\) in the real axis</li>
+  <li>\(-z\) = rotation of \(z\) by \(\pi\) radians (reflection through origin)</li>
+  <li>\(iz\) = rotation of \(z\) by \(\frac{\pi}{2}\) anticlockwise</li>
+</ul>
+
+<h2>8. Modulus-Argument (Polar) Form</h2>
+<div class="definition">
+  Any complex number \(z\) can be written in <strong>modulus-argument form</strong> (also called polar form):
+  $$z = r(\cos\theta + i\sin\theta)$$
+  where \(r = |z| \geq 0\) and \(\theta = \arg(z)\), with \(-\pi < \theta \leq \pi\).
+</div>
+
+<h3>Converting Cartesian to Polar</h3>
+<p>Given \(z = a + bi\):</p>
+<div class="equation">
+  $$r = \sqrt{a^2 + b^2}, \qquad \theta = \text{atan2}(b, a) \text{ (quadrant-aware arctan)}$$
+</div>
+<p>Then \(z = r(\cos\theta + i\sin\theta)\).</p>
+
+<h3>Converting Polar to Cartesian</h3>
+<p>Given \(z = r(\cos\theta + i\sin\theta)\):</p>
+<div class="equation">
+  $$a = r\cos\theta, \qquad b = r\sin\theta$$
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Write \(z = -\sqrt{3} + i\) in modulus-argument form.<br><br>
+  \(r = \sqrt{3 + 1} = 2\)<br>
+  \(z\) is in the 2nd quadrant. Reference angle: \(\arctan\!\left(\frac{1}{\sqrt{3}}\right) = \frac{\pi}{6}\)<br>
+  \(\arg(z) = \pi - \frac{\pi}{6} = \frac{5\pi}{6}\)<br><br>
+  Therefore: \(z = 2\!\left(\cos\frac{5\pi}{6} + i\sin\frac{5\pi}{6}\right)\)
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> Leave arguments as exact values (multiples of \(\pi\) where possible). Only use decimals if the question says so. "Give your answer in exact form" means use surds and \(\pi\).
+</div>
+
+<h2>9. Multiplying and Dividing in Polar Form</h2>
+<div class="definition">
+  <strong>Multiplication:</strong> Multiply the moduli and add the arguments:
+  $$z_1 z_2 = r_1 r_2 \Big(\cos(\theta_1 + \theta_2) + i\sin(\theta_1 + \theta_2)\Big)$$
+  <strong>Division:</strong> Divide the moduli and subtract the arguments:
+  $$\frac{z_1}{z_2} = \frac{r_1}{r_2}\Big(\cos(\theta_1 - \theta_2) + i\sin(\theta_1 - \theta_2)\Big)$$
+</div>
+
+<p><strong>Geometric meaning:</strong> Multiplying by a complex number of modulus \(r\) and argument \(\theta\) is equivalent to scaling by factor \(r\) and rotating anticlockwise by \(\theta\).</p>
+
+<div class="example">
+  <strong>Example:</strong> If \(z_1 = 4\!\left(\cos\frac{\pi}{3} + i\sin\frac{\pi}{3}\right)\) and \(z_2 = 2\!\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right)\), find \(z_1 z_2\) and \(\frac{z_1}{z_2}\).<br><br>
+  \(z_1 z_2 = 8\!\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right) = 8i\)<br><br>
+  \(\dfrac{z_1}{z_2} = 2\!\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right) = 2\!\left(\frac{\sqrt{3}}{2} + \frac{1}{2}i\right) = \sqrt{3} + i\)
+</div>
+
+<h2>10. Exponential (Euler) Form</h2>
+<div class="definition">
+  <strong>Euler's Formula:</strong> For any real \(\theta\),
+  $$e^{i\theta} = \cos\theta + i\sin\theta$$
+  A complex number \(z = r(\cos\theta + i\sin\theta)\) can therefore be written in <em>exponential form</em> as \(z = re^{i\theta}\).
+</div>
+
+<p>Key special cases worth memorising:</p>
+<ul>
+  <li>\(e^{i\pi} + 1 = 0\) — Euler's identity</li>
+  <li>\(e^{i\pi/2} = i\), \(e^{i\pi} = -1\), \(e^{3i\pi/2} = -i\)</li>
+  <li>\(e^{-i\theta} = \cos\theta - i\sin\theta\)</li>
+</ul>
+
+<p>From Euler's formula we derive two extremely useful identities:</p>
+<div class="equation">
+  $$\cos\theta = \frac{e^{i\theta}+e^{-i\theta}}{2}, \qquad \sin\theta = \frac{e^{i\theta}-e^{-i\theta}}{2i}$$
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> Exponential form makes multiplication and division trivial. \(z_1 z_2 = r_1 r_2 e^{i(\theta_1+\theta_2)}\) — just multiply moduli and add arguments.
+</div>
+
+<h2>11. De Moivre's Theorem</h2>
+<div class="definition">
+  <strong>De Moivre's Theorem:</strong> For any integer \(n\),
+  $$\bigl(r(\cos\theta + i\sin\theta)\bigr)^n = r^n(\cos n\theta + i\sin n\theta)$$
+  Equivalently, \(\left(re^{i\theta}\right)^n = r^n e^{in\theta}\).
+</div>
+
+<h3>2.1 Proof by Mathematical Induction (positive integers)</h3>
+
+<p><strong>Base case</strong> \(n=1\): \(r^1(\cos 1\cdot\theta + i\sin 1\cdot\theta) = r(\cos\theta+i\sin\theta)\). True.</p>
+
+<p><strong>Inductive step:</strong> Assume true for \(n=k\), i.e. \((r(\cos\theta+i\sin\theta))^k = r^k(\cos k\theta + i\sin k\theta)\). Then:</p>
+<div class="equation">
+$$\bigl(r(\cos\theta+i\sin\theta)\bigr)^{k+1} = r^k(\cos k\theta + i\sin k\theta)\cdot r(\cos\theta+i\sin\theta)$$
+</div>
+<div class="equation">
+$$= r^{k+1}\bigl[(\cos k\theta\cos\theta - \sin k\theta\sin\theta) + i(\cos k\theta\sin\theta + \sin k\theta\cos\theta)\bigr]$$
+</div>
+<div class="equation">
+$$= r^{k+1}\bigl(\cos(k+1)\theta + i\sin(k+1)\theta\bigr)$$
+</div>
+<p>using the compound angle formulas. So the result holds for \(n=k+1\). By induction, true for all positive integers.</p>
+
+<p><strong>Extension to negative integers:</strong> For \(n = -m\) where \(m > 0\):</p>
+<div class="equation">
+$$z^{-m} = \frac{1}{r^m(\cos m\theta + i\sin m\theta)} = \frac{\cos m\theta - i\sin m\theta}{r^m} = r^{-m}(\cos(-m\theta)+i\sin(-m\theta))$$
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> If asked to prove de Moivre's theorem, you must use induction for positive integers, then extend to negative integers by taking reciprocals. Don't skip the base case or the algebraic step using compound angles.
+</div>
+
+<h2>12. Applications — cos nθ and sin nθ in Terms of Powers</h2>
+<p>Using de Moivre, \(\cos n\theta + i\sin n\theta = (\cos\theta + i\sin\theta)^n\). Expand the RHS with the binomial theorem, then equate real and imaginary parts.</p>
+
+<div class="example">
+  <strong>Example:</strong> Express \(\cos 3\theta\) and \(\sin 3\theta\) in terms of \(\cos\theta\) and \(\sin\theta\).
+  <br><br>
+  Let \(c = \cos\theta\), \(s = \sin\theta\). Then:
+  $$(c+is)^3 = c^3 + 3c^2(is) + 3c(is)^2 + (is)^3 = c^3 + 3ic^2s - 3cs^2 - is^3$$
+  $$= (c^3 - 3cs^2) + i(3c^2s - s^3)$$
+  Therefore:
+  $$\cos 3\theta = \cos^3\theta - 3\cos\theta\sin^2\theta = 4\cos^3\theta - 3\cos\theta$$
+  $$\sin 3\theta = 3\cos^2\theta\sin\theta - \sin^3\theta = 3\sin\theta - 4\sin^3\theta$$
+</div>
+
+<h2>13. Expressing cosⁿθ and sinⁿθ in Terms of Multiple Angles</h2>
+<p>Let \(z = e^{i\theta} = \cos\theta + i\sin\theta\), so \(z^{-1} = e^{-i\theta} = \cos\theta - i\sin\theta\).</p>
+
+<div class="definition">
+  $$z + z^{-1} = 2\cos\theta, \qquad z - z^{-1} = 2i\sin\theta$$
+  $$z^n + z^{-n} = 2\cos n\theta, \qquad z^n - z^{-n} = 2i\sin n\theta$$
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Express \(\cos^4\theta\) in terms of multiple angles.
+  <br><br>
+  \((2\cos\theta)^4 = (z+z^{-1})^4\). Expand by binomial:
+  $$(z+z^{-1})^4 = z^4 + 4z^2 + 6 + 4z^{-2} + z^{-4} = (z^4+z^{-4}) + 4(z^2+z^{-2}) + 6$$
+  $$= 2\cos 4\theta + 8\cos 2\theta + 6$$
+  So \(16\cos^4\theta = 2\cos 4\theta + 8\cos 2\theta + 6\), giving:
+  $$\cos^4\theta = \frac{1}{8}\cos 4\theta + \frac{1}{2}\cos 2\theta + \frac{3}{8}$$
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Express \(\sin^5\theta\) in terms of multiple angles.
+  <br><br>
+  \((2i\sin\theta)^5 = (z-z^{-1})^5\). Note \((2i)^5 = 32i^5 = 32i\).
+  $$(z-z^{-1})^5 = z^5 - 5z^3 + 10z - 10z^{-1} + 5z^{-3} - z^{-5}$$
+  $$= (z^5-z^{-5}) - 5(z^3-z^{-3}) + 10(z-z^{-1})$$
+  $$= 2i\sin 5\theta - 10i\sin 3\theta + 20i\sin\theta$$
+  So \(32i\sin^5\theta = 2i(\sin 5\theta - 5\sin 3\theta + 10\sin\theta)\), giving:
+  $$\sin^5\theta = \frac{1}{16}(\sin 5\theta - 5\sin 3\theta + 10\sin\theta)$$
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> These reductions are very useful for integrating powers of sin/cos. For \(\cos^n\theta\), use \((z+z^{-1})^n\). For \(\sin^n\theta\), use \((z-z^{-1})^n\). Remember the factor of \((2i)^n\) for sin.
+</div>
+
+<h2>14. nth Roots of a Complex Number</h2>
+<div class="definition">
+  <strong>Finding nth roots:</strong> To solve \(z^n = w\) where \(w = Re^{i\Phi}\):
+  <br>
+  Write \(z = re^{i\theta}\). Then \(r^n e^{in\theta} = Re^{i\Phi}\).
+  <br>
+  So \(r = R^{1/n}\) and \(n\theta = \Phi + 2k\pi\) for \(k = 0, 1, 2, \ldots, n-1\).
+  <br>
+  The \(n\) distinct roots are:
+  $$z_k = R^{1/n} \exp\!\left(i\frac{\Phi + 2k\pi}{n}\right), \quad k = 0, 1, \ldots, n-1$$
+</div>
+
+<p><strong>Key geometric fact:</strong> The \(n\) roots lie on a circle of radius \(R^{1/n}\) centred at the origin, equally spaced at angular intervals of \(\dfrac{2\pi}{n}\).</p>
+
+<div class="example">
+  <strong>Example:</strong> Find all cube roots of \(8i\).
+  <br><br>
+  Write \(8i = 8e^{i\pi/2}\). So \(R = 8\), \(\Phi = \pi/2\), \(n = 3\).
+  <br>
+  \(r = 8^{1/3} = 2\). Arguments: \(\theta_k = \dfrac{\pi/2 + 2k\pi}{3}\).
+  <ul>
+    <li>\(k=0\): \(\theta = \pi/6\), so \(z_0 = 2e^{i\pi/6} = 2(\frac{\sqrt{3}}{2}+\frac{i}{2}) = \sqrt{3}+i\)</li>
+    <li>\(k=1\): \(\theta = \pi/6 + 2\pi/3 = 5\pi/6\), so \(z_1 = 2e^{5i\pi/6} = -\sqrt{3}+i\)</li>
+    <li>\(k=2\): \(\theta = \pi/6 + 4\pi/3 = 3\pi/2\), so \(z_2 = 2e^{3i\pi/2} = -2i\)</li>
+  </ul>
+</div>
+
+<h2>15. nth Roots of Unity</h2>
+<div class="definition">
+  The <strong>nth roots of unity</strong> are the solutions of \(z^n = 1 = e^{0}\). They are:
+  $$\omega_k = e^{2\pi i k/n} = \cos\frac{2k\pi}{n} + i\sin\frac{2k\pi}{n}, \quad k = 0, 1, \ldots, n-1$$
+  Writing \(\omega = e^{2\pi i/n}\), the roots are \(1, \omega, \omega^2, \ldots, \omega^{n-1}\).
+</div>
+
+<h3>6.1 Key Properties of nth Roots of Unity</h3>
+<ul>
+  <li><strong>Sum is zero:</strong> \(1 + \omega + \omega^2 + \cdots + \omega^{n-1} = 0\)</li>
+  <li><strong>Product:</strong> \(\omega^n = 1\) for all roots</li>
+  <li><strong>Conjugate pairs:</strong> \(\overline{\omega^k} = \omega^{n-k}\)</li>
+  <li>The roots form a regular \(n\)-gon on the unit circle</li>
+</ul>
+
+<p><strong>Proof that sum = 0:</strong> The roots are a geometric series with first term 1 and ratio \(\omega \neq 1\):
+$$\sum_{k=0}^{n-1}\omega^k = \frac{1-\omega^n}{1-\omega} = \frac{1-1}{1-\omega} = 0$$</p>
+
+<div class="example">
+  <strong>Example:</strong> Find the 5th roots of unity and show their sum is zero.
+  <br><br>
+  \(\omega = e^{2\pi i/5}\). Roots: \(1, \omega, \omega^2, \omega^3, \omega^4\).
+  <br>
+  These lie on the unit circle at angles \(0°, 72°, 144°, 216°, 288°\).
+  <br>
+  Sum: \(1 + \omega + \omega^2 + \omega^3 + \omega^4 = 0\) (geometric series or from sum of roots of \(z^5-1=0\), coefficient of \(z^4\) is 0).
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> The sum of all nth roots of unity equals zero. This is because they are roots of \(z^n - 1 = 0\), and by Vieta's formulas, the sum of roots equals the negative of the coefficient of \(z^{n-1}\), which is 0.
+</div>
+
+<!-- SVG Diagram: 6th roots of unity on unit circle -->
+<h3>6.2 Diagram — 6th Roots of Unity</h3>
+<svg width="360" height="360" viewBox="-10 -10 380 380" style="display:block;margin:20px auto;border:1px solid #e2e8f0;border-radius:8px;background:#f8fafc;">
+  <!-- Axes -->
+  <line x1="20" y1="180" x2="340" y2="180" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="180" y1="20" x2="180" y2="340" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Axis labels -->
+  <text x="345" y="185" font-size="13" fill="#64748b">Re</text>
+  <text x="182" y="15" font-size="13" fill="#64748b">Im</text>
+  <!-- Unit circle -->
+  <circle cx="180" cy="180" r="130" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <!-- 6 roots at angles 0, 60, 120, 180, 240, 300 degrees -->
+  <!-- k=0: angle 0 → (130,0) from centre -->
+  <circle cx="310" cy="180" r="6" fill="#2563eb"/>
+  <text x="315" y="175" font-size="12" fill="#1e3a5f">1</text>
+  <!-- k=1: angle 60 → (65, -112.6) from centre -->
+  <circle cx="245" cy="67" r="6" fill="#2563eb"/>
+  <text x="250" y="62" font-size="12" fill="#1e3a5f">ω</text>
+  <!-- k=2: angle 120 → (-65, -112.6) from centre -->
+  <circle cx="115" cy="67" r="6" fill="#2563eb"/>
+  <text x="90" y="62" font-size="12" fill="#1e3a5f">ω²</text>
+  <!-- k=3: angle 180 → (-130,0) from centre -->
+  <circle cx="50" cy="180" r="6" fill="#2563eb"/>
+  <text x="20" y="175" font-size="12" fill="#1e3a5f">ω³=−1</text>
+  <!-- k=4: angle 240 → (-65, 112.6) from centre -->
+  <circle cx="115" cy="293" r="6" fill="#2563eb"/>
+  <text x="90" y="310" font-size="12" fill="#1e3a5f">ω⁴</text>
+  <!-- k=5: angle 300 → (65, 112.6) from centre -->
+  <circle cx="245" cy="293" r="6" fill="#2563eb"/>
+  <text x="250" y="310" font-size="12" fill="#1e3a5f">ω⁵</text>
+  <!-- Lines from origin to each root -->
+  <line x1="180" y1="180" x2="310" y2="180" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="180" y1="180" x2="245" y2="67" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="180" y1="180" x2="115" y2="67" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="180" y1="180" x2="50" y2="180" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="180" y1="180" x2="115" y2="293" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="180" y1="180" x2="245" y2="293" stroke="#93c5fd" stroke-width="1"/>
+  <!-- Angle indicator -->
+  <path d="M 210 180 A 30 30 0 0 0 195 154" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="216" y="162" font-size="11" fill="#d97706">60°</text>
+  <!-- Title -->
+  <text x="180" y="358" font-size="13" fill="#475569" text-anchor="middle">6th Roots of Unity: ω = e^(2πi/6), spaced 60° apart</text>
+</svg>
+
+<h2>16. Geometric Applications of Roots</h2>
+<p>When the \(n\) roots of \(z^n = w\) are plotted on an Argand diagram they form a regular \(n\)-gon inscribed in a circle of radius \(|w|^{1/n}\) centred at the origin.</p>
+
+<div class="example">
+  <strong>Example:</strong> The 4th roots of \(-16\).
+  <br><br>
+  \(-16 = 16e^{i\pi}\). Radius \(= 16^{1/4} = 2\). Arguments \(= \dfrac{\pi + 2k\pi}{4}\) for \(k = 0,1,2,3\).
+  <br>
+  \(k=0\): \(\theta = \pi/4 \Rightarrow z_0 = 2e^{i\pi/4} = \sqrt{2}+i\sqrt{2}\)<br>
+  \(k=1\): \(\theta = 3\pi/4 \Rightarrow z_1 = -\sqrt{2}+i\sqrt{2}\)<br>
+  \(k=2\): \(\theta = 5\pi/4 \Rightarrow z_2 = -\sqrt{2}-i\sqrt{2}\)<br>
+  \(k=3\): \(\theta = 7\pi/4 \Rightarrow z_3 = \sqrt{2}-i\sqrt{2}\)<br>
+  These form a square of side \(2\sqrt{2}\), centred at the origin.
+</div>
+
+<h2>17. Loci on the Argand Diagram</h2>
+<p>A <strong>locus</strong> is the set of all points satisfying a given condition. In the Argand diagram, \(z\) represents a variable complex number and conditions on \(z\) trace out curves.</p>
+
+<h3>Locus Type 1: Circle — \(|z - z_1| = r\)</h3>
+
+<div class="definition">
+  \(|z - z_1| = r\) represents a <strong>circle</strong> with centre \(z_1\) and radius \(r\).<br><br>
+  <em>Reason:</em> \(|z - z_1|\) is the distance from the variable point \(z\) to the fixed point \(z_1\). Setting this equal to \(r\) gives all points exactly \(r\) away from \(z_1\).
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Describe the locus \(|z - (3+2i)| = 4\).<br><br>
+  This is a circle centred at \((3, 2)\) with radius 4.<br>
+  In Cartesian form: \((x-3)^2 + (y-2)^2 = 16\)
+</div>
+
+<!-- SVG: Circle locus -->
+<svg viewBox="0 0 260 240" width="260" height="240" style="display:block;margin:15px auto;border:1px solid #e2e8f0;border-radius:8px;background:#fafcff;">
+  <defs>
+    <marker id="ax1" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#888"/></marker>
+    <marker id="ax2" markerWidth="7" markerHeight="7" refX="3" refY="5" orient="auto"><path d="M0,7 L6,7 L3,0 z" fill="#888"/></marker>
+  </defs>
+  <line x1="20" y1="120" x2="240" y2="120" stroke="#888" stroke-width="1.5" marker-end="url(#ax1)"/>
+  <line x1="130" y1="220" x2="130" y2="20" stroke="#888" stroke-width="1.5" marker-end="url(#ax2)"/>
+  <text x="243" y="124" font-size="11" fill="#888">Re</text>
+  <text x="134" y="16" font-size="11" fill="#888">Im</text>
+  <!-- Centre at (3,2) mapped to pixel (163, 100) roughly -->
+  <circle cx="163" cy="98" r="55" stroke="#2563eb" stroke-width="2" fill="#dbeafe" fill-opacity="0.35"/>
+  <circle cx="163" cy="98" r="4" fill="#e11d48"/>
+  <line x1="163" y1="98" x2="218" y2="98" stroke="#e11d48" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="166" y="94" font-size="11" fill="#e11d48">z₁</text>
+  <text x="185" y="113" font-size="11" fill="#e11d48">r</text>
+  <text x="164" y="50" font-size="12" fill="#2563eb">|z − z₁| = r</text>
+  <text x="125" y="133" font-size="10" fill="#888">O</text>
+</svg>
+
+<h3>Locus Type 2: Perpendicular Bisector — \(|z - z_1| = |z - z_2|\)</h3>
+
+<div class="definition">
+  \(|z - z_1| = |z - z_2|\) represents the <strong>perpendicular bisector</strong> of the line segment joining \(z_1\) and \(z_2\).<br><br>
+  <em>Reason:</em> All points equidistant from two fixed points lie on the perpendicular bisector of the segment joining them.
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Find the Cartesian equation of the locus \(|z - 2| = |z - 6i|\).<br><br>
+  Let \(z = x + yi\).<br>
+  \(|z-2|^2 = (x-2)^2 + y^2\)<br>
+  \(|z-6i|^2 = x^2 + (y-6)^2\)<br>
+  Setting equal: \((x-2)^2 + y^2 = x^2 + (y-6)^2\)<br>
+  \(x^2 - 4x + 4 + y^2 = x^2 + y^2 - 12y + 36\)<br>
+  \(-4x + 4 = -12y + 36\)<br>
+  \(-4x + 12y = 32 \Rightarrow y = \frac{1}{3}x + \frac{8}{3}\)
+</div>
+
+<!-- SVG: Perpendicular bisector -->
+<svg viewBox="0 0 260 220" width="260" height="220" style="display:block;margin:15px auto;border:1px solid #e2e8f0;border-radius:8px;background:#fafcff;">
+  <defs>
+    <marker id="ax3" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#888"/></marker>
+    <marker id="ax4" markerWidth="7" markerHeight="7" refX="3" refY="5" orient="auto"><path d="M0,7 L6,7 L3,0 z" fill="#888"/></marker>
+  </defs>
+  <line x1="20" y1="130" x2="240" y2="130" stroke="#888" stroke-width="1.5" marker-end="url(#ax3)"/>
+  <line x1="120" y1="210" x2="120" y2="20" stroke="#888" stroke-width="1.5" marker-end="url(#ax4)"/>
+  <text x="243" y="134" font-size="11" fill="#888">Re</text>
+  <text x="124" y="16" font-size="11" fill="#888">Im</text>
+  <!-- z1 at (2,0) ~ pixel (140,130), z2 at (-3,0) ~ pixel (90,130) -->
+  <circle cx="165" cy="130" r="4" fill="#2563eb"/>
+  <circle cx="75" cy="130" r="4" fill="#16a34a"/>
+  <text x="168" y="145" font-size="11" fill="#2563eb">z₁</text>
+  <text x="58" y="145" font-size="11" fill="#16a34a">z₂</text>
+  <!-- Perpendicular bisector: vertical line at midpoint x=120 -->
+  <line x1="120" y1="25" x2="120" y2="205" stroke="#e11d48" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="122" y="45" font-size="11" fill="#e11d48">perp. bisector</text>
+  <!-- Midpoint dot -->
+  <circle cx="120" cy="130" r="3" fill="#e11d48"/>
+  <text x="108" y="143" font-size="10" fill="#888">O</text>
+</svg>
+
+<h3>Locus Type 3: Half-Line — \(\arg(z - z_1) = \theta\)</h3>
+
+<div class="definition">
+  \(\arg(z - z_1) = \theta\) represents a <strong>half-line</strong> (ray) starting at \(z_1\) (but NOT including \(z_1\)) at angle \(\theta\) from the positive real direction.<br><br>
+  <em>Important:</em> The point \(z_1\) itself is excluded (it's an open endpoint). Draw a small circle at the start.
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Sketch \(\arg(z - 3 - 2i) = \frac{\pi}{4}\).<br><br>
+  This is a half-line starting at the point \((3, 2)\), going in the direction making angle \(\frac{\pi}{4} = 45°\) with the positive real direction (i.e., at gradient 1: going up-right at 45°). The starting point \((3,2)\) is excluded.
+</div>
+
+<!-- SVG: Half-line -->
+<svg viewBox="0 0 260 230" width="260" height="230" style="display:block;margin:15px auto;border:1px solid #e2e8f0;border-radius:8px;background:#fafcff;">
+  <defs>
+    <marker id="ax5" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#888"/></marker>
+    <marker id="ax6" markerWidth="7" markerHeight="7" refX="3" refY="5" orient="auto"><path d="M0,7 L6,7 L3,0 z" fill="#888"/></marker>
+    <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#2563eb"/></marker>
+  </defs>
+  <line x1="20" y1="160" x2="240" y2="160" stroke="#888" stroke-width="1.5" marker-end="url(#ax5)"/>
+  <line x1="80" y1="215" x2="80" y2="20" stroke="#888" stroke-width="1.5" marker-end="url(#ax6)"/>
+  <text x="243" y="164" font-size="11" fill="#888">Re</text>
+  <text x="84" y="16" font-size="11" fill="#888">Im</text>
+  <!-- Fixed point z1 at (3,2): pixel approx (140, 120) -->
+  <circle cx="138" cy="118" r="5" fill="none" stroke="#e11d48" stroke-width="2"/>
+  <!-- Half-line at 45 degrees from (138,118) going to top-right -->
+  <line x1="138" y1="118" x2="228" y2="28" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrowR)"/>
+  <!-- Label -->
+  <text x="142" y="130" font-size="11" fill="#e11d48">z₁ = 3+2i</text>
+  <text x="175" y="65" font-size="11" fill="#2563eb">arg(z−z₁)=π/4</text>
+  <!-- angle arc -->
+  <path d="M 158,118 A 20,20 0 0,0 152,102" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+  <text x="162" y="112" font-size="10" fill="#2563eb">π/4</text>
+  <text x="68" y="172" font-size="10" fill="#888">O</text>
+</svg>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> For arg loci, ALWAYS state or draw that the endpoint \(z_1\) is excluded (hollow dot). This is worth a mark and commonly dropped. Also: the locus is only a HALF-line, not the full line through \(z_1\).
+</div>
+
+<h3>Locus Type 4: Apollonius Circle — \(|z - z_1| = k|z - z_2|\), \(k \neq 1\)</h3>
+
+<div class="definition">
+  \(\dfrac{|z - z_1|}{|z - z_2|} = k\) (equivalently \(|z - z_1| = k|z - z_2|\)) where \(k \neq 1\) and \(k > 0\) represents an <strong>Apollonius circle</strong>.<br><br>
+  To find the Cartesian equation, let \(z = x + yi\) and square both sides after setting up the modulus expressions, then simplify into \((x-a)^2 + (y-b)^2 = r^2\).
+</div>
+
+<div class="example">
+  <strong>Example:</strong> Find the locus \(|z - 2| = 2|z + 1|\).<br><br>
+  Let \(z = x + yi\). Squaring both sides:<br>
+  \((x-2)^2 + y^2 = 4[(x+1)^2 + y^2]\)<br>
+  \(x^2 - 4x + 4 + y^2 = 4x^2 + 8x + 4 + 4y^2\)<br>
+  \(0 = 3x^2 + 12x + 3y^2\)<br>
+  \(x^2 + 4x + y^2 = 0\)<br>
+  \((x+2)^2 + y^2 = 4\)<br><br>
+  This is a circle centred at \((-2, 0)\) with radius 2.
+</div>
+
+<h2>18. Inequalities and Regions</h2>
+<p>Replace the equality with an inequality to get a region:</p>
+<ul>
+  <li>\(|z - z_1| < r\): interior of a circle (exclude the boundary if strict inequality)</li>
+  <li>\(|z - z_1| > r\): exterior of a circle</li>
+  <li>\(|z - z_1| < |z - z_2|\): the half-plane on the \(z_1\) side of the perpendicular bisector</li>
+  <li>\(\alpha < \arg(z - z_1) < \beta\): a sector (wedge-shaped region)</li>
+</ul>
+
+<div class="example">
+  <strong>Example:</strong> Describe the region \(|z - 3 - 4i| \leq 5\) and \(0 \leq \arg(z) \leq \frac{\pi}{4}\).<br><br>
+  Region 1: The disk (closed circle including boundary) centred at \((3,4)\) with radius 5.<br>
+  Region 2: The sector from the origin between angles 0 and \(\frac{\pi}{4}\).<br>
+  The required region is the intersection of these two.
+</div>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> For intersection or combined loci questions, shade the regions carefully and identify the required overlap. Mark all boundary curves and indicate whether each is included (solid line) or excluded (dashed line) depending on whether the inequality is \(\leq\) or \(<\).
+</div>
+
+<h2>19. Summary Table of Loci</h2>
+<table>
+  <tr><th>Condition</th><th>Locus</th><th>Key features</th></tr>
+  <tr><td>\(|z - z_1| = r\)</td><td>Circle</td><td>Centre \(z_1\), radius \(r\)</td></tr>
+  <tr><td>\(|z - z_1| = |z - z_2|\)</td><td>Perpendicular bisector</td><td>Of segment \(z_1 z_2\)</td></tr>
+  <tr><td>\(\arg(z - z_1) = \theta\)</td><td>Half-line (ray)</td><td>From \(z_1\) (excluded), angle \(\theta\)</td></tr>
+  <tr><td>\(|z - z_1| = k|z - z_2|\), \(k \neq 1\)</td><td>Apollonius circle</td><td>Find by letting \(z = x+yi\) and squaring</td></tr>
+  <tr><td>\(|z - z_1| \leq r\)</td><td>Disc (region)</td><td>Interior + boundary of circle</td></tr>
+  <tr><td>\(\alpha \leq \arg(z) \leq \beta\)</td><td>Sector</td><td>Wedge from origin, include boundary lines</td></tr>
+</table>
+
+<h2>20. Exam-Style Practice Questions</h2>
 <ol>
-  <li><strong>Powers of complex numbers:</strong> \(z^n = r^n e^{in\theta}\).</li>
-  <li><strong>Multiple-angle identities:</strong> expand \((\cos\theta + i\sin\theta)^n\) by the binomial theorem, then equate real and imaginary parts.</li>
-  <li><strong>\(n\)th roots:</strong> see §7.</li>
+  <li>
+    <strong>[Proof]</strong> Use mathematical induction to prove de Moivre's theorem for positive integers: \((\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta\).
+  </li>
+  <li>
+    <strong>[Roots]</strong> Solve \(z^4 = -4\), giving your answers in the form \(a + bi\) where \(a, b \in \mathbb{R}\). Show the roots on an Argand diagram.
+  </li>
+  <li>
+    <strong>[Trig identity]</strong> (a) Using de Moivre's theorem, show that \(\cos 5\theta = 16\cos^5\theta - 20\cos^3\theta + 5\cos\theta\). (b) Hence solve \(16c^5 - 20c^3 + 5c = \frac{1}{\sqrt{2}}\) for \(c\) where \(0 < c < 1\).
+  </li>
+  <li>
+    <strong>[Multiple angles]</strong> Express \(\sin^6\theta\) in terms of cosines of multiples of \(\theta\). Hence evaluate \(\displaystyle\int_0^{\pi/2}\sin^6\theta\,d\theta\).
+  </li>
+  <li>
+    <strong>[Roots of unity]</strong> (a) Write down the 5th roots of unity \(1, \omega, \omega^2, \omega^3, \omega^4\). (b) Show that \(1 + \omega + \omega^2 + \omega^3 + \omega^4 = 0\). (c) Find the value of \((1+\omega)(1+\omega^2)(1+\omega^3)(1+\omega^4)\).
+  </li>
 </ol>
 
-<div class="example">
-  <strong>Show that \(\cos 3\theta = 4\cos^3\theta - 3\cos\theta\).</strong><br>
-  By de Moivre, \(\cos 3\theta + i\sin 3\theta = (\cos\theta + i\sin\theta)^3\).<br>
-  Expand: \((c + is)^3 = c^3 + 3c^2(is) + 3c(is)^2 + (is)^3 = c^3 - 3cs^2 + i(3c^2 s - s^3)\).<br>
-  Real part: \(\cos 3\theta = c^3 - 3cs^2 = c^3 - 3c(1 - c^2) = 4c^3 - 3c\). &nbsp;∎
-</div>
-
-<h3>Using \(z + 1/z\) and \(z - 1/z\)</h3>
-<p>If \(z = e^{i\theta}\) then:</p>
-<div class="equation">\(z + z^{-1} = 2\cos\theta, \quad z - z^{-1} = 2i\sin\theta\)</div>
-<div class="equation">\(z^n + z^{-n} = 2\cos(n\theta), \quad z^n - z^{-n} = 2i\sin(n\theta)\)</div>
-
-<p>These are powerful for expressing \(\cos^n\theta\) or \(\sin^n\theta\) as a sum of cosines/sines of multiple angles (needed for integration).</p>
-
-<div class="example">
-  <strong>Express \(\cos^4\theta\) in terms of \(\cos 4\theta, \cos 2\theta, 1\).</strong><br>
-  \((2\cos\theta)^4 = (z + z^{-1})^4 = z^4 + 4z^2 + 6 + 4z^{-2} + z^{-4}\)<br>
-  \(= (z^4 + z^{-4}) + 4(z^2 + z^{-2}) + 6 = 2\cos 4\theta + 8\cos 2\theta + 6\).<br>
-  So \(16\cos^4\theta = 2\cos 4\theta + 8\cos 2\theta + 6 \implies \cos^4\theta = \tfrac{1}{8}\cos 4\theta + \tfrac{1}{2}\cos 2\theta + \tfrac{3}{8}\).
-</div>
-
-<h2>6. Roots of Polynomial Equations</h2>
-
-<div class="definition">
-  <strong>Fundamental Theorem of Algebra:</strong> every polynomial of degree \(n \ge 1\) with complex coefficients has exactly \(n\) roots in \(\mathbb{C}\) (counting multiplicity).
-</div>
-
-<div class="definition">
-  <strong>Conjugate root theorem:</strong> if a polynomial has <em>real</em> coefficients and \(z = p + qi\) is a root, then \(\bar{z} = p - qi\) is also a root. Complex roots always occur in conjugate pairs.
-</div>
-
-<div class="example">
-  <strong>Given that \(2+i\) is a root of \(z^3 - 7z^2 + 17z - 15 = 0\), find the other roots.</strong><br>
-  By the conjugate root theorem, \(2-i\) is also a root. The quadratic factor is \((z-(2+i))(z-(2-i)) = z^2 - 4z + 5\).<br>
-  Divide: \(z^3 - 7z^2 + 17z - 15 = (z^2 - 4z + 5)(z - 3)\). So the third root is \(z = 3\).
-</div>
-
-<h2>7. Roots of Unity and nth Roots</h2>
-
-<div class="definition">
-  The \(n\)th <strong>roots of unity</strong> are the solutions of \(z^n = 1\). There are exactly \(n\) of them, given by
-  \[z_k = e^{2\pi i k / n}, \quad k = 0, 1, 2, \ldots, n-1.\]
-</div>
-
-<p>On an Argand diagram, the \(n\)th roots of unity lie on the unit circle at the vertices of a regular \(n\)-gon, one vertex at \(z = 1\).</p>
-
-<div class="diagram">
-<svg width="280" height="280" viewBox="0 0 280 280">
-  <!-- axes -->
-  <line x1="20" y1="140" x2="260" y2="140" stroke="#1a1a2e" stroke-width="1"/>
-  <line x1="140" y1="20" x2="140" y2="260" stroke="#1a1a2e" stroke-width="1"/>
-  <!-- unit circle -->
-  <circle cx="140" cy="140" r="90" fill="none" stroke="#64748b" stroke-dasharray="3,3"/>
-  <!-- 5 roots: 2π/5 spacing, start at angle 0 -->
-  <g fill="#2563eb">
-    <circle cx="230" cy="140" r="4"/>
-    <circle cx="167.8" cy="54.4" r="4"/>
-    <circle cx="67.2" cy="87.1" r="4"/>
-    <circle cx="67.2" cy="192.9" r="4"/>
-    <circle cx="167.8" cy="225.6" r="4"/>
-  </g>
-  <!-- polygon edges -->
-  <polygon points="230,140 167.8,54.4 67.2,87.1 67.2,192.9 167.8,225.6" fill="none" stroke="#2563eb" stroke-width="1.5" opacity="0.5"/>
-  <text x="236" y="136" font-size="11">z₀ = 1</text>
-  <text x="172" y="50" font-size="11">z₁</text>
-  <text x="45" y="84" font-size="11">z₂</text>
-  <text x="45" y="205" font-size="11">z₃</text>
-  <text x="172" y="240" font-size="11">z₄</text>
-  <text x="255" y="155" font-size="11">Re</text>
-  <text x="146" y="25" font-size="11">Im</text>
-  <text x="55" y="140" font-size="10" fill="#64748b">|z|=1</text>
-</svg>
-<p style="text-align:center;font-size:12px;color:#64748b;margin-top:-8px;">The fifth roots of unity — vertices of a regular pentagon on the unit circle.</p>
-</div>
-
-<h3>nth Roots of a General Complex Number</h3>
-<p>To solve \(z^n = w\) where \(w = R\,e^{i\phi}\):</p>
-<div class="equation">\(z_k = R^{1/n}\,e^{i(\phi + 2\pi k)/n}, \quad k = 0, 1, \ldots, n-1\)</div>
-
-<p>All \(n\) roots have the <em>same modulus</em> \(R^{1/n}\) and arguments differing by \(2\pi/n\) — they lie equally spaced on a circle of radius \(R^{1/n}\).</p>
-
-<div class="example">
-  <strong>Find all solutions of \(z^4 = -16\).</strong><br>
-  Write \(-16 = 16\,e^{i\pi}\). Then \(z_k = 2\,e^{i(\pi + 2\pi k)/4} = 2\,e^{i\pi(1 + 2k)/4}\) for \(k = 0, 1, 2, 3\).<br>
-  Arguments: \(\pi/4,\; 3\pi/4,\; 5\pi/4,\; 7\pi/4\) (or equivalently \(-3\pi/4,\; -\pi/4\)).<br>
-  So \(z = \sqrt{2}(1 \pm i),\; \sqrt{2}(-1 \pm i)\).
-</div>
-
 <div class="exam-tip">
-  <strong>OCR Exam Tip:</strong> Always sketch the roots on an Argand diagram — it prevents sign errors and makes the symmetry obvious. Quote arguments in the principal range \(-\pi < \theta \le \pi\) unless the question asks otherwise.
+  <strong>General exam tips for CP2.1:</strong>
+  <ul>
+    <li>Always quote/state de Moivre's theorem before using it</li>
+    <li>For root-finding, write the equation in form \(z^n = Re^{i\Phi}\) first — don't try to work in \(a+bi\) form</li>
+    <li>Diagrams: mark modulus of each root and angle spacing clearly</li>
+    <li>Check: if roots of unity sum to 0, your values are likely correct</li>
+    <li>Know Euler's identity \(e^{i\pi}=-1\) — it occasionally appears in "show that" questions</li>
+  </ul>
 </div>
-
-<h3>Sum of Roots of Unity</h3>
-<p>For \(n \ge 2\), the sum of all \(n\)th roots of unity is zero:</p>
-<div class="equation">\(\displaystyle \sum_{k=0}^{n-1} e^{2\pi i k/n} = 0\)</div>
-<p>Proof: this is a geometric series with ratio \(e^{2\pi i/n} \neq 1\), sum \(= \dfrac{1 - e^{2\pi i}}{1 - e^{2\pi i/n}} = 0\).</p>
-
-<h2>8. Loci in the Argand Diagram</h2>
-
-<p>Let \(z = x + iy\) and interpret \(|z - w|\) as the distance between \(z\) and \(w\) in the plane.</p>
-
-<table>
-  <tr><th>Locus</th><th>Shape</th><th>Cartesian form</th></tr>
-  <tr><td>\(|z - a| = r\)</td><td>Circle, centre \(a\), radius \(r\)</td><td>\((x - \operatorname{Re}a)^2 + (y - \operatorname{Im}a)^2 = r^2\)</td></tr>
-  <tr><td>\(|z - a| = |z - b|\)</td><td>Perpendicular bisector of segment \(ab\)</td><td>Linear equation</td></tr>
-  <tr><td>\(\arg(z - a) = \alpha\)</td><td>Half-line from \(a\) (excluding \(a\)) at angle \(\alpha\)</td><td>Linear ray</td></tr>
-  <tr><td>\(|z - a| = k|z - b|\), \(k \neq 1\)</td><td>Circle of Apollonius</td><td>Circle (after expanding)</td></tr>
-</table>
-
-<div class="example">
-  <strong>Sketch the locus \(|z - 2 + i| = 3\) and find its Cartesian equation.</strong><br>
-  Rewrite: \(|z - (2 - i)| = 3\). Circle, centre \((2, -1)\), radius \(3\).<br>
-  Cartesian: \((x - 2)^2 + (y + 1)^2 = 9\).
-</div>
-
-<div class="example">
-  <strong>Find the Cartesian equation of \(|z - 3| = |z + i|\).</strong><br>
-  Distance from \((3, 0)\) equals distance from \((0, -1)\) — the perpendicular bisector of the segment joining these two points.<br>
-  Let \(z = x + iy\):  \((x-3)^2 + y^2 = x^2 + (y+1)^2\).<br>
-  Expand: \(-6x + 9 = 2y + 1 \implies y = 4 - 3x\).
-</div>
-
-<div class="exam-tip">
-  <strong>OCR Exam Tip:</strong> For loci questions always (a) sketch first to visualise, (b) then do the algebra. Note whether the locus is a line, circle, ray, or region — and whether endpoints are included (strict vs. non-strict inequality).
-</div>
-
-<h2>9. Summary of Formulae</h2>
-
-<table>
-  <tr><th>Quantity</th><th>Formula</th></tr>
-  <tr><td>Modulus</td><td>\(|z| = \sqrt{a^2 + b^2}\)</td></tr>
-  <tr><td>Conjugate</td><td>\(z^* = a - bi\)</td></tr>
-  <tr><td>Mod-arg form</td><td>\(z = r(\cos\theta + i\sin\theta)\)</td></tr>
-  <tr><td>Exponential form</td><td>\(z = r\,e^{i\theta}\)</td></tr>
-  <tr><td>Euler's formula</td><td>\(e^{i\theta} = \cos\theta + i\sin\theta\)</td></tr>
-  <tr><td>De Moivre</td><td>\((\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta\)</td></tr>
-  <tr><td>\(n\)th roots of unity</td><td>\(e^{2\pi i k/n}, k = 0, \ldots, n-1\)</td></tr>
-  <tr><td>\(n\)th roots of \(Re^{i\phi}\)</td><td>\(R^{1/n} e^{i(\phi + 2\pi k)/n}\)</td></tr>
-</table>
-
-<h2>10. Exam Style Strategy</h2>
-
-<ul>
-  <li><strong>Algebra in Cartesian form</strong> — best for addition, subtraction, basic multiplication/division.</li>
-  <li><strong>Mod-arg / exponential form</strong> — best for powers, roots, multiple-angle identities.</li>
-  <li><strong>Argand diagrams</strong> — always sketch when loci, roots of unity or multiple roots are involved.</li>
-  <li><strong>Check your principal argument range</strong> and remember the quadrant rules.</li>
-  <li><strong>Conjugate pairs</strong> — if a real-coefficient polynomial has one complex root, you get a second for free.</li>
-</ul>
 
 </div>
 <script>
-  document.addEventListener('DOMContentLoaded', () => {
+  document.addEventListener("DOMContentLoaded", function() {
     renderMathInElement(document.body, {
       delimiters: [
-        {left: '$$', right: '$$', display: true},
-        {left: '\\[', right: '\\]', display: true},
-        {left: '\\(', right: '\\)', display: false}
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "\\[", right: "\\]", display: true}
       ]
     });
   });
