@@ -60,7 +60,7 @@ So they form a **delinquent subculture**. Here, they turn the school's values up
 3. The person can't get a job and spends time with others who have the same label.
 4. A **deviant career** begins. The label has come **true**.
 
-{{prophecy}}
+{{career}}
 
 | Strengths | Weaknesses |
 | Shows the power of the **police** and media | Doesn't explain the **first** crime |
