@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 296 topics are examined.
+      /* One unit from each of three groups, so 18 of these 303 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4664,6 +4664,7 @@
           label: 'Unit 3: thematic study',
           prompt: 'Which thematic unit are you taking?',
           choices: [
+            { value: 'Y305', label: 'Y305 The Renaissance', prefix: 'Y305.' },
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
             { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
             { value: 'Y308', label: 'Y308 The Catholic Reformation', prefix: 'Y308.' },
@@ -4868,6 +4869,13 @@
         { id: 'Y224.2', name: 'Apartheid and Reconciliation: Apartheid and Growing Resistance, 1955–78', sub: 'Verwoerd, Sharpeville, Rivonia, Soweto' },
         { id: 'Y224.3', name: 'Apartheid and Reconciliation: The Collapse of Apartheid, 1978–89', sub: 'Botha, the UDF, sanctions, de Klerk' },
         { id: 'Y224.4', name: 'Apartheid and Reconciliation: A New South Africa, 1989–99', sub: 'The 1994 election, Mandela, truth and rights' },
+        { id: 'Y305.1', name: 'The Renaissance c.1400–c.1600: Artistic and cultural development, c.1400–c.1600', sub: 'Humanism, patrons, printing, Italy and the north' },
+        { id: 'Y305.2', name: 'The Renaissance c.1400–c.1600: The role of the individual, c.1400–c.1600', sub: 'The Medici, Leonardo, Michelangelo, Erasmus and Dürer' },
+        { id: 'Y305.3', name: 'The Renaissance c.1400–c.1600: Religion and religious change, c.1400–c.1600', sub: 'The popes, Christian humanism and church music' },
+        { id: 'Y305.4', name: 'The Renaissance c.1400–c.1600: The impact of war, c.1400–c.1600', sub: 'Condottieri, 1494, Machiavelli and new forts' },
+        { id: 'Y305.5', name: 'The Renaissance c.1400–c.1600: The Venetian Renaissance', sub: 'Titian, printing, the Doge and the myth of Venice' },
+        { id: 'Y305.6', name: 'The Renaissance c.1400–c.1600: Savonarola', sub: 'The preacher, the republic, the bonfires and the fall' },
+        { id: 'Y305.7', name: 'The Renaissance c.1400–c.1600: The French Renaissance', sub: 'Chambord, Fontainebleau, Leonardo and Rabelais' },
         { id: 'Y306.1', name: 'Tudor Rebellions: Causes', sub: 'Dynasty, religion, tax, faction, Ireland' },
         { id: 'Y306.2', name: 'Tudor Rebellions: Frequency and Nature', sub: 'Size, leaders, aims, organisation, regions' },
         { id: 'Y306.3', name: 'Tudor Rebellions: Impact on Government', sub: 'Reactions, punishment, changes in policy' },
