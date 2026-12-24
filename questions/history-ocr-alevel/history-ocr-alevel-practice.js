@@ -13385,6 +13385,506 @@ const HISTORY_OCR_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "Y217.1": {
+  "name": "Japan: Foreign Intrusion and Tokugawa Japan, 1853–68",
+  "questions": [
+   {
+    "q": "Outline two features of Tokugawa society.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Shogun\nDaimyo\nSamurai\nPeasants\nMerchants\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why the West wanted to open Japan.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Trade\nCoal\nWhalers\nRivalry\nMissionaries\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two attacks on foreigners and their results.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Richardson\nKagoshima\nShimonoseki\nPayments\nLessons\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three people involved in the fall of the shogunate.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Perry\nIi\nYoshinobu\nSaigo\nOkubo\nKido\nSakamoto\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why there was peasant unrest in late Tokugawa Japan.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Famine\nTax\nPrices\nMoney economy\nRich villagers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the samurai were discontented by the 1850s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Debt\nPeace\nRank\nPay cuts\nPride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the emperor became important after 1853.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Consent to treaties\nSlogan\nKyoto\nUnity\nLords\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Ii Naosuke was assassinated.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Treaties\nPurge\nEmperor\nMito\nSuccession\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Tokugawa shogunate was already failing before 1853.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: finance, famine, samurai\nAgainst: stability, no rival\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Meiji Restoration was the work of a few ambitious samurai.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Satsuma, Choshu\nAgainst: crisis, foreigners, emperor\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic problems were more important than political problems in the fall of the shogunate.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prices, debt\nAgainst: authority, emperor\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The shogunate handled the foreign powers badly.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: consultation, no consent\nAgainst: avoided war\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The unequal treaties did Japan more harm than good.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: tariffs, courts\nAgainst: learning, trade\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Hatred of foreigners was the main force behind the events of 1853 to 1868.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: slogan, attacks\nAgainst: domains, reform\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The shogunate fell because its leaders lost their nerve.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Yoshinobu\nAgainst: defeat, alliances\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following was the greater turning point?\n(i) (i) The arrival of Perry in 1853\n(ii) (ii) The alliance of 1866\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) opening\n(ii) overthrow\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the greater problem for the shogunate?\n(i) (i) Discontented samurai\n(ii) (ii) Peasant unrest\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) arms, leaders\n(ii) numbers, local\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had the greater effect on Japan?\n(i) (i) The Treaty of Kanagawa\n(ii) (ii) The treaties of 1858\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) first opening\n(ii) trade, courts\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was more important to the success of the Restoration?\n(i) (i) Western weapons\n(ii) (ii) The name of the emperor\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) battle\n(ii) legitimacy, desertion\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to cause unrest after 1858?\n(i) (i) Rising prices\n(ii) (ii) Wounded national pride\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) rice, silk, gold\n(ii) emperor, attacks\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y217.2": {
+  "name": "Japan: Westernisation and Nationalism in Meiji Japan, 1868–1912",
+  "questions": [
+   {
+    "q": "Outline two results of the Iwakura Mission.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Reform first\nModels\nIndustry\nSchools\nNo Korea war\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the land tax reform.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cash\nBudget\nOwnership\nDebt\nProtest\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of education in Meiji Japan.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "1872\nElementary schools\nMorals\nRescript\nUniversities\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three Western influences on Meiji Japan.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Navy\nArmy\nLaw\nDress\nCalendar\nRailways\nSchools\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the zaibatsu grew so large.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cheap sales\nBanks\nContracts\nFamily control\nWar\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why many farmers suffered in the Meiji period.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Tax\nDeflation\nDebt\nTenancy\nConscription\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a reaction against westernisation.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Pride\nTreaties\nRescript\nShinto\nIdentity\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the navy was expanded.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Island\nTrade\nBritain\nChina\nRussia\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Meiji reforms were carried out for the good of the state and not of the people.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: tax, conscription\nAgainst: schools, equality\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The constitution of 1889 was a step towards democracy.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Diet, elections\nAgainst: emperor, army\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Japan's success in the Meiji period depended on foreign help.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: experts, models\nAgainst: own choices, tax\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The end of the samurai class was the most important reform of the Meiji period.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: equality, army\nAgainst: tax, industry\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Meiji Japan changed on the surface but not in its values.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: emperor, loyalty\nAgainst: schools, class, law\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Private business did more than the state to build the Japanese economy.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: zaibatsu, cotton\nAgainst: models, railways\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"By 1912 Japan was a fully modern state.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: law, industry, army\nAgainst: vote, farming\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to strengthen the government?\n(i) (i) The abolition of the domains\n(ii) (ii) The land tax of 1873\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) unity\n(ii) income\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had the greater effect on Japanese society?\n(i) (i) Conscription\n(ii) (ii) Compulsory education\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) class, men\n(ii) all children\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more for economic growth?\n(i) (i) Textiles\n(ii) (ii) Railways\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) exports, jobs\n(ii) markets\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the greater challenge to the Meiji government?\n(i) (i) The Satsuma Rebellion\n(ii) (ii) The Popular Rights Movement\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) armed\n(ii) political, longer\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to spread nationalism?\n(i) (i) The Imperial Rescript on Education\n(ii) (ii) Military success\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) daily, schools\n(ii) pride, 1895, 1905\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y217.3": {
+  "name": "Japan: Foreign Relations and Overseas Expansion, 1868–1920",
+  "questions": [
+   {
+    "q": "Outline two effects of the Triple Intervention.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Liaodong\nAnger\nArms\nRussia\nBritain\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of the Russo-Japanese War.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Portsmouth\nKorea\nRailway\nDebt\nRiots\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of Japanese rule in Korea.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Governor-general\nPolice\nLand\nSchools\n1919 protest\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three treaties signed by Japan from 1875 to 1922.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "St Petersburg\nKanghwa\nShimonoseki\nBritish alliance\nPortsmouth\nVersailles\nWashington\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Japan defeated Russia.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Distance\nNavy\nPreparation\nAlliance\nUnrest in Russia\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Japan issued the Twenty-One Demands.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War in Europe\nShandong\nManchuria\nMarkets\nWeak China\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Japan sent troops to Siberia.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bolsheviks\nResources\nAllies\nArmy\nManchuria\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Japan agreed to the Washington treaties.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cost\nUSA\nTrade\nBritain\nModerates\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Japan gained little from its foreign wars in the years 1894 to 1920.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: debt, 1895, 1905 riots\nAgainst: land, status\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Japan's relations with the USA were bound to become hostile.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Pacific, migration\nAgainst: trade, Washington\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Britain did more than any other country to help Japan's rise.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: navy, 1902\nAgainst: own reforms, weak rivals\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Korea was the key to Japanese foreign policy in the years 1868 to 1910.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1876, 1894, 1904\nAgainst: China, status\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Japan's part in the First World War was a success.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: islands, trade\nAgainst: China, distrust\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Japan's leaders followed a consistent foreign policy between 1868 and 1920.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: security, equality\nAgainst: opportunism, Siberia\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"By 1920 Japan had been accepted as an equal by the Western powers.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Council seat, alliance\nAgainst: race clause\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to damage relations with China?\n(i) (i) The war of 1894 to 1895\n(ii) (ii) The Twenty-One Demands\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) Taiwan, payment\n(ii) hatred, sovereignty\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was more important for Japan?\n(i) (i) The alliance with Britain\n(ii) (ii) The annexation of Korea\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) status\n(ii) security, resources\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following caused more resentment in Japan?\n(i) (i) The Triple Intervention\n(ii) (ii) The Treaty of Versailles\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) Liaodong\n(ii) race\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the greater success?\n(i) (i) The gains of 1895\n(ii) (ii) The gains of 1914 to 1919\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) Taiwan\n(ii) islands, trade\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following better explains the war of 1904?\n(i) (i) Rivalry over Korea\n(ii) (ii) Resentment of the events of 1895\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) security\n(ii) pride, arms\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y217.4": {
+  "name": "Japan: The Growth of Nationalism, 1920–37",
+  "questions": [
+   {
+    "q": "Outline two effects of the earthquake of 1923.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nFire\nKoreans\nRadicals killed\nCost\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two signs of democracy in the 1920s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Party cabinets\nVote\nUnions\nPress\nShidehara\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two methods of repression used by the state.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Peace Preservation Law\nThought police\n1928 arrests\nCensorship\nSchools\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three people who shaped Japan from 1920 to 1937.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Hara\nHamaguchi\nShidehara\nKita\nIshiwara\nInukai\nHirohito\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the electoral reform of 1925 was passed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Protest\nParties\nSafety valve\nEurope\nPeace law\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why emperor worship grew after 1926.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Schools\nShinto\nEnthronement\nArmy\nUnity\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Japan left the League of Nations.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Lytton\nVote\nPride\nArmy\nManchukuo\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why war with China broke out in 1937.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "North China\nMarco Polo Bridge\nJiang\nArmy\nEscalation\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The weakness of the political parties was the main reason for the failure of democracy in Japan.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: corruption, zaibatsu\nAgainst: constitution, terror\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Japan in the 1920s was moving towards democracy.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: vote, cabinets\nAgainst: Peace law, genro, army\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The treatment of Japan by the Western powers was the main cause of nationalism.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: race, navy\nAgainst: schools, slump\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Manchurian incident was the most important event in Japan in the years 1920 to 1937.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: army, League\nAgainst: 1932, 1936, slump\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Violence was more important than ideas in the rise of the military.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1932, 1936\nAgainst: Kita, emperor\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The army had taken control of Japan by 1937.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: ministers, China\nAgainst: Emperor, civilians, navy\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The earthquake of 1923 changed Japan for the worse.\" How far do you agree?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: repression, debt\nAgainst: rebuilding, reform\nJudgement\n\nLevel 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to weaken civilian government?\n(i) (i) Political murder\n(ii) (ii) Economic depression\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) fear\n(ii) lost trust\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following had the greater effect on Japanese politics?\n(i) (i) The electoral law of 1925\n(ii) (ii) The Peace Preservation Law of 1925\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) voters\n(ii) repression\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following did more to cause resentment of the West?\n(i) (i) The Washington naval ratio\n(ii) (ii) The American immigration law of 1924\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) navy\n(ii) race\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was more important in the growth of nationalism?\n(i) (i) The cult of the emperor\n(ii) (ii) Ideas of pan-Asianism\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) all people\n(ii) expansion\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   },
+   {
+    "q": "Which of the following was the greater turning point?\n(i) (i) The murder of Inukai in 1932\n(ii) (ii) The outbreak of war with China in 1937\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "command": "Which of the following?",
+    "markScheme": "(i) end of party cabinets\n(ii) total war\nJudgement\n\nLevel 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y218.1": {
   "name": "International Relations: The Causes and Nature of the First World War",
   "questions": [

@@ -8350,6 +8350,318 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y217.1": {
+  "green": [
+   {
+    "q": "Outline two problems of Japan before 1853.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Samurai debt\n• Famine\n• Rank and wealth\n• Tax\n• Rival domains",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the unequal treaties.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ports\n• Duties\n• Consular courts\n• Most favoured nation\n• Residence",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why samurai turned against the shogunate.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Foreigners\n• Income\n• Emperor\n• Weakness\n• Ambition",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events that led from Perry's arrival to the Restoration.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1853\n• 1854\n• 1858\n• 1860\n• 1863 to 1864\n• 1866\n• 1868",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the shogunate signed treaties with the Western powers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Guns\n• China\n• Time\n• Coal\n• Weak defences",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the opening of Japan caused unrest.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prices\n• Gold\n• Pride\n• Emperor\n• Disease",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Satsuma and Choshu joined together in 1866.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Common enemy\n• Weapons\n• Sakamoto\n• Lessons\n• Emperor",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the shogunate lost the war of 1868.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Leadership\n• Weapons\n• Imperial banner\n• Desertion\n• Yoshinobu",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The arrival of the Western powers was the main reason for the fall of the Tokugawa shogunate.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: treaties, prestige, prices\n• Against: samurai, domains, finance\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to weaken the shogunate?\n(i) (i) The unequal treaties\n(ii) (ii) The growing strength of Satsuma and Choshu\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) prestige, prices, emperor\n• (ii) arms, alliance, victory\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y217.2": {
+  "green": [
+   {
+    "q": "Outline two reforms that ended samurai power.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Domains\n• Conscription\n• Stipends\n• Swords\n• Legal equality",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the constitution of 1889.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Emperor\n• Diet\n• Narrow vote\n• Army\n• Rights within law",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two signs of economic growth in Meiji Japan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Silk\n• Cotton\n• Coal\n• Railways\n• Yawata\n• Shipbuilding",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three leaders of Meiji Japan.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Okubo\n• Kido\n• Saigo\n• Ito\n• Yamagata\n• Iwakura\n• Fukuzawa",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Meiji leaders reformed the army.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• West\n• Samurai\n• Nation\n• Rebellion\n• Expansion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Satsuma Rebellion broke out in 1877.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Stipends\n• Swords\n• Korea\n• Pride\n• Conscription",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the state helped to develop industry.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Independence\n• Arms\n• Capital\n• Jobs\n• Imports",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why a constitution was granted in 1889.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Popular Rights\n• Treaties\n• Order\n• Ito\n• Promise of 1881",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The most important change in Meiji Japan was the modernisation of the economy.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: industry, railways, exports\n• Against: army, constitution, schools\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to make Japan a strong nation by 1912?\n(i) (i) Military reform\n(ii) (ii) Education\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) conscription, victories\n• (ii) literacy, loyalty, skills\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y217.3": {
+  "green": [
+   {
+    "q": "Outline two gains made by Japan in 1895.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taiwan\n• Pescadores\n• Indemnity\n• Korea independent\n• Ports",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the war with Russia.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Korea\n• Manchuria\n• 1895\n• Railway\n• British alliance",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for Japanese resentment after 1919.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Race clause\n• Shandong criticism\n• USA migration\n• Navy ratio\n• Alliance ended",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three steps in the growth of the Japanese empire.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Ryukyu\n• Kurils\n• Taiwan\n• Liaodong\n• Sakhalin\n• Korea\n• Pacific islands",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Japan went to war with China in 1894.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Korea\n• Tonghak\n• Prestige\n• Army\n• Home politics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Japan signed an alliance with Britain in 1902.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Russia\n• Status\n• Navy\n• 1895\n• China",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Japan annexed Korea in 1910.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Security\n• Resistance\n• Russia gone\n• Ito\n• Resources",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Japan entered the First World War.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Alliance\n• German bases\n• China\n• Trade\n• Status",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Fear of other powers was the main reason for Japanese expansion in the years 1868 to 1920.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Korea, Russia, 1895\n• Against: markets, prestige, opportunity\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following had the greater effect on Japan's position in the world?\n(i) (i) The Sino-Japanese War\n(ii) (ii) The Russo-Japanese War\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) Taiwan, China's decline, 1895\n• (ii) great power, Korea, Manchuria\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
+ "Y217.4": {
+  "green": [
+   {
+    "q": "Outline two problems of Japan in the 1920s.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Slump\n• Earthquake\n• Bank crisis\n• Radicals\n• Corruption",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Manchurian incident.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Manchukuo\n• League\n• Party rule\n• Army popularity\n• China's hatred",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two nationalist ideas in Japan.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Emperor worship\n• Pan-Asianism\n• Kita Ikki\n• Anti-Western\n• Expansion",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events that weakened civilian government.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1930\n• 1931\n• 1932\n• 1933\n• 1935\n• 1936\n• 1937",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why resentment of the West grew in the 1920s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Race clause\n• Immigration\n• Navy\n• Alliance\n• Culture",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Depression helped the nationalists.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Silk\n• Villages\n• Soldiers' families\n• Parties\n• Empire",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Kwantung Army acted in Manchuria in 1931.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Railway\n• Resources\n• Chinese unity\n• USSR\n• Tokyo's weakness",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the attempted coup of 1936 failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Emperor\n• Navy\n• Divided army\n• No wide support\n• No plan",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Great Depression was the main reason for the growth of militarism in Japan in the years 1920 to 1937.\" How far do you agree?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: villages, parties, Manchuria\n• Against: constitution, ideas, West, army\n• Judgement",
+    "marks_scheme": "Level 6 (17 to 20 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (13 to 16): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (10 to 12): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (7 to 9): partly answers the question, with some evidence and simple explanation.\nLevel 2 (4 to 6): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 3): a few general points about the topic.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Which of the following did more to increase the power of the armed forces?\n(i) (i) The Manchurian incident of 1931\n(ii) (ii) The attempted coup of 1936\nExplain your answer with reference to both (i) and (ii).",
+    "marks": 10,
+    "tier": "red",
+    "modelAnswer": "• (i) independence, popularity\n• (ii) fear, serving officers' rule\n• Judgement",
+    "marks_scheme": "Level 6 (9 to 10 marks): analyses both options with exact evidence, compares them and reaches a well-supported judgement.\nLevel 5 (7 to 8): analyses both options with good evidence and reaches a supported judgement.\nLevel 4 (5 to 6): explains both options and gives a judgement with some support.\nLevel 3 (3 to 4): explains one well or both thinly, with a simple judgement.\nLevel 2 (2): describes one or both, with little explanation.\nLevel 1 (1): a general point about one of them.\nAll 10 marks are for AO1. A choice with no comparison cannot reach the top."
+   }
+  ]
+ },
  "Y218.1": {
   "green": [
    {

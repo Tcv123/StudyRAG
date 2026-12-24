@@ -54467,6 +54467,2042 @@ const HISTORY_OCR_ALEVEL_QUESTIONS = {
    }
   ]
  },
+ "Y217.1": {
+  "name": "Japan: Foreign Intrusion and Tokugawa Japan, 1853–68",
+  "green": [
+   {
+    "q": "What title did the military rulers of Japan hold before 1868?",
+    "options": [
+     "Emperor",
+     "Daimyo",
+     "Genro",
+     "Shogun"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which family ruled Japan from 1603 to 1868?",
+    "options": [
+     "Satsuma",
+     "Fujiwara",
+     "Tokugawa",
+     "Mitsubishi"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Where was the shogun's capital?",
+    "options": [
+     "Kyoto",
+     "Edo",
+     "Nagasaki",
+     "Osaka"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Where did the emperor live before 1868?",
+    "options": [
+     "Kyoto",
+     "Edo",
+     "Hiroshima",
+     "Nagoya"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who were the daimyo?",
+    "options": [
+     "Priests who ran temples",
+     "Merchants who lent money",
+     "Farmers who owned their land",
+     "Lords who governed domains"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who were the samurai?",
+    "options": [
+     "A guild of merchants",
+     "The monks of Kyoto",
+     "The hereditary warrior class",
+     "The foreign traders"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the policy of near-seclusion from the outside world often called?",
+    "options": [
+     "Bushido",
+     "Sakoku",
+     "Zaibatsu",
+     "Kokutai"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "At which port were the Dutch allowed to trade?",
+    "options": [
+     "Nagasaki",
+     "Yokohama",
+     "Osaka",
+     "Hakodate"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which American officer arrived with warships in 1853?",
+    "options": [
+     "General Grant",
+     "Townsend Harris",
+     "Captain Cook",
+     "Commodore Perry"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Japanese call Perry's vessels?",
+    "options": [
+     "The Iron Dragons",
+     "The Sea Wolves",
+     "The Black Ships",
+     "The Fire Boats"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which treaty was signed with the USA in March 1854?",
+    "options": [
+     "The Treaty of Portsmouth",
+     "The Treaty of Kanagawa",
+     "The Treaty of Shimonoseki",
+     "The Treaty of Nanjing"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which American negotiated the commercial treaty of 1858?",
+    "options": [
+     "Townsend Harris",
+     "Matthew Perry",
+     "Theodore Roosevelt",
+     "John Hay"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What were the \"unequal treaties\"?",
+    "options": [
+     "Agreements that shared land unfairly between the great lords",
+     "Agreements that gave Japan special rights in Korea and China",
+     "Agreements that limited the size of the Japanese navy",
+     "Agreements that gave foreigners rights without equal rights for Japan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which senior official signed the treaties of 1858 without the emperor's consent?",
+    "options": [
+     "Saigo Takamori",
+     "Ito Hirobumi",
+     "Ii Naosuke",
+     "Sakamoto Ryoma"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the slogan \"sonno joi\" mean?",
+    "options": [
+     "\"Rich country, strong army\"",
+     "\"Revere the emperor, expel the barbarians\"",
+     "\"Civilisation and enlightenment\"",
+     "\"Asia for the Asians\""
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which two domains led the overthrow of the shogunate?",
+    "options": [
+     "Satsuma and Choshu",
+     "Mito and Aizu",
+     "Edo and Kyoto",
+     "Osaka and Kii"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city did the British bombard in 1863?",
+    "options": [
+     "Kyoto",
+     "Hiroshima",
+     "Tokyo",
+     "Kagoshima"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was the last shogun?",
+    "options": [
+     "Tokugawa Ieyasu",
+     "Abe Masahiro",
+     "Tokugawa Yoshinobu",
+     "Ii Naosuke"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which war of 1868 to 1869 secured the new regime?",
+    "options": [
+     "The Satsuma Rebellion",
+     "The Boshin War",
+     "The Genpei War",
+     "The Russo-Japanese War"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the event of January 1868 called?",
+    "options": [
+     "The Meiji Restoration",
+     "The Taisho Crisis",
+     "The Ansei Purge",
+     "The Showa Revival"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did the shogunate control the great lords?",
+    "options": [
+     "They had to give up their swords and live as farmers outside the city",
+     "They had to serve abroad and send their sons to be educated in China",
+     "They had to marry into the emperor's family and live in Kyoto all year",
+     "They had to spend alternate years in Edo and leave their families there"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the position of the emperor under the Tokugawa?",
+    "options": [
+     "He governed the country, but was not regarded as sacred",
+     "He led the army in war, but had no role in religion at all",
+     "He was respected as sacred, but had little political power",
+     "He was chosen by the lords, but could be removed each year"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why were many samurai discontented?",
+    "options": [
+     "War had cost them their land, and the emperor had taken away their swords",
+     "Peace had left them without a role, and their rice incomes had lost value",
+     "They had been forced to become merchants, and had grown richer than their lords",
+     "They had been banned from office, and all posts had gone to foreign advisers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What tension did merchants create in the old order?",
+    "options": [
+     "They were low in rank, but many lords and samurai owed them money",
+     "They were high in rank, but had no money to lend to anybody else",
+     "They had been banned from cities, but controlled the emperor's army",
+     "They wanted to end trade, but the shogun had forced them to go abroad"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What signs of rural unrest were seen in the 1830s and later?",
+    "options": [
+     "Good harvests, lower taxes and the arrival of foreign settlers",
+     "A single national rising that brought the rule of the shogun to an end",
+     "A mass conversion of peasants to Christianity and the burning of temples",
+     "Famine, tax protests and attacks on the houses of the rich"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the USA send Perry?",
+    "options": [
+     "It wanted slaves, new land for farming and gold",
+     "It wanted an ally against the British in the Pacific",
+     "It wanted coal, safe harbours for whalers and trade",
+     "It wanted to restore the emperor and end the shogunate"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Japan's leaders give way to Perry?",
+    "options": [
+     "They had long planned to open the country and had invited him to come",
+     "They could not match his guns and knew how China had been defeated",
+     "They had been ordered to do so by the emperor, who admired the Americans",
+     "They had been offered a military alliance against the Russians and the Dutch"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the shogunate do in 1853 that weakened its authority?",
+    "options": [
+     "It asked the lords for advice on the American demands",
+     "It closed the port at Nagasaki and sent the Dutch away",
+     "It moved the capital from Edo to the city of Kyoto",
+     "It ordered the great lords to disband their own armies"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the commercial treaties of 1858 include?",
+    "options": [
+     "Closed ports, high import duties and Japanese courts for foreigners",
+     "Free land, a ban on missionaries and joint control of the Japanese army",
+     "Equal rights, a promise of loans and the return of all captured ships",
+     "Open ports, low fixed import duties and foreign courts for foreigners"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which powers signed treaties with Japan in 1858 besides the USA?",
+    "options": [
+     "Spain, Portugal, China and the Netherlands",
+     "Germany, Italy, Austria and Britain",
+     "Britain, France, Russia and the Netherlands",
+     "China, Korea, Russia and Portugal"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was extraterritoriality?",
+    "options": [
+     "Foreigners could own any land they wished outside the treaty ports",
+     "Foreigners were tried by their own consuls and not by Japanese courts",
+     "Japanese ships had to stay within a fixed distance of the coast",
+     "Japanese traders could live in China without paying any tax there"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What economic effects followed the opening of the ports?",
+    "options": [
+     "Gold flowed out, silk prices rose and rice became dearer",
+     "Gold flowed in, silk prices fell and rice became cheaper",
+     "Trade stopped, factories closed and wages rose sharply",
+     "Prices were stable, since few foreign merchants had come"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did disease add to the crisis?",
+    "options": [
+     "Plague killed the emperor and most of his court in Kyoto",
+     "Smallpox was wiped out, which led to a rise in population",
+     "Malaria drove the shogun's army out of the city of Edo",
+     "Cholera spread in 1858 and was blamed on the foreigners"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened to Ii Naosuke in March 1860?",
+    "options": [
+     "The emperor made him shogun in place of the young Tokugawa heir",
+     "He was sent to Washington as the first Japanese ambassador",
+     "Samurai, most of them from Mito, killed him at a gate of Edo Castle",
+     "He retired to a temple after losing a battle against Choshu"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the bombardments of 1863 and 1864 teach Satsuma and Choshu?",
+    "options": [
+     "The foreigners were weak and would leave if attacked again",
+     "The foreigners could not be driven out without modern weapons",
+     "The shogun was loyal to the emperor and should be supported",
+     "The old ways of fighting were better than Western methods"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the alliance of Satsuma and Choshu in 1866 important?",
+    "options": [
+     "It joined two former rivals against the shogunate",
+     "It joined two loyal domains in defence of the shogunate",
+     "It gave the British a base in the south of Japan",
+     "It ended the emperor's hopes of returning to power"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the shogun do in November 1867?",
+    "options": [
+     "He declared war on Britain and closed all of the ports",
+     "He made himself emperor and moved his court to Kyoto",
+     "He asked the Americans to send an army to protect him",
+     "He offered to return political authority to the emperor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened at Toba-Fushimi in January 1868?",
+    "options": [
+     "The imperial army was destroyed, and the emperor had to leave Kyoto",
+     "The British navy sank the shogun's ships close to the port of Osaka",
+     "The shogun's larger army was beaten by better-armed imperial troops",
+     "The two sides met to sign a peace that divided Japan into two states"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Edo fall in 1868?",
+    "options": [
+     "It was burned down after a siege in which most of its people had died",
+     "It was given up after talks between Saigo Takamori and Katsu Kaishu",
+     "It was captured by the Americans and handed over to the lords",
+     "It was bought by merchants and presented to the emperor as a gift"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Charter Oath of April 1868?",
+    "options": [
+     "A promise by the emperor of public discussion and the search for knowledge abroad",
+     "A promise by the shogun to obey the emperor and to expel all of the foreigners",
+     "A treaty in which the lords agreed to give up their swords, castles and incomes",
+     "A religious text in which the emperor gave up his claim to be a sacred figure"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Did foreign intrusion cause the fall of the shogunate?",
+    "options": [
+     "It was the only cause, because Japan had been without any problems before Perry came",
+     "It had little effect, because the shogunate had already been overthrown by the year 1853",
+     "It delayed the fall, because the foreign powers had sent armies to support the shogun",
+     "It exposed and sped up a crisis whose roots lay in debts, discontent and rival domains"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best judgement on the shogunate's response to the West?",
+    "options": [
+     "It was reckless in seeking war, but it won respect from the lords and from the emperor",
+     "It was well planned and popular, but it was ruined by a sudden change of American policy",
+     "It was realistic in avoiding war, but it looked weak and cost the regime its authority",
+     "It was slow because its leaders had never heard of the power of the Western countries"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was 1868 a revolution?",
+    "options": [
+     "It was a rising of peasants and workers, and it took the land away from the samurai at once",
+     "It was led by samurai in the emperor's name, but it opened the way to revolutionary change",
+     "It was only a change of shogun, because the Tokugawa kept control of the government after it",
+     "It was a foreign conquest, because the new government was appointed by the British and French"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did \"expel the barbarians\" fade as a policy among the rebels?",
+    "options": [
+     "Defeat had shown that learning from the West was the only way to resist it",
+     "The foreigners had left Japan, and so there was nobody left to be expelled",
+     "The emperor had converted to Christianity and had asked for foreign advisers",
+     "The shogunate had already expelled them, and the lords had lost interest"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which factor best explains why Satsuma and Choshu succeeded?",
+    "options": [
+     "Greater numbers, since their armies had been far larger than those of the shogunate",
+     "Foreign rule, since both domains had been governed by British officers since 1853",
+     "Popular elections, since most of the Japanese had voted for them in the year 1867",
+     "Leadership, Western arms and the emperor's name, used against a divided government"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How serious was peasant unrest as a threat to the Tokugawa?",
+    "options": [
+     "It was the decisive force, since peasant armies had captured both Edo and Kyoto in 1868",
+     "It was unimportant, since there had been no protests of any kind in the countryside before 1868",
+     "It showed distress and weakened confidence, but it was local and did not aim to change the regime",
+     "It helped the shogun, since most of the peasants had risen in defence of the Tokugawa family"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What does the use of the emperor by both sides suggest?",
+    "options": [
+     "His army was the strongest in Japan and could decide any war",
+     "His authority was needed to make any government seem rightful",
+     "His wealth had paid for the weapons that both armies used",
+     "His views on trade had been clear and were shared by everyone"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Ii Naosuke be judged?",
+    "options": [
+     "He saw that resistance was hopeless, but his harsh methods made him and the treaties more hated",
+     "He was a friend of the rebels, but his weakness allowed the shogun to punish them too severely",
+     "He was against all contact with the West, but he had been forced to sign the treaties by the emperor",
+     "He had little power, but he was blamed for treaties that had been signed long before he took office"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Were the unequal treaties mainly an economic or a political problem?",
+    "options": [
+     "Neither, since few people in Japan had known that any treaties had been signed until after 1868",
+     "Only economic, since the lords and samurai had been pleased with the terms and had praised the shogun",
+     "Only political, since the ports had stayed closed and no foreign trade had taken place before 1868",
+     "Both, but their greatest effect was political, since they showed that the shogun could not protect Japan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which overall judgement on the years 1853 to 1868 is best supported?",
+    "options": [
+     "A strong and united regime was destroyed by a foreign invasion that nobody could have predicted",
+     "A popular regime gave up power freely, although no group in the country had asked for a change",
+     "Outside pressure turned a slow internal decline into the collapse of the regime within fifteen years",
+     "A revolution planned by the emperor since 1853 was carried out in secret by the merchants of Osaka"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "Y217.2": {
+  "name": "Japan: Westernisation and Nationalism in Meiji Japan, 1868–1912",
+  "green": [
+   {
+    "q": "What was Edo renamed in 1868?",
+    "options": [
+     "Tokyo",
+     "Kyoto",
+     "Yokohama",
+     "Sapporo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"fukoku kyohei\" mean?",
+    "options": [
+     "\"Revere the emperor\"",
+     "\"Eight corners under one roof\"",
+     "\"Peace and friendship\"",
+     "\"Rich country, strong army\""
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened to the domains in 1871?",
+    "options": [
+     "They were given to foreign companies",
+     "They were doubled in size and given armies",
+     "They were abolished and replaced by prefectures",
+     "They were sold to the highest bidders"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which mission toured the USA and Europe from 1871 to 1873?",
+    "options": [
+     "The Perry Mission",
+     "The Iwakura Mission",
+     "The Ito Mission",
+     "The Harris Mission"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year was conscription introduced?",
+    "options": [
+     "1873",
+     "1853",
+     "1889",
+     "1905"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the edict of 1876 stop samurai from doing?",
+    "options": [
+     "Owning any land",
+     "Working in trade",
+     "Living in cities",
+     "Wearing swords in public"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who led the Satsuma Rebellion of 1877?",
+    "options": [
+     "Ito Hirobumi",
+     "Okubo Toshimichi",
+     "Saigo Takamori",
+     "Yamagata Aritomo"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the land tax of 1873 replace?",
+    "options": [
+     "A tax on silk exports",
+     "Payments in rice to the lord",
+     "Loans from foreign banks",
+     "A tax paid only by samurai"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which line became Japan's first railway in 1872?",
+    "options": [
+     "Tokyo to Yokohama",
+     "Osaka to Hiroshima",
+     "Kyoto to Nagoya",
+     "Nagasaki to Tokyo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which product earned Japan most of its early export income?",
+    "options": [
+     "Steel",
+     "Rice",
+     "Cars",
+     "Raw silk"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the zaibatsu?",
+    "options": [
+     "Village councils",
+     "Elite army regiments",
+     "Large family-owned business groups",
+     "State primary schools"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which of these was a zaibatsu?",
+    "options": [
+     "Satsuma",
+     "Mitsubishi",
+     "Iwakura",
+     "Shinto"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year was the Meiji Constitution issued?",
+    "options": [
+     "1889",
+     "1868",
+     "1877",
+     "1912"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which country's system most influenced the constitution?",
+    "options": [
+     "The USA",
+     "France",
+     "Russia",
+     "Germany (Prussia)"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the name of Japan's new parliament?",
+    "options": [
+     "The Congress",
+     "The Duma",
+     "The Diet",
+     "The Senate"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was Japan's first prime minister?",
+    "options": [
+     "Saigo Takamori",
+     "Ito Hirobumi",
+     "Itagaki Taisuke",
+     "Yamagata Aritomo"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who built up the modern conscript army?",
+    "options": [
+     "Yamagata Aritomo",
+     "Itagaki Taisuke",
+     "Fukuzawa Yukichi",
+     "Iwakura Tomomi"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which document of 1890 taught loyalty to the emperor in schools?",
+    "options": [
+     "The Charter Oath",
+     "The Peace Preservation Law",
+     "The Iwakura Report",
+     "The Imperial Rescript on Education"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which state-owned works opened in 1901 to make iron and steel?",
+    "options": [
+     "Tomioka",
+     "Ashio",
+     "Yawata",
+     "Kobe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did the Meiji Emperor die?",
+    "options": [
+     "1889",
+     "1912",
+     "1905",
+     "1926"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the new leaders end the domains?",
+    "options": [
+     "They needed one national government, one tax system and one army",
+     "They wanted to punish Satsuma and Choshu for supporting the shogun",
+     "They had been told to do so by the foreign powers in the treaties",
+     "They hoped to give each lord more freedom to run his own lands"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How were the former lords won over in 1871?",
+    "options": [
+     "They received their own armies, and the state gave up its claim to tax",
+     "They received posts abroad, and the state kept their families in prison",
+     "They received nothing, and most of them were killed in a short civil war",
+     "They received pensions and titles, and the state took on their debts"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Iwakura Mission conclude?",
+    "options": [
+     "Japan must go to war at once before the West grew stronger",
+     "Japan must return to seclusion because the West had nothing to teach",
+     "Japan must reform at home before it could win equal treaties",
+     "Japan must become a republic in order to win American support"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was conscription important?",
+    "options": [
+     "It strengthened the samurai, because only they could be called up",
+     "It ended the samurai's monopoly of arms and created a national army",
+     "It was used to provide the foreign powers with cheap soldiers",
+     "It gave each village an army of its own to resist high taxes"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did many samurai lose income in 1876?",
+    "options": [
+     "Their stipends were turned into government bonds",
+     "Their land was handed to the foreign merchants",
+     "Their shares in the railways had become worthless",
+     "Their pay was stopped because they had lost a war"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the Satsuma Rebellion fail?",
+    "options": [
+     "The rebels had surrendered before any fighting had begun",
+     "The British navy had bombarded the rebels from the sea",
+     "The emperor had joined the rebels and then changed his mind",
+     "The conscript army had more men, money and modern weapons"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the land tax of 1873 help the state?",
+    "options": [
+     "It gave a large store of rice that could be sold abroad",
+     "It ended all taxes on farmers and won their full support",
+     "It gave a steady cash income based on the value of land",
+     "It fell only on foreigners and so was popular at home"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the effect of the land tax on many farmers?",
+    "options": [
+     "Lower payments allowed most of them to buy more land",
+     "Fixed cash payments drove some into debt and tenancy",
+     "It freed them from the need to sell their crops for money",
+     "It forced them all to leave the land and work in factories"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What part did the state play in early industry?",
+    "options": [
+     "It built model factories and railways, then sold many of them cheaply",
+     "It banned private firms and ran each factory until the year 1912",
+     "It left industry to foreigners, who owned nearly all of the factories",
+     "It took no part, because it believed that Japan should stay a farming country"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who made up most of the workforce in textile mills?",
+    "options": [
+     "Former samurai who had lost their stipends",
+     "Skilled men brought from Britain",
+     "Convicts sent from the northern islands",
+     "Young women from poor rural families"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did silk and cotton matter so much?",
+    "options": [
+     "They were used to pay the soldiers in place of money",
+     "They were the only goods that the treaties let Japan make",
+     "Exports paid for the machines, ships and arms that Japan bought",
+     "They provided the fuel for the new railways and ships"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Japan learn from different countries?",
+    "options": [
+     "Navy from Austria, army from Italy and then Russia, schools partly from China",
+     "Navy from Britain, army from France and then Germany, schools partly from the USA",
+     "Navy from Germany, army from Britain and then Spain, schools partly from Korea",
+     "Navy from Russia, army from the USA and then Turkey, schools partly from India"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Popular Rights Movement demand?",
+    "options": [
+     "An elected assembly and a constitution",
+     "A return to rule by the shogun",
+     "An end to all Western learning",
+     "A war against Britain and France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How democratic was the constitution of 1889?",
+    "options": [
+     "All men could vote, and ministers answered to the elected lower house",
+     "All adults could vote, but the emperor could cancel any election",
+     "No one could vote, and there was no parliament of any kind until 1925",
+     "About 1% of people could vote, and ministers answered to the emperor"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What powers did the constitution give the emperor?",
+    "options": [
+     "He was a figurehead, with no part in the army or in government",
+     "He was elected for life by the lords and could be removed by them",
+     "He was sacred, commanded the armed forces and appointed ministers",
+     "He was head of the courts only, while the Diet controlled the army"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the independence of the army and navy a danger for later?",
+    "options": [
+     "They answered to the Diet and so were always short of money",
+     "They answered to the emperor and not to the elected politicians",
+     "They answered to the zaibatsu, who chose all of the generals",
+     "They answered to foreign advisers, who had trained the officers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who were the genro?",
+    "options": [
+     "Elder statesmen who advised the emperor and guided policy",
+     "Young officers who plotted against the government",
+     "Rich farmers who controlled the village councils",
+     "Foreign experts who taught in the new universities"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did education change?",
+    "options": [
+     "Temple schools were kept, and fewer than 10% of children were enrolled by the early 1900s",
+     "Schools were open only to samurai, and girls were not allowed to attend until 1912",
+     "Schools were run by missionaries, and all lessons were taught in English after 1890",
+     "Compulsory schooling spread, and over 90% of children were enrolled by the early 1900s"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did attitudes to the West shift in the 1880s and 1890s?",
+    "options": [
+     "Strong hostility gave way to a complete copying of Western religion and dress",
+     "Interest in the West disappeared, and foreign machines were taken out of use",
+     "Open admiration gave way to a mix of Western methods and national values",
+     "Opinion had not changed, because very few Japanese knew about the West"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did Japan escape the unequal treaties?",
+    "options": [
+     "All of the terms ended in 1868, when the Emperor was restored to power",
+     "Consular courts ended in 1899, and full control of tariffs came in 1911",
+     "Consular courts ended in 1854, and full control of tariffs came in 1858",
+     "None of the terms had ended by 1912, although Japan had asked many times"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "How far did Japan \"westernise\" in the Meiji period?",
+    "options": [
+     "It borrowed Western methods selectively, in order to stay independent and strengthen the nation",
+     "It became a Western society in full, with Christian belief and complete democracy by the year 1912",
+     "It changed only in dress and food, while its army, industry and government stayed as they had been",
+     "It was westernised by force, since foreign governors had run the ministries from 1868 until 1912"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who gained and who lost most from the reforms?",
+    "options": [
+     "Samurai and tenant farmers gained, while business families and officials paid the price",
+     "Everyone gained equally, because taxes had been abolished and land was shared out in 1873",
+     "No one gained, because industry failed and the country was poorer in 1912 than in 1868",
+     "Business families and officials gained, while samurai and many tenant farmers paid the price"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How significant was the constitution of 1889?",
+    "options": [
+     "It created a full democracy, and the armed forces were placed firmly under the control of elected ministers",
+     "It changed nothing at all, because the emperor had refused to sign it and the Diet had never been called",
+     "It created a parliament and the rule of law, but left real power with the emperor's advisers and the armed forces",
+     "It returned power to the great lords, who used the Diet to restore their domains and their private armies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which was the most important basis of Japan's industrial growth?",
+    "options": [
+     "Foreign loans alone, since the state and private firms had played no part",
+     "A mix of state direction, private enterprise, farm taxes and cheap labour",
+     "Natural resources alone, since Japan had more coal and iron than Britain",
+     "Gains from war alone, since there had been no industry of any kind before 1905"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did nationalism grow in the Meiji period?",
+    "options": [
+     "Schools, army service, emperor worship and victories built a shared identity against foreign threats",
+     "Schools were closed, army service ended and defeats had led people to look for comfort in the past",
+     "The foreign powers had encouraged it, because they wanted Japan to rule the whole of East Asia",
+     "It grew only among the samurai, who had been forbidden to share their ideas with the rest of the people"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was the Satsuma Rebellion a serious threat?",
+    "options": [
+     "It was a small protest that involved a few dozen men, and the government had hardly noticed it",
+     "It succeeded in bringing back the shogunate for several years, until Ito had defeated it in 1889",
+     "It was a peasant revolt against the land tax, and the samurai had fought on the government's side",
+     "It was costly and symbolic, but its defeat proved that the new state and army were secure"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How should the role of the Meiji Emperor be judged?",
+    "options": [
+     "He was an active ruler who had written the constitution and commanded the army in battle himself",
+     "He was opposed to all reform and had tried to restore the shogunate throughout his long reign",
+     "He was a powerful symbol who gave authority to change, while a small group made most decisions",
+     "He was unknown to most people, because his name and image were kept secret until his death"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did ordinary people benefit from industrial growth by 1912?",
+    "options": [
+     "All did, because factory laws had given workers short hours and good pay since the year 1872",
+     "Some did through wages and schooling, but long hours, low pay and tenancy were widespread",
+     "None did, because no factories had been built and food output had fallen by half since 1868",
+     "Only women did, because men had been excluded from factories and from the new state schools"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the main aim that linked the Meiji reforms?",
+    "options": [
+     "National strength that would allow Japan to deal with the West as an equal",
+     "Personal freedom that would allow each citizen to choose the government",
+     "Religious change that would bring Japan into the family of Christian nations",
+     "Social equality that would remove all differences of wealth and rank"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which overall judgement on Meiji Japan is best supported?",
+    "options": [
+     "Slow change from below made Japan a full democracy, but left it too weak to defend itself abroad",
+     "Foreign rule made Japan rich, but the Japanese had no say in the reforms until after the year 1912",
+     "Little changed in practice, because the old lords and samurai had kept their power and their land",
+     "Rapid change from above made Japan a great power, but left democracy weak and the military strong"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "Y217.3": {
+  "name": "Japan: Foreign Relations and Overseas Expansion, 1868–1920",
+  "green": [
+   {
+    "q": "Which islands south of Japan were brought under its control in the 1870s?",
+    "options": [
+     "The Philippines",
+     "The Ryukyu Islands",
+     "The Hawaiian Islands",
+     "The Marshall Islands"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which northern island was developed and settled in the Meiji period?",
+    "options": [
+     "Hokkaido",
+     "Kyushu",
+     "Shikoku",
+     "Okinawa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Japan gain by the treaty with Russia in 1875?",
+    "options": [
+     "The whole of Sakhalin, in return for giving up the Kuril Islands",
+     "Vladivostok, in return for giving up its claims to Hokkaido",
+     "Port Arthur, in return for giving up its claims to Korea",
+     "The Kuril Islands, in return for giving up claims to Sakhalin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which country was the main cause of rivalry between Japan and China before 1894?",
+    "options": [
+     "Vietnam",
+     "Mongolia",
+     "Korea",
+     "Burma"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which treaty ended the Sino-Japanese War in 1895?",
+    "options": [
+     "Portsmouth",
+     "Shimonoseki",
+     "Kanagawa",
+     "Versailles"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which island did Japan gain from China in 1895?",
+    "options": [
+     "Taiwan (Formosa)",
+     "Hainan",
+     "Hong Kong",
+     "Jeju"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which three powers made up the Triple Intervention of 1895?",
+    "options": [
+     "Britain, France and the USA",
+     "Russia, Britain and Italy",
+     "Germany, Austria and the USA",
+     "Russia, France and Germany"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which area did Japan have to give back in 1895?",
+    "options": [
+     "The Shandong Peninsula",
+     "The island of Taiwan",
+     "The Liaodong Peninsula",
+     "The Pescadores"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which rising in China did Japanese troops help to rescue foreign diplomats in 1900?",
+    "options": [
+     "The Taiping Rebellion",
+     "The Boxer Rising",
+     "The Double Tenth",
+     "The May Fourth Movement"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "With which power did Japan make an alliance in 1902?",
+    "options": [
+     "Britain",
+     "Germany",
+     "Russia",
+     "France"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the Russo-Japanese War begin in February 1904?",
+    "options": [
+     "With a Russian landing in Hokkaido",
+     "With a naval battle at Tsushima",
+     "With a Japanese march on Vladivostok",
+     "With a surprise attack on Port Arthur"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "At which sea battle was the Russian Baltic Fleet destroyed?",
+    "options": [
+     "Jutland",
+     "Yalu River",
+     "Tsushima",
+     "Midway"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which treaty ended the Russo-Japanese War?",
+    "options": [
+     "Shimonoseki",
+     "Portsmouth",
+     "Washington",
+     "Brest-Litovsk"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which American president helped to arrange the peace of 1905?",
+    "options": [
+     "Theodore Roosevelt",
+     "Woodrow Wilson",
+     "William Taft",
+     "Warren Harding"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did Japan formally annex Korea?",
+    "options": [
+     "1895",
+     "1905",
+     "1919",
+     "1910"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which German base in China did Japan capture in 1914?",
+    "options": [
+     "Hong Kong",
+     "Port Arthur",
+     "Qingdao (Tsingtao)",
+     "Shanghai"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Japan present to China in January 1915?",
+    "options": [
+     "The Open Door Notes",
+     "The Twenty-One Demands",
+     "The Fourteen Points",
+     "The Lytton Report"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which clause did Japan fail to win in the Covenant of the League of Nations?",
+    "options": [
+     "A racial equality clause",
+     "A free trade clause",
+     "A disarmament clause",
+     "A minority rights clause"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did Japan send about 70,000 troops from 1918?",
+    "options": [
+     "France",
+     "Turkey",
+     "India",
+     "Siberia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which conference of 1921 to 1922 limited the size of navies?",
+    "options": [
+     "The Paris Peace Conference",
+     "The London Conference",
+     "The Washington Conference",
+     "The Geneva Conference"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Japan look overseas after 1868?",
+    "options": [
+     "A wish to spread Christianity, a surplus of food and a falling population",
+     "Fear of Western empires, need for raw materials and a rising population",
+     "An order from the Western powers, which wanted Japan to police all of Asia",
+     "A lack of soldiers at home, which had made it necessary to recruit abroad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Korea thought vital to Japan's safety?",
+    "options": [
+     "It lay so close that a hostile power there could threaten Japan",
+     "It had more coal, iron and oil than any other country in Asia",
+     "It had once ruled Japan and was planning to invade it again",
+     "It was the only place where Japan was allowed to trade"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the Treaty of Kanghwa of 1876 show?",
+    "options": [
+     "Japan had promised to leave Korea alone and to respect Chinese control",
+     "Korea had forced Japan to open its ports and to pay for past raids",
+     "China and Japan had agreed to rule Korea together for fifty years",
+     "Japan had imposed on Korea the kind of unequal treaty it resented itself"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What sparked war with China in 1894?",
+    "options": [
+     "Both claimed Taiwan after a volcano had destroyed its capital",
+     "China had sunk Japanese ships in the harbour of Nagasaki",
+     "Both sent troops to Korea after the Tonghak rising",
+     "Japan had refused to pay for its share of the Boxer indemnity"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Japan defeat China so quickly?",
+    "options": [
+     "It had far more soldiers and was fighting inside its own country",
+     "It had better training, organisation and leadership on land and at sea",
+     "It had the help of British troops and of the American navy",
+     "It had bought off the Chinese generals before the war had begun"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What effect did the Triple Intervention have in Japan?",
+    "options": [
+     "It caused deep anger and a drive to build stronger armed forces",
+     "It was welcomed, because the public had not wanted any new land",
+     "It led to the fall of the emperor and to a new constitution",
+     "It persuaded Japan to give up its interest in China and Korea"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Britain and Japan make an alliance in 1902?",
+    "options": [
+     "Both feared American control of the Philippines",
+     "Both wanted to share out the German colonies",
+     "Both wanted to restore the Chinese emperor",
+     "Both feared Russian expansion in East Asia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Japan go to war with Russia in 1904?",
+    "options": [
+     "Russia had invaded Hokkaido and seized the port of Hakodate",
+     "Russia had broken the alliance that it had signed with Japan",
+     "Russia had stayed in Manchuria and seemed to threaten Korea",
+     "Russia had refused to buy Japanese silk and had closed its ports"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were the costs of victory over Russia?",
+    "options": [
+     "Few Japanese dead, but the loss of the whole of the navy",
+     "Over 80,000 Japanese dead and very heavy foreign debts",
+     "About 5,000 Japanese dead and a small increase in taxes",
+     "No Japanese dead, since the war was fought only at sea"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Japan gain in 1905?",
+    "options": [
+     "Control in Korea, the lease of the Liaodong area, rights in the South Manchurian Railway and southern Sakhalin",
+     "Control in Vietnam, the lease of Hong Kong, rights in the Trans-Siberian Railway and all of Sakhalin",
+     "A large payment in gold, the city of Vladivostok and the right to keep warships in the Black Sea",
+     "The Philippines, a share of the Chinese customs and the right to move settlers to California"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why were there riots in Tokyo in September 1905?",
+    "options": [
+     "The peace had returned Korea to China, although Japan had won every battle",
+     "The government had refused to make peace, although Russia had offered generous terms",
+     "The army had lost the war, although the newspapers had reported it as a victory",
+     "The peace brought no payment from Russia, although people had suffered for victory"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the victory of 1905 matter to the wider world?",
+    "options": [
+     "A European power had conquered an Asian state for the first time",
+     "It had brought about the end of all European empires in Asia",
+     "An Asian state had defeated a great European power in a modern war",
+     "It had shown that sea power no longer mattered in modern war"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did relations with the USA worsen after 1905?",
+    "options": [
+     "A dispute over the throne of Hawaii, and anger over American help for Russia in the war",
+     "Rivalry in China and the Pacific, and anger over the treatment of Japanese migrants",
+     "American demands for bases in Japan, and the sinking of a passenger ship in 1908",
+     "The refusal of the USA to trade with Japan, and its alliance with China in 1907"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did Japan rule Korea after 1910?",
+    "options": [
+     "By military government, with land surveys and limits on Korean freedoms",
+     "By an elected Korean parliament, with a Japanese adviser in each town",
+     "By leaving the Korean king in power and asking only for a yearly payment",
+     "By joint rule with China, with troops from both countries in the capital"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Japan gain from the First World War?",
+    "options": [
+     "It took British colonies, and its army fought in France until 1918",
+     "It stayed neutral, and it lent money to Germany and Austria",
+     "It lost its markets, but it was given Vietnam at the peace",
+     "It took German possessions, and its exports and industry boomed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Twenty-One Demands seek?",
+    "options": [
+     "The return of Hong Kong and Macao, and at first the removal of the Chinese emperor",
+     "An alliance with China against Britain, and at first the use of the Chinese army",
+     "Control in Shandong and Manchuria, and at first advisers in the Chinese government",
+     "A free trade area across Asia, and at first the end of all Western treaties"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the result of the Twenty-One Demands?",
+    "options": [
+     "China rejected all of them, and Japan had to pay for the damage it had caused in Shandong",
+     "China accepted most of them, but Japan won lasting Chinese hatred and American suspicion",
+     "China and Japan became close allies, and the USA praised them for their peaceful methods",
+     "The Western powers supported them, and they were written into the Treaty of Versailles"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the Siberian expedition criticised?",
+    "options": [
+     "It was costly, achieved little and lasted until 1922, long after the other powers had left",
+     "It was too small, was over in a week and had left the Bolsheviks in control of Hokkaido",
+     "It had caused a war with the USA, whose troops had been attacked at Vladivostok in 1918",
+     "It had been ordered by the League of Nations, although Japan had refused to take any part"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Japan gain and lose at Versailles?",
+    "options": [
+     "It gained the whole of China and a payment in gold, but was refused a seat on the Council",
+     "It lost Shandong and all of its islands, but was praised for its call for racial equality",
+     "It was not invited to the talks, but was given Korea and Taiwan as a reward for neutrality",
+     "It kept Shandong rights and gained island mandates, but was refused a racial equality clause"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the Washington treaties mean for Japan?",
+    "options": [
+     "A 3:5:5 lead in battleships, a new British alliance and the gain of the whole of Shandong",
+     "A ban on all warships, a military alliance with the USA and the loss of the island of Taiwan",
+     "A 5:5:3 limit on battleships, the end of the British alliance and the return of Shandong",
+     "An equal navy with Britain, an American guarantee of its borders and a free hand in China"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "Was Japanese expansion mainly defensive before 1905?",
+    "options": [
+     "It was wholly defensive, because Japan had been invaded by China in 1894 and by Russia in 1904",
+     "Security over Korea was a real motive, but prestige, markets and ambition mattered more with each success",
+     "It was never defensive, because Japan had planned to conquer the whole of Asia since the year 1853",
+     "It was not planned at all, because the army had acted against the emperor's orders in both of the wars"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which was the greater turning point: 1895 or 1905?",
+    "options": [
+     "1905 won Japan recognition as a great power, although 1895 had begun its empire and its rivalry with Russia",
+     "1895 was the only turning point, because Japan had lost all of its gains in the peace that was made in 1905",
+     "1905 was a setback, because Russia had kept Korea and Manchuria and had forced Japan to pay for the war",
+     "Neither, because Japan had been accepted as an equal by all of the powers from the day of the Restoration"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was the British alliance to Japan?",
+    "options": [
+     "It brought the British army into the war and won the battle of Mukden",
+     "It limited Japan, because Britain had forbidden any attack on Russia",
+     "It was of no use, because Britain had supported Russia with loans in 1904",
+     "It kept other powers out of the war of 1904 and raised Japan's standing"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Did the First World War help or harm Japan's position?",
+    "options": [
+     "It brought ruin and defeat, but it won the friendship of China and of the West",
+     "It had no effect, because Japan had taken no part in it and had stayed at peace",
+     "It brought land and wealth, but its methods raised distrust in China and the West",
+     "It brought full equality, because the Western powers had shared their empires with Japan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How justified was Japanese resentment after 1919?",
+    "options": [
+     "It was fully justified, because Japan had fought for four years in France and gained nothing",
+     "The refusal of racial equality was a real slight, though Japan had gained more than most powers",
+     "It was not justified at all, because Japan had asked for nothing and had been given everything",
+     "It cannot be judged, because no Japanese newspaper had reported on the peace conference"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Japan accept the Washington system?",
+    "options": [
+     "Leaders judged that cooperation and lower spending served Japan better than an arms race",
+     "Leaders had been defeated in war and had no choice but to sign what the USA dictated",
+     "Leaders believed that the navy was useless and wished to spend the money on Siberia",
+     "Leaders had been promised Hawaii and the Philippines if they agreed to give up their fleet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did wars do to politics within Japan?",
+    "options": [
+     "Victory lowered the standing of the armed forces, while the profits were shared among all of the people",
+     "Defeat discredited the armed forces, while politicians took full control of the army and the navy",
+     "Wars had no effect at home, because the public had not been told about them until they were over",
+     "Victory raised the standing of the armed forces, while costs and disappointments fed popular protest"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Japan's empire compare with those of the West?",
+    "options": [
+     "It was larger than the British Empire, but was run by private companies without any part played by the state",
+     "It had been built entirely through purchase, and no force had been used in Korea, Taiwan or southern Manchuria",
+     "It used similar methods and arguments, but was close to home and built by a state that had itself been threatened",
+     "It gave full equality to the people it ruled, and for this reason there was no resistance in Korea or Taiwan"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which factor best explains Japan's success abroad up to 1920?",
+    "options": [
+     "A huge population that had allowed it to overwhelm each enemy with numbers",
+     "Modern forces used at moments when rivals were weak, divided or busy elsewhere",
+     "Generous treatment of its neighbours, who had asked to join its empire",
+     "Constant support from the USA, which had paid for each of its wars"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which overall judgement on the years 1868 to 1920 is best supported?",
+    "options": [
+     "Japan rose from a threatened state to a great power, but was left feeling less than fully accepted",
+     "Japan rose from a threatened state to rule all of Asia, and was accepted as an equal by everyone",
+     "Japan fell from a great power to a threatened state, because it had lost its wars after 1894",
+     "Japan stayed much as it was, because its leaders had avoided all contact with other countries"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "Y217.4": {
+  "name": "Japan: The Growth of Nationalism, 1920–37",
+  "green": [
+   {
+    "q": "What name is given to Japan's reign period of 1912 to 1926?",
+    "options": [
+     "Meiji",
+     "Showa",
+     "Taisho",
+     "Heisei"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which disaster struck Tokyo and Yokohama on 1 September 1923?",
+    "options": [
+     "A nuclear accident",
+     "The Great Kanto Earthquake",
+     "The eruption of Mount Fuji",
+     "A typhoon that sank the fleet"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which minority was attacked by mobs after the disaster of 1923?",
+    "options": [
+     "Koreans",
+     "Americans",
+     "Russians",
+     "Filipinos"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the electoral law of 1925 do?",
+    "options": [
+     "It gave the vote to all women over 30",
+     "It limited the vote to army officers",
+     "It ended elections for ten years",
+     "It gave the vote to all men aged 25 and over"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which repressive law was also passed in 1925?",
+    "options": [
+     "The National Mobilisation Law",
+     "The Rescript on Education",
+     "The Peace Preservation Law",
+     "The Land Tax Law"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became emperor in December 1926?",
+    "options": [
+     "Yoshihito",
+     "Hirohito",
+     "Mutsuhito",
+     "Akihito"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What name was given to Hirohito's reign?",
+    "options": [
+     "Showa",
+     "Taisho",
+     "Meiji",
+     "Edo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which writer called for a \"reorganisation\" of Japan by the army in the emperor's name?",
+    "options": [
+     "Fukuzawa Yukichi",
+     "Shidehara Kijuro",
+     "Hamaguchi Osachi",
+     "Kita Ikki"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which prime minister was shot in November 1930 after accepting naval limits?",
+    "options": [
+     "Tanaka Giichi",
+     "Hara Takashi",
+     "Hamaguchi Osachi",
+     "Konoe Fumimaro"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which foreign minister was linked with cooperation with the West?",
+    "options": [
+     "Araki Sadao",
+     "Shidehara Kijuro",
+     "Tojo Hideki",
+     "Ishiwara Kanji"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Japanese army was based in southern Manchuria?",
+    "options": [
+     "The Kwantung Army",
+     "The Imperial Guard",
+     "The Kempeitai",
+     "The Satsuma Army"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Near which city did the Manchurian incident take place in September 1931?",
+    "options": [
+     "Beijing",
+     "Nanjing",
+     "Harbin",
+     "Mukden"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the puppet state set up in 1932 called?",
+    "options": [
+     "Mengjiang",
+     "Chosen",
+     "Manchukuo",
+     "Formosa"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was placed at the head of the puppet state?",
+    "options": [
+     "Zhang Xueliang, a local warlord",
+     "Puyi, the last Chinese emperor",
+     "Hirohito's younger brother",
+     "Wang Jingwei, a Chinese minister"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which prime minister was killed by young naval officers in May 1932?",
+    "options": [
+     "Inukai Tsuyoshi",
+     "Hamaguchi Osachi",
+     "Saito Makoto",
+     "Hirota Koki"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which organisation did Japan announce it would leave in 1933?",
+    "options": [
+     "The Anti-Comintern Pact",
+     "The Red Cross",
+     "The Washington Conference",
+     "The League of Nations"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "On which date in 1936 did young officers attempt a coup in Tokyo?",
+    "options": [
+     "15 May",
+     "18 September",
+     "26 February",
+     "7 July"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "With which country did Japan sign the Anti-Comintern Pact in 1936?",
+    "options": [
+     "Italy",
+     "Germany",
+     "Britain",
+     "The USSR"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which bridge near Beijing saw the clash that led to war in July 1937?",
+    "options": [
+     "The Marco Polo Bridge",
+     "The Yalu Bridge",
+     "The Nihonbashi Bridge",
+     "The Lugano Bridge"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which city suffered a massacre by Japanese troops from December 1937?",
+    "options": [
+     "Shanghai",
+     "Beijing",
+     "Hong Kong",
+     "Nanjing"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What were the rice riots of 1918 a sign of?",
+    "options": [
+     "Joy at the end of the war and the return of the army from France",
+     "Support in the countryside for the return of the Tokugawa family",
+     "Anger at high prices after a boom that had not helped everyone",
+     "Fear that Russia was planning to invade the northern islands"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did \"Taisho democracy\" mean in practice?",
+    "options": [
+     "The emperor was chosen by election, although the parties had been banned",
+     "Party leaders formed governments, although unelected bodies kept great power",
+     "Women and men had equal votes, although the Diet had met only once a year",
+     "The army was controlled by the voters, although it had its own newspapers"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the Peace Preservation Law important?",
+    "options": [
+     "It made it a crime to seek change in the political system or to attack private property",
+     "It made it a crime to call for war or to criticise the League of Nations",
+     "It gave workers a legal right to strike and to form national trade unions",
+     "It gave the police the task of protecting voters from the army and navy"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did society change in the cities in the 1920s?",
+    "options": [
+     "Cities emptied, as most of the workers had returned to their villages",
+     "Western clothes, films and music were banned by the new Emperor",
+     "Old samurai customs returned, and trade with the West had ended",
+     "Cinemas, department stores and new freedoms for some women appeared"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What problems did the economy have before the Depression reached Japan?",
+    "options": [
+     "A boom after 1920, a shortage of workers and rapidly rising wages",
+     "A trade war with Germany, the loss of Korea and a poor silk harvest",
+     "A slump after 1920, the cost of the earthquake and a bank crisis in 1927",
+     "A ban on exports, the closure of the zaibatsu and a sharp rise in the birth rate"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did American policy in 1924 anger Japan?",
+    "options": [
+     "A new law ended all trade in silk with Japan",
+     "A new law ended Japanese immigration to the USA",
+     "The USA gave its support to Korean independence",
+     "The USA took back the islands in the Pacific"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How was the Emperor presented to the people after 1926?",
+    "options": [
+     "As a sacred father of the nation, to whom total loyalty was due",
+     "As an ordinary citizen, who had to obey the elected politicians",
+     "As a military dictator, who made each decision in person",
+     "As a foreign king, who had been chosen by the Western powers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Kita Ikki want?",
+    "options": [
+     "A return to seclusion, an end to industry and peace with China",
+     "A Western-style democracy, free trade and a smaller army",
+     "A union with the Soviet Union and the end of the monarchy",
+     "A coup to suspend the constitution, limit wealth and lead Asia"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was pan-Asianism?",
+    "options": [
+     "The idea that all Asian states should join the League as one member",
+     "The belief that Japan should give up its colonies and help to free India",
+     "The idea that Asians should unite, under Japan's lead, against the West",
+     "The belief that Buddhism should become the only religion in East Asia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did the Depression affect the countryside?",
+    "options": [
+     "Silk and rice prices soared, and many families were able to buy new land",
+     "Silk and rice prices collapsed, and some families sold daughters into service",
+     "Farmers were protected by large state payments and hardly noticed the slump",
+     "Farmers moved to Korea, where the government had given them free machinery"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Depression weaken the political parties?",
+    "options": [
+     "They seemed corrupt, close to big business and unable to help",
+     "They had opposed the zaibatsu and had lost their income",
+     "They had predicted the slump and had been blamed for causing it",
+     "They had been in opposition since 1918 and had no experience"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did the London Naval Treaty of 1930 cause anger?",
+    "options": [
+     "Nationalists said that it had allowed Japan to build too many ships",
+     "The army said that it had been made to give up its bases in Korea",
+     "The navy said that it had been forced to fight against Britain",
+     "Nationalists said that civilians had overruled the navy's advice"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened at Mukden on 18 September 1931?",
+    "options": [
+     "Chinese troops captured the Japanese base and burned the railway station",
+     "Soviet troops crossed the frontier and attacked a Japanese train",
+     "Officers blew up part of their own railway and blamed the Chinese",
+     "Japanese miners went on strike and were attacked by Chinese police"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the government in Tokyo not stop the army in Manchuria?",
+    "options": [
+     "The government had planned the attack in detail and had led it from Tokyo",
+     "The army acted first, the public cheered and ministers feared for their lives",
+     "The Emperor had ordered the ministers to resign before the attack began",
+     "The League had approved the action and had asked Japan to keep order"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Lytton Report conclude?",
+    "options": [
+     "Japan's action was not self-defence, and Manchukuo was not a free choice of its people",
+     "Japan's action was fully justified, and Manchukuo should join the League of Nations at once",
+     "China had started the war, and it should pay Japan for the damage done to the railway",
+     "Neither side was at fault, and Manchuria should be placed under Soviet protection"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was the murder of the prime minister in May 1932 a turning point?",
+    "options": [
+     "It ended the power of the army until the start of the war with the USA",
+     "It led to the first election in which women were allowed to vote",
+     "It led to the abdication of the Emperor in favour of his brother",
+     "It ended government by party leaders until after the Second World War"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did the young officers of February 1936 want?",
+    "options": [
+     "A republic, with a president elected by the peasants and the end of the imperial family",
+     "A peace treaty with China, with the return of Manchuria and a smaller army budget",
+     "A \"Showa Restoration\", with direct rule by the Emperor free of politicians and big business",
+     "A return to party government, with free elections and the removal of all generals"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the revolt of February 1936 fail?",
+    "options": [
+     "The Emperor joined the rebels, but the navy bombarded his palace",
+     "The Emperor was furious and demanded that the rebels be put down",
+     "The rebels ran out of food and escaped by sea to Manchuria",
+     "The rebels had been defeated by crowds loyal to the parties"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the result of the failed revolt?",
+    "options": [
+     "The army leadership gained even more influence over the government",
+     "The army was reduced in size and lost its place in the Cabinet",
+     "The parties returned to power and ended the war in Manchuria",
+     "The Emperor gave up his command of the armed forces to the Diet"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What rule restored in 1936 helped the army to control governments?",
+    "options": [
+     "The prime minister had to be a member of the imperial family",
+     "The Diet had to be led by a general chosen by the Emperor",
+     "The finance minister had to come from one of the zaibatsu",
+     "The army and navy ministers had to be serving officers"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did democracy fail to take root in Japan?",
+    "options": [
+     "Its base was very strong, but the Western powers had demanded the end of elections in return for new loans",
+     "It was never tried, because no party leader had been prime minister at any time between 1912 and 1945",
+     "Its base was weak under the constitution of 1889, and the slump and Manchuria gave its enemies their chance",
+     "It was ended by a popular vote, because voters had chosen to abolish the Diet in the elections of 1928"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How important was the Depression in the rise of militarism?",
+    "options": [
+     "It was the only cause, because no one in Japan had held nationalist or militarist views before the year 1929",
+     "It deepened anger and made empire look like an answer, but the ideas and the army's independence were older",
+     "It was unimportant, because Japan's trade with other countries had been too small to be affected by the slump",
+     "It slowed militarism, because the government could no longer afford to keep any soldiers in Manchuria"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Was 1931 the decisive turning point?",
+    "options": [
+     "It showed that soldiers could make policy without the government, though the parties held on until 1932",
+     "It showed that the government was in full control, though the army had tried to resist its orders",
+     "It was less important than 1925, because the new electoral law had put the generals into power",
+     "It had few effects, because the army had gone back to its barracks and Manchuria was returned in 1932"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far was the military united in the 1930s?",
+    "options": [
+     "It was fully united, because all officers had supported the revolt of February 1936 from the start",
+     "It was split between those who wanted democracy and those who wanted to restore the shogunate",
+     "It was fully united, because the Emperor had chosen every officer and had given each of them orders",
+     "It was split between factions and between army and navy, though all of them wanted a stronger Japan"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How responsible was Hirohito for the growth of militarism?",
+    "options": [
+     "Historians agree that he had planned the war in detail and had written the orders for each battle",
+     "Historians agree that he had no knowledge of events and had not met any ministers before 1945",
+     "Historians disagree: he stopped the revolt of 1936, but he accepted what the army had done in China",
+     "Historians disagree about whether he was alive at the time, because the records had been destroyed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Did Western actions help to cause Japanese nationalism?",
+    "options": [
+     "Western powers had given Japan all it asked for, and so nationalists had no grievances they could use",
+     "Race, immigration and naval limits gave real grievances, which nationalists used for their own aims",
+     "Western powers had occupied Japan in the 1920s, and nationalism was a movement to free the country",
+     "Western actions had no effect, because news from abroad was not allowed into Japan before 1937"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did terror affect politics?",
+    "options": [
+     "Killings by extremists silenced moderates, and light sentences suggested that the killers had sympathy",
+     "Killings by the parties silenced the army, and heavy sentences suggested that the courts were independent",
+     "Terror had no effect, because the few plots that had been made were discovered before anyone was hurt",
+     "Terror turned the public against the army, and officers were not allowed to serve in any government"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was war with China in 1937 planned?",
+    "options": [
+     "The clash had been planned for years by the Emperor, who had chosen the day and the place himself",
+     "The war was begun by the Western powers, which had wanted to weaken both China and Japan",
+     "The war was wanted by China alone, and Japan had tried for months to avoid it by leaving Manchuria",
+     "The clash was probably unplanned, but the army's hopes in north China made it likely to spread"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which group did most to spread nationalism in the 1930s?",
+    "options": [
+     "Party politicians did most by law, helped by the League and by Western newspapers",
+     "Big business did most by striking, helped by trade unions and by socialist writers",
+     "Army officers did most by action, helped by schools, the press and patriotic societies",
+     "Peasants did most by voting, helped by the Diet and by the banks in the cities"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which overall judgement on Japan from 1920 to 1937 is best supported?",
+    "options": [
+     "A strong democracy was destroyed in one day, when the army had arrested the Emperor in 1936",
+     "A fragile democracy gave way, step by step, to military influence, without a single seizure of power",
+     "A military dictatorship had existed throughout, since no elections had been held in these years",
+     "A peaceful country had been led to war by foreign advisers, whom the parties had brought to Tokyo"
+    ],
+    "answer": 1
+   }
+  ]
+ },
  "Y218.1": {
   "name": "International Relations: The Causes and Nature of the First World War",
   "green": [

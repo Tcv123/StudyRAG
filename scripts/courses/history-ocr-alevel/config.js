@@ -109,6 +109,7 @@ module.exports = {
     ...list('Y214', 'France', ['The Reigns of Louis XVIII and Charles X, 1814–30', 'Louis Philippe and the 1848 Revolution', 'Domestic Policy under Napoleon III', 'Foreign and Imperial Policy, 1848–70']),
     ...list('Y215', 'Italy and Unification', ['Italy, 1789–1847', 'The Revolutions of 1848–49 and their Aftermath', 'The Kingdom of Italy, 1850–61', 'Italy, 1861–96']),
     ...list('Y216', 'USA in the 19th Century', ['Westward Expansion, 1803–c.1890', 'Native Americans', 'Sectional Tension, 1850–61', 'The Civil War, 1861–65']),
+    ...list('Y217', 'Japan', ['Foreign Intrusion and Tokugawa Japan, 1853–68', 'Westernisation and Nationalism in Meiji Japan, 1868–1912', 'Foreign Relations and Overseas Expansion, 1868–1920', 'The Growth of Nationalism, 1920–37']),
     ...list('Y218', 'International Relations', ['The Causes and Nature of the First World War', 'The Paris Peace Conference and the League, 1919–35', 'Dictators and Appeasers, 1929–41', 'The Far East, 1918–41']),
     ...list('Y219', 'Russia', ['The Rule of Nicholas II', 'The 1917 Revolutions', 'The Civil War and Lenin', 'The Rule of Stalin']),
     ...list('Y220', 'Italy', ['Italy, 1896–1915', 'Italy, 1915–25', 'Fascist Domestic Policy, 1925–43', 'Fascist Foreign Policy, 1922–43']),
