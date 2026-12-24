@@ -1,0 +1,25 @@
+g What is a structural barrier to entry? || One that comes from the nature of the industry, such as high start-up costs || One that comes from a firm's actions, such as cutting prices to scare rivals || One that comes from customers, such as asking for more choice in the shops || One that comes from the workers, such as going on strike for higher pay
+r Firms in a perfectly competitive industry are making losses. What happens in the long run? || Some leave, supply falls and price rises until normal profit is made || Some leave, demand falls and price drops until normal profit is made || New firms enter, supply rises and price falls until profit is made || All firms raise their own prices until each covers its costs again
+r A hairdresser in a town earns abnormal profit. Why is this unlikely to last? || New salons can open easily, which takes away some of its customers || The council will take the profit in tax and give it to its rivals || Customers have perfect information about every hairdresser's skill || All salons sell the same product, so it must charge a lower price
+wr 8 Evaluate the view that perfect competition is the best market structure for consumers. || In the long run P = MC and output is at lowest average cost, so it is allocatively and productively efficient; prices are low; but goods are identical, so there is no variety; firms are small and lose economies of scale; with only normal profit there is little research; the assumptions rarely hold; judgement
+c What are the assumptions of perfect competition? ~~ Many buyers and sellers, identical products, perfect information and free entry and exit.
+c Why is a perfectly competitive firm a price taker? ~~ It is too small to affect the market price, and buyers can get the same good elsewhere.
+c Where does a perfectly competitive firm produce in the long run? ~~ Where P = MR = MC = lowest AC, so it makes normal profit.
+c How does a perfectly competitive industry return to normal profit? ~~ Profit attracts new firms, market supply shifts right and price falls.
+c What are the features of monopolistic competition? ~~ Many firms, low barriers to entry and products that are slightly different.
+c What is product differentiation? ~~ Making a product seem different from rivals' by quality, design, service or brand.
+c Why is a monopolistically competitive firm not productively efficient? ~~ In the long run it produces at less than the output with the lowest average cost.
+c Give two examples of monopolistic competition. ~~ Hairdressers and restaurants.
+c What is a behavioural barrier to entry? ~~ An action by a firm to keep others out, such as limit pricing or heavy advertising.
+c What does contestability depend on? ~~ How easy it is to enter and leave the market, more than on how many firms there are.
+c How can a regulator make a market more contestable? ~~ By removing licences, stopping unfair pricing or making customers able to switch easily.
+c What does advertising do to a firm's demand curve? ~~ It shifts it to the right and may make it less elastic.
+c What is the shut-down point in the short run? ~~ Where price only just covers average variable cost.
+c Why is perfect competition useful if it is rare? ~~ It gives a standard against which real markets can be judged.
+c Is monopolistic competition allocatively efficient? ~~ No. Price is above marginal cost.
+c What is one benefit of monopolistic competition to consumers? ~~ They have a wide choice of different products.
+c Why can firms leave a perfectly competitive market easily? ~~ There are no sunk costs or other barriers to exit.
+c What is a homogeneous product? ~~ One that is identical whichever firm sells it.
+c What happens in the short run if a competitive firm earns abnormal profit? ~~ New firms are attracted into the industry.
+c What is limit pricing? ~~ Setting a price low enough to make entry unprofitable for new firms.
+c What is meant by brand loyalty as a barrier? ~~ Customers stay with a known brand, so a new firm finds it hard to win sales.

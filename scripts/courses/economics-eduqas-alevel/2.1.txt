@@ -1,0 +1,11 @@
+p 6 Explain how a rise in investment could lead to a larger rise in national income. || Investment is an injection; firms that build machines gain income; they pay workers and suppliers; these people spend part of their extra income; this becomes income for others, and so on; the process slows as some income leaks into saving, tax and imports at each stage
+c When is national income in equilibrium in the circular flow? ~~ When injections equal withdrawals.
+c Why do income, output and expenditure have the same value? ~~ What firms produce is bought by someone, and that spending becomes income for those who made it.
+c What happens to national income if injections are greater than withdrawals? ~~ It rises until withdrawals have grown to match injections.
+c What are the main influences on consumption? ~~ Income, wealth, interest rates, confidence, taxes and access to credit.
+c What are the main influences on investment? ~~ Expected profit, interest rates, business confidence, taxes and spare capacity.
+c Why does a fall in the interest rate raise consumption? ~~ Borrowing is cheaper, saving pays less and people with loans have more to spend.
+c What is net exports? ~~ Exports minus imports (X − M).
+c Why does the AD curve slope downwards? ~~ A higher price level cuts real wealth, raises interest rates and makes exports less competitive.
+c What makes the multiplier smaller? ~~ A larger share of extra income going to saving, tax and imports.
+c Name one cause of a rightward shift in AD from abroad. ~~ Faster growth in countries that buy our exports.

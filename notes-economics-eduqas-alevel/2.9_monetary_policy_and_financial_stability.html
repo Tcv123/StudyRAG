@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.9 — Monetary Policy and Financial Stability</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.9 Monetary Policy and Financial Stability</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Macroeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain the work of the Bank of England, how interest rates and quantitative easing affect the economy, and why financial stability matters. You do not need detailed measures of the money supply or detailed financial regulation.</p>
+
+<div class="definition">
+    <strong>Monetary policy</strong> — The use of interest rates and the supply of money and credit to influence the economy.
+</div>
+
+<h2>1. The Bank of England</h2>
+
+<ul>
+    <li>It aims for <strong>monetary stability</strong>: low and steady inflation.</li>
+    <li>It aims for <strong>financial stability</strong>: a banking system that people can trust.</li>
+    <li>It is <strong>lender of last resort</strong>. It lends to sound banks that cannot get cash in a crisis.</li>
+    <li>It also supports the government's other aims, such as growth and jobs.</li>
+</ul>
+
+<h3>The inflation target</h3>
+
+<p>The target is <strong>2%</strong> on the CPI. It is <strong>symmetric</strong>, so inflation that is too <strong>low</strong> is treated as seriously as inflation that is too high. If inflation is more than 1 percentage point away from the target, the Governor must write a letter to the Chancellor to explain.</p>
+
+<p>The <strong>Monetary Policy Committee</strong> normally meets eight times a year to set Bank Rate.</p>
+
+<h3>The Transmission Mechanism of Monetary Policy</h3>
+<p>How a change in the Bank Rate affects the economy:</p>
+
+<div class="diagram-box">
+<svg viewBox="0 0 480 250" width="480" height="250">
+  
+  <rect x="10" y="95" width="90" height="50" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="2"/>
+  <text x="55" y="115" text-anchor="middle" font-size="10" fill="#1a1a2e" font-weight="600">Bank Rate</text>
+  <text x="55" y="130" text-anchor="middle" font-size="10" fill="#1a1a2e" font-weight="600">changes</text>
+
+  <rect x="120" y="20" width="95" height="45" rx="6" fill="#fef7e0" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="167" y="38" text-anchor="middle" font-size="9" fill="#1a1a2e">Market interest</text>
+  <text x="167" y="52" text-anchor="middle" font-size="9" fill="#1a1a2e">rates (mortgages,</text>
+  <text x="167" y="64" text-anchor="middle" font-size="9" fill="#1a1a2e">loans, savings)</text>
+
+  <rect x="120" y="80" width="95" height="35" rx="6" fill="#fef7e0" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="167" y="100" text-anchor="middle" font-size="9" fill="#1a1a2e">Asset prices</text>
+  <text x="167" y="112" text-anchor="middle" font-size="9" fill="#1a1a2e">(housing, shares)</text>
+
+  <rect x="120" y="130" width="95" height="35" rx="6" fill="#fef7e0" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="167" y="150" text-anchor="middle" font-size="9" fill="#1a1a2e">Exchange rate</text>
+
+  <rect x="120" y="178" width="95" height="40" rx="6" fill="#fef7e0" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="167" y="196" text-anchor="middle" font-size="9" fill="#1a1a2e">Confidence and</text>
+  <text x="167" y="210" text-anchor="middle" font-size="9" fill="#1a1a2e">expectations</text>
+
+  <rect x="240" y="75" width="85" height="50" rx="6" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="282" y="97" text-anchor="middle" font-size="10" fill="#1a1a2e" font-weight="600">C, I, and</text>
+  <text x="282" y="112" text-anchor="middle" font-size="10" fill="#1a1a2e" font-weight="600">(X-M)</text>
+
+  <rect x="345" y="75" width="55" height="50" rx="6" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="372" y="103" text-anchor="middle" font-size="10" fill="#1a1a2e" font-weight="600">AD</text>
+
+  <rect x="415" y="70" width="60" height="60" rx="6" fill="#faf5ff" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="445" y="93" text-anchor="middle" font-size="9" fill="#1a1a2e" font-weight="600">Inflation,</text>
+  <text x="445" y="107" text-anchor="middle" font-size="9" fill="#1a1a2e" font-weight="600">Output,</text>
+  <text x="445" y="121" text-anchor="middle" font-size="9" fill="#1a1a2e" font-weight="600">Employment</text>
+
+  
+  <line x1="100" y1="110" x2="118" y2="50" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <line x1="100" y1="115" x2="118" y2="97" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <line x1="100" y1="125" x2="118" y2="145" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <line x1="100" y1="130" x2="118" y2="193" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <line x1="215" y1="45" x2="240" y2="88" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <line x1="215" y1="97" x2="238" y2="98" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <line x1="215" y1="147" x2="240" y2="110" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <line x1="215" y1="195" x2="240" y2="115" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <line x1="325" y1="100" x2="343" y2="100" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <line x1="400" y1="100" x2="413" y2="100" stroke="#666" stroke-width="1.5" marker-end="url(#arr5)"/>
+</svg>
+<p class="diagram-caption">The transmission mechanism: Bank Rate changes feed through multiple channels to affect AD, output, employment and inflation. Time lag: typically 18-24 months for full effect on inflation.</p>
+</div>
+
+<p><strong>How a rise in Bank Rate reduces inflation:</strong></p>
+<ul>
+  <li><strong>Saving and borrowing:</strong> Higher rates increase the return on saving and the cost of borrowing. Consumers reduce spending (especially on durables bought on credit). Mortgage payments rise, reducing disposable income.</li>
+  <li><strong>Investment:</strong> Higher cost of borrowing and higher opportunity cost of using retained profits. Firms invest less.</li>
+  <li><strong>Asset prices:</strong> Higher rates tend to reduce house prices and share prices, reducing the wealth effect on consumption.</li>
+  <li><strong>Exchange rate:</strong> Higher rates attract hot money flows, appreciating the currency. This makes exports more expensive and imports cheaper, reducing net exports and reducing imported inflation.</li>
+  <li><strong>Expectations:</strong> A rate rise signals that the central bank is serious about controlling inflation, helping to anchor expectations.</li>
+</ul>
+
+<h3>How a rise in interest rates works</h3>
+
+<table>
+    <tr><th>Step</th><th>Effect</th></tr>
+    <tr><td><strong>Borrowing</strong></td><td>Loans cost more, so firms and people borrow less</td></tr>
+    <tr><td><strong>Saving</strong></td><td>Saving pays more, so people spend less</td></tr>
+    <tr><td><strong>Mortgages</strong></td><td>Many owners pay more and have less to spend</td></tr>
+    <tr><td><strong>House and share prices</strong></td><td>Fall, so people feel poorer</td></tr>
+    <tr><td><strong>Exchange rate</strong></td><td>Rises, as money flows in from abroad</td></tr>
+    <tr><td><strong>Net exports</strong></td><td>Fall, as exports are dearer and imports cheaper</td></tr>
+</table>
+
+<p>All of these move <strong>AD to the left</strong>, so inflation falls. Cheaper imports also cut firms' costs. The full effect takes up to about <strong>two years</strong>.</p>
+
+<h3>What the Bank looks at</h3>
+
+<p>Growth, unemployment, wages, spare capacity, house prices, the exchange rate, world commodity prices, confidence, and what people <strong>expect</strong> inflation to be.</p>
+
+<h3>How effective are interest rates?</h3>
+
+<ul>
+    <li>They can be changed quickly and often.</li>
+    <li><strong>But</strong> they may not work when <strong>confidence</strong> is low. Firms do not borrow if they expect no sales.</li>
+    <li>Rates cannot be cut far below zero.</li>
+    <li>They affect people unequally: borrowers and savers want opposite things.</li>
+    <li>They do little about <strong>cost-push</strong> inflation from abroad.</li>
+    <li>Many people have fixed-rate mortgages, so the effect is delayed.</li>
+</ul>
+
+<h3>Quantitative Easing (QE)</h3>
+<div class="definition">
+<strong>Quantitative Easing (QE)</strong> is an unconventional monetary policy used when interest rates are at or near zero (the "zero lower bound") and conventional rate cuts are no longer possible. The central bank creates new electronic money to purchase financial assets (mainly government bonds) from commercial banks and other financial institutions.
+</div>
+
+<h4>How QE Works</h4>
+<ol>
+<li>Bank of England creates new money electronically.</li>
+<li>Uses this money to buy government bonds from banks/pension funds.</li>
+<li>This injects money into the banking system, increasing banks' reserves.</li>
+<li>Banks should lend more, increasing the money supply and reducing interest rates on loans.</li>
+<li>Bond prices rise (increased demand), pushing bond yields (long-term interest rates) down.</li>
+<li>Asset prices (shares, property) rise, creating a positive wealth effect.</li>
+<li>Lower long-term rates and wealth effects should boost consumption and investment — increasing AD.</li>
+</ol>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: Bank of England QE — 2009 to 2021</strong><br>
+The Bank of England launched QE in March 2009 during the financial crisis, initially purchasing £200 billion of assets. By 2021, total QE had reached £895 billion — more than a third of UK GDP. QE successfully lowered long-term interest rates and supported asset prices, preventing a deeper recession. However, it was criticised for: (1) widening wealth inequality — those who owned assets (houses, shares) saw their wealth increase, while those without assets were left behind; (2) limited impact on bank lending to the real economy (banks rebuilt balance sheets rather than lending); (3) creating asset price bubbles; (4) difficulty unwinding QE without disrupting markets. The Bank began reversing QE ("quantitative tightening") in 2022, but postponed its first active bond sales until November 2022 because of the gilt market turmoil that followed the Truss government's mini-budget — during which it temporarily bought gilts to restore stability.
+</div>
+
+<h3>Risks and reversal</h3>
+
+<ul>
+    <li>Extra money may cause <strong>inflation</strong> later.</li>
+    <li>It raises share and house prices, which helps those who already own them.</li>
+    <li>Banks may hold on to the money and not lend it.</li>
+    <li>To <strong>reverse</strong> QE, the Bank sells bonds or lets them end without buying more. This may push up interest rates.</li>
+</ul>
+
+<h3>Direct action in banking</h3>
+
+<p>When banks will not lend, the central bank can offer them <strong>cheap funds</strong> if they lend more to firms and households. <strong>Funding for lending</strong> in 2012 was an example. It aims at the real problem, but banks may still lend mainly for houses and not to small firms.</p>
+
+<h2>2. Financial stability</h2>
+
+<p>The UK's financial sector is very large compared with its economy. London is a world centre for banking and insurance.</p>
+
+<table>
+    <tr><th>Benefits</th><th>Dangers</th></tr>
+    <tr><td>Jobs, tax revenue and export earnings</td><td>Problems in banks spread to the whole economy</td></tr>
+    <tr><td>Lends to firms and home buyers</td><td>Taxpayers may have to rescue banks</td></tr>
+    <tr><td>Helps people to save and share risk</td><td>Skilled workers are drawn away from other industries</td></tr>
+    <tr><td></td><td>Growth is centred on one region</td></tr>
+</table>
+
+<h3>How an asset bubble forms</h3>
+
+<div class="definition">
+    <strong>Asset bubble</strong> — Prices of assets such as houses or shares rise far above their real value.
+</div>
+
+<ol>
+    <li>Low interest rates and easy credit make it cheap to borrow.</li>
+    <li>Prices rise, and people expect them to <strong>keep</strong> rising.</li>
+    <li>More people borrow to buy, and this pushes prices up again.</li>
+    <li>Something breaks confidence, and people rush to sell.</li>
+    <li>Prices <strong>crash</strong>. Borrowers owe more than their asset is worth.</li>
+    <li>Banks lose money and stop lending. Spending and investment fall.</li>
+</ol>
+
+<h3>The crisis of 2007 to 2008</h3>
+
+<ul>
+    <li>US banks lent to people who were unlikely to repay.</li>
+    <li>These loans were bundled together and sold around the world as if they were safe.</li>
+    <li>When house prices fell, nobody knew <strong>which banks</strong> had bad loans, so banks stopped lending to each other.</li>
+    <li>In the UK, Northern Rock failed, and the state had to rescue RBS and Lloyds.</li>
+    <li>A deep <strong>recession</strong> followed.</li>
+</ul>
+
+<h3>Why is regulation needed?</h3>
+
+<ul>
+    <li>One bank's failure can bring down <strong>others</strong>.</li>
+    <li><strong>Moral hazard:</strong> banks may take too much risk if they expect to be rescued.</li>
+    <li>Customers have less <strong>information</strong> than banks do.</li>
+</ul>
+
+<p>Rules can make banks hold more <strong>capital</strong> and <strong>cash</strong>, test them against a crisis, and separate everyday banking from risky trading. But too many rules can reduce lending or drive firms to other countries.</p>
+
+<div class="exam-tip">Use the 2007 to 2008 crisis as <strong>evidence</strong>, but link each fact to the question. A long story of the crisis earns few marks.</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,51 @@
+g What does the short-run Phillips curve show? || Lower unemployment goes with higher inflation || Lower unemployment goes with lower inflation || Higher growth goes with higher unemployment || Higher prices go with higher unemployment
+g What does NAIRU stand for? || Non-accelerating inflation rate of unemployment || National average income and real unemployment || Natural annual inflation rate used by the UK || Net adjusted index of real unemployment
+g Which of these is a main macroeconomic objective? || Low and stable inflation || A high exchange rate || Equal wages for all || No imported goods
+g What does the long-run Phillips curve look like in the neo-classical view? || A vertical line || A horizontal line || A line sloping downwards || A U-shaped curve
+g What are inflationary expectations? || What people think future inflation will be || What the inflation rate was last year || What the Bank says inflation should be || What prices would be without any tax
+g What is a policy conflict? || Meeting one aim makes another harder to meet || Two political parties disagree about spending || Two countries set different rates of interest || A policy takes too long to have any effect
+g What is meant by sustainable growth? || Growth that can continue without harming the future || Growth that is as fast as possible in the next year || Growth that comes only from new factories || Growth that leaves prices completely unchanged
+g Where does the long-run Phillips curve cut the unemployment axis? || At the natural rate of unemployment || At zero unemployment || At the highest rate ever recorded || At the current rate of inflation
+g If unemployment is very low, why may wages rise quickly? || Firms compete for the few workers available || Workers are willing to accept lower pay || Firms have fewer goods to sell to buyers || The government pays the wages of new workers
+g What is the usual inflation target set for the Bank of England? || 2% || 0% || 5% || 10%
+g Which policy is most likely to lower the natural rate of unemployment? || Training workers in new skills || Raising interest rates sharply || Printing more bank notes || Raising taxes on incomes
+g What did A.W. Phillips study? || UK wages and unemployment || US exports and imports || UK taxes and spending || World oil prices and growth
+g Which two aims may clash when spending grows fast? || Low unemployment and low inflation || Low unemployment and high growth || High growth and high tax income || Low inflation and a strong currency
+a Unemployment falls from 6% to 4% and inflation rises from 2% to 5%, with no change in expectations. How is this shown? || A movement along the short-run Phillips curve || A shift of the short-run Phillips curve || A shift of the long-run Phillips curve || A movement along the long-run curve
+a Workers now expect 5% inflation and not 2%. What happens to the short-run Phillips curve? || It shifts up, so inflation is higher at each rate of unemployment || It shifts down, so inflation is lower at each rate of unemployment || It becomes horizontal, so unemployment no longer affects prices || It stays the same, as expectations affect only output and trade
+a A boom pulls in imports. Which objective is most at risk? || A balanced current account || Low unemployment || Economic growth || Higher tax revenue
+wg 2 State two main macroeconomic objectives of a government. || Any two: low inflation; low unemployment, sustainable growth or a balanced current account
+wg 2 Define the natural rate of unemployment. || The rate when the labour market is in long-run equilibrium; at this rate inflation does not speed up
+wg 2 State what the short-run Phillips curve suggests. || There is a trade-off; lower unemployment means higher inflation
+p 5 Explain, using a diagram, the trade-off shown by the short-run Phillips curve. || Correct axes: inflation and unemployment; curve slopes downwards; when AD rises, firms need more workers; wages rise faster, which pushes up prices; so unemployment falls and inflation rises
+p 6 Explain why the long-run Phillips curve may be vertical. || AD rises and unemployment falls below the natural rate; wages and prices rise; workers then expect higher inflation; they ask for higher wages, so real wages are as before; firms cut jobs and unemployment returns to the natural rate; only inflation is higher
+p 8 Discuss whether low inflation and low unemployment can be achieved together. || Short-run trade-off; demand-pull pressure near full capacity; but supply-side policies can move the natural rate; a rise in productivity allows both; low expected inflation helps; UK had both for years before 2008; supply shocks can make both worse; judgement
+p 4 Explain one way in which economic growth may conflict with another macroeconomic objective. || Growth raises incomes; people buy more imports; imports rise faster than exports; the current account worsens
+p 6 Explain the role of expectations in causing inflation. || Workers expect prices to rise; they ask for higher wages; firms' costs rise; firms raise prices; this confirms what was expected; so inflation continues even without a rise in demand
+p 3 State what is meant by the natural rate of unemployment. || The rate at which the labour market is in long-run equilibrium; it includes structural and frictional but not cyclical unemployment; inflation is stable at this rate
+p 9 Evaluate the view that a government should make low inflation its main objective. || Low inflation gives certainty for investment; protects savers and those on fixed incomes; keeps exports competitive; but high interest rates to achieve it can raise unemployment; the social costs of unemployment may be greater; inflation from supply shocks is hard to control; growth pays for services; judgement by circumstances
+p 2 Identify two macroeconomic objectives that may be improved by supply-side policies. || Economic growth; low unemployment, or low inflation, or the current account
+c What are the four main macroeconomic objectives? ~~ Low inflation, low unemployment, sustainable growth and a balanced current account.
+c What is on each axis of a Phillips curve? ~~ Inflation on the vertical axis and unemployment on the horizontal axis.
+c Why does the short-run Phillips curve slope downwards? ~~ When unemployment is low, firms compete for workers, so wages and prices rise faster.
+c What happens if a government keeps unemployment below the natural rate? ~~ Inflation keeps speeding up, as people come to expect higher prices.
+c What can shift the long-run Phillips curve to the left? ~~ Supply-side policies that improve skills, incentives and movement between jobs.
+c What does a supply shock do to the short-run Phillips curve? ~~ It shifts it to the right: inflation and unemployment both rise.
+c How do growth and the environment conflict? ~~ More output can mean more pollution and faster use of resources.
+c How do growth and the current account conflict? ~~ Higher incomes lead to more imports.
+c How may low inflation and growth conflict? ~~ High interest rates used to cut inflation also cut spending and investment.
+c Why might objectives not conflict? ~~ If productive capacity grows, output and jobs can rise without higher inflation.
+c What is a wage–price spiral? ~~ Higher prices lead to higher wage claims, which raise costs and so prices again.
+c How can a central bank lower expected inflation? ~~ By having a clear target and a record of keeping to it.
+c What is stagflation? ~~ High inflation and high unemployment at the same time.
+c What is meant by accelerating inflation? ~~ Inflation that gets higher each year.
+c What do workers do if they expect higher inflation? ~~ They ask for larger pay rises to protect their real wages.
+c Why might the Phillips curve look flat in recent years? ~~ Expected inflation was low and stable, and world competition held prices down.
+c What is one conflict between equality and growth? ~~ High taxes that pay for benefits may reduce the incentive to work.
+c What is a positive demand shock? ~~ A sudden rise in AD, which cuts unemployment and raises inflation in the short run.
+c What does a point to the left of the natural rate show? ~~ Unemployment is below the natural rate, so inflation will speed up.
+c How does expected inflation affect the short-run Phillips curve? ~~ Each rate of expected inflation has its own curve, and a higher one has a higher curve.
+c Why do governments want a balanced current account? ~~ A large deficit must be paid for by borrowing or by selling assets.
+c What does disinflation do to unemployment in the short run? ~~ It tends to raise it, as spending is held back.
+c Why is zero unemployment not a realistic aim? ~~ There are always some people moving between jobs.
+c What is meant by policy priorities? ~~ The objectives that a government puts first when it cannot meet them all.

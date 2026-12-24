@@ -1,0 +1,11 @@
+wr 8 Evaluate whether a large financial sector benefits the UK economy. || Creates well-paid jobs and tax revenue; earns export income; lends to firms and households; but a crisis can harm the whole economy, as in 2008; the cost of rescue falls on taxpayers; draws talent from other industries; growth is centred on London; judgement that it depends on good regulation
+c How does an asset price bubble form? ~~ Buyers expect prices to rise, borrow to buy, push prices up and draw in more buyers.
+c What happens when an asset bubble bursts? ~~ Prices fall fast, borrowers cannot repay, banks lose money and lending dries up.
+c What is meant by a symmetric inflation target? ~~ Inflation below the target is treated as seriously as inflation above it.
+c How does quantitative easing work? ~~ The central bank creates money to buy bonds, which lowers long-term interest rates and raises asset prices.
+c What are the risks of quantitative easing? ~~ Higher inflation later, asset bubbles and more wealth for those who already own assets.
+c How is quantitative easing reversed? ~~ The central bank sells bonds, or lets them mature without buying new ones.
+c What is funding for lending? ~~ The central bank gives banks cheap funds if they lend more to firms and households.
+c How long does a change in interest rates take to work fully? ~~ Up to about two years.
+c Why might a cut in interest rates fail to raise spending? ~~ Confidence may be low, banks may not lend and rates may be near zero already.
+c Why does the financial sector need regulation? ~~ Its failure can harm the whole economy, and banks may take too much risk.

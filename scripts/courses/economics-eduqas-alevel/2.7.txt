@@ -1,0 +1,37 @@
+g What does a current account deficit mean? || More money flows out for trade and income than flows in || The government spends more in a year than it gets in tax || The country has no reserves of any foreign currency left || Banks have lent more money to firms than they hold
+g Why must the balance of payments add up to zero? || A deficit in one part is matched by inflows in another || The government does not allow imports to exceed exports || Every country in the world exports as much as it imports || The central bank changes the figures at the end of the year
+g What is expenditure reduction? || Cutting total demand so that fewer imports are bought || Putting a tax on imports so that home goods are bought || Cutting the price of exports by lowering the currency || Paying firms a subsidy so that they sell more abroad
+g What is expenditure switching? || Moving spending from imports to home-made goods || Cutting total spending on all goods and services || Moving government spending to new hospitals || Changing from cash to card for paying at shops
+g What happens to imports in a boom? || They rise as incomes rise || They fall as incomes rise || They stop until the boom ends || They change only if prices do
+g Which of these would help exports in the long run? || Higher productivity || Higher unit costs || Lower quality goods || Less investment
+g Which of these is an export of a service from the UK? || A French tourist stays in a London hotel || A British family flies on a Spanish airline || A British shop buys shoes made in Italy || A German firm sells cars to a UK garage
+a Export prices rise from 100 to 110 and import prices from 100 to 125. What is the new terms of trade index? || 88 || 114 || 110 || 85
+a A country has a structural current account deficit. What does this suggest? || Its industries are not competitive even in normal times || Its economy is growing faster than usual for one year || Its currency has fallen for a short time during a crisis || Its harvest was poor because of bad weather this year
+r A country borrows from abroad to build modern ports and railways. Why might its current account deficit not be a worry? || The projects may raise exports and income in the future || Money borrowed from abroad never has to be paid back || Imports of machines are not counted in the current account || The deficit will make its currency rise at once
+r A government uses high taxes to cut a current account deficit. What is the main drawback? || Output and jobs fall as well as imports || Exports fall because they become dearer || Imports rise because home goods cost more || The currency falls because investors sell it
+r Which deficit is most likely to correct itself? || One caused by a short boom in consumer spending || One caused by many years of low investment || One caused by the closure of key export industries || One caused by poor skills in the labour force
+r A country puts tariffs on imports to reduce its deficit. Why might the deficit not fall? || Other countries may put tariffs on its exports || Home firms will refuse to sell to local buyers || Tariffs always lead to a fall in the currency || Consumers will buy more of the taxed imports
+r Why might a rise in world oil prices improve Norway's current account but worsen Japan's? || Norway exports oil, while Japan imports it || Norway has a larger population than Japan || Japan has no exports of any other goods || Norway uses the same currency as the oil trade
+wg 2 State two causes of a current account deficit. || Low productivity or high costs at home; a high exchange rate, or fast growth in incomes
+wa 4 Explain how a fall in productivity can worsen the current account. || Lower output per worker raises unit labour costs; exports become dearer; foreign buyers switch to other countries; home consumers buy more imports, so the balance worsens
+c How is the terms of trade index calculated? ~~ Index of export prices ÷ index of import prices × 100.
+c What does it mean if the terms of trade worsen? ~~ Export prices have fallen compared with import prices, so more exports are needed to buy the same imports.
+c What is a structural current account deficit? ~~ One that lasts because the economy is not competitive, whatever the stage of the business cycle.
+c What is a cyclical (temporary) deficit? ~~ One caused by a boom at home or a slump abroad, which may correct itself.
+c How is a current account deficit paid for? ~~ By borrowing from abroad or by selling assets to foreign buyers.
+c What are the dangers of a large deficit? ~~ Growing foreign debt, dependence on foreign lenders and a sudden fall in the currency.
+c Why might a deficit not matter? ~~ It may pay for investment, let people consume more and be easy to finance.
+c What are the drawbacks of a large surplus? ~~ Low living standards at home, inflation or anger from trading partners.
+c How may devaluation correct a deficit? ~~ Exports become cheaper and imports dearer, if demand is elastic enough.
+c How may deflationary policy correct a deficit? ~~ Higher taxes or interest rates cut incomes, so fewer imports are bought.
+c How can supply-side reform correct a deficit? ~~ It raises productivity and quality, so exports become more competitive.
+c Why is protectionism a risky cure for a deficit? ~~ Other countries may retaliate, and home firms may become less efficient.
+c How does a commodity boom affect a country that exports oil? ~~ Export values rise, so its current account improves.
+c What causes a current account surplus? ~~ High productivity, high saving, a low exchange rate or rich natural resources.
+c How does fast growth abroad affect our current account? ~~ Foreign buyers have more income, so our exports rise.
+c What does the balance of payments record? ~~ All payments between one country and the rest of the world.
+c How does loss of manufacturing affect the current account? ~~ More goods must be imported and fewer can be exported.
+c What is primary income? ~~ Income from investments and work abroad, such as profits, interest and wages.
+c Why might strong demand for exports raise the exchange rate? ~~ Foreign buyers need the currency to pay for them.
+g What does the terms of trade compare? || Export prices with import prices || Export volumes with import volumes || Home wages with wages abroad || Tariffs with quotas on imports
+p 8 Evaluate whether a fall in the exchange rate is the best way to correct a current account deficit. || Exports become cheaper abroad and imports become dearer, so people switch to home-made goods; The current account improves if the price elasticities of demand for exports and imports add up to more than 1; In the short run demand is inelastic, so the deficit may get worse before it gets better; Dearer imports of food, fuel and materials raise inflation and may cancel the gain in competitiveness; It does not solve low productivity or poor quality, which supply-side reform can improve over time; A judgement, such as that a lower currency helps for a time but a structural deficit needs supply-side reform

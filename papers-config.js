@@ -33009,6 +33009,20 @@ window.SUBJECTS = [
   {
     name: 'Economics', icon: '📈',
     boards: [
+      // ── Eduqas A-level Economics A520. Print-only: links to the board's own files, no transcribed questions. Every link checked 2026-12-24.
+      { board: 'Eduqas', specCode: 'A520', level: 'alevel',
+        officialPageUrl: 'https://www.eduqas.co.uk/qualifications/economics-asa-level/',
+        papers: [
+          {"id": "economics-eduqas-a520-2025-c1", "year": "June 2025", "paperName": "Component 1 — Economic Principles", "paperCode": "A520U10-1", "totalMarks": 60, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A520U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A520U10-1-ms.pdf"},
+          {"id": "economics-eduqas-a520-2025-c2", "year": "June 2025", "paperName": "Component 2 — Exploring Economic Behaviour", "paperCode": "A520U20-1", "totalMarks": 80, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A520U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A520U20-1-ms.pdf"},
+          {"id": "economics-eduqas-a520-2025-c3", "year": "June 2025", "paperName": "Component 3 — Evaluating Economic Models and Policies", "paperCode": "A520U30-1", "totalMarks": 90, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A520U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S25/S25-A520U30-1-ms.pdf"},
+          {"id": "economics-eduqas-a520-2024-c1", "year": "June 2024", "paperName": "Component 1 — Economic Principles", "paperCode": "A520U10-1", "totalMarks": 60, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A520U10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A520U10-1-ms.pdf"},
+          {"id": "economics-eduqas-a520-2024-c2", "year": "June 2024", "paperName": "Component 2 — Exploring Economic Behaviour", "paperCode": "A520U20-1", "totalMarks": 80, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A520U20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A520U20-1-ms.pdf"},
+          {"id": "economics-eduqas-a520-2024-c3", "year": "June 2024", "paperName": "Component 3 — Evaluating Economic Models and Policies", "paperCode": "A520U30-1", "totalMarks": 90, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A520U30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S24/S24-A520U30-1-ms.pdf"},
+          {"id": "economics-eduqas-a520-2023-c1", "year": "June 2023", "paperName": "Component 1 — Economic Principles", "paperCode": "A520U10-1", "totalMarks": 60, "durationMins": 90, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a520u10-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a520u10-1-ms.pdf"},
+          {"id": "economics-eduqas-a520-2023-c2", "year": "June 2023", "paperName": "Component 2 — Exploring Economic Behaviour", "paperCode": "A520U20-1", "totalMarks": 80, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a520u20-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a520u20-1-ms.pdf"},
+          {"id": "economics-eduqas-a520-2023-c3", "year": "June 2023", "paperName": "Component 3 — Evaluating Economic Models and Policies", "paperCode": "A520U30-1", "totalMarks": 90, "durationMins": 150, "qpUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a520u30-1.pdf", "msUrl": "https://pastpapers.download.wjec.co.uk/S23/s23-a520u30-1-ms.pdf"},
+        ] },
       { board: 'AQA', specCode: '7136',
         officialPageUrl: 'https://www.aqa.org.uk/subjects/economics/a-level/economics-7135-7136/assessment-resources',
         papers: [

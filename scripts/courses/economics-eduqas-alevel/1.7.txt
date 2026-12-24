@@ -1,0 +1,18 @@
+g What is a horizontal merger? || Two firms at the same stage of the same industry join || A firm joins with one of its own suppliers || A firm joins with a shop that sells its goods || Two firms in unrelated industries join together
+g What is forward vertical integration? || A firm joins with one closer to the customer || A firm joins with one of its own suppliers || A firm joins with a rival that makes the same good || A firm joins with one in an unrelated industry
+g What does Pareto efficiency mean? || Nobody can be made better off without making someone worse off || Every person in the country has the same income and wealth || All firms produce at the lowest possible price for the buyer || Every firm in the market earns exactly the same level of profit
+wg 2 State what is meant by productive efficiency. || Output is produced at the lowest possible average cost; shown where marginal cost cuts average cost
+wg 2 State two reasons why a firm may want to grow. || To gain economies of scale; to raise profit or market share, or to spread risk
+wg 2 Define a conglomerate merger. || Two firms join together; they are in unrelated industries
+wa 4 Explain two business objectives other than profit maximisation. || Market share: a firm may cut prices to grow; this may raise profit later; survival: in a recession a firm may aim only to cover its costs; accept also revenue maximisation or social aims
+wr 8 Evaluate whether mergers between large firms benefit consumers. || Economies of scale may lower costs and prices; more profit can pay for research; but less competition may allow higher prices and less choice; diseconomies may arise from different cultures; many mergers fail to cut costs; it depends on how many rivals remain and on regulators; judgement
+c What is internal growth? ~~ Growth from a firm's own sales and investment, without joining another firm.
+c What is backward integration? ~~ A firm joins with one of its suppliers, closer to raw materials.
+c Why might a firm choose vertical integration? ~~ To be sure of supplies or sales, and to keep the profit made at another stage.
+c Why might a merger fail? ~~ The cultures clash, managers lose control, or the expected savings do not appear.
+c What is one drawback of internal growth? ~~ It is slow, and it is limited by the firm's own funds.
+c Where on a diagram is a firm allocatively efficient? ~~ Where price equals marginal cost.
+c Why might a new firm aim for survival? ~~ It has few customers and little money at first, so covering its costs comes before profit.
+c How can the objectives of owners and managers differ? ~~ Owners may want profit, while managers may want sales, status or an easy life.
+c What is a social objective of a firm? ~~ An aim such as helping the community or protecting the environment.
+c Why can large firms spend more on research? ~~ They have more profit and can spread the cost over many sales.

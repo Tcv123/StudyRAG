@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.6 — Costs, Revenues and Profits</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.6 Costs, Revenues and Profits</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Microeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to calculate and draw costs and revenues, explain diminishing returns and economies of scale, and show where profit is maximised.</p>
+
+<h2>1. Product and diminishing returns</h2>
+
+<div class="definition">
+    <strong>Law of diminishing returns</strong> — As more of a variable factor is added to a fixed factor, the extra output will at some point fall.
+</div>
+
+<table>
+    <tr><th>Workers</th><th>Total product</th><th>Average product</th><th>Marginal product</th></tr>
+    <tr><td>1</td><td>10</td><td>10</td><td>10</td></tr>
+    <tr><td>2</td><td>24</td><td>12</td><td>14</td></tr>
+    <tr><td>3</td><td>39</td><td>13</td><td>15</td></tr>
+    <tr><td>4</td><td>48</td><td>12</td><td>9</td></tr>
+    <tr><td>5</td><td>50</td><td>10</td><td>2</td></tr>
+</table>
+
+<ul>
+    <li>Marginal product rises at first, because workers can <strong>specialise</strong>.</li>
+    <li>Diminishing returns start with the <strong>fourth</strong> worker.</li>
+    <li>They may not start at once, and they apply only in the <strong>short run</strong>, when a factor is fixed.</li>
+</ul>
+
+<h3>The link with marginal cost</h3>
+
+<p>If each worker costs the same, a <strong>rise</strong> in marginal product means a <strong>fall</strong> in marginal cost. When marginal product falls, marginal cost rises. That is why the marginal cost curve is shaped like a tick.</p>
+
+<h2>2. Short-Run Costs</h2>
+
+
+<h3>Types of Cost</h3>
+
+<div class="definition">
+<strong>Fixed costs (FC)</strong> — costs that do <em>not</em> vary with the level of output in the short run. They must be paid even if output is zero. Examples: rent, insurance premiums, salaries of permanent staff, depreciation of machinery, business rates.<br><br>
+<strong>Variable costs (VC)</strong> — costs that <em>do</em> vary directly with the level of output. If output is zero, variable costs are zero. Examples: raw materials, energy/electricity for production, hourly wages, packaging.<br><br>
+<strong>Total cost (TC)</strong> = Fixed costs + Variable costs (TC = FC + VC)
+</div>
+
+<h3>Average and Marginal Costs</h3>
+
+<table>
+<tr><th>Cost Measure</th><th>Formula</th><th>What It Tells You</th><th>Shape</th></tr>
+<tr><td><strong>Average Fixed Cost (AFC)</strong></td><td>FC ÷ Q</td><td>Fixed cost per unit of output. Falls continuously as output rises — the fixed cost is "spread" over more units.</td><td>Downward-sloping (asymptotic to x-axis)</td></tr>
+<tr><td><strong>Average Variable Cost (AVC)</strong></td><td>VC ÷ Q</td><td>Variable cost per unit. Falls initially (increasing returns), then rises (diminishing returns).</td><td>U-shaped</td></tr>
+<tr><td><strong>Average Total Cost (AC or ATC)</strong></td><td>TC ÷ Q = AFC + AVC</td><td>Total cost per unit. The gap between AC and AVC equals AFC (which narrows as output rises).</td><td>U-shaped</td></tr>
+<tr><td><strong>Marginal Cost (MC)</strong></td><td>ΔTC ÷ ΔQ</td><td>The additional cost of producing one more unit of output. The most important cost curve for decision-making.</td><td>U-shaped (falls then rises sharply)</td></tr>
+</table>
+
+<h3>Short-Run Cost Curves Diagram</h3>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Short-run cost curves" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec1b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec1d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec1r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec1g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec1o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec1k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec1s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Short-run cost curves</text>
+<path d="M82.9,218.1 L86.6,222.4 L90.2,226.7 L93.9,230.8 L97.5,234.7 L101.2,238.6 L104.8,242.3 L108.5,245.9 L112.1,249.4 L115.8,252.8 L119.4,256 L123.1,259.1 L126.8,262.1 L130.4,265 L134.1,267.7 L137.7,270.3 L141.4,272.8 L145,275.2 L148.7,277.4 L152.3,279.6 L156,281.6 L159.7,283.4 L163.3,285.2 L167,286.8 L170.6,288.3 L174.3,289.7 L177.9,291 L181.6,292.1 L185.2,293.1 L188.9,294 L192.6,294.8 L196.2,295.4 L199.9,295.9 L203.5,296.3 L207.2,296.6 L210.8,296.7 L214.5,296.7 L218.1,296.6 L221.8,296.4 L225.4,296.1 L229.1,295.6 L232.8,295 L236.4,294.3 L240.1,293.4 L243.7,292.5 L247.4,291.4 L251,290.2 L254.7,288.8 L258.3,287.4 L262,285.8 L265.6,284.1 L269.3,282.3 L273,280.3 L276.6,278.2 L280.3,276 L283.9,273.7 L287.6,271.3 L291.2,268.7 L294.9,266 L298.5,263.2 L302.2,260.2 L305.9,257.2 L309.5,254 L313.2,250.7 L316.8,247.2 L320.5,243.7 L324.1,240 L327.8,236.2 L331.4,232.2 L335.1,228.2 L338.8,224 L342.4,219.7 L346.1,215.3 L349.7,210.7 L353.4,206.1 L357,201.3 L360.7,196.4 L364.3,191.3 L368,186.1 L371.6,180.9 L375.3,175.4 L379,169.9 L382.6,164.2 L386.3,158.5 L389.9,152.6 L393.6,146.5 L397.2,140.4 L400.9,134.1 L404.5,127.7 L408.2,121.2 L411.8,114.5 L415.5,107.7 L419.2,100.9 L422.8,93.8 L426.5,86.7 L430.1,79.4 L433.8,72 L437.4,64.5 L441.1,56.9 L444.7,49.1 " fill="none" stroke="#dc2626" stroke-width="3"/><text x="444.1" y="53.6" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">MC</text><path d="M100.1,57.4 L104,78.2 L107.8,95.1 L111.7,109.2 L115.6,121.2 L119.4,131.6 L123.3,140.8 L127.2,148.9 L131.1,156.2 L134.9,162.8 L138.8,168.8 L142.7,174.3 L146.5,179.4 L150.4,184.1 L154.3,188.5 L158.1,192.6 L162,196.4 L165.9,200 L169.8,203.4 L173.6,206.6 L177.5,209.6 L181.4,212.4 L185.2,215.1 L189.1,217.7 L193,220.1 L196.8,222.4 L200.7,224.6 L204.6,226.6 L208.5,228.6 L212.3,230.4 L216.2,232.2 L220.1,233.8 L223.9,235.4 L227.8,236.9 L231.7,238.3 L235.5,239.6 L239.4,240.9 L243.3,242 L247.2,243.1 L251,244.1 L254.9,245.1 L258.8,246 L262.6,246.8 L266.5,247.5 L270.4,248.2 L274.3,248.8 L278.1,249.4 L282,249.9 L285.9,250.3 L289.7,250.7 L293.6,251 L297.5,251.2 L301.3,251.4 L305.2,251.5 L309.1,251.6 L312.9,251.6 L316.8,251.6 L320.7,251.5 L324.6,251.3 L328.4,251.1 L332.3,250.9 L336.2,250.5 L340,250.2 L343.9,249.8 L347.8,249.3 L351.6,248.7 L355.5,248.2 L359.4,247.5 L363.3,246.8 L367.1,246.1 L371,245.3 L374.9,244.5 L378.7,243.6 L382.6,242.6 L386.5,241.6 L390.3,240.6 L394.2,239.5 L398.1,238.3 L402,237.1 L405.8,235.9 L409.7,234.6 L413.6,233.3 L417.4,231.9 L421.3,230.4 L425.2,228.9 L429.1,227.4 L432.9,225.8 L436.8,224.1 L440.7,222.4 L444.5,220.7 L448.4,218.9 L452.3,217.1 L456.1,215.2 L460,213.2 L463.9,211.2 L467.8,209.2 L471.6,207.1 L475.5,205 L479.4,202.8 L483.2,200.6 L487.1,198.3 " fill="none" stroke="#2563eb" stroke-width="3"/><text x="491.4" y="206.8" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">AC</text><path d="M82.9,210 L86.9,212.5 L91,215 L95,217.4 L99.1,219.7 L103.1,222 L107.2,224.2 L111.2,226.4 L115.2,228.6 L119.3,230.7 L123.3,232.7 L127.4,234.7 L131.4,236.6 L135.4,238.5 L139.5,240.4 L143.5,242.2 L147.6,243.9 L151.6,245.6 L155.7,247.2 L159.7,248.8 L163.7,250.3 L167.8,251.8 L171.8,253.3 L175.9,254.6 L179.9,256 L183.9,257.3 L188,258.5 L192,259.7 L196.1,260.8 L200.1,261.9 L204.2,262.9 L208.2,263.9 L212.2,264.8 L216.3,265.7 L220.3,266.6 L224.4,267.3 L228.4,268.1 L232.5,268.7 L236.5,269.4 L240.5,270 L244.6,270.5 L248.6,271 L252.7,271.4 L256.7,271.8 L260.7,272.1 L264.8,272.4 L268.8,272.6 L272.9,272.8 L276.9,272.9 L281,273 L285,273 L289,273 L293.1,272.9 L297.1,272.8 L301.2,272.6 L305.2,272.4 L309.3,272.1 L313.3,271.8 L317.3,271.4 L321.4,271 L325.4,270.5 L329.5,270 L333.5,269.4 L337.5,268.7 L341.6,268.1 L345.6,267.3 L349.7,266.6 L353.7,265.7 L357.8,264.8 L361.8,263.9 L365.8,262.9 L369.9,261.9 L373.9,260.8 L378,259.7 L382,258.5 L386.1,257.3 L390.1,256 L394.1,254.6 L398.2,253.3 L402.2,251.8 L406.3,250.3 L410.3,248.8 L414.3,247.2 L418.4,245.6 L422.4,243.9 L426.5,242.2 L430.5,240.4 L434.6,238.5 L438.6,236.6 L442.6,234.7 L446.7,232.7 L450.7,230.7 L454.8,228.6 L458.8,226.4 L462.8,224.2 L466.9,222 L470.9,219.7 L475,217.4 L479,215 L483.1,212.5 L487.1,210 " fill="none" stroke="#15803d" stroke-width="3"/><text x="491.4" y="218.6" font-size="13" fill="#15803d" text-anchor="start" font-weight="bold">AVC</text><path d="M88.1,58.6 L92.1,107.7 L96,141.8 L100,166.8 L104,185.9 L108,201 L112,213.3 L116,223.4 L120,231.9 L124,239.2 L128,245.4 L132,250.9 L135.9,255.7 L139.9,259.9 L143.9,263.7 L147.9,267.1 L151.9,270.2 L155.9,272.9 L159.9,275.5 L163.9,277.8 L167.9,279.9 L171.9,281.9 L175.8,283.7 L179.8,285.4 L183.8,286.9 L187.8,288.4 L191.8,289.8 L195.8,291 L199.8,292.2 L203.8,293.4 L207.8,294.4 L211.8,295.4 L215.8,296.4 L219.7,297.3 L223.7,298.1 L227.7,298.9 L231.7,299.7 L235.7,300.4 L239.7,301.1 L243.7,301.8 L247.7,302.4 L251.7,303 L255.7,303.6 L259.6,304.2 L263.6,304.7 L267.6,305.2 L271.6,305.7 L275.6,306.2 L279.6,306.6 L283.6,307 L287.6,307.5 L291.6,307.9 L295.6,308.3 L299.6,308.6 L303.5,309 L307.5,309.4 L311.5,309.7 L315.5,310 L319.5,310.4 L323.5,310.7 L327.5,311 L331.5,311.3 L335.5,311.5 L339.5,311.8 L343.4,312.1 L347.4,312.3 L351.4,312.6 L355.4,312.8 L359.4,313.1 L363.4,313.3 L367.4,313.5 L371.4,313.7 L375.4,313.9 L379.4,314.2 L383.3,314.4 L387.3,314.6 L391.3,314.7 L395.3,314.9 L399.3,315.1 L403.3,315.3 L407.3,315.5 L411.3,315.6 L415.3,315.8 L419.3,316 L423.3,316.1 L427.2,316.3 L431.2,316.4 L435.2,316.6 L439.2,316.7 L443.2,316.9 L447.2,317 L451.2,317.1 L455.2,317.3 L459.2,317.4 L463.2,317.5 L467.1,317.7 L471.1,317.8 L475.1,317.9 L479.1,318 L483.1,318.1 L487.1,318.2 " fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="6 4"/><text x="491.4" y="321.4" font-size="13" fill="#b45309" text-anchor="start" font-weight="bold">AFC</text><circle cx="312.1" cy="251.6" r="5" fill="#1a1a2e"/><circle cx="285" cy="273" r="5" fill="#1a1a2e"/><text x="113" y="284.4" font-size="13" fill="#15803d" text-anchor="start">minimum AVC</text><line x1="186.1" y1="281.6" x2="280.7" y2="274.1" stroke="#6b7280" stroke-width="1"/><text x="328" y="234.5" font-size="12" fill="#2563eb" text-anchor="start">minimum AC</text><line x1="312.1" y1="251.6" x2="312.1" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec1k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec1k)"/><text x="515" y="370" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Output (Q)</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Cost (£)</text></g>
+</svg>
+<div class="diagram-caption">Figure 1: Short-run cost curves — MC crosses both AVC and AC at their minimum points. The gap between AC and AVC equals AFC.</div>
+</div>
+
+<h3>Critical Relationships Between Cost Curves</h3>
+<p>These relationships are essential for exam diagrams — get them right every time:</p>
+<ol>
+  <li><strong>MC crosses AC at the minimum point of AC.</strong> When MC < AC, average cost is falling (being pulled down). When MC > AC, average cost is rising (being pulled up). Think of it like exam grades: if your next grade (marginal) is below your average, it pulls your average down.</li>
+  <li><strong>MC crosses AVC at the minimum point of AVC</strong> — same logic applies.</li>
+  <li><strong>AFC falls continuously</strong> — it never turns upward because fixed costs are constant being divided by ever-larger output.</li>
+  <li><strong>The vertical gap between AC and AVC equals AFC</strong> — this gap narrows as output increases (because AFC falls).</li>
+  <li><strong>The U-shape of all curves is caused by diminishing marginal returns.</strong></li>
+</ol>
+
+<div class="case-study">
+<strong class="cs-title">Real-World Example: Why Airlines Sell Cheap Last-Minute Seats</strong><br>
+Airlines have very high fixed costs (aircraft leases, airport fees, crew salaries) and relatively low variable costs per additional passenger (a bit of fuel, a meal). Once a flight is scheduled, the marginal cost of filling an empty seat is very low — perhaps £20-30. This is why airlines sell remaining seats cheaply before departure. As long as the price covers the marginal cost, the airline is better off selling the seat than flying empty. This is the MC pricing principle in action.
+</div>
+
+<h3>Worked example</h3>
+
+<table>
+    <tr><th>Output</th><th>Fixed cost (£)</th><th>Variable cost (£)</th><th>Total cost (£)</th><th>Average cost (£)</th><th>Marginal cost (£)</th></tr>
+    <tr><td>0</td><td>60</td><td>0</td><td>60</td><td></td><td></td></tr>
+    <tr><td>1</td><td>60</td><td>40</td><td>100</td><td>100</td><td>40</td></tr>
+    <tr><td>2</td><td>60</td><td>60</td><td>120</td><td>60</td><td>20</td></tr>
+    <tr><td>3</td><td>60</td><td>90</td><td>150</td><td>50</td><td>30</td></tr>
+    <tr><td>4</td><td>60</td><td>140</td><td>200</td><td>50</td><td>50</td></tr>
+    <tr><td>5</td><td>60</td><td>215</td><td>275</td><td>55</td><td>75</td></tr>
+</table>
+
+<p>Marginal cost equals average cost at <strong>4 units</strong>, close to the lowest point of average cost.</p>
+
+<h2>3. Economies and Diseconomies of Scale</h2>
+
+<div class="definition">
+<strong>Economies of scale</strong> are the cost advantages that a firm gains as it increases its scale of production in the long run. Average costs fall as output increases. This is a <strong>long-run</strong> concept — all factors are variable.
+</div>
+
+<h3>Internal Economies of Scale</h3>
+<p>Cost advantages arising from the growth of the firm itself:</p>
+<table>
+<tr><th>Type</th><th>Explanation</th><th>Example</th></tr>
+<tr><td><strong>Technical</strong></td><td>Larger firms can use more efficient capital-intensive techniques. The cube-square law: doubling dimensions of a container increases volume eightfold but surface area only fourfold.</td><td>Oil tankers, blast furnaces, container ships</td></tr>
+<tr><td><strong>Managerial</strong></td><td>Large firms can employ specialist managers (marketing, HR, finance) who increase efficiency.</td><td>A large firm hiring a specialist procurement manager vs a small owner doing everything</td></tr>
+<tr><td><strong>Purchasing (bulk-buying)</strong></td><td>Large firms buy inputs in bulk at discounted prices due to bargaining power.</td><td>Tesco negotiating lower wholesale prices from suppliers than a corner shop</td></tr>
+<tr><td><strong>Financial</strong></td><td>Large firms can borrow at lower interest rates because they are seen as lower risk by banks.</td><td>Apple issuing bonds at near-government rates vs a small firm paying high interest</td></tr>
+<tr><td><strong>Marketing</strong></td><td>Advertising costs can be spread over a larger output, reducing the marketing cost per unit.</td><td>A national TV advert for a firm selling 10 million units vs 10,000 units</td></tr>
+<tr><td><strong>Risk-bearing</strong></td><td>Large diversified firms can spread risk across multiple products and markets.</td><td>Unilever selling hundreds of brands across many countries</td></tr>
+</table>
+
+<h3>External Economies of Scale</h3>
+<p>Cost advantages arising from the growth of the <strong>industry</strong> (not the individual firm):</p>
+<ul>
+<li><strong>Skilled labour pool:</strong> A concentration of firms attracts specialist workers (e.g. tech workers in Silicon Valley).</li>
+<li><strong>Specialist suppliers:</strong> Supporting industries emerge to serve the cluster (e.g. component manufacturers near car plants).</li>
+<li><strong>Knowledge spillovers:</strong> Ideas and innovation spread between nearby firms through collaboration, staff movement, and networking.</li>
+<li><strong>Infrastructure:</strong> Government may invest in transport and communications to support a growing industry cluster.</li>
+</ul>
+
+<h3>Diseconomies of Scale</h3>
+<div class="definition">
+<strong>Diseconomies of scale</strong> occur when a firm becomes so large that average costs begin to rise as output increases. The LRAC curve slopes upward beyond the minimum efficient scale.
+</div>
+<ul>
+<li><strong>Communication problems:</strong> As firms grow, information must pass through many layers of management, leading to delays, distortion, and miscommunication.</li>
+<li><strong>Coordination difficulties:</strong> Managing a large, complex organisation becomes harder — departments may work at cross-purposes.</li>
+<li><strong>Loss of motivation:</strong> Workers in very large firms may feel alienated, unimportant, leading to lower productivity and higher absenteeism.</li>
+<li><strong>Bureaucracy:</strong> Decision-making slows due to excessive procedures, paperwork, and approval chains.</li>
+</ul>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: Economies of Scale at Walmart</strong><br>
+Walmart is the world's largest retailer by revenue, and its scale generates enormous cost advantages. Purchasing economies are paramount — Walmart's buying power is so large that it can demand the lowest wholesale prices from suppliers (some suppliers derive over 20% of their revenue from Walmart alone, giving Walmart huge bargaining leverage). Technical economies come from automated distribution centres and advanced logistics systems. Financial economies allow Walmart to borrow at very low rates. These combined economies of scale allow Walmart to operate on extremely thin profit margins (around 2-3%) while still generating substantial total profit, undercutting smaller competitors on price.
+</div>
+
+<h3>The Long-Run Average Cost (LRAC) Curve</h3>
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Long-run average cost" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec25b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec25d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec25r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec25g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec25o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec25k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec25s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Long-run average cost</text>
+<path d="M78.6,90.9 L80.1,94.5 L81.7,98.1 L83.2,101.5 L84.8,105 L86.3,108.4 L87.9,111.7 L89.4,115 L91,118.2 L92.5,121.4 L94.1,124.5 L95.6,127.5 L97.2,130.6 L98.7,133.5 L100.3,136.4 L101.8,139.3 L103.4,142.1 L104.9,144.9 L106.5,147.6 L108,150.2 L109.6,152.8 L111.1,155.4 L112.7,157.9 L114.2,160.3 L115.8,162.7 L117.3,165.1 L118.8,167.4 L120.4,169.6 L121.9,171.8 L123.5,173.9 L125,176 L126.6,178.1 L128.1,180 L129.7,182 L131.2,183.8 L132.8,185.7 L134.3,187.4 L135.9,189.2 L137.4,190.8 L139,192.5 L140.5,194 L142.1,195.6 L143.6,197 L145.2,198.4 L146.7,199.8 L148.3,201.1 L149.8,202.4 L151.4,203.6 L152.9,204.7 L154.5,205.8 L156,206.9 L157.5,207.9 L159.1,208.8 L160.6,209.7 L162.2,210.6 L163.7,211.4 L165.3,212.1 L166.8,212.8 L168.4,213.4 L169.9,214 L171.5,214.6 L173,215 L174.6,215.5 L176.1,215.8 L177.7,216.2 L179.2,216.5 L180.8,216.7 L182.3,216.8 L183.9,217 L185.4,217 L187,217.1 L188.5,217 L190.1,216.9 L191.6,216.8 L193.2,216.6 L194.7,216.4 L196.2,216.1 L197.8,215.7 L199.3,215.3 L200.9,214.9 L202.4,214.4 L204,213.8 L205.5,213.2 L207.1,212.6 L208.6,211.9 L210.2,211.1 L211.7,210.3 L213.3,209.4 L214.8,208.5 L216.4,207.6 L217.9,206.6 L219.5,205.5 L221,204.4 L222.6,203.2 L224.1,202 L225.7,200.7 L227.2,199.4 L228.8,198 L230.3,196.6 L231.9,195.1 L233.4,193.5 " fill="none" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 3"/><text x="138.8" y="90.6" font-size="12" fill="#6b7280" text-anchor="start">SRAC₁</text><path d="M199,178.9 L200.7,182.1 L202.4,185.2 L204.2,188.2 L205.9,191.2 L207.6,194.1 L209.3,197 L211,199.7 L212.8,202.4 L214.5,205.1 L216.2,207.7 L217.9,210.2 L219.6,212.7 L221.4,215.1 L223.1,217.4 L224.8,219.6 L226.5,221.9 L228.2,224 L230,226.1 L231.7,228.1 L233.4,230 L235.1,231.9 L236.8,233.7 L238.6,235.5 L240.3,237.2 L242,238.8 L243.7,240.4 L245.4,241.9 L247.2,243.3 L248.9,244.7 L250.6,246 L252.3,247.2 L254,248.4 L255.8,249.5 L257.5,250.6 L259.2,251.6 L260.9,252.5 L262.6,253.4 L264.4,254.2 L266.1,254.9 L267.8,255.6 L269.5,256.2 L271.2,256.7 L273,257.2 L274.7,257.6 L276.4,258 L278.1,258.2 L279.8,258.5 L281.6,258.6 L283.3,258.7 L285,258.8 L286.7,258.7 L288.4,258.6 L290.2,258.5 L291.9,258.2 L293.6,258 L295.3,257.6 L297,257.2 L298.8,256.7 L300.5,256.2 L302.2,255.6 L303.9,254.9 L305.6,254.2 L307.4,253.4 L309.1,252.5 L310.8,251.6 L312.5,250.6 L314.2,249.5 L316,248.4 L317.7,247.2 L319.4,246 L321.1,244.7 L322.8,243.3 L324.6,241.9 L326.3,240.4 L328,238.8 L329.7,237.2 L331.4,235.5 L333.2,233.7 L334.9,231.9 L336.6,230 L338.3,228.1 L340,226.1 L341.8,224 L343.5,221.9 L345.2,219.6 L346.9,217.4 L348.6,215.1 L350.4,212.7 L352.1,210.2 L353.8,207.7 L355.5,205.1 L357.2,202.4 L359,199.7 L360.7,197 L362.4,194.1 L364.1,191.2 L365.8,188.2 L367.6,185.2 L369.3,182.1 L371,178.9 " fill="none" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 3"/><text x="263.5" y="167.5" font-size="12" fill="#6b7280" text-anchor="start">SRAC₂</text><path d="M336.6,193.5 L338.3,195.2 L340,196.9 L341.8,198.5 L343.5,200 L345.2,201.4 L346.9,202.8 L348.6,204.1 L350.4,205.4 L352.1,206.6 L353.8,207.7 L355.5,208.7 L357.2,209.7 L359,210.7 L360.7,211.5 L362.4,212.4 L364.1,213.1 L365.8,213.8 L367.6,214.4 L369.3,214.9 L371,215.4 L372.7,215.9 L374.4,216.2 L376.2,216.5 L377.9,216.7 L379.6,216.9 L381.3,217 L383,217.1 L384.8,217 L386.5,216.9 L388.2,216.8 L389.9,216.6 L391.6,216.3 L393.4,216 L395.1,215.6 L396.8,215.1 L398.5,214.6 L400.2,214 L402,213.3 L403.7,212.6 L405.4,211.8 L407.1,210.9 L408.8,210 L410.6,209 L412.3,208 L414,206.9 L415.7,205.7 L417.4,204.5 L419.2,203.2 L420.9,201.8 L422.6,200.4 L424.3,198.9 L426,197.3 L427.8,195.7 L429.5,194 L431.2,192.3 L432.9,190.5 L434.6,188.6 L436.4,186.7 L438.1,184.7 L439.8,182.6 L441.5,180.5 L443.2,178.3 L445,176 L446.7,173.7 L448.4,171.3 L450.1,168.9 L451.8,166.4 L453.6,163.8 L455.3,161.1 L457,158.4 L458.7,155.7 L460.4,152.8 L462.2,149.9 L463.9,147 L465.6,144 L467.3,140.9 L469,137.7 L470.8,134.5 L472.5,131.2 L474.2,127.9 L475.9,124.5 L477.6,121 L479.4,117.5 L481.1,113.9 L482.8,110.2 L484.5,106.5 L486.2,102.7 L488,98.8 L489.7,94.9 L491.4,90.9 L493.1,86.9 L494.8,82.8 L496.6,78.6 L498.3,74.4 L500,70.1 L501.7,65.7 L503.4,61.3 L505.2,56.8 L506.9,52.2 L508.6,47.6 " fill="none" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 3"/><text x="396.8" y="113.4" font-size="12" fill="#6b7280" text-anchor="start">SRAC₃</text><path d="M78.6,127.4 L82.7,132.6 L86.9,137.7 L91,142.7 L95.1,147.6 L99.2,152.4 L103.4,157 L107.5,161.6 L111.6,166.1 L115.8,170.4 L119.9,174.7 L124,178.9 L128.1,182.9 L132.3,186.8 L136.4,190.7 L140.5,194.4 L144.6,198 L148.8,201.5 L152.9,205 L157,208.3 L161.2,211.5 L165.3,214.6 L169.4,217.6 L173.5,220.5 L177.7,223.2 L181.8,225.9 L185.9,228.5 L190.1,231 L194.2,233.3 L198.3,235.6 L202.4,237.7 L206.6,239.8 L210.7,241.7 L214.8,243.6 L219,245.3 L223.1,246.9 L227.2,248.5 L231.3,249.9 L235.5,251.2 L239.6,252.4 L243.7,253.5 L247.8,254.5 L252,255.4 L256.1,256.2 L260.2,256.9 L264.4,257.4 L268.5,257.9 L272.6,258.3 L276.7,258.5 L280.9,258.7 L285,258.8 L289.1,258.7 L293.3,258.5 L297.4,258.3 L301.5,257.9 L305.6,257.4 L309.8,256.9 L313.9,256.2 L318,255.4 L322.2,254.5 L326.3,253.5 L330.4,252.4 L334.5,251.2 L338.7,249.9 L342.8,248.5 L346.9,246.9 L351,245.3 L355.2,243.6 L359.3,241.7 L363.4,239.8 L367.6,237.7 L371.7,235.6 L375.8,233.3 L379.9,231 L384.1,228.5 L388.2,225.9 L392.3,223.2 L396.5,220.5 L400.6,217.6 L404.7,214.6 L408.8,211.5 L413,208.3 L417.1,205 L421.2,201.5 L425.4,198 L429.5,194.4 L433.6,190.7 L437.7,186.8 L441.9,182.9 L446,178.9 L450.1,174.7 L454.2,170.4 L458.4,166.1 L462.5,161.6 L466.6,157 L470.8,152.4 L474.9,147.6 L479,142.7 L483.1,137.7 L487.3,132.6 L491.4,127.4 " fill="none" stroke="#2563eb" stroke-width="4"/><text x="495.7" y="133.1" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">LRAC</text><circle cx="285" cy="258.8" r="5" fill="#1a1a2e"/><line x1="285" y1="258.8" x2="285" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="285" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">MES</text><text x="95.8" y="295.8" font-size="13" fill="#15803d" text-anchor="start" font-weight="bold">economies of scale</text><line x1="104.4" y1="312.9" x2="242" y2="312.9" stroke="#15803d" stroke-width="2" marker-end="url(#ec25g)"/><text x="328" y="295.8" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">diseconomies of scale</text><line x1="336.6" y1="312.9" x2="465.6" y2="312.9" stroke="#dc2626" stroke-width="2" marker-end="url(#ec25r)"/><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec25k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec25k)"/><text x="515" y="370" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Output (Q)</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Average cost (£)</text></g>
+</svg>
+<div class="diagram-caption">Figure 5: Long-Run Average Cost curve — an envelope of SRAC curves. MES = Minimum Efficient Scale</div>
+</div>
+
+<h3>Minimum Efficient Scale (MES)</h3>
+<div class="definition">
+<strong>Minimum Efficient Scale (MES)</strong> is the lowest level of output at which all economies of scale have been exploited and LRAC is at its minimum.
+</div>
+<p>The MES is significant because:</p>
+<ul>
+<li>If MES is high relative to market demand, only a few firms can operate efficiently — this creates <strong>natural barriers to entry</strong> and tends towards oligopoly or monopoly.</li>
+<li>If MES is low relative to market demand, many firms can operate efficiently — the market tends towards competition.</li>
+<li>Industries with high MES include: car manufacturing, aircraft production, utilities. Industries with low MES include: hairdressing, restaurants, window cleaning.</li>
+</ul>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: Natural Monopoly in Water Supply</strong><br>
+Water supply has an extremely high MES relative to the market. The fixed costs of building a pipe network are enormous, but the marginal cost of supplying an extra household is very small. It would be highly inefficient to have competing pipe networks running under every street. This makes water supply a natural monopoly — the LRAC curve is still falling over the entire range of market demand, meaning one firm can supply the whole market at lower average cost than two or more firms. This is why water companies (like Thames Water, Severn Trent) are regional monopolies regulated by Ofwat (which the government announced in 2025 will be replaced by a single new water regulator).
+</div>
+
+<h3>How the long-run curve is made</h3>
+
+<p>In the long run a firm can choose any size of factory. Each size has its own short-run average cost curve. The <strong>long-run average cost curve</strong> joins the lowest cost for each level of output.</p>
+
+<h2>4. Revenue</h2>
+
+<h3>Revenue Concepts</h3>
+<div class="equation">Total Revenue (TR) = Price × Quantity = P × Q</div>
+<div class="equation">Average Revenue (AR) = TR / Q = P (the demand curve is the AR curve)</div>
+<div class="equation">Marginal Revenue (MR) = Change in TR / Change in Q (extra revenue from one more unit sold)</div>
+
+<h3>Revenue Curves for a Price Taker (Perfect Competition)</h3>
+<p>In perfect competition, the firm is a <strong>price taker</strong> — it can sell any quantity at the market price. Therefore:</p>
+<ul>
+<li>AR = MR = Price (the demand curve is perfectly elastic — a horizontal line)</li>
+<li>TR rises at a constant rate (straight line through the origin)</li>
+</ul>
+
+<div class="diagram-box">
+<svg width="400" height="320" viewBox="-4 0 443 320">
+  <defs>
+    <marker id="arrR1" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  <line x1="60" y1="270" x2="60" y2="30" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrR1)"/>
+  <line x1="60" y1="270" x2="370" y2="270" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrR1)"/>
+  <text x="15" y="150" font-size="13" fill="#1a1a2e" transform="rotate(-90,15,150)" text-anchor="middle" font-weight="600">Revenue (£)</text>
+  <text x="215" y="300" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="600">Output (Q)</text>
+  
+  <line x1="60" y1="150" x2="350" y2="150" stroke="#1a73e8" stroke-width="3"/>
+  <text x="355" y="148" font-size="13" fill="#1a73e8" font-weight="600">AR = MR = D</text>
+  
+  <text x="48" y="155" font-size="12" fill="#1a1a2e" text-anchor="end">P</text>
+</svg>
+<div class="diagram-caption">Figure 2: Revenue curves for a perfectly competitive (price-taking) firm</div>
+</div>
+
+<h3>Revenue Curves for a Price Maker (Monopoly / Imperfect Competition)</h3>
+<p>A firm with market power faces a <strong>downward-sloping demand curve</strong>. To sell more, it must lower its price. Therefore:</p>
+<ul>
+<li>AR (demand curve) slopes downward</li>
+<li>MR lies below AR and falls twice as fast (for a linear demand curve, MR has the same intercept but twice the gradient)</li>
+<li>TR rises at first (while MR > 0), reaches a maximum (where MR = 0), then falls (when MR < 0)</li>
+</ul>
+
+<div class="diagram-box">
+<svg width="400" height="360" viewBox="0 0 400 360">
+  <defs>
+    <marker id="arrR2" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  <line x1="60" y1="310" x2="60" y2="30" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrR2)"/>
+  <line x1="60" y1="310" x2="380" y2="310" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrR2)"/>
+  <text x="15" y="170" font-size="13" fill="#1a1a2e" transform="rotate(-90,15,170)" text-anchor="middle" font-weight="600">Revenue (£)</text>
+  <text x="220" y="345" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="600">Output (Q)</text>
+  
+  <line x1="80" y1="60" x2="350" y2="290" stroke="#1a73e8" stroke-width="3"/>
+  <text x="355" y="288" font-size="13" fill="#1a73e8" font-weight="600">AR = D</text>
+  
+  <line x1="80" y1="60" x2="210" y2="290" stroke="#dc2626" stroke-width="3"/>
+  <text x="215" y="290" font-size="13" fill="#dc2626" font-weight="600">MR</text>
+  
+  <line x1="210" y1="290" x2="210" y2="310" stroke="#dc2626" stroke-width="1" stroke-dasharray="4,4"/>
+</svg>
+<div class="diagram-caption">Figure 3: AR and MR curves for a price-making firm — MR falls twice as fast as AR</div>
+</div>
+
+<h2>5. Profit</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Accounting profit</strong></td><td>Revenue − money costs</td></tr>
+    <tr><td><strong>Economic profit</strong></td><td>Revenue − all costs, <strong>including opportunity cost</strong></td></tr>
+    <tr><td><strong>Normal profit</strong></td><td>Just enough to keep the firm in this use. Economic profit is zero.</td></tr>
+    <tr><td><strong>Abnormal profit</strong></td><td>Anything above normal profit</td></tr>
+</table>
+
+<p><strong>Example.</strong> A baker earns £70,000 in a year and pays £40,000 in costs. In another job they could earn £25,000.</p>
+
+<ul>
+    <li>Accounting profit = £30,000</li>
+    <li>Economic (abnormal) profit = 30,000 − 25,000 = <strong>£5,000</strong></li>
+</ul>
+
+<h2>6. Profit Maximisation (MC = MR)</h2>
+
+<div class="definition">
+<strong>Profit maximisation</strong> occurs at the output level where <strong>MC = MR</strong> (and MC is rising through MR, or MC cuts MR from below). At this point, the cost of producing one more unit exactly equals the revenue gained from selling it &mdash; there is no further profit to be made from additional output.
+</div>
+
+<p><strong>Why MC = MR?</strong></p>
+<ul>
+  <li>If MR &gt; MC: producing one more unit adds more to revenue than to cost &rarr; profit increases &rarr; the firm should expand output</li>
+  <li>If MR &lt; MC: producing one more unit adds more to cost than to revenue &rarr; profit decreases &rarr; the firm should reduce output</li>
+  <li>Only at MR = MC is there no incentive to change output &rarr; profit is maximised</li>
+</ul>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profit maximisation at MC = MR" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec11b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec11d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec11r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec11g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec11o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec11k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec11s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Profit maximisation at MC = MR</text>
+<rect x="70" y="173.3" width="215.0" height="76.9" fill="#86efac" opacity="0.55"/><line x1="70" y1="73.5" x2="487.1" y2="267" stroke="#15803d" stroke-width="3"/><text x="491.4" y="264.2" font-size="13" fill="#15803d" text-anchor="start" font-weight="bold">AR = D</text><line x1="70" y1="73.5" x2="345.2" y2="328.9" stroke="#b45309" stroke-width="3"/><text x="315.1" y="321.4" font-size="13" fill="#b45309" text-anchor="end" font-weight="bold">MR</text><path d="M104.4,241.9 L107.8,245.3 L111.3,248.6 L114.7,251.8 L118.2,254.9 L121.6,257.8 L125,260.7 L128.5,263.5 L131.9,266.1 L135.4,268.6 L138.8,271.1 L142.2,273.4 L145.7,275.6 L149.1,277.7 L152.6,279.7 L156,281.6 L159.4,283.3 L162.9,285 L166.3,286.5 L169.8,288 L173.2,289.3 L176.6,290.5 L180.1,291.6 L183.5,292.6 L187,293.5 L190.4,294.3 L193.8,295 L197.3,295.6 L200.7,296 L204.2,296.4 L207.6,296.6 L211,296.7 L214.5,296.7 L217.9,296.7 L221.4,296.5 L224.8,296.1 L228.2,295.7 L231.7,295.2 L235.1,294.6 L238.6,293.8 L242,292.9 L245.4,292 L248.9,290.9 L252.3,289.7 L255.8,288.4 L259.2,287 L262.6,285.5 L266.1,283.9 L269.5,282.2 L273,280.3 L276.4,278.4 L279.8,276.3 L283.3,274.1 L286.7,271.8 L290.2,269.5 L293.6,267 L297,264.3 L300.5,261.6 L303.9,258.8 L307.4,255.9 L310.8,252.8 L314.2,249.7 L317.7,246.4 L321.1,243 L324.6,239.5 L328,236 L331.4,232.2 L334.9,228.4 L338.3,224.5 L341.8,220.5 L345.2,216.3 L348.6,212.1 L352.1,207.7 L355.5,203.3 L359,198.7 L362.4,194 L365.8,189.2 L369.3,184.3 L372.7,179.3 L376.2,174.2 L379.6,168.9 L383,163.6 L386.5,158.1 L389.9,152.6 L393.4,146.9 L396.8,141.1 L400.2,135.2 L403.7,129.2 L407.1,123.1 L410.6,116.9 L414,110.5 L417.4,104.1 L420.9,97.6 L424.3,90.9 L427.8,84.1 L431.2,77.3 L434.6,70.3 L438.1,63.2 L441.5,56 L445,48.7 " fill="none" stroke="#dc2626" stroke-width="3"/><text x="444.1" y="53.6" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">MC</text><path d="M100.1,57.4 L104,78.2 L107.8,95.1 L111.7,109.2 L115.6,121.2 L119.4,131.6 L123.3,140.8 L127.2,148.9 L131.1,156.2 L134.9,162.8 L138.8,168.8 L142.7,174.3 L146.5,179.4 L150.4,184.1 L154.3,188.5 L158.1,192.6 L162,196.4 L165.9,200 L169.8,203.4 L173.6,206.6 L177.5,209.6 L181.4,212.4 L185.2,215.1 L189.1,217.7 L193,220.1 L196.8,222.4 L200.7,224.6 L204.6,226.6 L208.5,228.6 L212.3,230.4 L216.2,232.2 L220.1,233.8 L223.9,235.4 L227.8,236.9 L231.7,238.3 L235.5,239.6 L239.4,240.9 L243.3,242 L247.2,243.1 L251,244.1 L254.9,245.1 L258.8,246 L262.6,246.8 L266.5,247.5 L270.4,248.2 L274.3,248.8 L278.1,249.4 L282,249.9 L285.9,250.3 L289.7,250.7 L293.6,251 L297.5,251.2 L301.3,251.4 L305.2,251.5 L309.1,251.6 L312.9,251.6 L316.8,251.6 L320.7,251.5 L324.6,251.3 L328.4,251.1 L332.3,250.9 L336.2,250.5 L340,250.2 L343.9,249.8 L347.8,249.3 L351.6,248.7 L355.5,248.2 L359.4,247.5 L363.3,246.8 L367.1,246.1 L371,245.3 L374.9,244.5 L378.7,243.6 L382.6,242.6 L386.5,241.6 L390.3,240.6 L394.2,239.5 L398.1,238.3 L402,237.1 L405.8,235.9 L409.7,234.6 L413.6,233.3 L417.4,231.9 L421.3,230.4 L425.2,228.9 L429.1,227.4 L432.9,225.8 L436.8,224.1 L440.7,222.4 L444.5,220.7 L448.4,218.9 L452.3,217.1 L456.1,215.2 L460,213.2 L463.9,211.2 L467.8,209.2 L471.6,207.1 L475.5,205 L479.4,202.8 L483.2,200.6 L487.1,198.3 " fill="none" stroke="#2563eb" stroke-width="3"/><text x="491.4" y="206.8" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">ATC</text><line x1="285" y1="250.2" x2="285" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="285" y1="250.2" x2="70" y2="250.2" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="285" y1="173.3" x2="285" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="70" y1="173.3" x2="285" y2="173.3" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><circle cx="285" cy="173.3" r="5" fill="#15803d"/><circle cx="285" cy="273" r="5" fill="#1a1a2e"/><circle cx="285" cy="250.2" r="5" fill="#2563eb"/><text x="62" y="178.3" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">P*</text><text x="62" y="255.2" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">ATC</text><text x="285" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Q*</text><text x="104.4" y="216" font-size="13" fill="#1a1a2e" text-anchor="start" font-weight="bold">supernormal profit</text><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec11k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec11k)"/><text x="515" y="370" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Output (Q)</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Cost / revenue (£)</text></g>
+</svg>
+<p class="diagram-caption">Profit maximisation at MC = MR. The firm produces Q* and charges P* (read from the AR curve). Supernormal profit = (P* &minus; ATC) &times; Q*, shown by the shaded rectangle.</p>
+</div>
+
+<p><strong>Criticisms of the profit maximisation assumption:</strong></p>
+<ul>
+  <li>Firms may lack the <strong>perfect information</strong> needed to identify the MC = MR point precisely</li>
+  <li>The <strong>principal-agent problem</strong> means managers may not pursue profit maximisation</li>
+  <li>Firms may prioritise <strong>long-run growth</strong> over short-run profit (e.g. Amazon ran losses for years to build market share)</li>
+  <li>In practice, firms often use <strong>cost-plus pricing</strong> (mark-up on average cost) rather than marginal analysis</li>
+</ul>
+
+<div class="exam-tip">When you draw a profit diagram, find <strong>MR = MC</strong> first. Go down to output, then up to AR for the price and to AC for the cost. The profit is the rectangle between them.</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.10 — Competition Policy and Privatisation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.10 Competition Policy and Privatisation</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Microeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain why governments want competition, what regulators do, and evaluate privatisation. You do not need to know competition law in detail.</p>
+
+<div class="definition">
+    <strong>Competition policy</strong> — Government action to increase competition and to stop firms from using market power against consumers.
+</div>
+
+<h2>1. Why are governments concerned?</h2>
+
+<p>A firm with market power may:</p>
+
+<ul>
+    <li>charge a <strong>higher price</strong> and produce <strong>less</strong></li>
+    <li>offer poor <strong>quality</strong> and little <strong>choice</strong></li>
+    <li>have no reason to cut its <strong>costs</strong></li>
+    <li>make it hard for <strong>new firms</strong> to enter.</li>
+</ul>
+
+<p>This is a form of market failure, because price is above marginal cost and there is a <strong>welfare loss</strong>.</p>
+
+<h2>2. What competition policy does</h2>
+
+<table>
+    <tr><th>Target</th><th>Action</th></tr>
+    <tr><td><strong>Mergers</strong></td><td>Study them, and block them or set conditions if competition would fall too much</td></tr>
+    <tr><td><strong>Cartels</strong></td><td>Investigate and fine firms that agree prices or share out customers</td></tr>
+    <tr><td><strong>Abuse of power</strong></td><td>Stop dominant firms from using predatory prices or unfair contracts</td></tr>
+    <tr><td><strong>Lack of competition</strong></td><td>Remove barriers and make it easier for customers to switch</td></tr>
+</table>
+
+<p>In the UK, the <strong>Competition and Markets Authority</strong> (CMA) does much of this work.</p>
+
+<p><strong>Example.</strong> Two of a country's four largest supermarkets want to merge. The authority would ask:</p>
+
+<ol>
+    <li>How high would the <strong>concentration ratio</strong> be?</li>
+    <li>In which towns would there be only one large shop?</li>
+    <li>Would lower costs be <strong>passed on</strong> to shoppers?</li>
+    <li>Could <strong>new firms</strong> enter?</li>
+</ol>
+
+<p>It might allow the merger only if some shops are sold to a rival.</p>
+
+<h2>3. Regulators</h2>
+
+<p>Some industries, such as water and energy networks, are <strong>natural monopolies</strong>. Competition is not practical, so a regulator protects consumers. Examples are <strong>Ofgem</strong> (energy), <strong>Ofwat</strong> (water) and <strong>Ofcom</strong> (communications).</p>
+
+<p>A regulator can:</p>
+
+<ul>
+    <li>set a <strong>price cap</strong>, often linked to inflation</li>
+    <li>set standards for <strong>quality</strong> and fine firms that miss them</li>
+    <li>open parts of the industry to <strong>new firms</strong>.</li>
+</ul>
+
+<h3>How a price cap works</h3>
+
+<p>If inflation is 3% and the cap is "inflation minus 1%", the firm may raise its price by 2%.</p>
+
+<ul>
+    <li>The real price <strong>falls</strong>, so consumers gain.</li>
+    <li>If the firm cuts its costs by more than this, it <strong>keeps</strong> the extra profit. So it has a reason to be efficient.</li>
+</ul>
+
+<h3>Problems for regulators</h3>
+
+<ul>
+    <li>The firm <strong>knows more</strong> about its costs than the regulator does.</li>
+    <li>A cap that is <strong>too loose</strong> allows abnormal profit. One that is <strong>too tight</strong> leads to too little investment.</li>
+    <li>Regulators may become too friendly with the industry. This is called <strong>regulatory capture</strong>.</li>
+    <li>Rules cost money to make and enforce.</li>
+</ul>
+
+<h2>4. Is competition always desirable?</h2>
+
+<table>
+    <tr><th>For more competition</th><th>Against</th></tr>
+    <tr><td>Lower prices and more choice</td><td>Small firms may lose economies of scale</td></tr>
+    <tr><td>Pressure to cut costs</td><td>Two networks may waste resources</td></tr>
+    <tr><td>Firms must meet consumers' wants</td><td>Low profit may mean less research</td></tr>
+    <tr><td>Resources move to better uses</td><td>Large firms may be needed to compete abroad</td></tr>
+</table>
+
+<p><strong>Contestability</strong> may matter more than the number of firms. One firm that fears new rivals may behave better than four firms that collude.</p>
+
+<h2>5. Privatisation</h2>
+
+<div class="definition">
+    <strong>Privatisation</strong> — Moving a business or activity from the state to private owners.
+</div>
+
+<p>It has several forms:</p>
+
+<ul>
+    <li><strong>selling</strong> a state-owned business, often as shares</li>
+    <li><strong>deregulation:</strong> ending a state monopoly so that private firms can compete</li>
+    <li><strong>contracting out:</strong> paying private firms to run a public service, such as school meals</li>
+    <li><strong>competitive tendering:</strong> firms bid, and the best offer wins the contract</li>
+    <li><strong>joint projects:</strong> private firms build a road or hospital with the state.</li>
+</ul>
+
+<p>UK examples are telecoms, gas, electricity, water, railways and the Royal Mail.</p>
+
+<h3>Possible effects</h3>
+
+<table>
+    <tr><th>Area</th><th>Possible benefit</th><th>Possible problem</th></tr>
+    <tr><td><strong>Efficiency</strong></td><td>Profit gives owners a reason to cut costs</td><td>A private monopoly may be just as lazy</td></tr>
+    <tr><td><strong>Prices</strong></td><td>Competition can lower them, as with telephones</td><td>Without competition they may rise</td></tr>
+    <tr><td><strong>Investment</strong></td><td>Firms can raise money from investors</td><td>Owners may take profit and not invest</td></tr>
+    <tr><td><strong>Jobs</strong></td><td>New firms may create jobs</td><td>Many jobs may be cut</td></tr>
+    <tr><td><strong>Government budget</strong></td><td>A large sum from the sale</td><td>Future profits are lost, and the price may be too low</td></tr>
+    <tr><td><strong>Service</strong></td><td>Firms respond to customers</td><td>Services that lose money may close</td></tr>
+</table>
+
+<div class="exam-tip">The key question is whether privatisation brings <strong>real competition</strong>. Telecoms did well because new firms could enter. Water did not get competition, because each region has only one network.</div>
+
+<h2>6. The case for renationalisation</h2>
+
+<p><strong>For</strong></p>
+
+<ul>
+    <li>A natural monopoly can be run for the <strong>public</strong>, not for profit.</li>
+    <li>Prices can be set to help poorer people.</li>
+    <li>Profits can be used to <strong>invest</strong>.</li>
+    <li>Planning is easier, for example for a whole railway.</li>
+</ul>
+
+<p><strong>Against</strong></p>
+
+<ul>
+    <li>The state must <strong>pay</strong> for the business, which adds to its debt.</li>
+    <li>Managers may have little reason to cut costs.</li>
+    <li>Decisions may be made for <strong>political</strong> reasons.</li>
+    <li>Taxpayers must cover any losses.</li>
+</ul>
+
+<h2>7. Sample answer</h2>
+
+<p><strong>Question:</strong> Evaluate the view that privatisation always benefits consumers. (8 marks)</p>
+
+<ul>
+    <li>Private owners want profit, so they cut costs and may cut prices. In telecoms, rival firms brought cheaper calls and new services.</li>
+    <li><strong>However,</strong> consumers gain only if there is competition. A water firm has no rivals, so without a price cap it could charge more.</li>
+    <li>Firms may also cut services that lose money, such as buses to small villages.</li>
+    <li>A strong regulator can reduce these problems, but it knows less than the firm.</li>
+    <li><strong>Overall,</strong> privatisation does not always benefit consumers. It is most likely to do so when the market is contestable or the regulator is effective.</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.10 — Exchange Rates</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.10 Exchange Rates</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Macroeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain how floating exchange rates are set, why they change, how governments manage them, and evaluate the effects. The <strong>Marshall–Lerner condition</strong> is required.</p>
+
+<div class="definition">
+    <strong>Exchange rate</strong> — The price of one currency in terms of another.
+</div>
+
+<h2>1. How a floating rate is set</h2>
+
+<table>
+    <tr><th>Demand for pounds comes from</th><th>Supply of pounds comes from</th></tr>
+    <tr><td>Foreigners buying UK <strong>exports</strong></td><td>UK residents buying <strong>imports</strong></td></tr>
+    <tr><td>Foreign <strong>investment</strong> flowing into the UK</td><td>UK investment flowing <strong>abroad</strong></td></tr>
+    <tr><td>Speculators who expect the pound to <strong>rise</strong></td><td>Speculators who expect it to <strong>fall</strong></td></tr>
+</table>
+
+<ul>
+    <li>The vertical axis shows the price of £1 in another currency, such as dollars.</li>
+    <li><strong>Appreciation:</strong> a floating currency rises in value.</li>
+    <li><strong>Depreciation:</strong> a floating currency falls in value.</li>
+</ul>
+
+<p><strong>Example.</strong> £1 rises from $1.20 to $1.32. The pound has appreciated by 0.12 ÷ 1.20 × 100 = <strong>10%</strong>. A £50 export now costs an American $66 and not $60.</p>
+
+<h2>2. Why do exchange rates change?</h2>
+
+<table>
+    <tr><th>Cause</th><th>Effect on the pound</th></tr>
+    <tr><td>UK <strong>interest rates</strong> rise compared with other countries</td><td>Rises: investors move money into the UK</td></tr>
+    <tr><td><strong>Quantitative easing</strong> in the UK</td><td>Tends to fall: lower interest rates and more pounds</td></tr>
+    <tr><td><strong>Exports</strong> grow faster than imports</td><td>Rises</td></tr>
+    <tr><td><strong>Confidence</strong> in the UK economy falls</td><td>Falls</td></tr>
+    <tr><td>A world crisis makes investors want a <strong>safe haven</strong></td><td>Safe currencies, such as the US dollar and Swiss franc, rise</td></tr>
+    <tr><td><strong>Speculators</strong> expect a fall</td><td>Falls, as they sell</td></tr>
+</table>
+
+<div class="exam-tip">Draw the diagram with "price of £ in $" on the vertical axis. If UK residents buy more imports, the <strong>supply</strong> of pounds shifts right. It is not the demand.</div>
+
+<h2>3. Managed floats</h2>
+
+<div class="definition">
+    <strong>Managed (dirty) float</strong> — Market forces set the rate, but the authorities step in at times to influence it.
+</div>
+
+<p><strong>To raise the currency,</strong> a central bank can:</p>
+
+<ul>
+    <li><strong>buy</strong> its own currency with its foreign reserves</li>
+    <li>raise <strong>interest rates</strong>.</li>
+</ul>
+
+<p><strong>To lower it,</strong> the bank can sell its own currency or cut interest rates.</p>
+
+<p><strong>Limits:</strong> reserves can run out, and currency markets are far larger than any one central bank. In 1992 the UK spent billions trying to hold up the pound and failed.</p>
+
+<h2>4. Effects of a fall in the exchange rate</h2>
+
+<table>
+    <tr><th>Area</th><th>Effect</th></tr>
+    <tr><td><strong>Exports</strong></td><td>Cheaper abroad, so sales rise</td></tr>
+    <tr><td><strong>Imports</strong></td><td>Dearer, so people buy fewer</td></tr>
+    <tr><td><strong>AD, output and jobs</strong></td><td>Rise, if there is spare capacity</td></tr>
+    <tr><td><strong>Inflation</strong></td><td>Rises: imports cost more (cost-push) and AD is higher (demand-pull)</td></tr>
+    <tr><td><strong>Terms of trade</strong></td><td>Worsen, as import prices rise</td></tr>
+    <tr><td><strong>Households</strong></td><td>Pay more for food, fuel and foreign holidays</td></tr>
+    <tr><td><strong>Firms</strong></td><td>Exporters gain; firms that import materials lose</td></tr>
+</table>
+
+<p>A <strong>rise</strong> in the exchange rate has the opposite effects.</p>
+
+<h2>5. The Marshall–Lerner condition</h2>
+
+<div class="definition">
+    <strong>Marshall–Lerner condition</strong> — A fall in the currency improves the current account only if the price elasticities of demand for exports and imports add up to more than 1 (ignoring the minus signs).
+</div>
+
+<p><strong>Example 1.</strong> Elasticities are 0.7 and 0.6. The sum is 1.3, so a fall in the currency <strong>improves</strong> the current account.</p>
+
+<p><strong>Example 2.</strong> Elasticities are 0.3 and 0.4. The sum is 0.7, so the current account gets <strong>worse</strong>.</p>
+
+<h3>Why does time matter?</h3>
+
+<p>Just after a depreciation, demand is <strong>inelastic</strong>. Contracts have been signed, and people need time to find other suppliers. The import bill rises first, so the current account may get worse before it gets better. This is called the <strong>J-curve</strong>.</p>
+
+<h3>The J-Curve Effect</h3>
+
+<div class="diagram-box">
+<svg width="460" height="380" viewBox="0 0 460 380">
+  <defs>
+    <marker id="arrJ" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#1a1a2e"/></marker>
+  </defs>
+
+  
+  <line x1="70" y1="330" x2="425" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrJ)"/>
+  <line x1="70" y1="330" x2="70" y2="40" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrJ)"/>
+  <text x="245" y="362" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600">Time</text>
+  <text x="16" y="180" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600" transform="rotate(-90,16,180)">Current account balance</text>
+
+  
+  <line x1="70" y1="190" x2="420" y2="190" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="63" y="194" text-anchor="end" font-size="12" fill="#1a1a2e" font-weight="600">0</text>
+  <text x="78" y="168" font-size="10" fill="#16a34a" font-style="italic">Surplus</text>
+  <text x="78" y="216" font-size="10" fill="#dc2626" font-style="italic">Deficit</text>
+
+  
+  <line x1="130" y1="60" x2="130" y2="330" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="130" y="52" text-anchor="middle" font-size="11" fill="#f59e0b" font-weight="bold">Depreciation</text>
+
+  
+  <path d="M 100,190 L 130,190 C 155,228 180,258 205,264 C 240,272 278,240 305,190 C 332,140 372,112 410,95"
+        fill="none" stroke="#2563eb" stroke-width="3"/>
+
+  
+  <circle cx="205" cy="264" r="4" fill="#2563eb"/>
+  <text x="205" y="280" text-anchor="middle" font-size="9" fill="#2563eb">trough</text>
+
+  
+  <circle cx="305" cy="190" r="4" fill="#2563eb"/>
+
+  
+  <text x="205" y="303" text-anchor="middle" font-size="10" fill="#dc2626">Short run: balance worsens — import</text>
+  <text x="205" y="316" text-anchor="middle" font-size="10" fill="#dc2626">prices up, volumes slow to adjust</text>
+
+  <text x="415" y="70" text-anchor="end" font-size="10" fill="#16a34a">Longer run: Marshall–Lerner satisfied,</text>
+  <text x="415" y="83" text-anchor="end" font-size="10" fill="#16a34a">volumes adjust and the balance improves</text>
+</svg>
+<div class="diagram-caption">Figure 3: The J-curve. Immediately after a depreciation the current account balance deteriorates; once export and import volumes respond, the balance improves and may move into surplus. The path traced out resembles the letter J.</div>
+</div>
+
+<h4>Why the J-curve happens</h4>
+<ol>
+  <li><strong>Immediately after the depreciation</strong>, prices change but volumes do not. Import prices in sterling rise straight away, while export and import contracts are already fixed in volume terms.</li>
+  <li><strong>The import bill therefore rises</strong> and the current account worsens. In effect, short-run elasticities are low, so the Marshall–Lerner condition is <em>not</em> met in the short run.</li>
+  <li><strong>Over time, buyers respond.</strong> Foreign customers switch to now-cheaper UK exports, UK consumers and firms substitute away from dearer imports, and UK firms invest in capacity to meet the new export demand.</li>
+  <li><strong>Elasticities rise with time</strong>, the Marshall–Lerner condition is satisfied, and the balance improves — producing the characteristic J shape.</li>
+</ol>
+
+<div class="exam-tip">
+Always link the J-curve back to the Marshall–Lerner condition explicitly — the J-curve <em>is</em> the time path of elasticities. And note the evaluation: the J-curve assumes the improvement eventually arrives. If the economy is supply-constrained, if imports are necessities with no substitutes (energy, food, components), or if the depreciation triggers a wage–price spiral, the upward arm of the J may never materialise.
+</div>
+
+<h2>6. The exchange rate index</h2>
+
+<p>A currency may rise against one currency and fall against another. The <strong>exchange rate index</strong> measures its average value against a <strong>basket</strong> of currencies. Each has a weight that shows how much trade there is with that country.</p>
+
+<h2>7. Should a government keep its currency low or high?</h2>
+
+<table>
+    <tr><th></th><th>Deliberately low</th><th>Deliberately high</th></tr>
+    <tr><td><strong>Gains</strong></td><td>Exports, output and jobs grow</td><td>Imports are cheap and inflation is low; firms must become efficient</td></tr>
+    <tr><td><strong>Losses</strong></td><td>Inflation; lower living standards; other countries may retaliate</td><td>Exporters lose sales and jobs; the current account worsens</td></tr>
+</table>
+
+<p>China was accused for many years of keeping its currency low to help its exporters.</p>
+
+<p><strong>Judgement:</strong> a low rate can help an economy with spare capacity and price-sensitive exports. It cannot take the place of better productivity in the long run.</p>
+
+</div>
+</body>
+</html>

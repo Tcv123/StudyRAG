@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.5 — How Free Markets Allocate Resources</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.5 How Free Markets Allocate Resources</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Microeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain how prices and profit move resources between uses, how markets are linked, and which assumptions the free market model depends on.</p>
+
+<div class="definition">
+    <strong>Allocation of resources</strong> — How land, labour, capital and enterprise are shared between different uses.
+</div>
+
+<h2>1. The Price Mechanism</h2>
+
+<div class="definition">
+<strong>The price mechanism</strong> is the means by which decisions of consumers and producers interact to determine the allocation of resources in a market economy through the forces of supply and demand.
+</div>
+
+<h3>Three Functions of the Price Mechanism</h3>
+<table>
+<tr><th>Function</th><th>Explanation</th><th>Example</th></tr>
+<tr><td><strong>Signalling</strong></td><td>Prices convey information to buyers and sellers. Rising prices signal growing scarcity or rising demand; falling prices signal surplus or falling demand.</td><td>Rising house prices signal high demand and limited supply in a region.</td></tr>
+<tr><td><strong>Incentive</strong></td><td>Price changes create incentives for economic agents to change behaviour. High prices incentivise producers to supply more and consumers to buy less.</td><td>High oil prices incentivise investment in renewable energy.</td></tr>
+<tr><td><strong>Rationing</strong></td><td>Prices ration scarce resources. When supply is limited, prices rise, excluding those unable or unwilling to pay, allocating goods to those who value them most (in monetary terms).</td><td>Concert tickets for popular artists rise in price, rationing seats to those willing to pay most.</td></tr>
+</table>
+
+<h3>Adam Smith and the Invisible Hand</h3>
+<p>Adam Smith argued that individuals pursuing their own self-interest are led, as if by an "invisible hand," to promote the good of society. Producers seeking profit produce what consumers want. Consumers seeking value buy at the lowest prices. Competition ensures efficient allocation without central planning.</p>
+
+<h2>2. An example of the price mechanism at work</h2>
+
+<p>More people want to eat plant-based food.</p>
+
+<ol>
+    <li><strong>Demand</strong> for it rises, and so does its <strong>price</strong>.</li>
+    <li>The higher price <strong>signals</strong> to firms that consumers want more.</li>
+    <li>Higher profit gives firms an <strong>incentive</strong> to produce more.</li>
+    <li>For a time, the higher price <strong>rations</strong> what there is.</li>
+    <li>Firms move land, workers and machines out of other goods.</li>
+    <li><strong>Supply</strong> rises, and price falls back towards its earlier level.</li>
+</ol>
+
+<p>No government planned this. Millions of separate choices led to it.</p>
+
+<h2>3. The role of profit</h2>
+
+<ul>
+    <li><strong>Abnormal profit</strong> attracts new firms and more resources.</li>
+    <li><strong>Losses</strong> drive resources out to better uses.</li>
+    <li>Profit pays for investment and new ideas, and rewards risk.</li>
+</ul>
+
+<div class="exam-tip">Profit is a <strong>signal</strong> as well as a reward. Say what it leads other firms to do.</div>
+
+<h2>4. How markets are linked</h2>
+
+<table>
+    <tr><th>Link</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Joint demand</strong></td><td>Two goods are used together</td><td>Printers and ink</td></tr>
+    <tr><td><strong>Competitive demand</strong></td><td>One good can replace another</td><td>Tea and coffee</td></tr>
+    <tr><td><strong>Derived demand</strong></td><td>Demand comes from demand for something else</td><td>Steel for cars</td></tr>
+    <tr><td><strong>Composite demand</strong></td><td>A good has several uses</td><td>Milk for cheese, butter and drinking</td></tr>
+    <tr><td><strong>Joint supply</strong></td><td>Making one good also makes another</td><td>Beef and leather</td></tr>
+    <tr><td><strong>Competitive supply</strong></td><td>Resources can be used for one good or another</td><td>Wheat or barley on the same field</td></tr>
+</table>
+
+<h3>Product and factor markets</h3>
+
+<div class="definition">
+    <strong>Factor market</strong> — A market where factors of production, such as labour, are bought and sold.
+</div>
+
+<p>The two are linked. A rise in demand for houses:</p>
+
+<ol>
+    <li>raises the price of houses</li>
+    <li>raises the demand for bricklayers, because it is a <strong>derived</strong> demand</li>
+    <li>raises bricklayers' wages</li>
+    <li>raises the cost of repairs and other building work</li>
+    <li>attracts more people to train as bricklayers.</li>
+</ol>
+
+<h2>5. The assumptions of free markets</h2>
+
+<table>
+    <tr><th>Assumption</th><th>Why it matters</th><th>What often happens</th></tr>
+    <tr><td><strong>Many buyers and sellers</strong></td><td>Nobody can set the price</td><td>A few large firms dominate</td></tr>
+    <tr><td><strong>Perfect information</strong></td><td>People can choose the best option</td><td>Buyers do not know quality or future costs</td></tr>
+    <tr><td><strong>Rational choices</strong></td><td>Consumers and firms aim for the best result</td><td>Habit, advertising and emotion play a part</td></tr>
+    <tr><td><strong>Free movement of resources</strong></td><td>Resources can go where they are wanted</td><td>Workers lack skills or cannot move</td></tr>
+    <tr><td><strong>No external effects</strong></td><td>Prices show all costs and benefits</td><td>Pollution harms others</td></tr>
+</table>
+
+<h3>Do people act rationally?</h3>
+
+<ul>
+    <li>They may <strong>not have time</strong> to compare every product.</li>
+    <li>They may follow <strong>habit</strong> or copy others.</li>
+    <li>They may prefer pleasure <strong>now</strong> to a larger benefit later, such as saving for old age.</li>
+    <li>They may care about <strong>fairness</strong> and other people.</li>
+</ul>
+
+<p>The model may still predict well for a large group, even if some people do not fit it.</p>
+
+<h2>6. Free, planned and mixed economies</h2>
+
+<h2>7. Economic Systems</h2>
+
+<h3>Free Market Economy</h3>
+<p>In a <strong>free market economy</strong>, resources are allocated through the price mechanism with minimal government intervention.</p>
+<ul>
+<li>Private ownership of factors of production</li>
+<li>Prices determined by supply and demand</li>
+<li>Consumers are sovereign — their spending decisions signal to producers what to make</li>
+<li>Profit motive drives producers</li>
+<li>Competition between firms drives efficiency and innovation</li>
+</ul>
+<p><strong>Advantages:</strong> Efficient allocation through price signals, incentives for innovation, consumer choice, flexible response to changing conditions.</p>
+<p><strong>Disadvantages:</strong> Market failure (externalities, public goods under-provided), inequality of income/wealth, instability (boom-bust cycles), merit goods under-consumed.</p>
+
+<h3>Command (Planned) Economy</h3>
+<p>In a <strong>command economy</strong>, the government owns the factors of production and makes all allocation decisions centrally.</p>
+<ul>
+<li>State ownership of resources</li>
+<li>Central planning board decides what, how, and for whom to produce</li>
+<li>Prices set by the state rather than markets</li>
+<li>Aims to achieve equitable distribution</li>
+</ul>
+<p><strong>Advantages:</strong> Can reduce inequality, can provide public and merit goods, can avoid wasteful duplication, can plan for long-term objectives.</p>
+<p><strong>Disadvantages:</strong> Information problems (planners cannot know all consumer preferences), lack of incentives (no profit motive), inefficiency and surpluses/shortages, lack of consumer choice, bureaucracy.</p>
+
+<h3>Mixed Economy</h3>
+<p>A <strong>mixed economy</strong> combines elements of both free market and command economies. Most modern economies are mixed. The private sector operates through markets, while the government intervenes to correct market failures, provide public goods, and redistribute income.</p>
+<p>The UK is a mixed economy: most goods are allocated through markets, but the government provides the NHS, education, defence, and welfare, funded through taxation.</p>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: North Korea vs South Korea</strong><br>
+North Korea operates as one of the few remaining command economies. The state controls virtually all production and distribution. South Korea, by contrast, operates a mixed market economy with strong private enterprise. The results are stark: South Korea's GDP per capita is estimated to be roughly 25 times that of North Korea. South Korea is a global technology leader (Samsung, Hyundai), while North Korea suffers from chronic food shortages. This comparison powerfully illustrates the impact of economic systems on living standards.
+</div>
+
+<h2>8. Are free markets the best way to allocate resources?</h2>
+
+<p><strong>For</strong></p>
+
+<ul>
+    <li>They respond quickly to what consumers want.</li>
+    <li>Competition keeps costs and prices low.</li>
+    <li>No costly planning is needed.</li>
+</ul>
+
+<p><strong>Against</strong></p>
+
+<ul>
+    <li>Goods go to those with <strong>money</strong>, not to those with the greatest need.</li>
+    <li><strong>Public goods</strong> are not provided at all.</li>
+    <li><strong>External costs</strong> such as pollution are ignored.</li>
+    <li>Some firms gain <strong>monopoly power</strong>.</li>
+</ul>
+
+<p><strong>Conclusion:</strong> markets work well for most private goods, such as clothes and food. For health, education and the environment there is a stronger case for the government to act.</p>
+
+</div>
+</body>
+</html>

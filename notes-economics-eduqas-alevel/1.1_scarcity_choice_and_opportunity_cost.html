@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.1 — Scarcity, Choice and Opportunity Cost</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 Scarcity, Choice and Opportunity Cost</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Microeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain scarcity, choice and opportunity cost, use production possibility frontiers, and weigh up the advantages and drawbacks of specialisation.</p>
+
+<h2>1. Scarcity, Choice, and Opportunity Cost</h2>
+
+<h3>The Basic Economic Problem</h3>
+
+<div class="definition">
+<strong>Scarcity</strong> exists because resources are finite while human wants are infinite. This creates the basic economic problem: societies cannot produce enough to satisfy everyone&rsquo;s wants, so choices must be made about how to allocate resources.
+</div>
+
+<p>The economic problem applies at every level:</p>
+<ul>
+  <li><strong>Individuals</strong> have limited income and must choose between competing wants (e.g. saving vs. spending).</li>
+  <li><strong>Firms</strong> have limited budgets, labour, and capital and must decide what goods or services to produce.</li>
+  <li><strong>Governments</strong> have limited tax revenue and must prioritise spending across health, education, defence, etc.</li>
+</ul>
+
+<h3>Opportunity Cost</h3>
+
+<div class="definition">
+<strong>Opportunity cost</strong> is the value of the next best alternative foregone when a choice is made. It is the true economic cost of any decision.
+</div>
+
+<p>Opportunity cost is a central concept that runs throughout the entire A-Level course. Every economic decision involves an opportunity cost because choosing one option means sacrificing another.</p>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li>A student choosing to attend university &mdash; the opportunity cost includes the wages they could have earned working full-time for three years, plus the direct cost of tuition.</li>
+  <li>A government spending &pound;50 billion on HS2 &mdash; the opportunity cost is the next best use of that money, such as building hospitals or schools.</li>
+  <li>A firm investing in new machinery &mdash; the opportunity cost is the return from putting that money in a bank or investing in marketing.</li>
+</ul>
+
+<div class="exam-tip">
+Always identify the <em>next best</em> alternative, not just any alternative. Opportunity cost is singular &mdash; it is only the one thing you would have done instead.
+</div>
+
+<h3>What, how and for whom</h3>
+
+<p>Every economy must answer three questions because resources are scarce:</p>
+
+<ul>
+    <li><strong>What</strong> should be produced? More hospitals or more roads?</li>
+    <li><strong>How</strong> should it be produced? With more workers or more machines?</li>
+    <li><strong>For whom</strong> should it be produced? For those who can pay, or for those in need?</li>
+</ul>
+
+<table>
+    <tr><th>Who chooses</th><th>Example of a choice</th><th>Possible opportunity cost</th></tr>
+    <tr><td><strong>Consumer</strong></td><td>Spend £40 on a concert</td><td>A pair of shoes</td></tr>
+    <tr><td><strong>Firm</strong></td><td>Buy a new machine</td><td>Training for staff</td></tr>
+    <tr><td><strong>Government</strong></td><td>Build a railway</td><td>New schools</td></tr>
+</table>
+
+<h2>2. Factors of Production</h2>
+
+<p>There are four factors of production &mdash; the inputs needed to produce goods and services. Each factor earns a return (income) for its owner:</p>
+
+<table>
+<tr><th>Factor</th><th>Definition</th><th>Return (Income)</th><th>Examples</th></tr>
+<tr><td><strong>Land</strong></td><td>All natural resources used in production</td><td>Rent</td><td>Farmland, oil, timber, water, minerals, wind energy</td></tr>
+<tr><td><strong>Labour</strong></td><td>The human effort (physical and mental) used in production</td><td>Wages / Salaries</td><td>Factory workers, teachers, software developers, surgeons</td></tr>
+<tr><td><strong>Capital</strong></td><td>Man-made aids to production (not money itself, but physical and human capital)</td><td>Interest / Profit</td><td>Machinery, factories, tools, computers, vehicles</td></tr>
+<tr><td><strong>Enterprise</strong></td><td>The factor that combines the other three; the entrepreneur takes risks and makes decisions</td><td>Profit</td><td>Business founders, risk-takers who organise production</td></tr>
+</table>
+
+<h4>Physical capital vs. human capital</h4>
+<ul>
+  <li><strong>Physical capital:</strong> tangible assets like machinery, buildings, and equipment.</li>
+  <li><strong>Human capital:</strong> the skills, knowledge, experience, and education embodied in the workforce. Investment in human capital (e.g. training, education) raises labour productivity.</li>
+</ul>
+
+<h3>Free Goods vs. Economic Goods</h3>
+
+<div class="definition">
+<strong>Economic goods</strong> are scarce and have an opportunity cost. Resources must be used to produce them (e.g. a car, a loaf of bread, a haircut).<br><br>
+<strong>Free goods</strong> have no opportunity cost and are not scarce. They exist in unlimited supply (e.g. air, sunlight). In practice, very few goods are truly free &mdash; clean air, for instance, requires resources to maintain.
+</div>
+
+<h2>3. Production Possibility Frontier (PPF)</h2>
+
+<div class="definition">
+<strong>Production Possibility Frontier (PPF)</strong> shows the maximum possible output combinations of two goods that an economy can produce when all resources are fully and efficiently employed, given current technology.
+</div>
+
+<h3>PPF Diagram</h3>
+<div class="diagram-box">
+<svg width="420" height="400" viewBox="0 0 420 400">
+  
+  <line x1="60" y1="340" x2="60" y2="30" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrowhead1)"/>
+  <line x1="60" y1="340" x2="390" y2="340" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrowhead1)"/>
+  <defs>
+    <marker id="arrowhead1" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  
+  <text x="15" y="185" font-size="14" fill="#1a1a2e" transform="rotate(-90,15,185)" text-anchor="middle" font-weight="600">Good Y (Capital goods)</text>
+  <text x="225" y="380" font-size="14" fill="#1a1a2e" text-anchor="middle" font-weight="600">Good X (Consumer goods)</text>
+  
+  <path d="M 60,60 A 280,280 0 0 1 340,340" fill="none" stroke="#1a73e8" stroke-width="3"/>
+  
+  <text x="230" y="175" font-size="14" fill="#1a73e8" font-weight="600">PPF</text>
+  
+  <circle cx="200" cy="100" r="5" fill="#16a34a"/>
+  <rect x="208" y="83" width="70" height="15" fill="white" fill-opacity="0.9" rx="2"/>
+  <text x="210" y="96" font-size="13" fill="#16a34a" font-weight="600">A (efficient)</text>
+  <circle cx="120" cy="250" r="5" fill="#dc2626"/>
+  <text x="130" y="248" font-size="13" fill="#dc2626" font-weight="600">B (inefficient)</text>
+  <circle cx="300" cy="120" r="5" fill="#9333ea"/>
+  <text x="270" y="110" font-size="13" fill="#9333ea" font-weight="600">C (unattainable)</text>
+  
+  <text x="45" y="58" font-size="12" fill="#555" text-anchor="end">Max Y</text>
+  <text x="340" y="360" font-size="12" fill="#555" text-anchor="middle">Max X</text>
+</svg>
+<div class="diagram-caption">Figure 1: Production Possibility Frontier (quarter-circle shape showing increasing opportunity cost)</div>
+</div>
+
+<h3>Key Points on the PPF</h3>
+<ul>
+<li><strong>On the curve (Point A):</strong> Productively efficient — all resources fully employed.</li>
+<li><strong>Inside the curve (Point B):</strong> Inefficient — resources are unemployed or underutilised (e.g. during a recession).</li>
+<li><strong>Outside the curve (Point C):</strong> Currently unattainable — would require more resources or better technology.</li>
+</ul>
+
+<h3>Movements Along vs Shifts of the PPF</h3>
+<p><strong>Movement along</strong> the PPF represents a reallocation of resources from one good to another (illustrates opportunity cost).</p>
+<p><strong>Outward shift</strong> of the PPF represents economic growth — caused by:</p>
+<ul>
+<li>Increase in the quantity of factors of production (e.g. immigration increasing labour supply)</li>
+<li>Improvement in quality of factors (e.g. better education improving labour productivity)</li>
+<li>Technological advancement (e.g. automation increasing output per worker)</li>
+</ul>
+<p><strong>Inward shift</strong> represents a decline in productive capacity — caused by natural disasters, war, emigration, or resource depletion.</p>
+
+<div class="diagram-box">
+<svg width="420" height="400" viewBox="0 0 420 400">
+  <line x1="60" y1="340" x2="60" y2="30" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrowhead2)"/>
+  <line x1="60" y1="340" x2="390" y2="340" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrowhead2)"/>
+  <defs>
+    <marker id="arrowhead2" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  <text x="15" y="185" font-size="14" fill="#1a1a2e" transform="rotate(-90,15,185)" text-anchor="middle" font-weight="600">Good Y</text>
+  <text x="225" y="380" font-size="14" fill="#1a1a2e" text-anchor="middle" font-weight="600">Good X</text>
+  
+  <path d="M 60,80 A 260,260 0 0 1 320,340" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8,4"/>
+  
+  <path d="M 60,50 A 290,290 0 0 1 350,340" fill="none" stroke="#16a34a" stroke-width="3"/>
+  
+  <rect x="152" y="193" width="38" height="16" fill="white" fill-opacity="0.92" rx="2"/>
+  <text x="171" y="205" font-size="12" fill="#94a3b8" text-anchor="middle">PPF₁</text>
+  
+  <rect x="272" y="122" width="38" height="16" fill="white" fill-opacity="0.92" rx="2"/>
+  <text x="291" y="134" font-size="12" fill="#16a34a" font-weight="600" text-anchor="middle">PPF₂</text>
+  
+  <line x1="185" y1="210" x2="225" y2="185" stroke="#16a34a" stroke-width="2" marker-end="url(#greenarrow)"/>
+  <defs>
+    <marker id="greenarrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#16a34a"/>
+    </marker>
+  </defs>
+</svg>
+<div class="diagram-caption">Figure 2: Outward shift of the PPF — representing economic growth</div>
+</div>
+
+<h3>Opportunity Cost and the PPF</h3>
+<p>The concave (bowed-out) shape of the PPF illustrates <strong>increasing opportunity cost</strong>. As an economy produces more of one good, it must give up increasing amounts of the other because resources are not perfectly substitutable between uses.</p>
+<p>A straight-line PPF would indicate <strong>constant opportunity cost</strong> — resources are equally productive in both uses (unrealistic in most cases).</p>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: China's Economic Growth and PPF Shift</strong><br>
+China's rapid industrialisation from the 1980s onwards represents a dramatic outward shift of the PPF. Massive investment in physical capital, a huge expansion of the educated workforce, and technology transfer from foreign firms all contributed. China's real GDP grew at an average of nearly 10% per year for three decades (1980-2010), shifting from a primarily agricultural economy to the world's largest manufacturer.
+</div>
+
+<h3>The shape of the frontier</h3>
+
+<ul>
+    <li>A <strong>concave</strong> curve (bowed outwards) shows <strong>rising</strong> opportunity cost. Factors are not equally good at making both goods, so more and more of one good must be given up.</li>
+    <li>A <strong>straight line</strong> shows <strong>constant</strong> opportunity cost. Factors can be switched perfectly between the two goods.</li>
+</ul>
+
+<p><strong>Example.</strong> An economy can make 100 cars and no trucks, or 80 cars and 10 trucks. The first 10 trucks cost 20 cars, so each truck costs <strong>2 cars</strong>. If the next 10 trucks cost 35 cars, the opportunity cost has risen to 3.5 cars each.</p>
+
+<h3>What shifts the frontier?</h3>
+
+<ul>
+    <li><strong>Outwards:</strong> more workers, better skills, more machines, new technology, new resources.</li>
+    <li><strong>Inwards:</strong> war, natural disaster, loss of skilled workers, resources that run out.</li>
+    <li>If only one industry improves, the frontier <strong>pivots</strong> along that axis.</li>
+</ul>
+
+<p>An outward shift shows a rise in <strong>potential</strong> output. On another diagram, it is the same as a rightward shift of long-run aggregate supply.</p>
+
+<div class="exam-tip">A move from a point <strong>inside</strong> the frontier to a point <strong>on</strong> it is not growth in capacity. It uses resources that were idle.</div>
+
+<h2>4. Specialisation and Division of Labour</h2>
+
+<div class="definition">
+<strong>Specialisation</strong> occurs when individuals, firms, regions, or countries concentrate on producing a limited range of goods or services in which they have a comparative or absolute advantage.<br><br>
+<strong>Division of labour</strong> is a form of specialisation where the production process is broken down into separate tasks, each performed by a different worker.
+</div>
+
+<h3>Advantages of Specialisation and Division of Labour</h3>
+<ul>
+  <li><strong>Higher productivity</strong> &mdash; workers become skilled at their specific task through repetition, increasing output per worker.</li>
+  <li><strong>Time savings</strong> &mdash; workers do not need to switch between tasks or tools, reducing wasted time.</li>
+  <li><strong>Economies of scale</strong> &mdash; specialisation allows firms to produce on a larger scale, reducing average costs.</li>
+  <li><strong>Better use of talent</strong> &mdash; workers can be allocated to tasks that match their skills and abilities.</li>
+  <li><strong>Facilitates innovation</strong> &mdash; workers deeply familiar with a specific process are more likely to find improvements.</li>
+  <li><strong>Enables use of machinery</strong> &mdash; breaking production into simple tasks makes it easier to mechanise and automate.</li>
+</ul>
+
+<h3>Disadvantages of Specialisation and Division of Labour</h3>
+<ul>
+  <li><strong>Worker boredom and demotivation</strong> &mdash; repetitive tasks can reduce job satisfaction and increase absenteeism.</li>
+  <li><strong>Structural unemployment</strong> &mdash; if demand for a product falls, specialised workers may lack transferable skills.</li>
+  <li><strong>Dependency risk</strong> &mdash; if one stage of production fails (e.g. a strike or supply chain disruption), the entire process halts.</li>
+  <li><strong>Loss of flexibility</strong> &mdash; workers trained for one narrow task may struggle to adapt to new production methods.</li>
+  <li><strong>Standardisation</strong> &mdash; mass production may reduce variety and quality compared to craft production.</li>
+</ul>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: Adam Smith and Pin Manufacturing</strong><br>
+Adam Smith famously described a pin factory in <em>The Wealth of Nations</em> (1776). He observed that one untrained worker alone could make perhaps one pin a day, and certainly not 20. However, when the process was divided into 18 distinct operations (drawing wire, straightening, cutting, pointing, grinding, etc.) among 10 workers, they could produce around 48,000 pins per day &mdash; or 4,800 per worker. This dramatic increase in productivity demonstrated the power of division of labour.
+</div>
+
+<h3>Specialisation at Different Levels</h3>
+<ul>
+  <li><strong>Individual specialisation:</strong> a surgeon specialises in heart surgery rather than general practice.</li>
+  <li><strong>Firm specialisation:</strong> Apple designs its own chips but outsources their manufacture to TSMC.</li>
+  <li><strong>Regional specialisation:</strong> Silicon Valley specialises in technology; the City of London in financial services.</li>
+  <li><strong>National specialisation:</strong> Saudi Arabia specialises in oil production; Bangladesh in garment manufacturing. This leads to international trade.</li>
+</ul>
+
+
+
+</div>
+</body>
+</html>

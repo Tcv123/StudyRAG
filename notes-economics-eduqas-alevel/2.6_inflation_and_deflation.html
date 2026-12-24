@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.6 — Inflation and Deflation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.6 Inflation and Deflation</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Macroeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain how inflation is measured, what causes it, what it costs and how to control it. You must also evaluate deflation and the quantity theory of money.</p>
+
+<div class="definition">
+    <strong>Inflation</strong> — A sustained rise in the general price level.
+</div>
+
+<div class="definition">
+    <strong>Deflation</strong> — A sustained fall in the general price level.
+</div>
+
+<div class="definition">
+    <strong>Disinflation</strong> — A fall in the <strong>rate</strong> of inflation. Prices still rise, but more slowly.
+</div>
+
+<h3>Measuring Inflation: CPI and RPI</h3>
+
+<table>
+<tr><th>Feature</th><th>CPI (Consumer Prices Index)</th><th>RPI (Retail Prices Index)</th></tr>
+<tr><td><strong>Used for</strong></td><td>Official UK inflation target (2%), Bank of England monetary policy</td><td>Some pension uprating, student loan interest, some contracts</td></tr>
+<tr><td><strong>Includes mortgage interest payments?</strong></td><td>No</td><td>Yes</td></tr>
+<tr><td><strong>Includes council tax?</strong></td><td>No</td><td>Yes</td></tr>
+<tr><td><strong>Mathematical formula</strong></td><td>Geometric mean (tends to give a lower figure)</td><td>Arithmetic mean (tends to give a higher figure)</td></tr>
+<tr><td><strong>Coverage</strong></td><td>Wider — covers virtually all UK households</td><td>Excludes top 4% earners and pensioners mainly dependent on state benefits</td></tr>
+<tr><td><strong>International comparability</strong></td><td>Yes — harmonised across EU/OECD</td><td>UK-specific only</td></tr>
+<tr><td><strong>Typical difference</strong></td><td colspan="2">RPI is usually about 0.5-1.0 percentage points higher than CPI</td></tr>
+</table>
+
+<p><strong>CPIH</strong> is a newer measure that adds owner-occupier housing costs (OOH) to CPI. It has been the ONS's preferred measure since 2017.</p>
+
+<h3>Making a weighted price index</h3>
+
+<p>Goods that people spend more on have a larger <strong>weight</strong>.</p>
+
+<table>
+    <tr><th>Item</th><th>Weight</th><th>Price change</th></tr>
+    <tr><td>Food</td><td>20</td><td>+10%</td></tr>
+    <tr><td>Housing</td><td>30</td><td>+4%</td></tr>
+    <tr><td>Other</td><td>50</td><td>+2%</td></tr>
+</table>
+
+<ul>
+    <li>Average change = (20 × 10 + 30 × 4 + 50 × 2) ÷ 100 = 420 ÷ 100 = <strong>4.2%</strong></li>
+    <li>If the index was 100, it is now <strong>104.2</strong>.</li>
+</ul>
+
+<p><strong>From one index number to the next:</strong> if the index rises from 120 to 126, inflation is 6 ÷ 120 × 100 = <strong>5%</strong>, not 6%.</p>
+
+<h3>Limitations of CPI</h3>
+<ul>
+  <li><strong>Not representative for individuals:</strong> CPI measures average household spending. A pensioner, a student, and a family of four have very different spending patterns and experience different personal inflation rates.</li>
+  <li><strong>Quality adjustments:</strong> When a product improves in quality (e.g., faster smartphones), price increases partly reflect better quality, not just inflation. Adjusting for this is subjective and imprecise.</li>
+  <li><strong>New products lag:</strong> New goods (e.g., electric scooters, air fryers) are not immediately included in the basket. Their prices may fall rapidly initially, which CPI misses.</li>
+  <li><strong>Excludes housing costs:</strong> CPI does not include owner-occupier housing costs (CPIH adds these) or mortgage interest payments (only RPI includes these) — a major expense for many households.</li>
+  <li><strong>Substitution bias:</strong> When the price of one good rises, consumers switch to cheaper substitutes. CPI may overstate inflation because the basket doesn't update fast enough to reflect this switching.</li>
+  <li><strong>Different inflation for different groups:</strong> Low-income households spend a higher proportion on food and energy. When food and energy prices spike, they face higher effective inflation than the headline CPI suggests.</li>
+</ul>
+
+<div class="case-study">
+<strong class="cs-title">Real-World Example: The 2022-23 Cost-of-Living Crisis</strong><br>
+In 2022, UK CPI inflation hit 11.1% — the highest since 1981. But the experience varied hugely by household. Energy bills rose by 54% in April 2022 and another 27% in October. Food prices rose by over 16%. Low-income households, who spend a higher share of income on energy and food, experienced effective inflation rates of 15%+, while higher-income households (more spending on services, which rose less) experienced perhaps 8-9%. The single CPI figure masked this inequality. This shows why CPI is a limited measure of how inflation affects real people.
+</div>
+
+<h3>Causes of Inflation</h3>
+
+<h4>Demand-Pull Inflation</h4>
+<p>Caused by excess aggregate demand — AD grows faster than aggregate supply. "Too much money chasing too few goods." The AD curve shifts right, pushing up the price level.</p>
+<p><strong>Causes:</strong> Consumer confidence boom, low interest rates, fiscal stimulus, asset price bubbles, rapid credit growth, currency depreciation (boosts export demand).</p>
+
+<h4>Cost-Push Inflation</h4>
+<p>Caused by increases in the costs of production, which reduce aggregate supply. The SRAS curve shifts left, pushing up prices while reducing output (stagflation).</p>
+<p><strong>Causes:</strong> Rising oil/commodity prices, wage increases above productivity, currency depreciation (raises import prices), higher indirect taxes, supply chain disruptions.</p>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An increase in aggregate demand" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec60b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec60d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec60r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec60g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec60o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec60k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec60s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">An increase in aggregate demand</text>
+<line x1="91.5" y1="127.7" x2="448.4" y2="316.9" stroke="#15803d" stroke-width="3"/><text x="452.7" y="314" font-size="12" fill="#15803d" text-anchor="start" font-weight="bold">AD₁</text><line x1="91.5" y1="70.6" x2="448.4" y2="259.9" stroke="#2563eb" stroke-width="3" stroke-dasharray="7 4"/><text x="452.7" y="257" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">AD₂</text><line x1="91.5" y1="295.8" x2="435.5" y2="113.4" stroke="#dc2626" stroke-width="3"/><text x="439.8" y="113.4" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">SRAS</text><line x1="250.1" y1="211.7" x2="250.1" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="250.1" y1="211.7" x2="70" y2="211.7" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><circle cx="250.1" cy="211.7" r="5" fill="#1a1a2e"/><text x="250.1" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Y₁</text><text x="62" y="216.7" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">PL₁</text><line x1="303.8" y1="183.2" x2="303.8" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="303.8" y1="183.2" x2="70" y2="183.2" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><circle cx="303.8" cy="183.2" r="5" fill="#2563eb"/><text x="303.8" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Y₂</text><text x="62" y="188.2" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">PL₂</text><line x1="156" y1="150.4" x2="194.7" y2="130.5" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ec60b)"/><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec60k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec60k)"/><text x="515" y="370" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Real GDP (Y)</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Price level</text></g>
+</svg>
+<div class="diagram-caption">Figure 1: Demand-pull inflation — AD shifts right, raising the price level</div>
+</div>
+
+<h3>The role of expectations</h3>
+
+<p>If people <strong>expect</strong> 5% inflation, workers ask for at least 5% more pay. Firms' costs rise, so they raise prices. Inflation then becomes 5% because people expected it. This is a <strong>wage–price spiral</strong>.</p>
+
+<p>So a central bank that people <strong>trust</strong> can keep inflation low more easily.</p>
+
+<h2>1. The quantity theory of money</h2>
+
+<p><strong>MV = PT</strong></p>
+
+<ul>
+    <li><strong>M:</strong> the money supply</li>
+    <li><strong>V:</strong> the velocity, or how often each pound is spent</li>
+    <li><strong>P:</strong> the price level</li>
+    <li><strong>T:</strong> the number of transactions</li>
+</ul>
+
+<p>If V and T do not change much, a rise in the <strong>money supply</strong> leads to a rise in <strong>prices</strong>.</p>
+
+<table>
+    <tr><th>Support</th><th>Criticism</th></tr>
+    <tr><td>Very fast growth of money has caused hyperinflation, as in Zimbabwe</td><td>V is not stable. In 2009 the money supply grew but banks and people held on to it.</td></tr>
+    <tr><td>Over long periods, money and prices tend to rise together</td><td>T can rise if there is spare capacity</td></tr>
+    <tr><td></td><td>Higher prices may cause people to borrow more, so money may <strong>follow</strong> prices</td></tr>
+</table>
+
+<h2>2. The costs of inflation</h2>
+
+<h3>Consequences of Inflation</h3>
+<ul>
+<li><strong>Reduced purchasing power:</strong> If wages do not rise as fast as prices, real incomes fall.</li>
+<li><strong>Menu costs:</strong> Firms must frequently update prices (reprinting menus, reprogramming systems).</li>
+<li><strong>Shoe-leather costs:</strong> People make more frequent trips to banks/ATMs to minimise cash holdings that lose value.</li>
+<li><strong>Redistribution:</strong> Borrowers gain (repay in devalued money), savers lose (real value of savings falls), those on fixed incomes lose.</li>
+<li><strong>Uncertainty:</strong> High/unpredictable inflation makes investment and planning difficult, reducing economic efficiency.</li>
+<li><strong>International competitiveness:</strong> If UK inflation exceeds trading partners', exports become less competitive (worsening the current account).</li>
+<li><strong>Fiscal drag:</strong> If tax thresholds are not inflation-adjusted, more people are pulled into higher tax bands.</li>
+</ul>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: UK Inflation Surge 2021-2023</strong><br>
+UK CPI inflation rose from 0.7% in early 2021 to a peak of 11.1% in October 2022 — the highest in 41 years. This was driven by a combination of: cost-push factors (global energy price surge after Russia's invasion of Ukraine, supply chain disruptions from COVID), demand-pull factors (post-lockdown consumer spending, fiscal stimulus), and imported inflation (sterling depreciation). The Bank of England responded by raising interest rates from 0.1% to 5.25% by August 2023. The episode illustrated how supply shocks and demand pressures can combine to create persistent inflation, and the difficulty of using monetary policy to address cost-push inflation without damaging growth.
+</div>
+
+<h3>What decides how harmful it is?</h3>
+
+<ul>
+    <li><strong>How high?</strong> 2% does little harm. 200% destroys trust in money.</li>
+    <li><strong>What caused it?</strong> Demand-pull inflation often comes with growth. Cost-push inflation comes with <strong>falling</strong> output.</li>
+    <li><strong>Was it expected?</strong> If it was, wages, benefits and loans can be adjusted in advance.</li>
+    <li><strong>Is it higher than in other countries?</strong> If so, exports suffer.</li>
+</ul>
+
+<h2>3. Reducing inflation</h2>
+
+<table>
+    <tr><th>Policy</th><th>How it works</th><th>Problem</th></tr>
+    <tr><td><strong>Higher interest rates</strong></td><td>Cuts borrowing and spending</td><td>Slow; may raise unemployment</td></tr>
+    <tr><td><strong>Fiscal tightening</strong></td><td>Higher taxes or lower spending</td><td>Unpopular; output falls</td></tr>
+    <tr><td><strong>Supply-side reform</strong></td><td>Raises capacity and lowers costs</td><td>Takes years</td></tr>
+    <tr><td><strong>Wage and price controls</strong></td><td>Limits rises by law</td><td>Causes shortages; prices jump when it ends</td></tr>
+    <tr><td><strong>Lower expectations</strong></td><td>A clear target and firm action</td><td>Needs trust</td></tr>
+</table>
+
+<div class="exam-tip">If inflation is caused by <strong>imported energy</strong>, higher interest rates do not make energy cheaper. They work only by cutting other spending and expectations.</div>
+
+<h2>4. Deflation</h2>
+
+<table>
+    <tr><th></th><th>Supply-side deflation</th><th>Demand-side deflation</th></tr>
+    <tr><td><strong>Cause</strong></td><td>Better technology or lower costs</td><td>A fall in AD</td></tr>
+    <tr><td><strong>Curve</strong></td><td>AS shifts right</td><td>AD shifts left</td></tr>
+    <tr><td><strong>Output and jobs</strong></td><td>Rise</td><td>Fall</td></tr>
+    <tr><td><strong>Good or bad?</strong></td><td>Often good</td><td>Bad</td></tr>
+</table>
+
+<h3>The deflationary spiral</h3>
+
+<ol>
+    <li>AD falls, so prices fall.</li>
+    <li>People <strong>wait</strong> to buy, because goods will be cheaper later.</li>
+    <li>Firms sell less and cut jobs and wages.</li>
+    <li>The <strong>real value of debts</strong> rises, so borrowers cut their spending.</li>
+    <li>AD falls again.</li>
+</ol>
+
+<p>It is <strong>hard to stop</strong>, because interest rates cannot be cut far below zero. Japan had this problem for many years after 1990.</p>
+
+</div>
+</body>
+</html>

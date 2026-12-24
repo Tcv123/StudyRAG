@@ -1,0 +1,22 @@
+g What is a pure monopoly? || One firm supplies the whole market || Two firms supply the whole market || Many firms sell identical goods || Five firms sell most of the output
+g What is price discrimination? || Charging different prices for the same product at the same cost || Charging a low price at first and a much higher price later on || Charging more for a product that costs more to make and deliver || Charging the same price for two products of different quality
+g What is price leadership? || One firm changes its price and the others follow || All firms set prices together at a secret meeting || The government tells the largest firm what to charge || The newest firm in the market sets the lowest price
+g What is a price war? || Rivals keep cutting prices to win customers || Rivals agree to raise prices at the same time || The government limits how high prices can go || Firms compete by spending more on adverts
+g What is a natural monopoly? || An industry where one firm has lower costs than two or more could || An industry that uses only natural resources such as coal and gas || An industry in which the government has banned any competition || An industry where a firm has bought all of its rivals over time
+r Four firms have market shares of 30%, 25%, 15% and 10%. What are the two-firm and four-firm concentration ratios? || 55% and 80% || 30% and 80% || 55% and 100% || 70% and 80%
+c How is a four-firm concentration ratio found? ~~ Add the market shares of the four largest firms.
+c Where does a monopolist set output and price? ~~ Output is where MR = MC, and price is read from the demand curve above it.
+c Why can a monopoly keep abnormal profit in the long run? ~~ Barriers to entry stop new firms from competing it away.
+c What conditions are needed for price discrimination? ~~ Market power, groups with different elasticities, and no reselling between them.
+c How may price discrimination help some consumers? ~~ Those with elastic demand, such as students, may pay less than under a single price.
+c Why might a monopoly have lower costs than small firms? ~~ It can gain large economies of scale.
+c How might a monopoly help international competitiveness? ~~ Its size can give low costs and pay for research, so it can compete with foreign firms.
+c How do you find a Nash equilibrium in a payoff matrix? ~~ Find each firm's best reply to each choice of its rival. It is where both best replies meet.
+c Why do cartels often break down? ~~ Each member can gain by secretly cutting its price or raising its output.
+c Why do oligopolists often avoid price cuts? ~~ Rivals would follow, so all would earn less without gaining customers.
+c What are the features of an oligopoly? ~~ A few large firms, high barriers to entry, different products and firms that watch each other.
+c Give two examples of oligopoly in the UK. ~~ Supermarkets and mobile phone networks.
+c How may an oligopoly benefit consumers? ~~ Abnormal profit can pay for new products, and large firms may have lower costs.
+c How is monopoly output different from perfect competition? ~~ It is lower, and price is higher, if costs are the same.
+c Why might a dominant firm innovate? ~~ It has the profit to pay for research and wants to stay ahead of rivals.
+g What does collusion mean? || Firms agree not to compete || Firms compete on price alone || One firm takes over another || A firm leaves the industry

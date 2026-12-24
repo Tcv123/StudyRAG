@@ -41,7 +41,7 @@
     'Combined Science':    ['AQA', 'Edexcel', 'OCR A', 'OCR B'],
     'Computer Science':    ['AQA', 'Edexcel', 'OCR', 'Eduqas'],
     'Physics':             ['AQA', 'Edexcel', 'OCR A', 'OCR B', 'Eduqas'],
-    'Economics':           ['AQA', 'Edexcel A', 'Edexcel B', 'OCR'],
+    'Economics':           ['AQA', 'Edexcel A', 'Edexcel B', 'OCR', 'Eduqas'],
     'Geography':           ['AQA', 'Edexcel A', 'Edexcel', 'Eduqas A', 'Eduqas', 'OCR A', 'OCR'],
     'Politics':            ['AQA', 'Edexcel'],
     'English Language':    ['AQA', 'Edexcel', 'Edexcel IGCSE', 'OCR', 'Eduqas'],

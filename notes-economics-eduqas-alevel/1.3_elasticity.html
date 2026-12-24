@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.3 — Elasticity</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Elasticity</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Microeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to define, calculate and interpret four elasticities, explain what decides each one, and use them to analyse revenue, taxes and subsidies.</p>
+
+<table>
+    <tr><th>Elasticity</th><th>Formula</th></tr>
+    <tr><td><strong>Price (PED)</strong></td><td>% change in quantity demanded ÷ % change in price</td></tr>
+    <tr><td><strong>Income (YED)</strong></td><td>% change in quantity demanded ÷ % change in income</td></tr>
+    <tr><td><strong>Cross (XED)</strong></td><td>% change in demand for good A ÷ % change in price of good B</td></tr>
+    <tr><td><strong>Price elasticity of supply (PES)</strong></td><td>% change in quantity supplied ÷ % change in price</td></tr>
+</table>
+
+<h2>1. Price Elasticity of Demand (PED)</h2>
+
+<div class="definition">
+<strong>Price Elasticity of Demand (PED)</strong> measures the responsiveness of quantity demanded to a change in the good&rsquo;s own price.
+</div>
+
+<div class="equation">
+PED = % change in quantity demanded &divide; % change in price
+</div>
+
+<p>PED is almost always <strong>negative</strong> because of the inverse relationship between price and quantity demanded (law of demand). We often refer to the absolute value for comparison.</p>
+
+<h3>Interpreting PED Values</h3>
+
+<table>
+<tr><th>Value</th><th>Term</th><th>Meaning</th><th>Example</th></tr>
+<tr><td>|PED| &gt; 1</td><td>Price elastic</td><td>Quantity demanded changes proportionately more than price</td><td>Luxury holidays, branded clothing</td></tr>
+<tr><td>|PED| &lt; 1</td><td>Price inelastic</td><td>Quantity demanded changes proportionately less than price</td><td>Petrol, salt, insulin</td></tr>
+<tr><td>|PED| = 1</td><td>Unit elastic</td><td>Quantity demanded changes in exact proportion to price</td><td>Theoretical benchmark</td></tr>
+<tr><td>PED = 0</td><td>Perfectly inelastic</td><td>Quantity demanded does not change at all when price changes</td><td>Life-saving medication (extreme)</td></tr>
+<tr><td>PED = &minus;&infin;</td><td>Perfectly elastic</td><td>Any price increase causes demand to fall to zero</td><td>Perfectly competitive market (individual firm)</td></tr>
+</table>
+
+<h3>Determinants of PED</h3>
+
+<ol>
+  <li><strong>Availability of substitutes:</strong> The more substitutes available, the more elastic demand is, because consumers can easily switch. This is the most important determinant.</li>
+  <li><strong>Necessity vs. luxury:</strong> Necessities tend to have inelastic demand (people buy them regardless of price); luxuries tend to have elastic demand.</li>
+  <li><strong>Proportion of income spent:</strong> Goods that take up a large share of income tend to have more elastic demand (consumers are more sensitive to price changes).</li>
+  <li><strong>Time period:</strong> Demand tends to be more elastic in the long run because consumers have more time to find alternatives and adjust their behaviour.</li>
+  <li><strong>Habit / addiction:</strong> Addictive goods (cigarettes, alcohol) tend to have inelastic demand.</li>
+  <li><strong>Brand loyalty:</strong> Strong brand loyalty makes demand more inelastic.</li>
+  <li><strong>Definition of the market:</strong> Narrowly defined markets (e.g. Coca-Cola) have more elastic demand than broadly defined markets (e.g. soft drinks).</li>
+</ol>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: Petrol Price Inelasticity</strong><br>
+Petrol is a classic example of a price-inelastic good. When global oil prices spiked during 2022 (due to the Russia-Ukraine conflict), UK petrol prices exceeded &pound;1.90 per litre &mdash; a record high. Yet petrol consumption fell only modestly. This is because petrol has few short-run substitutes for most drivers (particularly those in rural areas or commuting), it is a necessity for daily life, and switching to electric vehicles requires a large upfront investment. However, in the long run, PED becomes more elastic: the 2022 price shock accelerated the shift towards EVs, with UK battery-electric car registrations rising by around 40% that year. This illustrates how the time period is a crucial determinant of PED.
+</div>
+
+<h3>PED and Total Revenue</h3>
+
+<p>The relationship between PED and total revenue (TR = P &times; Q) is crucial for firms&rsquo; pricing decisions:</p>
+
+<table>
+<tr><th>PED</th><th>Price Increase</th><th>Price Decrease</th></tr>
+<tr><td><strong>Elastic</strong> (|PED| &gt; 1)</td><td>TR <strong>falls</strong> (large drop in Q outweighs higher P)</td><td>TR <strong>rises</strong> (large rise in Q outweighs lower P)</td></tr>
+<tr><td><strong>Inelastic</strong> (|PED| &lt; 1)</td><td>TR <strong>rises</strong> (small drop in Q, higher P dominates)</td><td>TR <strong>falls</strong> (small rise in Q, lower P dominates)</td></tr>
+<tr><td><strong>Unit elastic</strong> (|PED| = 1)</td><td>TR <strong>unchanged</strong></td><td>TR <strong>unchanged</strong></td></tr>
+</table>
+
+<div class="exam-tip">
+If a firm has price-inelastic demand, it should raise prices to increase revenue. If demand is elastic, it should lower prices (or offer sales) to boost revenue. This is why luxury brands rarely discount, while supermarkets run frequent price promotions on branded products with many substitutes.
+</div>
+
+<h3>PED and Taxation</h3>
+<p>The incidence (burden) of an indirect tax depends on PED:</p>
+<ul>
+  <li>If demand is <strong>inelastic</strong>, the consumer bears most of the tax burden because they are unresponsive to price changes &mdash; the producer can pass the tax on.</li>
+  <li>If demand is <strong>elastic</strong>, the producer bears most of the tax burden because they cannot raise the price without losing a large proportion of sales.</li>
+</ul>
+<p>This is why governments tax price-inelastic goods (petrol, cigarettes, alcohol) heavily &mdash; they generate more revenue and demand does not fall much.</p>
+
+<h3>Elasticity along a straight line</h3>
+
+<p>Price elasticity is <strong>not</strong> the same at every point on a straight demand curve.</p>
+
+<ul>
+    <li>Near the <strong>top</strong> (high price, low quantity) demand is <strong>elastic</strong>.</li>
+    <li>At the <strong>midpoint</strong> it is −1, and total revenue is highest.</li>
+    <li>Near the <strong>bottom</strong> (low price, high quantity) demand is <strong>inelastic</strong>.</li>
+</ul>
+
+<h2>2. Income Elasticity of Demand (YED)</h2>
+
+<div class="definition">
+<strong>Income Elasticity of Demand (YED)</strong> measures the responsiveness of quantity demanded to a change in consumer income.
+</div>
+
+<div class="equation">
+YED = % change in quantity demanded &divide; % change in income
+</div>
+
+<h3>Interpreting YED Values</h3>
+
+<table>
+<tr><th>Value</th><th>Type of Good</th><th>Meaning</th><th>Examples</th></tr>
+<tr><td>YED &gt; 1</td><td>Superior / luxury good (normal)</td><td>Demand rises proportionately more than income</td><td>Designer clothing, fine dining, sports cars</td></tr>
+<tr><td>0 &lt; YED &lt; 1</td><td>Necessity (normal)</td><td>Demand rises, but proportionately less than income</td><td>Bread, toothpaste, electricity</td></tr>
+<tr><td>YED &lt; 0</td><td>Inferior good</td><td>Demand falls as income rises</td><td>Value-brand foods, second-hand clothing, bus travel</td></tr>
+</table>
+
+<p><strong>Key point:</strong> The <em>sign</em> of YED tells you whether the good is normal (positive) or inferior (negative). The <em>magnitude</em> tells you the degree of responsiveness.</p>
+
+<h3>Significance of YED</h3>
+
+<ul>
+  <li><strong>Business strategy:</strong> Firms selling luxury goods (YED &gt; 1) will see demand grow rapidly during economic booms but fall sharply during recessions. They may need to diversify or hold cash reserves. Firms selling necessities (0 &lt; YED &lt; 1) have more stable demand across the economic cycle.</li>
+  <li><strong>Government revenue:</strong> During economic growth, tax revenues from luxury goods increase disproportionately.</li>
+  <li><strong>Structural change:</strong> As economies grow, demand shifts from agriculture (low YED) towards services (higher YED). This explains why developed economies are service-dominated.</li>
+  <li><strong>Primary commodity producers:</strong> Developing countries exporting primary goods with low YED may face worsening terms of trade as global incomes grow &mdash; demand for their exports grows slowly while demand for manufactured imports grows quickly.</li>
+</ul>
+
+<div class="eval-box">
+<strong>Evaluation:</strong> YED values are not fixed &mdash; they change over time and vary between countries and income groups. A good that is a luxury at low income levels may become a necessity as income rises (e.g. smartphones). YED also depends on the specific product within a category.
+</div>
+
+<h2>3. Cross Elasticity of Demand (XED)</h2>
+
+<div class="definition">
+<strong>Cross Elasticity of Demand (XED)</strong> measures the responsiveness of quantity demanded of Good A to a change in the price of Good B.
+</div>
+
+<div class="equation">
+XED = % change in quantity demanded of Good A &divide; % change in price of Good B
+</div>
+
+<h3>Interpreting XED Values</h3>
+
+<table>
+<tr><th>Value</th><th>Relationship</th><th>Meaning</th><th>Examples</th></tr>
+<tr><td>XED &gt; 0 (positive)</td><td>Substitutes</td><td>Rise in price of B increases demand for A</td><td>Butter &amp; margarine; Uber &amp; taxis; Netflix &amp; Disney+</td></tr>
+<tr><td>XED &lt; 0 (negative)</td><td>Complements</td><td>Rise in price of B decreases demand for A</td><td>Printers &amp; ink; cars &amp; petrol; phones &amp; cases</td></tr>
+<tr><td>XED = 0 or close to 0</td><td>Unrelated goods</td><td>Price of B has no effect on demand for A</td><td>Bread &amp; televisions</td></tr>
+</table>
+
+<p>The <strong>magnitude</strong> of XED indicates the strength of the relationship. A very high positive XED means the goods are very close substitutes; a very negative XED means they are strong complements.</p>
+
+<h3>Significance of XED</h3>
+
+<ul>
+  <li><strong>Pricing strategy:</strong> If a firm knows its product has a high positive XED with a competitor&rsquo;s product, it must be cautious about raising prices (customers will switch easily). Conversely, if XED is low, the firm has more pricing power.</li>
+  <li><strong>Competition policy:</strong> Regulators (like the CMA) use XED to define market boundaries. If two goods have a very high positive XED, they are in the same market. This matters for assessing mergers and market dominance.</li>
+  <li><strong>Complementary pricing:</strong> Firms may sell one complementary good cheaply (printers, game consoles) to boost demand for the profitable complement (ink cartridges, games).</li>
+</ul>
+
+<h2>4. Price Elasticity of Supply (PES)</h2>
+
+<div class="definition">
+<strong>Price Elasticity of Supply (PES)</strong> measures the responsiveness of quantity supplied to a change in price.
+</div>
+
+<div class="equation">
+PES = % change in quantity supplied &divide; % change in price
+</div>
+
+<p>PES is always <strong>positive</strong> (because of the positive relationship between price and quantity supplied).</p>
+
+<h3>Interpreting PES Values</h3>
+
+<table>
+<tr><th>Value</th><th>Term</th><th>Meaning</th></tr>
+<tr><td>PES &gt; 1</td><td>Price elastic supply</td><td>Quantity supplied changes proportionately more than price</td></tr>
+<tr><td>PES &lt; 1</td><td>Price inelastic supply</td><td>Quantity supplied changes proportionately less than price</td></tr>
+<tr><td>PES = 0</td><td>Perfectly inelastic</td><td>Quantity supplied does not change (vertical supply curve, e.g. land, short-run stadium seats)</td></tr>
+<tr><td>PES = &infin;</td><td>Perfectly elastic</td><td>Any amount can be supplied at the same price (horizontal supply curve)</td></tr>
+</table>
+
+<h3>Determinants of PES</h3>
+
+<ol>
+  <li><strong>Spare capacity:</strong> If firms have unused capacity, they can increase output quickly in response to price rises &rarr; PES is more elastic.</li>
+  <li><strong>Time period:</strong>
+    <ul>
+      <li><em>Momentary run:</em> supply is perfectly inelastic (e.g. fish already caught at a market).</li>
+      <li><em>Short run:</em> supply is relatively inelastic (firms can adjust variable factors but not fixed factors).</li>
+      <li><em>Long run:</em> supply is more elastic (firms can adjust all factors, build new factories, enter/exit the market).</li>
+    </ul>
+  </li>
+  <li><strong>Factor mobility:</strong> The easier it is to switch factors of production to produce a good, the more elastic supply is.</li>
+  <li><strong>Ability to store stock:</strong> If a good can be stored (e.g. tinned food, electronics), producers can release stock when prices rise, making supply more elastic. Perishable goods (fresh flowers, fish) have more inelastic supply.</li>
+  <li><strong>Availability of raw materials:</strong> If inputs are readily available, supply can increase quickly.</li>
+  <li><strong>Nature of the product:</strong> Agricultural products often have inelastic supply due to growing seasons (cannot produce more wheat instantly). Manufactured goods tend to have more elastic supply.</li>
+</ol>
+
+<h3>PES and Market Outcomes</h3>
+
+<p>PES has important implications for how markets respond to demand changes:</p>
+<ul>
+  <li>If supply is <strong>inelastic</strong>, an increase in demand leads to a <strong>large price rise</strong> but only a <strong>small quantity increase</strong>.</li>
+  <li>If supply is <strong>elastic</strong>, an increase in demand leads to a <strong>small price rise</strong> but a <strong>large quantity increase</strong>.</li>
+</ul>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: UK Housing Market and PES</strong><br>
+The UK housing market is a prime example of price-inelastic supply. When demand for housing increased sharply (driven by population growth, low interest rates, foreign investment, and Help to Buy), house prices soared &mdash; the average UK house price rose from around &pound;170,000 in 2010 to over &pound;280,000 by 2024. Yet supply responded sluggishly: planning restrictions, land scarcity (especially in London and the South East), labour shortages in construction, and long build times mean that PES for housing is very low in the short to medium term. The result is that almost all of the demand increase feeds into higher prices rather than more homes being built. This illustrates why inelastic supply amplifies the price effect of demand shifts.
+</div>
+
+<h2>5. Who pays a tax or gains from a subsidy?</h2>
+
+<div class="definition">
+    <strong>Incidence</strong> — How the burden of a tax, or the gain from a subsidy, is shared between consumers and producers.
+</div>
+
+<table>
+    <tr><th>Demand is</th><th>Most of a tax is paid by</th><th>Most of a subsidy goes to</th></tr>
+    <tr><td><strong>Inelastic</strong></td><td>Consumers</td><td>Consumers</td></tr>
+    <tr><td><strong>Elastic</strong></td><td>Producers</td><td>Producers</td></tr>
+</table>
+
+<p><strong>Example.</strong> A tax of £2 a unit raises the price from £10 to £11.50, and sales fall to 1,000 units.</p>
+
+<ul>
+    <li>Consumers pay £1.50 × 1,000 = <strong>£1,500</strong> of the tax.</li>
+    <li>Producers pay £0.50 × 1,000 = <strong>£500</strong>.</li>
+    <li>The government receives <strong>£2,000</strong>.</li>
+</ul>
+
+<p>Consumers pay 75% of the tax, so demand is less elastic than supply.</p>
+
+<h2>6. How useful are elasticities?</h2>
+
+<p><strong>To firms:</strong> they help with prices, with planning output when incomes change, and with judging how rivals' prices will affect sales.</p>
+
+<p><strong>To governments:</strong> they help to predict tax revenue and the effect of a tax on harmful goods. They also help to predict how a change in the exchange rate will affect trade.</p>
+
+<p><strong>But:</strong></p>
+
+<ul>
+    <li>They are <strong>estimates</strong> from past data or surveys, which may be wrong.</li>
+    <li>They <strong>change</strong> over time as new substitutes appear.</li>
+    <li>Other things rarely stay the same.</li>
+    <li>A value for a whole market may not fit one brand.</li>
+</ul>
+
+<div class="exam-tip">Give the <strong>sign</strong> and <strong>size</strong> of an elasticity, and then say what they mean. For example: "−0.4 is between 0 and −1, so demand is inelastic and a rise in price will raise revenue."</div>
+
+</div>
+</body>
+</html>

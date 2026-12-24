@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.3 — Policy Objectives and the Phillips Curve</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Policy Objectives and the Phillips Curve</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Macroeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain the main aims of economic policy, why they can conflict, and what the short-run and long-run Phillips curves show.</p>
+
+<h2>1. The main objectives</h2>
+
+<table>
+    <tr><th>Objective</th><th>What it means in the UK</th></tr>
+    <tr><td><strong>Low inflation</strong></td><td>A target of 2% a year, measured by the CPI</td></tr>
+    <tr><td><strong>Low unemployment</strong></td><td>Work for nearly all who want it</td></tr>
+    <tr><td><strong>Sustainable growth</strong></td><td>Steady growth that does not harm future generations</td></tr>
+    <tr><td><strong>Current account balance</strong></td><td>No large, lasting deficit or surplus</td></tr>
+</table>
+
+<p>Governments may also aim for a <strong>smaller budget deficit</strong>, <strong>less inequality</strong> and a <strong>clean environment</strong>.</p>
+
+<p><strong>Priorities change.</strong> In the 1980s cutting inflation came first. After 2008, growth and jobs mattered more. When prices rose fast in 2022, inflation became the main concern again.</p>
+
+<h3>Key Policy Conflicts</h3>
+<table>
+  <tr><th>Conflict</th><th>Explanation</th></tr>
+  <tr><td><strong>Growth vs Inflation</strong></td><td>Rapid growth (AD rising) may cause demand-pull inflation if the economy approaches full capacity. Policies to boost growth may conflict with the inflation target.</td></tr>
+  <tr><td><strong>Unemployment vs Inflation</strong></td><td>The Phillips Curve trade-off: reducing unemployment below the NRU causes accelerating inflation. Policies to cut inflation (rate rises) increase unemployment.</td></tr>
+  <tr><td><strong>Growth vs Current Account</strong></td><td>Strong growth increases consumer incomes, drawing in imports and worsening the current account deficit. Export-led growth avoids this conflict.</td></tr>
+  <tr><td><strong>Growth vs Environment</strong></td><td>Higher output may increase carbon emissions, pollution, and resource depletion. Green growth or supply-side policies focused on clean technology can reduce this conflict.</td></tr>
+  <tr><td><strong>Inflation vs Current Account</strong></td><td>Tight monetary policy to reduce inflation may appreciate the exchange rate, making exports expensive and potentially worsening the current account.</td></tr>
+  <tr><td><strong>Equity vs Efficiency</strong></td><td>Redistributive taxation may reduce incentives to work and invest (efficiency cost), but laissez-faire policies may increase inequality.</td></tr>
+  <tr><td><strong>Short-run vs Long-run</strong></td><td>Fiscal austerity may harm growth in the short run but improve the fiscal position in the long run. Supply-side policies take years to work but deliver lasting benefits.</td></tr>
+</table>
+
+<div class="exam-tip">
+The best longer answers discuss policy conflicts explicitly. For any policy recommendation, identify which objectives benefit and which may suffer. Then evaluate whether the trade-off is worth it given current economic conditions. For example: "While raising interest rates will reduce demand-pull inflation, it risks increasing unemployment and worsening a fragile recovery — the Monetary Policy Committee must weigh these trade-offs carefully if much of the inflation is cost-push."
+</div>
+
+<div class="eval-box">
+<strong>How to Resolve Policy Conflicts:</strong>
+<ul>
+  <li><strong>Policy mix:</strong> Use monetary and fiscal policy together (e.g. tight monetary + loose fiscal to rebalance AD while maintaining growth)</li>
+  <li><strong>Supply-side policies:</strong> Can reduce multiple conflicts simultaneously — shifting LRAS right enables lower inflation AND higher growth AND lower unemployment</li>
+  <li><strong>Sequencing:</strong> Address different objectives at different times (e.g. stimulate growth first, then consolidate finances)</li>
+  <li><strong>Prioritisation:</strong> In the short run, the government may need to accept higher inflation to prevent mass unemployment during a recession, then address inflation as recovery takes hold</li>
+</ul>
+</div>
+
+
+
+<h3>Can objectives be met together?</h3>
+
+<p>Yes, if <strong>productive capacity</strong> grows. A rightward shift of LRAS raises output and jobs and holds down prices. It also makes exports more competitive. This is why supply-side policy is popular, but it takes a long time.</p>
+
+<h2>2. The short-run Phillips curve</h2>
+
+<div class="definition">
+    <strong>Short-run Phillips curve</strong> — A curve that shows a trade-off between inflation and unemployment.
+</div>
+
+<ul>
+    <li>The vertical axis shows <strong>inflation</strong>. The horizontal axis shows <strong>unemployment</strong>.</li>
+    <li>The curve slopes <strong>downwards</strong>.</li>
+</ul>
+
+<p><strong>Why?</strong> When demand rises, firms need more workers. As unemployment falls, workers are harder to find. Wages rise faster, costs rise, and so do prices.</p>
+
+<p>A.W. Phillips found this link in UK data for wages and unemployment from 1861 to 1957. In the 1970s the UK had <strong>both</strong> high inflation and high unemployment, so the simple link broke down.</p>
+
+<h2>3. The long-run Phillips curve</h2>
+
+<p>Neo-classical economists say that there is <strong>no trade-off in the long run</strong>. The curve is <strong>vertical</strong> at the natural rate of unemployment.</p>
+
+<div class="definition">
+    <strong>Natural rate of unemployment (NAIRU)</strong> — The rate at which inflation is stable. Unemployment is only frictional and structural.
+</div>
+
+<h3>How expectations work</h3>
+
+<p>Suppose the natural rate is 5%, inflation is 2% and people expect 2%.</p>
+
+<ol>
+    <li>The government raises AD to cut unemployment to 3%.</li>
+    <li>Firms compete for workers, and inflation rises to 4%.</li>
+    <li>Workers see that their <strong>real wages</strong> have not kept up. They now <strong>expect</strong> 4%.</li>
+    <li>They ask for higher pay. The short-run Phillips curve <strong>shifts up</strong>.</li>
+    <li>Firms cut jobs, and unemployment goes back to 5%, but inflation is now <strong>4%</strong>.</li>
+    <li>To keep unemployment at 3%, the government must raise demand again and again, so inflation <strong>speeds up</strong>.</li>
+</ol>
+
+<h3>What shifts the curves?</h3>
+
+<table>
+    <tr><th>Change</th><th>Effect</th></tr>
+    <tr><td>Expected inflation rises</td><td>Short-run curve shifts up</td></tr>
+    <tr><td>Oil price shock</td><td>Short-run curve shifts up and to the right</td></tr>
+    <tr><td>Better skills and mobility</td><td>Long-run curve shifts left</td></tr>
+    <tr><td>Long-term unemployed lose skills</td><td>Long-run curve shifts right</td></tr>
+</table>
+
+<h2>4. How useful is the Phillips curve?</h2>
+
+<ul>
+    <li>It reminds governments that very low unemployment may bring inflation.</li>
+    <li>It explains why central banks want to keep <strong>expected</strong> inflation low.</li>
+    <li><strong>But</strong> nobody knows the natural rate exactly, and it changes.</li>
+    <li>For years after 2010, UK unemployment fell with little rise in inflation. World competition, weak unions and stable expectations may explain this.</li>
+</ul>
+
+<div class="exam-tip">Use the correct <strong>axes</strong>. Then say whether you are describing a <strong>movement along</strong> the curve (demand changes) or a <strong>shift</strong> (expectations or supply change).</div>
+
+<h2>5. Sample answer</h2>
+
+<p><strong>Question:</strong> Explain why cutting unemployment may cause inflation only for a time. (6 marks)</p>
+
+<ul>
+    <li>A rise in AD creates more jobs, and unemployment falls below the natural rate.</li>
+    <li>Wages and prices rise faster. This is a movement along the short-run Phillips curve.</li>
+    <li>Workers then expect higher inflation and ask for larger pay rises.</li>
+    <li>The short-run curve shifts up, and firms cut the number of workers.</li>
+    <li>Unemployment returns to the natural rate at a higher rate of inflation.</li>
+    <li>So the fall in unemployment is <strong>temporary</strong>, but the higher <strong>inflation</strong> remains.</li>
+</ul>
+
+</div>
+</body>
+</html>

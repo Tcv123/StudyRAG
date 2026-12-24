@@ -1,0 +1,65 @@
+g What does privatisation mean? || Selling a state-owned business to private owners || Buying a private business for the state || Stopping two private firms from merging || Letting private firms set their own taxes
+g What is nationalisation? || The state takes ownership of a private business || The state sells a business to private investors || A firm sells its goods in every part of a country || A firm moves its head office to another country
+g What is the main aim of competition policy? || To protect consumers from firms with too much power || To help large firms to buy up their smaller rivals || To fix the prices of all goods sold in the country || To make sure that every firm makes the same profit
+g What can a competition authority do about a harmful merger? || Block it or set conditions || Pay the firms to go ahead || Take over both of the firms || Raise the rate of income tax
+g What does an industry regulator often set for a natural monopoly? || A limit on the price it may charge || A minimum number of competitors || The wages of all its workers || The amount that each customer must buy
+g What is contracting out? || Private firms are paid to provide a public service || Public workers are paid to run a private company || A firm ends its contracts with all of its suppliers || The state buys goods only from firms that it owns
+g Which of these was a state-owned business before it was privatised? || British Telecom || Tesco || Barclays || Vodafone
+g Why do governments worry about cartels? || They raise prices and cut choice || They lower prices and raise choice || They always go out of business || They pay too much tax to the state
+g What is one argument for renationalising the railways? || Profits could be reinvested in the service || Managers would face more competition || The state would have less to pay for || Passengers could choose between more firms
+g What is a fine for price fixing meant to do? || Stop firms from breaking competition law || Raise the cost of entering the market || Encourage firms to agree on prices || Help the firms to pay for research
+g What does making a market contestable mean? || Making it easy for new firms to enter and leave || Making all firms charge exactly the same price || Making sure that only one firm can survive || Making customers sign longer contracts
+g Which regulator oversees energy markets in Great Britain? || Ofgem || Ofcom || Ofwat || Ofsted
+g What is a public-sector business most likely to aim for? || A good service for everyone || The highest possible profit || The largest share price || The lowest possible wages
+a A bus market is opened to any operator that meets safety rules. What type of policy is this? || Deregulation || Nationalisation || Price control || A merger
+a A water company has no rivals. Why did it need a regulator when it was sold? || It could raise prices without losing customers || It would face too many new firms at once || It would have to give its water away free || It could not borrow any money from banks
+a A regulator lets prices rise by inflation minus 2%. Costs fall by 3% a year in real terms. What happens to profit per unit in real terms? || It rises || It falls || It stays the same || It becomes zero
+a The state sells shares in a firm for £5 each, and they trade at £8 the next day. What criticism does this support? || The business was sold too cheaply || The business was sold too slowly || Too few people wanted to buy shares || The firm will now need a subsidy
+a Two of the three largest firms in a market want to merge. What should the authority study first? || Whether prices are likely to rise after the merger || Whether the new firm will have a well-known name || Whether the managers have worked together before || Whether the firms have paid for enough advertising
+a Which result would show that privatisation has raised efficiency? || Average cost has fallen with no loss of quality || Prices have risen faster than general inflation || The number of managers has gone up each year || The firm has stopped serving distant villages
+a Phone customers can keep their number when they change company. How does this help competition? || It makes it easier for customers to switch || It raises the start-up costs of new firms || It stops existing firms from cutting prices || It gives the largest firm more customers
+r A regulator sets a very low price cap on a water company. What is the main risk? || The firm may invest too little in new pipes || The firm may make too much abnormal profit || Customers may use far less water than before || New water firms may flood into the market
+r Railway tracks and stations are a natural monopoly, but trains are not. What does this suggest? || One body runs the track while firms compete to run trains || One private firm must own the track and every train in the country || Several firms should each build their own track side by side || The government should stop all competition on the railways
+r A small country has one large steel firm. Why might the government allow this monopoly? || It must be large to compete with foreign firms on cost || It will always choose to charge the lowest possible price || Domestic buyers have no other goods that they could use || A monopoly never needs to worry about its average cost
+wg 2 Define privatisation. || The sale or transfer of a state-owned business; to private owners
+wg 2 State two aims of competition policy. || To keep prices low for consumers; to protect choice or quality; or to stop firms abusing market power
+wg 2 State what is meant by a natural monopoly. || One firm can supply the whole market; at a lower average cost than two or more firms
+wg 2 State two ways, other than selling a business, in which private firms can be brought into public services. || Contracting out; competitive tendering, or deregulation, or joint public and private projects
+wa 4 Explain two ways in which privatisation may improve efficiency. || Owners want profit, so managers have an incentive to cut costs; if new firms can enter, competition forces the firm to improve; the firm can raise money from investors and is free from political control; lower costs may be passed on in lower prices
+wa 4 Explain why a government may stop a merger. || The merger may create a dominant firm; it could raise price and cut output; consumer surplus would fall; choice and innovation may fall as there is less competition
+wa 4 Explain how a price cap can protect consumers. || The regulator limits how far price can rise each year; a monopoly cannot use its power to raise price; the firm can still raise profit if it cuts costs; so there is an incentive to be efficient
+wa 4 Explain one argument for renationalising a privatised industry. || It may be a natural monopoly where competition does not work; private owners may put profit before service; the state can set prices to meet social aims; profits could go into investment rather than to shareholders
+p 5 Explain how making a market more contestable can benefit consumers. || Barriers to entry are lowered; the threat of new firms exists even if none enter; existing firms keep prices near cost; they have a reason to improve quality; so consumer surplus rises
+p 6 Explain how privatisation could affect the workers and customers of a business. || Managers cut costs to raise profit; some jobs may be lost; pay may be linked to results; customers may gain from lower prices or better service; but if there is no competition, prices may rise; loss-making services may close
+p 8 Discuss whether a natural monopoly should be owned by the state. || Private firm could raise price and restrict output; the state can set price nearer to marginal cost; it can serve distant areas; but the state may have little incentive to cut costs; decisions may be political; a private firm with a good regulator may do as well; losses fall on taxpayers; judgement
+p 10 Evaluate the effects of privatisation on the UK economy. || Income from the sale; less borrowing by the state; competition in telecoms brought lower prices and new services; share ownership grew; but water and rail stayed as monopolies or needed subsidies; some firms were sold too cheaply; jobs were lost; regulators were needed; results differ between industries; judgement that competition mattered more than ownership
+p 9 Evaluate the view that governments should prevent all monopolies. || Monopolies can raise price and restrict output; there is a loss of welfare; little choice; but natural monopolies have lower costs; large firms can pay for research; they can compete abroad; stopping them is costly; regulators may control price instead; judgement that each case differs
+p 6 Explain why a regulator may find it difficult to control a large firm. || The firm knows more about its own costs; it can hide information; regulators have few staff and little money; staff may come from the industry and be too friendly to it; a cap that is too high allows abnormal profit; one that is too low stops investment
+p 3 Explain what is meant by a price cap on a monopoly. || A regulator sets a maximum price or price rise; often linked to inflation; it stops the firm from using its power to exploit customers
+p 4 Explain how competition policy could affect a firm that takes part in a cartel. || It is illegal to agree prices; the authority can investigate; the firm may be fined; it must then compete, so its price and profit are likely to fall
+p 10 Assess whether consumers always benefit when a government deregulates a market. || New firms can enter; prices may fall and choice grows; firms have an incentive to innovate; but safety or quality may suffer; firms may serve only profitable areas; large firms may still dominate; may lead to later mergers; depends on rules that remain; judgement
+p 2 State two possible drawbacks of privatisation. || A state monopoly may become a private one that raises prices; services that make a loss may be cut
+c What is competition policy? ~~ Government action to stop firms from using market power to harm consumers.
+c Why might a merger be blocked? ~~ It would leave too little competition, so prices could rise.
+c What is an industry regulator? ~~ A body that controls prices and standards in an industry with little competition.
+c What is one benefit of privatisation? ~~ The profit motive and competition can push a firm to cut costs and improve.
+c What is one drawback of privatisation? ~~ A public monopoly may become a private one that raises prices.
+c How does privatisation affect the government's budget? ~~ It gains money once from the sale, but it loses any future profits.
+c Why might a firm be renationalised? ~~ It may be a natural monopoly, be failing or put profit before an essential service.
+c What is competitive tendering? ~~ Firms bid for the right to supply a public service, and the best offer wins.
+c Why does a natural monopoly suit one firm? ~~ Fixed costs are so large that average cost falls over the whole market.
+c How can a government make a market more contestable? ~~ By removing legal barriers, stopping predatory pricing and making switching easy.
+c What is a problem with a price cap that is too tight? ~~ The firm may cut quality or investment.
+c Name three industries that were privatised in the UK. ~~ Telecoms, water and railways.
+c What is abuse of market power? ~~ A dominant firm acts unfairly, for example by predatory pricing or unfair contracts.
+c Why is competition not always best? ~~ Small firms may lose economies of scale, and rival networks can waste resources.
+c How does competition help consumers? ~~ It tends to give lower prices, better quality and more choice.
+c Why is a regulator at a disadvantage against a firm? ~~ The firm knows more about its true costs.
+c What does a loss of consumer surplus have to do with monopoly? ~~ A monopoly charges more and sells less, so consumers lose welfare.
+c Which body investigates mergers in the UK? ~~ The Competition and Markets Authority.
+c What is a social objective of a state-owned firm? ~~ To serve all areas, even those that make a loss.
+c Why can deregulation reduce quality? ~~ With fewer rules, firms may cut costs by lowering standards.
+c When does privatisation work best? ~~ When it is joined with real competition.
+c Why do governments care about oligopolies as well as monopolies? ~~ A few firms can agree, openly or silently, to keep prices high.
+c What is regulatory capture? ~~ A regulator starts to act for the firms it controls and not for the public.
+c What is a windfall for the buyers of a privatised firm? ~~ A quick gain if the shares were sold for less than they were worth.

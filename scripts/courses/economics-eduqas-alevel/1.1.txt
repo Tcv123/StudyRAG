@@ -1,0 +1,28 @@
+g What does a point outside the production possibility frontier show? || A combination that cannot be made with present resources || A combination that leaves some workers unemployed || A combination that uses resources in the best way || A combination that was possible only in the past
+g Why do economic goods have an opportunity cost? || They use scarce resources that could make something else || They are always sold at a price above their cost || They are made by the government and not by private firms || They are free to anyone who wants to use them
+g What does a movement along a production possibility frontier show? || Resources are moved from making one good to another || The total amount of resources in the economy grows || Unemployed workers are brought back into work || New technology raises the output of both goods
+a An economy can make 100 cars and 0 trucks, or 80 cars and 10 trucks. What is the opportunity cost of each of the first 10 trucks? || 2 cars || 8 cars || 10 cars || 20 cars
+a Which event would move an economy from inside its frontier to a point on it? || Unemployed workers find jobs || New oil reserves are discovered || The retirement age is raised || Factories are lost in a flood
+r A country chooses to make more machines and fewer consumer goods this year. What is the most likely result? || Lower living standards now but a faster outward shift of the frontier later || Higher living standards now but a slower outward shift of the frontier later || An inward shift of the frontier now, as fewer consumer goods are being made || A move to a point inside the frontier, as machines are not consumer goods
+r A new process doubles car output but does not affect food output. How does the frontier change? || It pivots outwards along the car axis only || It shifts outwards by the same amount on both axes || It stays where it is, and the economy moves along it || It pivots inwards along the food axis only
+r Why might a firm limit how far it divides labour between tasks? || Bored workers may leave or make more mistakes || Workers would then become skilled at every task || Output per worker always falls when tasks are split || Machines cannot be used when each task is simple
+wg 2 State what is meant by the division of labour. || Work is split into separate tasks; each worker concentrates on one or a few of them
+wr 8 Evaluate the benefits to a country of specialising in the production of a small number of goods. || Workers and firms become more productive, so output is higher; it can trade its surplus for goods that others make more cheaply; larger output gives economies of scale; but it depends on world demand and prices for a few goods; if demand falls, workers may lack the skills to move, causing structural unemployment; judgement, for example that it depends on how varied the goods are and how stable their prices are
+wr 6 Discuss whether a government should always aim to produce at a point on its production possibility frontier. || A point on the frontier wastes no resources and unemployment is low; a point inside means lost output; but which point matters too, as a point on the frontier may be the wrong mix of goods for society; working at full capacity may cause inflation or harm the environment; judgement that being on the frontier is desirable but not enough
+c What are the three questions that every economy must answer? ~~ What to produce, how to produce it and for whom to produce it.
+c What is a consumer good? ~~ A good that is bought to satisfy wants directly, such as food or a phone.
+c What is a capital good? ~~ A good that is used to make other goods and services, such as a machine.
+c What does productivity mean? ~~ Output per unit of input, such as output per worker per hour.
+c Why does division of labour raise output per worker? ~~ Workers gain skill by repeating a task, save time moving between tasks and can use specialised machines.
+c What are two drawbacks of the division of labour? ~~ Work can be boring, and one absent worker or missing part can stop the whole process.
+c Why is a production possibility frontier usually concave? ~~ Factors are not equally good at making both goods, so opportunity cost rises as more of one is made.
+c When is a production possibility frontier a straight line? ~~ When factors can be switched perfectly between the two goods, so opportunity cost is constant.
+c What does a point inside the frontier show? ~~ Resources are unemployed or used inefficiently.
+c What causes the whole frontier to shift outwards? ~~ More or better factors of production, or improved technology.
+c How is a PPF linked to long-run aggregate supply? ~~ An outward shift of the PPF and a rightward shift of LRAS both show a rise in productive potential.
+c What is the opportunity cost for a consumer who buys a £30 game? ~~ The next best thing that the £30 could have bought.
+c What reward does each factor of production earn? ~~ Land earns rent, labour earns wages, capital earns interest and enterprise earns profit.
+c Why must a country trade if it specialises? ~~ It makes more of a few goods than it needs and must exchange them for the goods that it no longer makes.
+c What is a trade-off? ~~ Having less of one thing in order to have more of another.
+c What does a rise in the working population do to a PPF? ~~ It shifts the frontier outwards, as more of both goods can be made.
+c What is the best way to define scarcity? ~~ Wants are unlimited but resources are limited.

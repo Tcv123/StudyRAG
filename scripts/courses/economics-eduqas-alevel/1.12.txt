@@ -1,0 +1,15 @@
+wg 2 State the difference between a specific tax and an ad valorem tax. || A specific tax is a fixed amount for each unit; an ad valorem tax is a percentage of the price
+wr 8 Evaluate the use of maximum rents to help people on low incomes. || Those who keep a home pay less; it reduces inequality; but if it is below equilibrium there is a shortage, shown on a diagram; landlords may sell or repair less; illegal payments may appear; those who find no home are worse off; effect depends on elasticity of supply and how far below equilibrium it is; alternatives include building homes or housing benefit; judgement
+c What is a specific tax? ~~ A fixed amount of tax on each unit sold, which shifts supply up by the same amount at every price.
+c What is an ad valorem tax? ~~ A tax that is a percentage of the price, such as VAT.
+c How does road pricing deal with congestion? ~~ It charges drivers for using busy roads, so they pay for the external cost.
+c What does a maximum price below equilibrium cause? ~~ Excess demand (a shortage).
+c What does a minimum price above equilibrium cause? ~~ Excess supply (a surplus).
+c How can a government reduce income inequality? ~~ Progressive taxes, benefits, a minimum wage and free public services.
+c What is government failure? ~~ Government action makes the allocation of resources worse than before.
+c How can farm support distort markets? ~~ A guaranteed price leads farmers to produce too much, and the surplus must be bought or destroyed.
+c How can rent controls distort the housing market? ~~ Landlords supply fewer homes, so there is a shortage.
+c Why might a tax on demerit goods be unfair? ~~ It takes a larger share of income from poorer people.
+c What is one advantage of a ban? ~~ It is simple and certain, which is useful for very harmful goods.
+c How does a subsidy to a merit good work? ~~ It lowers cost, shifts supply right, cuts price and raises consumption.
+c Why might governments lack the information to act well? ~~ External costs are hard to value, and people may change their behaviour.

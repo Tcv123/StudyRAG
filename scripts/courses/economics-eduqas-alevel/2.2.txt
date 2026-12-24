@@ -1,0 +1,22 @@
+wg 2 State two factors that would shift long-run aggregate supply to the right. || A larger or more skilled labour force; new technology, more capital or more flexible markets
+wg 2 State two factors that would shift short-run aggregate supply to the left. || A rise in wages; a rise in raw material prices, a fall in the exchange rate or higher indirect taxes
+c Why does the SRAS curve slope upwards? ~~ With wages and other input prices fixed, higher prices make it profitable to produce more.
+c What is assumed to be fixed along an SRAS curve? ~~ Input prices, productivity and technology.
+c What shifts SRAS to the left? ~~ Higher wages, dearer commodities, a weaker currency or higher indirect taxes.
+c What does the neo-classical LRAS curve look like? ~~ It is vertical at full-employment output.
+c Why do neo-classical economists think LRAS is vertical? ~~ Wages and prices adjust, so output returns to full employment by itself.
+c Why do Keynesians think that output can stay below full employment? ~~ Wages are slow to fall and markets are not flexible, so spare capacity can last.
+c What shape is the Keynesian AS curve? ~~ Flat when there is much spare capacity, then rising, then vertical at full capacity.
+c What shifts LRAS to the right? ~~ More or better factors of production, new technology and more flexible markets.
+c What does a rightward shift of LRAS do to output and prices? ~~ Output rises and the price level falls, if AD does not change.
+c What is the effect of a fall in AD in the short run? ~~ Output, employment and the price level all fall.
+c In the neo-classical view, what is the long-run effect of a rise in AD? ~~ Only a higher price level. Output returns to its full-employment level.
+c What is the effect of a leftward shift of SRAS? ~~ Prices rise while output falls (stagflation).
+c Why does the exchange rate affect SRAS? ~~ A weaker pound makes imported materials dearer, which raises costs.
+c How can investment affect both AD and LRAS? ~~ It adds to spending now and to productive capacity later.
+c What are sticky wages? ~~ Wages that do not fall quickly when demand for labour falls.
+c What does macroeconomic equilibrium mean? ~~ AD equals AS, so there is no pressure for output or prices to change.
+c Why does the slope of AS matter for policy? ~~ On the flat part, higher AD raises output. On the vertical part, it raises only prices.
+c How does an indirect tax affect SRAS? ~~ It raises firms' costs, so SRAS shifts to the left.
+c What is full-employment output? ~~ The output made when all factors are in normal use.
+c What does spare capacity mean? ~~ Firms could produce more with the workers and machines they have.

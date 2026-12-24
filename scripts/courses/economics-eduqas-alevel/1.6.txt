@@ -1,0 +1,15 @@
+c What does the law of diminishing returns say? ~~ As more of a variable factor is added to a fixed factor, the extra output will at some point fall.
+c Why might diminishing returns not start at once? ~~ The first extra workers can specialise, so marginal product may rise at first.
+c What is marginal product? ~~ The change in total output when one more unit of a factor is used.
+c How are marginal product and marginal cost linked? ~~ When marginal product rises, marginal cost falls, and when marginal product falls, marginal cost rises.
+c What is the difference between a fixed and a variable cost? ~~ A fixed cost does not change with output in the short run; a variable cost does.
+c What is the profit-maximising rule? ~~ Produce where marginal revenue equals marginal cost.
+c What is normal profit? ~~ The profit just large enough to keep a firm in its present use: total revenue equals total economic cost.
+c What is abnormal profit? ~~ Profit above normal profit, also called supernormal profit.
+c What is the difference between accounting and economic profit? ~~ Economic profit also takes off opportunity costs; accounting profit takes off only money costs.
+c Where does the marginal cost curve cut the average cost curve? ~~ At the lowest point of the average cost curve.
+c What are purchasing economies of scale? ~~ Large firms buy in bulk and pay less for each unit.
+c What are financial economies of scale? ~~ Large firms can borrow more easily and at lower interest rates.
+c What is an external economy of scale? ~~ A fall in average cost because the whole industry grows, such as a pool of trained workers.
+c What is an external diseconomy of scale? ~~ A rise in average cost because the industry grows, such as traffic or higher local wages.
+c How is average revenue calculated? ~~ Total revenue ÷ quantity sold. It equals price.

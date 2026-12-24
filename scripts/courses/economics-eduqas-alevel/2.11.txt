@@ -1,0 +1,50 @@
+g What do supply-side policies try to shift? || Long-run aggregate supply || Aggregate demand only || The short-run Phillips curve || The demand for imports
+g Which of these is an interventionist supply-side policy? || Government spending on training || Cutting the top rate of income tax || Weakening the power of trade unions || Selling state-owned businesses
+g Which of these is a market-based supply-side policy? || Cutting rules that firms must follow || Building a new railway with public money || Giving grants for university research || Running free courses for the unemployed
+g What is trend growth? || The average rate of growth over many years || The rate of growth in the last three months || The highest rate of growth ever recorded || The growth in the price level each year
+g What is human capital? || The skills and knowledge of workers || The money that workers have saved || The number of people in a country || The machines that workers use
+g Why might a government cut benefits as a supply-side policy? || To increase the incentive to take a job || To increase spending by poorer families || To cut the number of available workers || To raise the pay that workers demand
+g How does better childcare raise aggregate supply? || More parents are able to take a job || Parents spend more money in shops || Children need fewer years in school || Firms pay lower rates of business tax
+g Which is an example of infrastructure? || A motorway || A bank loan || A tax cut || A brand name
+g What is one aim of trade union reform? || To make wages and working hours more flexible || To make sure that all workers join a union || To raise wages above the equilibrium level || To make it harder for firms to hire workers
+g What happens to the price level when LRAS shifts right and AD does not change? || It falls || It rises || It stays the same || It doubles
+g Which policy would raise labour mobility between regions? || Building more affordable homes || Raising the tax on house sales || Closing local railway lines || Limiting the number of new homes
+r An economy has a large negative output gap. Why might supply-side policies do little at first? || Extra capacity is not used if demand is too low || Extra capacity always raises the rate of inflation || Training schemes stop people from being productive || Firms never invest unless interest rates are high
+r A government cuts taxes on high incomes. Which result would show that it has worked as a supply-side policy? || Hours worked and new businesses both increase || Spending on luxury imports increases sharply || The gap between rich and poor becomes wider || The government has to borrow more each year
+r Why might school spending raise growth by less than expected? || Some skilled people may move to other countries || Educated people are always less productive at work || Schools reduce the number of teachers in work || Spending on schools does not count as spending
+r Which policy raises both AD now and LRAS later? || Building a high-speed rail line || Reducing the power of unions || Raising the rate of income tax || Removing rules on shop hours
+r A policy makes it easier for firms to dismiss workers. What is the strongest argument against it? || Workers feel less secure, so firms may invest less in training them || Firms would then be unable to change the number of people they employ || Unemployment can never fall when labour markets become more flexible || It would shift the short-run aggregate supply curve to the left at once
+wg 2 Define a supply-side policy. || A government policy to increase the productive capacity of the economy; by improving the quantity, quality or efficiency of factors or markets
+wg 2 State two interventionist supply-side policies. || Any two: spending on education or training; infrastructure; grants for research
+p 5 Explain, using an AD/AS diagram, the effect of a successful training programme. || Workers have more skills; output per worker rises; LRAS shifts right; real output rises; the price level falls if AD does not change
+p 6 Explain how lower corporation tax might increase economic growth. || Firms keep more of their profit; they have more funds and more reason to invest; new capital raises productivity; foreign firms may move in; AD rises through investment; LRAS shifts right in the long run
+p 8 Discuss whether supply-side policies are better than demand-side policies for increasing growth. || Raise potential output; growth without inflation; improve trade; but slow; some are costly; may widen inequality; demand-side works faster when there is spare capacity; in the long run demand policy only raises prices; judgement that it depends on the output gap
+p 9 Evaluate the view that market-based supply-side policies are unfair. || Tax cuts help high earners most; benefit cuts hurt the poor; weaker unions lower pay for some; but they can create jobs, which help the poor most; growth pays for services; interventionist policies such as education can raise equality; judgement by design of the policy
+p 4 Explain one supply-side policy that could improve the current account. || Spending on research or training; raises quality or productivity; lowers unit costs; so exports are more competitive and rise
+p 3 State three side effects that supply-side policies might have. || Greater inequality; a cost to the government; less job security or weaker environmental protection
+p 10 Assess the effectiveness of spending on education as a way of raising the trend rate of growth. || Raises skills and productivity; workers can adapt to new technology; more research; higher tax revenue; helps equality; but takes many years; opportunity cost; depends on quality and on matching skills to jobs; skilled people may emigrate; demand is also needed; judgement
+c What is the aim of supply-side policies? ~~ To raise productive capacity and make markets work better.
+c What is the difference between market-based and interventionist policies? ~~ Market-based policies reduce the role of the state. Interventionist policies use state spending and action.
+c How is a successful supply-side policy shown on an AD/AS diagram? ~~ LRAS shifts right, so output rises and the price level falls.
+c How is a successful supply-side policy shown on a PPF? ~~ The frontier shifts outwards.
+c How do lower income taxes act as a supply-side policy? ~~ Workers keep more of their pay, so they may work more or take a job.
+c How does spending on infrastructure raise productivity? ~~ People and goods move faster, so firms' costs fall.
+c How does privatisation act as a supply-side policy? ~~ The profit motive and competition may raise efficiency.
+c What is an advantage of supply-side policies over demand-side policies? ~~ They can raise output and lower inflation at the same time.
+c What are the main weaknesses of supply-side policies? ~~ They are slow, may cost a lot and do not help if demand is too low.
+c How can supply-side policies worsen inequality? ~~ Lower taxes for the rich and lower benefits for the poor widen the gap.
+c How do supply-side policies help the current account? ~~ Lower costs and better quality make exports more competitive.
+c How can immigration policy affect aggregate supply? ~~ Letting in skilled workers raises the size and quality of the labour force.
+c How do supply-side policies affect the natural rate of unemployment? ~~ They can lower it by improving skills, mobility and incentives.
+c Why do grants for research raise growth? ~~ New ideas raise productivity, and private firms would do too little on their own.
+c What is red tape? ~~ Rules and paperwork that add to firms' costs.
+c Why might lower taxes not make people work more? ~~ They can earn the same income in fewer hours, so some may choose more leisure.
+c What are flexible working practices? ~~ Part-time, temporary and changing hours that let firms match staff to demand.
+c How might apprenticeships help an economy? ~~ They give young people skills that firms need, so output per worker rises.
+c Why is healthcare a supply-side policy? ~~ Healthy workers are more productive and take less time off.
+c What does competition do for aggregate supply? ~~ It pushes firms to cut costs and improve, so capacity grows.
+c What is an unwanted side effect of deregulation? ~~ Safety, job security or the environment may suffer.
+c Why are supply-side policies often joined with demand management? ~~ Demand must grow with capacity, or the extra capacity is not used.
+g What is deregulation? || Removing rules that limit firms || Adding rules to protect workers || Buying firms for the state || Raising taxes on large firms
+wg 2 State two ways to increase labour market flexibility. || Easier hiring and dismissal; part-time or temporary contracts, or weaker trade unions, or better training
+wg 2 State the difference between market-based and interventionist supply-side policies. || Market-based policies reduce the role of government, such as tax cuts; interventionist policies use government action, such as spending on training

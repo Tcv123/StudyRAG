@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.1 — International Trade</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 International Trade</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Trade and Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain comparative advantage with numbers and diagrams, evaluate free trade and protectionism, calculate the terms of trade, and discuss globalisation and the World Trade Organization.</p>
+
+<h2>1. Absolute and Comparative Advantage</h2>
+
+
+<h3>Absolute Advantage (Adam Smith, 1776)</h3>
+
+<div class="definition">
+<strong>Absolute advantage:</strong> A country has an absolute advantage in producing a good if it can produce it using fewer resources (or produce more per unit of input) than another country.
+</div>
+
+<p>If Country A is better at producing wine and Country B is better at producing cloth, each should specialise in its strength and trade. Both consume more than under autarky (self-sufficiency).</p>
+
+<h3>Comparative Advantage (David Ricardo, 1817)</h3>
+
+<div class="definition">
+<strong>Comparative advantage:</strong> A country has a comparative advantage in a good if it can produce it at a <em>lower opportunity cost</em> than another country. Even if one country has an absolute advantage in both goods, mutually beneficial trade is still possible.
+</div>
+
+<h3>Assumptions and Limitations of Comparative Advantage</h3>
+<ul>
+  <li><strong>Constant costs of production</strong> — in reality, opportunity costs tend to increase as resources are reallocated (concave PPF).</li>
+  <li><strong>No transport costs</strong> — in practice, these can erode the gains from trade.</li>
+  <li><strong>Perfect factor mobility within countries</strong> — workers displaced from declining industries may struggle to retrain.</li>
+  <li><strong>No externalities</strong> — trade can cause environmental damage not captured in the model.</li>
+  <li><strong>Two countries, two goods</strong> — the real world is far more complex.</li>
+  <li><strong>Free trade assumed</strong> — tariffs, quotas, and non-tariff barriers distort outcomes.</li>
+  <li><strong>Static model</strong> — does not account for dynamic comparative advantage where countries develop new strengths over time (e.g. South Korea moving from textiles to semiconductors).</li>
+</ul>
+
+<div class="exam-tip">
+Always state the assumptions you are making when using a comparative advantage model. Evaluation marks come from questioning whether these assumptions hold in the real world.
+</div>
+
+<h3>Worked example</h3>
+
+<p>With all its resources, each country can make:</p>
+
+<table>
+    <tr><th></th><th>Wheat (tonnes)</th><th>Cars</th></tr>
+    <tr><td><strong>Country A</strong></td><td>100</td><td>50</td></tr>
+    <tr><td><strong>Country B</strong></td><td>60</td><td>20</td></tr>
+</table>
+
+<p>Country A has an <strong>absolute</strong> advantage in both. Now find the opportunity cost:</p>
+
+<table>
+    <tr><th></th><th>Cost of 1 car</th><th>Cost of 1 tonne of wheat</th></tr>
+    <tr><td><strong>Country A</strong></td><td>100 ÷ 50 = <strong>2 tonnes</strong></td><td>0.5 car</td></tr>
+    <tr><td><strong>Country B</strong></td><td>60 ÷ 20 = <strong>3 tonnes</strong></td><td>0.33 car</td></tr>
+</table>
+
+<ul>
+    <li>A gives up less wheat to make a car, so A has a comparative advantage in <strong>cars</strong>.</li>
+    <li>B gives up fewer cars to grow wheat, so B has a comparative advantage in <strong>wheat</strong>.</li>
+    <li>Both gain if one car is traded for <strong>between 2 and 3 tonnes</strong> of wheat.</li>
+</ul>
+
+<p><strong>On a diagram:</strong> draw a straight PPF for each country. The slopes are different, because opportunity costs are different. After trade, each can consume at a point <strong>outside</strong> its own PPF. If the slopes were the same, there would be no gain from trade.</p>
+
+<div class="exam-tip">Work out <strong>opportunity cost</strong> first. The country that makes more of a good does not always have the comparative advantage in it.</div>
+
+<h2>2. The terms of trade</h2>
+
+<p><strong>Index of export prices ÷ index of import prices × 100</strong></p>
+
+<p><strong>Example.</strong> Export prices are 120 and import prices are 96. The terms of trade are 120 ÷ 96 × 100 = <strong>125</strong>. Each unit of exports now buys 25% more imports than in the base year.</p>
+
+<h3>The Case for Free Trade</h3>
+<p>Based on the principle of <strong>comparative advantage</strong>, free trade allows countries to specialise in goods where they have the lowest opportunity cost, increasing total global output and enabling mutual gains from trade.</p>
+<ul>
+<li>Lower prices for consumers (access to cheaper goods)</li>
+<li>Greater product variety</li>
+<li>Economies of scale from larger markets</li>
+<li>Increased competition drives efficiency and innovation</li>
+<li>Technology transfer through FDI and trade</li>
+</ul>
+
+<h3>Who may lose from free trade?</h3>
+
+<ul>
+    <li><strong>Workers</strong> in industries that cannot compete with imports.</li>
+    <li><strong>New firms</strong> in developing countries, which are too small to have low costs.</li>
+    <li><strong>Governments</strong> that depend on tariffs for tax revenue.</li>
+    <li><strong>Countries</strong> that specialise in one product whose price falls.</li>
+</ul>
+
+<h2>3. Methods of protection</h2>
+
+<table>
+    <tr><th>Method</th><th>How it works</th></tr>
+    <tr><td><strong>Tariff</strong></td><td>A tax on imports</td></tr>
+    <tr><td><strong>Quota</strong></td><td>A limit on the amount imported</td></tr>
+    <tr><td><strong>Subsidy</strong></td><td>Lowers home firms' costs, so they can sell for less</td></tr>
+    <tr><td><strong>Exchange rate</strong></td><td>A low currency makes imports dearer</td></tr>
+    <tr><td><strong>Rules and paperwork</strong></td><td>Safety, health or labelling rules make importing slow and costly</td></tr>
+</table>
+
+<h3>The Effects of a Tariff: Diagram Analysis</h3>
+
+<p>Assume the country is a <strong>price taker</strong> on world markets, so world supply is perfectly elastic at the world price P<sub>w</sub>. A specific tariff T raises the price paid by domestic consumers to P<sub>w</sub> + T.</p>
+
+<div class="diagram-box">
+<svg width="460" height="380" viewBox="0 0 460 380">
+  <defs>
+    <marker id="arrTar" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#1a1a2e"/></marker>
+  </defs>
+
+  
+  <polygon points="70,250 146,250 194,215 70,215" fill="#16a34a" fill-opacity="0.28"/>
+  <polygon points="146,250 194,215 146,215" fill="#dc2626" fill-opacity="0.45"/>
+  <rect x="194" y="215" width="98" height="35" fill="#f59e0b" fill-opacity="0.40"/>
+  <polygon points="292,215 340,250 292,250" fill="#dc2626" fill-opacity="0.45"/>
+
+  
+  <line x1="70" y1="310" x2="425" y2="310" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrTar)"/>
+  <line x1="70" y1="310" x2="70" y2="30" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrTar)"/>
+  <text x="245" y="345" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600">Quantity</text>
+  <text x="16" y="170" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600" transform="rotate(-90,16,170)">Price</text>
+
+  
+  <line x1="90" y1="290" x2="410" y2="60" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="414" y="62" font-size="12" fill="#2563eb" font-weight="bold">S(dom)</text>
+
+  
+  <line x1="90" y1="70" x2="410" y2="300" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="414" y="298" font-size="12" fill="#dc2626" font-weight="bold">D(dom)</text>
+
+  
+  <line x1="70" y1="250" x2="398" y2="250" stroke="#1a1a2e" stroke-width="2"/>
+  <text x="402" y="250" font-size="10" fill="#1a1a2e" font-weight="bold">S(world)</text>
+  <line x1="70" y1="215" x2="398" y2="215" stroke="#1a1a2e" stroke-width="2" stroke-dasharray="7,4"/>
+  <text x="402" y="211" font-size="10" fill="#1a1a2e" font-weight="bold">S(world)+T</text>
+
+  
+  <text x="63" y="254" text-anchor="end" font-size="12" fill="#1a1a2e" font-weight="600">Pw</text>
+  <text x="63" y="219" text-anchor="end" font-size="12" fill="#1a1a2e" font-weight="600">Pw+T</text>
+
+  
+  <circle cx="243" cy="180" r="3.5" fill="#1a1a2e"/>
+  <text x="250" y="176" font-size="9" fill="#64748b">no-trade equilibrium</text>
+
+  
+  <line x1="146" y1="250" x2="146" y2="310" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="194" y1="215" x2="194" y2="310" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="292" y1="215" x2="292" y2="310" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="340" y1="250" x2="340" y2="310" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <circle cx="146" cy="250" r="3" fill="#1a1a2e"/>
+  <circle cx="194" cy="215" r="3" fill="#1a1a2e"/>
+  <circle cx="292" cy="215" r="3" fill="#1a1a2e"/>
+  <circle cx="340" cy="250" r="3" fill="#1a1a2e"/>
+  <text x="146" y="324" text-anchor="middle" font-size="11" fill="#1a1a2e">Q1</text>
+  <text x="194" y="324" text-anchor="middle" font-size="11" fill="#1a1a2e">Q2</text>
+  <text x="292" y="324" text-anchor="middle" font-size="11" fill="#1a1a2e">Q3</text>
+  <text x="340" y="324" text-anchor="middle" font-size="11" fill="#1a1a2e">Q4</text>
+
+  
+  <text x="112" y="238" font-size="12" fill="#14532d" font-weight="bold">a</text>
+  <text x="158" y="234" font-size="11" fill="#7f1d1d" font-weight="bold">b</text>
+  <text x="240" y="238" font-size="12" fill="#78350f" font-weight="bold">c</text>
+  <text x="300" y="245" font-size="11" fill="#7f1d1d" font-weight="bold">d</text>
+
+  
+  <text x="243" y="268" text-anchor="middle" font-size="9" fill="#1a1a2e">Imports before tariff</text>
+  <line x1="146" y1="272" x2="340" y2="272" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="146" y1="269" x2="146" y2="275" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="340" y1="269" x2="340" y2="275" stroke="#1a1a2e" stroke-width="1"/>
+  <text x="243" y="288" text-anchor="middle" font-size="9" fill="#1a1a2e">Imports after tariff</text>
+  <line x1="194" y1="292" x2="292" y2="292" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="194" y1="289" x2="194" y2="295" stroke="#1a1a2e" stroke-width="1"/>
+  <line x1="292" y1="289" x2="292" y2="295" stroke="#1a1a2e" stroke-width="1"/>
+</svg>
+<div class="diagram-caption">Figure 1: The welfare effects of a tariff. Price rises from Pw to Pw+T; domestic output rises from Q1 to Q2; consumption falls from Q4 to Q3; imports fall from Q1–Q4 to Q2–Q3.</div>
+</div>
+
+<h4>Reading the areas</h4>
+<table>
+<tr><th>Area</th><th>Who is affected</th><th>Effect</th></tr>
+<tr><td><strong>a + b + c + d</strong></td><td>Consumers</td><td><strong>Fall in consumer surplus.</strong> Consumers pay a higher price on a smaller quantity.</td></tr>
+<tr><td><strong>a</strong></td><td>Domestic producers</td><td><strong>Gain in producer surplus.</strong> They receive a higher price and sell more (Q1 → Q2). This is a transfer from consumers, not a net gain to society.</td></tr>
+<tr><td><strong>c</strong></td><td>Government</td><td><strong>Tariff revenue</strong> = tariff per unit × imports after the tariff, i.e. T × (Q3 − Q2). Also a transfer from consumers.</td></tr>
+<tr><td><strong>b</strong></td><td>Society</td><td><strong>Production deadweight loss.</strong> Output between Q1 and Q2 is produced domestically at a higher resource cost than it could be imported for — a misallocation of resources.</td></tr>
+<tr><td><strong>d</strong></td><td>Society</td><td><strong>Consumption deadweight loss.</strong> Consumers who valued the good above the world price but below Pw+T no longer buy it; that surplus is destroyed, not transferred.</td></tr>
+</table>
+
+<p><strong>Net welfare effect = −(b + d).</strong> The tariff causes a net welfare loss equal to the two triangles, because a and c are only transfers between groups within the country.</p>
+
+<div class="exam-tip">
+The commonest error is to claim the whole loss of consumer surplus is a welfare loss. It is not — most of it is transferred to producers (a) and to the government (c). Only the two triangles (b and d) are lost to the economy. Label the areas on your diagram and say explicitly which are transfers and which are deadweight losses.
+</div>
+
+<h3>Arguments For Protectionism</h3>
+<ul>
+<li><strong>Infant industry:</strong> New industries may need temporary protection to develop economies of scale before competing internationally.</li>
+<li><strong>Protect employment:</strong> Prevent job losses in industries facing cheap imports (e.g. steel, textiles).</li>
+<li><strong>Strategic industries:</strong> Protect industries vital for national security (defence, food, energy).</li>
+<li><strong>Anti-dumping:</strong> Prevent foreign firms selling below cost to destroy domestic competition.</li>
+<li><strong>Improve current account:</strong> Reducing imports improves the trade balance.</li>
+<li><strong>Raise government revenue:</strong> Tariffs generate tax income (important in developing countries with limited domestic tax bases).</li>
+<li><strong>Environmental/labour standards:</strong> Prevent a "race to the bottom" where countries compete by lowering standards.</li>
+</ul>
+
+<h3>Arguments Against Protectionism</h3>
+<ul>
+<li><strong>Higher prices for consumers</strong> — tariffs and quotas raise prices and reduce choice.</li>
+<li><strong>Retaliation:</strong> Trading partners may impose their own tariffs, reducing exports (trade wars).</li>
+<li><strong>Inefficiency:</strong> Protected firms lack competitive pressure to become efficient (X-inefficiency).</li>
+<li><strong>Infant industries may never grow up</strong> — protection can become permanent (lobbying to maintain it).</li>
+<li><strong>Misallocation of resources:</strong> Resources stay in uncompetitive industries instead of moving to areas of comparative advantage.</li>
+<li><strong>Deadweight welfare loss:</strong> Tariffs create welfare losses (reduced consumer surplus).</li>
+</ul>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: US-China Trade War (2018-2020)</strong><br>
+In 2018, the US imposed tariffs on approximately $360 billion of Chinese imports (up to 25% on many goods), citing unfair trade practices and intellectual property theft. China retaliated with tariffs on $110 billion of US goods (targeting agriculture and manufacturing). Effects: US consumer prices rose (estimated $831 per household per year in higher costs), US agricultural exports to China collapsed (soybean exports fell by 75%), global supply chains were disrupted, and business investment uncertainty increased. Studies estimated the tariffs reduced US GDP by 0.3-0.7%. The trade war demonstrated the costs of protectionism — both countries were worse off, though the tariffs did reduce the bilateral trade deficit somewhat.
+</div>
+
+<h2>4. Globalisation</h2>
+
+<div class="definition">
+    <strong>Globalisation</strong> — National economies become more closely linked through trade, investment, movement of people and technology.
+</div>
+
+<h3>Causes of Globalisation</h3>
+<ul>
+  <li><strong>Reduced trade barriers</strong> — tariff reductions through GATT/WTO rounds (average tariffs on manufactures fell from well over 20% in the late 1940s to low single digits by the 2010s, although the US raised its tariffs sharply in 2025).</li>
+  <li><strong>Improved transport</strong> — containerisation cut shipping costs by over 90%; air freight enables just-in-time global supply chains.</li>
+  <li><strong>Advances in ICT</strong> — internet, fibre optics, and mobile technology enable instant communication and e-commerce across borders.</li>
+  <li><strong>Deregulation of financial markets</strong> — removal of capital controls allows free movement of money between countries.</li>
+  <li><strong>Growth of trading blocs</strong> — EU, NAFTA/USMCA, ASEAN reduce barriers between member states.</li>
+  <li><strong>Growth of transnational corporations (TNCs)</strong> — firms like Apple, Toyota, and Unilever operate supply chains spanning dozens of countries.</li>
+  <li><strong>Political change</strong> — collapse of the Soviet Union and China's opening up (post-1978 reforms) brought billions into the global market economy.</li>
+</ul>
+
+<h3>Consequences of Globalisation</h3>
+
+<table>
+  <tr><th>Benefits</th><th>Costs</th></tr>
+  <tr><td>Greater consumer choice and lower prices from competition</td><td>Structural unemployment in industries exposed to cheaper imports (e.g. UK steel, US manufacturing)</td></tr>
+  <tr><td>Economies of scale for firms accessing larger markets</td><td>Widening inequality — gains concentrated among skilled workers and capital owners</td></tr>
+  <tr><td>Technology transfer to developing countries raises productivity</td><td>Environmental degradation — increased carbon emissions from transport; race to the bottom on regulation</td></tr>
+  <tr><td>Reduced absolute poverty — over 1 billion lifted out of extreme poverty since 1990</td><td>Cultural homogenisation — loss of local traditions and languages</td></tr>
+  <tr><td>FDI brings capital, jobs, and management expertise to host nations</td><td>Tax avoidance by TNCs shifting profits to low-tax jurisdictions</td></tr>
+  <tr><td>Increased specialisation based on comparative advantage</td><td>Contagion risk — financial crises spread quickly (e.g. 2008 Global Financial Crisis)</td></tr>
+</table>
+
+<div class="eval-box">
+<strong>Evaluation:</strong> Globalisation is not inherently good or bad. The key issue is the <em>distribution</em> of gains. Developing countries with good governance and institutions (e.g. South Korea, Vietnam) have benefited greatly, while those with weak institutions or primary product dependency (e.g. some Sub-Saharan African nations) have seen fewer gains. Government policy — such as retraining programmes, progressive taxation, and environmental regulation — is crucial to ensuring the benefits are widely shared.
+</div>
+
+<h2>5. The UK's trade</h2>
+
+<ul>
+    <li>The UK sells more <strong>services</strong> than it buys. Finance, business services, education and tourism are strong.</li>
+    <li>It buys more <strong>goods</strong> than it sells. Its main goods exports include machinery, cars, medicines and aircraft parts.</li>
+    <li>The EU as a whole is its largest trading partner, and the USA is the largest single country.</li>
+</ul>
+
+<h2>6. The World Trade Organisation (WTO)</h2>
+
+
+<div class="definition">
+<strong>WTO:</strong> An international organisation (established 1995, successor to GATT) with 166 members, responsible for setting rules for international trade and resolving trade disputes.
+</div>
+
+<h3>Key Functions</h3>
+<ul>
+  <li><strong>Negotiate trade liberalisation</strong> — multilateral trade rounds aim to reduce tariffs and non-tariff barriers (e.g. Uruguay Round, Doha Round).</li>
+  <li><strong>Dispute settlement</strong> — a binding legal process to resolve trade conflicts between members (e.g. Boeing-Airbus subsidies dispute).</li>
+  <li><strong>Monitor trade policies</strong> — regular reviews of members' trade policies promote transparency.</li>
+  <li><strong>Most Favoured Nation (MFN) principle</strong> — members must treat all other WTO members equally (cannot give one country a better tariff rate without giving it to all, except within trading blocs).</li>
+  <li><strong>Technical assistance</strong> to developing countries to help them participate in global trade.</li>
+</ul>
+
+<h3>Limitations of the WTO</h3>
+<ul>
+  <li><strong>Doha Round stalemate</strong> — launched 2001, still incomplete. Developing and developed countries cannot agree on agriculture subsidies and market access.</li>
+  <li><strong>Slow decision-making</strong> — consensus required among 166 members.</li>
+  <li><strong>Enforcement challenges</strong> — dispute resolution can take years; powerful countries may ignore rulings.</li>
+  <li><strong>Rise of bilateral/regional deals</strong> — countries increasingly bypass the WTO to form their own agreements.</li>
+  <li><strong>Criticism from developing countries</strong> — rules seen as favouring developed nations (e.g. agricultural subsidies in the EU and US distort markets).</li>
+</ul>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: China's WTO Accession (2001)</strong><br>
+China joined the WTO in December 2001 after 15 years of negotiations. Effects: China's exports grew from $266 billion (2001) to over $3.5 trillion (2022), becoming the world's largest goods exporter. China cut its average tariff from over 40% in the early 1990s to under 10%. Benefits included massive poverty reduction (~800 million lifted out of extreme poverty) and lower consumer prices worldwide. Costs included: the "China shock" — an estimated 2&ndash;2.4 million US jobs lost (1999&ndash;2011, according to research by David Autor and co-authors), allegations of currency manipulation and state subsidies violating WTO rules, and concerns about intellectual property protection. China's experience illustrates both the enormous gains from trade integration and the distributional challenges that accompany it.
+</div>
+
+
+
+</div>
+</body>
+</html>

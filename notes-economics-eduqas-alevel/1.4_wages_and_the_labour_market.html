@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.4 — Wages and the Labour Market</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Wages and the Labour Market</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Microeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain how wages are set, why they differ, and how flexibility, the minimum wage and migration affect labour markets. Eduqas does not require marginal revenue product theory.</p>
+
+<h2>1. The demand for labour</h2>
+
+<p>Labour is a <strong>derived demand</strong>. Firms want workers only because consumers want what the workers make.</p>
+
+<table>
+    <tr><th>Influence</th><th>Effect on demand for labour</th></tr>
+    <tr><td>Demand for the product rises</td><td>Rises</td></tr>
+    <tr><td>Workers become more productive</td><td>Rises</td></tr>
+    <tr><td>Machines become cheaper</td><td>May fall, if they replace workers</td></tr>
+    <tr><td>Employers' tax on jobs rises</td><td>Falls</td></tr>
+</table>
+
+<p>A change in the <strong>wage</strong> causes a movement along the curve. The other influences <strong>shift</strong> it.</p>
+
+<p><strong>Demand for labour is more elastic when:</strong></p>
+
+<ul>
+    <li>machines can easily replace workers</li>
+    <li>wages are a <strong>large share</strong> of total cost</li>
+    <li>demand for the <strong>product</strong> is elastic</li>
+    <li>firms have more <strong>time</strong> to change how they work.</li>
+</ul>
+
+<h2>2. The supply of labour</h2>
+
+<table>
+    <tr><th>Influence</th><th>Effect</th></tr>
+    <tr><td><strong>Pay</strong> compared with other jobs</td><td>Higher pay attracts workers</td></tr>
+    <tr><td><strong>Skills and training</strong> needed</td><td>Fewer people are able to do the job</td></tr>
+    <tr><td><strong>Conditions</strong>, hours, holidays</td><td>Pleasant jobs attract more workers</td></tr>
+    <tr><td><strong>Population and migration</strong></td><td>A larger labour force raises supply</td></tr>
+    <tr><td><strong>Benefits and income tax</strong></td><td>Affect the gain from working</td></tr>
+</table>
+
+<p><strong>The supply of labour is inelastic when</strong> training takes years, skills are rare, or workers cannot move easily.</p>
+
+<h2>3. Wage determination</h2>
+
+<h3>Wage Determination in a Competitive Labour Market</h3>
+
+<div class="diagram-box">
+<svg viewBox="0 0 480 330" width="480" height="330">
+  <defs><marker id="arrL1" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1a1a2e"/></marker></defs>
+  
+  <line x1="60" y1="280" x2="430" y2="280" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrL1)"/>
+  <line x1="60" y1="280" x2="60" y2="20" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrL1)"/>
+  
+  <line x1="90" y1="50" x2="380" y2="250" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="385" y="253" font-size="12" fill="#1a73e8" font-weight="bold">D (labour)</text>
+  
+  <line x1="90" y1="250" x2="380" y2="50" stroke="#e11d48" stroke-width="2.5"/>
+  <text x="385" y="53" font-size="12" fill="#e11d48" font-weight="bold">S(L)</text>
+  
+  <circle cx="235" cy="150" r="5" fill="#1a1a2e"/>
+  <line x1="60" y1="150" x2="235" y2="150" stroke="#666" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="235" y1="150" x2="235" y2="280" stroke="#666" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="35" y="154" font-size="12" fill="#1a1a2e" font-weight="bold">W*</text>
+  <text x="228" y="296" font-size="12" fill="#1a1a2e" font-weight="bold">L*</text>
+  
+  <text x="220" y="320" font-size="14" fill="#1a1a2e">Quantity of Labour</text>
+  <text x="12" y="150" font-size="14" fill="#1a1a2e" transform="rotate(-90,12,150)">Wage Rate (&pound;)</text>
+</svg>
+<p class="diagram-caption">Competitive labour market equilibrium. The wage (W*) and employment level (L*) are determined by the intersection of labour demand and labour supply.</p>
+</div>
+
+<p><strong>Factors causing wage differentials between occupations:</strong></p>
+<ul>
+  <li><strong>Differences in human capital</strong> &mdash; education, skills, training and experience raise productivity</li>
+  <li><strong>Compensating wage differentials</strong> &mdash; dangerous, unpleasant, or unsociable work commands higher wages (e.g. oil rig workers, night shifts)</li>
+  <li><strong>Differences in the value of output</strong> &mdash; some workers generate much more revenue (e.g. Premier League footballers)</li>
+  <li><strong>Barriers to entry</strong> &mdash; professional qualifications restrict supply (e.g. doctors, lawyers) &rarr; higher wages</li>
+  <li><strong>Trade union power</strong> &mdash; unions bargain for above-market wages</li>
+  <li><strong>Monopsony power</strong> &mdash; dominant employers suppress wages below competitive levels</li>
+  <li><strong>Discrimination</strong> &mdash; gender, race, age, disability</li>
+  <li><strong>Geographical immobility</strong> &mdash; workers may be unable to move to where wages are higher</li>
+  <li><strong>Occupational immobility</strong> &mdash; workers may lack skills to switch to higher-paying jobs</li>
+</ul>
+
+<h3>Why do wages differ?</h3>
+
+<h3>Wage Differentials</h3>
+<p>Wages differ across occupations and workers due to:</p>
+<ul>
+<li><strong>Compensating wage differentials:</strong> Higher wages for dangerous, unpleasant, or unsocial hours (e.g. oil rig workers, night shift workers).</li>
+<li><strong>Human capital:</strong> Education, training, experience, and skills increase productivity and command higher wages.</li>
+<li><strong>Barriers to entry:</strong> Professional qualifications (doctors, lawyers) restrict supply and raise wages.</li>
+<li><strong>Trade union power:</strong> Unions can negotiate wages above the market-clearing level.</li>
+<li><strong>Monopsony power:</strong> A dominant employer (like the NHS for nurses) can suppress wages below the competitive level.</li>
+<li><strong>Discrimination:</strong> Gender, ethnic, or age discrimination can lead to unequal pay for equal work.</li>
+</ul>
+
+<p><strong>Effects of wage differences</strong></p>
+
+<ul>
+    <li>They <strong>signal</strong> where workers are needed and give a reason to train.</li>
+    <li>They can also lead to inequality and low morale.</li>
+</ul>
+
+<p><strong>Example.</strong> A surgeon earns far more than a cleaner. Demand for surgeons is high and inelastic, as nobody else can do the job. Supply is low and inelastic, as training takes over ten years. Many people are able to work as cleaners, so supply is large.</p>
+
+<h2>4. Labour market flexibility</h2>
+
+<div class="definition">
+    <strong>Labour market flexibility</strong> — How quickly wages, hours and the number of workers change when conditions change.
+</div>
+
+<table>
+    <tr><th>Factor</th><th>Why it may reduce flexibility</th></tr>
+    <tr><td><strong>Strong trade unions</strong></td><td>Wages do not fall when demand falls</td></tr>
+    <tr><td><strong>Strict employment law</strong></td><td>Hiring and dismissing workers is slow and costly</td></tr>
+    <tr><td><strong>High benefits</strong></td><td>There is less reason to take a low-paid job</td></tr>
+    <tr><td><strong>High income tax</strong></td><td>Working more brings a smaller gain</td></tr>
+</table>
+
+<p><strong>For flexibility:</strong> firms adapt quickly, unemployment may be lower and foreign investment may rise.</p>
+
+<p><strong>Against it:</strong> jobs are less secure, pay can be low, and firms may train people less.</p>
+
+<h3>How Unions Try to Raise Wages</h3>
+<ul>
+  <li><strong>Bargaining directly for a wage floor</strong> above the market rate, backed by the threat of industrial action.</li>
+  <li><strong>Restricting labour supply</strong> — supporting minimum qualification requirements, closed shops (now unlawful in the UK) or professional licensing, shifting S<sub>L</sub> left.</li>
+  <li><strong>Raising labour demand</strong> — supporting productivity deals, training and "buy British" campaigns to shift labour demand right, which raises wages <em>and</em> employment.</li>
+</ul>
+
+<h2>5. The national minimum wage</h2>
+
+<div class="definition">
+    <strong>Minimum wage</strong> — The lowest hourly wage that employers are allowed by law to pay.
+</div>
+
+<p><strong>On a diagram:</strong> draw the minimum wage as a horizontal line above the equilibrium wage. The supply of labour is then greater than demand. The gap is a <strong>surplus of labour</strong>, which is unemployment.</p>
+
+<table>
+    <tr><th>Possible benefits</th><th>Possible costs</th></tr>
+    <tr><td>Higher income for the low paid</td><td>Fewer jobs or shorter hours</td></tr>
+    <tr><td>More reason to work and not live on benefits</td><td>Higher costs, so higher prices</td></tr>
+    <tr><td>Lower staff turnover and more effort</td><td>Other workers want pay rises too</td></tr>
+    <tr><td>Less spent by the state on benefits</td><td>Small firms may close</td></tr>
+</table>
+
+<p><strong>What does it depend on?</strong></p>
+
+<ul>
+    <li><strong>How far</strong> it is above the equilibrium wage. Below it, there is no effect.</li>
+    <li>The <strong>elasticity</strong> of demand for labour. If demand is inelastic, few jobs are lost.</li>
+    <li>Whether the economy is <strong>growing</strong> at the time.</li>
+</ul>
+
+<h2>6. Migration</h2>
+
+<ul>
+    <li>Immigration shifts the <strong>supply</strong> of labour to the right. If nothing else changes, wages fall and employment rises.</li>
+    <li>Migrants also <strong>spend</strong>, so demand for goods and labour rises too.</li>
+    <li>They may fill gaps in skills, for example in health care.</li>
+    <li>Some low-skilled local workers may face more competition.</li>
+    <li>Pressure on housing and schools may rise in some areas.</li>
+</ul>
+
+<p><strong>For the country that people leave:</strong> it receives money sent home, but may lose skilled workers.</p>
+
+<h2>7. Links to the wider economy</h2>
+
+<p>A larger, more skilled and more flexible labour force shifts <strong>long-run aggregate supply</strong> to the right. That is why governments treat labour markets as part of supply-side policy.</p>
+
+<div class="exam-tip">Always say <strong>which</strong> labour market you mean. A minimum wage has a large effect on cafes but none on banking.</div>
+
+</div>
+</body>
+</html>

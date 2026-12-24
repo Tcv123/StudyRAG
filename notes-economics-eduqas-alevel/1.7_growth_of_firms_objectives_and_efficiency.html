@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.7 — Growth of Firms, Objectives and Efficiency</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.7 Growth of Firms, Objectives and Efficiency</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Microeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain why and how firms grow, the objectives that they may follow, and what efficiency means. You must also evaluate the effects of mergers.</p>
+
+<h2>1. Why Firms Grow</h2>
+
+<p>Firms seek to grow for several strategic and economic reasons:</p>
+<ul>
+  <li><strong>Economies of scale</strong> &mdash; lower long-run average costs as output increases</li>
+  <li><strong>Increased market power</strong> &mdash; ability to set higher prices, influence suppliers</li>
+  <li><strong>Increased market share</strong> &mdash; greater dominance and pricing power</li>
+  <li><strong>Diversification</strong> &mdash; spread risk across products/markets</li>
+  <li><strong>Managerial motives</strong> &mdash; empire building, higher salaries linked to firm size</li>
+  <li><strong>Shareholder pressure</strong> &mdash; growth increases share price and dividends</li>
+  <li><strong>Survival</strong> &mdash; in competitive markets, firms that don't grow may be acquired or fail</li>
+  <li><strong>Synergies</strong> &mdash; combining complementary resources from two firms</li>
+</ul>
+
+<p><strong>Constraints on growth:</strong></p>
+<ul>
+  <li><strong>Size of the market</strong> &mdash; limited demand caps potential growth</li>
+  <li><strong>Access to finance</strong> &mdash; banks may refuse lending; small firms face credit constraints</li>
+  <li><strong>Diseconomies of scale</strong> &mdash; costs rise if the firm grows too large</li>
+  <li><strong>Regulation</strong> &mdash; Competition and Markets Authority (CMA) may block mergers</li>
+  <li><strong>Owner objectives</strong> &mdash; some owners prefer satisficing over maximising growth</li>
+  <li><strong>Management capacity</strong> &mdash; shortage of skilled managers limits coordination</li>
+</ul>
+
+<h2>2. Organic vs External Growth</h2>
+
+<h3>Internal (Organic) Growth</h3>
+
+<div class="definition">
+<strong>Organic growth</strong> is expansion from within the firm, using its own resources: reinvesting profits, expanding capacity, developing new products, hiring more workers, or entering new markets.
+</div>
+
+<p><strong>Advantages:</strong> Lower risk, maintains corporate culture, financed from retained profits, steady and sustainable.</p>
+<p><strong>Disadvantages:</strong> Slow, may miss market opportunities, limited by internal resources.</p>
+
+<h3>External Growth (Mergers and Acquisitions)</h3>
+
+<div class="definition">
+<strong>External growth</strong> occurs through mergers (two firms agree to join) or acquisitions/takeovers (one firm buys another). It allows rapid expansion and access to new markets, technologies, or resources.
+</div>
+
+<table>
+  <tr><th>Type of Integration</th><th>Description</th><th>Motives</th><th>Example</th></tr>
+  <tr><td><strong>Horizontal</strong></td><td>Merger between firms at the same stage of production in the same industry</td><td>Economies of scale, increased market share, eliminate competitor</td><td>Facebook acquiring Instagram (2012)</td></tr>
+  <tr><td><strong>Vertical forward</strong></td><td>Merger with a firm at a later stage (closer to consumer)</td><td>Control distribution, secure retail outlets, higher profit margins</td><td>Brewery buying a pub chain</td></tr>
+  <tr><td><strong>Vertical backward</strong></td><td>Merger with a firm at an earlier stage (closer to raw materials)</td><td>Secure supply, control quality, reduce input costs</td><td>Supermarket buying a farm</td></tr>
+  <tr><td><strong>Conglomerate (lateral)</strong></td><td>Merger with a firm in a completely different industry</td><td>Diversification, risk-bearing economies, asset stripping</td><td>Virgin Group (airlines, trains, media, health)</td></tr>
+</table>
+
+<div class="eval-box">
+<strong>Evaluation &mdash; Are mergers always beneficial?</strong><br>
+<strong>Benefits:</strong> Economies of scale, synergies, access to new markets, greater R&amp;D capacity.<br>
+<strong>Costs:</strong> Diseconomies of scale, culture clashes, job losses, reduced competition and choice for consumers, potential for regulatory intervention by the CMA.<br>
+<strong>Key point:</strong> Many mergers fail to deliver expected synergies &mdash; studies suggest over 50% of mergers destroy shareholder value.<br>
+<strong>Demergers:</strong> a demerger is when a firm splits into two or more separate firms, e.g. Unilever spinning off its ice-cream business (The Magnum Ice Cream Company, 2025). Reasons include lack of synergies, diseconomies of scale, focusing on core activities, and raising the combined share value. Effects: the separate firms may become more focused and efficient, but may lose economies of scale; workers may face restructuring; consumers may benefit from more competition.
+</div>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: Facebook/Meta&rsquo;s Acquisition of Instagram (2012) and WhatsApp (2014)</strong><br>
+Facebook acquired Instagram for $1bn and WhatsApp for $19bn. These were <strong>horizontal integrations</strong> in the social media market. Motives included: eliminating potential competitors, acquiring user bases (Instagram had 30m users; WhatsApp had 450m), and gaining access to mobile-first platforms. Critics argued these acquisitions reduced competition and contributed to Meta&rsquo;s dominance, leading to an FTC antitrust case in the US (in November 2025 a US judge ruled that Meta was not currently a monopoly, as it competes with TikTok and YouTube; the FTC has appealed). This illustrates how external growth can increase <strong>monopoly power</strong> and reduce <strong>contestability</strong>.
+</div>
+
+<h3>Evaluating mergers</h3>
+
+<table>
+    <tr><th>Group</th><th>May gain</th><th>May lose</th></tr>
+    <tr><td><strong>Consumers</strong></td><td>Lower prices through economies of scale; better products</td><td>Less choice; higher prices if competition falls</td></tr>
+    <tr><td><strong>Workers</strong></td><td>More secure jobs in a stronger firm</td><td>Job losses when two offices become one</td></tr>
+    <tr><td><strong>Owners</strong></td><td>Higher profit and share price</td><td>Money lost if the merger fails</td></tr>
+    <tr><td><strong>The economy</strong></td><td>A firm that can compete abroad</td><td>Monopoly power</td></tr>
+</table>
+
+<p><strong>Why do many mergers fail?</strong> Managers may pay too much, two cultures may clash, computer systems may not work together, and <strong>diseconomies of scale</strong> may appear.</p>
+
+<h2>3. Business objectives</h2>
+
+<h2>4. Business Objectives</h2>
+
+<h3>Profit Maximisation</h3>
+<div class="definition">
+<strong>Profit maximisation</strong> occurs where <strong>Marginal Cost (MC) = Marginal Revenue (MR)</strong>, provided MC is rising through MR. This is the traditional neoclassical assumption about firm behaviour — firms produce the output level where the extra cost of producing one more unit exactly equals the extra revenue earned.
+</div>
+<p>At any output below MC = MR, the firm can increase profit by producing more (MR > MC, so each extra unit adds to profit). At any output above MC = MR, producing more reduces profit (MC > MR). Therefore profit is maximised precisely at MC = MR.</p>
+
+<h3>Revenue Maximisation</h3>
+<div class="definition">
+<strong>Revenue maximisation</strong> occurs where <strong>MR = 0</strong>. The firm produces as much as possible while each additional unit still adds to total revenue. Beyond this point, MR becomes negative and total revenue would fall.
+</div>
+<p>A revenue-maximising firm produces more output and charges a lower price than a profit-maximising firm. This objective may be pursued by managers seeking to grow the business or maximise their own bonuses (which may be linked to sales revenue rather than profit).</p>
+
+<h3>Sales Maximisation</h3>
+<div class="definition">
+<strong>Sales maximisation</strong> (Baumol) occurs where the firm sells as many units as possible while still making at least <strong>normal profit</strong> (i.e. AC = AR). The firm maximises output subject to the constraint of not making a loss.
+</div>
+<p>This produces even more output at an even lower price than revenue maximisation. Firms may pursue this to gain market share, deter entry, or satisfy managerial growth targets.</p>
+
+<h3>Satisficing</h3>
+<div class="definition">
+<strong>Satisficing</strong> (Herbert Simon) means achieving a satisfactory level of profit rather than the absolute maximum. Firms aim for "good enough" outcomes that satisfy the demands of different stakeholder groups (shareholders, managers, workers, customers).
+</div>
+<p>This is realistic because:</p>
+<ul>
+<li>Firms face uncertainty and lack perfect information about costs and revenue</li>
+<li>Managers may prefer a quiet life to the relentless pursuit of maximum profit</li>
+<li>Different stakeholders have conflicting objectives that must be balanced</li>
+<li>The principal-agent problem means managers (agents) may not act in shareholders' (principals') best interests</li>
+</ul>
+
+<h3>Other objectives</h3>
+
+<ul>
+    <li><strong>Survival:</strong> a new firm, or any firm in a recession, may aim only to stay open.</li>
+    <li><strong>Market share:</strong> a firm may accept lower profit now to gain power later.</li>
+    <li><strong>Social and community aims:</strong> a charity shop or a green energy firm may put people or the environment first.</li>
+</ul>
+
+<h3>Different people want different things</h3>
+
+<table>
+    <tr><th>Stakeholder</th><th>Likely aim</th></tr>
+    <tr><td><strong>Owners</strong></td><td>High profit and a rising share price</td></tr>
+    <tr><td><strong>Managers</strong></td><td>Good pay, status and larger sales</td></tr>
+    <tr><td><strong>Workers</strong></td><td>Higher wages and secure jobs</td></tr>
+    <tr><td><strong>Consumers</strong></td><td>Low prices and good quality</td></tr>
+    <tr><td><strong>Government</strong></td><td>Tax revenue, jobs and clean air</td></tr>
+</table>
+
+<p>A firm may <strong>satisfice</strong>. This means that it makes enough profit to please its owners and then follows other aims.</p>
+
+<h2>5. Efficiency</h2>
+
+<div class="definition">
+    <strong>Productive efficiency</strong> — Output is made at the lowest possible average cost. This is where MC cuts AC.
+</div>
+
+<div class="definition">
+    <strong>Allocative efficiency</strong> — Resources make the goods that consumers value most. This is where price equals marginal cost.
+</div>
+
+<div class="definition">
+    <strong>Dynamic efficiency</strong> — Efficiency that improves over time through new products and better methods.
+</div>
+
+<div class="definition">
+    <strong>Pareto efficiency</strong> — Nobody can be made better off without making somebody else worse off.
+</div>
+
+<h3>Why does P = MC matter?</h3>
+
+<ul>
+    <li><strong>Price</strong> shows how much consumers value the last unit.</li>
+    <li><strong>Marginal cost</strong> shows the value of the resources used to make it.</li>
+    <li>If price is <strong>greater</strong> than marginal cost, society would gain from more output.</li>
+    <li>If price is <strong>less</strong> than marginal cost, too much is being made.</li>
+</ul>
+
+<h3>On the production possibility frontier</h3>
+
+<ul>
+    <li>Every point <strong>on</strong> the frontier is productively efficient.</li>
+    <li>Only <strong>one</strong> point is allocatively efficient: the mix of goods that society wants most.</li>
+</ul>
+
+<h2>6. Efficiency Comparisons</h2>
+
+<div class="definition">
+<strong>Allocative efficiency:</strong> P = MC — resources allocated to their highest-valued use.<br>
+<strong>Productive efficiency:</strong> Production at the minimum of ATC — lowest possible cost per unit.<br>
+<strong>Dynamic efficiency:</strong> Improvement in products and processes over time through innovation and R&D.<br>
+<strong>X-efficiency:</strong> Producing at the lowest cost given existing technology (no managerial slack).
+</div>
+
+<table>
+<tr><th>Efficiency Type</th><th>Perfect Competition</th><th>Monopoly</th><th>Oligopoly</th></tr>
+<tr><td><strong>Allocative</strong></td><td>Yes (P = MC)</td><td>No (P > MC)</td><td>No (P > MC)</td></tr>
+<tr><td><strong>Productive</strong></td><td>Yes (long run)</td><td>No (not at min ATC)</td><td>Possibly (competitive pressure)</td></tr>
+<tr><td><strong>Dynamic</strong></td><td>Weak (no supernormal profit for R&D)</td><td>Potentially strong (profits fund innovation)</td><td>Often strong (profits + competitive pressure)</td></tr>
+<tr><td><strong>X-efficiency</strong></td><td>Strong (competitive pressure)</td><td>Weak (no pressure to minimise costs)</td><td>Moderate</td></tr>
+</table>
+
+<div class="exam-tip">
+The Schumpeter argument is crucial for evaluation — monopoly profits can fund innovation that benefits consumers in the long run (dynamic efficiency). This is the strongest counter-argument to the standard case against monopoly. Always mention it in essays on monopoly.
+</div>
+
+<div class="exam-tip">Do not write only "it is efficient". Say <strong>which type</strong> of efficiency you mean, and show where it is on your diagram.</div>
+
+</div>
+</body>
+</html>

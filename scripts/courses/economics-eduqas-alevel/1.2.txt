@@ -1,0 +1,20 @@
+r Good weather raises the supply of strawberries in the same week that a tennis tournament raises demand. What can be said for certain? || Quantity rises, but the change in price is unclear || Price rises, but the change in quantity is unclear || Quantity falls, but the change in price is unclear || Price falls, but the change in quantity is unclear
+r A demand curve runs from £10 at zero sales to £4 at 60 units, where the market is in equilibrium. What is the consumer surplus? || £180 || £240 || £360 || £600
+r A supply curve runs from £2 at zero output to £8 at 40 units, where the market is in equilibrium. What is the producer surplus? || £120 || £160 || £240 || £320
+wr 6 Discuss how useful supply and demand diagrams are for predicting the price of a good. || They show the direction of change in price and quantity when one curve shifts; they make firms and governments think about causes; but real markets have many changes at once, so the result may be unclear; the exact position and slope of the curves is not known; some prices are fixed or controlled; judgement that they are better for direction than for exact figures
+wr 8 Evaluate the likely effects of a large rise in the price of electricity on the market for electric cars. || Electricity is a complement, so running costs rise and demand for electric cars falls; price and quantity fall; producer surplus falls; but petrol may also have risen, or subsidies may continue; the size depends on how important running costs are to buyers; buyers may focus on the environment; judgement supported by the relative costs
+c What is a normal good? ~~ A good for which demand rises when income rises.
+c Why does a demand curve slope downwards? ~~ A lower price makes the good cheaper than its substitutes and raises buyers' real income, so more is bought.
+c What is the substitution effect of a price fall? ~~ The good is now cheaper compared with other goods, so consumers switch to it.
+c Why does a supply curve slope upwards? ~~ A higher price makes extra output profitable, and marginal cost rises in the short run.
+c What is a product market? ~~ A market in which finished goods and services are bought and sold.
+c What are firms and consumers assumed to aim for? ~~ Firms aim to maximise profit, and consumers aim to maximise satisfaction.
+c What does ceteris paribus mean? ~~ Other things being equal: only one factor changes at a time.
+c How is consumer surplus calculated from a straight-line diagram? ~~ It is the triangle between the demand curve and the price: ½ × base × height.
+c What is producer surplus? ~~ The difference between the price a producer receives and the lowest price they would accept.
+c Where is the sum of consumer and producer surplus largest? ~~ At the free-market equilibrium, if there are no externalities.
+c What happens to price when demand falls and supply does not change? ~~ Price and quantity both fall.
+c What causes a movement along a supply curve? ~~ A change in the price of the good itself.
+c Why does a rise in wages shift a supply curve to the left? ~~ It raises the cost of production, so firms supply less at each price.
+c What is the marginal utility of a good? ~~ The extra satisfaction gained from one more unit.
+c What does a rise in the price of a substitute do to demand? ~~ It shifts the demand curve for the good to the right.

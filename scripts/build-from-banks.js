@@ -97,7 +97,8 @@ function own(id) {
     if (x.length !== 2) throw new Error(`${at}: needs a question and an answer`);
     if (k === 'p') {
       const y = x[0].match(/^(\d+) (\S+) ([\s\S]*)$/);
-      return put({ q: lines(y[3]), marks: +y[1], command: y[2].replace(/_/g, ' '), markScheme: split(x[1]).map(lines).join('\n') });
+      // "Explain why …" can be typed once: a question that starts with a small letter gets its command word back
+      return put({ q: lines(/^[a-z]/.test(y[3]) ? `${y[2].replace(/_/g, ' ')} ${y[3]}` : y[3]), marks: +y[1], command: y[2].replace(/_/g, ' ').replace(/,$/, ''), markScheme: split(x[1]).map(lines).join('\n') });
     }
     const y = x[0].match(/^(\d+) ([\s\S]*)$/);
     put({ q: lines(y[2]), marks: +y[1], tier: TIER[k[1]], modelAnswer: split(x[1]).map(lines).join('\n') });

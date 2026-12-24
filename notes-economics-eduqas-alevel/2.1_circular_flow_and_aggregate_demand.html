@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.1 — Circular Flow and Aggregate Demand</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.1 Circular Flow and Aggregate Demand</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Macroeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain the circular flow, injections and withdrawals, the idea of the multiplier, and what makes up aggregate demand. You do <strong>not</strong> need to calculate the multiplier.</p>
+
+<h2>1. The Circular Flow of Income</h2>
+
+
+<div class="definition">
+<strong>The circular flow of income</strong> is a model showing how money flows continuously between households and firms in the economy. Households supply factors of production (labour, land, capital, enterprise) to firms and receive factor incomes (wages, rent, interest, profit). Firms use these factors to produce goods and services, which households buy with their income.
+</div>
+
+<div class="diagram-box">
+<svg viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg" width="520" style="max-width:100%;background:#fff;border-radius:6px" font-family="system-ui,-apple-system,sans-serif">
+  
+  <rect x="160" y="40" width="200" height="60" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="260" y="75" font-size="13" fill="#1d4ed8" text-anchor="middle" font-weight="600">HOUSEHOLDS</text>
+  
+  <rect x="160" y="300" width="200" height="60" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <text x="260" y="335" font-size="13" fill="#15803d" text-anchor="middle" font-weight="600">FIRMS</text>
+  
+  
+  <path d="M160,70 C80,70 80,330 160,330" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#amacro0)"/>
+  <text x="50" y="205" font-size="11" fill="#374151" text-anchor="middle" font-weight="600">Factor</text>
+  <text x="50" y="218" font-size="11" fill="#374151" text-anchor="middle">services</text>
+  <text x="50" y="231" font-size="11" fill="#374151" text-anchor="middle">(labour,</text>
+  <text x="50" y="244" font-size="11" fill="#374151" text-anchor="middle">capital)</text>
+  
+  <path d="M360,330 C440,330 440,70 360,70" fill="none" stroke="#d97706" stroke-width="2" marker-end="url(#amacro0)"/>
+  <text x="472" y="205" font-size="11" fill="#d97706" text-anchor="middle" font-weight="600">Income</text>
+  <text x="472" y="218" font-size="11" fill="#d97706" text-anchor="middle">(wages,</text>
+  <text x="472" y="231" font-size="11" fill="#d97706" text-anchor="middle">profit,</text>
+  <text x="472" y="244" font-size="11" fill="#d97706" text-anchor="middle">rent)</text>
+  
+  
+  <path d="M260,300 L260,145" fill="none" stroke="#15803d" stroke-width="1.8" stroke-dasharray="7,4" marker-end="url(#amacro0)"/>
+  
+  <path d="M270,145 L270,300" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="7,4" marker-end="url(#amacro0)"/>
+  <text x="215" y="200" font-size="11" fill="#15803d" text-anchor="end">Goods &</text>
+  <text x="215" y="213" font-size="11" fill="#15803d" text-anchor="end">services</text>
+  <text x="285" y="200" font-size="11" fill="#dc2626" text-anchor="start">Spending</text>
+  <text x="285" y="213" font-size="11" fill="#dc2626" text-anchor="start">(C)</text>
+  
+  <rect x="100" y="285" width="55" height="44" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+  <text x="127" y="303" font-size="9" fill="#15803d" text-anchor="middle" font-weight="600">Injections</text>
+  <text x="127" y="314" font-size="9" fill="#15803d" text-anchor="middle">I + G + X</text>
+  <text x="127" y="325" font-size="9" fill="#15803d" text-anchor="middle">↑ income</text>
+  
+  <rect x="365" y="285" width="55" height="44" rx="4" fill="#fef9c3" stroke="#d97706" stroke-width="1.2"/>
+  <text x="392" y="303" font-size="9" fill="#d97706" text-anchor="middle" font-weight="600">Leakages</text>
+  <text x="392" y="314" font-size="9" fill="#d97706" text-anchor="middle">S + T + M</text>
+  <text x="392" y="325" font-size="9" fill="#d97706" text-anchor="middle">↓ income</text>
+</svg>
+<div class="diagram-caption">Figure 1: The circular flow of income with injections (J) and withdrawals (W)</div>
+</div>
+
+<h3>Injections and Withdrawals (Leakages)</h3>
+<table>
+<tr><th>Injections (J) — money entering the flow</th><th>Withdrawals (W) — money leaving the flow</th></tr>
+<tr><td><strong>Investment (I):</strong> Spending by firms on capital goods (machinery, technology, buildings)</td><td><strong>Savings (S):</strong> Income not spent on consumption (held in banks, pensions, etc.)</td></tr>
+<tr><td><strong>Government spending (G):</strong> Public spending on services, infrastructure, wages of public sector workers</td><td><strong>Taxation (T):</strong> Income tax, VAT, corporation tax — removed from the flow by government</td></tr>
+<tr><td><strong>Exports (X):</strong> Spending by foreigners on domestically produced goods/services — money flows in from abroad</td><td><strong>Imports (M):</strong> Spending by domestic consumers on foreign goods/services — money flows out abroad</td></tr>
+</table>
+
+<h3>Equilibrium in the Circular Flow</h3>
+<div class="equation">National income is in equilibrium when: J = W (i.e., I + G + X = S + T + M)</div>
+<ul>
+  <li>If <strong>J > W</strong>: more money is entering than leaving → national income <strong>rises</strong> → the economy grows</li>
+  <li>If <strong>W > J</strong>: more money is leaving than entering → national income <strong>falls</strong> → the economy contracts</li>
+  <li>If <strong>J = W</strong>: national income is in equilibrium (stable, not necessarily at full employment)</li>
+</ul>
+
+<h3>Why income, output and spending are equal</h3>
+
+<p>Firms produce goods worth £100. They pay this out as wages, rent, interest and profit, so <strong>income</strong> is £100. When the goods are sold, <strong>expenditure</strong> is £100. It is the same flow, measured at three points.</p>
+
+<h2>2. The multiplier process</h2>
+
+<div class="definition">
+    <strong>Multiplier</strong> — A change in an injection leads to a larger final change in national income.
+</div>
+
+<p><strong>Example.</strong> The government spends £100 million on a new hospital.</p>
+
+<ol>
+    <li>Builders and suppliers earn £100 million.</li>
+    <li>They save some, pay some in tax and buy some imports. They spend the rest in the UK.</li>
+    <li>That spending is income for shops and their workers.</li>
+    <li>They too spend part of it, and so on.</li>
+    <li>Each round is <strong>smaller</strong>, because some money leaks out as <strong>withdrawals</strong>.</li>
+</ol>
+
+<p><strong>The multiplier is larger</strong> when people spend most of their extra income on home-made goods.</p>
+
+<p><strong>It is smaller</strong> when saving, tax or spending on imports is high.</p>
+
+<p>It also works <strong>downwards</strong>. If a car factory closes, local shops lose sales, and then their workers spend less.</p>
+
+<h3>Why the AD Curve Slopes Downward</h3>
+<p>The AD curve shows a negative relationship between the price level and real output demanded. Three reasons:</p>
+<ol>
+  <li><strong>The wealth effect (Pigou effect)</strong> — a rise in the price level reduces the real value of wealth (savings, assets). Consumers feel poorer and spend less, reducing the quantity of output demanded.</li>
+  <li><strong>The interest rate effect</strong> — a higher price level increases demand for money. With a fixed money supply, this pushes up interest rates, which discourages borrowing for consumption and investment.</li>
+  <li><strong>The trade effect (international competitiveness)</strong> — a higher domestic price level makes exports more expensive and imports relatively cheaper, reducing net exports (X-M) and thus AD.</li>
+</ol>
+
+<div class="exam-tip">
+A movement <strong>along</strong> the AD curve is caused by a change in the price level. A <strong>shift</strong> of the AD curve is caused by a change in any of C, I, G, or (X-M) at every price level. The examiner specifically wants you to distinguish between movements along and shifts of the curve.
+</div>
+
+<h2>3. The components of aggregate demand</h2>
+
+<p><strong>AD = C + I + G + (X − M)</strong></p>
+
+<table>
+    <tr><th>Component</th><th>Meaning</th><th>Main influences</th></tr>
+    <tr><td><strong>Consumption (C)</strong></td><td>Spending by households</td><td>Income, wealth, interest rates, confidence, tax</td></tr>
+    <tr><td><strong>Investment (I)</strong></td><td>Spending by firms on capital goods</td><td>Expected profit, interest rates, confidence, tax, spare capacity</td></tr>
+    <tr><td><strong>Government spending (G)</strong></td><td>Spending by the state on goods and services</td><td>Policy, elections, the state of the economy</td></tr>
+    <tr><td><strong>Net exports (X − M)</strong></td><td>Exports minus imports</td><td>Exchange rate, incomes at home and abroad, quality and price</td></tr>
+</table>
+
+<p>In the UK, consumption is by far the <strong>largest</strong> part, at about 60% of the total.</p>
+
+<div class="exam-tip">In economics, <strong>investment</strong> means buying new capital goods such as machines. Buying shares or putting money in a bank is <strong>saving</strong>.</div>
+
+<h3>What affects consumption?</h3>
+
+<ul>
+    <li><strong>Income after tax:</strong> the most important influence.</li>
+    <li><strong>Wealth:</strong> if house prices rise, owners feel richer and spend more.</li>
+    <li><strong>Interest rates:</strong> higher rates make loans and mortgages dearer and reward saving.</li>
+    <li><strong>Expectations:</strong> people who fear losing their job will save more.</li>
+</ul>
+
+<h3>What affects investment?</h3>
+
+<ul>
+    <li><strong>Expected demand and profit:</strong> firms invest if they expect to sell more.</li>
+    <li><strong>Interest rates:</strong> higher rates raise the cost of borrowing.</li>
+    <li><strong>Taxes:</strong> lower tax on profit leaves more to invest.</li>
+    <li><strong>Confidence:</strong> uncertainty makes firms wait.</li>
+</ul>
+
+<p>Investment <strong>changes much more</strong> than consumption from year to year, because firms can delay it.</p>
+
+<h3>Shifts of the AD Curve</h3>
+<p>AD shifts right (increases) if any component increases at every price level, and shifts left (decreases) if any component falls:</p>
+<table>
+  <tr><th>Component</th><th>Factors causing an increase in AD (rightward shift)</th></tr>
+  <tr><td><strong>Consumption (C)</strong></td><td>Lower interest rates, rising consumer confidence, rising asset prices (wealth effect), credit availability, tax cuts, falling saving ratio</td></tr>
+  <tr><td><strong>Investment (I)</strong></td><td>Lower interest rates, rising business confidence, technological advance, corporation tax cuts, increased capacity utilisation</td></tr>
+  <tr><td><strong>Government spending (G)</strong></td><td>Expansionary fiscal policy — increased spending on infrastructure, health, education, defence</td></tr>
+  <tr><td><strong>Net exports (X-M)</strong></td><td>Depreciation of the exchange rate, stronger growth in trading partners, improved competitiveness</td></tr>
+</table>
+
+<div class="diagram-box">
+<svg viewBox="-9 0 469 350" width="460" height="350">
+  <defs><marker id="arr6" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1a1a2e"/></marker></defs>
+  <line x1="60" y1="290" x2="420" y2="290" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arr6)"/>
+  <line x1="60" y1="290" x2="60" y2="20" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arr6)"/>
+  <text x="210" y="330" font-size="13" fill="#1a1a2e" font-weight="600">Real GDP</text>
+  <text x="10" y="160" font-size="13" fill="#1a1a2e" font-weight="600" transform="rotate(-90,10,160)">Price Level</text>
+  
+  <path d="M 100 60 Q 200 160, 340 270" stroke="#1a73e8" stroke-width="2.5" fill="none"/>
+  <text x="345" y="275" font-size="12" fill="#1a73e8" font-weight="600">AD1</text>
+  
+  <path d="M 160 60 Q 260 160, 400 270" stroke="#e11d48" stroke-width="2.5" fill="none"/>
+  <text x="405" y="275" font-size="12" fill="#e11d48" font-weight="600">AD2</text>
+  
+  <path d="M 60 80 Q 140 160, 270 270" stroke="#22c55e" stroke-width="2.5" fill="none" stroke-dasharray="6,4"/>
+  <text x="275" y="275" font-size="12" fill="#22c55e" font-weight="600">AD3</text>
+  
+  <line x1="230" y1="165" x2="290" y2="165" stroke="#e11d48" stroke-width="2" marker-end="url(#arr6)"/>
+  <line x1="210" y1="175" x2="160" y2="175" stroke="#22c55e" stroke-width="2" marker-end="url(#arr6)"/>
+  <text x="245" y="155" font-size="10" fill="#e11d48">Increase in AD</text>
+  <text x="120" y="195" font-size="10" fill="#22c55e">Decrease in AD</text>
+</svg>
+<p class="diagram-caption">Shifts of the AD curve. AD shifts right (AD1 to AD2) when any component increases. AD shifts left (AD1 to AD3) when any component decreases.</p>
+</div>
+
+
+
+</div>
+</body>
+</html>

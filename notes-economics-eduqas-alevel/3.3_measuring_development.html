@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 3.3 — Measuring Development</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Measuring Development</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Trade and Development</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain what development means and evaluate different ways of measuring it, including GDP, GNP, purchasing power parity and the Human Development Index. You do <strong>not</strong> need to calculate the HDI.</p>
+
+<div class="definition">
+    <strong>Economic development</strong> — A lasting improvement in people's quality of life, including income, health, education and freedom.
+</div>
+
+<div class="definition">
+    <strong>Economic growth</strong> — A rise in real output.
+</div>
+
+<h3>Growth and development are not the same</h3>
+
+<table>
+    <tr><th>Growth without development</th><th>Development without much growth</th></tr>
+    <tr><td>Oil income goes to a few families</td><td>A poor country gives every child a school place</td></tr>
+    <tr><td>Factories pollute rivers</td><td>Clean water cuts disease</td></tr>
+    <tr><td>Money is spent on weapons</td><td>People gain the right to vote</td></tr>
+</table>
+
+<p>Growth usually <strong>helps</strong> development, because it pays for schools and hospitals. But it does not <strong>guarantee</strong> it.</p>
+
+<h3>MEDCs, LEDCs and emerging economies</h3>
+
+<table>
+    <tr><th>Group</th><th>Typical features</th><th>Examples</th></tr>
+    <tr><td><strong>MEDC</strong> (more economically developed country)</td><td>High income, long life, most jobs in services</td><td>Japan, Germany</td></tr>
+    <tr><td><strong>Emerging economy</strong></td><td>Fast growth, new industries, large gaps in income</td><td>India, Brazil</td></tr>
+    <tr><td><strong>LEDC</strong> (less economically developed country)</td><td>Low income, many workers in farming, poor services</td><td>Malawi, Niger</td></tr>
+</table>
+
+<h2>1. GDP and GNP</h2>
+
+<ul>
+    <li><strong>GDP:</strong> the value of output made <strong>inside</strong> a country.</li>
+    <li><strong>GNP:</strong> GDP <strong>plus</strong> net income from abroad. It is now often called GNI.</li>
+</ul>
+
+<p><strong>Example.</strong> A country's GDP is $100 billion. Foreign firms send home profits of $15 billion. Its people working abroad send back $5 billion of income. GNP = 100 − 15 + 5 = <strong>$90 billion</strong>.</p>
+
+<ul>
+    <li>GNP may be <strong>lower</strong> than GDP where foreign firms own mines and factories.</li>
+    <li>GNP may be <strong>higher</strong> where many people earn income abroad.</li>
+</ul>
+
+<h3>Making fair comparisons</h3>
+
+<ol>
+    <li>Use figures <strong>per head</strong>, to allow for population.</li>
+    <li>Use <strong>real</strong> figures, to remove inflation.</li>
+    <li>Adjust for <strong>purchasing power parity</strong>.</li>
+</ol>
+
+<div class="definition">
+    <strong>Purchasing power parity (PPP)</strong> — An exchange rate that allows for differences in prices, so that the same sum buys the same basket of goods in each country.
+</div>
+
+<p><strong>Example.</strong> Income per head is $2,000 in one country and $40,000 in another. But $1 buys three times as much in the first. After the PPP adjustment, its income is about $6,000. The gap is still large, but it is smaller than it seemed.</p>
+
+<h3>The limits of income as a measure</h3>
+
+<ul>
+    <li>It is an <strong>average</strong>, and hides inequality.</li>
+    <li>It leaves out <strong>unpaid work</strong> and food that families grow for themselves.</li>
+    <li>It leaves out the <strong>informal economy</strong>, which is large in many LEDCs.</li>
+    <li>It does not show <strong>health</strong>, <strong>education</strong>, <strong>safety</strong> or <strong>freedom</strong>.</li>
+    <li>It ignores <strong>pollution</strong> and lost forests.</li>
+    <li>The data may be <strong>poor</strong> or out of date.</li>
+</ul>
+
+<h2>2. The Human Development Index (HDI)</h2>
+
+<p>The United Nations publishes the HDI. It has three parts:</p>
+
+<table>
+    <tr><th>Part</th><th>Measured by</th></tr>
+    <tr><td><strong>Health</strong></td><td>Life expectancy at birth</td></tr>
+    <tr><td><strong>Education</strong></td><td>Average years of schooling for adults, and expected years for children</td></tr>
+    <tr><td><strong>Living standards</strong></td><td>Income (GNI) per head, adjusted for PPP</td></tr>
+</table>
+
+<p>Each part is given a value from 0 to 1. They are then combined into <strong>one figure between 0 and 1</strong>. A higher figure means a higher level of development. Switzerland and Norway are above 0.95, while some countries in Africa are below 0.45.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Shows more than income</td><td>Leaves out inequality, freedom and the environment</td></tr>
+    <tr><td>Simple to compare and rank</td><td>Averages hide regions and groups</td></tr>
+    <tr><td>Uses data that most countries have</td><td>The equal weights are a matter of opinion</td></tr>
+    <tr><td>Makes governments think about health and education</td><td>Changes slowly, so it is not good for short periods</td></tr>
+</table>
+
+<div class="exam-tip">Compare a country's rank by <strong>income</strong> with its rank by <strong>HDI</strong>. If its HDI rank is much lower, it is not turning its income into health and education for its people.</div>
+
+<h2>3. Other measures</h2>
+
+<table>
+    <tr><th>Measure</th><th>What it shows</th></tr>
+    <tr><td><strong>Structure of the economy</strong></td><td>A high share of workers in farming suggests low development</td></tr>
+    <tr><td><strong>Infant mortality</strong></td><td>Quality of health care, food and water</td></tr>
+    <tr><td><strong>Doctors per 1,000 people</strong></td><td>Access to health care</td></tr>
+    <tr><td><strong>Adult literacy</strong></td><td>Quality of education</td></tr>
+    <tr><td><strong>Mobile phones per 100 people</strong></td><td>Access to information and banking</td></tr>
+    <tr><td><strong>Internet access</strong></td><td>Links to markets and learning</td></tr>
+    <tr><td><strong>Access to clean water</strong></td><td>Basic living conditions</td></tr>
+</table>
+
+<p><strong>Example: mobile phones.</strong> In Kenya many people have no bank account but pay by phone. Farmers can check crop prices before they sell. Phones are easy to count, but a family may have a phone and still lack clean water.</p>
+
+<h2>4. The Millennium Development Goals</h2>
+
+<p>In 2000 the United Nations set eight goals to reach by <strong>2015</strong>. They included halving extreme poverty and hunger, primary school for all children, and fewer deaths of mothers and children.</p>
+
+<ul>
+    <li>The goal of <strong>halving extreme poverty</strong> was met early, mainly because of fast growth in <strong>China</strong>.</li>
+    <li>Progress was much slower in parts of Africa.</li>
+    <li>In 2015 they were replaced by 17 <strong>Sustainable Development Goals</strong>, set for 2030.</li>
+</ul>
+
+<p>Goals give a clear aim and help to raise money. But setting a goal does not show <strong>how</strong> to reach it, and success in one large country can hide failure in others.</p>
+
+<h2>5. Sample answer</h2>
+
+<p><strong>Question:</strong> Evaluate the use of GDP per head as a measure of development. (8 marks)</p>
+
+<ul>
+    <li>GDP per head is available for nearly every country, and high figures often go with long lives and good schools.</li>
+    <li>With a PPP adjustment, it shows what people can afford to buy.</li>
+    <li><strong>But</strong> it is an average. In an oil-rich country a few families may own most of the wealth.</li>
+    <li>It leaves out work in the home and on family farms, so it may be too low for LEDCs.</li>
+    <li>It says nothing directly about health, education or freedom.</li>
+    <li>The HDI covers three areas and gives a fuller picture, although it also ignores inequality.</li>
+    <li><strong>Overall,</strong> GDP per head is a useful starting point, but it should be used <strong>together with</strong> other measures.</li>
+</ul>
+
+</div>
+</body>
+</html>

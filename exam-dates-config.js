@@ -467,6 +467,12 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Programming and System Development', date: '2027-06-07', time: 'PM', duration: '2h 45m' },
     { paper: 'Component 2 — Computer Architecture, Data, Communication and Applications', date: '2027-06-15', time: 'AM', duration: '2h 45m' },
   ],
+  // Eduqas A-level Economics A520, from Eduqas's final summer 2027 timetable.
+  'Economics_Eduqas|alevel': [
+    { paper: 'Component 1 — Economic Principles', date: '2027-05-10', time: 'AM', duration: '1h 30m' },
+    { paper: 'Component 2 — Exploring Economic Behaviour', date: '2027-05-17', time: 'PM', duration: '2h 30m' },
+    { paper: 'Component 3 — Evaluating Economic Models and Policies', date: '2027-06-07', time: 'AM', duration: '2h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

@@ -1,0 +1,35 @@
+g What is demand-pull inflation? || Prices rise as spending grows faster than output || Prices rise as wages and materials cost more || Prices fall as firms find cheaper ways to work || Prices rise only in shops that sell luxury goods
+g What does a price index of 108 show if the base year is 100? || Prices are 8% higher than in the base year || Prices are 108% higher than in the base year || Prices have risen by 8% in the last month || Prices are 8 pounds higher than before
+g Why are goods given weights in a price index? || People spend more on some goods than others || Some goods are heavier to carry than others || Some goods are made in other countries || Prices of some goods never change at all
+g Who loses from unexpected inflation? || People who have lent money at a fixed rate || People who have borrowed at a fixed rate || Workers whose pay rises faster than prices || Owners of houses that rise in price
+g What is a deflationary spiral? || Falling prices cut spending, which cuts prices again || Rising wages push up prices, which push up wages again || Falling costs raise output, which raises living standards || Rising prices cut exports, which weakens the currency
+g In the equation MV = PT, what does V stand for? || How often each unit of money is spent || The value of all goods that are sold || The volume of goods that are traded || How much money the banks have lent
+g What is likely to cause cost-push inflation? || A sharp rise in the world price of oil || A large cut in the rate of income tax || A rise in consumer confidence || A fall in the rate of interest
+r Food has a weight of 40 and rises by 10%. Everything else has a weight of 60 and rises by 5%. By how much does the index rise? || 7.0% || 7.5% || 15.0% || 5.0%
+r Prices fall because new technology has cut costs in many industries. Why might this deflation be good? || Real incomes rise while output and jobs also grow || Consumers delay buying, so firms cut their prices more || The real value of debts falls, so borrowers are better off || The central bank can then raise interest rates sharply
+r Why does the quantity theory not always predict inflation well? || Velocity can fall when banks and people hold on to money || Money cannot be used to buy goods when output is rising || The number of sales can never change from year to year || The price level is always fixed by the government each year
+r Inflation is 3% and everyone expected 3%. Why are the costs likely to be small? || Wages, benefits and loans have been set with this in mind || Prices will stop rising as soon as the year comes to an end || Exports always become cheaper when inflation is steady || Firms no longer have to change the prices on any goods
+r Inflation is caused by a jump in world gas prices. Why might higher interest rates be a poor response? || They cut spending and output but do not lower the gas price || They raise spending and so make gas more expensive to buy || They weaken the currency and make imported gas cost more || They work at once, so there is no time to plan for the change
+wg 2 Define deflation. || A sustained fall; in the general price level
+wr 8 Evaluate whether deflation is always harmful to an economy. || Falling demand causes lost output and jobs; people delay spending; real debt rises; interest rates cannot fall far below zero; a spiral is hard to stop; but if costs fall through better productivity, real income and output rise; exports become more competitive; judgement that it depends on the cause and how long it lasts
+wr 6 Discuss whether a government should always try to cut inflation as fast as possible. || High inflation creates uncertainty and harms savers; exports lose competitiveness; early action stops expectations rising; but high interest rates cut output and jobs; supply shocks may pass; low inflation has small costs; judgement by cause and rate
+p 6 Explain how expectations can cause inflation to continue. || Workers expect prices to rise; they ask for higher pay; firms' costs rise, so SRAS shifts left; firms raise prices; higher prices lead to more pay claims; a wage–price spiral follows
+c How is inflation measured? ~~ By the percentage change in a weighted price index, usually over 12 months.
+c How is a weighted price index made? ~~ The price change of each good is multiplied by its share of spending, and the results are added.
+c What does the quantity theory of money say? ~~ MV = PT. If V and T are stable, a rise in the money supply raises prices.
+c What is one criticism of the quantity theory? ~~ V and T are not always stable, so more money may not raise prices.
+c What decides how costly inflation is? ~~ How high it is, what caused it and whether it was expected.
+c Why does inflation harm exports? ~~ Home prices rise faster than those abroad, so goods are less competitive.
+c Why might borrowers gain from inflation? ~~ The real value of what they owe falls.
+c What is demand-side deflation? ~~ Prices fall because AD has fallen. Output and jobs fall too.
+c What is supply-side deflation? ~~ Prices fall because costs have fallen or capacity has grown. Output rises.
+c Why does deflation raise the burden of debt? ~~ The sum owed is fixed, but wages and prices fall.
+c Why is a deflationary spiral hard to stop? ~~ Interest rates cannot be cut far below zero, and people wait for lower prices.
+c How can a government cut demand-pull inflation? ~~ By raising interest rates or taxes, or by cutting its spending.
+c How can supply-side policies cut inflation? ~~ They raise productive capacity and lower costs in the long run.
+c What are direct controls on inflation? ~~ Legal limits on rises in wages or prices.
+c What is a drawback of wage and price controls? ~~ They cause shortages, and prices may jump when they end.
+c How do you find the inflation rate from an index of 120 that rises to 126? ~~ (126 − 120) ÷ 120 × 100 = 5%.
+c What is hyperinflation? ~~ Extremely fast inflation, when money quickly loses its value.
+c What is imported inflation? ~~ A rise in prices because imports cost more, for example when the currency falls.
+g What is a wage–price spiral? || Pay rises push up prices, which lead to more pay rises || Pay cuts push down prices, which lead to more pay cuts || Prices rise as firms hire fewer workers than before || Wages rise as workers become more productive each year

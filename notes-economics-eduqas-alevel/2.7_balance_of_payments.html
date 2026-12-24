@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.7 — Balance of Payments</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.7 Balance of Payments</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Macroeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain why the balance of payments must balance, what causes current account deficits and surpluses, and evaluate their effects and the policies used to correct them.</p>
+
+<div class="definition">
+    <strong>Balance of payments</strong> — A record of all payments between one country and the rest of the world.
+</div>
+
+<div class="definition">
+    <strong>Current account</strong> — The part that records trade in goods and services, and income that flows in and out.
+</div>
+
+<p>You do not need to know every detail of the accounts.</p>
+
+<h2>1. Why does it always add up to zero?</h2>
+
+<p>If a country spends more abroad than it earns, the money must come from <strong>somewhere</strong>. It must borrow from other countries or sell them assets, such as firms, shares or property.</p>
+
+<p>So a <strong>deficit</strong> on the current account is matched by a <strong>net inflow</strong> on the capital and financial accounts.</p>
+
+<p><strong>Example.</strong> A country has a current account deficit of £50 billion. Net inflows of capital must be £50 billion.</p>
+
+<h2>2. Causes of imbalances</h2>
+
+<table>
+    <tr><th>Cause</th><th>How it leads to a deficit</th></tr>
+    <tr><td><strong>Low productivity</strong></td><td>Goods cost more to make than those from abroad</td></tr>
+    <tr><td><strong>High wages or other costs</strong></td><td>Exports are too dear</td></tr>
+    <tr><td><strong>High exchange rate</strong></td><td>Exports are dear and imports are cheap</td></tr>
+    <tr><td><strong>Loss of industry</strong></td><td>Fewer goods to export and more to import</td></tr>
+    <tr><td><strong>Commodity prices</strong></td><td>Importers of oil pay more when its price rises</td></tr>
+    <tr><td><strong>Protectionism abroad</strong></td><td>Tariffs keep out exports</td></tr>
+    <tr><td><strong>Fast growth at home</strong></td><td>Higher incomes suck in imports</td></tr>
+    <tr><td><strong>Comparative advantage</strong></td><td>Other countries gain an advantage in goods we used to sell</td></tr>
+</table>
+
+<p>The opposite of each can lead to a <strong>surplus</strong>.</p>
+
+<h3>Temporary or structural?</h3>
+
+<ul>
+    <li>A <strong>temporary (cyclical)</strong> deficit comes from a boom at home or a slump abroad. It often corrects itself.</li>
+    <li>A <strong>structural</strong> deficit lasts in good years and bad. It shows that industries are not competitive.</li>
+</ul>
+
+<h2>3. The terms of trade</h2>
+
+<p><strong>Terms of trade index = index of export prices ÷ index of import prices × 100</strong></p>
+
+<p><strong>Example.</strong> Export prices rise from 100 to 110. Import prices rise from 100 to 125.</p>
+
+<ul>
+    <li>110 ÷ 125 × 100 = <strong>88</strong></li>
+    <li>The terms of trade have <strong>worsened</strong>. The country must export more to buy the same imports.</li>
+</ul>
+
+<h3>Is a better figure good for the current account?</h3>
+
+<p>It depends on <strong>elasticity</strong>. If export prices rise and foreign demand is <strong>inelastic</strong>, export earnings rise. If demand is <strong>elastic</strong>, sales fall a lot and the current account gets worse.</p>
+
+<div class="exam-tip">"Better" terms of trade only means that export prices have risen compared with import prices. It does not always mean that the country is better off.</div>
+
+<h2>4. Do imbalances matter?</h2>
+
+<h3>A deficit</h3>
+
+<table>
+    <tr><th>Why it may be a problem</th><th>Why it may not be</th></tr>
+    <tr><td>Foreign debt and interest payments build up</td><td>Living standards are higher now, as people enjoy more goods</td></tr>
+    <tr><td>It may show that firms are not competitive</td><td>It may pay for machines that will raise future exports</td></tr>
+    <tr><td>Lenders may lose confidence, and the currency falls</td><td>A floating exchange rate may correct it</td></tr>
+    <tr><td>Jobs are lost in export industries</td><td>Foreign investors may be keen to lend or invest</td></tr>
+</table>
+
+<p>The size <strong>compared with GDP</strong>, the cause, and how it is paid for all matter.</p>
+
+<h3>A surplus</h3>
+
+<ul>
+    <li>It brings jobs in export industries and builds up assets abroad.</li>
+    <li>But people at home <strong>consume less</strong> than they could.</li>
+    <li>The currency may rise, and that harms other exporters.</li>
+    <li>Other countries may complain and put up <strong>tariffs</strong>.</li>
+</ul>
+
+<h2>5. Correcting a deficit</h2>
+
+<table>
+    <tr><th>Policy</th><th>How it works</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Lower exchange rate</strong></td><td>Exports cheaper, imports dearer</td><td>Inflation; works only if demand is elastic enough</td></tr>
+    <tr><td><strong>Deflation of demand</strong></td><td>Higher taxes or interest rates cut spending on imports</td><td>Lower growth and higher unemployment</td></tr>
+    <tr><td><strong>Supply-side reform</strong></td><td>Raises productivity and quality</td><td>Slow and may be costly</td></tr>
+    <tr><td><strong>Protectionism</strong></td><td>Tariffs or quotas cut imports</td><td>Retaliation, higher prices, less efficient firms</td></tr>
+</table>
+
+<ul>
+    <li>The first and last are <strong>expenditure switching</strong>: people buy home goods in place of imports.</li>
+    <li>Deflation is <strong>expenditure reducing</strong>: people buy less of everything.</li>
+</ul>
+
+<p><strong>Which is best?</strong> For a structural deficit, supply-side reform deals with the real cause. The others may only hide it for a time.</p>
+
+<h2>6. Sample answer</h2>
+
+<p><strong>Question:</strong> Evaluate whether a current account deficit harms an economy. (8 marks)</p>
+
+<ul>
+    <li>A deficit means that the country spends more abroad than it earns, so it must borrow or sell assets.</li>
+    <li>Interest and profits then flow abroad each year, which makes later deficits larger.</li>
+    <li>It may show low productivity, and so a loss of jobs in industry.</li>
+    <li><strong>However,</strong> if the money is invested in roads or factories, future exports may pay for it.</li>
+    <li>The UK has run deficits for many years while its economy has grown.</li>
+    <li>With a floating exchange rate, the pound can fall and make exports cheaper.</li>
+    <li><strong>Overall,</strong> a small or temporary deficit is not harmful. A large structural deficit that pays for consumption is a risk.</li>
+</ul>
+
+</div>
+</body>
+</html>

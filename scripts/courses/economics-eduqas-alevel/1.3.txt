@@ -1,0 +1,19 @@
+r Demand for a good is a straight line. What happens to price elasticity as price falls along it? || Demand becomes less elastic || Demand becomes more elastic || Elasticity stays the same || Elasticity becomes positive
+wg 2 State the formula for income elasticity of demand and what a negative value shows. || Percentage change in quantity demanded divided by percentage change in income; a negative value shows an inferior good
+wr 8 Evaluate the importance of price elasticity of demand to a government that wants to raise revenue from an indirect tax. || If demand is inelastic, quantity falls little, so revenue is high; more of the tax is passed on to consumers; examples are petrol and tobacco; but the tax then does little to cut consumption; poorer people may be hit hardest; elasticity can change over time as substitutes appear; estimates may be wrong; judgement that it is important but not the only factor
+c What is the formula for price elasticity of demand? ~~ Percentage change in quantity demanded ÷ percentage change in price.
+c What is the formula for income elasticity of demand? ~~ Percentage change in quantity demanded ÷ percentage change in income.
+c What is the formula for cross elasticity of demand? ~~ Percentage change in demand for good A ÷ percentage change in the price of good B.
+c What is the formula for price elasticity of supply? ~~ Percentage change in quantity supplied ÷ percentage change in price.
+c What happens to revenue if price rises when demand is inelastic? ~~ Total revenue rises, as quantity falls by a smaller percentage than price rises.
+c What happens to revenue if price rises when demand is elastic? ~~ Total revenue falls, as quantity falls by a larger percentage than price rises.
+c Where on a straight-line demand curve is elasticity equal to −1? ~~ At the midpoint, where total revenue is highest.
+c What are four determinants of price elasticity of demand? ~~ The number of substitutes, the share of income spent, whether it is a necessity or habit, and time.
+c Who bears most of a tax when demand is inelastic? ~~ Consumers, because the firm can pass on most of it in a higher price.
+c Who gains most of a subsidy when demand is inelastic? ~~ Consumers, because price falls by most of the subsidy.
+c Why is the supply of crops inelastic in the short run? ~~ They take time to grow, and many cannot be stored for long.
+c What does a cross elasticity of zero show? ~~ The two goods are not related.
+c Why might a firm want a range of goods with different income elasticities? ~~ Sales of some will hold up in a recession, while sales of others grow quickly in a boom.
+c How can a firm make demand for its product less elastic? ~~ By building brand loyalty or making its product different from its rivals'.
+c Why is demand for petrol inelastic? ~~ Many drivers need it and have no close substitute in the short run.
+c What does an income elasticity between 0 and 1 show? ~~ The good is a necessity: demand rises more slowly than income.

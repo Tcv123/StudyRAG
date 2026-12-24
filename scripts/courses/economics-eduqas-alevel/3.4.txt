@@ -1,0 +1,22 @@
+g What is the resource curse? || Countries rich in raw materials may grow slowly || Countries without oil can never develop || Raw materials always run out within ten years || Rich countries refuse to buy raw materials
+g What is import substitution? || Making goods at home that used to be imported || Buying more goods from other countries || Swapping exports for loans from other countries || Selling raw materials instead of finished goods
+g What is debt relief? || Cancelling or cutting what a country owes || Lending more to a country at a high rate || Asking a country to repay its loans early || Taxing the exports of a country in debt
+g Why can rapid population growth slow development? || Income must be shared between more people || There are too many people of working age || It lowers the demand for food and homes || It always leads to a fall in the birth rate
+wg 2 State two obstacles to development in an LEDC. || Any two: poor health or education; corruption, high debt, weak infrastructure or dependence on raw materials
+c What is the resource curse? ~~ Countries rich in resources may grow slowly because of corruption, conflict or a neglect of other industries.
+c Why is dependence on one export risky? ~~ A fall in its world price cuts income, jobs and tax revenue together.
+c How can MEDC trade policy harm LEDCs? ~~ Tariffs and farm subsidies in rich countries keep out or undercut their goods.
+c How does poor health slow development? ~~ People work less and learn less, and families spend more on care.
+c How does weak infrastructure slow development? ~~ Goods cannot reach markets easily, and firms face power cuts and high costs.
+c Why do property rights matter for development? ~~ People will not invest if their land or business can be taken away.
+c How does high public debt hold back development? ~~ Interest payments leave less for schools, health and roads.
+c What is internal liberalisation? ~~ Freeing home markets, for example by ending price controls and selling state firms.
+c What is external liberalisation? ~~ Opening the economy to trade and foreign investment.
+c What is a benefit of trade liberalisation? ~~ Access to larger markets, cheaper inputs and pressure to be efficient.
+c What is a risk of trade liberalisation for an LEDC? ~~ Young home industries may be destroyed by foreign firms.
+c What is export-led growth? ~~ Growing by selling more goods abroad, as South Korea did.
+c What is a drawback of import substitution? ~~ Protected firms may stay inefficient, and consumers pay more.
+c How can foreign direct investment help development? ~~ It brings capital, jobs, skills, technology and tax revenue.
+c How can foreign direct investment disappoint? ~~ Profits go abroad, jobs may be low-paid and local firms may lose out.
+c What is tied aid? ~~ Aid that must be spent on goods from the country that gives it.
+c Why might aid fail? ~~ It may be lost to corruption, create dependence or not match local needs.

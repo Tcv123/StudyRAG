@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.8 — Fiscal Policy and Public Sector Debt</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.8 Fiscal Policy and Public Sector Debt</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Macroeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain the government's budget, use demand-side and supply-side fiscal policy, and evaluate whether public sector debt matters.</p>
+
+<div class="definition">
+    <strong>Fiscal policy</strong> — The use of government spending, taxation and borrowing to influence the economy.
+</div>
+
+<h2>1. Spending and taxation</h2>
+
+<table>
+    <tr><th>Current spending</th><th>Capital spending</th></tr>
+    <tr><td>Day-to-day costs, such as wages and medicines</td><td>Assets that last, such as roads and hospitals</td></tr>
+    <tr><td>Gives benefits now</td><td>Raises productive capacity later</td></tr>
+</table>
+
+<h3>Direct vs Indirect Taxes</h3>
+
+<div class="definition">
+<strong>Direct taxes</strong> are levied on income and wealth and are paid directly to HMRC by the taxpayer. The legal incidence and economic incidence fall on the same person.<br><br>
+<strong>Indirect taxes</strong> are levied on expenditure (spending on goods and services). They are collected by the seller on behalf of HMRC. The legal incidence falls on the seller, but the economic incidence (burden) can be shared between buyer and seller depending on price elasticity of demand and supply.
+</div>
+
+<table>
+<tr><th>Direct Taxes (on Income/Wealth)</th><th>Indirect Taxes (on Expenditure)</th></tr>
+<tr><td>Income tax</td><td>VAT (Value Added Tax) — 20% standard rate</td></tr>
+<tr><td>Corporation tax (on company profits)</td><td>Excise duties (fuel, alcohol, tobacco)</td></tr>
+<tr><td>Capital gains tax</td><td>Air passenger duty</td></tr>
+<tr><td>Inheritance tax</td><td>Insurance premium tax</td></tr>
+<tr><td>National Insurance contributions</td><td>Stamp duty on share transactions</td></tr>
+<tr><td>Council tax</td><td>Sugar levy (Soft Drinks Industry Levy)</td></tr>
+</table>
+
+<h3>Progressive, Regressive, and Proportional Taxes</h3>
+
+<table>
+<tr><th>Tax Structure</th><th>Definition</th><th>Example</th><th>Effect on Inequality</th></tr>
+<tr><td><strong>Progressive</strong></td><td>The proportion (%) of income paid in tax <strong>rises</strong> as income rises. Higher earners pay a larger share.</td><td>UK income tax: 20% basic, 40% higher, 45% additional rate</td><td>Reduces inequality</td></tr>
+<tr><td><strong>Regressive</strong></td><td>The proportion (%) of income paid in tax <strong>falls</strong> as income rises. It takes a larger share from lower earners.</td><td>VAT: a flat 20% on spending, but lower earners spend a higher proportion of their income</td><td>Increases inequality</td></tr>
+<tr><td><strong>Proportional</strong></td><td>The proportion (%) of income paid in tax <strong>remains constant</strong> regardless of income level.</td><td>A flat tax of 20% on all income (not currently used in UK)</td><td>Neutral</td></tr>
+</table>
+
+<div class="exam-tip">
+<strong>Common Mistake:</strong> Students often confuse <em>marginal</em> and <em>average</em> tax rates. A progressive tax means the <strong>average</strong> rate rises with income — the marginal rate (rate on the next pound earned) is always higher than the average rate for a progressive tax. VAT is regressive not because the rate changes, but because lower-income households spend a higher proportion of their income.
+</div>
+
+<h3>Which are better: direct or indirect taxes?</h3>
+
+<table>
+    <tr><th></th><th>Merits</th><th>Drawbacks</th></tr>
+    <tr><td><strong>Direct</strong></td><td>Can be progressive; raise large sums</td><td>May weaken the reason to work or invest</td></tr>
+    <tr><td><strong>Indirect</strong></td><td>Can cut demerit goods; hard to avoid; leave more reason to work</td><td>Often regressive; raise prices</td></tr>
+</table>
+
+<h3>Budget Deficit and Surplus</h3>
+
+<div class="definition">
+<strong>Budget deficit</strong> — occurs when government spending exceeds tax revenue in a given financial year (G &gt; T). The government must borrow to finance the gap, typically by selling government bonds (gilts).<br><br>
+<strong>Budget surplus</strong> — occurs when tax revenue exceeds government spending (T &gt; G). The surplus can be used to repay existing debt.<br><br>
+<strong>Balanced budget</strong> — occurs when G = T (extremely rare in practice).
+</div>
+
+<div class="equation">Budget Balance = Tax Revenue (T) &minus; Government Spending (G)</div>
+
+<h3>Cyclical vs Structural Deficit</h3>
+
+<table>
+<tr><th>Cyclical Deficit</th><th>Structural Deficit</th></tr>
+<tr><td>The part of the deficit caused by the <strong>economic cycle</strong>.</td><td>The part of the deficit that exists <strong>even when the economy is at full employment</strong>.</td></tr>
+<tr><td>In a recession: tax revenue falls (lower incomes, profits, spending) and spending rises (more benefit claimants). This creates or widens the deficit.</td><td>Reflects a fundamental, long-term imbalance between government spending commitments and revenue-raising capacity.</td></tr>
+<tr><td>Self-correcting: the cyclical deficit disappears automatically as the economy recovers and moves back to trend output.</td><td>Requires deliberate policy action to correct — spending cuts, tax rises, or structural reforms.</td></tr>
+<tr><td>Not a major concern if temporary.</td><td>Considered more worrying — indicates government is living beyond its means even in good times.</td></tr>
+</table>
+
+<div class="exam-tip">
+When discussing whether a government should reduce its deficit, always distinguish between the cyclical and structural components. Cutting spending during a recession to reduce a cyclical deficit may be counterproductive (it deepens the recession). It makes more sense to target the structural deficit during a period of growth.
+</div>
+
+<h3>Deficit and debt</h3>
+
+<ul>
+    <li>The <strong>deficit</strong> is what the government borrows in <strong>one year</strong>. It is a <strong>flow</strong>.</li>
+    <li>The <strong>debt</strong> is everything it owes. It is a <strong>stock</strong>.</li>
+    <li>If the deficit falls from £100 billion to £60 billion, the debt still <strong>rises</strong> by £60 billion.</li>
+</ul>
+
+<h3>Automatic Stabilisers</h3>
+<div class="definition">
+<strong>Automatic stabilisers</strong> are built-in features of the tax and benefits system that automatically dampen fluctuations in the economic cycle without any deliberate policy change.
+</div>
+<ul>
+  <li><strong>In a recession:</strong> Incomes fall, so income tax revenue falls automatically. Unemployment rises, so benefit spending rises automatically. This automatically boosts AD (or at least reduces the fall), stabilising the economy.</li>
+  <li><strong>In a boom:</strong> Incomes rise, so tax revenues rise automatically (especially with progressive taxation). Fewer people claim benefits. This automatically dampens AD, reducing inflationary pressure.</li>
+</ul>
+<p>Automatic stabilisers work quickly and without political delay, but they cannot prevent recessions — only reduce their severity.</p>
+
+<h2>2. Demand-side fiscal policy</h2>
+
+<p>Keynesians say that a government should manage <strong>AD</strong>:</p>
+
+<ul>
+    <li>In a <strong>recession</strong>, spend more or cut taxes. AD shifts right, and the multiplier adds to the effect.</li>
+    <li>In a <strong>boom</strong>, spend less or raise taxes, to hold down inflation.</li>
+</ul>
+
+<p><strong>How well does it work?</strong></p>
+
+<ul>
+    <li>It works best when there is a large <strong>negative output gap</strong>.</li>
+    <li>People may <strong>save</strong> a tax cut or spend it on imports.</li>
+    <li>There are <strong>time lags</strong>: plans take months, and building takes years.</li>
+    <li>It adds to <strong>public debt</strong>.</li>
+    <li><strong>Crowding out:</strong> government borrowing may push up interest rates, so that private firms invest less. This is less likely in a recession, when firms are not borrowing much.</li>
+</ul>
+
+<h2>3. Supply-side fiscal policy</h2>
+
+<p>Taxes and spending can also shift <strong>LRAS</strong>:</p>
+
+<ul>
+    <li>lower income tax to encourage <strong>work</strong></li>
+    <li>lower tax on profits to encourage <strong>investment</strong></li>
+    <li>spending on <strong>education</strong>, <strong>health</strong> and <strong>infrastructure</strong>.</li>
+</ul>
+
+<h2>4. The Laffer Curve</h2>
+
+<div class="definition">
+<strong>The Laffer Curve</strong> illustrates the theoretical relationship between tax rates and total tax revenue collected by the government. It suggests that there is an optimal tax rate (t*) that maximises revenue. Beyond this rate, higher taxes reduce revenue because they discourage economic activity, reduce the tax base, and encourage tax avoidance and evasion.
+</div>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Laffer curve" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec57b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec57d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec57r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec57g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec57o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec57k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec57s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">The Laffer curve</text>
+<path d="M70,330 L73.9,321 L77.7,312.1 L81.6,303.5 L85.5,295 L89.3,286.7 L93.2,278.6 L97.1,270.6 L101,262.9 L104.8,255.3 L108.7,247.9 L112.6,240.7 L116.4,233.7 L120.3,226.9 L124.2,220.2 L128.1,213.7 L131.9,207.4 L135.8,201.3 L139.7,195.4 L143.5,189.6 L147.4,184.1 L151.3,178.7 L155.1,173.5 L159,168.5 L162.9,163.7 L166.8,159 L170.6,154.5 L174.5,150.2 L178.4,146.1 L182.2,142.2 L186.1,138.5 L190,134.9 L193.8,131.5 L197.7,128.4 L201.6,125.3 L205.4,122.5 L209.3,119.9 L213.2,117.4 L217.1,115.1 L220.9,113 L224.8,111.1 L228.7,109.4 L232.5,107.8 L236.4,106.5 L240.3,105.3 L244.2,104.3 L248,103.5 L251.9,102.8 L255.8,102.4 L259.6,102.1 L263.5,102 L267.4,102.1 L271.2,102.4 L275.1,102.8 L279,103.5 L282.9,104.3 L286.7,105.3 L290.6,106.5 L294.5,107.8 L298.3,109.4 L302.2,111.1 L306.1,113 L309.9,115.1 L313.8,117.4 L317.7,119.9 L321.5,122.5 L325.4,125.3 L329.3,128.4 L333.2,131.5 L337,134.9 L340.9,138.5 L344.8,142.2 L348.6,146.1 L352.5,150.2 L356.4,154.5 L360.3,159 L364.1,163.7 L368,168.5 L371.9,173.5 L375.7,178.7 L379.6,184.1 L383.5,189.6 L387.3,195.4 L391.2,201.3 L395.1,207.4 L398.9,213.7 L402.8,220.2 L406.7,226.9 L410.6,233.7 L414.4,240.7 L418.3,247.9 L422.2,255.3 L426,262.9 L429.9,270.6 L433.8,278.6 L437.6,286.7 L441.5,295 L445.4,303.5 L449.3,312.1 L453.1,321 L457,330 " fill="none" stroke="#2563eb" stroke-width="3"/><circle cx="263.5" cy="102" r="5" fill="#1a1a2e"/><line x1="263.5" y1="102" x2="263.5" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="70" y1="102" x2="263.5" y2="102" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="62" y="107" font-size="11" fill="#1a1a2e" text-anchor="end" font-weight="bold">R max</text><text x="263.5" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">t*</text><text x="70" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">0%</text><text x="457" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">100%</text><text x="138.8" y="244.5" font-size="12" fill="#1a1a2e" text-anchor="start">higher rates</text><text x="138.8" y="261.6" font-size="12" fill="#1a1a2e" text-anchor="start">raise more</text><text x="310.8" y="244.5" font-size="12" fill="#1a1a2e" text-anchor="start">higher rates</text><text x="310.8" y="261.6" font-size="12" fill="#1a1a2e" text-anchor="start">raise less</text><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec57k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec57k)"/><text x="515" y="372" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Tax rate</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Tax revenue (£)</text></g>
+</svg>
+<div class="diagram-caption">Figure 2: The Laffer Curve — at 0% and 100% tax rates, revenue is zero. Two tax rates either side of t* may generate similar revenue despite being very different. Beyond t*, rate increases are counterproductive.</div>
+</div>
+
+<h3>Why Revenue Falls Beyond t*</h3>
+<ul>
+  <li><strong>Reduced work incentive:</strong> Very high marginal tax rates discourage additional work effort — the substitution effect (choosing leisure over work) dominates the income effect.</li>
+  <li><strong>Tax avoidance and evasion:</strong> High rates make it more worthwhile to hire accountants, use tax havens, or conceal income.</li>
+  <li><strong>Capital flight:</strong> Businesses and wealthy individuals may relocate to countries with lower tax rates.</li>
+  <li><strong>Reduced enterprise:</strong> High corporate taxes discourage investment and new business creation, shrinking the tax base.</li>
+  <li><strong>Shadow economy:</strong> High taxes may drive economic activity underground (informal economy), reducing taxable output.</li>
+</ul>
+
+<h3>Evaluation of the Laffer Curve</h3>
+
+<div class="eval-box">
+<strong>Strengths:</strong>
+<ul>
+  <li>Theoretically sound — at the extremes (0% and 100%), revenue is indeed zero.</li>
+  <li>Highlights the trade-off between tax rates and the tax base.</li>
+  <li>Provides a justification for examining whether tax rates are optimal.</li>
+  <li>Supported by some historical evidence (e.g., UK top-rate cut from 83% to 60% in 1979 increased top-rate revenue).</li>
+</ul>
+<br>
+<strong>Weaknesses:</strong>
+<ul>
+  <li><strong>The revenue-maximising rate (t*) is unknown</strong> — it varies by country, tax type, time period, and economic conditions. There is no reliable way to identify where an economy sits on the curve.</li>
+  <li><strong>Oversimplified</strong> — assumes a single smooth relationship, but in reality the curve may be asymmetric, have multiple peaks, or be very flat over a wide range of rates.</li>
+  <li><strong>Used selectively</strong> — politicians have used the Laffer Curve to justify tax cuts that primarily benefit the wealthy, even without evidence that rates are above t*.</li>
+  <li><strong>Mixed empirical evidence</strong> — the Reagan tax cuts in the US (1980s) were partly justified by the Laffer Curve, but the US deficit increased significantly, suggesting rates were not above t*.</li>
+  <li><strong>Ignores equity</strong> — even if lower taxes raise more revenue, society may value progressive taxation for fairness reasons.</li>
+</ul>
+</div>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: The Laffer Curve Debate — Reagan Tax Cuts (1981)</strong><br><br>
+President Reagan cut the top US income tax rate from 70% to 50% (and later to 28%) based partly on supply-side arguments including the Laffer Curve. Proponents (notably Arthur Laffer and supply-side economists) argued the cuts would stimulate so much economic activity that total tax revenue would increase. In practice, the US economy did grow strongly in the mid-1980s, but federal tax revenue as a share of GDP fell, and the budget deficit tripled. Critics argue this shows the US was on the normal (left) side of the Laffer Curve, meaning the tax cuts reduced revenue. Supporters counter that the economic growth would have been even weaker without the cuts, and that spending increases (particularly defence) were the main cause of the deficit.
+</div>
+
+<h2>5. Public sector debt</h2>
+
+<h3>Why might debt be a concern?</h3>
+
+<ul>
+    <li><strong>Interest</strong> must be paid each year. That money cannot be used for schools or hospitals.</li>
+    <li>Lenders may lose <strong>confidence</strong> and ask for higher interest. A <strong>credit rating</strong> may be cut.</li>
+    <li>Old loans must be replaced with new ones, which is hard in a crisis.</li>
+    <li>Private investment may be <strong>crowded out</strong>.</li>
+    <li>Future taxpayers may have to pay.</li>
+</ul>
+
+<h3>Why might it not matter?</h3>
+
+<ul>
+    <li>If the money pays for <strong>investment</strong>, future growth can cover the cost.</li>
+    <li>What matters is debt <strong>as a share of GDP</strong>. This can fall if GDP grows faster than debt.</li>
+    <li>A country that borrows in its <strong>own currency</strong> is less likely to fail to pay.</li>
+    <li>Interest rates may be low.</li>
+</ul>
+
+<h3>Should a government cut borrowing in a downturn?</h3>
+
+<table>
+    <tr><th>Yes</th><th>No</th></tr>
+    <tr><td>It keeps the trust of lenders</td><td>It cuts AD when it is already low</td></tr>
+    <tr><td>It stops debt from growing out of control</td><td>The multiplier makes output fall further</td></tr>
+    <tr><td>Lower debt leaves room for the next crisis</td><td>Tax revenue falls, so the deficit may not shrink</td></tr>
+</table>
+
+<p><strong>Judgement:</strong> a <strong>cyclical</strong> deficit will fall as the economy recovers, so there is less need to cut. A <strong>structural</strong> deficit will not go away by itself, but it may be safer to deal with it when growth has returned.</p>
+
+<div class="exam-tip">Always say whether a deficit is <strong>cyclical</strong> or <strong>structural</strong>. It changes the answer to almost every question about debt.</div>
+
+</div>
+</body>
+</html>

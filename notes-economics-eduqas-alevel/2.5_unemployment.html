@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.5 — Unemployment</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.5 Unemployment</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Macroeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain how unemployment is measured, what causes it, what it costs, and evaluate ways of reducing it.</p>
+
+<div class="definition">
+    <strong>Unemployed</strong> — Without a job, but looking for one and ready to start.
+</div>
+
+<table>
+    <tr><th>Group</th><th>Who is in it?</th></tr>
+    <tr><td><strong>Labour force (economically active)</strong></td><td>People in work + the unemployed</td></tr>
+    <tr><td><strong>Economically inactive</strong></td><td>Students, retired people, carers and others who are not looking for work</td></tr>
+</table>
+
+<p><strong>Unemployment rate = unemployed ÷ labour force × 100</strong></p>
+
+<p><strong>Example.</strong> 28.5 million people are in work and 1.5 million are unemployed. The rate is 1.5 ÷ 30 × 100 = <strong>5%</strong>.</p>
+
+<div class="exam-tip">Do not divide by the whole population or by the number in work.</div>
+
+<h3>Measuring Unemployment</h3>
+<table>
+  <tr><th></th><th>Claimant Count</th><th>Labour Force Survey (LFS / ILO)</th></tr>
+  <tr><td><strong>Method</strong></td><td>Counts people claiming unemployment-related benefits (e.g. JSA, Universal Credit)</td><td>Quarterly survey of ~40,000 households. Uses ILO definition: without a job, actively sought work in last 4 weeks, available to start in 2 weeks.</td></tr>
+  <tr><td><strong>Strengths</strong></td><td>Quick, cheap, up-to-date (monthly), based on actual data</td><td>Internationally comparable (ILO standard), more comprehensive, captures those not claiming benefits</td></tr>
+  <tr><td><strong>Weaknesses</strong></td><td>Excludes those not eligible/not claiming, affected by changes to benefit rules, understates true unemployment</td><td>Sample-based (subject to sampling error), time lag (published quarterly), costly</td></tr>
+</table>
+
+<div class="exam-tip">
+Neither measure captures <strong>underemployment</strong> (people working fewer hours than they want), <strong>hidden unemployment</strong> (discouraged workers who have stopped looking), or those on zero-hours contracts who want more work. The true level of labour market slack is often greater than headline figures suggest.
+</div>
+
+<h3>How accurate are the figures?</h3>
+
+<ul>
+    <li>The <strong>survey</strong> uses a sample, so there is some error.</li>
+    <li>The <strong>claimant count</strong> leaves out people who cannot claim benefits, and includes some who do not really want a job.</li>
+    <li><strong>Hidden unemployment:</strong> some people have given up looking.</li>
+    <li><strong>Underemployment:</strong> some people with part-time jobs want more hours.</li>
+</ul>
+
+<h2>1. Types and causes</h2>
+
+<table>
+    <tr><th>Type</th><th>Cause</th><th>Side</th></tr>
+    <tr><td><strong>Cyclical</strong></td><td>AD falls, as in a recession</td><td>Demand</td></tr>
+    <tr><td><strong>Structural</strong></td><td>An industry declines and workers do not have the skills for new jobs, or live in the wrong place</td><td>Supply</td></tr>
+    <tr><td><strong>Frictional</strong></td><td>People take time to move between jobs</td><td>Supply</td></tr>
+    <tr><td><strong>Seasonal</strong></td><td>Work is available for only part of the year</td><td>Supply</td></tr>
+    <tr><td><strong>Real wage</strong></td><td>Wages are held above equilibrium</td><td>Supply</td></tr>
+</table>
+
+<h3>Immobility of labour</h3>
+
+<ul>
+    <li><strong>Occupational immobility:</strong> workers lack the <strong>skills</strong> for the jobs that exist.</li>
+    <li><strong>Geographical immobility:</strong> workers cannot <strong>move</strong> to the jobs, because of house prices, family or schools.</li>
+</ul>
+
+<h3>Weak incentives</h3>
+
+<p>If benefits are close to the pay on offer, there is little reason to take the job. High tax on low pay has the same effect.</p>
+
+<h3>Two views of unemployment</h3>
+
+<table>
+    <tr><th>Neo-classical</th><th>Keynesian</th></tr>
+    <tr><td>Labour markets clear if they are left alone</td><td>Wages do not fall easily</td></tr>
+    <tr><td>Cyclical unemployment does not last long</td><td>It can last for years</td></tr>
+    <tr><td>Main cause: supply-side problems</td><td>Main cause: too little demand</td></tr>
+    <tr><td>Solution: flexible markets</td><td>Solution: higher spending or lower interest rates</td></tr>
+</table>
+
+<h2>2. The costs of unemployment</h2>
+
+<table>
+    <tr><th>Who?</th><th>Cost</th></tr>
+    <tr><td><strong>The unemployed</strong></td><td>Lower income, stress, poor health, loss of skills</td></tr>
+    <tr><td><strong>Firms</strong></td><td>Lower sales, and fewer skilled workers later</td></tr>
+    <tr><td><strong>Government</strong></td><td>Less tax and more spent on benefits, so a larger deficit</td></tr>
+    <tr><td><strong>The economy</strong></td><td>Lost output: it produces <strong>inside</strong> its PPF</td></tr>
+    <tr><td><strong>Society</strong></td><td>More crime and family problems, and poorer areas</td></tr>
+</table>
+
+<p>The cost is greater when unemployment <strong>lasts a long time</strong> and is concentrated in <strong>one region</strong> or <strong>age group</strong>. A short time between jobs may even help, because workers find a job that suits them better.</p>
+
+<h2>3. Solutions</h2>
+
+<h3>Demand-side policies</h3>
+
+<ul>
+    <li><strong>Fiscal:</strong> raise government spending or cut taxes.</li>
+    <li><strong>Monetary:</strong> cut interest rates or use quantitative easing.</li>
+</ul>
+
+<p>These shift AD to the right. They work well when there is a <strong>negative output gap</strong>. If the economy is close to full capacity, they mainly cause <strong>inflation</strong>.</p>
+
+<h3>Supply-side policies</h3>
+
+<table>
+    <tr><th>Problem</th><th>Policy</th></tr>
+    <tr><td>Lack of skills</td><td>Training, apprenticeships, better schools</td></tr>
+    <tr><td>Cannot move</td><td>More affordable homes, better transport</td></tr>
+    <tr><td>Weak incentives</td><td>Lower tax on low pay, changes to benefits</td></tr>
+    <tr><td>High wage costs</td><td>Lower taxes on employing people</td></tr>
+    <tr><td>Caring for children</td><td>Cheaper childcare</td></tr>
+</table>
+
+<p>These lower the <strong>natural rate</strong>. But they take years, cost money, and do little if there are no vacancies.</p>
+
+<div class="exam-tip">Match the <strong>solution</strong> to the <strong>cause</strong>. Training does not cure a recession, and lower interest rates do not turn a miner into a nurse.</div>
+
+<h2>4. Sample answer</h2>
+
+<p><strong>Question:</strong> Evaluate whether cutting interest rates is the best way to reduce unemployment. (8 marks)</p>
+
+<ul>
+    <li>Lower rates make borrowing cheaper. Consumption and investment rise, and AD shifts right.</li>
+    <li>Firms need more workers, so <strong>cyclical</strong> unemployment falls.</li>
+    <li><strong>But</strong> firms may not invest if confidence is low, and rates may already be near zero.</li>
+    <li>If there is little spare capacity, the main effect will be inflation.</li>
+    <li><strong>Structural</strong> unemployment will remain, because workers still lack the right skills.</li>
+    <li><strong>Overall,</strong> it is a good first step in a recession. In normal times, supply-side policy is a better answer.</li>
+</ul>
+
+</div>
+</body>
+</html>

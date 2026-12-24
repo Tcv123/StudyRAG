@@ -1,0 +1,38 @@
+g What does unemployed mean in official figures? || Without a job but looking for one || Without a job for any reason at all || In part-time work but wanting more || Retired or studying full time
+g Who is economically inactive? || A full-time student not looking for work || A person who started a new job last week || A person who lost a job and is applying || A person working just one hour a week
+g What is in the labour force? || People in work and people looking for work || All of the people who live in the country || Only those who work more than 30 hours || People of working age who do not want a job
+g What is occupational immobility? || Workers lack the skills for the jobs that exist || Workers cannot move home to where jobs are || Workers refuse to accept a lower rate of pay || Workers are off sick for a long period
+g What is geographical immobility? || Workers cannot easily move to where jobs are || Workers lack the skills for the jobs that exist || Firms cannot find any land for new factories || Workers travel abroad to find better pay
+g What is structural unemployment? || Jobs are lost when an industry declines || Jobs are lost for a few weeks each winter || Workers take time to choose a new job || All firms cut jobs in a recession
+g Which cost of unemployment falls on the government? || Lower tax revenue and more spent on benefits || Lower wages for all people who are in work || Loss of skills by those who are out of work || Lower profits for shops in the local area
+a A coal mine closes and the miners do not have the skills for local office jobs. What type of unemployment is this? || Structural || Seasonal || Frictional || Cyclical
+a There are 1.5 million unemployed and 28.5 million in work. What is the unemployment rate? || 5.0% || 5.3% || 1.5% || 28.5%
+r Unemployment falls, but the number of people in work does not change. What is the most likely reason? || Some of the unemployed have stopped looking for work || Some of the unemployed have found new full-time jobs || More students have started to look for part-time work || Firms have created more jobs than they have cut back
+r There is a large negative output gap. Which policy is most likely to cut unemployment quickly? || Lower interest rates and more government spending || Lower benefits for those who are out of work || A long training scheme for school leavers || Higher taxes on goods that people buy
+r A government cuts income tax to encourage work. When would this do most to cut unemployment? || When there are many vacancies that pay little more than benefits || When there is a deep recession and few firms have any vacancies || When most of the unemployed live far away from the areas with jobs || When most of the unemployed lack the skills for the jobs on offer
+r Two economists disagree about unemployment in a slump. Which view is Keynesian? || It can last for years unless the government raises demand || It will end quickly as wages fall and firms hire more staff || It is caused only by benefits that are too generous to workers || It cannot be affected by the level of spending in the economy
+wg 2 State the difference between unemployed and economically inactive people. || The unemployed have no job but are looking for one and able to start; the inactive are not looking or not able to work
+wg 2 Define cyclical unemployment. || Unemployment caused by a fall in aggregate demand; it rises in a recession
+wa 4 Explain two costs of high unemployment to an economy. || Lost output, as the economy produces inside its PPF; government borrows more as tax falls and benefits rise; or workers lose skills, which lowers future capacity; or crime and poor health increase
+wa 4 Explain two reasons why official figures may not show the true level of unemployment. || Some without work are not counted, as they have given up looking; some part-time workers want full-time jobs; the survey uses a sample, so has errors; not all of the unemployed claim benefits
+wa 4 Explain how real wage unemployment can arise. || Wages are held above equilibrium; by a minimum wage or trade union; firms demand less labour; more people want to work, so there is a surplus of labour
+wr 8 Evaluate the use of supply-side policies to reduce unemployment. || Training deals with a lack of skills; help with housing or transport deals with geographical immobility; lower benefits or taxes give an incentive to work; no rise in inflation; but slow and costly; may widen inequality; do little if the cause is low demand; judgement that the policy must match the cause
+p 5 Explain two causes of supply-side unemployment. || Occupational immobility: workers lack the right skills for new jobs; geographical immobility: housing costs or family ties stop people from moving; or weak incentives: benefits are close to the pay on offer
+p 6 Explain how a fall in aggregate demand leads to unemployment. || Fall in a component of AD, such as investment; AD curve shifts left; firms sell less; they cut output; they need fewer workers, as labour is a derived demand; those who lose jobs spend less, so AD falls further
+p 9 Evaluate the view that unemployment is mainly caused by a lack of demand. || In a recession unemployment rises in nearly all industries; Keynesian view; extra spending has cut it; but some remains in a boom; skills and location do not match vacancies; high wages or benefits may play a part; neo-classical view that markets clear; judgement that it depends on the time and place
+c What are the two main measures of unemployment in the UK? ~~ The Labour Force Survey (ILO measure) and the claimant count.
+c How is the unemployment rate calculated? ~~ Unemployed ÷ labour force × 100.
+c What is cyclical unemployment? ~~ Unemployment caused by a fall in aggregate demand, as in a recession.
+c What is real wage unemployment? ~~ Unemployment caused by wages held above the equilibrium level.
+c What is the natural rate of unemployment made of? ~~ Frictional and structural unemployment when the labour market is in balance.
+c What are the costs of unemployment to a person? ~~ Lower income, lost skills, stress and poorer health.
+c What are the costs of unemployment to firms? ~~ Lower sales, although it may be easier to hire workers.
+c What demand-side policies can reduce unemployment? ~~ Lower interest rates, higher government spending and lower taxes.
+c What supply-side policies can reduce unemployment? ~~ Training, help to move home, better childcare and stronger incentives to work.
+c Why might the claimant count be lower than the survey figure? ~~ Some unemployed people cannot or do not claim benefits.
+c Why can long-term unemployment last? ~~ People lose skills and confidence, and employers may avoid them.
+c When do demand-side policies work best against unemployment? ~~ When there is a negative output gap.
+c Why do neo-classical economists expect unemployment to be short-lived? ~~ They think that wages will fall until all who want work can find it.
+c What is a weak work incentive? ~~ The gain in income from taking a job is small after tax and lost benefits.
+c Who counts as economically active? ~~ People in work and people who are looking for work.
+c How might a government help geographical mobility? ~~ By building homes and improving transport where jobs are.

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.11 — Market Failure</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.11 Market Failure</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Microeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to define market failure, explain its different forms, and draw externality diagrams that show the best output for society and the welfare loss.</p>
+
+<div class="definition">
+    <strong>Market failure</strong> — A free market does not lead to the best allocation of resources for society.
+</div>
+
+<p>A free market with no failures produces where total surplus (consumer + producer) is <strong>largest</strong>. Market failure means that some of this surplus is lost.</p>
+
+<h3>Forms of market failure</h3>
+
+<table>
+    <tr><th>Form</th><th>Problem</th></tr>
+    <tr><td><strong>Public goods</strong></td><td>Not provided at all</td></tr>
+    <tr><td><strong>Externalities</strong></td><td>Too much or too little is produced</td></tr>
+    <tr><td><strong>Merit and demerit goods</strong></td><td>Too little or too much is consumed</td></tr>
+    <tr><td><strong>Information gaps</strong></td><td>People make poor choices</td></tr>
+    <tr><td><strong>Monopoly power</strong></td><td>Price is too high and output too low</td></tr>
+    <tr><td><strong>No property rights</strong></td><td>Nobody protects the resource</td></tr>
+    <tr><td><strong>Unequal incomes</strong></td><td>Some cannot afford basic goods</td></tr>
+    <tr><td><strong>Volatile prices</strong></td><td>Incomes and planning are uncertain</td></tr>
+</table>
+
+<h3>Key Concepts</h3>
+
+<ul>
+  <li><strong>Private costs:</strong> costs borne by the producer or consumer directly involved in a transaction (e.g. raw materials, wages).</li>
+  <li><strong>External costs (negative externalities):</strong> costs imposed on third parties not involved in the transaction (e.g. pollution, noise, congestion).</li>
+  <li><strong>Private benefits:</strong> benefits received by the producer or consumer directly (e.g. profit, utility from consumption).</li>
+  <li><strong>External benefits (positive externalities):</strong> benefits enjoyed by third parties not involved in the transaction (e.g. herd immunity from vaccination).</li>
+</ul>
+
+<div class="equation">
+Social Cost = Private Cost + External Cost<br>
+Social Benefit = Private Benefit + External Benefit
+</div>
+
+<p>Market failure arises when private costs and benefits diverge from social costs and benefits. The types of market failure covered in this topic are:</p>
+<ol>
+  <li>Externalities (positive and negative, in production and consumption)</li>
+  <li>Public goods</li>
+  <li>Merit and demerit goods</li>
+  <li>Information failure (asymmetric information, moral hazard, adverse selection)</li>
+</ol>
+
+<h2>1. Externalities</h2>
+
+<div class="definition">
+<strong>An externality</strong> is a cost or benefit that affects a third party who is not directly involved in the production or consumption of a good or service. Externalities cause a divergence between private and social costs/benefits, leading to a misallocation of resources.
+</div>
+
+<p>There are <strong>four types of externality</strong>, each producing a distinct market failure:</p>
+
+
+<h3>Negative Externality in Production</h3>
+
+<p>This occurs when the production of a good imposes costs on third parties. The <strong>Marginal Social Cost (MSC)</strong> exceeds the <strong>Marginal Private Cost (MPC)</strong> because there are external costs. The firm does not pay for these costs, so it over-produces relative to the socially optimal level.</p>
+
+<p><strong>Examples:</strong> factory pollution contaminating rivers, carbon emissions from power plants, noise from construction sites, chemical run-off from farms.</p>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Negative externality in production" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec31b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec31d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec31r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec31g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec31o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec31k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec31s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Negative externality in production</text>
+<polygon points="231.3,159 285,130.5 285,187.5" fill="#fca5a5" opacity="0.65"/><line x1="91.5" y1="233.1" x2="435.5" y2="50.7" stroke="#dc2626" stroke-width="3"/><text x="439.8" y="50.7" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">MSC</text><line x1="91.5" y1="290.1" x2="435.5" y2="107.7" stroke="#2563eb" stroke-width="3"/><text x="439.8" y="107.7" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">MPC (S)</text><line x1="91.5" y1="84.9" x2="435.5" y2="267.3" stroke="#15803d" stroke-width="3"/><text x="439.8" y="267.3" font-size="12" fill="#15803d" text-anchor="start" font-weight="bold">MPB = MSB (D)</text><circle cx="231.3" cy="159" r="5" fill="#1a1a2e"/><line x1="231.3" y1="159" x2="231.3" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><circle cx="285" cy="187.5" r="5" fill="#1a1a2e"/><line x1="285" y1="187.5" x2="285" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="231.3" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Q*</text><text x="285" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Qm</text><text x="104.4" y="312.9" font-size="11.5" fill="#1a1a2e" text-anchor="start">The market produces too much: Qm is above Q*</text><text x="379.6" y="181.8" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">welfare loss</text><line x1="375.3" y1="180.4" x2="266.7" y2="187.5" stroke="#dc2626" stroke-width="1.2" marker-end="url(#ec31r)"/><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec31k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec31k)"/><text x="515" y="370" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Quantity (Q)</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Costs / benefits (£)</text></g>
+</svg>
+<div class="diagram-caption">Figure 1: Negative externality in production &mdash; MSC &gt; MPC, output Qm exceeds the social optimum Q*, creating a welfare loss (WL)</div>
+</div>
+
+<p><strong>Analysis:</strong> The free market produces at Qm (where MPC = MPB), but the socially optimal output is Q* (where MSC = MSB). Between Q* and Qm, the social cost exceeds the social benefit for each additional unit, creating a <strong>welfare (deadweight) loss</strong> shown by the shaded triangle. The good is <strong>over-produced and over-consumed</strong> from society&rsquo;s perspective.</p>
+
+
+<h3>Negative Externality in Consumption</h3>
+
+<p>This occurs when consuming a good imposes costs on third parties. The <strong>Marginal Social Benefit (MSB)</strong> is less than the <strong>Marginal Private Benefit (MPB)</strong> because there are external costs to consumption. Consumers over-value the good from society&rsquo;s perspective.</p>
+
+<p><strong>Examples:</strong> smoking (passive smoking, NHS costs), excessive alcohol consumption (anti-social behaviour, healthcare burden), driving (congestion, air pollution), playing loud music (noise disturbance).</p>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Negative externality in consumption" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec32b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec32d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec32r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec32g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec32o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec32k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec32s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Negative externality in consumption</text>
+<polygon points="231.3,216 285,187.5 285,244.5" fill="#fca5a5" opacity="0.65"/><line x1="91.5" y1="290.1" x2="435.5" y2="107.7" stroke="#2563eb" stroke-width="3"/><text x="439.8" y="107.7" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">MPC = MSC (S)</text><line x1="91.5" y1="84.9" x2="435.5" y2="267.3" stroke="#15803d" stroke-width="3"/><text x="439.8" y="267.3" font-size="12" fill="#15803d" text-anchor="start" font-weight="bold">MPB (D)</text><line x1="91.5" y1="141.9" x2="435.5" y2="324.3" stroke="#dc2626" stroke-width="3"/><text x="439.8" y="324.3" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">MSB</text><circle cx="231.3" cy="216" r="5" fill="#1a1a2e"/><line x1="231.3" y1="216" x2="231.3" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><circle cx="285" cy="187.5" r="5" fill="#1a1a2e"/><line x1="285" y1="187.5" x2="285" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="231.3" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Q*</text><text x="285" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Qm</text><text x="104.4" y="312.9" font-size="11.5" fill="#1a1a2e" text-anchor="start">The market produces too much: Qm is above Q*</text><text x="379.6" y="181.8" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">welfare loss</text><line x1="375.3" y1="180.4" x2="266.7" y2="187.5" stroke="#dc2626" stroke-width="1.2" marker-end="url(#ec32r)"/><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec32k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec32k)"/><text x="515" y="370" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Quantity (Q)</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Costs / benefits (£)</text></g>
+</svg>
+<div class="diagram-caption">Figure 2: Negative externality in consumption &mdash; MSB &lt; MPB, output Qm exceeds Q*, welfare loss (WL)</div>
+</div>
+
+<p><strong>Analysis:</strong> Consumers base decisions on MPB (private benefit), but the social benefit (MSB) is lower because third parties suffer external costs. The market over-produces at Qm compared to the social optimum Q* (where MSC = MSB). The welfare loss triangle shows the net social cost of over-consumption.</p>
+
+
+<h3>Positive Externality in Production</h3>
+
+<p>This occurs when production of a good generates benefits for third parties. The <strong>Marginal Social Cost (MSC)</strong> is less than the <strong>Marginal Private Cost (MPC)</strong> because there are external benefits in production (effectively, the social cost is lower than the private cost). The good is under-produced.</p>
+
+<p><strong>Examples:</strong> a firm training workers (skills benefit other firms when workers change jobs), a beekeeper&rsquo;s bees pollinating neighbouring farms, research and development spillovers.</p>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Positive externality in production" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec33b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec33d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec33r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec33g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec33o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec33k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec33s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Positive externality in production</text>
+<polygon points="231.3,159 231.3,216 285,187.5" fill="#fca5a5" opacity="0.65"/><line x1="91.5" y1="233.1" x2="435.5" y2="50.7" stroke="#2563eb" stroke-width="3"/><text x="439.8" y="50.7" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">MPC (S)</text><line x1="91.5" y1="290.1" x2="435.5" y2="107.7" stroke="#dc2626" stroke-width="3"/><text x="439.8" y="107.7" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">MSC</text><line x1="91.5" y1="84.9" x2="435.5" y2="267.3" stroke="#15803d" stroke-width="3"/><text x="439.8" y="267.3" font-size="12" fill="#15803d" text-anchor="start" font-weight="bold">MPB = MSB (D)</text><circle cx="285" cy="187.5" r="5" fill="#1a1a2e"/><line x1="285" y1="187.5" x2="285" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><circle cx="231.3" cy="159" r="5" fill="#1a1a2e"/><line x1="231.3" y1="159" x2="231.3" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="285" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Q*</text><text x="231.3" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Qm</text><text x="104.4" y="312.9" font-size="11.5" fill="#1a1a2e" text-anchor="start">The market produces too little: Qm is below Q*</text><text x="379.6" y="181.8" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">welfare loss</text><line x1="375.3" y1="180.4" x2="266.7" y2="184.7" stroke="#dc2626" stroke-width="1.2" marker-end="url(#ec33r)"/><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec33k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec33k)"/><text x="515" y="370" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Quantity (Q)</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Costs / benefits (£)</text></g>
+</svg>
+<div class="diagram-caption">Figure 3: Positive externality in production &mdash; MSC &lt; MPC, market output Qm is below the social optimum Q*</div>
+</div>
+
+
+<h3>Positive Externality in Consumption</h3>
+
+<p>This occurs when consumption of a good generates benefits for third parties. The <strong>Marginal Social Benefit (MSB)</strong> exceeds the <strong>Marginal Private Benefit (MPB)</strong> because there are external benefits from consumption. The good is under-consumed.</p>
+
+<p><strong>Examples:</strong> education (more skilled workforce benefits society, lower crime), vaccination (herd immunity protects others), maintaining a beautiful garden (neighbours enjoy it), cycling instead of driving (less congestion and pollution).</p>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Positive externality in consumption" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec34b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec34d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec34r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec34g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec34o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec34k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec34s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Positive externality in consumption</text>
+<polygon points="231.3,216 231.3,159 285,187.5" fill="#fca5a5" opacity="0.65"/><line x1="91.5" y1="290.1" x2="435.5" y2="107.7" stroke="#2563eb" stroke-width="3"/><text x="439.8" y="107.7" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">MPC = MSC (S)</text><line x1="91.5" y1="141.9" x2="435.5" y2="324.3" stroke="#15803d" stroke-width="3"/><text x="439.8" y="324.3" font-size="12" fill="#15803d" text-anchor="start" font-weight="bold">MPB (D)</text><line x1="91.5" y1="84.9" x2="435.5" y2="267.3" stroke="#dc2626" stroke-width="3"/><text x="439.8" y="267.3" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">MSB</text><circle cx="285" cy="187.5" r="5" fill="#1a1a2e"/><line x1="285" y1="187.5" x2="285" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><circle cx="231.3" cy="216" r="5" fill="#1a1a2e"/><line x1="231.3" y1="216" x2="231.3" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="285" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Q*</text><text x="231.3" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Qm</text><text x="104.4" y="312.9" font-size="11.5" fill="#1a1a2e" text-anchor="start">The market produces too little: Qm is below Q*</text><text x="379.6" y="181.8" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">welfare loss</text><line x1="375.3" y1="180.4" x2="266.7" y2="184.7" stroke="#dc2626" stroke-width="1.2" marker-end="url(#ec34r)"/><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec34k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec34k)"/><text x="515" y="370" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Quantity (Q)</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Costs / benefits (£)</text></g>
+</svg>
+<div class="diagram-caption">Figure 4: Positive externality in consumption &mdash; MSB &gt; MPB, market output Qm is below the social optimum Q*</div>
+</div>
+
+<p><strong>Analysis:</strong> Consumers only consider MPB when deciding how much to consume, ignoring the external benefits to third parties. The market under-produces at Qm compared to Q* (where MSC = MSB). The welfare loss triangle represents the forgone social welfare from under-consumption.</p>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: NHS Vaccination Programme</strong><br>
+Vaccination produces significant positive externalities in consumption. When an individual gets vaccinated (e.g. against measles, COVID-19, or flu), they gain private benefit (protection from illness), but they also generate external benefits: reduced transmission to others (herd immunity), lower burden on the NHS, and less time lost from work/school across the economy. Left to the free market, vaccination would be under-consumed because individuals do not fully account for these wider social benefits. The NHS therefore provides vaccinations free at the point of use, funded by taxation, which shifts consumption towards the socially optimal level. The UK&rsquo;s COVID-19 vaccination programme (2021-2023) is estimated to have prevented over 120,000 deaths and saved the economy billions in avoided healthcare costs and productivity losses.
+</div>
+
+<h3>Summary: Four Types of Externality</h3>
+
+<table>
+<tr><th>Type</th><th>Key Divergence</th><th>Market Outcome</th><th>Solution Direction</th></tr>
+<tr><td>Negative ext. in production</td><td>MSC &gt; MPC</td><td>Over-production</td><td>Tax producers / regulate</td></tr>
+<tr><td>Negative ext. in consumption</td><td>MSB &lt; MPB</td><td>Over-consumption</td><td>Tax consumers / ban / regulate</td></tr>
+<tr><td>Positive ext. in production</td><td>MSC &lt; MPC</td><td>Under-production</td><td>Subsidise producers</td></tr>
+<tr><td>Positive ext. in consumption</td><td>MSB &gt; MPB</td><td>Under-consumption</td><td>Subsidise consumers / provide directly</td></tr>
+</table>
+
+<div class="exam-tip">
+When drawing externality diagrams, always label: (1) both private and social curves, (2) the market equilibrium Qm, (3) the socially optimal output Q*, (4) the welfare loss triangle. Examiners award marks specifically for clear labelling and identification of the welfare loss area.
+</div>
+
+<h3>Steps for an externality diagram</h3>
+
+<ol>
+    <li>Draw <strong>MPC</strong>, <strong>MPB</strong> and the free-market output where they cross.</li>
+    <li>For an external <strong>cost</strong>, add <strong>MSC</strong> above MPC. For an external <strong>benefit</strong>, add <strong>MSB</strong> above MPB.</li>
+    <li>Mark the <strong>social optimum</strong> where MSC = MSB.</li>
+    <li>Shade the <strong>welfare loss</strong>. This triangle points towards the social optimum.</li>
+</ol>
+
+<div class="exam-tip">Read whether the external effect comes from <strong>production</strong> or <strong>consumption</strong>. In a consumption externality, it is the <strong>benefit</strong> curves that differ.</div>
+
+<h2>2. Public Goods</h2>
+
+<div class="definition">
+<strong>Public goods</strong> have two defining characteristics:<br>
+<strong>1. Non-excludable:</strong> Once the good is provided, it is impossible (or prohibitively costly) to prevent anyone from benefiting, whether they have paid or not.<br>
+<strong>2. Non-rival (non-diminishable):</strong> One person&rsquo;s consumption does not reduce the quantity or quality available for others. The marginal cost of an extra user is zero.
+</div>
+
+<p><strong>Examples of pure public goods:</strong> national defence, street lighting, lighthouses, flood defence barriers, public firework displays, law and order.</p>
+
+<h3>The Free-Rider Problem</h3>
+
+<p>Because public goods are non-excludable, individuals have an incentive to <strong>free-ride</strong> &mdash; to benefit from the good without paying for it. If everyone acts this way, no one pays, and the good is not produced. This is why the private market fails to provide public goods: there is no effective demand (no one reveals their true willingness to pay).</p>
+
+<p><strong>The logic:</strong></p>
+<ol>
+  <li>The good is non-excludable, so non-payers cannot be prevented from using it.</li>
+  <li>Rational, self-interested consumers will not pay if they can get it for free.</li>
+  <li>If no one pays, firms cannot generate revenue and have no incentive to produce.</li>
+  <li>Result: the good is not provided by the market, despite having social value &mdash; this is <strong>complete market failure</strong> (the market provides zero of the good).</li>
+</ol>
+
+<h3>Quasi-Public Goods</h3>
+
+<div class="definition">
+<strong>Quasi-public goods</strong> possess some, but not all, characteristics of pure public goods. They may be partially excludable or partially rival.
+</div>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li><strong>Roads:</strong> Non-rival up to a point, but become rival when congested. Can be made excludable through tolls (e.g. M6 Toll, Dartford Crossing).</li>
+  <li><strong>BBC broadcasts:</strong> Non-rival (one person watching does not reduce quality), but excludable (TV licence requirement).</li>
+  <li><strong>Parks:</strong> Generally non-excludable and non-rival, but some charge entry fees (excludable) and can become congested (rival).</li>
+  <li><strong>Wi-Fi hotspots:</strong> Can be password-protected (excludable) and speed degrades with more users (rival).</li>
+</ul>
+
+<p>Quasi-public goods can sometimes be provided by the private sector (e.g. toll roads), but the government often intervenes to ensure wider access.</p>
+
+<h2>3. Merit Goods and Demerit Goods</h2>
+
+<h3>Merit Goods</h3>
+
+<div class="definition">
+<strong>Merit goods</strong> are goods that are under-consumed in a free market because consumers do not fully appreciate (or are not fully aware of) the private and social benefits. If left to the market, less than the socially optimal quantity would be consumed.
+</div>
+
+<p>Merit goods generate <strong>positive externalities in consumption</strong> and are also subject to <strong>information failure</strong> &mdash; consumers underestimate the benefits to themselves and to society.</p>
+
+<p><strong>Examples:</strong> education, healthcare, vaccinations, museums and libraries, exercise and sport, healthy food.</p>
+
+<p><strong>Why are merit goods under-consumed?</strong></p>
+<ul>
+  <li><strong>Information failure:</strong> Consumers may not fully understand the benefits (e.g. a teenager may not appreciate the long-term career benefits of education).</li>
+  <li><strong>Positive externalities:</strong> Consumers consider only private benefit, ignoring the external benefits to society (e.g. education reduces crime, improves civic participation).</li>
+  <li><strong>Short-termism:</strong> Consumers may prioritise immediate gratification over long-term benefits (e.g. choosing junk food over exercise).</li>
+  <li><strong>Income constraints:</strong> Without government provision, low-income households may be unable to afford merit goods (e.g. private healthcare, university).</li>
+</ul>
+
+<h3>Demerit Goods</h3>
+
+<div class="definition">
+<strong>Demerit goods</strong> are goods that are over-consumed in a free market because consumers do not fully appreciate (or ignore) the private and social costs. If left to the market, more than the socially optimal quantity would be consumed.
+</div>
+
+<p>Demerit goods generate <strong>negative externalities in consumption</strong> and are subject to <strong>information failure</strong> &mdash; consumers overestimate the benefits or underestimate the costs.</p>
+
+<p><strong>Examples:</strong> tobacco, alcohol, recreational drugs, gambling, sugary drinks, fast food.</p>
+
+<p><strong>Why are demerit goods over-consumed?</strong></p>
+<ul>
+  <li><strong>Information failure:</strong> Consumers underestimate the health risks (e.g. young smokers may not fully understand the risk of lung cancer).</li>
+  <li><strong>Negative externalities:</strong> Consumers do not bear the full social costs (e.g. passive smoking, drunk-driving accidents, NHS treatment costs).</li>
+  <li><strong>Addiction:</strong> Once addicted, consumption is no longer truly rational or voluntary.</li>
+  <li><strong>Impulsive behaviour:</strong> Consumers may make short-term decisions they later regret.</li>
+</ul>
+
+<div class="eval-box">
+<strong>Evaluation: Merit and demerit goods involve value judgements.</strong> Identifying something as a merit or demerit good requires a judgement that consumers are making &ldquo;wrong&rdquo; decisions &mdash; this is <strong>paternalistic</strong>. Who decides what is &ldquo;good&rdquo; or &ldquo;bad&rdquo; for people? Governments may have their own biases or political motivations. The line between legitimate intervention and excessive paternalism is debated.
+</div>
+
+<h2>4. Information Failure</h2>
+
+<div class="definition">
+<strong>Information failure</strong> (or imperfect information) occurs when economic agents (consumers, producers, or the government) lack complete, accurate, or relevant information to make rational decisions. This leads to a misallocation of resources.
+</div>
+
+<h3>Symmetric vs. Asymmetric Information</h3>
+
+<ul>
+  <li><strong>Symmetric (imperfect) information:</strong> Both parties to a transaction lack complete information. Neither side has an informational advantage (e.g. neither buyer nor seller knows the true future value of a stock).</li>
+  <li><strong>Asymmetric information:</strong> One party to a transaction has more or better information than the other. This creates an imbalance of power and can lead to market failure.</li>
+</ul>
+
+<h3>Adverse Selection</h3>
+
+<div class="definition">
+<strong>Adverse selection</strong> occurs <em>before</em> a transaction, when asymmetric information leads to a situation where the &ldquo;wrong&rdquo; type of participant is more likely to engage in the transaction. The less informed party attracts the riskier participants.
+</div>
+
+<p><strong>Classic example &mdash; used car market (Akerlof&rsquo;s &ldquo;Market for Lemons&rdquo;):</strong> Sellers know the true quality of their cars, but buyers do not. Buyers, aware of this, will only offer a price reflecting average quality. Owners of high-quality cars refuse to sell at this low price and withdraw from the market. Over time, only low-quality cars (&ldquo;lemons&rdquo;) remain &mdash; the market is dominated by the worst products.</p>
+
+<p><strong>Insurance:</strong> People who know they are high-risk (unhealthy, reckless) are more likely to buy insurance. Insurers, unable to distinguish perfectly between risk levels, raise premiums for everyone. Low-risk individuals are priced out, worsening the pool further.</p>
+
+<h3>Moral Hazard</h3>
+
+<div class="definition">
+<strong>Moral hazard</strong> occurs <em>after</em> a transaction or agreement, when one party changes their behaviour because they are insulated from the consequences of their actions (the other party bears the risk).
+</div>
+
+<p><strong>Examples:</strong></p>
+<ul>
+  <li><strong>Insurance:</strong> After buying car insurance, a driver may take more risks (e.g. parking in risky areas, driving less carefully) because losses are covered by the insurer.</li>
+  <li><strong>Banking:</strong> Banks that believe they are &ldquo;too big to fail&rdquo; may take excessive risks, expecting a government bailout if things go wrong (as seen in the 2008 financial crisis).</li>
+  <li><strong>Employment:</strong> An employee on a fixed salary with no performance monitoring may reduce effort because their pay is not affected.</li>
+</ul>
+
+<h2>5. Other causes of market failure</h2>
+
+<h3>No property rights</h3>
+
+<p>Nobody owns the sea, the air or a wild forest. No one can charge for their use, so they are used <strong>too much</strong>. Overfishing is an example. If someone owned the lake, they would limit fishing to protect their future income.</p>
+
+<h3>Monopoly power</h3>
+
+<p>A monopoly restricts output and charges a price above marginal cost. Society loses the units that people value at more than their cost.</p>
+
+<h3>Unequal incomes</h3>
+
+<p>Markets respond to <strong>money</strong>, not to need. A rich person's demand for a second home may count for more than a poor family's need for a first.</p>
+
+<h3>Volatile prices</h3>
+
+<p>The supply of crops changes with the weather, and both demand and supply are <strong>inelastic</strong> in the short run. So prices swing widely.</p>
+
+<ul>
+    <li><strong>Farmers</strong> cannot predict their income and may stop investing.</li>
+    <li><strong>Consumers</strong> on low incomes suffer when food prices jump.</li>
+    <li><strong>Countries</strong> that depend on one crop have unstable export earnings.</li>
+</ul>
+
+<h2>6. Who is affected?</h2>
+
+<table>
+    <tr><th>Agent</th><th>Example of the effect of pollution</th></tr>
+    <tr><td><strong>Consumers</strong></td><td>Lower price of the product, but poorer health</td></tr>
+    <tr><td><strong>Firms</strong></td><td>The polluter saves money, while fishing firms lose income</td></tr>
+    <tr><td><strong>Government</strong></td><td>Higher health spending and the cost of cleaning</td></tr>
+</table>
+
+</div>
+</body>
+</html>

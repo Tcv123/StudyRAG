@@ -1,0 +1,15 @@
+c What is actual growth? ~~ A rise in real GDP.
+c What is potential growth? ~~ A rise in the productive capacity of the economy, shown by LRAS or the PPF moving right.
+c What is a recession? ~~ Two quarters in a row of falling real GDP.
+c What is a negative output gap? ~~ Actual output is below potential output, so there is spare capacity.
+c What is a positive output gap? ~~ Actual output is above potential output, so there is inflationary pressure.
+c What are the four stages of the business cycle? ~~ Boom, slowdown (or recession), slump and recovery.
+c What are the main causes of long-run growth? ~~ More and better labour and capital, new technology and more flexible markets.
+c How does growth help the government? ~~ Tax revenue rises and spending on benefits falls.
+c How does growth help firms? ~~ Sales and profit rise, so they can invest more.
+c What are three costs of growth? ~~ Pollution, inflation if demand grows too fast, and a wider gap between rich and poor.
+c What is the opportunity cost of faster growth through investment? ~~ Fewer consumer goods can be made now.
+c How is potential growth shown on a PPF? ~~ By an outward shift of the frontier.
+c Why might growth not make everyone better off? ~~ The gains may go mainly to those who are already rich.
+c What does "sustained growth" mean? ~~ Growth that continues over many years, not just in one boom.
+c What is real GDP? ~~ GDP with the effect of price changes removed.

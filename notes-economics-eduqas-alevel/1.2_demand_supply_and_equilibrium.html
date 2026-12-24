@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 1.2 — Demand, Supply and Equilibrium</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Demand, Supply and Equilibrium</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Microeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to explain why demand and supply curves slope as they do, find equilibrium, show the effects of shifts, and define and calculate consumer and producer surplus.</p>
+
+<div class="definition">
+    <strong>Product market</strong> — A market in which goods and services are bought and sold.
+</div>
+
+<p>Economists usually assume that <strong>firms</strong> want to maximise profit, <strong>consumers</strong> want to maximise satisfaction, and both act <strong>rationally</strong>.</p>
+
+<h2>1. Demand</h2>
+
+<div class="definition">
+<strong>Demand</strong> is the quantity of a good or service that consumers are willing and able to buy at a given price, in a given time period. Both willingness <em>and</em> ability to pay must be present &mdash; this is known as <strong>effective demand</strong>.
+</div>
+
+<h3>The Law of Demand</h3>
+
+<p>The law of demand states that, <em>ceteris paribus</em> (all other things being equal), there is an <strong>inverse relationship</strong> between the price of a good and the quantity demanded. As price rises, quantity demanded falls; as price falls, quantity demanded rises.</p>
+
+<p><strong>Reasons for the downward-sloping demand curve:</strong></p>
+<ul>
+  <li><strong>Income effect:</strong> When the price of a good falls, consumers&rsquo; real income (purchasing power) rises, enabling them to buy more of the good.</li>
+  <li><strong>Substitution effect:</strong> When the price of a good falls relative to alternatives, consumers switch towards the now-cheaper good and away from substitutes.</li>
+  <li><strong>Diminishing marginal utility:</strong> Each additional unit consumed provides less extra satisfaction, so consumers will only buy more if the price is lower.</li>
+</ul>
+
+<h3>Individual and Market Demand</h3>
+<p><strong>Individual demand</strong> is the demand of a single consumer. <strong>Market demand</strong> is the horizontal summation of all individual demand curves &mdash; at each price, you add together all consumers&rsquo; quantities demanded.</p>
+
+<h3>The Demand Curve</h3>
+
+<div class="diagram-box">
+<svg viewBox="0 0 600 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A movement along the demand curve" style="width:100%;max-width:600px;margin:20px auto;display:block;font-family:sans-serif;"><defs><marker id="ec48b" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/></marker><marker id="ec48d" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1e40af"/></marker><marker id="ec48r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#dc2626"/></marker><marker id="ec48g" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker><marker id="ec48o" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#b45309"/></marker><marker id="ec48k" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1a1a2e"/></marker><marker id="ec48s" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto-start-reverse"><path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/></marker></defs>
+<text x="300" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">A movement along the demand curve</text>
+<line x1="177.5" y1="130.5" x2="177.5" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="177.5" y1="130.5" x2="70" y2="130.5" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="328" y1="210.3" x2="328" y2="330" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="328" y1="210.3" x2="70" y2="210.3" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="91.5" y1="84.9" x2="448.4" y2="274.1" stroke="#2563eb" stroke-width="3"/><text x="452.7" y="271.3" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">D</text><circle cx="177.5" cy="130.5" r="5" fill="#1a1a2e"/><circle cx="328" cy="210.3" r="5" fill="#15803d"/><text x="177.5" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Q₁</text><text x="328" y="348" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Q₂</text><text x="62" y="135.5" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">P₁</text><text x="62" y="215.3" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">P₂</text><line x1="207.6" y1="127.7" x2="328" y2="191.8" stroke="#b45309" stroke-width="2.5" marker-end="url(#ec48o)"/><text x="276.4" y="147.6" font-size="12" fill="#b45309" text-anchor="start" font-weight="bold">price falls, quantity demanded rises</text><line x1="70" y1="330" x2="520" y2="330" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec48k)"/><line x1="70" y1="330" x2="70" y2="38" stroke="#1a1a2e" stroke-width="2" marker-end="url(#ec48k)"/><text x="515" y="370" font-size="13" fill="#1a1a2e" text-anchor="end" font-weight="bold">Quantity (Q)</text><g transform="translate(16 185) rotate(-90)"><text x="0" y="0" font-size="13" fill="#1a1a2e" text-anchor="middle" font-weight="bold">Price (£)</text></g>
+</svg>
+<div class="diagram-caption">Figure 3: A demand curve &mdash; showing movement along the curve when price changes</div>
+</div>
+
+<h3>Movements Along vs. Shifts of the Demand Curve</h3>
+
+<table>
+<tr><th></th><th>Movement Along</th><th>Shift of the Curve</th></tr>
+<tr><td><strong>Cause</strong></td><td>A change in the good&rsquo;s own price</td><td>A change in a non-price factor (a &ldquo;condition of demand&rdquo;)</td></tr>
+<tr><td><strong>Effect</strong></td><td>Move from one point to another on the <em>same</em> demand curve</td><td>The <em>entire</em> demand curve shifts left or right</td></tr>
+<tr><td><strong>Terminology</strong></td><td>Change in <em>quantity demanded</em></td><td>Change in <em>demand</em></td></tr>
+</table>
+
+<h3>Determinants of Demand (Shift Factors)</h3>
+
+<p>The following non-price factors cause the demand curve to shift:</p>
+
+<ol>
+  <li><strong>Income:</strong>
+    <ul>
+      <li><em>Normal goods</em> &mdash; demand increases as income rises (e.g. organic food, holidays). Positive relationship.</li>
+      <li><em>Inferior goods</em> &mdash; demand decreases as income rises (e.g. value-brand products, bus travel). Negative relationship.</li>
+    </ul>
+  </li>
+  <li><strong>Price of related goods:</strong>
+    <ul>
+      <li><em>Substitutes</em> (goods in competitive demand) &mdash; if the price of a substitute rises, demand for this good increases (e.g. Pepsi price rises &rarr; demand for Coca-Cola increases).</li>
+      <li><em>Complements</em> (goods in joint demand) &mdash; if the price of a complement rises, demand for this good decreases (e.g. petrol price rises &rarr; demand for large SUVs falls).</li>
+    </ul>
+  </li>
+  <li><strong>Tastes and preferences:</strong> changes in fashion, advertising, health concerns, social trends (e.g. growing health awareness increases demand for plant-based milk).</li>
+  <li><strong>Population:</strong> a larger or changing population structure alters total market demand (e.g. an ageing population increases demand for healthcare).</li>
+  <li><strong>Expectations of future price changes:</strong> if consumers expect prices to rise in the future, current demand increases (e.g. buying before a tax increase).</li>
+  <li><strong>Interest rates:</strong> lower interest rates reduce the cost of borrowing, increasing demand for goods typically bought on credit (e.g. cars, houses).</li>
+  <li><strong>Government policy:</strong> changes in taxation, subsidies, or regulation can shift demand.</li>
+</ol>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: The Oat Milk Demand Shift</strong><br>
+UK sales of oat milk grew rapidly in the late 2010s and early 2020s. This dramatic rightward shift in demand was driven by several non-price factors: changing consumer tastes (rising veganism and environmental awareness), concerns about dairy farming&rsquo;s carbon footprint, social media influence, and increasing availability in coffee shops. Brands like Oatly capitalised on this trend. The shift in demand means that at every price, more oat milk was demanded; ceteris paribus, this raises both equilibrium price and quantity.
+</div>
+
+<div class="diagram-box">
+<svg viewBox="0 0 400 340" width="400" height="340" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
+  
+  <line x1="60" y1="280" x2="370" y2="280" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="60" y1="280" x2="60" y2="20" stroke="#1a1a2e" stroke-width="2"/>
+  <polygon points="370,280 360,275 360,285" fill="#1a1a2e"/>
+  <polygon points="60,20 55,30 65,30" fill="#1a1a2e"/>
+  <text x="215" y="318" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600">Quantity (Q)</text>
+  <text x="18" y="150" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600" transform="rotate(-90,18,150)">Price (P)</text>
+  
+  <line x1="80" y1="50" x2="280" y2="260" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="285" y="268" font-size="13" fill="#94a3b8" font-weight="600">D₁</text>
+  
+  <line x1="140" y1="50" x2="340" y2="260" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="345" y="268" font-size="13" fill="#1a73e8" font-weight="600">D₂</text>
+  
+  <line x1="180" y1="155" x2="230" y2="155" stroke="#16a34a" stroke-width="2"/>
+  <polygon points="230,155 222,149 222,161" fill="#16a34a"/>
+  <rect x="162" y="120" width="128" height="30" fill="white" fill-opacity="0.92" rx="3"/>
+  <text x="226" y="132" font-size="10" fill="#16a34a" font-weight="600" text-anchor="middle">(increase in demand)</text>
+  <text x="226" y="146" font-size="11" fill="#16a34a" font-weight="700" text-anchor="middle">Shift right →</text>
+</svg>
+<div class="diagram-caption">Figure 4: A rightward shift of the demand curve (increase in demand)</div>
+</div>
+
+<h2>2. Why the demand curve slopes downwards</h2>
+
+<h3>Marginal utility</h3>
+
+<div class="definition">
+    <strong>Marginal utility</strong> — The extra satisfaction from consuming one more unit of a good.
+</div>
+
+<p>The law of <strong>diminishing marginal utility</strong> says that each extra unit gives less extra satisfaction than the one before.</p>
+
+<table>
+    <tr><th>Slices of pizza</th><th>Total utility</th><th>Marginal utility</th></tr>
+    <tr><td>1</td><td>20</td><td>20</td></tr>
+    <tr><td>2</td><td>34</td><td>14</td></tr>
+    <tr><td>3</td><td>42</td><td>8</td></tr>
+    <tr><td>4</td><td>42</td><td>0</td></tr>
+    <tr><td>5</td><td>37</td><td>−5</td></tr>
+</table>
+
+<p>As each extra slice gives less satisfaction, people will buy more only if the price <strong>falls</strong>. This gives a demand curve that slopes downwards.</p>
+
+<h3>Income and substitution effects</h3>
+
+<p>When the price of a good falls:</p>
+
+<ul>
+    <li><strong>Substitution effect:</strong> the good is now cheaper than other goods, so people switch to it.</li>
+    <li><strong>Income effect:</strong> people's money buys more, so they can afford more of a normal good.</li>
+</ul>
+
+<h2>3. Supply</h2>
+
+<div class="definition">
+<strong>Supply</strong> is the quantity of a good or service that producers are willing and able to sell at a given price, in a given time period.
+</div>
+
+<h3>The Law of Supply</h3>
+
+<p>The law of supply states that, <em>ceteris paribus</em>, there is a <strong>positive (direct) relationship</strong> between the price of a good and the quantity supplied. As price rises, quantity supplied rises; as price falls, quantity supplied falls.</p>
+
+<p><strong>Why does the supply curve slope upwards?</strong></p>
+<ul>
+  <li><strong>Profit motive:</strong> higher prices mean higher potential profits, incentivising firms to produce and sell more.</li>
+  <li><strong>New entrants:</strong> higher prices attract new firms into the market.</li>
+  <li><strong>Increasing marginal costs:</strong> as output rises, the cost of producing each extra unit tends to increase (due to diminishing returns in the short run), so firms need a higher price to justify the extra production.</li>
+</ul>
+
+<h3>The Supply Curve</h3>
+
+<div class="diagram-box">
+<svg viewBox="0 0 400 340" width="400" height="340" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
+  
+  <line x1="60" y1="280" x2="370" y2="280" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="60" y1="280" x2="60" y2="20" stroke="#1a1a2e" stroke-width="2"/>
+  <polygon points="370,280 360,275 360,285" fill="#1a1a2e"/>
+  <polygon points="60,20 55,30 65,30" fill="#1a1a2e"/>
+  <text x="215" y="318" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600">Quantity (Q)</text>
+  <text x="18" y="150" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600" transform="rotate(-90,18,150)">Price (P)</text>
+  
+  <line x1="90" y1="260" x2="340" y2="50" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="345" y="48" font-size="13" fill="#dc2626" font-weight="600">S</text>
+</svg>
+<div class="diagram-caption">Figure 5: An upward-sloping supply curve</div>
+</div>
+
+<h3>Movements Along vs. Shifts of the Supply Curve</h3>
+
+<table>
+<tr><th></th><th>Movement Along</th><th>Shift of the Curve</th></tr>
+<tr><td><strong>Cause</strong></td><td>A change in the good&rsquo;s own price</td><td>A change in a non-price factor (a &ldquo;condition of supply&rdquo;)</td></tr>
+<tr><td><strong>Effect</strong></td><td>Move from one point to another on the <em>same</em> supply curve</td><td>The <em>entire</em> supply curve shifts left or right</td></tr>
+<tr><td><strong>Terminology</strong></td><td>Change in <em>quantity supplied</em></td><td>Change in <em>supply</em></td></tr>
+</table>
+
+<h3>Determinants of Supply (Shift Factors)</h3>
+
+<ol>
+  <li><strong>Costs of production:</strong> if costs rise (e.g. wages, raw materials, energy), supply decreases (shifts left); if costs fall, supply increases (shifts right).</li>
+  <li><strong>Technology:</strong> improvements in technology lower costs and increase productivity, shifting supply right.</li>
+  <li><strong>Number of firms in the market:</strong> more firms entering the market increases total supply.</li>
+  <li><strong>Indirect taxes:</strong> taxes on producers (e.g. VAT, excise duty) raise costs, reducing supply (shift left).</li>
+  <li><strong>Subsidies:</strong> government payments to producers reduce costs, increasing supply (shift right).</li>
+  <li><strong>Weather / natural factors:</strong> particularly important for agricultural products (e.g. drought reduces supply of wheat).</li>
+  <li><strong>Productivity of labour:</strong> higher productivity means more output per worker, shifting supply right.</li>
+  <li><strong>Related goods in supply:</strong> goods in joint supply (e.g. beef and leather) and competitive supply affect supply decisions.</li>
+</ol>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: UK Housing Market Supply</strong><br>
+The UK has faced a persistent housing supply shortage. Despite strong demand, the supply curve for housing has been relatively inelastic (slow to shift right) due to several factors: strict planning regulations and green belt restrictions limit available land; the construction industry faces skills shortages; building materials costs have risen significantly post-Brexit and post-COVID; and large developers may strategically drip-feed housing to maintain prices. The long-standing target of 300,000 new homes a year in England has never been met, with net additions rarely exceeding 250,000; the current government&rsquo;s target is 1.5 million homes over the 2024&ndash;29 Parliament. This supply constraint is a key driver of rising UK house prices, illustrating how supply-side barriers can have significant welfare effects.
+</div>
+
+<h3>Why the supply curve slopes upwards</h3>
+
+<ul>
+    <li>A higher price makes extra output more <strong>profitable</strong>.</li>
+    <li>In the short run, <strong>marginal cost rises</strong> as output grows, so firms need a higher price to supply more.</li>
+</ul>
+
+<h2>4. Market Equilibrium</h2>
+
+<div class="definition">
+<strong>Market equilibrium</strong> occurs where the quantity demanded equals the quantity supplied at a given price. At the equilibrium price (P*), there is no tendency for the price to change &mdash; the market &ldquo;clears&rdquo;.
+</div>
+
+<h3>How Equilibrium is Reached</h3>
+
+<p>If the price is <strong>above equilibrium</strong>, there is a <strong>surplus</strong> (excess supply) &mdash; quantity supplied exceeds quantity demanded. Producers will reduce prices to sell their unsold stock, and the price falls towards equilibrium.</p>
+
+<p>If the price is <strong>below equilibrium</strong>, there is a <strong>shortage</strong> (excess demand) &mdash; quantity demanded exceeds quantity supplied. Consumers compete for the limited supply, bidding the price up towards equilibrium.</p>
+
+<div class="diagram-box">
+<svg viewBox="0 0 420 380" width="420" height="380" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
+  
+  <line x1="60" y1="310" x2="390" y2="310" stroke="#1a1a2e" stroke-width="2"/>
+  <line x1="60" y1="310" x2="60" y2="20" stroke="#1a1a2e" stroke-width="2"/>
+  <polygon points="390,310 380,305 380,315" fill="#1a1a2e"/>
+  <polygon points="60,20 55,30 65,30" fill="#1a1a2e"/>
+  <text x="225" y="348" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600">Quantity (Q)</text>
+  <text x="18" y="165" text-anchor="middle" font-size="13" fill="#1a1a2e" font-weight="600" transform="rotate(-90,18,165)">Price (P)</text>
+  
+  <line x1="80" y1="280" x2="360" y2="50" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="365" y="48" font-size="13" fill="#dc2626" font-weight="600">S</text>
+  
+  <line x1="80" y1="50" x2="360" y2="280" stroke="#1a73e8" stroke-width="2.5"/>
+  <text x="365" y="284" font-size="13" fill="#1a73e8" font-weight="600">D</text>
+  
+  <circle cx="220" cy="165" r="6" fill="#16a34a"/>
+  <text x="230" y="158" font-size="12" fill="#16a34a" font-weight="700">E</text>
+  
+  <line x1="60" y1="165" x2="220" y2="165" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <line x1="220" y1="165" x2="220" y2="310" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="45" y="170" font-size="12" fill="#16a34a" font-weight="600">P*</text>
+  <text x="216" y="328" font-size="12" fill="#16a34a" font-weight="600">Q*</text>
+  
+  <line x1="60" y1="100" x2="360" y2="100" stroke="#f59e0b" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="115" y="80" width="145" height="17" fill="white" fill-opacity="0.9" rx="2"/>
+  <text x="188" y="92" font-size="11" fill="#f59e0b" font-weight="600" text-anchor="middle">Surplus (P above P*)</text>
+  
+  <line x1="60" y1="230" x2="360" y2="230" stroke="#8b5cf6" stroke-width="1" stroke-dasharray="4,3"/>
+  <rect x="115" y="236" width="148" height="17" fill="white" fill-opacity="0.9" rx="2"/>
+  <text x="189" y="248" font-size="11" fill="#8b5cf6" font-weight="600" text-anchor="middle">Shortage (P below P*)</text>
+</svg>
+<div class="diagram-caption">Figure 6: Market equilibrium where supply meets demand</div>
+</div>
+
+<h3>Shifts in Demand and Supply and Effects on Equilibrium</h3>
+
+<table>
+<tr><th>Change</th><th>Effect on Price</th><th>Effect on Quantity</th></tr>
+<tr><td>Increase in demand (D shifts right)</td><td>Price rises</td><td>Quantity rises</td></tr>
+<tr><td>Decrease in demand (D shifts left)</td><td>Price falls</td><td>Quantity falls</td></tr>
+<tr><td>Increase in supply (S shifts right)</td><td>Price falls</td><td>Quantity rises</td></tr>
+<tr><td>Decrease in supply (S shifts left)</td><td>Price rises</td><td>Quantity falls</td></tr>
+</table>
+
+<p>When both supply and demand shift simultaneously, the effect on one variable (price or quantity) will be determinate, but the other will be indeterminate (depends on the relative size of the shifts).</p>
+
+<h3>When both curves shift</h3>
+
+<table>
+    <tr><th>Demand</th><th>Supply</th><th>Price</th><th>Quantity</th></tr>
+    <tr><td>Rises</td><td>Rises</td><td>Unclear</td><td>Rises</td></tr>
+    <tr><td>Falls</td><td>Falls</td><td>Unclear</td><td>Falls</td></tr>
+    <tr><td>Rises</td><td>Falls</td><td>Rises</td><td>Unclear</td></tr>
+    <tr><td>Falls</td><td>Rises</td><td>Falls</td><td>Unclear</td></tr>
+</table>
+
+<p>To decide what is "unclear", you must know which shift is <strong>larger</strong>.</p>
+
+<h2>5. Consumer and Producer Surplus</h2>
+
+<div class="definition">
+<strong>Consumer surplus</strong> is the difference between what consumers are willing to pay and what they actually pay. It is the area below the demand curve and above the market price.<br><br>
+<strong>Producer surplus</strong> is the difference between the price producers receive and the minimum price they would be willing to accept. It is the area above the supply curve and below the market price.
+</div>
+
+<h3>Surplus Diagram</h3>
+<div class="diagram-box">
+<svg width="420" height="380" viewBox="0 0 420 380">
+  <defs>
+    <marker id="arrowCS" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1a1a2e"/>
+    </marker>
+  </defs>
+  <line x1="60" y1="320" x2="60" y2="30" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrowCS)"/>
+  <line x1="60" y1="320" x2="390" y2="320" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arrowCS)"/>
+  <text x="15" y="175" font-size="14" fill="#1a1a2e" transform="rotate(-90,15,175)" text-anchor="middle" font-weight="600">Price (£)</text>
+  <text x="225" y="360" font-size="14" fill="#1a1a2e" text-anchor="middle" font-weight="600">Quantity</text>
+  
+  <polygon points="80,60 220,175 60,175" fill="#dbeafe" opacity="0.7"/>
+  
+  <polygon points="80,290 220,175 60,175" fill="#dcfce7" opacity="0.7"/>
+  
+  <line x1="80" y1="60" x2="360" y2="290" stroke="#dc2626" stroke-width="3"/>
+  <text x="365" y="290" font-size="14" fill="#dc2626" font-weight="600">D</text>
+  
+  <line x1="80" y1="290" x2="360" y2="60" stroke="#16a34a" stroke-width="3"/>
+  <text x="365" y="58" font-size="14" fill="#16a34a" font-weight="600">S</text>
+  
+  <circle cx="220" cy="175" r="4" fill="#1a1a2e"/>
+  <line x1="60" y1="175" x2="220" y2="175" stroke="#1a1a2e" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="45" y="180" font-size="12" fill="#1a1a2e" text-anchor="end">Pe</text>
+  
+  <text x="120" y="145" font-size="13" fill="#1d4ed8" font-weight="600">CS</text>
+  <text x="120" y="220" font-size="13" fill="#16a34a" font-weight="600">PS</text>
+</svg>
+<div class="diagram-caption">Figure 7: Consumer surplus (CS) and producer surplus (PS) at market equilibrium</div>
+</div>
+
+<h3>Changes in Surplus</h3>
+<ul>
+<li>An <strong>increase in supply</strong> (S shifts right) lowers price, increasing consumer surplus and possibly decreasing producer surplus.</li>
+<li>An <strong>increase in demand</strong> (D shifts right) raises price, increasing producer surplus and possibly decreasing consumer surplus.</li>
+<li>Total economic welfare = consumer surplus + producer surplus. This is maximised at the free market equilibrium (assuming no market failure).</li>
+</ul>
+
+<h3>Calculating surplus</h3>
+
+<p>With straight lines, each surplus is a <strong>triangle</strong>: ½ × base × height.</p>
+
+<p><strong>Example.</strong> The demand curve starts at £10. The supply curve starts at £2. Equilibrium is at £6 and 80 units.</p>
+
+<ul>
+    <li>Consumer surplus = ½ × 80 × (10 − 6) = <strong>£160</strong></li>
+    <li>Producer surplus = ½ × 80 × (6 − 2) = <strong>£160</strong></li>
+    <li>Total surplus = <strong>£320</strong></li>
+</ul>
+
+<p>Total surplus is largest at the free-market equilibrium, as long as there are no externalities.</p>
+
+<div class="exam-tip">In a "using a diagram" question, label both axes, both curves, the old and new equilibrium, and show the direction of the shift with an arrow.</div>
+
+</div>
+</body>
+</html>

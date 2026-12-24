@@ -1,0 +1,11 @@
+c What is market failure? ~~ A free market does not allocate resources in the best way for society.
+c What is a private good? ~~ A good that is rival and excludable, such as a sandwich.
+c Give two examples of public goods. ~~ National defence and street lighting.
+c How is social cost calculated? ~~ Private cost + external cost.
+c How is social benefit calculated? ~~ Private benefit + external benefit.
+c Where is the welfare loss shown for a negative production externality? ~~ In the triangle between MSC and MSB, from the social optimum to the market output.
+c Why is a vaccine under-consumed in a free market? ~~ People ignore the benefit to others and may not know its full value to themselves.
+c How do missing property rights cause market failure? ~~ Nobody owns the air or the sea, so nobody charges for damage to it.
+c Why are volatile prices seen as a market failure? ~~ They make incomes and planning uncertain, for example for farmers.
+c How is monopoly a market failure? ~~ It restricts output and raises price above marginal cost.
+c Why is unequal income seen as a market failure? ~~ Goods go to those who can pay and not to those who need them most.

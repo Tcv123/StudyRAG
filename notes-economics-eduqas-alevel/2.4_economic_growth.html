@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas 2.4 — Economic Growth</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #f0fdfa; border: 1px solid #ccfbf1; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Economic Growth</h1>
+<p class="spec-ref">Eduqas A-Level Economics (A520) &mdash; Macroeconomics</p>
+
+<h2>What this topic covers</h2>
+
+<p>This topic can be tested in <strong>all three components</strong>. You need to tell actual growth from potential growth, use output gaps and the business cycle, and evaluate the benefits and costs of growth.</p>
+
+<h3>Actual vs Potential Growth</h3>
+<ul>
+  <li><strong>Actual growth</strong> — the percentage annual increase in real GDP. This occurs when the economy makes greater use of existing resources (moving towards the PPF boundary). Shown by a movement from inside the PPF to a point closer to or on the boundary, or by AD shifting right along the AS curve.</li>
+  <li><strong>Potential growth</strong> — an increase in the productive capacity (potential output) of the economy. Shown by an outward shift of the PPF or a rightward shift of LRAS. This does not necessarily mean output has increased, only that the economy <em>could</em> produce more.</li>
+</ul>
+
+<div class="diagram-box">
+<svg viewBox="-9 0 469 350" width="460" height="350">
+  <defs><marker id="arr1" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1a1a2e"/></marker></defs>
+  
+  <line x1="60" y1="290" x2="420" y2="290" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arr1)"/>
+  <line x1="60" y1="290" x2="60" y2="20" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arr1)"/>
+  <text x="210" y="330" font-size="13" fill="#1a1a2e" font-weight="600">Consumer goods</text>
+  <text x="10" y="160" font-size="13" fill="#1a1a2e" font-weight="600" transform="rotate(-90,10,160)">Capital goods</text>
+  
+  <path d="M 80 60 Q 180 70, 280 140 Q 340 190, 380 290" stroke="#1a73e8" stroke-width="2.5" fill="none"/>
+  <text x="320" y="135" font-size="12" fill="#1a73e8" font-weight="600">PPF1</text>
+  
+  <path d="M 80 40 Q 200 50, 320 120 Q 380 170, 410 290" stroke="#e11d48" stroke-width="2.5" fill="none" stroke-dasharray="6,4"/>
+  <text x="355" y="115" font-size="12" fill="#e11d48" font-weight="600">PPF2</text>
+  
+  <circle cx="200" cy="190" r="5" fill="#22c55e"/>
+  <text x="210" y="188" font-size="12" fill="#22c55e" font-weight="600">A (actual growth from here...)</text>
+  
+  <circle cx="260" cy="155" r="5" fill="#22c55e"/>
+  <text x="270" y="153" font-size="12" fill="#22c55e" font-weight="600">B (...to here)</text>
+  
+  <line x1="207" y1="187" x2="253" y2="160" stroke="#22c55e" stroke-width="1.5" marker-end="url(#arr1)"/>
+  
+  <line x1="330" y1="160" x2="365" y2="145" stroke="#e11d48" stroke-width="1.5" marker-end="url(#arr1)"/>
+  <text x="290" y="180" font-size="11" fill="#e11d48" transform="translate(0 -4)">Potential growth</text>
+</svg>
+<p class="diagram-caption">Actual growth: movement from A to B (using spare capacity). Potential growth: outward shift from PPF1 to PPF2 (increased productive capacity).</p>
+</div>
+
+<h3>Showing growth on diagrams</h3>
+
+<table>
+    <tr><th></th><th>PPF</th><th>AD/AS</th></tr>
+    <tr><td><strong>Actual growth</strong></td><td>A move from inside the curve towards it</td><td>AD or SRAS shifts right, so output rises</td></tr>
+    <tr><td><strong>Potential growth</strong></td><td>The whole curve shifts outwards</td><td>LRAS shifts right</td></tr>
+</table>
+
+<h3>Nominal vs Real GDP</h3>
+<div class="definition">
+<strong>Nominal GDP</strong> (money GDP) is measured at current prices — it includes the effect of inflation.<br>
+<strong>Real GDP</strong> is adjusted for inflation (measured at constant/base-year prices). It shows the actual change in output.
+</div>
+<div class="equation">Real GDP = Nominal GDP adjusted for inflation (using a GDP deflator)</div>
+<p>Real GDP is the better measure for comparing output over time because it strips out the effect of price changes.</p>
+
+<h3>GDP per Capita</h3>
+<div class="equation">GDP per capita = GDP / Population</div>
+<p>GDP per capita gives a better indication of average living standards than total GDP, as it accounts for population size. China has a larger total GDP than Switzerland, but Switzerland has a much higher GDP per capita.</p>
+
+<h2>1. The Economic (Business) Cycle</h2>
+
+<div class="definition">
+<strong>The economic cycle</strong> refers to the fluctuations in real GDP growth around the long-term trend rate of growth. The economy moves through four phases: boom, slowdown/recession, trough/slump, and recovery/expansion.
+</div>
+
+<div class="diagram-box">
+<svg viewBox="-11 0 538 320" width="500" height="320">
+  <defs><marker id="arr4" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1a1a2e"/></marker></defs>
+  <line x1="50" y1="270" x2="470" y2="270" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arr4)"/>
+  <line x1="50" y1="270" x2="50" y2="20" stroke="#1a1a2e" stroke-width="2" marker-end="url(#arr4)"/>
+  <text x="240" y="305" font-size="13" fill="#1a1a2e" font-weight="600">Time</text>
+  <text x="8" y="150" font-size="13" fill="#1a1a2e" font-weight="600" transform="rotate(-90,8,150)">Real GDP</text>
+  
+  <line x1="60" y1="100" x2="460" y2="100" stroke="#999" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="462" y="98" font-size="11" fill="#999">Trend</text>
+  
+  <path d="M 60 230 Q 100 200, 140 170 Q 180 140, 200 130 Q 240 160, 270 200 Q 300 230, 310 220 Q 340 180, 370 140 Q 400 110, 420 105 Q 440 120, 460 140" stroke="#1a73e8" stroke-width="2.5" fill="none"/>
+  <text x="462" y="143" font-size="11" fill="#1a73e8">Actual GDP</text>
+  
+  <text x="105" y="120" font-size="11" fill="#22c55e" font-weight="600">Recovery</text>
+  <text x="185" y="110" font-size="11" fill="#e11d48" font-weight="600">Boom</text>
+  <text x="250" y="245" font-size="11" fill="#e11d48" font-weight="600">Recession</text>
+  <text x="290" y="240" font-size="11" fill="#8b5cf6" font-weight="600" transform="translate(0 -6)">Trough</text>
+  <text x="345" y="115" font-size="11" fill="#22c55e" font-weight="600">Recovery</text>
+  <text x="405" y="90" font-size="11" fill="#e11d48" font-weight="600">Boom</text>
+  
+  <line x1="200" y1="130" x2="200" y2="163" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="205" y="150" font-size="10" fill="#f59e0b">+ve output gap</text>
+  <line x1="270" y1="200" x2="270" y2="175" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="215" y="215" font-size="10" fill="#f59e0b">-ve output gap</text>
+</svg>
+<p class="diagram-caption">The economic cycle: actual GDP fluctuates around the trend rate of growth. A positive output gap occurs when actual GDP exceeds potential; a negative output gap when it falls below.</p>
+</div>
+
+<h3>Phases of the Cycle</h3>
+<table>
+  <tr><th>Phase</th><th>GDP growth</th><th>Characteristics</th></tr>
+  <tr><td><strong>Boom</strong></td><td>Above trend</td><td>High consumer/business confidence, low unemployment, rising wages, demand-pull inflation, positive output gap. May see current account deficit as imports rise.</td></tr>
+  <tr><td><strong>Slowdown / Recession</strong></td><td>Falling (technical recession = 2 consecutive quarters of negative GDP growth)</td><td>Falling confidence, rising unemployment, falling inflation (or even deflation), negative output gap. Firms cut investment and output.</td></tr>
+  <tr><td><strong>Trough / Slump</strong></td><td>At its lowest</td><td>Highest unemployment, lowest confidence, spare capacity, potential deflation. Policy intervention often occurs here.</td></tr>
+  <tr><td><strong>Recovery / Expansion</strong></td><td>Rising</td><td>Confidence returning, unemployment falling, increasing AD, spare capacity being used up. Inflation may begin to rise.</td></tr>
+</table>
+
+<h3>The Output Gap</h3>
+<div class="definition">
+<strong>Output gap</strong> = Actual GDP - Potential GDP (trend output).
+<ul>
+  <li><strong>Positive output gap:</strong> Actual GDP > potential GDP. The economy is overheating — inflationary pressure, low unemployment, unsustainable pace.</li>
+  <li><strong>Negative output gap:</strong> Actual GDP &lt; potential GDP. Spare capacity exists — demand-deficient unemployment, low inflation, scope for growth without inflation.</li>
+</ul>
+</div>
+
+<div class="case-study">
+<strong class="cs-title">Case Study: COVID Recession 2020</strong><br>
+The UK economy contracted by around 10% in 2020 — the largest annual fall in over 300 years. This was driven by government-imposed lockdowns that shut down large parts of the service sector (hospitality, retail, travel). GDP fell by around 20% in Q2 2020 alone. The government responded with unprecedented fiscal support: the furlough scheme (CJRS) at a cost of &pound;70bn, business grants, VAT cuts for hospitality, and government-guaranteed business loans (e.g. Bounce Back Loans). The Bank of England cut the base rate to 0.1% and expanded QE by &pound;450bn. The economy recovered strongly in 2021 (growth of over 8% on current ONS estimates), but this was partly a base effect and full recovery took until late 2021. The pandemic exposed structural weaknesses: reliance on the service sector, regional inequality, and fragile supply chains.
+</div>
+
+<h3>Causes of Economic Growth</h3>
+<h4>Short-Run Growth (Actual Growth)</h4>
+<ul>
+<li>Increase in aggregate demand (AD) — rising consumer confidence, lower interest rates, fiscal stimulus, increased exports</li>
+<li>Reduction in spare capacity — moving from inside the PPF towards the frontier</li>
+</ul>
+
+<h4>Long-Run Growth (Potential Growth)</h4>
+<ul>
+<li><strong>Increase in quantity of factors:</strong> Population growth, immigration (labour), investment in capital, discovery of natural resources</li>
+<li><strong>Increase in quality of factors:</strong> Better education and training (human capital), technological innovation, improved infrastructure</li>
+<li><strong>Institutional improvements:</strong> Rule of law, property rights, political stability, efficient financial systems</li>
+</ul>
+
+<h3>Benefits of Economic Growth</h3>
+<ul>
+  <li><strong>Higher living standards:</strong> More goods and services available per person. Real incomes rise, allowing people to consume more and enjoy greater material wellbeing.</li>
+  <li><strong>Lower unemployment:</strong> Growing output requires more workers (derived demand for labour), reducing unemployment and its associated social costs.</li>
+  <li><strong>Higher tax revenue:</strong> Even without raising tax rates, a growing economy generates more income tax, VAT, and corporation tax revenue. This gives the government more resources for public services or debt reduction.</li>
+  <li><strong>Fiscal dividend:</strong> The automatic improvement in government finances during growth (higher tax revenue + lower benefit spending) gives policymakers room to invest or cut taxes.</li>
+  <li><strong>Improved business confidence:</strong> Growth encourages firms to invest, creating a virtuous cycle of rising demand → rising investment → rising output.</li>
+  <li><strong>Poverty reduction:</strong> Even if growth is imperfectly distributed, it tends to lift absolute living standards across the income spectrum.</li>
+</ul>
+
+<h3>Costs and Risks of Economic Growth</h3>
+<ul>
+  <li><strong>Environmental degradation:</strong> Higher production often means more pollution, carbon emissions, deforestation, and resource depletion. GDP growth that destroys natural capital may reduce future welfare.</li>
+  <li><strong>Inflation:</strong> If AD grows faster than productive capacity (demand-pull inflation), growth causes rising prices that erode purchasing power.</li>
+  <li><strong>Inequality:</strong> Growth may disproportionately benefit the wealthy (capital owners, highly skilled workers), widening the gap between rich and poor. The phrase "a rising tide lifts all boats" doesn't hold if some people don't have boats.</li>
+  <li><strong>Current account deterioration:</strong> Growing incomes suck in imports, potentially worsening the trade balance.</li>
+  <li><strong>Opportunity cost:</strong> Growth driven by investment in capital goods means sacrificing current consumption. Growth driven by debt-fuelled consumption is unsustainable.</li>
+  <li><strong>Quality of life:</strong> Higher GDP may come at the cost of longer working hours, stress, congestion, and less leisure time — none of which are captured by GDP statistics.</li>
+</ul>
+
+<div class="case-study">
+<strong class="cs-title">Real-World Example: China's Growth Miracle and Its Costs</strong><br>
+China averaged roughly 10% annual GDP growth from 1980 to 2010 — the fastest sustained growth in human history. This lifted over 800 million people out of extreme poverty and transformed the country into the world's second-largest economy. However, the costs were severe: catastrophic air pollution (Beijing smog regularly hit hazardous levels), mass displacement of communities for infrastructure projects, extreme inequality between coastal cities and rural interior regions, and an authoritarian political system that suppressed dissent. China's experience illustrates that growth brings enormous benefits but also enormous costs — the composition and distribution of growth matter as much as its rate.
+</div>
+
+<h3>Who gains from growth?</h3>
+
+<table>
+    <tr><th>Group</th><th>Benefits</th><th>Costs</th></tr>
+    <tr><td><strong>Households</strong></td><td>Higher incomes, more jobs, more choice</td><td>More work and stress, pollution, gains may be unequal</td></tr>
+    <tr><td><strong>Firms</strong></td><td>Higher sales and profit</td><td>Shortages of workers and higher costs in a boom</td></tr>
+    <tr><td><strong>Government</strong></td><td>More tax and less spent on benefits</td><td>Demand for better roads, schools and health care</td></tr>
+</table>
+
+<h2>2. Evaluating growth</h2>
+
+<ul>
+    <li><strong>How is it caused?</strong> Growth from higher demand alone may only raise prices. Growth in capacity can last.</li>
+    <li><strong>Who gets it?</strong> If only the rich gain, most people's living standards do not improve.</li>
+    <li><strong>What is given up?</strong> Growth through investment means fewer consumer goods <strong>now</strong>.</li>
+    <li><strong>Is it sustainable?</strong> It may use up resources or damage the climate. Cleaner technology can reduce this cost.</li>
+    <li><strong>How fast is it?</strong> Very fast growth can cause inflation and a current account deficit.</li>
+</ul>
+
+<div class="definition">
+    <strong>Sustainable growth</strong> — Growth that can continue without reducing the living standards of future generations.
+</div>
+
+<div class="exam-tip">Check whether data shows a <strong>fall in GDP</strong> or a <strong>fall in the growth rate</strong>. If growth falls from 3% to 1%, the economy is still growing.</div>
+
+</div>
+</body>
+</html>

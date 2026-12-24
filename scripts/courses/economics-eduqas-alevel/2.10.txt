@@ -1,0 +1,39 @@
+g What creates demand for pounds on the currency market? || Foreigners buying UK exports || UK residents buying imports || UK firms investing abroad || UK tourists going overseas
+g What creates a supply of pounds on the currency market? || UK residents buying imports || Foreigners buying UK exports || Foreign firms investing in the UK || Foreign tourists visiting the UK
+g What does an exchange rate index measure? || A currency's value against several others || A currency's value against gold alone || The price of a basket of goods at home || The number of dollars held by the Bank
+g What is a safe haven currency? || One that investors buy when they are worried || One that can be used in only one country || One that has the same value every year || One that is backed by a store of gold
+g What is a managed float? || Market forces set the rate, but the authorities step in at times || The government fixes the rate and never changes it at all || The rate is set by an agreement between all of the banks || The rate changes only when a new government is elected
+g How can a central bank raise the value of its currency? || Sell foreign reserves and buy its own currency || Sell its own currency and buy foreign reserves || Cut interest rates to a very low level || Create more money to buy government bonds
+r A currency falls by 10%. The elasticities of demand for exports and imports are −0.7 and −0.6. What happens to the trade balance? || It improves, as the two add up to more than 1 || It worsens, as each of the two is less than 1 || It does not change, as the two nearly cancel out || It worsens, as the two add up to more than 1
+r Which firm gains most from a fall in the pound? || A UK firm that uses local materials and sells to the USA || A UK firm that imports clothes and sells them in the UK || A UK airline that pays for its fuel and planes in dollars || A UK travel agent that sells holidays in Spain and Greece
+r A country keeps its currency very low for years. Which cost is most likely? || Higher import prices, so inflation rises and living standards fall || Lower export sales, so unemployment rises and factories close || Lower import prices, so home producers lose sales to foreign firms || Lower inflation, so consumers delay spending and output drops
+wg 2 State the Marshall–Lerner condition. || A fall in the currency improves the current account; if the elasticities of demand for exports and imports add up to more than 1
+p 5 Explain, using a diagram, how a rise in UK interest rates affects the exchange rate. || Foreign investors want to earn the higher rate; they buy pounds; the demand curve for pounds shifts right; fewer UK residents invest abroad, so supply may shift left; the pound rises in value
+p 6 Explain how a fall in the exchange rate could affect inflation. || Import prices rise; raw materials cost firms more; SRAS shifts left, causing cost-push inflation; exports become cheaper and imports dearer, so net exports rise; AD shifts right; this adds demand-pull inflation near full capacity
+p 9 Evaluate the effects of a fall in the value of the pound on the UK economy. || Exports cheaper and imports dearer; AD, output and jobs rise; the current account improves if Marshall–Lerner holds; but it may worsen at first (J-curve); inflation rises; living standards fall; firms that import materials gain less; depends on spare capacity and on growth abroad; judgement
+p 8 Discuss whether a government should try to influence its exchange rate. || Stops sharp swings that make trade risky; a lower rate helps exporters; a higher rate cuts inflation; but it uses up reserves; markets are larger than any central bank; other countries may retaliate; interest rates cannot then be used for home aims; judgement
+p 4 Explain why a safe haven currency may rise in value during a world crisis. || Investors fear losses elsewhere; they move money into a country seen as stable; demand for its currency rises; so its price rises
+c What is a floating exchange rate? ~~ One set by demand and supply on the currency market.
+c What makes up the demand for a currency? ~~ Exports of goods and services, and money flowing in from abroad.
+c What makes up the supply of a currency? ~~ Imports of goods and services, and money flowing out to other countries.
+c How does a rise in interest rates affect the exchange rate? ~~ It attracts money from abroad, so demand for the currency and its value rise.
+c How can quantitative easing affect the exchange rate? ~~ It lowers interest rates and raises the supply of money, so the currency tends to fall.
+c How do speculators affect an exchange rate? ~~ They buy if they expect a rise and sell if they expect a fall, which can make it happen.
+c What does appreciation mean? ~~ A rise in the value of a floating currency.
+c What does depreciation mean? ~~ A fall in the value of a floating currency.
+c How does appreciation affect inflation? ~~ It lowers import prices, so inflation tends to fall.
+c How does depreciation affect AD? ~~ Net exports tend to rise, so AD shifts right.
+c What is the Marshall–Lerner condition? ~~ Depreciation improves the current account if the elasticities for exports and imports add up to more than 1.
+c Why may the current account worsen just after a depreciation? ~~ Demand is inelastic in the short run, so the import bill rises first.
+c How do the authorities manage a floating rate? ~~ They buy or sell the currency, or change interest rates.
+c What is the benefit of a deliberately low exchange rate? ~~ Exports are cheap, so output and jobs in those industries grow.
+c What is the cost of a deliberately low exchange rate? ~~ Imports are dear, inflation is higher and other countries may retaliate.
+c What is the benefit of a high exchange rate? ~~ Cheaper imports, lower inflation and pressure on firms to be efficient.
+c What is the cost of a high exchange rate? ~~ Exporters lose sales, and jobs may be lost.
+c How does a depreciation affect the terms of trade? ~~ They worsen, as import prices rise compared with export prices.
+c Who gains when the pound rises? ~~ UK tourists abroad, importers and buyers of foreign goods.
+c What does confidence have to do with exchange rates? ~~ Investors hold the currency of a country they trust to be stable.
+c What is hot money? ~~ Short-term funds that move between countries to earn the best interest rate.
+c If £1 rises from $1.20 to $1.32, by how much has the pound appreciated? ~~ 10%.
+c Why are exchange rate swings bad for trade? ~~ Firms cannot be sure what they will earn or pay.
+c How does a trade deficit affect a currency? ~~ More of it is supplied to pay for imports than is demanded for exports, so it tends to fall.

@@ -1,0 +1,12 @@
+c What is the link between a budget deficit and the national debt? ~~ Each year's deficit is added to the debt.
+c What is a cyclical deficit? ~~ The part of a deficit caused by low growth, which falls when the economy recovers.
+c What is a structural deficit? ~~ The part of a deficit that remains even at full employment.
+c What are automatic stabilisers? ~~ Taxes and benefits that change by themselves and reduce swings in the economy.
+c What is crowding out? ~~ Government borrowing raises interest rates or uses resources, so private investment falls.
+c Why does a credit downgrade matter to a government? ~~ Lenders see more risk, so it must pay more interest.
+c Why might a high national debt not be harmful? ~~ It may have paid for investment, interest may be low and growth can shrink it as a share of GDP.
+c What is the argument against cutting spending in a recession? ~~ AD falls further, so tax revenue falls and the deficit may not shrink.
+c What does the Laffer curve show? ~~ As tax rates rise, revenue rises at first and then falls, as incentives weaken.
+c What is one merit of indirect taxes? ~~ They do not directly reduce the incentive to work, and they can cut demerit goods.
+c What is one drawback of indirect taxes? ~~ They are often regressive, and they raise prices.
+c How can fiscal policy affect LRAS? ~~ Spending on education and transport, or tax cuts that reward work and investment, raise capacity.
