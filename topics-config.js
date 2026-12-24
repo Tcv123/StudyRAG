@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 257 topics are examined.
+      /* One unit from each of three groups, so 18 of these 261 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4641,6 +4641,7 @@
             { value: 'Y206', label: 'Y206 Spain 1469–1556', prefix: 'Y206.' },
             { value: 'Y207', label: 'Y207 The German Reformation and the Rule of Charles V 1500–1559', prefix: 'Y207.' },
             { value: 'Y208', label: 'Y208 Philip II 1556–1598', prefix: 'Y208.' },
+            { value: 'Y209', label: 'Y209 African Kingdoms c.1400–c.1800: Four Case Studies', prefix: 'Y209.' },
             { value: 'Y210', label: 'Y210 Russia 1645–1741', prefix: 'Y210.' },
             { value: 'Y211', label: 'Y211 The Rise and Decline of the Mughal Empire in India 1526–1739', prefix: 'Y211.' },
             { value: 'Y212', label: 'Y212 The American Revolution 1740–1796', prefix: 'Y212.' },
@@ -4798,6 +4799,10 @@
         { id: 'Y208.2', name: 'Philip II: Religion', sub: 'Trent, the Inquisition, Moriscos, the popes' },
         { id: 'Y208.3', name: 'Philip II: Foreign Policy', sub: 'Lepanto, Portugal, England, France' },
         { id: 'Y208.4', name: 'Philip II: The Netherlands', sub: 'Alba, Orange, Parma, a divided country' },
+        { id: 'Y209.1', name: 'African Kingdoms c.1400–c.1800: The Songhay Empire, c.1450–1591', sub: 'Sonni Ali, the Askias, Timbuktu and the Moroccan invasion' },
+        { id: 'Y209.2', name: 'African Kingdoms c.1400–c.1800: The Kingdom of Kongo, c.1400–c.1709', sub: 'Portugal, Christianity, slavery, civil war and Antonianism' },
+        { id: 'Y209.3', name: 'African Kingdoms c.1400–c.1800: The Kingdom of Benin, c.1500–c.1750', sub: 'The Oba, art, trade and civil war' },
+        { id: 'Y209.4', name: 'African Kingdoms c.1400–c.1800: Oyo and Dahomey, 1608–c.1800', sub: 'Cavalry, guns, government, tribute and the slave trade' },
         { id: 'Y210.1', name: 'Russia 1645–1741: Russia 1645–1698', sub: 'Alexis, serfdom, the schism, Sophia' },
         { id: 'Y210.2', name: 'Russia 1645–1741: The Reforms of Peter the Great', sub: 'Army, Senate, Church, soul tax, nobles' },
         { id: 'Y210.3', name: 'Russia 1645–1741: Foreign Relations, 1645–1725', sub: 'Kiev, Nerchinsk, Poltava, Nystad' },
