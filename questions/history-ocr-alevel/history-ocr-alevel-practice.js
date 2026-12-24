@@ -24820,6 +24820,881 @@ const HISTORY_OCR_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "Y311.1": {
+  "name": "The Origins and Growth of the British Empire 1558–1783: Drivers of imperial expansion, 1558–1783",
+  "questions": [
+   {
+    "q": "Outline two features of English expansion under Elizabeth I.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Privateers\nRoanoke\nPassages\nCompanies\nSlaving voyages\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the Civil War and Interregnum on empire.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Navy\nJamaica\nNavigation Act\nLoyalties\nDutch war\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two ways in which financial changes helped expansion.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bank\nDebt\nStocks\nInsurance\nCustoms\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two aims of the voyages of James Cook.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Science\nMaps\nSouthern land\nClaims\nRivals\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three places in the British Empire by 1763.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Virginia\nJamaica\nBarbados\nBengal\nGibraltar\nCanada\nGambia\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the North-West Passage attracted explorers.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Asia\nSpices\nSpain\nProfit\nFame\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the West Indies were so highly valued.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sugar\nCustoms\nSlavery\nTrade\nRivals\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Hakluyt's writings were important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ideas\nTrade\nPoor\nSpain\nReligion\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Scots tried to found a colony at Darien.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trade\nPoverty\nExclusion\nPanama\nPride\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Parliament took more interest in the colonies after 1688.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Money\nWar\nTrade\nLobbies\nDebt\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Religious motives were the most important reason for the foundation of colonies in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: New England, Pennsylvania\nAgainst: Virginia, West Indies, India\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The reign of Elizabeth I laid the foundations of the British Empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: ideas, companies\nAgainst: no colonies, 1650s\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The financial revolution of the 1690s was the most important turning point in the growth of the empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: war, navy\nAgainst: 1651, 1757\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Fear of foreign rivals drove British expansion.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Spain, Dutch, France\nAgainst: profit, faith\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The monarchs did little to help the growth of the empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: James I, companies\nAgainst: Charles II, navy\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"British expansion was more the result of accident than of planning.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bengal, settlers\nAgainst: Western Design, Acts\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Scientific and geographical curiosity was of little importance in the growth of the empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: trade first\nAgainst: Cook, passages\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The East was always less important than the Americas to those who drove expansion.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: settlers, sugar\nAgainst: Company, Bengal\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Private companies did more than the navy to create the empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Virginia, India\nAgainst: wars, bases\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"British aims overseas were achieved by 1783.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: trade, India, Canada\nAgainst: American loss\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y311.2": {
+  "name": "The Origins and Growth of the British Empire 1558–1783: The nature of colonial rule, 1558–1783",
+  "questions": [
+   {
+    "q": "Outline two features of the Navigation Acts.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ships\nListed goods\nStaple\nCustoms\nRivals\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of East India Company rule in Bengal after 1765.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Diwani\nNawab\nArmy\nCorruption\nFamine\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two methods of controlling enslaved people.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Codes\nViolence\nPatrols\nDivision\nSale\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of colonial assemblies.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Elected\nProperty\nTaxes\nLaws\nQuarrels\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three peoples or groups who resisted British rule.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Powhatan\nMetacom\nMaroons\nPontiac\nMir Qasim\nEnslaved rebels\nColonists\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the crown took over some private colonies.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Failure\nIncome\nWar\nOrder\nControl\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the British used treaties with local rulers.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Weakness\nTrade\nAllies\nLand\nWar\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why banking and credit were important to colonial trade.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Distance\nPlanters\nShips\nInsurance\nInvestment\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why religion affected the way that some colonies were run.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Puritans\nQuakers\nToleration\nLaw\nSchools\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why ports and naval bases mattered to British rule.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Repairs\nTrade\nTroops\nRivals\nSupplies\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Navigation Acts were a success.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: customs, shipping\nAgainst: smuggling, resentment\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Britain neglected its colonies in the years before 1763.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: assemblies, Walpole\nAgainst: Acts, 1680s, wars\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Slavery was the most important feature of British colonial rule.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: sugar, tobacco\nAgainst: New England, India\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Colonial rule depended on the cooperation of local elites.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: assemblies, nawabs\nAgainst: force\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"British rule in India was more harmful than British rule in the Americas.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bengal famine\nAgainst: slavery, native deaths\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The relationship between Parliament and the colonies changed little before 1763.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: assemblies\nAgainst: 1651, 1696\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The monopoly system did more harm than good.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: prices, smuggling\nAgainst: investment, protection\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Attempts to tighten control over the colonies always failed.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Dominion, 1765\nAgainst: royal colonies, 1773\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Force was the basis of British colonial rule.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: slavery, wars\nAgainst: treaties, assemblies\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Distance was the greatest problem in governing the empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: letters, officials\nAgainst: money, resistance\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y311.3": {
+  "name": "The Origins and Growth of the British Empire 1558–1783: The impact of empire on Britain and its colonies, 1558–1783",
+  "questions": [
+   {
+    "q": "Outline two effects of the slave trade on Africa.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Loss of people\nWar\nGoods\nRulers\nTrade\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the Seven Years War on the empire.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Canada\nBengal\nDebt\nTroops\nPride\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of empire on British politics.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lobbies\nPatronage\nDebate\nNabobs\nWar\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the growth of population in the American colonies.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Land\nTowns\nDiversity\nAssemblies\nWest\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three goods that reached Britain from its empire.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Sugar\nTobacco\nTea\nCotton\nRice\nFurs\nSpices\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Company's rule damaged Bengal.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Taxes\nMonopolies\nPresents\nFamine\nWeak nawab\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why enslaved people resisted in different ways.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Revolt\nEscape\nWork\nCulture\nRisk\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why some people in Britain criticised the empire by the 1770s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Smith\nSlavery\nBengal\nCost\nAmerica\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the empire helped science in Britain.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cook\nPlants\nMaps\nRoyal Society\nNavy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the South Sea Bubble mattered.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Investors\nPolitics\nWalpole\nTrust\nLaw\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The empire made Britain rich in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: trade\nAgainst: farming, home market, debt\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The slave trade was the most important result of the growth of the empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: wealth, suffering\nAgainst: settlement, India\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The American colonies benefited from being part of the empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: markets, defence\nAgainst: laws, tax\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Political effects of empire were more important than cultural effects in Britain.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: debt, war, lobbies\nAgainst: goods, identity\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Opposition to British rule grew mainly because of economic grievances.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Acts, taxes\nAgainst: rights, land, freedom\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The impact of the empire on Britain was small before 1713.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: scale\nAgainst: sugar, navy, Acts\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Native Americans suffered more than any other people from the growth of the empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: land, disease\nAgainst: Africans, Bengal\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The loss of the American colonies was the most serious effect of imperial overstretch.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1783\nAgainst: debt, Bengal\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Only a few people in Britain gained from the empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: planters, merchants\nAgainst: goods, jobs\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The empire changed the colonies more than it changed Britain.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: population, slavery\nAgainst: trade, power\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y311.4": {
+  "name": "The Origins and Growth of the British Empire 1558–1783: The British Empire and European relations, 1558–1783",
+  "questions": [
+   {
+    "q": "Outline two results of the Anglo-Dutch Wars.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "New York\nTrade\nNavy\nSuriname\nCost\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two causes of rivalry between Britain and France overseas.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Fur\nOhio\nIndia\nSugar\nFishing\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two imperial causes of the war with Spain in 1739.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Jenkins\nSmuggling\nAsiento\nMerchants\nOpposition\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the War of American Independence on Britain's empire.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Colonies lost\nFlorida\nTobago\nCanada kept\nIndia\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three ports, bases or trading posts that Britain held by 1763.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Gibraltar\nMinorca\nBombay\nMadras\nCalcutta\nHalifax\nPort Royal\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the English were pushed out of the Spice Islands.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Dutch\nAmboyna\nMoney\nShips\nIndia\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Jamaica was captured in 1655.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Western Design\nSpain\nFailure\nPosition\nPrivateers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Louisbourg was returned to France in 1748.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Netherlands\nMadras\nPeace\nBalance\nColonists\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the alliance with Prussia helped Britain's empire.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "France\nGermany\nMoney\nTroops\nPitt\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Treaty of Paris of 1763 was criticised.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sugar islands\nFishing\nPrussia\nDebt\nPitt\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Trade was the main cause of Britain's wars with European powers in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Dutch, 1739\nAgainst: religion, balance, dynasty\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Treaty of Utrecht was the most important turning point in Britain's rise as an imperial power.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: bases, asiento\nAgainst: 1651, 1763\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Alliances in Europe were essential to British success overseas.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Dutch, Prussia\nAgainst: navy, colonists\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Dutch were never a serious threat to the English empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: small\nAgainst: Medway, spices\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Britain gained more from peace than from war in the growth of its empire.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: settlement, trade\nAgainst: 1713, 1763\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Spain was Britain's most important imperial rival before 1713.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1585, 1655\nAgainst: Dutch, France\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The navy was the key to British success against European rivals.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Quiberon\nAgainst: money, allies\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Imperial rivalry made European wars longer and more costly.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1739 on\nAgainst: dynastic aims\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Britain's empire was stronger in 1783 than in 1713.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Canada, Bengal\nAgainst: America\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"European relations were shaped by the empire only after 1739.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Jenkins, Ohio\nAgainst: Dutch, Spain\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y311.5": {
+  "name": "The Origins and Growth of the British Empire 1558–1783: Elizabethan privateers, 1558–1603",
+  "questions": [
+   {
+    "q": "Passage A: Greed is the plain word for it. The captains who swarmed out of Plymouth after 1585 cared little whether a ship was Spanish, Dutch or Danish, so long as it was full. Religion made a good speech before the mast, and the law gave a paper to wave at the judge. Neither would have sent a single ship to sea without the hope of sugar and silver.\nPassage B: These men had seen their friends burned by the Inquisition and betrayed at San Juan de Ulúa. Drake read from Foxe's Book of Martyrs to his prisoners. Of course they wanted gold, but they thought that every ducat taken from King Philip was a blow struck for God. To them there was no line between profit and faith.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the motives of the Elizabethan privateers",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: greed\nSupport: neutral ships seized, investors, Madre de Dios\nPassage B: religion and revenge\nSupport: San Juan 1568, Drake's beliefs\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: The queen played a subtle game. She lent a ship here and a thousand crowns there, and when the ambassador of Spain complained she was shocked to hear of it. In this way she struck at the greatest king in Europe and kept her hands clean. She knew what she was doing, and she did it well.\nPassage B: There was no game, only drift. Elizabeth was short of money and could not resist a share. She let men like Drake make foreign policy for her, and then lived with the results. By knighting him on his own deck she threw away the last excuse she had. She was led into war by her own sailors.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Elizabeth I and the privateers",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: skilful policy\nSupport: secret investment, denials\nPassage B: lack of control\nSupport: 1581, 1585, 1589\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: English raids bled Spain. Hundreds of ships were taken in the 1590s, trade in the Caribbean was crippled, and coast towns lived in terror. Philip had to pay for walls, guns and galleons from Havana to Cartagena. The silver that went into stone could not go to the army of Flanders.\nPassage B: The great fleets sailed on. More silver reached Seville in the 1590s than in any ten years before. Drake's last voyage ended in failure because the Spaniards had learned to defend themselves. The privateers were a swarm of gnats around an ox. They stung it, but they did not turn it from its path.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the effects of privateering on Spain",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: serious damage\nSupport: prizes, defence costs, Cadiz 1587\nPassage B: limited effect\nSupport: silver imports, 1595 to 1596\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Outline two features of a typical privateering voyage.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Investors\nLicence\nSmall ship\nPrize\nShares\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of Drake's voyage of 1577 to 1580.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Treasure\nKnighthood\nSpain\nRoutes\nPrestige\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of privateering on English trade.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Sugar\nMerchants\nShips\nLost markets\nSkills\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three events in the history of Elizabethan privateering.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1562\nSan Juan 1568\nDrake 1577\nWar 1585\nCadiz 1587\nRevenge 1591\nLast voyage 1595\nPeace 1604\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why John Hawkins was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Slaving\nSan Juan\nNavy\nShips\nDrake\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Raleigh wanted colonies in America.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Base\nTrade\nFame\nSpain\nLand\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Drake's last voyage failed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Quarrels\nDefences\nDisease\nDelay\nDeath\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why privateers were hard to control.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Distance\nProfit\nCrews\nLicences\nCourts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Drake was more important than Raleigh in the development of English expansion overseas.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Spain, voyage\nAgainst: colonies, ideas\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Privateering was the most effective way for Elizabeth to fight Spain.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: cheap\nAgainst: limits, navy, Dutch\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The economic consequences of privateering were greater than the political consequences.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: goods, investors\nAgainst: war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Elizabethan privateers were little more than pirates.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: neutral ships\nAgainst: licences, war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Privateering did more to delay than to encourage colonisation.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Roanoke\nAgainst: skills, money\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The privateers were responsible for the war with Spain.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1585 raid\nAgainst: Dutch, plots\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Elizabeth I had no real interest in overseas expansion.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: caution, money\nAgainst: charters, shares\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Privateering brought great benefits to England in the years 1558 to 1603.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: skills, wealth\nAgainst: war, lost trade\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Personal ambition explains the actions of the Elizabethan privateers.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: fame, wealth\nAgainst: faith, war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y311.6": {
+  "name": "The Origins and Growth of the British Empire 1558–1783: Britain and its American colonies, 1660–1713",
+  "questions": [
+   {
+    "q": "Passage A: Bacon spoke for the poor of Virginia. Hundreds of men had finished their years of service and found that the good land was gone. They paid taxes to a governor who had called no election for fourteen years, and who would not protect the frontier because he had friends in the fur trade. It was a rising of the many against the few.\nPassage B: Bacon was a rich young man with a place on the council. He quarrelled with his cousin by marriage about who should have the right to kill Indians and take their land, and the rebels plundered as freely as the governor's men did. There was no programme for the poor in it. It was a struggle within the ruling class, and native peoples paid for it.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Bacon's Rebellion",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: popular rising\nSupport: ex-servants, taxes, assembly\nPassage B: elite quarrel and land hunger\nSupport: Bacon's status, attacks on Pamunkey\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: The Acts were chains, even if they were light ones. Tobacco that could have gone to Amsterdam went to London, where merchants fixed the price. When it fell to a penny a pound, planters were ruined. New Englanders broke the law because they could not live by it.\nPassage B: The Acts built the colonies. They gave American ships the same rights as English ones, kept the Dutch away and offered a sure market. Boston's shipyards grew up behind them. Where the law pinched, it was ignored. Few complained by 1713, because few could imagine a better bargain.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the effect of the Navigation Acts on the colonies",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: economic harm\nSupport: tobacco prices, Randolph's reports\nPassage B: benefits\nSupport: shipbuilding, protection, smuggling\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: By 1713 the empire had bones as well as flesh. There were royal governors in most of the colonies, a Board of Trade in London, customs men in the ports and courts without juries to back them. The free and easy world of 1660 had gone.\nPassage B: On paper the crown was strong. In practice a governor who wanted his salary had to please the assembly that voted it. Letters took months, the Board could only advise, and customs men could be bought. The real rulers of the colonies in 1713 were the men who had ruled them in 1660, or their sons.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of royal power in the colonies by 1713",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: growth of control\nSupport: 1691, 1696, governors\nPassage B: local elites\nSupport: assemblies, salaries, smuggling\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Outline two features of the Dominion of New England.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Andros\nNo assembly\nTaxes\nLand titles\nAnglican worship\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two results of King Philip's War.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nLand\nDebt\nCrown interest\nSlavery of captives\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of slavery in the colonies by 1713.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Codes\nRace\nTobacco\nSugar\nRoyal African Company\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three people important in the colonies between 1660 and 1713.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Berkeley\nBacon\nMetacom\nPenn\nAndros\nLeisler\nRandolph\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why England gained New York in 1664.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Dutch\nTrade laws\nHarbour\nDuke of York\nSurrender\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why William Penn founded Pennsylvania.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Quakers\nDebt\nToleration\nLand\nTrade\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why royal officials disliked Massachusetts.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Coins\nTrade\nPuritans\nCharter\nQuakers\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why attacks on French Canada failed before 1713.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Distance\nNavy\nDisease\nRivalry\nWinter\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Glorious Revolution was the most important turning point in relations between Britain and its American colonies in the years 1660 to 1713.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Dominion ends, charter\nAgainst: 1660, 1675, 1696\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The American colonies were of little importance to British governments before 1713.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Europe first\nAgainst: customs, war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Colonial rebellions were caused mainly by royal policy.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Dominion\nAgainst: Bacon, local\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"European wars did more harm than good to the American colonies.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: raids, tax\nAgainst: Utrecht, trade\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Religion was a more important source of conflict than trade in the American colonies in the years 1660 to 1713.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Catholics, Puritans\nAgainst: Acts, tobacco\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The crown failed to increase its authority over the American colonies.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1689\nAgainst: governors, 1696\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Caribbean colonies mattered more to Britain than those on the mainland.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: sugar\nAgainst: people, war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Conflict with native peoples shaped the colonies more than decisions made in London.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1675 to 1676\nAgainst: charters, Acts\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"By 1713 the American colonies were firmly under British control.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: governors, courts\nAgainst: assemblies, smuggling\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y311.7": {
+  "name": "The Origins and Growth of the British Empire 1558–1783: Clive and the East India Company: India, c.1730–1773",
+  "questions": [
+   {
+    "q": "Passage A: Never was a country so quickly stripped. The men of the Company took presents from every new nawab and so had good reason to make new ones. They traded free of tax while Indian merchants paid, and forced weavers to sell at their price. Then came the diwani, and the drain became a system. When the rains failed the collectors came as usual, and millions died.\nPassage B: Bengal was no garden before 1757. Maratha raids had ruined its western districts, and the nawabs had taxed hard. The famine began with drought, as famines had before. The Company was greedy and ignorant, but it lacked the power to do all that has been laid at its door, and by 1772 it had begun to put its house in order.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the effects of Company rule on Bengal",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: exploitation\nSupport: presents, monopolies, famine\nPassage B: continuity and limits\nSupport: Maratha raids, drought, Hastings\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: Ministers did not want an empire in India. They wanted the customs on tea, and later £400,000 a year. They sent ships and a few regiments against the French, then went back to the affairs of America. Only when the Company came begging for a loan in 1772 did they act, and then as little as they could.\nPassage B: The state was behind the Company at every step. It gave the charter, the warships and royal troops. In 1767 it claimed a share of the spoils and in 1773 it named the first governor-general. The hand was sometimes gloved, but from the 1750s British India was the business of the British state.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the attitude of the British government to India",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: reluctant involvement\nSupport: limited aims, 1772 crisis\nPassage B: active support\nSupport: Watson, 39th Regiment, 1767, 1773\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: The British did not conquer Bengal, Indians did it for them. Sepoys filled the ranks, bankers paid the bills, and a general stood still while his master was destroyed. Indian politics made the revolution of 1757, and the Company was simply the sharpest player at the table.\nPassage B: To speak of Indian choice is to forget who held the guns afterwards. The bankers who thought that they had hired a small foreign army found that they had acquired a master. Mir Jafar was a prisoner in his own palace, and Mir Qasim was hunted from it. Whatever Indians began, it was the discipline and money of the Company that finished it.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the importance of Indian allies and enemies",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: Indian agency\nSupport: Jagat Seths, sepoys, Mir Jafar\nPassage B: Company power\nSupport: Buxar, 1765, treatment of nawabs\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Outline two aims of the East India Company in the 1730s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Trade\nCotton\nBases\nPeace\nProfit\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the battle of Plassey.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mir Jafar\nPresents\nFrench\nTroops\nInfluence\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reforms attempted by Clive in his second period of rule.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Presents\nTrade\nBatta\nSociety\nDiscipline\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three people linked with the rise of the Company in India.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Clive\nDupleix\nWatson\nSiraj ud-Daulah\nMir Jafar\nCoote\nShah Alam II\nHastings\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Dupleix was recalled in 1754.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cost\nDefeats\nPeace\nTrade\nParis\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the battle of Buxar was important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Alliance\nAwadh\nEmperor\nDiwani\nArmy\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Company needed a loan in 1772.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Famine\nArmy\nShares\nTea\nPayment\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why so many sepoys served the Company.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Pay\nTradition\nStatus\nDiscipline\nPensions\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Clive did more harm than good to the East India Company.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: debts, corruption\nAgainst: land, victory\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The decline of the Mughal Empire was the most important reason for British success in India.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: provinces\nAgainst: navy, finance\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Personal greed drove British expansion in India.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: presents\nAgainst: France, security\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The acquisition of the diwani was the most important turning point in British rule in India.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: revenue\nAgainst: Plassey, 1773\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The British government had little influence on events in India before 1773.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: distance\nAgainst: navy, troops\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Military superiority explains the success of the East India Company.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Buxar, sepoys\nAgainst: bribery, division\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The people of Bengal gained nothing from Company rule in the years 1757 to 1773.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: famine\nAgainst: bankers, order\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Company achieved its aims in India by 1773.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: trade, land\nAgainst: debt, control\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Bengal was more important than southern India in the rise of British power.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: revenue\nAgainst: Arcot, French\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y312.1": {
   "name": "Popular Culture and the Witchcraze: Popular culture",
   "questions": [

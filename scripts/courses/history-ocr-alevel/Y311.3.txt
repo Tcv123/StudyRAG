@@ -1,0 +1,78 @@
+# The impact of empire on Britain and its colonies, 1558-1783
+## green
+@history-edexcel-alevel/1C.4.green 8,16
+@history-aqa-alevel/2G.1.green 7
+@history-aqa-alevel/2G.2.green 3,5,6
+@history-aqa-gcse/2AC.2.green 11
+@history-edexcel-gcse/P2.1.green 11
+@Y109.6.green 15,16
+What were "nabobs"? | Company men who came home rich from India | Enslaved people who had won their freedom | Rulers of small states in West Africa | Merchants who traded only with Spain
+Which financial crash of 1720 was linked with trade to Spanish America? | The South Sea Bubble | The Darien Scheme | The Wall Street Crash | The Tulip Mania
+Which drink from China became a national habit in the eighteenth century? | Tea | Coffee | Chocolate | Gin
+Which English port became the leading slave-trading port by the later eighteenth century? | Liverpool | Hull | Plymouth | Dover
+What disaster struck Bengal in 1769 to 1770? | A terrible famine | A great earthquake | A French invasion | A smallpox vaccine
+Which rising of enslaved people took place in Jamaica in 1760? | Tacky's Revolt | The Stono Rebellion | Bacon's Rebellion | Pontiac's War
+Which legal case of 1772 raised doubts about slavery in England? | Somerset's Case | Wilkes's Case | The Zong Trial | Penn's Case
+What happened to most native Americans after contact with Europeans? | Their numbers fell sharply through disease, war and loss of land | Their numbers rose sharply through trade, peace and new crops | They moved to the Caribbean to work on the sugar plantations | They became British subjects with full rights in the assemblies
+Which goods from India were so popular that Parliament limited their import in 1700 and 1721? | Printed cottons | Iron tools | Wheat | Wool cloth
+Which book of 1776 by Adam Smith criticised the colonial system? | The Wealth of Nations | Common Sense | Robinson Crusoe | The Rights of Man
+## amber
+@history-edexcel-alevel/1C.4.amber 15,16,18
+@history-aqa-gcse/2AC.2.amber 4,7,11
+@history-aqa-alevel/2G.1.amber 14
+@history-aqa-alevel/2G.2.amber 4
+@Y109.6.amber 7,8
+How did colonial goods change life in Britain? | Sugar, tea and tobacco became everyday items for more and more people | Sugar, tea and tobacco were so costly that only the king could buy them | Potatoes and maize were banned, since they were thought to be harmful | Silk and spices replaced wool and bread as the main needs of the poor
+How did empire affect British politics? | Merchants, planters and Company men formed powerful interests in Parliament | Colonists were elected as members of Parliament and chose the prime minister | Parliament lost interest in trade, since the colonies governed themselves fully | The king used colonial taxes to govern without calling Parliament after 1688
+How did empire affect the Royal Navy? | Trade trained sailors and paid for ships, while war created demand for more | Trade took all of the sailors, and the navy had to be closed down in 1713 | The navy was paid for by the colonies and was controlled from Boston | The navy lost all of its bases and could not sail beyond the Channel
+What effect did emigration have on Britain? | It provided an outlet for some of the poor, the ambitious and religious minorities | It emptied most of the towns and led to a complete lack of workers for farming | It was forbidden by law, so that only a few convicts ever left for the colonies | It brought more people into Britain than left, mainly from New England farms
+How did empire shape ideas about national identity? | Many came to see Britain as a Protestant, trading and free nation in contrast to its rivals | Many came to see Britain as a Catholic, farming and peaceful nation like its neighbours | Most lost interest in being British and preferred to call themselves American or Indian | Most believed that empire was un-British and wanted all of the colonies to be given up
+What effect did plantation slavery have on Caribbean society? | Enslaved Africans became the great majority, ruled by a small and fearful white minority | White farmers became the great majority, helped by a small number of African servants | Native peoples stayed the majority, and employed both African and European workers | Africans and Europeans shared power, and slavery had ended there before 1700
+What effect did the Company's rise have on Bengal? | Wealth and tax income were taken out, and Company servants abused their power | Wealth poured in, and Company servants improved farming and lowered taxes | The nawabs grew stronger, and the Company had to pay them more each year | The province was left alone, since the Company was interested only in Madras
+How did growing prosperity affect the American colonies? | It created confident elites who expected to manage their own affairs | It made settlers so content that they asked Parliament to tax them more | It ended trade with Britain, since they could make all goods themselves | It destroyed the assemblies, since no one had time to take part in them
+How did colonial wars affect opinion in Britain? | Victories brought pride and celebration, but cost, debt and taxes caused complaint | Victories were kept secret, since the government feared that people might be angry | Defeats were welcomed, since most people had hoped to be rid of the colonies | Wars had no effect, since soldiers and sailors were all recruited in India
+How did speculation in overseas trade affect Britain? | It could raise capital, but crashes such as 1720 ruined investors and shook politics | It was forbidden by law, so that no one lost or gained money through overseas trade | It always gave a safe return, so that most people lived on income from their shares | It ruined the Bank of England, which had to be closed down for good after 1720
+## red
+@history-edexcel-alevel/1C.4.red 5
+@history-aqa-alevel/2G.2.red 3
+@history-aqa-gcse/2AC.2.red 3,5
+@Y109.6.red 6
+Who gained most from the empire by 1783? | Merchants, planters, investors and the state gained far more than most Britons or colonial subjects | Enslaved Africans and native peoples gained the most, since the profits had been shared equally | No one gained, since each colony had cost more than it brought in during every year of the period | Farm workers in Britain gained the most, since their wages had been paid from the sale of sugar
+Was the impact of empire on Britain mainly economic? | Trade was the clearest effect, but politics, the navy, taste, knowledge and identity also changed | It was only economic, since politics, taste, knowledge and identity had stayed as they were in 1558 | It was only political, since no goods from the colonies had been sold in Britain itself before 1783 | It had no impact at all, since few people in Britain had known that there were any overseas colonies
+How should the impact on native Americans be judged? | It was disastrous overall, though some nations used trade and alliances to keep power for a time | It was good overall, since most nations had been given the same rights as the British settlers | It was small, since the settlers had lived on islands and had never met any of the native nations | It was the same as in Bengal, since native nations had been ruled there by a trading company
+Did empire strengthen or weaken Britain by 1783? | It had added wealth and naval power, but overstretch, debt and colonial revolt showed its limits | It had weakened Britain in each year, since the colonies had been a burden on trade from the start | It had strengthened Britain without limit, since no colony had ever been lost and no debt was owed | It had made no difference, since Britain's wealth and power in 1783 were the same as in the year 1558
+Which overall judgement on the impact of empire is best supported? | It helped to make Britain rich and powerful, at heavy cost to many of those it ruled or enslaved | It helped both sides equally, since goods, rights and wealth were shared by Britain and its colonies | It harmed Britain most, since it had drained away people, money and ships without any return at all | It changed only the colonies, since life, trade and politics in Britain were not touched by overseas events
+## w-green
+O4 | effects of empire on the British economy. | Re-exports; Ports; Banking; Shipbuilding; Industry
+O4 | effects of British rule on native Americans. | Disease; Land; War; Trade; Alliances
+O4 | effects of empire on daily life in Britain. | Tea; Sugar; Tobacco; Cotton; Coffee houses
+O6 | groups who gained or lost through empire. | Planters; Merchants; Investors; Enslaved Africans; Native Americans; Bengali peasants; Sailors
+## w-amber
+P10 | Explain why ports such as Bristol and Liverpool grew. | Slaves; Sugar; Ships; Industry; Finance
+P10 | Explain why opposition to British rule developed in the American colonies. | Taxes; Rights; West; Assemblies; Troops
+P10 | Explain why returning "nabobs" were disliked in Britain. | Wealth; Corruption; Seats; Bengal; Snobbery
+P10 | Explain why the growth of empire increased national debt. | War; Navy; Troops; Interest; Defence
+## w-red
+E25 | The main effect of empire on Britain in the years 1558 to 1783 was economic. | For: trade, finance, ports; Against: politics, navy, culture, identity; Judgement across the period
+E25 | The empire harmed the peoples of the colonies more than it benefited Britain in the years 1558 to 1783. | Harm: slavery, land, Bengal; Benefit: wealth, power, limits; Judgement across the period
+## practice
+O4 | effects of the slave trade on Africa. | Loss of people; War; Goods; Rulers; Trade
+O4 | effects of the Seven Years War on the empire. | Canada; Bengal; Debt; Troops; Pride
+O4 | effects of empire on British politics. | Lobbies; Patronage; Debate; Nabobs; War
+O4 | effects of the growth of population in the American colonies. | Land; Towns; Diversity; Assemblies; West
+O6 | goods that reached Britain from its empire. | Sugar; Tobacco; Tea; Cotton; Rice; Furs; Spices
+P10 | Explain why the Company's rule damaged Bengal. | Taxes; Monopolies; Presents; Famine; Weak nawab
+P10 | Explain why enslaved people resisted in different ways. | Revolt; Escape; Work; Culture; Risk
+P10 | Explain why some people in Britain criticised the empire by the 1770s. | Smith; Slavery; Bengal; Cost; America
+P10 | Explain why the empire helped science in Britain. | Cook; Plants; Maps; Royal Society; Navy
+P10 | Explain why the South Sea Bubble mattered. | Investors; Politics; Walpole; Trust; Law
+E25 | The empire made Britain rich in the years 1558 to 1783. | For: trade; Against: farming, home market, debt; Judgement
+E25 | The slave trade was the most important result of the growth of the empire. | For: wealth, suffering; Against: settlement, India; Judgement
+E25 | The American colonies benefited from being part of the empire. | For: markets, defence; Against: laws, tax; Judgement
+E25 | Political effects of empire were more important than cultural effects in Britain. | For: debt, war, lobbies; Against: goods, identity; Judgement
+E25 | Opposition to British rule grew mainly because of economic grievances. | For: Acts, taxes; Against: rights, land, freedom; Judgement
+E25 | The impact of the empire on Britain was small before 1713. | For: scale; Against: sugar, navy, Acts; Judgement
+E25 | Native Americans suffered more than any other people from the growth of the empire. | For: land, disease; Against: Africans, Bengal; Judgement
+E25 | The loss of the American colonies was the most serious effect of imperial overstretch. | For: 1783; Against: debt, Bengal; Judgement
+E25 | Only a few people in Britain gained from the empire. | For: planters, merchants; Against: goods, jobs; Judgement
+E25 | The empire changed the colonies more than it changed Britain. | For: population, slavery; Against: trade, power; Judgement

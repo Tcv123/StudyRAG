@@ -15448,6 +15448,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y311.1": {
+  "green": [
+   {
+    "q": "Outline two motives for overseas expansion between 1558 and 1783.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trade\n• Religion\n• Rivalry\n• Land\n• Knowledge",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which the crown supported expansion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Charters\n• Navy\n• Laws\n• War\n• Governors",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two trading or colonising companies of the period.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Muscovy\n• East India\n• Virginia\n• Royal African\n• Hudson's Bay",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three individuals who drove expansion.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Drake\n• Raleigh\n• Hakluyt\n• Penn\n• Clive\n• Pitt\n• Cook",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the crown granted charters to companies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Risk\n• Monopoly\n• Control\n• Rivals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why religion was a motive for settlement in North America.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Puritans\n• Pilgrims\n• Catholics\n• Quakers\n• Persecution",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Navigation Acts were passed from 1651.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Dutch\n• Customs\n• Shipping\n• Navy\n• Mercantilism",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Royal Navy became more important to expansion after 1650.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Trade\n• Bases\n• Money\n• France",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The search for profit was the main driver of British imperial expansion in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: companies, sugar, spices, slavery\n• Against: religion, rivalry, state, science\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The role of the state in overseas expansion was more important than that of individuals in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• State: navy, Navigation Acts, wars\n• Individuals: Raleigh, Penn, Clive\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y311.2": {
+  "green": [
+   {
+    "q": "Outline two types of colony or colonial government.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Royal\n• Proprietary\n• Charter\n• Company\n• Trading post",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the plantation system.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Slavery\n• Cash crops\n• Export\n• Planters\n• Codes",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which Britain controlled colonial trade.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Navigation Acts\n• Customs\n• Navy\n• Courts\n• Monopolies",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three forms of labour or trade used in the empire.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Slavery\n• Indenture\n• Free farming\n• Fur trade\n• Monopoly\n• Privateering\n• Convicts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why chartered companies were used to run overseas ventures.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Capital\n• Risk\n• Monopoly\n• Crown\n• Expertise",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why colonial assemblies became powerful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Distance\n• Money\n• Elites\n• Rights\n• Neglect",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why slavery expanded in the British colonies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sugar\n• Labour\n• Profit\n• Law\n• Supply",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why relations with native peoples in North America often broke down.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Disease\n• Trade\n• War\n• Alliances",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"British colonial rule was shaped more by economic needs than by political control in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Navigation Acts, plantations, companies\n• Against: governors, 1680s, after 1763\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Chartered companies were a more successful way of running colonies than direct rule by the crown in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: India, trade\n• Against: Virginia, Bengal, royal colonies\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y311.3": {
+  "green": [
+   {
+    "q": "Outline two effects of empire on the British economy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Re-exports\n• Ports\n• Banking\n• Shipbuilding\n• Industry",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of British rule on native Americans.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Disease\n• Land\n• War\n• Trade\n• Alliances",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of empire on daily life in Britain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tea\n• Sugar\n• Tobacco\n• Cotton\n• Coffee houses",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three groups who gained or lost through empire.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Planters\n• Merchants\n• Investors\n• Enslaved Africans\n• Native Americans\n• Bengali peasants\n• Sailors",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why ports such as Bristol and Liverpool grew.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Slaves\n• Sugar\n• Ships\n• Industry\n• Finance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why opposition to British rule developed in the American colonies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Taxes\n• Rights\n• West\n• Assemblies\n• Troops",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why returning \"nabobs\" were disliked in Britain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wealth\n• Corruption\n• Seats\n• Bengal\n• Snobbery",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the growth of empire increased national debt.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Navy\n• Troops\n• Interest\n• Defence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The main effect of empire on Britain in the years 1558 to 1783 was economic.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: trade, finance, ports\n• Against: politics, navy, culture, identity\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The empire harmed the peoples of the colonies more than it benefited Britain in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Harm: slavery, land, Bengal\n• Benefit: wealth, power, limits\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y311.4": {
+  "green": [
+   {
+    "q": "Outline two European rivals of England or Britain overseas.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Spain\n• Portugal\n• Netherlands\n• France\n• Denmark",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two gains made by Britain at Utrecht in 1713.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gibraltar\n• Minorca\n• Nova Scotia\n• Newfoundland\n• Asiento",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for Britain's success in the Seven Years War.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pitt\n• Navy\n• Money\n• Prussia\n• Colonists",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three wars that affected the empire between 1585 and 1783.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Spanish\n• Dutch\n• Nine Years\n• Spanish Succession\n• Jenkins' Ear\n• Austrian Succession\n• Seven Years\n• American",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why England fought the Dutch between 1652 and 1674.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Navigation Act\n• Fishing\n• Colonies\n• Politics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Seven Years War was a turning point for the empire.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Canada\n• India\n• Navy\n• Debt\n• France",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Britain wanted naval bases such as Gibraltar.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Repairs\n• Rivals\n• Troops\n• Mediterranean",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why European powers joined the American war against Britain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Revenge\n• Trade\n• 1763\n• Isolation\n• Saratoga",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"War with other European powers was the main reason for the growth of the British Empire in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Jamaica, Utrecht, 1763\n• Against: settlement, trade, companies\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"France was a more serious rival to British imperial ambitions than Spain or the Netherlands in the years 1558 to 1783.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• France: 1689 on, America, India\n• Spain: privateers, Jenkins\n• Dutch: spices, trade\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y311.5": {
+  "green": [
+   {
+    "q": "Outline two motives of Elizabethan privateers.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Profit\n• Religion\n• Revenge\n• Fame\n• War",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two achievements of Francis Drake.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Circumnavigation\n• Treasure\n• Cadiz\n• Caribbean raid\n• Armada",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two attitudes of Elizabeth I to privateering.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Investment\n• Denial\n• Knighthood\n• Caution\n• Control",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three English seamen of the reign of Elizabeth I.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Hawkins\n• Drake\n• Frobisher\n• Raleigh\n• Gilbert\n• Grenville\n• Cavendish",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why privateering expanded after 1585.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Trade closed\n• Licences\n• Profit\n• Ships",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Elizabeth I supported Drake.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Money\n• Spain\n• Deniable\n• Prestige\n• Navy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the colony at Roanoke failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Supplies\n• Relations\n• Raiding\n• Armada\n• Site",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why privateering damaged relations with Spain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Treasure\n• Knighthood\n• Law\n• Empire\n• Pride",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The British Empire was born at sea in the reign of Elizabeth. The men who chased Spanish prizes learned the winds, the coasts and the art of the long voyage. They taught London merchants to pool their money and share their risks, and when peace came in 1604 those same merchants, ships and captains turned to Virginia and the East. Without the privateers there would have been no one who knew how to begin.\nPassage B: Privateering was an enemy of empire. For twenty years the best seamen and the richest investors chose the quick prize over the slow harvest. Roanoke was left to starve while its supply ships went hunting for Spaniards. By 1603 England had not a single colony in America to show for all its courage. Real settlement could start only when raiding had stopped.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the importance of the Elizabethan privateers for the growth of empire",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: privateering prepared the way\n• Support: skills, investors, East India Company 1600, Virginia 1607\n• Passage B: it was a distraction\n• Support: Roanoke, supply voyages, no colonies by 1603\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The main result of Elizabethan privateering was the worsening of relations with Spain.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: San Juan, 1580, knighthood, Cadiz\n• Against: Netherlands, religion, skills, profits, colonisation\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y311.6": {
+  "green": [
+   {
+    "q": "Outline two ways in which the crown tried to control the colonies after 1660.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Navigation Acts\n• Lords of Trade\n• Randolph\n• Dominion\n• Courts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two causes of Bacon's Rebellion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Frontier\n• Tobacco\n• Taxes\n• Berkeley\n• Land",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of the Glorious Revolution on the colonies.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Andros\n• Leisler\n• Maryland\n• New charter\n• War",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three colonies gained or founded between 1660 and 1713.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Carolina\n• New York\n• New Jersey\n• Pennsylvania\n• Nova Scotia\n• Newfoundland\n• New Hampshire",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why James II created the Dominion of New England.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Control\n• Trade\n• Defence\n• Money\n• Charter",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there were rebellions in the colonies in 1689.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• News\n• Andros\n• Catholics\n• Rights\n• War",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Navigation Acts caused resentment.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prices\n• Markets\n• Customs\n• Dutch\n• Distance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the wars with France mattered to the colonies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Raids\n• Cost\n• Trade\n• Dependence\n• Utrecht",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The risings were English events that happened in America. The colonists had watched James II rule without Parliament, raise Catholics to office and destroy charters on both sides of the ocean. When William landed they did what the people of England had done. They acted as loyal Protestants to defend the rights of Englishmen, and at once declared for the new king and queen.\nPassage B: The news from England was the spark, but the powder was local. In Boston merchants and ministers had lost power to Andros and his friends. In New York Dutch farmers and small traders hated the rich men around the council. In Maryland Protestant planters had been shut out by Baltimore's family for years. Each rising settled an American quarrel under an English flag.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the causes of the colonial rebellions of 1689",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: shared Protestant cause\n• Support: 1688, charters, loyalty to William\n• Passage B: local grievances\n• Support: Leisler, Coode, Dominion taxes\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Economic control was the main aim of British policy towards the American colonies in the years 1660 to 1713.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Navigation Acts, customs, 1696\n• Against: royal power, defence, religion, reward\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y311.7": {
+  "green": [
+   {
+    "q": "Outline two reasons for British success against the French in India.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Navy\n• Bengal\n• Clive\n• Finance\n• Lally",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Company rule in Bengal after 1765.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Diwani\n• Nawab\n• Presents\n• Private trade\n• Army",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the Regulating Act was passed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Debt\n• Famine\n• Corruption\n• Loan\n• Politics",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events in the rise of the East India Company.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1746 Madras\n• 1751 Arcot\n• 1756 Calcutta\n• 1757 Plassey\n• 1760 Wandiwash\n• 1764 Buxar\n• 1765 diwani\n• 1773 Act",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Clive won the battle of Plassey.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mir Jafar\n• Bankers\n• Rain\n• Artillery\n• Nerve",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Company came into conflict with the nawabs of Bengal.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Forts\n• Presents\n• Taxes\n• Power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the decline of the Mughals helped the British.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Provinces\n• Rivalry\n• Armies\n• Titles\n• Allies",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Clive was criticised in Britain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wealth\n• Presents\n• Famine\n• Shares\n• Politics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Clive made British India. At Arcot he showed that a few disciplined men could face an army. In Bengal he took back a lost city, broke the French, chose a new ruler and won a battle against odds of fifteen to one. The directors would have been content with their warehouses. It was his will and his imagination that gave them a province.\nPassage B: Clive walked through a door that others had opened. The bankers of Bengal wanted their nawab gone, and they had already chosen a successor. Watson's ships carried the army, and royal troops stood in the line. Even without the clerk from Shropshire, a rich and divided province would not have been left alone by a company with an army on its doorstep.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Robert Clive and the British conquest of Bengal",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Clive's personal role\n• Support: Arcot, Calcutta, Plassey, 1765\n• Passage B: circumstances\n• Support: Jagat Seths, Mir Jafar, Watson, Mughal decline\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Rivalry with France was the main reason for the growth of British power in India in the years c.1730 to 1773.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1746, Dupleix, Seven Years War\n• Against: Mughal decline, Bengal politics, trade, Clive\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y312.1": {
   "green": [
    {

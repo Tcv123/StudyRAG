@@ -1,0 +1,65 @@
+# The British Empire and European relations, 1558-1783
+## green
+@Y109.7.green 2,4,7-9,12,14-16,18
+@history-edexcel-alevel/1C.4.green 4,6,12
+Which war between England and Spain lasted from 1585 to 1604? | The Anglo-Spanish War | The Nine Years War | The Seven Years War | The War of Jenkins' Ear
+Where in the Spice Islands were English traders killed by the Dutch in 1623? | Amboyna | Batavia | Malacca | Goa
+Which port came to England in 1661 as part of a Portuguese queen's dowry, with Bombay? | Tangier | Lisbon | Ceuta | Calcutta
+Which Mediterranean island did Britain take in 1708 and keep at the peace of 1713? | Minorca | Cuba | Sicily | Tenerife
+Which treaty ended the War of American Independence in 1783? | Versailles (Paris) | Utrecht | Ryswick | Breda
+Which three European powers fought against Britain during the American war? | France, Spain and the Netherlands | Prussia, Austria and Russia | Portugal, Sweden and Denmark | Italy, Poland and Switzerland
+Which British naval victory in 1782 saved Jamaica? | The Saintes | Quiberon Bay | La Hogue | Chesapeake Bay
+## amber
+@Y109.7.amber 7,8,12,16,18-20
+@history-edexcel-alevel/1C.4.amber 12,13
+@history-aqa-alevel/2G.1.amber 2,3
+How did rivalry with Spain shape English expansion before 1604? | It encouraged raids, trade in Spanish waters and attempts to settle on the American coast | It ended all voyages, since the queen feared that Spain would close the port of London | It led to a treaty in which Spain gave England half of the land in Mexico and in Peru | It had no influence, since the two countries were allies until the death of Elizabeth
+What did the peace of 1604 with Spain leave unsettled? | Whether the English could trade and settle in lands claimed by Spain | Whether the Armada could sail again in the lifetime of James I | Whether the Dutch would be ruled from London or from Madrid | Whether the Pope would accept James as the ruler of Scotland
+Why was the Portuguese alliance of 1661 useful to England's empire? | It gave Bombay and Tangier and opened trade with Portuguese lands | It gave Brazil and Angola and ended the use of enslaved labour | It gave Goa and Macau and closed the Cape route to the Dutch | It gave Gibraltar and Minorca and opened the Mediterranean Sea
+How did the alliance with the Dutch after 1688 affect empire? | The two old rivals fought together against France, and English trade gained in the long run | The Dutch took control of the English navy, and all English colonies were handed to them | The two countries joined as a single state, and the capital was moved to Amsterdam | The Dutch lost interest in Europe, and moved their government to New York in 1689
+Why was Gibraltar important? | It guarded the entrance to the Mediterranean and gave the navy a base | It produced sugar and tobacco and gave the state its largest income | It controlled the route round Africa and gave the Company its headquarters | It stood opposite Boston and gave the army a place to train
+What was the effect of the War of the Austrian Succession on empire? | Gains such as Louisbourg were returned, and rivalry with France stayed unresolved | Britain gained Canada and India, and France agreed to leave America for good | Britain lost all its American colonies, and Spain took over the island of Jamaica | The empire was not involved, since fighting had taken place only within Austria
+Why did France support the American rebels from 1778? | It wanted revenge for 1763 and hoped to weaken Britain | It wanted to win back New York for its former ruler | It wanted to spread the Catholic faith to New England | It wanted to repay a loan that the colonists had made
+Why was Britain so isolated in 1778 to 1783? | It had no major European ally to occupy France on land | It had closed its embassies and given up all foreign trade | It had gone to war with Prussia, Austria and Russia at once | It had sold its navy and could no longer protect its friends
+Why did the Dutch decline as a rival to Britain after about 1700? | Long land wars against France drained their money and left their navy weaker | They had sold all their colonies to Spain and closed the port of Amsterdam | They had joined with Britain as one country and shared the same Parliament | They had been defeated in India by Clive and forced to give up New York
+## red
+@Y109.7.red 2,3,4,8,9
+@history-edexcel-alevel/1C.4.red 6
+Which rival did most to shape the growth of the British Empire? | France after 1689, though Spain and the Dutch had shaped its earlier course | Russia throughout, though France and the Dutch had been friends of Britain | Portugal throughout, though Spain and France had taken no part in empire | Prussia before 1689, though Austria had shaped its course in later years
+Did European wars drive empire, or did empire drive wars? | Both: early wars mainly began in Europe, but colonial rivalry became a cause in itself by 1739 and 1754 | Neither: wars in Europe and rivalry in the colonies had been kept apart by treaties signed in every reign | Empire always drove wars: each war from 1585 to 1783 had started with a quarrel over land in America | Wars always drove empire: no colony had been gained by trade, by settlement or by any peaceful means
+What does the American war show about Britain's European relations? | Without allies against France, naval and imperial supremacy could quickly be put at risk | Without colonies, Britain no longer needed a navy and could join any European alliance | Britain could defeat all of the European powers together without the help of any ally | European powers had no interest in the colonies and had refused to join in the war
+Which overall judgement on empire and European relations is best supported? | Success came when Britain had strong finance, a powerful navy and allies who kept its rivals busy | Success came when Britain avoided all wars, alliances and quarrels with other European states | Success came when Britain fought alone, since its allies had always taken most of the colonies | Success came by chance, since neither war nor diplomacy had affected any part of the empire
+## w-green
+O4 | European rivals of England or Britain overseas. | Spain; Portugal; Netherlands; France; Denmark
+O4 | gains made by Britain at Utrecht in 1713. | Gibraltar; Minorca; Nova Scotia; Newfoundland; Asiento
+O4 | reasons for Britain's success in the Seven Years War. | Pitt; Navy; Money; Prussia; Colonists
+O6 | wars that affected the empire between 1585 and 1783. | Spanish; Dutch; Nine Years; Spanish Succession; Jenkins' Ear; Austrian Succession; Seven Years; American
+## w-amber
+P10 | Explain why England fought the Dutch between 1652 and 1674. | Trade; Navigation Act; Fishing; Colonies; Politics
+P10 | Explain why the Seven Years War was a turning point for the empire. | Canada; India; Navy; Debt; France
+P10 | Explain why Britain wanted naval bases such as Gibraltar. | Trade; Repairs; Rivals; Troops; Mediterranean
+P10 | Explain why European powers joined the American war against Britain. | Revenge; Trade; 1763; Isolation; Saratoga
+## w-red
+E25 | War with other European powers was the main reason for the growth of the British Empire in the years 1558 to 1783. | For: Jamaica, Utrecht, 1763; Against: settlement, trade, companies; Judgement across the period
+E25 | France was a more serious rival to British imperial ambitions than Spain or the Netherlands in the years 1558 to 1783. | France: 1689 on, America, India; Spain: privateers, Jenkins; Dutch: spices, trade; Judgement across the period
+## practice
+O4 | results of the Anglo-Dutch Wars. | New York; Trade; Navy; Suriname; Cost
+O4 | causes of rivalry between Britain and France overseas. | Fur; Ohio; India; Sugar; Fishing
+O4 | imperial causes of the war with Spain in 1739. | Jenkins; Smuggling; Asiento; Merchants; Opposition
+O4 | effects of the War of American Independence on Britain's empire. | Colonies lost; Florida; Tobago; Canada kept; India
+O6 | ports, bases or trading posts that Britain held by 1763. | Gibraltar; Minorca; Bombay; Madras; Calcutta; Halifax; Port Royal
+P10 | Explain why the English were pushed out of the Spice Islands. | Dutch; Amboyna; Money; Ships; India
+P10 | Explain why Jamaica was captured in 1655. | Western Design; Spain; Failure; Position; Privateers
+P10 | Explain why Louisbourg was returned to France in 1748. | Netherlands; Madras; Peace; Balance; Colonists
+P10 | Explain why the alliance with Prussia helped Britain's empire. | France; Germany; Money; Troops; Pitt
+P10 | Explain why the Treaty of Paris of 1763 was criticised. | Sugar islands; Fishing; Prussia; Debt; Pitt
+E25 | Trade was the main cause of Britain's wars with European powers in the years 1558 to 1783. | For: Dutch, 1739; Against: religion, balance, dynasty; Judgement
+E25 | The Treaty of Utrecht was the most important turning point in Britain's rise as an imperial power. | For: bases, asiento; Against: 1651, 1763; Judgement
+E25 | Alliances in Europe were essential to British success overseas. | For: Dutch, Prussia; Against: navy, colonists; Judgement
+E25 | The Dutch were never a serious threat to the English empire. | For: small; Against: Medway, spices; Judgement
+E25 | Britain gained more from peace than from war in the growth of its empire. | For: settlement, trade; Against: 1713, 1763; Judgement
+E25 | Spain was Britain's most important imperial rival before 1713. | For: 1585, 1655; Against: Dutch, France; Judgement
+E25 | The navy was the key to British success against European rivals. | For: Quiberon; Against: money, allies; Judgement
+E25 | Imperial rivalry made European wars longer and more costly. | For: 1739 on; Against: dynastic aims; Judgement
+E25 | Britain's empire was stronger in 1783 than in 1713. | For: Canada, Bengal; Against: America; Judgement
+E25 | European relations were shaped by the empire only after 1739. | For: Jenkins, Ohio; Against: Dutch, Spain; Judgement
