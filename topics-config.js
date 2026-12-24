@@ -4457,7 +4457,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 126 topics are examined.
+      /* One unit from each of three groups, so 18 of these 140 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4502,8 +4502,10 @@
           prompt: 'Which thematic unit are you taking?',
           choices: [
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
+            { value: 'Y317', label: 'Y317 China and its Rulers 1839–1989', prefix: 'Y317.' },
             { value: 'Y318', label: 'Y318 Russia and its Rulers 1855–1964', prefix: 'Y318.' },
             { value: 'Y319', label: 'Y319 Civil Rights in the USA 1865–1992', prefix: 'Y319.' },
+            { value: 'Y320', label: 'Y320 From Colonialism to Independence: The British Empire 1857–1965', prefix: 'Y320.' },
           ],
         },
       ],
@@ -4620,6 +4622,13 @@
         { id: 'Y306.5', name: 'Tudor Rebellions: Depth Study: Pilgrimage of Grace', sub: '1536: causes, Aske, Doncaster, debate' },
         { id: 'Y306.6', name: 'Tudor Rebellions: Depth Study: Western Rebellion', sub: '1549: Prayer Book, Exeter, debate' },
         { id: 'Y306.7', name: 'Tudor Rebellions: Depth Study: Tyrone’s Rebellion', sub: '1594–1603: Yellow Ford, Kinsale, debate' },
+        { id: 'Y317.1', name: 'China and its Rulers: Government and Rulers', sub: 'Qing, Republic, Guomindang, Communists' },
+        { id: 'Y317.2', name: 'China and its Rulers: The Economy', sub: 'Ports, plans, the Great Leap, Deng' },
+        { id: 'Y317.3', name: 'China and its Rulers: Society', sub: 'Confucius, women, peasants, protest' },
+        { id: 'Y317.4', name: 'China and its Rulers: China and the Wider World', sub: 'Treaties, Japan, the USSR, the USA' },
+        { id: 'Y317.5', name: 'China and its Rulers: Depth Study: First Opium War', sub: '1839–42: Lin, Nemesis, Nanjing, debate' },
+        { id: 'Y317.6', name: 'China and its Rulers: Depth Study: Boxer Uprising', sub: '1898–1901: Shandong, Cixi, the Protocol' },
+        { id: 'Y317.7', name: 'China and its Rulers: Depth Study: Cultural Revolution', sub: '1966–71: Mao, Red Guards, Lin Biao' },
         { id: 'Y318.1', name: 'Russia and its Rulers: The Nature of Government', sub: 'Autocracy, party rule, repression, reform' },
         { id: 'Y318.2', name: 'Russia and its Rulers: Economy and Society', sub: 'Peasants, workers, industry, society' },
         { id: 'Y318.3', name: 'Russia and its Rulers: War and Revolution', sub: 'Crimea to the Cold War, 1905 and 1917' },
@@ -4634,6 +4643,13 @@
         { id: 'Y319.5', name: 'Civil Rights in the USA: Depth Study: Gilded Age', sub: 'Four groups, c1875–c1895' },
         { id: 'Y319.6', name: 'Civil Rights in the USA: Depth Study: New Deal', sub: 'Four groups and Roosevelt' },
         { id: 'Y319.7', name: 'Civil Rights in the USA: Depth Study: Black Power', sub: 'Malcolm X, the Panthers, the debate' },
+        { id: 'Y320.1', name: 'The British Empire: Governance and Administration', sub: 'Dominions, indirect rule, men on the spot' },
+        { id: 'Y320.2', name: 'The British Empire: Opposition to British Rule', sub: '1857, Boers, Congress, Ghana, Mau Mau' },
+        { id: 'Y320.3', name: 'The British Empire: The Impact of Imperial Power', sub: 'Work, famine, schools, popular culture' },
+        { id: 'Y320.4', name: 'The British Empire: The Empire and International Relations', sub: 'Rivals, alliances, wars, Suez, the EEC' },
+        { id: 'Y320.5', name: 'The British Empire: Depth Study: The War of 1857', sub: 'The rising, its failure, the Raj to 1876' },
+        { id: 'Y320.6', name: 'The British Empire: Depth Study: Palestine 1914–48', sub: 'Balfour, the Mandate, revolt, 1948' },
+        { id: 'Y320.7', name: 'The British Empire: Depth Study: Kenya 1945–65', sub: 'Land, Mau Mau, Hola, Kenyatta' },
       ],
     },
     'Politics_AQA|alevel': {
