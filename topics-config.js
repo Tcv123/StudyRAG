@@ -4358,7 +4358,7 @@
       emoji: '📜',
       page: 'diagnostics/history-aqa-alevel-diagnostic.html',
       examinedTotal: 10,
-      /* One breadth study and one depth study, so 10 of these 116 topics are examined.
+      /* One breadth study and one depth study, so 10 of these 128 topics are examined.
          AQA has more options than these; they are added when their content is built. */
       optionGroups: [
         {
@@ -4384,8 +4384,10 @@
             { value: '2B', label: '2B The Wars of the Roses, 1450–1499', prefix: '2B.' },
             { value: '2D', label: '2D Religious Conflict and the Church in England, c1529–c1570', prefix: '2D.' },
             { value: '2E', label: '2E The English Revolution, 1625–1660', prefix: '2E.' },
+            { value: '2G', label: '2G The Birth of the USA, 1760–1801', prefix: '2G.' },
             { value: '2H', label: '2H France in Revolution, 1774–1815', prefix: '2H.' },
             { value: '2J', label: '2J America: A Nation Divided, c1845–1877', prefix: '2J.' },
+            { value: '2K', label: '2K International Relations and Global Conflict, c1890–1941', prefix: '2K.' },
             { value: '2L', label: '2L Italy and Fascism, c1900–1945', prefix: '2L.' },
             { value: '2M', label: '2M Wars and Welfare: Britain in Transition, 1906–1957', prefix: '2M.' },
             { value: '2N', label: '2N Revolution and Dictatorship: Russia, 1917–1953', prefix: '2N.' },
@@ -4449,6 +4451,12 @@
         { id: '2E.4', name: 'English Revolution: War and Radicalism, 1642–46', sub: 'Battles, New Model Army, sects' },
         { id: '2E.5', name: 'English Revolution: Disintegration, 1646–49', sub: 'Putney, Levellers, purge, execution' },
         { id: '2E.6', name: 'English Revolution: Experiments in Government, 1648–60', sub: 'Rump, Cromwell, radicals, Restoration' },
+        { id: '2G.1', name: 'Birth of the USA: Britain and the Colonies, 1760–63', sub: 'Mercantilism, assemblies, peace of 1763' },
+        { id: '2G.2', name: 'Birth of the USA: Enforcing the Colonial Relationship, 1763–74', sub: 'Stamp Act, Townshend, Tea Party' },
+        { id: '2G.3', name: 'Birth of the USA: Ending the Colonial Relationship, 1774–76', sub: 'Congress, Paine, Declaration, loyalists' },
+        { id: '2G.4', name: 'Birth of the USA: The War of Independence, 1776–83', sub: 'Saratoga, France, Yorktown, peace' },
+        { id: '2G.5', name: 'Birth of the USA: Founding the Republic, 1776–89', sub: 'Articles, Shays, Philadelphia, ratification' },
+        { id: '2G.6', name: 'Birth of the USA: Washington and Adams, 1789–1801', sub: 'Hamilton, parties, election of 1800' },
         { id: '2H.1', name: 'France in Revolution: The Origins of the Revolution, 1774–89', sub: 'Ancien Régime, debt, ideas, 1788' },
         { id: '2H.2', name: 'France in Revolution: Constitutional Monarchy, 1789–92', sub: 'Bastille, clergy, Varennes, war' },
         { id: '2H.3', name: 'France in Revolution: The Terror, 1792–95', sub: 'The Republic, the Terror, Thermidor' },
@@ -4461,6 +4469,12 @@
         { id: '2J.4', name: 'America: A Nation Divided: The Civil War, 1861–65', sub: 'Battles, emancipation, home fronts' },
         { id: '2J.5', name: 'America: A Nation Divided: The Aftermath of War, 1865–67', sub: 'Johnson, Black Codes, Congress' },
         { id: '2J.6', name: 'America: A Nation Divided: Radical Reconstruction, 1867–77', sub: 'Army rule, Grant, the Klan, 1877' },
+        { id: '2K.1', name: 'International Relations: The Great Powers, c1890–1900', sub: 'Alliances, Africa, Balkans, Weltpolitik' },
+        { id: '2K.2', name: 'International Relations: The Great Powers and Crises, 1900–11', sub: 'Entente, Morocco, Bosnia, naval race' },
+        { id: '2K.3', name: 'International Relations: The Coming of War, 1911–17', sub: 'Balkan Wars, July Crisis, US entry' },
+        { id: '2K.4', name: 'International Relations: The End of War and the Peace Settlement, 1917–23', sub: 'Versailles, League, Lausanne, Ruhr' },
+        { id: '2K.5', name: 'International Relations: Attempts at Maintaining Peace, 1923–35', sub: 'Locarno, Depression, Manchuria, Abyssinia' },
+        { id: '2K.6', name: 'International Relations: The Coming of War, 1935–41', sub: 'Appeasement, Nazi-Soviet Pact, Pearl Harbor' },
         { id: '2L.1', name: 'Italy and Fascism: The Crisis of Liberal Italy, 1900–15', sub: 'Giolitti, north and south, Libya, 1915' },
         { id: '2L.2', name: 'Italy and Fascism: Collapse of Liberal Italy, 1915–22', sub: 'War, mutilated victory, squads, 1922' },
         { id: '2L.3', name: 'Italy and Fascism: Establishment of Fascist Italy, 1922–26', sub: 'Acerbo Law, Matteotti, one-party state' },
