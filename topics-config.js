@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 261 topics are examined.
+      /* One unit from each of three groups, so 18 of these 268 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4666,6 +4666,7 @@
           choices: [
             { value: 'Y306', label: 'Y306 Rebellion and Disorder under the Tudors 1485–1603', prefix: 'Y306.' },
             { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
+            { value: 'Y312', label: 'Y312 Popular Culture and the Witchcraze of the 16th and 17th Centuries', prefix: 'Y312.' },
             { value: 'Y313', label: 'Y313 The Ascendancy of France 1610–1715', prefix: 'Y313.' },
             { value: 'Y314', label: 'Y314 The Challenge of German Nationalism 1789–1919', prefix: 'Y314.' },
             { value: 'Y315', label: 'Y315 The Changing Nature of Warfare 1792–1945', prefix: 'Y315.' },
@@ -4877,6 +4878,13 @@
         { id: 'Y307.5', name: 'Tudor Foreign Policy: Henry VIII’s Foreign Policy, 1509–20', sub: 'Flodden, Tournai, London, Cloth of Gold' },
         { id: 'Y307.6', name: 'Tudor Foreign Policy: The Loss of Calais, 1557–59', sub: 'Philip, Guise, the garrison, the treaty' },
         { id: 'Y307.7', name: 'Tudor Foreign Policy: The Armada, 1588', sub: 'Cadiz, Calais, Gravelines, Tilbury' },
+        { id: 'Y312.1', name: 'Popular Culture and the Witchcraze: Popular culture', sub: 'Ritual, misrule, magic, reform and the withdrawal of the elite' },
+        { id: 'Y312.2', name: 'Popular Culture and the Witchcraze: The growth and decline of persecution', sub: 'From the bull of 1484 to the Enlightenment' },
+        { id: 'Y312.3', name: 'Popular Culture and the Witchcraze: The persecuted', sub: 'Region, gender, age, status and religion' },
+        { id: 'Y312.4', name: 'Popular Culture and the Witchcraze: The authorities and witchcraft', sub: 'Laws, courts, torture and evidence' },
+        { id: 'Y312.5', name: 'Popular Culture and the Witchcraze: Southern Germany, c.1590–1630', sub: 'Bamberg, Würzburg and the prince-bishops' },
+        { id: 'Y312.6', name: 'Popular Culture and the Witchcraze: Hopkins and the hunt of 1645–47', sub: 'Civil War, East Anglia and the witch-finders' },
+        { id: 'Y312.7', name: 'Popular Culture and the Witchcraze: The Salem witch trials', sub: 'Massachusetts, 1692' },
         { id: 'Y313.1', name: 'The Ascendancy of France: Absolute Monarchy and Ministers', sub: 'Louis XIII, Louis XIV, intendants, finance' },
         { id: 'Y313.2', name: 'The Ascendancy of France: Religion', sub: 'Huguenots, Jansenists, the Pope' },
         { id: 'Y313.3', name: 'The Ascendancy of France: Society and Opposition', sub: 'Nobles, peasants, plots and revolts' },
