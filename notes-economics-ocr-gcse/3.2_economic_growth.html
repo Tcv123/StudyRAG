@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.2 — Economic Growth</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Economic Growth</h1>
+<p class="spec-ref">OCR GCSE Economics (J205) &mdash; Component 02: Economic objectives and the role of government</p>
+
+<h2>What this topic covers</h2>
+
+<p>You'll often hear in the news that "the economy grew by 0.3%". This topic explains what this means, how it's <strong>measured</strong>, what <strong>causes</strong> growth and whether it's always a <strong>good</strong> thing.</p>
+
+<h2>1. What is GDP?</h2>
+
+<div class="definition">
+    <strong>Gross domestic product (GDP)</strong> is the value of <strong>all</strong> goods and services produced in a country in a period, usually a year.
+</div>
+
+<div class="definition">
+    <strong>Economic growth</strong> is an increase in <strong>real GDP</strong>.
+</div>
+
+<h3>GDP and real GDP</h3>
+
+<p>If prices double, GDP in money terms doubles too, although nobody has produced <strong>more</strong>. So economists use <strong>real</strong> GDP, which takes <strong>inflation</strong> out.</p>
+
+<p><strong>Real growth ≈ growth in GDP − inflation</strong></p>
+
+<p><em>GDP rises by 5%, and prices rise by 3%. What is real growth?</em></p>
+
+<div class="answer">
+    <p>About 5% − 3% = <strong>2%</strong>.</p>
+</div>
+
+<h2>2. Calculations</h2>
+
+<h3>Growth rate</h3>
+
+<p><strong>Growth = change in real GDP ÷ old real GDP × 100</strong></p>
+
+<p><em>Real GDP rises from £1,250 billion to £1,275 billion.</em></p>
+
+<div class="answer">
+    <p>Change: £25 billion. 25 ÷ 1,250 × 100 = <strong>2%</strong>.</p>
+</div>
+
+<p>If real GDP <strong>falls</strong>, growth is <strong>negative</strong>. If this happens for two quarters (six months) in a row, it's called a <strong>recession</strong>.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="How investment can lead to growth" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="eg_gro" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Investment</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">New machines,</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">training</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Productivity</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">More output</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">per worker</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_gro)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Growth</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Real GDP</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">rises</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_gro)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Incomes</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">More jobs and</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">tax revenue</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_gro)"/>
+</svg></div>
+
+<h3>GDP per capita</h3>
+
+<p><strong>GDP per capita = GDP ÷ population</strong></p>
+
+<p><em>Country A has a GDP of £900 billion and 30 million people. Country B has £400 billion and 10 million. Where are people better off on average?</em></p>
+
+<div class="answer">
+    <p>A: £900 billion ÷ 30 million = £30,000. B: £400 billion ÷ 10 million = <strong>£40,000</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>B has the smaller economy, but its people are better off on average.</p>
+</div>
+
+<div class="exam-tip">Watch the <strong>zeros</strong>. A billion is a thousand million. £400 billion ÷ 10 million = £400,000 million ÷ 10 million = £40,000.</div>
+
+<p><em>GDP is £900 billion and grows by 3% a year. How large is it after two years?</em></p>
+
+<div class="answer">
+    <p>After one year: £900 billion × 1.03 = £927 billion. After two: £927 billion × 1.03 = <strong>£954.8 billion</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>Growth <strong>adds up</strong>: at 3% a year, an economy doubles in about 24 years. At 1%, it takes about 70.</p>
+</div>
+
+<h3>What GDP doesn't show</h3>
+
+<ul>
+    <li>How <strong>equally</strong> income is shared out.</li>
+    <li><strong>Unpaid</strong> work, such as caring for family.</li>
+    <li><strong>Pollution</strong> and stress.</li>
+    <li><strong>Free time</strong>, health and happiness.</li>
+</ul>
+
+<h2>3. What causes growth?</h2>
+
+<table>
+    <tr><th>Determinant</th><th>How does it help?</th><th>Example</th></tr>
+    <tr><td><strong>Investment</strong></td><td>More and better capital raises output</td><td>A new factory</td></tr>
+    <tr><td><strong>Technology</strong></td><td>More output from the <strong>same</strong> resources</td><td>Robots, software</td></tr>
+    <tr><td><strong>Size of the workforce</strong></td><td>More people can <strong>produce</strong></td><td>Later retirement, migration</td></tr>
+    <tr><td><strong>Education</strong> and training</td><td>Workers become more <strong>productive</strong></td><td>Apprenticeships</td></tr>
+    <tr><td><strong>Natural resources</strong></td><td>Can be used or <strong>sold</strong></td><td>Oil, fertile soil, wind</td></tr>
+    <tr><td><strong>Government policy</strong></td><td>Creates good <strong>conditions</strong></td><td>Roads, low taxes on investment</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Productivity</strong> is output <strong>per worker</strong> or per hour. It's the most important source of growth in the long run.
+</div>
+
+<h2>4. What policies can raise growth?</h2>
+
+<ul>
+    <li><strong>Fiscal policy</strong>: more government spending or lower taxes raise <strong>demand</strong>.</li>
+    <li><strong>Monetary policy</strong>: lower interest rates make it cheaper to <strong>borrow</strong> and invest.</li>
+    <li><strong>Supply-side policies</strong>: education, new roads and fewer rules help firms to <strong>produce</strong> more.</li>
+</ul>
+
+<p>The first two work faster but may cause <strong>inflation</strong>. Supply-side policies take years, but their effect <strong>lasts</strong>.</p>
+
+<h2>5. Benefits and costs of growth</h2>
+
+<table>
+    <tr><th>Benefits</th><th>Costs</th></tr>
+    <tr><td>More <strong>jobs</strong></td><td><strong>Pollution</strong> and climate change</td></tr>
+    <tr><td>Higher <strong>incomes</strong> and living standards</td><td><strong>Resources</strong> are used up</td></tr>
+    <tr><td>More <strong>tax</strong> for hospitals and schools</td><td><strong>Inflation</strong>, if demand grows too fast</td></tr>
+    <tr><td>Less <strong>poverty</strong></td><td>More <strong>inequality</strong>, if only the rich gain</td></tr>
+    <tr><td>Firms make more <strong>profit</strong> and invest</td><td>Traffic, stress, less <strong>free time</strong></td></tr>
+</table>
+
+<h3>Is growth sustainable?</h3>
+
+<p>An island builds more and more hotels. GDP rises by 12%. But the beaches are damaged and water runs short. In a few years, tourists may stay away. This growth isn't <strong>sustainable</strong>.</p>
+
+<p>Growth can be <strong>cleaner</strong> if it comes from services, better technology or renewable energy. Since 1990, the UK's real GDP has grown a lot, while its own carbon emissions have fallen by about <strong>half</strong>. However, some production has moved <strong>abroad</strong>.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 6-mark "evaluate" question.</p>
+
+<p><em>A government has £5 billion to raise economic growth. It can spend it on universities or on new roads. Do you think that it should choose universities?</em></p>
+
+<div class="answer">
+    <p>Universities give people skills. Skilled workers are more productive, and research creates new products and firms. So output can grow for decades. But it takes many years until the first students graduate, and some may move abroad. New roads create building jobs at once. Later, they cut transport costs for firms, so goods become cheaper to deliver. However, more roads bring more traffic and external costs such as air pollution. In my view, universities are the better choice, because a modern economy depends on ideas and skills, and the effect lasts longer. But this depends on the country: if its roads are so bad that goods can't reach the market, roads should come first.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Dividing by the <strong>new</strong> value when you work out growth. Use the <strong>old</strong> one.</li>
+    <li>Saying "GDP fell" when only the <strong>growth rate</strong> fell. If growth goes from 3% to 1%, GDP still <strong>rises</strong>.</li>
+    <li>Mixing up GDP and GDP <strong>per capita</strong>.</li>
+    <li>Writing only about benefits. The best answers ask <strong>who</strong> gains and for how <strong>long</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define GDP, real GDP and GDP per capita?</li>
+    <li>Can you work out a growth rate and GDP per person?</li>
+    <li>Can you explain six causes of growth?</li>
+    <li>Can you give three benefits and three costs?</li>
+    <li>Can you explain what makes growth sustainable?</li>
+</ul>
+
+</div>
+</body>
+</html>

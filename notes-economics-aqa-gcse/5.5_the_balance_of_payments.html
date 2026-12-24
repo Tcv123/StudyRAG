@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.5 — The Balance of Payments</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.5 The Balance of Payments</h1>
+<p class="spec-ref">AQA GCSE Economics (8136) &mdash; Paper 2: Government objectives</p>
+
+<h2>What this topic covers</h2>
+
+<p>Countries buy from and sell to each other all the time. The <strong>balance of payments</strong> shows how much money comes in and how much goes out. This topic is about the <strong>current account</strong>, surpluses, deficits and what they mean.</p>
+
+<h2>1. Important terms</h2>
+
+<div class="definition">
+    The <strong>balance of payments</strong> is a record of <strong>all</strong> money flows between a country and the rest of the world.
+</div>
+
+<div class="definition">
+    The <strong>current account</strong> is one part of it. It covers trade in goods and services, plus <strong>income</strong> and transfers.
+</div>
+
+<div class="definition">
+    <strong>Balance of trade = exports − imports</strong>
+</div>
+
+<table>
+    <tr><th>Part of the current account</th><th>Money comes <strong>in</strong></th><th>Money goes <strong>out</strong></th></tr>
+    <tr><td><strong>Goods</strong></td><td>A firm in Japan buys Scottish whisky</td><td>We buy German cars</td></tr>
+    <tr><td><strong>Services</strong></td><td>An American studies in London</td><td>A family goes on holiday to Spain</td></tr>
+    <tr><td><strong>Income</strong></td><td>Dividends from shares abroad</td><td>Profit of a foreign firm in the UK</td></tr>
+    <tr><td><strong>Transfers</strong></td><td>Money from relatives abroad</td><td>Aid and money sent to family abroad</td></tr>
+</table>
+
+<div class="exam-tip">Don't ask where the <strong>person</strong> goes. Ask where the <strong>money</strong> goes. If money leaves the country, it's an import.</div>
+
+<h2>2. Calculations</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The current account" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="eg_cur" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="333" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="176.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Money in</text><text x="176.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Exports of goods and</text><text x="176.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">services, income from abroad</text><rect x="357" y="10" width="333" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="523.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Money out</text><text x="523.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Imports of goods and</text><text x="523.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">services, income sent abroad</text>
+</svg></div>
+
+<p><em>Exports of goods are £320bn and of services £410bn. Imports of goods are £510bn and of services £250bn. What is the balance of trade?</em></p>
+
+<div class="answer">
+    <p>Exports: £320bn + £410bn = £730bn. Imports: £510bn + £250bn = £760bn.</p>
+</div>
+
+<div class="answer">
+    <p>£730bn − £760bn = <strong>−£30bn</strong>. This is a <strong>deficit</strong>.</p>
+</div>
+
+<p><em>Trade balance −£26bn, income from abroad +£9bn, transfers −£14bn. What is the current account balance?</em></p>
+
+<div class="answer">
+    <p>−26 + 9 − 14 = <strong>−£31bn</strong>.</p>
+</div>
+
+<h3>Compare it with GDP</h3>
+
+<p><em>Two countries each have a deficit of £20 billion. A's GDP is £400 billion, and B's is £2,500 billion.</em></p>
+
+<div class="answer">
+    <p>A: 20 ÷ 400 × 100 = <strong>5%</strong> of GDP. B: 20 ÷ 2,500 × 100 = <strong>0.8%</strong>. The deficit is much more <strong>serious</strong> for A.</p>
+</div>
+
+<h2>3. Deficit and surplus</h2>
+
+<table>
+    <tr><th></th><th>Deficit</th><th>Surplus</th></tr>
+    <tr><td><strong>Meaning</strong></td><td><strong>Imports</strong> are worth more</td><td><strong>Exports</strong> are worth more</td></tr>
+    <tr><td><strong>Money</strong></td><td>Flows <strong>out</strong></td><td>Flows <strong>in</strong></td></tr>
+    <tr><td><strong>UK</strong></td><td>Trade in <strong>goods</strong></td><td>Trade in <strong>services</strong></td></tr>
+</table>
+
+<p>The UK has imported more goods than it has exported for decades. But it's one of the world's largest exporters of <strong>services</strong>, such as banking, insurance and education.</p>
+
+<h2>4. What causes a deficit?</h2>
+
+<table>
+    <tr><th>Cause</th><th>Why?</th></tr>
+    <tr><td><strong>Dear</strong> products</td><td>High wages or low productivity</td></tr>
+    <tr><td>High <strong>inflation</strong></td><td>Home goods become dearer than foreign ones</td></tr>
+    <tr><td>Poor <strong>quality</strong> or old technology</td><td>Customers choose foreign brands</td></tr>
+    <tr><td>Rising <strong>incomes</strong> at home</td><td>People buy more, also from abroad</td></tr>
+    <tr><td><strong>Strong</strong> currency</td><td>Exports are dear, imports are cheap</td></tr>
+    <tr><td><strong>Recession</strong> abroad</td><td>Foreign customers buy less</td></tr>
+    <tr><td>No <strong>resources</strong></td><td>The country must import oil or food</td></tr>
+</table>
+
+<p>A <strong>surplus</strong> has the opposite causes: good quality, low costs, strong demand from abroad.</p>
+
+<h2>5. Is it a problem?</h2>
+
+<table>
+    <tr><th>Dangers of a deficit</th><th>Why it may not be so bad</th></tr>
+    <tr><td>The country must <strong>borrow</strong> abroad and pay interest</td><td>Consumers have more <strong>choice</strong> and lower prices</td></tr>
+    <tr><td><strong>Jobs</strong> are lost in industries that can't compete</td><td>Imported <strong>machines</strong> can raise output later</td></tr>
+    <tr><td>The <strong>currency</strong> may fall, so imports cost more</td><td>A small deficit is easy to <strong>finance</strong></td></tr>
+    <tr><td>It shows that firms aren't <strong>competitive</strong></td><td>It may be caused by a <strong>boom</strong> and disappear later</td></tr>
+</table>
+
+<p>A <strong>surplus</strong> creates jobs and brings money into the country. But it also makes the country <strong>dependent</strong> on foreign customers, and people at home may consume less than they could.</p>
+
+<h2>6. What can governments do?</h2>
+
+<table>
+    <tr><th>Policy</th><th>How does it help?</th><th>Weakness</th></tr>
+    <tr><td><strong>Supply-side</strong> policies</td><td>Training and research → better, cheaper goods</td><td>Takes <strong>years</strong></td></tr>
+    <tr><td><strong>Lower demand</strong>: higher taxes or interest rates</td><td>People buy fewer imports</td><td><strong>Growth</strong> and jobs suffer</td></tr>
+    <tr><td><strong>Tariffs</strong></td><td>Imports become dearer</td><td>Other countries <strong>hit back</strong>, prices rise</td></tr>
+    <tr><td><strong>Weaker</strong> currency</td><td>Exports become cheaper</td><td>Imports cost more → <strong>inflation</strong></td></tr>
+</table>
+
+<p>Which policy fits depends on the <strong>cause</strong>. If the quality is poor, a weaker currency won't solve the problem for long.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 9-mark "assess" question.</p>
+
+<p><em>A country has had a large current account deficit for ten years. Should its government be worried?</em></p>
+
+<div class="answer">
+    <p>A deficit means that more money leaves the country than comes in. The country has to borrow from abroad or sell firms and land to foreigners. It pays interest on its debts, so less money is left for schools and hospitals. A deficit for ten years also suggests that its products aren't competitive, and jobs may be lost. However, it depends on the reason. If firms have imported modern machines, they can produce and export more in future. It also depends on the size: 1% of GDP is easy to finance, but 6% isn't. In my view, the government should be worried, because ten years is a long time and shows a lasting weakness. It should invest in skills and research.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up a <strong>trade</strong> deficit with a <strong>budget</strong> deficit. The budget is about the <strong>government</strong>.</li>
+    <li>Counting a holiday abroad as an <strong>export</strong>.</li>
+    <li>Forgetting the <strong>minus</strong> sign.</li>
+    <li>Saying that a deficit is always <strong>bad</strong>. Look at size, cause and time.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain what the current account includes?</li>
+    <li>Can you decide whether something is an export or an import?</li>
+    <li>Can you calculate the balance of trade?</li>
+    <li>Can you name five causes of a deficit?</li>
+    <li>Can you assess four policies?</li>
+</ul>
+
+</div>
+</body>
+</html>

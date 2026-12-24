@@ -1,0 +1,97 @@
+# Economic growth, GDP, real GDP, GDP per capita (a o)
+## green
+What does GDP stand for? | Gross domestic product | General demand and prices | Great domestic profit | Gross direct payment
+What does GDP measure? | The value of all goods and services produced in a country in a year | The amount of money that is held in all of a country's banks at once | The number of people in a country who have a full-time or part-time job | The value of all the goods that a country sells to other countries
+What is "economic growth"? | An increase in real GDP over time | An increase in the price of goods | An increase in a country's population | An increase in a country's debt
+What is "real GDP"? | GDP after the effect of inflation has been removed | GDP that includes the effect of inflation | GDP of one country minus that of another | GDP that has been counted by hand
+What does "GDP per capita" mean? | GDP per person | GDP per year | GDP per region | GDP per firm
+How do you work out GDP per capita? | GDP ÷ population | GDP × population | Population ÷ GDP | GDP − population
+What is a "recession"? | A period when real GDP falls for at least two quarters | A period when real GDP grows for at least two quarters | A holiday at the end of the financial year | A period when prices don't change at all
+What is a "boom"? | A period of fast growth | A period of falling output | A period of high unemployment | A period with no change
+Which of these can cause economic growth? | Investment in new machines | A war that destroys factories | A fall in the number of workers | Worse education
+What is "investment"? | Spending on capital such as machines and buildings | Spending on food and holidays by families | Putting money in a box under the bed | Paying back a loan to a friend
+What is a benefit of growth for workers? | More jobs and higher incomes | Fewer jobs and lower incomes | A higher risk of losing their job | Longer queues for benefits
+What is a benefit of growth for the government? | More tax revenue | Less tax revenue | More spending on benefits | More debt
+What is a possible cost of growth? | More pollution | Fewer goods to buy | Lower tax revenue | More unemployment
+What are "natural resources"? | Things from nature, such as oil, water and soil | Things made in factories, such as cars and phones | People who work in nature, such as farmers | Money that is saved in a bank for the future
+What does "standard of living" describe? | How well off people in a country are | How high people live above the ground | How long people sleep at night | How many people live in one house
+A country's GDP is £600 billion. A year later, it's £618 billion. Growth is … | 3% | 18% | 6% | 1.8%
+A country has GDP of £200 billion and 10 million people. GDP per capita is … | £20,000 | £2,000 | £200,000 | £20
+What does "productivity" mean? | Output per worker in a period of time | The total number of workers in a country | The price of one unit of a product | The number of products in a shop
+Over which period is growth usually measured? | A year or a quarter | An hour or a day | A century | A weekend
+Which policy may increase economic growth in the long run? | Better schools | Fewer roads | Less research | Higher barriers for new firms
+## amber
+GDP rises by 5%, and prices rise by 3%. What is the approximate rate of real growth? | 2% | 8% | 5% | 15%
+GDP rises by 4%, and the population rises by 6%. What happens to GDP per capita? | It falls | It rises | It stays the same | It doubles
+Real GDP falls from £500 billion to £485 billion. What is the growth rate? | −3% | 3% | −15% | −1.5%
+Country A: GDP £900 billion, 30 million people. Country B: GDP £400 billion, 10 million. Which has the higher GDP per capita? | B, with £40,000 | A, with £30,000 | A, with £90,000 | Both have the same
+Why do economists use real GDP? | Higher prices alone don't mean that more has been produced | Higher prices alone always mean that more has been produced | Real GDP is always larger than GDP measured in money | Real GDP doesn't need any data on prices or output
+How does education lead to growth? | Skilled workers are more productive | Skilled workers produce less per hour | It keeps people out of work for ever | It lowers demand for all new products
+How does a larger workforce lead to growth? | More people can produce goods and services | More people have to share the same income | Fewer people can produce goods and services | The number of machines falls automatically
+How can new technology raise GDP? | More output can be made with the same resources | Less output can be made with the same resources | It makes all of the old workers more expensive | It raises the prices of all goods and services
+What might happen to unemployment in a recession? | It rises, because firms sell less | It falls, because firms sell less | It rises, because firms sell more | It doesn't change, because GDP isn't about jobs
+What is an environmental cost of growth? | Forests are cut down to build factories and roads | People can afford to buy better food and clothes | The government has more money for its schools | Firms have more money for research into medicine
+Why does GDP not show how equally income is shared? | It's a total, so it says nothing about who gets how much | It counts only the income of the poorest people in a country | It's measured once every hundred years in most countries | It counts only the income that is earned from exports
+Which activity isn't included in GDP? | Looking after your own grandmother without pay | Working as a paid nurse in a private hospital | Building a new bridge for the government | Selling a new car to a company
+What effect might growth have on the balance of trade? | Imports may rise, because people have more money | Imports may fall, because people have more money | Exports must fall to zero, because firms are busy | There can't be any effect on trade in either direction
+Which decision by a government is most likely to raise long-term growth? | Building fast internet for the whole country | Closing half of its universities to save money | Putting a high tax on all new machines | Reducing the number of trains and buses
+What could lead to a fall in GDP? | A big fall in consumer spending | A rise in investment by firms | A rise in exports to other countries | A larger number of skilled workers
+How does investment lead to jobs? | Firms that build and expand need workers | Firms that build and expand need no workers | Machines are always better than people | Banks have to employ those without a job
+Why might growth not improve everyone's life? | The extra income may go mainly to the rich | The extra income is always shared out equally | Growth always means that fewer goods are made | Growth stops people from getting any education
+A country finds a large gas field. Which determinant of growth has changed? | Natural resources | Population | Education | Government policy
+What is a trade-off of more investment today? | Fewer consumer goods can be made today | Fewer consumer goods can be made in future | Fewer capital goods can be made today | There's no trade-off, because it's free
+Which would improve a country's growth and also be sustainable? | More electricity from wind and sun | More electricity from old coal plants | Cutting down more of the rainforest | Fishing until there are no fish left
+## red
+GDP rises from £800 billion to £840 billion, and prices rise by 5%. What is real growth? | 0% | 5% | 10% | 40%
+A country's GDP is £1,260 billion with 45 million people. Next year, it's £1,323 billion with 46 million. By how much does GDP per capita rise? | About £761 | About £1,400 | About £63 | About £2,739
+Two countries have the same GDP per capita. Why might living standards still differ? | Differences in health, equality, working hours and pollution | Differences in the way the number of people is written down | Living standards depend only on the size of the country's area | Living standards depend only on the name of the currency
+A country grows at 7% by burning coal. Its hospitals fill with people who have breathing problems. What does this show? | GDP rises, although external costs lower the quality of life | GDP falls, because external costs are taken away from it | GDP measures the quality of life better than anything else | External costs have no effect on people's quality of life
+Why can small differences in growth rates matter a lot? | They add up over many years | They disappear after one year | They change the size of a country | They affect only the price level
+Real GDP falls by 1% in one quarter and rises by 0.3% in the next. Is this a recession? | No, as output must fall for two quarters in a row | Yes, as output is still below where it was before | Yes, as any fall in GDP is called a recession | No, as output has never fallen during that time
+Which policy raises demand now and the ability to produce later? | Spending on new roads and railways | Spending on one large firework display | A higher tax on all investment by firms | A cut in spending on schools and research
+Why may a rich country grow more slowly than a poorer one? | It already uses modern technology, so there's less to catch up on | It has no workers, no machines and no natural resources at all | Its GDP isn't measured, because it's far too large to be counted | It isn't allowed by law to grow faster than any poorer country
+A tourist island's GDP rises by 12%, but its beaches are damaged by hotels. What is the risk? | Fewer tourists later, so growth isn't sustainable | More tourists later, so growth will be even faster | GDP will stay at exactly the same level for ever | Hotels will be able to raise their prices every week
+GDP per capita is £30,000, but half of the people earn less than £12,000. What does this suggest? | Income is distributed very unequally | Income is distributed quite equally | The calculation must be wrong | The country has no rich people
+## w-green
+D | gross domestic product (GDP) | the total value of goods and services; produced in a country in a period, usually a year
+D | economic growth | an increase in a country's real GDP; so it produces more goods and services
+S | causes of economic growth. | investment; new technology; education; larger workforce; natural resources; government policy
+P | benefit of economic growth for people in a country. | firms need more workers; so there are more jobs and higher incomes
+## w-amber
+N | A country has spent 6% of its GDP on schools and training for ten years. ~ how this could affect its economic growth. | skills, productivity, output; new ideas, investors; higher wages, spending; long-term; opportunity cost
+N | A small island has grown quickly thanks to mass tourism. ~ the costs of this growth for its people and nature. | waste, water, noise, land prices, traffic; damage to beaches, less sustainable; low-paid seasonal jobs; benefits not for all
+P | reason why real GDP is a better measure of growth than GDP in money terms. | inflation raises the value even if output stays the same; so real GDP shows the true change
+C2 | GDP is £2,350 billion, and the population is 67 million. Work out GDP per capita to the nearest pound. | 2,350,000 ÷ 67 (in millions); £35,075
+## w-red
+E | A government wants to raise growth from 1% to 4% a year. It plans to build new roads and to cut rules for firms. ~ the likely effects of faster growth on the country. | jobs, income, tax, less poverty; pollution, inflation, inequality, imports; sustainable or not; judgement
+J | A government has £5 billion to raise economic growth. It can spend it on universities or on new roads. ~ Do you think that it should choose universities? | skills, ideas, productivity, long-term, equality; slow, graduates leave; roads: quick, jobs, lower transport costs; pollution; judgement
+## practice
+D | real GDP | GDP that has been adjusted for inflation; so it shows the true change in output
+D | GDP per capita | GDP divided by the population; so the average output or income per person
+D | a recession | a fall in real GDP; for two quarters in a row
+D | investment | spending on capital goods; such as machines, factories or software
+D | productivity | output per worker; or per hour of work
+S | costs of economic growth. | pollution; use of resources; inflation; inequality; stress; traffic
+S | benefits of economic growth. | jobs; higher incomes; tax revenue; better public services; less poverty
+S | things that GDP doesn't show. | inequality; unpaid work; pollution; leisure; health; happiness
+P | way in which investment leads to economic growth. | better machines raise productivity; so more goods can be produced
+P | way in which growth can harm the environment. | factories and transport use more energy; so more greenhouse gases are released
+P | reason why GDP per capita is used to compare countries. | it takes population into account; a large country may have a high GDP but poor people
+P | way in which a government can increase growth. | it can invest in education or transport; so firms become more productive
+C2 | Real GDP rises from £1,250 billion to £1,275 billion. Work out the growth rate. | 25 ÷ 1,250 × 100; 2%
+C2 | A country's GDP per capita is £24,500, and it has 12 million people. Work out its GDP. | 24,500 × 12 million; £294 billion
+C2 | GDP is £900 billion and grows by 3% a year. Work out GDP after two years. | 927; £954.8 billion
+N | Two countries: A has GDP per capita of £9,000 and grows by 6%. B has £42,000 and grows by 1%. ~ what these figures tell you and what they don't. | B richer now; A growing faster, may catch up; not: inequality, prices, environment, health, unpaid work
+N | A country's economy has shrunk by 4% within a year. ~ the likely consequences for households and firms. | less income, jobs lost, spending falls; lower profits, less investment, closures; tax down; prices rise less
+E | Economists suggest attracting more young workers from abroad to raise growth. ~ this suggestion. | larger workforce, skills, taxes, ageing population; housing, schools, wages; loss for home countries; judgement
+E | Many people say that growth makes a country better off. ~ this view. | income, jobs, health, education; inequality, environment, leisure; quality of growth; judgement
+J | A poor country has discovered oil. ~ Do you think that it should produce as much oil as possible? | income, jobs, schools; price changes, pollution, climate, corruption; slower, fund for the future; judgement
+J | A government thinks about replacing GDP with a "happiness index". ~ Do you think that this is a good idea? | GDP ignores health, equality, nature; happiness hard to measure, compare; use both; judgement
+## cards
+What is GDP? ~~ The value of all goods and services produced in a country in a year.
+What is the difference between GDP and real GDP? ~~ Real GDP takes out the effect of inflation.
+How do you work out the growth rate? ~~ Change in real GDP ÷ old real GDP × 100.
+How do you work out GDP per capita? ~~ GDP ÷ population.
+What are the causes of growth? ~~ Investment, technology, workforce, education, natural resources, government policy.
+What are the costs of growth? ~~ Pollution, used-up resources, inflation and perhaps more inequality.
+What is a recession? ~~ Real GDP falls for two quarters in a row.

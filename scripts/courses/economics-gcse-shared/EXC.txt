@@ -1,0 +1,96 @@
+# Exchange rates: determination, conversions, effects (a o)
+## green
+What is an "exchange rate"? | The price of one currency in terms of another | The price of a product in two different shops | The rate at which shops take back faulty goods | The interest that a bank pays on foreign money
+What is a "currency"? | The money that's used in a country | The amount of water in a river | A bank that works in many countries | A tax on money from abroad
+£1 = €1.20. How many euros do you get for £50? | €60 | €41.67 | €51.20 | €600
+£1 = $1.25. How many pounds do you get for $100? | £80 | £125 | £101.25 | £8
+What does it mean if the pound becomes "stronger"? | You get more foreign money for a pound | You get less foreign money for a pound | Banknotes are made of a better material | Prices in the UK are rising quickly
+What does it mean if the pound becomes "weaker"? | You get less foreign money for a pound | You get more foreign money for a pound | You can buy more goods from abroad | The pound can no longer be exchanged
+What determines a floating exchange rate? | Demand for and supply of the currency | A law that's passed by the parliament | The number of banknotes in a wallet | The weight of the coins in a country
+Who needs pounds? | An American who buys goods from the UK | A Briton who buys goods from the USA | A Briton who's on holiday in Spain | A German who buys goods in Italy
+What happens to the value of the pound if demand for it rises? | It rises | It falls | It stays the same | It becomes zero
+A strong pound makes imports for people in the UK … | cheaper | dearer | impossible | heavier
+A weak pound makes UK exports for foreign buyers … | cheaper | dearer | illegal | smaller
+Who gains from a strong pound? | British tourists abroad | British exporters | Foreign tourists in Britain | British hotels
+Who gains from a weak pound? | British exporters | British importers | British tourists abroad | British people who buy foreign cars
+Which currency is used in France and Germany? | The euro | The pound | The dollar | The yen
+What do you call the currency of the USA? | The dollar | The euro | The pound | The franc
+£1 = €1.15. A hotel in Italy costs €230. How much is this in pounds? | £200 | £264.50 | £115 | £230
+What happens to the number of pounds supplied if British people buy more from abroad? | It rises | It falls | It stays the same | It becomes zero
+What does a firm that imports goods prefer? | A strong home currency | A weak home currency | High tariffs on goods | A total ban on trade
+£1 rises from $1.20 to $1.30. What has happened to the pound? | It has become stronger | It has become weaker | It has stayed the same | It has been replaced by the dollar
+What does a bureau de change do? | It exchanges foreign money | It gives change for parking | It lends money for houses | It repairs old banknotes
+## amber
+A UK jacket costs £120. The rate changes from £1 = $1.20 to £1 = $1.40. How does its price in the USA change? | From $144 to $168 | From $168 to $144 | From $100 to $86 | It stays at $120
+An American laptop costs $900. The rate changes from £1 = $1.20 to £1 = $1.50. How does its price in the UK change? | From £750 to £600 | From £600 to £750 | From £1,080 to £1,350 | It stays at £900
+UK interest rates rise. Why does the pound probably get stronger? | Foreigners want pounds in order to save in UK banks | Foreigners sell pounds in order to save in other banks | British people buy more goods from other countries | The Bank of England destroys all of its foreign money
+A new British film series is popular all over the world. What is the effect on the pound? | Demand for pounds rises, so it gets stronger | Demand for pounds falls, so it gets weaker | Supply of pounds rises, so it gets weaker | There's no effect, because films aren't goods
+More British people want to go on holiday in the USA. What is the effect on the pound? | Supply of pounds rises, so it gets weaker | Supply of pounds falls, so it gets stronger | Demand for pounds rises, so it gets stronger | Demand for dollars falls, so it gets stronger
+How can a weak pound lead to inflation? | Imported goods and materials cost more | Imported goods and materials cost less | UK exports cost more for foreign buyers | British people buy fewer goods made at home
+How can a weak pound create jobs? | Exports and tourism in the UK grow | Imports and holidays abroad grow | Firms' materials from abroad cost less | Foreign firms sell more in the UK
+A UK firm imports parts and exports finished cars. How does a weak pound affect it? | Parts cost more, but its cars are cheaper abroad | Parts cost less, and its cars are cheaper abroad | Parts cost more, and its cars are dearer abroad | Parts cost less, but its cars are dearer abroad
+Why do firms dislike exchange rates that change a lot? | They can't plan their costs and revenue | They can plan their costs too precisely | They have to use one single currency | They always lose money on every change
+You change £400 into euros at £1 = €1.18. The bank charges a fee of £5 first. How many euros do you get? | €466.10 | €472.00 | €477.90 | €334.75
+You come back with €59 and change it at £1 = €1.18. How much do you get? | £50 | £69.62 | £59 | £57.82
+How may a strong pound affect a hotel in London? | Fewer foreign guests, because Britain is dear | More foreign guests, because Britain is cheap | Fewer British guests, as holidays abroad are dear | No effect, because hotels don't sell goods
+How does high inflation in a country usually affect its currency? | It gets weaker, as its goods become less competitive | It gets stronger, as its goods become less competitive | It gets stronger, as savers bring in more money | It doesn't change, as prices don't affect trade
+What is an advantage of the euro for firms in France and Germany? | They don't have to change money when they trade | They have to change money each time they trade | Each country can set its own exchange rate freely | Prices in both countries can no longer be compared
+Investors fear a crisis in a country. What happens to its currency? | They sell it, so its value falls | They buy it, so its value rises | They keep it, so its value is fixed | They sell it, so its value rises
+A German company builds a factory in Wales. What does this mean for the pound? | It needs pounds, so demand for them rises | It sells pounds, so supply of them rises | It pays in euros, so there's no effect at all | It needs dollars, so the pound falls
+A strong pound lowers inflation. Why? | Imports are cheaper, and firms face more competition | Imports are dearer, and firms face less competition | Exports are cheaper, and firms sell more goods abroad | Workers ask for higher wages from their employers
+£1 = €1.20 and £1 = $1.32. How many dollars is one euro? | $1.10 | $1.58 | $0.91 | $0.12
+If the pound falls and demand for UK exports is elastic, what happens to export revenue? | It rises, as many more goods are sold | It falls, as many more goods are sold | It stays the same, as prices don't change | It becomes zero, as no one buys the goods
+A weaker pound helps the UK's trade balance if … | people really buy fewer imports and more exports | people buy more imports although they're dearer | foreign buyers don't react to a lower price at all | the price of all goods is raised by the same amount
+## red
+A British firm sells a machine for $54,000. The rate changes from £1 = $1.20 to £1 = $1.35 before it's paid. How much does the firm lose? | £5,000 | £8,100 | £45,000 | £40,000
+The pound falls by 10% against the dollar. A firm buys oil for $2.4 million, and the old rate was £1 = $1.25. How much more does the oil cost? | About £213,000 | About £192,000 | About £240,000 | About £1,920,000
+A car costs £20,000 in the UK. The pound falls from €1.25 to €1.15. How much cheaper does the car get for a German buyer? | €2,000 | €1,000 | €23,000 | €200
+The pound becomes 20% stronger, but a firm that makes special engines sells just as many abroad. What does this show? | Demand for its engines is price inelastic | Demand for its engines is price elastic | Its engines have many close substitutes | Its foreign customers pay a lower price
+Which event would most clearly make the pound weaker? | UK interest rates fall while those in the USA rise | UK interest rates rise while those in the USA fall | Foreign firms build more factories in the UK | More foreign students want to come to the UK
+Why may a weak currency not help a country that imports most of its raw materials? | Its costs rise, so it can't sell its exports much more cheaply | Its costs fall, so it has to sell its exports much more cheaply | It has no exports at all, so the exchange rate can't affect it | Its imports become cheaper, so its own firms have to close
+A central bank buys its own currency with its dollars. What does it want to achieve? | A stronger currency, because demand for it rises | A weaker currency, because demand for it rises | A weaker currency, because supply of it falls | More tourists, because the currency gets cheaper
+You exchange £600 at €1.20, spend €480 and change the rest back at €1.25. How much do you have? | £192 | £200 | £300 | £240
+The pound has fallen by 8%, but prices of imported phones have hardly changed. Why? | Sellers accept less profit in order not to lose customers | Sellers raise their profit in order to win more customers | A lower pound always makes imported goods much cheaper | Phones aren't affected by exchange rates, as they're electronic
+A country's exports have become dearer, but its people travel abroad more and inflation has fallen. What has probably happened? | Its currency has become stronger | Its currency has become weaker | It has put a tariff on all imports | Its interest rate has fallen to zero
+## w-green
+D | an exchange rate | the price of one currency; in terms of another currency
+D | a strong currency | a currency whose value has risen; so it buys more of other currencies
+S | reasons why people or firms buy pounds. | to buy UK exports; to visit the UK; to save in UK banks; to invest in UK firms
+P | effect of a weaker pound on British exporters. | their goods are cheaper for foreign buyers; so they can sell more
+## w-amber
+N | More and more students from abroad want to study in the UK. ~ the effect on the exchange rate of the pound, using a diagram. | need pounds for fees; demand right, D1 to D2; exchange rate rises; pound stronger; effects on exports, imports
+N | The pound has fallen from $1.40 to $1.15 in a year. ~ the effects on consumers and producers in the UK. | imports dearer: fuel, food, phones; holidays; inflation; exporters, hotels gain; importers, material costs; jobs
+P | reason why higher UK interest rates may make the pound stronger. | foreign savers want to use UK banks; so demand for pounds rises
+C2 | A family changes £850 into dollars at £1 = $1.28 and spends $960. Work out how many pounds it gets for the rest at the same rate. | $1,088 − $960 = $128; ÷ 1.28 = £100
+## w-red
+E | A country's currency has become 25% stronger in a year. ~ the effects on its economy. | imports cheap, inflation low, holidays, materials; exports, tourism, jobs, growth, trade balance; elasticity, quality; judgement
+J | A British firm sells most of its goods to Germany. Some managers want to move the factory to Germany, so that exchange rates no longer matter. ~ Do you think that this is a good idea? | no risk, no forms, close to customers; cost of moving, wages, jobs, image, other markets; alternatives; judgement
+## practice
+D | a currency | the money used in a country; such as the pound or the euro
+D | a floating exchange rate | an exchange rate that's determined by demand and supply; on the currency market
+D | a weak currency | a currency whose value has fallen; so it buys less of other currencies
+D | the foreign exchange market | the market in which currencies are bought and sold; for example, pounds for dollars
+S | groups that gain from a strong pound. | importers; tourists going abroad; consumers of foreign goods; firms using imported materials
+S | groups that gain from a weak pound. | exporters; UK hotels; foreign tourists; workers in export firms
+S | factors that affect an exchange rate. | interest rates; exports and imports; inflation; tourism; investment; expectations
+P | reason why a strong pound is good for British tourists. | they get more foreign money for each pound; so holidays abroad are cheaper
+P | way in which a fall in the pound may lead to inflation. | imported goods and materials are dearer; so firms raise prices
+P | reason why a changing exchange rate is a risk for exporters. | the foreign money they get may be worth less; so their revenue is lower than planned
+P | way in which more imports affect the value of the pound. | people sell pounds to buy foreign money; so supply rises, and the pound falls
+C2 | £1 = €1.16. Work out the price in pounds of a bike that costs €638. | 638 ÷ 1.16; £550
+C2 | A British book costs £15. Work out its price in the USA at £1 = $1.30. | 15 × 1.30; $19.50
+C2 | The pound falls from €1.25 to €1.15. Work out the percentage change. | −0.10 ÷ 1.25 × 100; −8%
+N | British people are buying many more foreign cars. ~ the effect on the exchange rate of the pound. | need euros, dollars; supply of pounds right; pound falls; imports dearer; cars become dearer
+N | A UK chocolate maker buys its cocoa in dollars and sells only in the UK. ~ how a weak pound affects this firm. | cocoa dearer, average cost up; less profit or higher price; elasticity; foreign chocolate dearer as well: chance
+E | Some people think that the UK should have adopted the euro. ~ this idea. | no exchange costs, easy comparison, trade; no own interest rate or exchange rate, crisis; judgement
+E | A government wants to keep its currency weak on purpose. ~ this policy. | exports, jobs, tourists; dear imports, inflation, other countries annoyed; firms less innovative; judgement
+J | The pound is falling. A family wants to visit the USA in six months. ~ Do you think that it should buy dollars now? | safe price, may fall further; may rise again, interest lost; half now; nobody knows; judgement
+J | A UK toy firm can buy materials from the USA or, for 5% more, from the UK. ~ Do you think that it should buy at home? | no currency risk, fast, jobs, forms; higher cost; depends on expected rate, quality; judgement
+## cards
+What is an exchange rate? ~~ The price of one currency in terms of another.
+How do you change pounds into a foreign currency? ~~ Multiply by the rate. To change back, divide by it.
+What makes the pound stronger? ~~ Higher demand: more exports, foreign tourists, higher interest rates or investment in the UK.
+What makes the pound weaker? ~~ More imports, more holidays abroad, lower interest rates or high inflation.
+What are the effects of a strong pound? ~~ Imports are cheap, exports are dear. SPICED: strong pound, imports cheap, exports dear.
+What are the effects of a weak pound? ~~ Imports are dear, exports are cheap: more jobs in export firms, but more inflation.
+Who gains from a weak pound? ~~ Exporters, UK hotels and foreign tourists.

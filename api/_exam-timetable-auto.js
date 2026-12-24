@@ -144,7 +144,7 @@ const SPECS = [
   ocr('Combined Science',    'OCR B', 'gcse', [['Paper 1 (5 Higher) — Biology, B1–B6', 'J260/01', 'J260/05'], ['Paper 2 (6 Higher) — Chemistry, C1–C6', 'J260/02', 'J260/06'], ['Paper 3 (7 Higher) — Physics, P1–P6', 'J260/03', 'J260/07'], ['Paper 4 (8 Higher) — Combined Science, all topics', 'J260/04', 'J260/08']]),
   ocr('Mathematics',         'OCR', 'gcse', [['Paper 1 — Calculator', 'J560/01', 'J560/04'], ['Paper 2 — Non-calculator', 'J560/02', 'J560/05'], ['Paper 3 — Calculator', 'J560/03', 'J560/06']]),
   ocr('Computer Science',    'OCR', 'gcse', [['Paper 1 — Computer Systems', 'J277/01'], ['Paper 2 — Computational Thinking, Algorithms & Programming', 'J277/02']]),
-  ocr('Economics',           'OCR', 'gcse', [['Paper 1 — Introduction to Economics', 'J205/01'], ['Paper 2 — National & International Economics', 'J205/02']]),
+  ocr('Economics',           'OCR', 'gcse', [['Component 01 — Introduction to Economics', 'J205/01'], ['Component 02 — National and International Economics', 'J205/02']]),
   ocr('Business Studies',    'OCR', 'gcse', [['Paper 1 — Business Activity, Marketing and People', 'J204/01'], ['Paper 2 — Operations, Finance and Influences on Business', 'J204/02']]),
   ocr('Psychology',          'OCR', 'gcse', [['Component 01 — Studies and Applications in Psychology 1', 'J203/01'], ['Component 02 — Studies and Applications in Psychology 2', 'J203/02']]),
   ocr('English Language',    'OCR', 'gcse', [['Paper 1 — Communicating Information and Ideas', 'J351/01'], ['Paper 2 — Exploring Effects and Impact', 'J351/02']]),

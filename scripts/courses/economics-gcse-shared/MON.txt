@@ -1,0 +1,97 @@
+# Interest rates and monetary policy; saving, borrowing, spending, investment (a o)
+## green
+What is an "interest rate"? | The cost of borrowing or the reward for saving, in per cent | The price of a product after a discount, in per cent | The share of the people who are interested in a product | The tax that a bank has to pay on all of its profits
+Who sets the base rate in the UK? | The Bank of England | The Chancellor of the Exchequer | The largest commercial bank | The Stock Exchange
+What is "monetary policy"? | Using interest rates and the money supply to influence the economy | Using taxes and government spending to influence the economy | Using laws to decide what coins and banknotes look like | Using training and education to help firms to produce more
+What happens to borrowing when interest rates rise? | It falls | It rises | It stays the same | It becomes free
+What happens to saving when interest rates rise? | It becomes more attractive | It becomes less attractive | It's forbidden by law | It has no reward
+What happens to consumer spending when interest rates fall? | It tends to rise | It tends to fall | It stops at once | It never changes
+What happens to investment by firms when interest rates fall? | It tends to rise, as loans are cheaper | It tends to fall, as loans are cheaper | It tends to fall, as loans are dearer | It stops, as banks don't lend
+What is a "mortgage"? | A long-term loan to buy a house | A small loan to buy some clothes | A savings account for children | An insurance against fire
+You save £500 for a year at 4%. How much interest do you get? | £20 | £4 | £200 | £504
+You borrow £2,000 for a year at 9%. How much interest do you pay? | £180 | £18 | £90 | £2,180
+Which main aim does the Bank of England have when it sets the base rate? | Inflation of 2% | Inflation of 0% | High profits for banks | Low exports
+Inflation is too high. What will the Bank of England probably do? | Raise the interest rate | Lower the interest rate | Cut income tax | Build more roads
+An economy is in recession with low inflation. What will a central bank probably do? | Lower the interest rate | Raise the interest rate | Raise income tax | Stop all lending
+What does "borrowing" mean? | Getting money that you must pay back later | Giving money that you'll get back later | Getting money that you never have to pay back | Putting some money away for a later date
+Which loan usually has a high interest rate? | A credit card debt | A mortgage on a house | A loan to the government | A loan between two banks
+Why do people save? | To have money for later | To have less money for later | To pay more income tax | To make prices go up
+What is the "base rate"? | The rate that the Bank of England sets | The lowest wage that a firm may pay | The rate of income tax for low incomes | The price of the cheapest product
+Who gains from higher interest rates? | People with savings | People with a large loan | Firms that want to borrow | First-time house buyers
+Who loses from higher interest rates? | People with a variable-rate mortgage | People with a lot of savings | Pensioners who have money in the bank | Lenders with no customers
+What do banks do with much of the money that people save? | Lend it to others | Burn it | Send it to schools | Pay their tax with it
+## amber
+You save £1,000 at 5% compound interest for two years. How much do you have in the end? | £1,102.50 | £1,100.00 | £1,050.00 | £1,250.00
+A person borrows £8,000 at 6% simple interest for three years. How much is paid back in total? | £9,440 | £8,480 | £1,440 | £10,400
+Why is interest on a credit card higher than on a mortgage? | There's no house as security, so the risk is higher | There's a house as security, so the risk is higher | Credit cards are used only by very rich people | Mortgages are always for smaller amounts of money
+How does a higher interest rate lower inflation? | Demand falls, so firms can't raise prices as easily | Demand rises, so firms can raise prices more easily | Costs of loans fall, so firms make more goods | Wages rise, so workers can buy more goods
+How may a higher interest rate affect the pound? | It may rise, as foreigners put money into UK banks | It may fall, as foreigners put money into UK banks | It can't change, as it has a fixed value for ever | It becomes worthless, as nobody uses it any more
+Why may a fall in interest rates not lead to more investment? | Firms expect low sales and don't want to expand | Firms expect high sales and want to expand soon | Loans have become too expensive for most firms | Banks aren't allowed to lend money to any firm
+A family has a mortgage of £200,000. The rate rises from 2% to 5%. How much more interest does it pay in a year? | £6,000 | £10,000 | £4,000 | £3,000
+What happens to disposable income when mortgage rates rise? | Families with a mortgage have less money to spend | Families with a mortgage have more money to spend | People who rent have to pay the bank more money | All families get a payment from the government
+Why does the length of a loan affect its interest rate? | The longer the time, the greater the risk for the bank | The longer the time, the smaller the risk for the bank | The law sets a different rate for every single month | Long loans are always given for only small amounts
+Interest is 2%, and inflation is 6%. What does this mean for savers? | Their savings lose real value | Their savings gain real value | Their savings double in value | They have to pay the bank 4%
+How can lower interest rates raise employment? | More spending means more output and more workers | Less spending means less output and more workers | Firms save more money instead of building factories | People leave their jobs to live on their interest
+What is a disadvantage of very low interest rates for a long time? | People may borrow too much, and house prices may rise | People may borrow too little, and house prices may fall | Savers may earn more than workers do in a normal job | The government may have to pay too much on its debts
+How long does it usually take for a change in the base rate to have its full effect? | One to two years | One to two days | Ten to twenty years | One to two hours
+Why does a central bank look at forecasts of inflation? | Its decisions affect the economy only after some time | Its decisions affect the economy in the same minute | It isn't allowed to look at the inflation of today | It wants to know which shares to buy for itself
+How does monetary policy differ from fiscal policy? | It's carried out by the central bank and not by the government | It's carried out by the government and not by the central bank | It changes taxes and spending instead of the interest rate | It affects only firms, while fiscal policy affects only families
+Higher interest rates make the pound stronger. How does this affect exporters? | Their goods become dearer abroad | Their goods become cheaper abroad | Their loans become cheaper to pay back | They can sell more goods than before
+Which purchase would probably fall most when interest rates rise? | A new car on credit | A loaf of bread | A bus ticket | A tube of toothpaste
+Why does a bank charge borrowers more than it pays savers? | It has costs and wants to make a profit | It has no costs and can't make a profit | The law forces it to lose money on loans | Savers have asked the bank to do it for them
+What is meant by a "trade-off" in monetary policy? | Lower inflation may cost growth and jobs | Lower inflation always brings more jobs | Higher rates help everyone in the economy | Interest rates and inflation are the same thing
+Why might a bank refuse to give a student a large loan? | The student may not be able to pay it back | The student may pay it back too quickly | Students always have more money than others | Banks are allowed to lend only to old people
+## red
+£5,000 is invested at 4% compound interest. How much interest has been earned after three years? | £624.32 | £600.00 | £200.00 | £5,624.32
+A firm expects a machine to bring in 7% of its price each year. When should it borrow to buy it? | If the interest rate is below 7% | If the interest rate is above 7% | If inflation is exactly 7% a year | If its rivals can't get a loan
+Inflation is 9% because of dear gas, and output is falling. What is the strongest argument against raising interest rates? | They don't make gas cheaper but reduce demand and jobs further | They make gas cheaper but raise demand and the number of jobs | They have an effect on inflation within one or two days only | They'd make people save less and spend more of their income
+Interest rates are at 0%, and there's still a deep recession. What problem does the central bank have? | It can hardly lower the rate any further to help the economy | It can lower the rate as far as it likes without any effect | It has to raise taxes in order to help the economy recover | It has to close all of the banks until the recession is over
+Why do interest rates affect the housing market so much? | Most buyers need large loans, so small changes cost a lot | Most buyers pay in cash, so small changes cost very little | Houses are built only when interest rates are very high | The price of a house is set by the Bank of England itself
+Two loans of £1,000: A is 10% simple interest for two years, and B is 10% compound. How much more does B cost? | £10 | £100 | £1 | £210
+The interest rate rises, but consumer spending hardly falls. Which is the most likely reason? | Most mortgages have a fixed rate for several years | Most mortgages have a rate that changes every day | Most families have spent all of their savings | Most families don't know what a loan is
+A rise in rates hurts young families but helps many pensioners. Why? | Young families have loans, and pensioners have savings | Young families have savings, and pensioners have loans | Pensioners pay lower prices in shops than young families | Young families earn more interest than pensioners do
+Why is the Bank of England independent of the government? | So that rates aren't cut just to win an election | So that the government can change rates each day | So that the bank can make as much profit as it can | So that it can decide on taxes and spending itself
+A country raises its rate far above those of other countries. What is the likely effect on trade? | A stronger currency, dearer exports and cheaper imports | A weaker currency, cheaper exports and dearer imports | A stronger currency, cheaper exports and dearer imports | A weaker currency, dearer exports and cheaper imports
+## w-green
+D | an interest rate | the cost of borrowing money; or the reward for saving it, as a percentage
+D | monetary policy | the use of interest rates and the money supply; to influence demand and inflation
+S | effects of a rise in interest rates on consumers. | borrow less; save more; dearer mortgages; spend less
+P | reason why firms invest more when interest rates are low. | loans cost less; so more projects bring a profit
+## w-amber
+N | The Bank of England has cut the interest rate from 5% to 3%. ~ the effects of this decision on households and firms. | loans, mortgages cheaper; saving less attractive; spending, investment, jobs up; pound may fall, exports; inflation
+N | A builder wants to borrow £300,000. A large supermarket wants to borrow the same amount. ~ why the bank asks the builder for a higher interest rate. | risk, size, history; security; income certain or not; length; competition between banks; costs
+P | way in which higher interest rates can reduce inflation. | people borrow and spend less; so total demand falls, and prices rise more slowly
+C2 | Ada saves £2,400 for two years at 5% compound interest. Work out how much she has in the end. | 2,400 × 1.05² ; £2,646
+## w-red
+E | Inflation is 6%, and the target is 2%. The economy is hardly growing. The central bank is thinking about raising the interest rate by 2 percentage points. ~ the likely effects of this. | demand, inflation down, savers, pound; mortgages, investment, jobs, recession; cause; time lag; small steps; judgement
+J | An economy is in recession. The government can cut taxes, or the central bank can cut interest rates. ~ Do you think that lower interest rates are the better way out? | borrow, spend, invest, no public debt; confidence low, near 0%, slow; taxes: direct, but debt, saved; both; judgement
+## practice
+D | saving | not spending part of your income now; in order to have it later
+D | borrowing | getting money that has to be paid back; usually with interest
+D | the base rate | the interest rate set by the Bank of England; which influences the rates of other banks
+D | compound interest | interest on the original amount; and also on the interest that has already been added
+D | the money supply | the total amount of money in an economy; cash and money in bank accounts
+S | factors that influence the interest rate on a loan. | risk; length; amount; security; base rate
+S | reasons why people save. | emergencies; old age; a house; a holiday; interest
+S | groups that gain from low interest rates. | borrowers; firms that invest; house buyers; exporters; the government
+P | way in which higher interest rates affect home owners. | their mortgage costs more; so they have less money for other things
+P | reason why low interest rates may cause inflation. | people borrow and spend more; so demand grows faster than output
+P | way in which a rise in interest rates may lead to unemployment. | people buy less, so firms produce less; and need fewer workers
+P | reason why banks ask for security. | if the borrower can't pay, the bank can sell the house; so its risk is lower
+C2 | A firm borrows £45,000 at 8% simple interest for four years. Work out the total interest. | 45,000 × 0.08 × 4; £14,400
+C2 | Savings of £3,200 earn £112 interest in a year. Work out the interest rate. | 112 ÷ 3,200 × 100; 3.5%
+C2 | A loan of £600 is paid back in 12 payments of £56. Work out the total interest and the rate as a percentage of the loan. | 672 − 600 = £72; 12%
+N | A country has kept its interest rate at 0.5% for ten years. ~ the effects of this on savers and house prices. | low reward, real loss, spend or shares; loans cheap, demand for houses up; prices, first-time buyers; debt
+N | Interest rates have risen sharply. A car maker sells 70% of its cars on credit. ~ the effects on the car maker. | loans dearer, demand falls; own loans cost more; less investment; jobs; pound stronger, exports; cheaper models, special offers
+E | A government wants to decide on interest rates itself instead of leaving it to the Bank of England. ~ this idea. | elected, coordinate with taxes; elections, inflation, trust, experts; judgement
+E | A family wants to take out a loan for a holiday that costs £5,000. ~ this decision. | enjoy now, experience; interest, debt, risk; save first; depends on income, rate; judgement
+J | Interest rates are rising, and a small firm wants to borrow £80,000 for a new machine. ~ Do you think that it should wait? | dearer, lower demand; rates may go on rising, productivity, rivals; fixed rate; judgement
+J | Inflation is caused by higher wages and high consumer spending. ~ Do you think that higher interest rates are the best solution? | demand-pull, fits; borrowers, jobs; higher taxes, supply side; time; judgement
+## cards
+What is an interest rate? ~~ The cost of borrowing or the reward for saving, as a percentage.
+Who sets the base rate in the UK, and what's the target? ~~ The Bank of England, to keep inflation at 2%.
+What happens when interest rates rise? ~~ Borrowing, spending and investment fall. Saving rises. Inflation falls.
+What happens when interest rates fall? ~~ Borrowing, spending and investment rise. Growth and jobs rise.
+Why do interest rates differ between loans? ~~ Risk, length, amount and security.
+How do you work out compound interest? ~~ Amount × (1 + rate) to the power of the number of years.
+What are the weaknesses of monetary policy? ~~ It takes 1–2 years, hurts borrowers and can't remove high costs.

@@ -560,6 +560,16 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Understanding Social Processes', date: '2027-05-11', time: 'PM', duration: '1h 45m' },
     { paper: 'Component 2 — Understanding Social Structures', date: '2027-05-18', time: 'PM', duration: '1h 45m' },
   ],
+  // AQA 8136, from the final summer 2027 timetable.
+  'Economics_AQA|gcse': [
+    { paper: 'Paper 1 — How Markets Work', date: '2027-05-13', time: 'PM', duration: '1h 45m' },
+    { paper: 'Paper 2 — How the Economy Works', date: '2027-05-25', time: 'PM', duration: '1h 45m' },
+  ],
+  // OCR J205, from the final summer 2027 timetable.
+  'Economics_OCR|gcse': [
+    { paper: 'Component 01 — Introduction to Economics', date: '2027-05-13', time: 'PM', duration: '1h 30m' },
+    { paper: 'Component 02 — National and International Economics', date: '2027-05-25', time: 'PM', duration: '1h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

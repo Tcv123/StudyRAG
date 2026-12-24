@@ -1,0 +1,96 @@
+# Supply: curve, shifts, movements (a o)
+## green
+What is "supply"? | The quantity that producers are willing and able to sell at a given price | The quantity that consumers are willing and able to buy at a given price | The number of goods that a shop has thrown away in a year | The amount of money that a consumer has in the bank
+What usually happens to the quantity supplied when the price rises? | It rises | It falls | It stays the same | It becomes zero
+What usually happens to the quantity supplied when the price falls? | It falls | It rises | It stays the same | It doubles
+Which way does a supply curve usually slope? | Upwards from left to right | Downwards from left to right | It is a horizontal line | It is a circle
+Who supplies goods in a product market? | Producers | Consumers | Pensioners | Tourists
+What causes a movement along a supply curve? | A change in the price of the good | A change in the cost of raw materials | A new tax on producers | New technology
+What does a shift of the supply curve to the right mean? | More is supplied at every price | Less is supplied at every price | The price has been raised by buyers | Demand for the good has fallen
+What does a shift of the supply curve to the left mean? | Less is supplied at every price | More is supplied at every price | The price has been cut by buyers | Demand for the good has increased
+What is a "subsidy"? | Money that the government pays to producers | Money that producers pay to the government | Money that consumers pay to a shop | Money that a bank pays to its savers
+What does a subsidy do to supply? | It increases supply | It reduces supply | It has no effect on supply | It stops all supply
+What does a new tax on a good do to its supply? | It reduces supply | It increases supply | It has no effect on supply | It doubles supply
+What is an "extension" of supply? | A rise in quantity supplied because the price rose | A rise in quantity supplied because costs fell | A fall in quantity supplied because the price fell | A fall in quantity supplied because of bad weather
+What is a "contraction" of supply? | A fall in quantity supplied because the price fell | A fall in quantity supplied because costs rose | A rise in quantity supplied because the price rose | A rise in quantity supplied because of a subsidy
+What is "market supply"? | The total supply of all firms in the market | The supply of the largest firm in the market | The number of markets in a certain country | The goods that a firm keeps in its warehouse
+Which of these is a cost of production? | Wages | Demand | Fashion | Consumers' income
+What happens to supply if raw materials become more expensive? | It shifts to the left | It shifts to the right | It extends | It stays the same
+What happens to supply if better technology is used? | It shifts to the right | It shifts to the left | It contracts | It stays the same
+Which event would reduce the supply of wheat? | A long drought | A new fertiliser | A subsidy for farmers | Better tractors
+What goes on the vertical axis of a supply diagram? | Price | Quantity | Cost | Time
+What is the main aim of most producers? | To make a profit | To pay more tax | To sell nothing | To raise their costs
+## amber
+Why does the supply curve slope upwards? | A higher price makes it more profitable to produce | A higher price makes consumers want to buy more | A lower price makes it more profitable to produce | A higher price makes all of the costs disappear
+The price of flour rises. What happens to the supply of bread? | It shifts to the left | It shifts to the right | There's a movement up the curve | There's a movement down the curve
+A robot halves the cost of making a car. How is this shown on a diagram? | The supply curve shifts to the right | The supply curve shifts to the left | There's an extension along the curve | There's a contraction along the curve
+The price of strawberries rises, so farmers pick more of them. How is this shown? | A movement up along the supply curve | A shift of the supply curve to the right | A movement down along the supply curve | A shift of the supply curve to the left
+Three new firms start to make electric scooters. What happens to market supply? | It shifts to the right | It shifts to the left | It contracts | It doesn't change
+The minimum wage goes up. What is the likely effect on the supply of restaurant meals? | It shifts to the left, because costs rise | It shifts to the right, because costs rise | It extends, because workers earn more | It doesn't change, because wages aren't a cost
+The government gives farmers a subsidy for milk. What is the likely effect? | More milk is supplied at every price | Less milk is supplied at every price | More milk is demanded at every price | Less milk is demanded at every price
+A tax of £1 is put on each bottle of a drink. Why does supply shift to the left? | The tax adds to the producer's costs | The tax adds to the producer's profit | The tax lowers the price of ingredients | The tax makes consumers richer
+A farmer can grow wheat or barley. The price of barley rises. What happens to the supply of wheat? | It falls, as farmers switch to barley | It rises, as farmers switch to wheat | It stays the same, as the goods aren't linked | It extends, as the price of wheat has risen
+At £4, firm A supplies 100 and firm B supplies 150. What is market supply at £4? | 250 | 50 | 400 | 1,000
+At £2, supply is 300 units. At £3, it is 450. What happened when the price rose? | Supply extended by 150 units | Supply contracted by 150 units | Supply shifted left by 150 units | Demand rose by 150 units
+Which change shifts the supply of oranges to the left? | A disease kills many orange trees | The price of oranges goes up | A better way to pick oranges is found | Consumers want to drink more juice
+Which change does NOT shift the supply curve of bikes? | A change in the price of bikes | A change in the price of steel | A new tax on bike makers | A better machine for bike makers
+What is needed besides willingness to sell before there's supply? | The ability to produce the good | The ability to buy the good | A fall in the price of the good | A change in consumer tastes
+A strike closes several factories. How does this affect supply? | It shifts to the left | It shifts to the right | It extends | It doesn't change
+The price of a good falls below its cost of production. What will some firms do? | Stop producing it | Produce much more of it | Pay their workers more | Ask to pay more tax
+Which mistake is in this sentence: "The price rose, so the supply curve shifted to the right"? | A price change causes a movement and not a shift | A rise in price makes the curve shift to the left | A rise in price means that less will be supplied | A supply curve always slopes downwards
+How can competition from new firms change the market supply curve? | It moves to the right, as there are more sellers | It moves to the left, as there are more sellers | It becomes steeper, as there are fewer sellers | It disappears, as nobody can make a profit
+Why might good weather increase the supply of tomatoes? | More tomatoes grow with the same costs | More people eat salad when it's warm | The price of tomatoes goes up in summer | Farmers need more workers for the harvest
+Firms expect a much higher price next month. What may happen to supply today? | It falls, as firms keep goods back | It rises, as firms sell everything now | It extends, as the price is already higher | It doesn't change, as firms never plan
+## red
+At £10, supply is 200. At £20, it is 500. The line is straight. What is supply at £15? | 350 | 300 | 250 | 400
+Fuel gets dearer, but the government pays a new subsidy to bus companies. What happens to the supply of bus trips? | It depends on which change is larger | It must shift to the right | It must shift to the left | It can't be shown on a diagram
+A supply curve shifts to the left by 40 units at every price. At £8, it was 150. What is it now? | 110 | 190 | 142 | 40
+Why may supply react slowly to a rise in the price of houses? | Building takes time and needs land and planning permission | Building firms aren't interested in profit when prices rise | Consumers take a long time to decide what they'd like to buy | The supply curve of houses slopes downwards from left to right
+A firm's costs rise at the same time as the price of its product. Its output doesn't change. Why? | The higher price and the higher costs balance each other | The higher price has no effect on any producer's decision | The higher costs have moved the curve to the right | The firm has moved along its demand curve and back
+Leather and beef both come from cows. The price of beef rises, so more cows are kept. What happens to the supply of leather? | It shifts to the right | It shifts to the left | It contracts | It doesn't change
+Which pair of events would certainly shift supply to the right? | Lower wages and better technology | Lower wages and a new tax | Higher rent and better technology | Higher rent and a new tax
+A tax and a subsidy of the same size are put on a good at once. What is the effect on supply? | None, because they cancel each other out | It shifts to the right, because of the subsidy | It shifts to the left, because of the tax | It doubles, because there are two changes
+In a small market, one of four equal firms closes. By how much does market supply fall at each price? | 25% | 4% | 75% | 50%
+Why might a firm go on supplying for a while at a price that's below its total cost? | It hopes that the price will recover and wants to keep its customers | It doesn't need any revenue because it's paid only by the government | It can sell more goods when the price is higher than all of its rivals | It makes more profit from each unit when the price is below the cost
+## w-green
+D | supply | the quantity of a good that producers are willing and able to sell; at a given price
+D | a subsidy | money that the government pays to producers; to lower their costs and increase supply
+S | factors, other than price, that can change the supply of bread. | cost of flour, wages or energy; technology; taxes; subsidies; number of bakeries; weather
+P | reason why a supply curve slopes upwards. | a higher price makes production more profitable; so firms are willing to supply more
+## w-amber
+N | A disease has destroyed 30% of a country's coffee plants. ~ the effect on the supply of coffee, using a diagram. | supply curve shifts left, S1 to S2; less can be harvested; at each price less is supplied; axes labelled; not a movement; likely higher price
+N | A maker of solar panels has introduced a new machine. In addition, the government pays £50 for each panel. ~ the effect of both changes on the supply of solar panels. | technology lowers cost per unit; subsidy lowers cost too; curve shifts right; more at each price; new firms may join; time to expand
+P | difference between a movement along a supply curve and a shift of the curve. | movement: caused by a change in the good's own price; shift: caused by another factor such as costs
+C2 | It costs £3.20 to make a sandwich that is sold for £4.50. The price of ingredients rises, and the cost goes up by 25%. What is the new profit per sandwich? | new cost: £3.20 × 1.25 = £4.00; profit is £0.50
+## w-red
+E | A government wants more electric buses to be built. It thinks about paying a subsidy of £40,000 for each bus. ~ the effects of the subsidy on bus makers and on the government. | lower costs, supply shifts right, jobs, cleaner air; cost to state, opportunity cost; firms may depend on it; shortage of batteries; judgement
+J | Farmers in a dry region want to increase the supply of vegetables. The state can pay for better technology or let in more foreign workers. ~ Do you think that technology is the better way to increase supply? | technology: lasting, less water, lower costs, expensive, skills; workers: quick, lower cost, seasonal, politics; depends on water and time; judgement
+## practice
+D | market supply | the total quantity supplied by all firms in a market; at each price
+D | an extension of supply | a rise in the quantity supplied; caused by a rise in the price
+D | a contraction of supply | a fall in the quantity supplied; caused by a fall in the price
+D | costs of production | the money that a firm spends on making a good; for example, wages and raw materials
+S | reasons for a shift of the supply curve to the right. | lower costs; better technology; subsidy; new firms; good weather; lower taxes
+S | reasons for a shift of the supply curve to the left. | higher wages; dearer materials; new tax; bad harvest; firms close
+S | costs of a baker. | flour; wages; rent; energy
+P | way in which better technology affects supply. | output per worker rises and cost per unit falls; so more is supplied at every price
+P | effect of a new tax on producers on supply. | costs rise, so profit per unit falls; the curve shifts to the left
+P | reason why the supply of a farm product can change quickly from year to year. | weather or disease; so the harvest is larger or smaller
+P | reason why a higher price may bring new firms into a market. | more profit is possible; so entrepreneurs start to produce the good
+C2 | At £5, firm X supplies 60 units, firm Y 45 and firm Z 95. What is market supply, and what share does Z have? | 200 units; Z has 47.5%
+C2 | The supply of apples falls from 480,000 to 408,000 tonnes. Work out the percentage change. | 72,000 ÷ 480,000 × 100; 15% fall
+C2 | At £1, supply is 20. For each £1 that the price rises, supply grows by 35. What is supply at £4? | 3 × 35 = 105; supply is 125
+N | The price of electricity has doubled for a country's glass factories. ~ the effect on the supply of glass, using a diagram. | energy is a cost; profit falls; supply shifts left; some firms close; less at each price; may switch to other energy
+N | Vegan burgers have become popular, and their price has risen. ~ how producers are likely to react. | extension of supply along the curve; more profit; new firms enter: shift right later; move resources from meat; takes time
+E | The minimum wage is raised by 10%. ~ the effect on the supply of hotels and restaurants. | labour is a large cost; supply shifts left; some close or use machines; motivated workers, less turnover, customers spend more; judgement
+E | A chocolate company buys its own cocoa farms. ~ whether this is a good way to secure its supply. | control, quality, stable costs; weather, disease, cost, no experience; buy from many countries; judgement
+J | House prices are high because too few homes are built. ~ Do you think that the government should pay subsidies to building firms? | shift right, jobs, lower prices; cost, opportunity cost, firms keep the money; planning rules, workers; alternatives; judgement
+J | An ice cream maker wants to produce more. It can buy a £90,000 machine or employ two more workers. ~ Do you think that it should buy the machine? | lower cost per unit, faster, lasts; high cost, risk if demand falls; workers: flexible, seasonal; judgement depends on demand
+## cards
+What causes a movement along a supply curve? ~~ Only a change in the good's own price.
+What causes a shift of a supply curve? ~~ Costs, technology, taxes, subsidies, weather or the number of firms.
+What is supply? ~~ The quantity that producers are willing and able to sell at a given price.
+How does a subsidy affect supply? ~~ It lowers costs, so supply shifts to the right.
+How does a tax on producers affect supply? ~~ It raises costs, so supply shifts to the left.
+Why does the supply curve slope upwards? ~~ A higher price means more profit, so firms offer more.
+How do you find market supply? ~~ Add up what all firms supply at each price.

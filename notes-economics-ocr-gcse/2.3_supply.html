@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.3 — Supply</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Supply</h1>
+<p class="spec-ref">OCR GCSE Economics (J205) &mdash; Component 01: The role of markets and money</p>
+
+<h2>What this topic covers</h2>
+
+<p>In the last topic, you looked at <strong>buyers</strong>. Now it's the turn of the <strong>sellers</strong>. How much do firms want to sell, and what makes this change?</p>
+
+<div class="definition">
+    <strong>Supply</strong> is the quantity of a good or service that producers are <strong>willing and able</strong> to sell at a given <strong>price</strong>.
+</div>
+
+<h2>1. The supply curve</h2>
+
+<p>When the price <strong>rises</strong>, firms supply <strong>more</strong>. When it <strong>falls</strong>, they supply <strong>less</strong>. Why?</p>
+
+<ul>
+    <li>A higher price means more <strong>profit</strong> on each unit.</li>
+    <li>Firms can now afford to pay for <strong>extra</strong> hours, machines or materials.</li>
+    <li><strong>New</strong> firms are attracted to the market.</li>
+</ul>
+
+<h3>Drawing it from data</h3>
+
+<table>
+    <tr><th>Price of a loaf</th><th>Quantity supplied a day</th></tr>
+    <tr><td>£1</td><td>200</td></tr>
+    <tr><td>£2</td><td>400</td></tr>
+    <tr><td>£3</td><td>600</td></tr>
+    <tr><td>£4</td><td>800</td></tr>
+</table>
+
+<p><strong>Price</strong> goes up the side, and <strong>quantity</strong> goes along the bottom. Plot the points, join them and label the line <strong>S</strong>. The curve slopes <strong>up</strong> from left to right.</p>
+
+<div class="definition">
+    <strong>Market supply</strong> is the supply of <strong>all</strong> firms added together at each price.
+</div>
+
+<p>If firm A supplies 100 loaves at £2 and firm B supplies 150, market supply at £2 is <strong>250</strong>.</p>
+
+<div class="exam-tip">To remember the slopes: <strong>D</strong> goes <strong>d</strong>own, and <strong>S</strong> goes to the <strong>s</strong>ky.</div>
+
+<h2>2. Movement or shift?</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 305" style="width:100%;max-width:700px;height:auto" role="img" aria-label="A movement along the supply curve and a shift of the supply curve" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="178" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Movement: the price rises</text><line x1="58" y1="262" x2="58" y2="43.599999999999994" stroke="#1f2937" stroke-width="2.4"/><line x1="58" y1="262" x2="307.6" y2="262" stroke="#1f2937" stroke-width="2.4"/><text x="50" y="45.599999999999994" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Price</text><text x="298" y="296" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Quantity</text><line x1="58" y1="199" x2="130" y2="199" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="130" y1="199" x2="130" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="51" y="203" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">P1</text><text x="130" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q1</text><line x1="58" y1="115" x2="226" y2="115" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="226" y1="115" x2="226" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="51" y="119" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">P2</text><text x="226" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q2</text><line x1="82" y1="241" x2="274" y2="73" stroke="#b91c1c" stroke-width="2.4"/><text x="280" y="77" text-anchor="start" font-size="13" font-weight="700" fill="#b91c1c">S</text>
+<text x="528" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Shift: supply increases</text><line x1="408" y1="262" x2="408" y2="43.599999999999994" stroke="#1f2937" stroke-width="2.4"/><line x1="408" y1="262" x2="657.6" y2="262" stroke="#1f2937" stroke-width="2.4"/><text x="400" y="45.599999999999994" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Price</text><text x="648" y="296" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Quantity</text><line x1="408" y1="157" x2="480" y2="157" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="480" y1="157" x2="480" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="401" y="161" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">P</text><text x="480" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q1</text><line x1="408" y1="157" x2="564" y2="157" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="564" y1="157" x2="564" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="401" y="161" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937"></text><text x="564" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q2</text><line x1="420" y1="209.5" x2="576" y2="73" stroke="#b91c1c" stroke-width="2.4"/><text x="582" y="77" text-anchor="start" font-size="13" font-weight="700" fill="#b91c1c">S1</text><line x1="480" y1="230.5" x2="636" y2="94" stroke="#b91c1c" stroke-width="2.4"/><text x="642" y="98" text-anchor="start" font-size="13" font-weight="700" fill="#b91c1c">S2</text>
+</svg></div>
+
+<table>
+    <tr><th></th><th>Movement <strong>along</strong> the curve</th><th><strong>Shift</strong> of the curve</th></tr>
+    <tr><td><strong>Cause</strong></td><td>The good's <strong>own price</strong> changes</td><td>Anything <strong>else</strong> changes</td></tr>
+    <tr><td><strong>More is supplied</strong></td><td><strong>Extension</strong>: the price rises</td><td>Shift to the <strong>right</strong></td></tr>
+    <tr><td><strong>Less is supplied</strong></td><td><strong>Contraction</strong>: the price falls</td><td>Shift to the <strong>left</strong></td></tr>
+</table>
+
+<h2>3. What shifts supply?</h2>
+
+<p>Most of these factors change the <strong>cost</strong> of production. Lower costs shift supply to the right, and higher costs shift it to the left.</p>
+
+<table>
+    <tr><th>Factor</th><th>Example</th><th>Shift</th></tr>
+    <tr><td><strong>Raw materials</strong></td><td>Flour gets dearer</td><td>Bread: <strong>left</strong></td></tr>
+    <tr><td><strong>Wages</strong></td><td>The minimum wage goes up</td><td>Restaurants: <strong>left</strong></td></tr>
+    <tr><td><strong>Technology</strong></td><td>A faster machine</td><td><strong>Right</strong></td></tr>
+    <tr><td><strong>Tax</strong> on producers</td><td>A new tax on each bottle</td><td><strong>Left</strong></td></tr>
+    <tr><td><strong>Subsidy</strong></td><td>The government pays farmers for milk</td><td><strong>Right</strong></td></tr>
+    <tr><td><strong>Weather</strong>, disease</td><td>A drought</td><td>Wheat: <strong>left</strong></td></tr>
+    <tr><td><strong>Number of firms</strong></td><td>Three new makers of scooters</td><td><strong>Right</strong></td></tr>
+    <tr><td><strong>Price of other goods</strong> that the firm could make</td><td>Barley gets dearer, so farmers grow it instead</td><td>Wheat: <strong>left</strong></td></tr>
+</table>
+
+<div class="definition">
+    A <strong>subsidy</strong> is money that the government pays to producers. It <strong>lowers</strong> their costs, so they supply more.
+</div>
+
+<h3>Taxes and subsidies are opposites</h3>
+
+<table>
+    <tr><th>Tax</th><th>Subsidy</th></tr>
+    <tr><td>Producers <strong>pay</strong> the government</td><td>The government <strong>pays</strong> producers</td></tr>
+    <tr><td>Costs go <strong>up</strong></td><td>Costs go <strong>down</strong></td></tr>
+    <tr><td>Supply shifts <strong>left</strong></td><td>Supply shifts <strong>right</strong></td></tr>
+</table>
+
+<h2>4. How fast can supply change?</h2>
+
+<ul>
+    <li>A bakery can make more bread <strong>tomorrow</strong>.</li>
+    <li>An apple farmer needs <strong>years</strong> to grow new trees.</li>
+    <li>A builder needs land, workers and <strong>permission</strong>.</li>
+</ul>
+
+<p>So even if the price rises, supply may take <strong>time</strong> to react. You'll read more about this in the topic on elasticity.</p>
+
+<h2>5. Why supply matters</h2>
+
+<p>Supply isn't only a curve on paper. When a drought cuts the supply of rice, whole countries can go hungry. When a ship blocks an important canal, factories far away run out of parts. Firms try to protect themselves. They keep <strong>stock</strong>, buy from <strong>several</strong> suppliers or buy their own farms and mines. Governments may help with <strong>subsidies</strong> or with training, so that more can be produced at home.</p>
+
+<h2>6. Worked calculations</h2>
+
+<p><em>A sandwich costs £3.20 to make and sells for £4.50. Costs rise by 25%. What is the new profit per sandwich?</em></p>
+
+<div class="answer">
+    <p>New cost: £3.20 × 1.25 = £4.00.</p>
+</div>
+
+<div class="answer">
+    <p>New profit: £4.50 − £4.00 = <strong>£0.50</strong>. Before, it was £1.30. So the shop has much less reason to supply sandwiches.</p>
+</div>
+
+<p><em>The supply of apples falls from 480,000 to 408,000 tonnes. What is the percentage change?</em></p>
+
+<div class="answer">
+    <p>72,000 ÷ 480,000 × 100 = a <strong>15% fall</strong>.</p>
+</div>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 6-mark "analyse" question.</p>
+
+<p><em>A disease has destroyed 30% of a country's coffee plants. Show the effect on the supply of coffee, using a diagram.</em></p>
+
+<div class="answer">
+    <p>The supply curve for coffee shifts to the left, from S1 to S2. The disease has destroyed almost a third of the plants, so farmers can't harvest as much as before. This means that less coffee is supplied at every price. For example, at price P, the quantity supplied falls from Q1 to Q2. This isn't a contraction along the curve, because the cause isn't a change in the price of coffee. It will take several years until new plants are ready, so supply may stay low for some time.</p>
+</div>
+
+<h3>Which way is "less"?</h3>
+
+<p>For <strong>both</strong> curves, right means <strong>more</strong>, and left means <strong>less</strong>. A supply curve that shifts to the left also looks as if it had moved up. Don't let that confuse you. Think of the <strong>quantity</strong> on the bottom axis.</p>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Shifting the curve when the good's <strong>own price</strong> has changed.</li>
+    <li>Saying that a <strong>subsidy</strong> is paid by producers.</li>
+    <li>Writing about consumers' <strong>income</strong> or fashion. These affect demand, not supply.</li>
+    <li>Thinking that a shift "up" means <strong>more</strong> supply. It means less.</li>
+    <li>Mixing up <strong>supply</strong> with the <strong>stock</strong> in a shop.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why the supply curve slopes upwards?</li>
+    <li>Can you draw a supply curve from a table?</li>
+    <li>Can you name six factors that shift supply?</li>
+    <li>Can you compare the effects of a tax and a subsidy?</li>
+    <li>Can you explain why supply sometimes reacts slowly?</li>
+</ul>
+
+</div>
+</body>
+</html>

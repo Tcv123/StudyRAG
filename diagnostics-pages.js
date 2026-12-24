@@ -157,6 +157,8 @@
     'Psychology_OCR|gcse': 'diagnostics/psychology-ocr-gcse-diagnostic.html',
     'Sociology_AQA|gcse': 'diagnostics/sociology-aqa-gcse-diagnostic.html',
     'Sociology_Eduqas|gcse': 'diagnostics/sociology-eduqas-gcse-diagnostic.html',
+    'Economics_AQA|gcse': 'diagnostics/economics-aqa-gcse-diagnostic.html',
+    'Economics_OCR|gcse': 'diagnostics/economics-ocr-gcse-diagnostic.html',
     'Politics_AQA|alevel':           'diagnostics/politics-aqa-alevel-diagnostic.html',
     'Politics_Edexcel|alevel':       'diagnostics/politics-edexcel-alevel-diagnostic.html',
     'Business Studies_Edexcel|alevel': 'diagnostics/business-edexcel-alevel-diagnostic.html',

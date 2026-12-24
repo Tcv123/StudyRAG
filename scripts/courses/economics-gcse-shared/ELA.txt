@@ -1,0 +1,96 @@
+# PED and PES (a o)
+## green
+What does "price elasticity of demand" (PED) measure? | How much demand reacts to a change in price | How much supply reacts to a change in price | How much people earn when the price changes | How much a product costs to make and sell
+What does "price elasticity of supply" (PES) measure? | How much supply reacts to a change in price | How much demand reacts to a change in price | How much profit a firm makes at each price | How much tax a firm pays on each product
+What is the formula for PED? | % change in quantity demanded ÷ % change in price | % change in price ÷ % change in quantity demanded | Price × quantity demanded | Quantity demanded − price
+What is the formula for PES? | % change in quantity supplied ÷ % change in price | % change in price ÷ % change in quantity supplied | Price × quantity supplied | Quantity supplied − price
+What does "elastic" demand mean? | Demand changes by a larger percentage than the price | Demand changes by a smaller percentage than the price | Demand doesn't change when the price changes | Demand always changes by the same as the price
+What does "inelastic" demand mean? | Demand changes by a smaller percentage than the price | Demand changes by a larger percentage than the price | Demand becomes zero when the price changes | Demand always changes by the same as the price
+Which number shows elastic demand? | −2.5 | −0.4 | −0.1 | 0
+Which number shows inelastic demand? | −0.3 | −1.8 | −3.0 | −2.2
+Which good is likely to have inelastic demand? | Salt | A certain brand of crisps | A foreign holiday | A designer jacket
+Which good is likely to have elastic demand? | One brand of chocolate | Electricity | Medicine | Water
+Why is PED usually a negative number? | Price and quantity demanded move in opposite directions | Price and quantity demanded move in the same direction | Consumers always lose money when they buy something | Producers always make a loss when prices are cut
+Why is PES usually a positive number? | Price and quantity supplied move in the same direction | Price and quantity supplied move in opposite directions | Producers always make a profit at every price | Consumers are always happy when prices rise
+Which reason makes demand elastic? | There are many substitutes | There are no substitutes | The good is a necessity | The good is addictive
+Which reason makes demand inelastic? | The good is a necessity | There are many substitutes | The good is a luxury | It takes up most of people's income
+Which reason makes supply elastic? | The firm has a lot of stock | The good takes years to grow | No workers can be found | The factory is already full
+Which reason makes supply inelastic? | Production takes a long time | The firm has spare machines | The firm has a lot of stock | Workers can be found quickly
+How does an inelastic demand curve look? | Steep | Flat | Like a circle | Like a wave
+How does an elastic demand curve look? | Flat | Steep | Vertical | Like a circle
+The price rises by 10%, and demand falls by 5%. What is the PED? | −0.5 | −2 | −5 | −15
+The price rises by 10%, and supply rises by 20%. What is the PES? | 2 | 0.5 | 10 | 30
+## amber
+The price falls by 20%, and demand rises by 30%. What is the PED? | −1.5 | −0.67 | −10 | −50
+A price rises from £10 to £12, and demand falls from 100 to 70. What is the PED? | −1.5 | −0.67 | −15 | −30
+A price rises from £4 to £5, and supply rises from 200 to 220. What is the PES? | 0.4 | 2.5 | 20 | 1.0
+Demand for petrol is inelastic. What happens to a petrol station's revenue if it raises its price? | It rises | It falls | It stays the same | It becomes zero
+Demand for a brand of cola is elastic. What should the firm do to raise its revenue? | Cut the price | Raise the price | Keep the price | Stop selling it
+Demand is elastic, and the price goes up. What happens to revenue? | It falls | It rises | It stays the same | It doubles
+Why do governments put high taxes on cigarettes and petrol? | Demand is inelastic, so the tax brings in a lot of money | Demand is elastic, so the tax brings in a lot of money | Supply is always perfectly elastic for these two goods | Consumers stop buying these goods as soon as they're taxed
+Why is the supply of fresh strawberries inelastic in the short run? | Farmers can't grow more until the next season | Farmers can store them for several years | Farmers can use machines day and night | Farmers can hire more workers in a day
+Why is demand for one brand of bread more elastic than demand for bread as a whole? | People can easily switch to another brand | People can live without eating any brand | One brand is always dearer than all others | One brand takes up a larger part of income
+Why does demand become more elastic over time? | People have time to find substitutes | People forget that the price has risen | People's incomes always fall over time | People need more of the good each year
+Rail companies charge more at 8 a.m. than at 11 a.m. Why? | Demand from commuters in the morning is inelastic | Demand from commuters in the morning is elastic | The supply of trains is higher later in the morning | The cost of running a train is lower in the morning
+Which PED would make a firm most careful about raising its price? | −3.0 | −0.2 | −0.5 | −0.8
+Which firm has the most elastic supply? | A T-shirt printer with spare machines | A farmer who grows olive trees | A builder of nuclear power stations | A painter who sells original works
+How may new technology affect PES? | Firms can react faster, so supply becomes more elastic | Firms react more slowly, so supply becomes less elastic | Firms no longer have to think about the price at all | Firms can't store goods, so supply becomes fixed
+A shop's PED for umbrellas is −0.4. It raises the price by 10%. What happens to the quantity sold? | It falls by 4% | It rises by 4% | It falls by 40% | It falls by 25%
+A product's PED is −2. The price is cut by 5%. What happens to the quantity demanded? | It rises by 10% | It falls by 10% | It rises by 2.5% | It rises by 7%
+A box of matches takes up a tiny part of people's income. What does this suggest about PED? | Demand is inelastic | Demand is elastic | Demand is zero | Demand is unlimited
+Why might a hotel cut its prices in winter? | Demand from tourists is elastic then, so more guests come | Demand from tourists is inelastic then, so more guests come | The supply of rooms becomes much smaller in winter months | The hotel wants fewer guests, so that it can save on energy
+If supply is inelastic and demand rises, what is the main effect? | A large rise in price | A large rise in quantity | A fall in price | No change at all
+If supply is elastic and demand rises, what is the main effect? | A large rise in quantity | A large rise in price | A fall in quantity | No change at all
+## red
+A firm sells 1,000 units at £5. PED is −0.6. It raises the price by 10%. What is its new revenue? | £5,170 | £5,500 | £4,700 | £5,000
+A cinema sells 200 seats at £10. PED is −1.5. It cuts the price by 20%. What is its new revenue? | £2,080 | £2,600 | £1,600 | £2,000
+A price rises by 8%, and revenue stays exactly the same. What can we say about PED? | It is close to −1 | It is close to 0 | It is close to −8 | It is below −3
+A firm's advert makes customers loyal to its brand. What is the effect on PED? | Demand becomes less elastic, so the firm can raise its price | Demand becomes more elastic, so the firm can raise its price | Demand becomes less elastic, so the firm has to cut its price | Demand becomes more elastic, so price has no effect on sales
+Which statement about house prices is best explained by elasticity? | Supply is inelastic, so more demand mainly pushes up prices | Supply is elastic, so more demand mainly pushes up prices | Demand is elastic, so new homes always push up prices | Supply is inelastic, so more demand mainly raises the number built
+A government wants to cut smoking quickly. Why may a tax alone not be enough? | Demand is inelastic, so people cut down only a little | Demand is elastic, so people cut down only a little | Supply is elastic, so people smoke more at any price | Supply is inelastic, so shops refuse to pay the tax
+PED for a train line is −0.7 for commuters and −1.8 for tourists. Which pricing brings the most revenue? | Raise commuter fares and cut tourist fares | Cut commuter fares and raise tourist fares | Raise the fares for both of the groups | Cut the fares for both of the groups
+A rare painting has a PES of 0. What does this mean? | The quantity can't change, whatever the price is | The quantity doubles when the price doubles | The price can't change, whatever people offer | The painting can be copied and sold many times
+A price rises from £20 to £25, and demand falls from 500 to 450. Which statement is correct? | PED is −0.4, so revenue has risen | PED is −2.5, so revenue has fallen | PED is −0.4, so revenue has fallen | PED is −2.5, so revenue has risen
+A producer thinks that raising a price is always right when demand is inelastic. Which point is missing? | Rivals, fairness and long-term reputation also matter | Revenue always falls when the demand is inelastic | Costs always rise when the price of a good goes up | Inelastic demand means that nobody will buy the good
+## w-green
+D | price elasticity of demand | a measure of how much the quantity demanded changes; when the price changes
+D | inelastic supply | when the quantity supplied changes by a smaller percentage; than the price
+S | factors that affect the price elasticity of demand for a good. | substitutes; necessity or luxury; share of income; time; addiction or habit
+P | reason why demand for medicine is inelastic. | it's a necessity without close substitutes; so people buy it even if the price rises
+## w-amber
+N | A coffee shop has five rivals on the same street. The price of coffee beans has risen, and the owner thinks about raising her prices by 15%. ~ the likely effect of the price rise on the shop's revenue. | many substitutes: demand elastic; quantity falls by more than 15%; revenue falls; loyal customers or better quality make it less elastic; rivals' beans dearer too; diagram
+N | Demand for wooden houses has risen suddenly. Trees need 40 years to grow. ~ the effect on the price of wood, using price elasticity of supply. | supply inelastic; can't react quickly; steep S; demand shifts right: large price rise, small quantity rise; stock or imports; substitutes
+P | reason why the supply of bread is more elastic than the supply of apples. | bakers can bake more within hours; but new apple trees take years to grow
+C2 | The price of a game falls from £50 to £40, and sales rise from 600 to 900 a week. Work out the price elasticity of demand. | price: −20%; quantity: +50%; PED = 50 ÷ −20 = −2.5
+## w-red
+E | The government raises the tax on petrol. PED for petrol is −0.2 in the short run and −0.6 in the long run. ~ whether the tax is an effective way to reduce car use. | inelastic: small fall at first; more in long run: electric cars, buses; tax revenue high; hits poor and rural people; alternatives; judgement
+J | A theme park's PED is −1.7 on weekdays in term time and −0.5 in the school holidays. At the moment, a ticket always costs £40. ~ Do you think that the park should charge different prices? | cut on weekdays: revenue rises, fills park; raise in holidays: revenue rises, less crowded; families upset, fairness; costs; judgement
+## practice
+D | elastic demand | when the quantity demanded changes by a larger percentage; than the price
+D | price elasticity of supply | a measure of how much the quantity supplied changes; when the price changes
+D | inelastic demand | when the quantity demanded changes by a smaller percentage; than the price
+S | factors that affect the price elasticity of supply. | time; stock; spare capacity; workers; how easy it is to store the good
+S | goods with inelastic demand. | petrol; salt; medicine; electricity; cigarettes
+S | goods with elastic demand. | a brand of crisps; foreign holidays; branded clothes; cinema tickets
+P | reason why a firm wants to know its PED. | it shows how revenue changes with the price; so the firm can choose the best price
+P | reason why demand for a luxury holiday is elastic. | it isn't a necessity and takes up a large share of income; so people cancel or switch
+P | way in which a firm can make demand for its product less elastic. | build a strong brand or special quality; so customers don't see substitutes
+S | reasons why the supply of new houses is inelastic. | building takes time; land is limited; planning permission; lack of builders
+P | reason why storing goods makes supply more elastic. | the firm can sell from its stock at once; so it reacts quickly to a higher price
+C2 | A price rises by 12%, and the quantity supplied rises by 18%. Work out the PES and say whether supply is elastic. | 18 ÷ 12 = 1.5; elastic
+C2 | The price rises from £8 to £10, and demand falls from 400 to 340. Work out the PED. | price +25%; quantity −15%; PED = −0.6
+C2 | PED is −0.5. The price rises by 20%, and 300 units were sold before. How many are sold now? | demand falls by 10%; 270 units
+N | A bakery sells both ordinary bread and birthday cakes. ~ why the price elasticity of demand for the two products may differ. | bread: necessity, small share of income, but rivals; cakes: luxury, dearer, substitutes; loyal customers; effect on pricing
+N | A maker of face masks has spare machines and a full warehouse. Demand rises by 40%. ~ how the firm can react, using price elasticity of supply. | elastic supply; stock, spare capacity; quantity rises quickly; price rises little; later materials or workers may run short
+E | A football club has loyal fans and a stadium that is always full. ~ the effects of raising ticket prices by 25%. | inelastic, revenue up, better players; fans angry, young or poor fans excluded, long term; TV as substitute; judgement
+E | A country's farmers grow only bananas. PED on the world market is −0.4. ~ the effect of a very good harvest on the farmers' income. | supply shifts right; price falls by more than quantity rises; revenue falls; lower cost per unit; store or diversify; judgement
+J | Two small shops sell the same brand of trainers. One of them wants to start a price war. ~ Do you think that cutting its price is a good idea for the shop? | elastic, same product; more customers; rival follows, lower profit; alternatives: service, loyalty; costs; judgement
+J | The government wants to raise money by taxing either luxury handbags or salt. ~ Do you think that taxing salt is the better choice? | inelastic: reliable revenue, health; necessity, hits poor, small amounts; handbags: elastic, fair, rich; judgement
+## cards
+What is the formula for PED? ~~ % change in quantity demanded ÷ % change in price.
+What is the formula for PES? ~~ % change in quantity supplied ÷ % change in price.
+What does a PED of −0.4 mean? ~~ Demand is inelastic: a 10% price rise cuts demand by 4%.
+What does a PED of −2 mean? ~~ Demand is elastic: a 10% price rise cuts demand by 20%.
+What makes demand inelastic? ~~ Few substitutes, a necessity, a habit, or a small share of income.
+What makes supply elastic? ~~ Stock, spare capacity, quick production and easily found workers.
+What happens to revenue if the price rises and demand is inelastic? ~~ Revenue rises.

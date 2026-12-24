@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 6.2 — Government Spending, Taxation and Fiscal Policy</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.2 Government Spending, Taxation and Fiscal Policy</h1>
+<p class="spec-ref">AQA GCSE Economics (8136) &mdash; Paper 2: How the government manages the economy</p>
+
+<h2>What this topic covers</h2>
+
+<p>The UK government spends well over <strong>£1,000 billion</strong> a year. Where does the money come from, and where does it go? And how can the government use it to steer the economy? This is <strong>fiscal policy</strong>.</p>
+
+<div class="definition">
+    <strong>Fiscal policy</strong> is the use of government <strong>spending</strong> and <strong>taxes</strong> to influence the economy.
+</div>
+
+<h2>1. Where does the money come from?</h2>
+
+<table>
+    <tr><th><strong>Direct</strong> taxes: on income, profit or wealth</th><th><strong>Indirect</strong> taxes: on spending</th></tr>
+    <tr><td><strong>Income tax</strong>: on wages, rent and interest</td><td><strong>VAT</strong>: 20% on most goods and services</td></tr>
+    <tr><td><strong>National Insurance</strong>: on wages</td><td><strong>Fuel</strong> duty</td></tr>
+    <tr><td><strong>Corporation tax</strong>: on companies' profits</td><td><strong>Alcohol</strong> and tobacco duty</td></tr>
+    <tr><td><strong>Inheritance tax</strong>: on what people leave behind</td><td><strong>Tariffs</strong> on some imports</td></tr>
+</table>
+
+<p>The largest sources in the UK are <strong>income tax</strong>, <strong>National Insurance</strong> and <strong>VAT</strong>.</p>
+
+<div class="definition">
+    A <strong>progressive</strong> tax takes a larger <strong>percentage</strong> from higher incomes, such as income tax. A <strong>regressive</strong> tax takes a larger percentage from lower incomes, such as VAT.
+</div>
+
+<h2>2. Where does the money go?</h2>
+
+<table>
+    <tr><th>Area</th><th>Examples</th></tr>
+    <tr><td><strong>Social protection</strong></td><td>State pension, benefits, the <strong>largest</strong> area</td></tr>
+    <tr><td><strong>Health</strong></td><td>NHS hospitals, GPs</td></tr>
+    <tr><td><strong>Education</strong></td><td>Schools, colleges</td></tr>
+    <tr><td><strong>Defence</strong> and police</td><td>Army, security</td></tr>
+    <tr><td><strong>Transport</strong></td><td>Roads, railways</td></tr>
+    <tr><td><strong>Interest</strong> on debt</td><td>Payments to lenders</td></tr>
+</table>
+
+<p>Every pound can be spent only <strong>once</strong>. More money for defence may mean less for schools. That's the <strong>opportunity cost</strong>.</p>
+
+<h2>3. The budget</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Three budget positions" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="eg_bud" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Surplus</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Revenue is more</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">than spending</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Balanced</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Revenue equals</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">spending</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Deficit</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Spending is more</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">than revenue</text>
+</svg></div>
+
+<table>
+    <tr><th></th><th>Meaning</th><th>What follows?</th></tr>
+    <tr><td><strong>Deficit</strong></td><td>Spending is <strong>higher</strong> than revenue</td><td>The government must <strong>borrow</strong></td></tr>
+    <tr><td><strong>Balanced</strong></td><td>Both are <strong>equal</strong></td><td>No new debt</td></tr>
+    <tr><td><strong>Surplus</strong></td><td>Revenue is <strong>higher</strong> than spending</td><td>Debt can be <strong>paid back</strong></td></tr>
+</table>
+
+<div class="exam-tip">The <strong>deficit</strong> is for one year. The <strong>national debt</strong> is everything the government still <strong>owes</strong> from all years.</div>
+
+<p><em>Revenue is £1,095 billion, and spending is £1,215 billion.</em></p>
+
+<div class="answer">
+    <p>£1,095 billion − £1,215 billion = −£120 billion, a <strong>deficit</strong> of £120 billion.</p>
+</div>
+
+<h3>Tax calculations</h3>
+
+<p><em>Income tax is 20% above £12,570. What does a person who earns £42,570 pay?</em></p>
+
+<div class="answer">
+    <p>£42,570 − £12,570 = £30,000. 20% of £30,000 = <strong>£6,000</strong>.</p>
+</div>
+
+<p><em>Boots cost £96 including 20% VAT. What do they cost without VAT?</em></p>
+
+<div class="answer">
+    <p>£96 is 120% of the price. £96 ÷ 1.2 = <strong>£80</strong>. The VAT is £16.</p>
+</div>
+
+<p><em>A deficit falls from £150 billion to £117 billion. By how much is that in per cent?</em></p>
+
+<div class="answer">
+    <p>−33 ÷ 150 × 100 = <strong>−22%</strong>. But the national debt still <strong>rises</strong>, by £117 billion.</p>
+</div>
+
+<h2>4. How does fiscal policy work?</h2>
+
+<table>
+    <tr><th></th><th>To raise demand</th><th>To lower demand</th></tr>
+    <tr><td><strong>When?</strong></td><td><strong>Recession</strong>, high unemployment</td><td><strong>Boom</strong>, high inflation</td></tr>
+    <tr><td><strong>Spending</strong></td><td><strong>More</strong></td><td><strong>Less</strong></td></tr>
+    <tr><td><strong>Taxes</strong></td><td><strong>Lower</strong></td><td><strong>Higher</strong></td></tr>
+    <tr><td><strong>Effect</strong></td><td>Growth and jobs <strong>rise</strong></td><td>Inflation <strong>falls</strong></td></tr>
+    <tr><td><strong>Price</strong></td><td>More debt, perhaps <strong>inflation</strong></td><td>Slower growth, fewer <strong>jobs</strong></td></tr>
+</table>
+
+<p><strong>An example in steps:</strong> the government builds a railway → building firms employ workers → they spend their wages in local shops → the shops employ more people. So the total effect may be <strong>larger</strong> than the money that the government spent.</p>
+
+<h3>Other aims</h3>
+
+<ul>
+    <li><strong>Redistribution</strong>: progressive taxes pay for benefits and free services.</li>
+    <li><strong>Changing behaviour</strong>: taxes on tobacco or sugar.</li>
+    <li><strong>Long-term growth</strong>: spending on education and transport.</li>
+</ul>
+
+<h2>5. Strengths and weaknesses</h2>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Can create jobs <strong>directly</strong></td><td>Large projects take <strong>years</strong> to plan</td></tr>
+    <tr><td>Can help a certain <strong>region</strong> or group</td><td>Rising <strong>debt</strong>, so interest must be paid</td></tr>
+    <tr><td>Works even if firms and families don't want to <strong>borrow</strong></td><td>People may <strong>save</strong> a tax cut or buy imports</td></tr>
+    <tr><td>Can reduce <strong>inequality</strong></td><td>High taxes may weaken <strong>incentives</strong></td></tr>
+</table>
+
+<p>In a recession, tax revenue falls and benefits rise <strong>automatically</strong>. So there's a deficit even if the government does <strong>nothing</strong> new.</p>
+
+<h3>A tax rise or a spending cut?</h3>
+
+<p>A government that wants to reduce its deficit has a hard choice. Higher taxes take money from families and firms. Lower spending means fewer nurses, teachers or repairs. <strong>Both</strong> reduce demand. If demand falls too far, tax revenue may drop as well.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 15-mark question that asks for your view.</p>
+
+<p><em>A government needs an extra £10 billion for hospitals. It can raise VAT or the higher rates of income tax. Do you think that it should raise income tax?</em></p>
+
+<div class="answer">
+    <p>The higher rates of income tax are paid only by people with high incomes. So the tax is progressive, and poor families don't lose anything. That seems fair, because the better-off can afford it more easily. But if rates become too high, some people may work less or move abroad, and revenue would be lower than planned. VAT is paid by everybody and is harder to avoid, so the revenue is more certain. However, it raises prices and takes a larger part of poor families' income, since they spend nearly everything they earn. On balance, I'd raise income tax, because the burden should be carried by people who can afford it. But the rise should be small, so that incentives aren't damaged.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>fiscal</strong> policy (government, taxes) and <strong>monetary</strong> policy (Bank of England, interest rates).</li>
+    <li>Mixing up a <strong>budget</strong> deficit and a <strong>trade</strong> deficit.</li>
+    <li>Working out VAT as 20% of the price that already <strong>includes</strong> it.</li>
+    <li>Forgetting <strong>where</strong> the money for higher spending comes from.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name three direct and three indirect taxes?</li>
+    <li>Can you name the largest areas of spending?</li>
+    <li>Can you explain the difference between deficit and debt?</li>
+    <li>Can you choose the right policy for a recession and for a boom?</li>
+    <li>Can you give two strengths and two weaknesses?</li>
+</ul>
+
+</div>
+</body>
+</html>

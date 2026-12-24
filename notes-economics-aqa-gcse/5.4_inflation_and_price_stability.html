@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.4 — Inflation and Price Stability</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.4 Inflation and Price Stability</h1>
+<p class="spec-ref">AQA GCSE Economics (8136) &mdash; Paper 2: Government objectives</p>
+
+<h2>What this topic covers</h2>
+
+<p>In 1990, a pint of milk cost about 30p in the UK. Today, it costs much more. This is <strong>inflation</strong>. This topic explains how it's measured, what causes it, who wins and who loses, and how to fight it.</p>
+
+<h2>1. What is inflation?</h2>
+
+<div class="definition">
+    <strong>Inflation</strong> is a <strong>general</strong> rise in prices over time. So the same amount of money buys <strong>less</strong>.
+</div>
+
+<p>If only the price of cinema tickets rises, that isn't inflation. <strong>Most</strong> prices must rise.</p>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Inflation</strong></td><td>Prices rise</td></tr>
+    <tr><td><strong>Lower</strong> inflation</td><td>Prices <strong>still</strong> rise, but more slowly</td></tr>
+    <tr><td><strong>Deflation</strong></td><td>Prices <strong>fall</strong></td></tr>
+    <tr><td><strong>Price stability</strong></td><td>Prices rise only slowly, UK target <strong>2%</strong></td></tr>
+</table>
+
+<div class="exam-tip">If inflation falls from 8% to 3%, prices <strong>don't</strong> fall. They rise by 3% instead of 8%.</div>
+
+<h2>2. How is it measured?</h2>
+
+<p>The <strong>Consumer Prices Index (CPI)</strong> follows the prices of a <strong>basket</strong> of about 700 goods and services.</p>
+
+<ol>
+    <li>A survey shows what an average family <strong>buys</strong>.</li>
+    <li>Each item gets a <strong>weight</strong>. Food counts more than haircuts, because people spend more on it.</li>
+    <li>Prices are <strong>collected</strong> every month in shops and online.</li>
+    <li>The average change is shown as an <strong>index</strong>. The base year is <strong>100</strong>.</li>
+</ol>
+
+<h3>Calculating inflation</h3>
+
+<p><strong>Inflation = change in the index ÷ old index × 100</strong></p>
+
+<p><em>The CPI rises from 120 to 126.</em></p>
+
+<div class="answer">
+    <p>126 − 120 = 6. 6 ÷ 120 × 100 = <strong>5%</strong>. Not 6%!</p>
+</div>
+
+<h3>With weights</h3>
+
+<p><em>Food (weight 0.3) rises by 8%, housing (0.4) by 5% and the rest (0.3) by 2%.</em></p>
+
+<div class="answer">
+    <p>0.3 × 8 + 0.4 × 5 + 0.3 × 2 = 2.4 + 2.0 + 0.6 = <strong>5%</strong>.</p>
+</div>
+
+<h3>Is the CPI perfect?</h3>
+
+<p>No. Your <strong>own</strong> basket may look different. A pensioner spends more on heating, and a student spends more on rent. New products and better quality are hard to include.</p>
+
+<h2>3. Nominal and real values</h2>
+
+<div class="definition">
+    <strong>Nominal</strong> means in money terms. <strong>Real</strong> means adjusted for inflation, so it shows what you can <strong>buy</strong>.
+</div>
+
+<p><strong>Real change ≈ nominal change − inflation</strong></p>
+
+<p><em>Your wage rises by 2%, but prices rise by 5%.</em></p>
+
+<div class="answer">
+    <p>2% − 5% = −3%. You have more pounds, but you can buy about <strong>3% less</strong>.</p>
+</div>
+
+<p><em>A salary is £25,000, and inflation is 6%. What salary keeps its real value?</em></p>
+
+<div class="answer">
+    <p>£25,000 × 1.06 = <strong>£26,500</strong>.</p>
+</div>
+
+<p><em>Prices rise by 10% one year and by 10% the next. How much have they risen altogether?</em></p>
+
+<div class="answer">
+    <p>£100 → £110 → £121. That's <strong>21%</strong>, not 20%.</p>
+</div>
+
+<h2>4. What causes inflation?</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Two causes of inflation" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="eg_inf" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="333" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="176.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Demand-pull</text><text x="176.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Too much spending</text><text x="176.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">for the goods available</text><rect x="357" y="10" width="333" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="523.5" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Cost-push</text><text x="523.5" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Higher costs, such as</text><text x="523.5" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">energy or wages</text>
+</svg></div>
+
+<table>
+    <tr><th></th><th>Demand-pull</th><th>Cost-push</th></tr>
+    <tr><td><strong>What happens?</strong></td><td>Total demand rises <strong>faster</strong> than output</td><td>Firms' <strong>costs</strong> rise</td></tr>
+    <tr><td><strong>Causes</strong></td><td>Tax cuts, low interest rates, more government spending, a boom</td><td>Oil, gas, <strong>wages</strong>, imports, weak pound</td></tr>
+    <tr><td><strong>Sign</strong></td><td>Factories are busy, few people unemployed</td><td>Output may <strong>fall</strong></td></tr>
+</table>
+
+<h3>The wage-price spiral</h3>
+
+<p>Prices rise → workers ask for more <strong>pay</strong> → firms' costs rise → prices rise again. If people <strong>expect</strong> inflation, it's hard to stop.</p>
+
+<h2>5. Who is affected?</h2>
+
+<table>
+    <tr><th>Group</th><th>Effect</th></tr>
+    <tr><td><strong>Consumers</strong></td><td>Real income falls if <strong>wages</strong> rise more slowly than prices</td></tr>
+    <tr><td><strong>Poor</strong> families</td><td>Hit hard if <strong>food</strong> and energy become dearer</td></tr>
+    <tr><td><strong>Savers</strong></td><td>Lose if interest is <strong>lower</strong> than inflation</td></tr>
+    <tr><td><strong>Borrowers</strong></td><td>May <strong>gain</strong>, because their debt loses real value</td></tr>
+    <tr><td><strong>Pensioners</strong></td><td>Lose if their pension is <strong>fixed</strong></td></tr>
+    <tr><td><strong>Producers</strong></td><td>Higher costs, new price lists, <strong>uncertainty</strong>, less investment</td></tr>
+    <tr><td><strong>Exporters</strong></td><td>Their goods become <strong>dearer</strong> than those of foreign rivals</td></tr>
+    <tr><td><strong>Government</strong></td><td>Higher wages and <strong>benefits</strong> to pay, but more tax revenue</td></tr>
+</table>
+
+<h2>6. What can be done?</h2>
+
+<table>
+    <tr><th>Policy</th><th>How does it work?</th><th>Weakness</th></tr>
+    <tr><td><strong>Higher interest rates</strong></td><td>Loans are dearer, saving pays, <strong>demand</strong> falls</td><td>Slows <strong>growth</strong>, takes 1–2 years</td></tr>
+    <tr><td><strong>Higher taxes</strong>, less spending</td><td>People have less to <strong>spend</strong></td><td><strong>Unpopular</strong>, may cost jobs</td></tr>
+    <tr><td><strong>Supply-side</strong> policies</td><td>Firms can produce more <strong>cheaply</strong></td><td>Works only in the <strong>long</strong> run</td></tr>
+</table>
+
+<p>Interest rates work well against <strong>demand-pull</strong> inflation. They can't make gas or wheat <strong>cheaper</strong>. So they're weaker against cost-push inflation, although they can stop a wage-price spiral.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 9-mark "assess" question.</p>
+
+<p><em>Inflation has reached 8%. The Bank of England raises interest rates from 2% to 5%. What are the effects of this decision?</em></p>
+
+<div class="answer">
+    <p>Higher interest rates make loans more expensive. Families with a mortgage have less to spend, and firms put off investment. Saving becomes more attractive. So total demand falls, and firms can't raise their prices as easily. Inflation should come down. But the policy has a price: if firms sell less, some workers will lose their jobs, and growth will slow. Also, if inflation is caused by dear energy, a higher interest rate doesn't remove the cause. I think the decision is right if inflation comes from high demand. If it comes from costs, a smaller step would be better, to avoid a recession.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Subtracting two index values and calling the result a <strong>percentage</strong>.</li>
+    <li>Thinking that prices fall when the inflation rate <strong>falls</strong>.</li>
+    <li>Forgetting that some people <strong>gain</strong> from inflation.</li>
+    <li>Mixing up demand-pull and cost-push. Ask: did it start with <strong>buyers</strong> or with <strong>costs</strong>?</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain how the CPI is worked out?</li>
+    <li>Can you calculate inflation from an index and with weights?</li>
+    <li>Can you tell real from nominal values?</li>
+    <li>Can you explain the two causes with examples?</li>
+    <li>Can you say who wins, who loses and what the Bank of England can do?</li>
+</ul>
+
+</div>
+</body>
+</html>

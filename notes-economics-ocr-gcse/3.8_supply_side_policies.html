@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.8 — Supply-Side Policies</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.8 Supply-Side Policies</h1>
+<p class="spec-ref">OCR GCSE Economics (J205) &mdash; Component 02: Economic objectives and the role of government</p>
+
+<h2>What this topic covers</h2>
+
+<p>Fiscal and monetary policy mainly change how much people <strong>spend</strong>. Supply-side policies start at the other end. They ask how firms and workers can <strong>produce</strong> more and better. This topic explains the most important ones, with their strengths and weaknesses.</p>
+
+<h2>1. What are supply-side policies?</h2>
+
+<div class="definition">
+    <strong>Supply-side policies</strong> are measures that raise <strong>productivity</strong> and the amount an economy is <strong>able</strong> to produce.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Examples of supply-side policies" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="eg_ssp" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="89.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Skills</text><text x="89.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Education and</text><text x="89.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">training</text><rect x="183.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="263.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Incentives</text><text x="263.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Lower taxes on</text><text x="263.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">work and profit</text><rect x="357" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="436.75" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Free markets</text><text x="436.75" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Privatisation,</text><text x="436.75" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">deregulation</text><rect x="530.5" y="10" width="159.5" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="610.25" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Labour market</text><text x="610.25" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Trade union</text><text x="610.25" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">reform</text>
+</svg></div>
+
+<p>On a production possibility curve, they shift the curve <strong>outwards</strong>.</p>
+
+<table>
+    <tr><th></th><th>Demand-side (fiscal, monetary)</th><th>Supply-side</th></tr>
+    <tr><td><strong>Aim</strong></td><td>Change total <strong>spending</strong></td><td>Raise <strong>capacity</strong> to produce</td></tr>
+    <tr><td><strong>Speed</strong></td><td>Months to 2 years</td><td>Often <strong>many years</strong></td></tr>
+    <tr><td><strong>Inflation</strong></td><td>Growth may push prices <strong>up</strong></td><td>Growth <strong>without</strong> higher prices</td></tr>
+    <tr><td><strong>Best against</strong></td><td>A <strong>recession</strong></td><td><strong>Structural</strong> problems</td></tr>
+</table>
+
+<h2>2. The most important policies</h2>
+
+<h3>1 Education and training</h3>
+
+<p>Better schools, universities and <strong>apprenticeships</strong> give workers skills.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Higher <strong>productivity</strong> and wages</td><td><strong>Expensive</strong></td></tr>
+    <tr><td>Fights <strong>structural</strong> unemployment</td><td>A child who starts school today works in <strong>15 years</strong></td></tr>
+    <tr><td>Gives poor children better <strong>chances</strong></td><td>Trained people may move <strong>abroad</strong></td></tr>
+</table>
+
+<h3>2 Lower taxes</h3>
+
+<ul>
+    <li>Lower <strong>income tax</strong>: work is worth more, so more people want to work, or work longer.</li>
+    <li>Lower <strong>corporation tax</strong>: firms keep more profit and can <strong>invest</strong>. Foreign firms are attracted.</li>
+</ul>
+
+<p><strong>But:</strong> the state loses <strong>revenue</strong>. Rich people often gain most. Firms may give the money to <strong>shareholders</strong> instead of investing it.</p>
+
+<h3>3 Trade union reform</h3>
+
+<p>Laws can limit the power of unions, for example by requiring a <strong>vote</strong> before a strike. In the UK, this happened mainly in the 1980s.</p>
+
+<p><strong>For:</strong> fewer strikes, and wages that follow productivity. <strong>Against:</strong> workers may get lower <strong>pay</strong> and worse conditions.</p>
+
+<h3>4 Privatisation</h3>
+
+<div class="definition">
+    <strong>Privatisation</strong> means selling <strong>state-owned</strong> firms to private owners.
+</div>
+
+<p><strong>UK examples:</strong> BT, British Gas, British Airways, water companies and the Royal Mail.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Owners want <strong>profit</strong>, so costs are cut</td><td>A state monopoly may become a <strong>private</strong> monopoly</td></tr>
+    <tr><td>Perhaps more <strong>competition</strong> and new ideas</td><td>Services that make a <strong>loss</strong> may be closed</td></tr>
+    <tr><td>The state <strong>earns</strong> money from the sale</td><td>Jobs may be <strong>lost</strong></td></tr>
+</table>
+
+<p>So a privatised firm needs either <strong>competitors</strong> or a strict <strong>regulator</strong>.</p>
+
+<h3>5 Deregulation</h3>
+
+<div class="definition">
+    <strong>Deregulation</strong> means <strong>removing</strong> rules that make life harder for firms.
+</div>
+
+<p><strong>Example:</strong> since bus and air travel were opened to more firms, many low-cost airlines have started, and fares have fallen.</p>
+
+<p><strong>Danger:</strong> some rules protect workers, customers or the environment. Before the financial crisis of <strong>2008</strong>, banks were controlled too loosely and took huge risks.</p>
+
+<h3>6 Infrastructure and research</h3>
+
+<p>New roads, railways, power lines and fast <strong>internet</strong> lower firms' costs. Money for research leads to new products. Both have large <strong>positive externalities</strong>, so private firms alone would do too little.</p>
+
+<h3>7 Help for parents and benefit changes</h3>
+
+<p>If the state helps to pay for <strong>childcare</strong>, more parents can work. Some governments also change <strong>benefits</strong>, so that working always pays more than not working. The danger is that people who <strong>can't</strong> work become poorer.</p>
+
+<h2>3. How do they help to reach the objectives?</h2>
+
+<table>
+    <tr><th>Objective</th><th>Effect</th></tr>
+    <tr><td><strong>Growth</strong></td><td>More can be <strong>produced</strong></td></tr>
+    <tr><td><strong>Employment</strong></td><td>Skills <strong>fit</strong> the jobs, new firms start</td></tr>
+    <tr><td><strong>Price stability</strong></td><td><strong>Costs</strong> fall, so prices rise more slowly</td></tr>
+    <tr><td><strong>Balance of payments</strong></td><td>Better, cheaper goods → more <strong>exports</strong></td></tr>
+</table>
+
+<p>This is their great advantage: they can improve <strong>several</strong> objectives at once and avoid the conflict between growth and inflation.</p>
+
+<h3>A worked calculation</h3>
+
+<p><em>A factory with 80 workers makes 9,600 units a week. After training, it makes 11,040. How has productivity changed?</em></p>
+
+<div class="answer">
+    <p>Before: 9,600 ÷ 80 = 120 units per worker. After: 11,040 ÷ 80 = 138. That's 18 more, or <strong>15%</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>If wages stay the same, each unit now costs <strong>less</strong> to make.</p>
+</div>
+
+<h2>4. When don't they help?</h2>
+
+<p>In a deep recession, factories stand empty because nobody <strong>buys</strong>. Being able to produce even more doesn't solve this. Then you need policies that raise <strong>demand</strong>. In the long run, a country needs <strong>both</strong>.</p>
+
+<div class="exam-tip">In evaluation questions, always mention <strong>time</strong> and <strong>opportunity cost</strong>. Then say who gains and who loses.</div>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 6-mark "evaluate" question.</p>
+
+<p><em>A government wants to make it easier for firms to start by removing many rules, for example on safety and working hours. Assess this policy.</em></p>
+
+<div class="answer">
+    <p>Rules cost firms time and money. If there are fewer of them, more people will start a business. More competition can lower prices, and new firms create jobs. This could make the economy grow. But safety rules exist for a reason. Without them, there might be more accidents, and people who work very long hours become ill. These costs are paid by the workers and the health service, so they're external costs. It depends on which rules are removed. It makes sense to cut unnecessary forms, but rules that protect people's health should stay. So I'd support the policy only in part.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>privatisation</strong> and deregulation.</li>
+    <li>Saying that supply-side policies work <strong>immediately</strong>.</li>
+    <li>Calling every tax cut "supply-side". Explain the link to <strong>work</strong> or investment.</li>
+    <li>Seeing only the <strong>firms'</strong> view. What about workers and customers?</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you define supply-side policies and give six examples?</li>
+    <li>Can you explain how they differ from fiscal and monetary policy?</li>
+    <li>Can you give a strength and a weakness of privatisation?</li>
+    <li>Can you explain how they affect inflation and trade?</li>
+    <li>Can you say when they don't help?</li>
+</ul>
+
+</div>
+</body>
+</html>

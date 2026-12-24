@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 1.2 — Making Choices and Opportunity Cost</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Making Choices and Opportunity Cost</h1>
+<p class="spec-ref">OCR GCSE Economics (J205) &mdash; Component 01: Introduction to economics</p>
+
+<h2>What this topic covers</h2>
+
+<p>We can't have everything. This simple fact is the starting point of economics. In this topic, you'll learn why we have to <strong>choose</strong> and how economists think about the <strong>cost</strong> of a choice.</p>
+
+<h2>1. The basic economic problem</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The basic economic problem" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="eg_prob" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Unlimited wants</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">We always</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">want more</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Scarce resources</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">There is not</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">enough</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_prob)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="438.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Choice</text><text x="438.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">What, how and</text><text x="438.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">for whom?</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_prob)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Opportunity cost</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">The next best</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">thing given up</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_prob)"/>
+</svg></div>
+
+<div class="definition">
+    The <strong>basic economic problem</strong> is that people's wants are <strong>unlimited</strong>, but the resources to meet them are <strong>scarce</strong>.
+</div>
+
+<div class="definition">
+    <strong>Scarcity</strong> means that there aren't enough resources to produce everything that people want.
+</div>
+
+<p>Even rich people and rich countries face scarcity. Nobody has more than 24 hours in a day.</p>
+
+<h2>2. Three questions</h2>
+
+<p>Every economy has to decide how to use its resources. This is called the <strong>allocation of resources</strong>.</p>
+
+<table>
+    <tr><th>Question</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>What</strong> to produce?</td><td>Which goods and services, and how many</td><td>More homes or more offices?</td></tr>
+    <tr><td><strong>How</strong> to produce?</td><td>Which <strong>combination</strong> of factors</td><td>Robots or workers?</td></tr>
+    <tr><td><strong>For whom</strong> to produce?</td><td>Who <strong>gets</strong> the goods</td><td>Only those who can pay, or everyone?</td></tr>
+</table>
+
+<p>In a <strong>market</strong> economy, consumers and producers decide most of this. The <strong>government</strong> decides some of it, for example by paying for schools.</p>
+
+<h2>3. Opportunity cost</h2>
+
+<div class="definition">
+    <strong>Opportunity cost</strong> is the <strong>next best alternative</strong> that is given up when a choice is made.
+</div>
+
+<p><strong>Example:</strong> Sam would most like a phone, then a bike, then a guitar. He can afford only one thing and buys the phone. The opportunity cost is the <strong>bike</strong>. It isn't the bike <strong>and</strong> the guitar, because he could have had only one of them.</p>
+
+<h3>Everyone has opportunity costs</h3>
+
+<table>
+    <tr><th>Who?</th><th>Choice</th><th>Opportunity cost</th></tr>
+    <tr><td><strong>Consumer</strong></td><td>Goes to a concert</td><td>A new pair of jeans</td></tr>
+    <tr><td><strong>Producer</strong></td><td>Uses a factory for tablets</td><td>The phones that it could have made</td></tr>
+    <tr><td><strong>Government</strong></td><td>Builds a hospital</td><td>A new motorway</td></tr>
+    <tr><td><strong>Student</strong></td><td>Stays at school after 16</td><td>The <strong>wages</strong> from a job</td></tr>
+</table>
+
+<p><strong>Free</strong> things have an opportunity cost too. A free concert takes <strong>time</strong> that you could use in another way.</p>
+
+<div class="exam-tip">Always name a <strong>real alternative</strong> from the case. "The money" is never the opportunity cost.</div>
+
+<h2>4. Costs and benefits</h2>
+
+<p>A good decision <strong>compares</strong> what you gain and what you give up.</p>
+
+<p><em>Should a town build an airport?</em></p>
+
+<table>
+    <tr><th>Benefits</th><th>Costs</th></tr>
+    <tr><td><strong>Jobs</strong></td><td><strong>Noise</strong> and pollution</td></tr>
+    <tr><td>More <strong>tourists</strong> and trade</td><td>Homes and fields are <strong>lost</strong></td></tr>
+    <tr><td>Faster <strong>travel</strong></td><td>The money can't be spent on <strong>schools</strong></td></tr>
+</table>
+
+<p>Ask yourself:</p>
+
+<ol>
+    <li><strong>Who</strong> gains, and who loses?</li>
+    <li>What happens in the <strong>short</strong> term and in the <strong>long</strong> term?</li>
+    <li>What else could be done with the same <strong>resources</strong>?</li>
+</ol>
+
+<p>People may give a different answer, because they have different <strong>values</strong>. This is why economic choices are often also <strong>moral</strong> choices. Some shoppers pay more for Fairtrade coffee, because they want farmers to earn enough.</p>
+
+<h2>5. Sustainability</h2>
+
+<div class="definition">
+    <strong>Sustainability</strong> means meeting today's needs without making it harder for <strong>future generations</strong> to meet theirs.
+</div>
+
+<table>
+    <tr><th>Renewable resources</th><th>Non-renewable resources</th></tr>
+    <tr><td>Can be <strong>replaced</strong> by nature: wind, sun, trees that are replanted</td><td>Will <strong>run out</strong>: oil, coal, gas</td></tr>
+</table>
+
+<p>Using a lot now may bring income <strong>today</strong> but leave less for <strong>tomorrow</strong>. A village that catches all its fish this year has no fish next year. So sustainability is a question of opportunity cost <strong>over time</strong>.</p>
+
+<p><strong>What can be done?</strong></p>
+
+<ul>
+    <li>Consumers can <strong>repair</strong>, reuse and recycle.</li>
+    <li>Producers can use <strong>cleaner</strong> technology.</li>
+    <li>Governments can use <strong>taxes</strong>, laws and limits.</li>
+</ul>
+
+<h2>6. Worked calculations</h2>
+
+<p><em>Ana can work for 6 hours on Saturday at £11.50 an hour. She goes to a festival instead. The ticket costs £45. What does the day cost her?</em></p>
+
+<div class="answer">
+    <p>Pay that she gives up: 6 × £11.50 = £69.</p>
+</div>
+
+<div class="answer">
+    <p>Total: £69 + £45 = <strong>£114</strong>.</p>
+</div>
+
+<p><em>A lake has 60,000 fish. People catch 9,000 a year, and 6,000 are born. When will there be none left?</em></p>
+
+<div class="answer">
+    <p>The number falls by 9,000 − 6,000 = 3,000 a year. 60,000 ÷ 3,000 = <strong>20 years</strong>.</p>
+</div>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 6-mark "evaluate" question.</p>
+
+<p><em>A school receives £100,000. It can employ two teachers for a year or buy new computers. Should it employ the teachers?</em></p>
+
+<div class="answer">
+    <p>Two more teachers would mean smaller classes. Pupils would get more help, so their results could improve. This is a benefit for pupils who are behind. But the money lasts for only one year. After that, the school couldn't pay the teachers any more. Computers would last for several years, and pupils would learn skills that employers want. The opportunity cost of employing the teachers is therefore several years of better equipment. On the other hand, computers go out of date and don't help if teachers aren't trained to use them. In my view, the school should buy the computers if its old ones no longer work. If it already has enough, the teachers would bring the greater benefit.</p>
+</div>
+
+<p>Notice how the answer uses <strong>opportunity cost</strong>, looks at the <strong>time</strong> and makes the decision <strong>depend</strong> on something.</p>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Writing that the opportunity cost is the <strong>price</strong>.</li>
+    <li>Adding up <strong>all</strong> the alternatives.</li>
+    <li>Mixing up <strong>scarcity</strong> (always there) and a <strong>shortage</strong> (at a certain price, demand is higher than supply).</li>
+    <li>Giving only the benefits of the choice that you <strong>prefer</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the basic economic problem?</li>
+    <li>Can you name the three questions, with an example of each?</li>
+    <li>Can you define opportunity cost and apply it to a consumer, a producer and the government?</li>
+    <li>Can you compare the costs and benefits of a decision?</li>
+    <li>Can you explain what makes a choice sustainable?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+# Production, productivity, economies and diseconomies of scale (a o)
+## green
+What is "production"? | The total output of goods and services | The output of each worker or machine | The money that a firm gets from its sales | The number of workers in a factory
+What is "productivity"? | Output for each unit of input, such as per worker | The total output of a firm in one year | The profit that a firm makes on each unit | The number of products that a firm sells
+How do you work out labour productivity? | Output ÷ number of workers | Output × number of workers | Number of workers ÷ output | Output − number of workers
+Ten workers make 200 chairs a week. What is productivity? | 20 chairs per worker | 10 chairs per worker | 190 chairs per worker | 2,000 chairs per worker
+Which of these can increase productivity? | Better training | Older machines | Less motivation | More sick days
+What are "economies of scale"? | Average cost falls as output grows | Average cost rises as output grows | Total cost falls to zero as output grows | Revenue falls as the firm gets larger
+What are "diseconomies of scale"? | Average cost rises because a firm has become too large | Average cost falls because a firm has become larger | A firm loses customers because its price is too high | A firm saves money by buying large amounts
+What is a "purchasing" economy of scale? | A discount for buying large amounts | A lower interest rate on a bank loan | A faster machine for a large factory | A specialist manager for each task
+What is a "financial" economy of scale? | Large firms can borrow at lower interest rates | Large firms can buy materials at a discount | Large firms can use bigger machines | Large firms can sell many products
+What is a "technical" economy of scale? | Large firms can use better, larger machines | Large firms can borrow money more cheaply | Large firms can employ an expert in law | Large firms can buy sugar at a discount
+What is a "managerial" economy of scale? | Large firms can employ specialist managers | Large firms can pay lower interest on loans | Large firms can use larger lorries | Large firms can sell in more than one country
+What is a "risk-bearing" economy of scale? | Large firms can spread risk over many products | Large firms can buy raw materials in bulk | Large firms can use computers and robots | Large firms can pay their managers less
+Which of these is a cause of diseconomies of scale? | Poor communication | Bulk buying | Better machines | Cheaper loans
+What does "output" mean? | The amount that is produced | The number of workers | The price of a product | The cost of materials
+What is an "input"? | A resource that is used in production | A product that leaves a factory | A customer who enters a shop | A price that a buyer offers
+Who can invest in training to raise productivity? | Firms and the government | Only pensioners | Only consumers | Nobody
+What does "motivation" mean? | The wish to work well | The speed of a machine | The cost of a worker | The size of a firm
+Which gives a benefit of higher productivity? | Lower average cost | Higher average cost | Less output per hour | More waste
+What is "mass production"? | Making large numbers of the same product | Making one product at a time by hand | Making products only for the church | Making products that are very heavy
+What does "expansion" of a firm mean? | The firm grows | The firm closes | The firm moves | The firm changes its name
+## amber
+Output rises from 500 to 600, but the number of workers rises from 10 to 15. What happens to productivity? | It falls from 50 to 40 | It rises from 50 to 60 | It rises from 40 to 50 | It stays at 50
+Output stays at 800, and the number of workers falls from 40 to 32. What happens to productivity? | It rises from 20 to 25 | It falls from 25 to 20 | It stays at 20 | It rises from 32 to 40
+Can production rise while productivity falls? | Yes, if many more workers produce a little more | Yes, if the same workers produce much more | No, because the two always move together | No, because they mean exactly the same
+How does a new machine raise labour productivity? | Each worker can make more in the same time | Each worker has to work for more hours | The firm has to employ many more workers | The firm sells its products at a higher price
+How can higher productivity lead to higher wages? | Firms earn more per worker and can afford to pay more | Firms earn less per worker and have to pay less | Workers are needed less, so they ask for more | Prices rise, so workers have more to spend
+How can higher productivity help a country's exports? | Lower costs make its goods cheaper than others | Higher costs make its goods cheaper than others | Fewer goods are made, so more can be exported | Workers have less money, so they buy abroad
+A supermarket pays 40p for a tin, and a small shop pays 60p. Which economy of scale explains this? | Purchasing | Financial | Technical | Risk-bearing
+A large car firm pays 4% interest, and a new small firm pays 9%. Which economy of scale explains this? | Financial | Purchasing | Managerial | Technical
+A company sells food, soap and clothes. If one market does badly, the others help. Which economy is this? | Risk-bearing | Purchasing | Financial | Managerial
+A lorry twice as large needs only one driver. Which economy is this? | Technical | Financial | Risk-bearing | Purchasing
+In a company with 50,000 workers, many feel that nobody notices them. What may happen? | Motivation and productivity may fall | Motivation and productivity may rise | Average cost is sure to fall further | Communication becomes quicker
+Average cost is £10 at 100 units, £7 at 500 and £8 at 900. Where do diseconomies of scale start? | Somewhere above 500 units | At exactly 100 units | Below 100 units | They never start
+Why might a consumer benefit from economies of scale? | Lower average cost may lead to lower prices | Higher average cost may lead to lower prices | There are always more firms to choose from | Every product is made by hand for one buyer
+Why might consumers lose when firms grow very large? | There may be less competition and choice | There may be more competition and choice | Prices always have to fall to zero | Products always have a better quality
+Which decision of a firm aims at economies of scale? | Two bakeries join and use one large oven | A bakery closes one of its two ovens | A bakery makes each cake differently | A bakery buys flour in small bags
+Why do small shops survive although their costs are higher? | They offer personal service and special products | They pay less for goods than all supermarkets | They have more economies of scale than large firms | They're the only shops that are allowed to open
+How can the government help to raise productivity? | By improving roads, schools and the internet | By raising the taxes on all new machines | By closing colleges and training centres | By stopping firms from using computers
+Total cost is £50,000 for 10,000 units and £80,000 for 20,000. What does this show? | Economies of scale, as average cost falls to £4 | Diseconomies of scale, as total cost rises | Diseconomies of scale, as average cost rises to £8 | No change, as average cost stays at £5
+Which is a sign of poor communication in a large firm? | Messages arrive late or are misunderstood | Managers know all of the workers by name | Decisions are made and carried out quickly | Workers can speak to the owner every day
+How could a large firm reduce diseconomies of scale? | By dividing itself into smaller units | By adding more levels of managers | By sending fewer messages to workers | By joining with an even larger firm
+## red
+A firm has 20 workers who make 1,000 units. Productivity rises by 10%, and 5 workers leave. What is output now? | 825 | 750 | 1,100 | 900
+Robots raise a factory's productivity by 50%, and half of the workers lose their jobs. Who benefits least? | The workers who have been replaced | The owners of the factory | The consumers who buy the product | The makers of the robots
+Productivity in Country A is higher than in B, but workers in B work longer hours. What can we say about output per worker? | It might be higher in either of the countries | It must be higher in A, whatever the hours are | It must be higher in B, whatever the hours are | It must be exactly the same in both of them
+A firm's average cost falls from £12 to £9, but it keeps its price at £15. What is the effect? | Profit per unit doubles from £3 to £6 | Profit per unit falls from £6 to £3 | Profit per unit stays at £15 | Profit per unit rises from £9 to £12
+Why may a merger of two firms not lead to lower average cost? | Different systems and cultures can make it hard to coordinate | The new firm can buy its materials at a larger discount | The new firm can share the cost of its head office | The new firm can borrow money at a lower rate of interest
+Why is mass production not suitable for wedding dresses? | Customers want unique products, so the market for each is small | Customers want the same products, so the market is too large | Dresses can't be made by using any machines or division of labour | Dressmakers have the highest economies of scale of all producers
+A small firm shares a tractor with ten other farms. What is it trying to do? | Get a technical economy without growing itself | Get a risk-bearing economy by growing itself | Avoid all of the costs of using any capital | Create diseconomies of scale for the others
+Why should productivity be measured together with quality? | Workers may make more, but with more faults | Workers may make fewer, but with fewer hours | Quality never changes when the output changes | Quality can be measured only by the government
+Training costs £2,000 per worker and raises output by £900 a year for each. Workers stay for 3 years on average. Is it worth it? | Yes, because the gain is £2,700 | No, because the gain is £900 | No, because the gain is £1,800 | Yes, because the gain is £6,000
+Which statement about growth of firms is the most accurate? | Up to a point it lowers average cost, but too much can raise it | It always lowers average cost, however large the firm becomes | It always raises average cost, even when the firm is still small | It has no effect on average cost, only on total revenue and tax
+## w-green
+D | productivity | output for each unit of input in a period of time; for example, per worker
+D | economies of scale | the fall in average cost; when a firm increases its output
+S | types of economies of scale. | purchasing; financial; technical; managerial; risk-bearing
+P | way in which a firm can increase its productivity. | train workers or buy better machines; so each worker makes more per hour
+## w-amber
+N | A chocolate maker has grown from 100 to 2,000 workers in ten years. ~ how the growth of the firm could affect its average cost. | purchasing: cocoa in bulk; technical, financial, managerial; average cost falls; later communication, motivation, coordination: diseconomies; depends on management
+N | A toy factory has given its workers new tools and two weeks of training. Output per worker has risen from 40 to 52 toys a day. ~ the effects of higher productivity on the factory and its workers. | up 30%; lower average cost; lower price or higher profit; more sales, wages; maybe fewer workers needed; cost of training
+P | difference between production and productivity. | production is total output; productivity is output per unit of input, such as per worker
+C2 | A firm has 25 workers who make 4,000 units a week. After training, 24 workers make 4,800. Work out the percentage change in productivity. | from 160 to 200; 40 ÷ 160 × 100 = 25% rise
+## w-red
+E | Two supermarket chains with 300 shops each want to join and become one firm. ~ the effects of this growth on the firm and its customers. | bulk discounts, one head office, lower prices; diseconomies, closed shops; less competition, higher prices; judgement
+J | A furniture firm wants to raise productivity. It can buy robots for £2 million or spend the same on training and better pay. ~ Do you think that the firm should buy the robots? | faster, exact, day and night; cost, jobs, skills needed; training: motivation, quality, flexible; staff may leave; judgement by product and demand
+## practice
+D | production | the total output of goods and services; in a period of time
+D | diseconomies of scale | the rise in average cost when a firm becomes too large; for example, because of poor communication
+D | labour productivity | output per worker; in a period of time
+D | a purchasing economy of scale | a lower price for each unit; because a large firm buys in bulk
+D | a risk-bearing economy of scale | a large firm sells many products or in many markets; so one failure harms it less
+S | factors that affect productivity. | training; machines; motivation; management; health; division of labour
+S | causes of diseconomies of scale. | poor communication; low motivation; hard to coordinate; slow decisions
+S | benefits of higher productivity for an economy. | growth; higher wages; more exports; lower prices; more tax
+P | reason why large firms can often borrow more cheaply. | banks see them as less risky; so they ask for a lower interest rate
+P | way in which division of labour raises productivity. | workers repeat one task and become faster; so output per worker rises
+P | reason why workers in very large firms may be less motivated. | they feel unimportant; so they work less hard or leave
+C2 | Output is 9,600 units, and productivity is 120 units per worker. How many workers are there? | 80 workers
+C2 | A small shop buys 50 bags of rice for £150. A supermarket buys 5,000 bags for £9,000. How much less does the supermarket pay per bag? | £3.00 and £1.80; £1.20 less
+C2 | Total cost is £36,000 for 6,000 units and £70,000 for 10,000 units. What happens to average cost? | rises from £6 to £7; diseconomies of scale
+N | Many people now work from home. ~ how this may affect productivity. | less travel, fewer breaks, quiet; distractions, less teamwork, harder to control; depends on job; costs of offices
+N | An airline has replaced small planes with larger ones. ~ how this can lower average cost. | technical economy: same pilots, fuel per passenger lower; only if seats are filled; lower fares; purchasing
+E | A country's productivity is lower than that of its neighbours. The government wants to spend more on schools. ~ whether spending on schools is a good way to raise productivity. | skills, new ideas, higher wages; takes years, cost, opportunity cost; machines, roads also needed; judgement
+E | A successful local restaurant wants to open 20 more in other cities. ~ the benefits and risks of this expansion. | bulk buying, brand, managers; loans, quality control, communication, different tastes; judgement
+J | Large online shops have lower average costs than shops in town. ~ Do you think that small shops can survive? | higher cost, price; service, special goods, local, personal advice; online themselves; judgement
+J | A firm's managers want to pay workers for each unit that they make. ~ Do you think that this is a good way to raise productivity? | motivation, more output; quality, stress, teamwork; hard for services; judgement
+## cards
+What is the difference between production and productivity? ~~ Production is total output. Productivity is output per worker or per input.
+How do you calculate labour productivity? ~~ Output ÷ number of workers.
+What are economies of scale? ~~ Average cost falls as a firm produces more.
+What are the five types of economies of scale? ~~ Purchasing, financial, technical, managerial and risk-bearing.
+What are diseconomies of scale? ~~ Average cost rises because a firm has become too large.
+What causes diseconomies of scale? ~~ Poor communication, weak coordination and low motivation.
+What are the benefits of higher productivity? ~~ Lower costs, higher profit or wages, lower prices and more exports.

@@ -1,0 +1,803 @@
+deck: Economics|AQA|gcse
+# AQA GCSE Economics (8136).
+# Made by scripts/build-course.js from scripts/courses/economics-aqa-gcse/.
+
+## 1.1
+What are the four factors of production? ~~ Land, labour, capital and enterprise.
+What are the rewards for the factors of production? ~~ Rent (land), wages (labour), interest (capital) and profit (enterprise).
+What are the three main economic groups? ~~ Consumers, producers and the government.
+What is the difference between a need and a want? ~~ You need it to survive, or you'd just like to have it.
+What is capital in economics? ~~ Man-made resources used in production, such as machines. It isn't just money.
+What is the purpose of economic activity? ~~ To produce goods and services that meet people's needs and wants.
+What is a "need"? ~~ Something that people must have to survive.
+What is a "want"? ~~ Something that people would like but can live without.
+What is the main purpose of economic activity? ~~ To produce goods and services that meet needs and wants.
+Which are the three main economic groups? ~~ Consumers, producers and the government.
+What does a "consumer" do? ~~ Buys and uses goods and services.
+What does a "producer" do? ~~ Makes goods or provides services.
+What are "factors of production"? ~~ The resources used to make goods and services.
+Which four factors of production are there? ~~ Land, labour, capital and enterprise.
+What does "land" include? ~~ All natural resources, such as oil and water.
+What does "labour" mean? ~~ The human work, physical and mental, used in production.
+What does "capital" mean as a factor of production? ~~ Man-made things used to produce, such as machines.
+What does "enterprise" mean? ~~ Having ideas, taking risks and organising the other factors.
+What is the reward for labour? ~~ Wages.
+What is the reward for land? ~~ Rent.
+What is the reward for capital? ~~ Interest.
+What is the reward for enterprise? ~~ Profit.
+What is an "entrepreneur"? ~~ A person who starts a business and takes the risk.
+What is an "economic resource"? ~~ Something that can be used to produce goods or services.
+Why does money itself not count as capital in production? ~~ It doesn't produce anything until it's spent on resources.
+How do consumers depend on producers? ~~ Producers supply the goods and services that they want.
+How do producers depend on consumers? ~~ Consumers spend money, which gives producers revenue.
+How does the government depend on producers and consumers? ~~ It collects taxes from them.
+How can the government affect producers? ~~ By taxes, subsidies and laws.
+What happens if a factory has machines but no workers? ~~ It can't produce, because the factors must be combined.
+
+## 1.2
+What is the basic economic problem? ~~ Unlimited wants, but scarce resources.
+What is opportunity cost? ~~ The next best alternative that you give up when you choose.
+What are the three economic questions? ~~ What to produce, how to produce and for whom.
+What does "sustainable" mean? ~~ Meeting today's needs without harming future generations.
+What is the difference between renewable and non-renewable resources? ~~ Renewable ones are replaced naturally. Non-renewable ones run out.
+What do you compare in an economic decision? ~~ Its costs and its benefits, including the opportunity cost.
+What is a trade-off? ~~ Having more of one thing means having less of another.
+What is a "sacrifice" in economics? ~~ Something you give up to get something else; its value is the opportunity cost if it's the next best alternative.
+What is meant by sustainability? ~~ Using resources so that people's needs today are met. Without harming future generations.
+What is meant by a renewable resource? ~~ A resource that can be replaced naturally. For example, wind or sunlight.
+What is the "basic economic problem"? ~~ Wants are unlimited, but resources are scarce.
+What does "scarcity" mean? ~~ There aren't enough resources to meet all wants.
+Which three questions does every economy have to answer? ~~ What to produce, how to produce and for whom.
+What is "opportunity cost"? ~~ The next best alternative that you give up.
+What does "allocation of resources" mean? ~~ How resources are shared out between uses.
+Why do people have to make economic choices? ~~ Resources are limited.
+What is a "benefit" of a choice? ~~ Something good that you gain from it.
+What is a "cost" of a choice? ~~ Something that you lose or have to pay.
+Which group has to make economic choices? ~~ Consumers, producers and the government.
+What is a "trade-off"? ~~ Having more of one thing means having less of another.
+What does "alternative" mean in economics? ~~ Another choice that could have been made.
+Who decides what to produce in a market economy? ~~ Mainly consumers and producers.
+What does "economise" mean? ~~ Use resources carefully.
+Why isn't the opportunity cost the total of all the other choices? ~~ You could have had only one of them.
+Which question is being answered: "Should we use robots or workers?" ~~ How to produce.
+Which question is being answered: "Should we build cheap flats or luxury flats?" ~~ What to produce.
+Why should a decision look at costs and benefits? ~~ To see whether the gains are worth what is given up.
+Which choice is the most sustainable? ~~ Planting a tree for each one that is cut down.
+Why might a consumer choose a more expensive product? ~~ They think that the extra quality is worth it.
+Which decision do producers face because of scarcity? ~~ Which product to make with their limited factors.
+
+## 1.3
+What are the three sectors of the economy? ~~ Primary (raw materials), secondary (manufacturing) and tertiary (services).
+What is the difference between a product market and a factor market? ~~ Product: goods and services. Factor: land, labour, capital and enterprise.
+What is specialisation? ~~ Concentrating on one product or task.
+What are the advantages of division of labour? ~~ Faster work, higher output, less training and lower average cost.
+What are the disadvantages of division of labour? ~~ Boredom, narrow skills, and the whole line stops if one stage fails.
+Why do people who specialise need to trade? ~~ They make too much of one thing and lack all the others.
+What is a market? ~~ Anywhere that buyers and sellers meet to exchange, also online.
+What is meant by the primary sector? ~~ The part of the economy that extracts or grows natural resources. For example, mining or farming.
+What is meant by the secondary sector? ~~ The part of the economy that makes goods from raw materials. For example, car making or building.
+What is meant by the tertiary sector? ~~ The part of the economy that provides services. For example, banking or health care.
+What is a "market" in economics? ~~ Anywhere that buyers and sellers meet to exchange.
+What do buyers and sellers in a market set together? ~~ The price.
+Which sector takes natural resources from the earth? ~~ Primary.
+Which sector makes goods from raw materials? ~~ Secondary.
+Which sector provides services? ~~ Tertiary.
+Which sector is the largest in the UK? ~~ Tertiary.
+What is a "good"? ~~ A product that you can touch.
+What is a "service"? ~~ Something that is done for you.
+What is a "product market"? ~~ A market in which goods and services are sold.
+What is a "factor market"? ~~ A market in which factors of production are bought and sold.
+What does "specialisation" mean? ~~ Concentrating on one product or task.
+What is "division of labour"? ~~ Splitting production into small tasks done by different workers.
+What does "exchange" mean? ~~ Trading one thing for another.
+What is "barter"? ~~ Swapping goods without money.
+Which sector does tourism belong to? ~~ Tertiary.
+Which sector does fishing belong to? ~~ Primary.
+What do specialised workers and countries need in order to get other goods? ~~ Exchange or trade.
+How are factor and product markets linked? ~~ More demand for cakes means more demand for bakers.
+Why has the primary sector become smaller in the UK? ~~ Machines do much of the work, and goods are imported.
+Why has manufacturing employment fallen in the UK? ~~ Firms abroad produce at lower cost, and robots replace workers.
+
+## 2.1
+What causes a movement along a demand curve? ~~ Only a change in the good's own price.
+What causes a shift of a demand curve? ~~ Anything except its own price: income, tastes, other goods' prices, population, adverts.
+What is the difference between substitutes and complements? ~~ Substitutes are used instead of each other. Complements are used together.
+What is demand? ~~ The quantity that people are willing and able to buy at a given price.
+What happens to demand if a substitute becomes dearer? ~~ It shifts to the right.
+What happens to demand if a complement becomes dearer? ~~ It shifts to the left.
+How do you find market demand? ~~ Add up the quantities that all consumers want at each price.
+What is meant by market demand? ~~ The total quantity demanded by all consumers in a market. At each price.
+What is meant by an extension of demand? ~~ A rise in the quantity demanded. Caused by a fall in the price.
+What is meant by an inferior good? ~~ A good for which demand falls. When people's incomes rise.
+What is "demand"? ~~ The quantity that consumers are willing and able to buy at a given price.
+What usually happens to the quantity demanded when the price falls? ~~ It rises.
+What usually happens to the quantity demanded when the price rises? ~~ It falls.
+Which way does a demand curve usually slope? ~~ Downwards from left to right.
+What goes on the vertical axis of a demand diagram? ~~ Price.
+What goes on the horizontal axis of a demand diagram? ~~ Quantity.
+What does a shift of the demand curve to the right mean? ~~ More is demanded at every price.
+What does a shift of the demand curve to the left mean? ~~ Less is demanded at every price.
+What is a "substitute"? ~~ A good that can be used instead of another.
+What is a "complement"? ~~ A good that is used together with another.
+Which goods are complements? ~~ Printers and ink.
+Which goods are substitutes? ~~ Tea and coffee.
+What is "individual" demand? ~~ The demand of one consumer.
+What is "market" demand? ~~ The total demand of all consumers.
+What is an "extension" of demand? ~~ A rise in quantity demanded because the price fell.
+What is a "contraction" of demand? ~~ A fall in quantity demanded because the price rose.
+What does "disposable income" mean? ~~ Money that people have left after tax.
+What does "effective demand" need, apart from the wish to buy? ~~ The ability to pay.
+Why does the demand curve slope downwards? ~~ At a lower price, more people can afford the good.
+When incomes rise, people buy fewer cheap supermarket noodles. What kind of good is this? ~~ An inferior good.
+
+## 2.2
+What causes a movement along a supply curve? ~~ Only a change in the good's own price.
+What causes a shift of a supply curve? ~~ Costs, technology, taxes, subsidies, weather or the number of firms.
+What is supply? ~~ The quantity that producers are willing and able to sell at a given price.
+How does a subsidy affect supply? ~~ It lowers costs, so supply shifts to the right.
+How does a tax on producers affect supply? ~~ It raises costs, so supply shifts to the left.
+Why does the supply curve slope upwards? ~~ A higher price means more profit, so firms offer more.
+How do you find market supply? ~~ Add up what all firms supply at each price.
+What is meant by an extension of supply? ~~ A rise in the quantity supplied. Caused by a rise in the price.
+What is meant by a contraction of supply? ~~ A fall in the quantity supplied. Caused by a fall in the price.
+What is meant by costs of production? ~~ The money that a firm spends on making a good. For example, wages and raw materials.
+What is "supply"? ~~ The quantity that producers are willing and able to sell at a given price.
+What usually happens to the quantity supplied when the price rises? ~~ It rises.
+What usually happens to the quantity supplied when the price falls? ~~ It falls.
+Which way does a supply curve usually slope? ~~ Upwards from left to right.
+Who supplies goods in a product market? ~~ Producers.
+What does a shift of the supply curve to the right mean? ~~ More is supplied at every price.
+What does a shift of the supply curve to the left mean? ~~ Less is supplied at every price.
+What is a "subsidy"? ~~ Money that the government pays to producers.
+What does a subsidy do to supply? ~~ It increases supply.
+What does a new tax on a good do to its supply? ~~ It reduces supply.
+What is an "extension" of supply? ~~ A rise in quantity supplied because the price rose.
+What is a "contraction" of supply? ~~ A fall in quantity supplied because the price fell.
+What is "market supply"? ~~ The total supply of all firms in the market.
+What happens to supply if raw materials become more expensive? ~~ It shifts to the left.
+What happens to supply if better technology is used? ~~ It shifts to the right.
+Which event would reduce the supply of wheat? ~~ A long drought.
+What goes on the vertical axis of a supply diagram? ~~ Price.
+What is the main aim of most producers? ~~ To make a profit.
+Which change shifts the supply of oranges to the left? ~~ A disease kills many orange trees.
+Which change does NOT shift the supply curve of bikes? ~~ A change in the price of bikes.
+
+## 2.3
+What is the equilibrium price? ~~ The price at which quantity demanded equals quantity supplied.
+What happens when the price is above the equilibrium? ~~ There's excess supply (a surplus), so the price falls.
+What happens when the price is below the equilibrium? ~~ There's excess demand (a shortage), so the price rises.
+What happens to price and quantity if demand rises? ~~ Both rise.
+What happens to price and quantity if supply falls? ~~ The price rises, and the quantity falls.
+How is revenue shown on a diagram? ~~ As the rectangle price × quantity at the equilibrium.
+What do prices tell producers? ~~ A high price signals that more should be made. A low one signals less.
+What is meant by equilibrium quantity? ~~ The quantity that is bought and sold at the equilibrium price. Where demand equals supply.
+What is meant by a surplus? ~~ More of a good is supplied than demanded at the current price. So goods are left over.
+What is the "equilibrium price"? ~~ The price at which quantity demanded equals quantity supplied.
+Where is the equilibrium on a diagram? ~~ Where the demand and supply curves cross.
+What is "excess demand"? ~~ More is demanded than supplied at that price.
+What is "excess supply"? ~~ More is supplied than demanded at that price.
+What is another word for excess demand? ~~ A shortage.
+What is another word for excess supply? ~~ A surplus.
+What happens to the price when there's excess demand? ~~ It rises.
+What happens to the price when there's excess supply? ~~ It falls.
+What happens to the equilibrium price if demand increases? ~~ It rises.
+What happens to the equilibrium price if supply increases? ~~ It falls.
+What happens to the equilibrium quantity if demand falls? ~~ It falls.
+What happens to the equilibrium quantity if supply falls? ~~ It falls.
+What does the "market-clearing price" mean? ~~ The price at which everything offered is sold.
+How do you work out revenue at the equilibrium? ~~ Price × quantity.
+What are "market forces"? ~~ Demand and supply.
+What does "price as a signal" mean? ~~ Prices tell producers and consumers what to do.
+Which goods have linked markets because they're used instead of each other? ~~ Substitutes.
+Which goods have linked markets because they're used together? ~~ Complements.
+Why does a price above the equilibrium not last? ~~ Sellers cut prices to get rid of unsold goods.
+Why does a price below the equilibrium not last? ~~ Buyers compete, and sellers can raise the price.
+How is revenue shown on a supply and demand diagram? ~~ As the rectangle under the price up to the quantity.
+
+## 2.4
+What is the formula for PED? ~~ % change in quantity demanded ÷ % change in price.
+What is the formula for PES? ~~ % change in quantity supplied ÷ % change in price.
+What does a PED of −0.4 mean? ~~ Demand is inelastic: a 10% price rise cuts demand by 4%.
+What does a PED of −2 mean? ~~ Demand is elastic: a 10% price rise cuts demand by 20%.
+What makes demand inelastic? ~~ Few substitutes, a necessity, a habit, or a small share of income.
+What makes supply elastic? ~~ Stock, spare capacity, quick production and easily found workers.
+What happens to revenue if the price rises and demand is inelastic? ~~ Revenue rises.
+What is meant by inelastic supply? ~~ When the quantity supplied changes by a smaller percentage. Than the price.
+What is meant by elastic demand? ~~ When the quantity demanded changes by a larger percentage. Than the price.
+What is meant by inelastic demand? ~~ When the quantity demanded changes by a smaller percentage. Than the price.
+What does "price elasticity of demand" (PED) measure? ~~ How much demand reacts to a change in price.
+What does "price elasticity of supply" (PES) measure? ~~ How much supply reacts to a change in price.
+What does "elastic" demand mean? ~~ Demand changes by a larger percentage than the price.
+What does "inelastic" demand mean? ~~ Demand changes by a smaller percentage than the price.
+Which number shows elastic demand? ~~ −2.5.
+Which number shows inelastic demand? ~~ −0.3.
+Which good is likely to have inelastic demand? ~~ Salt.
+Which good is likely to have elastic demand? ~~ One brand of chocolate.
+Why is PED usually a negative number? ~~ Price and quantity demanded move in opposite directions.
+Why is PES usually a positive number? ~~ Price and quantity supplied move in the same direction.
+Which reason makes demand elastic? ~~ There are many substitutes.
+Which reason makes demand inelastic? ~~ The good is a necessity.
+Which reason makes supply elastic? ~~ The firm has a lot of stock.
+Which reason makes supply inelastic? ~~ Production takes a long time.
+How does an inelastic demand curve look? ~~ Steep.
+How does an elastic demand curve look? ~~ Flat.
+Why do governments put high taxes on cigarettes and petrol? ~~ Demand is inelastic, so the tax brings in a lot of money.
+Why is the supply of fresh strawberries inelastic in the short run? ~~ Farmers can't grow more until the next season.
+Why is demand for one brand of bread more elastic than demand for bread as a whole? ~~ People can easily switch to another brand.
+Why does demand become more elastic over time? ~~ People have time to find substitutes.
+
+## 3.1
+What is the difference between fixed and variable costs? ~~ Fixed costs don't change with output. Variable costs do.
+What is the formula for total cost? ~~ Fixed costs + variable costs.
+What is the formula for average cost? ~~ Total cost ÷ output.
+What is the formula for total revenue? ~~ Price × quantity sold.
+What is the formula for profit? ~~ Total revenue − total cost.
+What objectives can a firm have? ~~ Profit, sales growth, market share, survival and ethical aims.
+Why does average fixed cost fall when output rises? ~~ The same cost is spread over more units.
+What is meant by profit? ~~ The money that is left. When total cost is taken away from total revenue.
+What is meant by average cost? ~~ The cost of each unit. Total cost ÷ output.
+What are "fixed costs"? ~~ Costs that don't change with output.
+What are "variable costs"? ~~ Costs that change with output.
+How do you work out total cost? ~~ Fixed costs + variable costs.
+How do you work out average cost? ~~ Total cost ÷ output.
+What is "total revenue"? ~~ All the money that a firm gets from its sales.
+How do you work out total revenue? ~~ Price × quantity sold.
+How do you work out profit? ~~ Total revenue − total cost.
+What is a "loss"? ~~ Total cost is higher than total revenue.
+What is "average revenue"? ~~ Total revenue ÷ quantity sold.
+When every unit is sold at the same price, average revenue equals... ~~ the price.
+What is the main objective of many firms? ~~ To make as much profit as possible.
+What does "market share" mean? ~~ A firm's sales as a percentage of all sales in the market.
+What is "sales growth"? ~~ An increase in the amount that a firm sells.
+What is another objective besides profit? ~~ Protecting the environment.
+What happens to average fixed cost when output rises? ~~ It falls, because the cost is spread over more units.
+How can a firm raise its profit without selling more? ~~ By cutting its average cost.
+Why does a rise in the price of a good often encourage a firm to produce more? ~~ The profit on each unit is higher.
+Why may a new firm aim to survive and not to make the highest profit? ~~ It has few customers and high costs at the start.
+How may ethical behaviour raise a firm's profit in the long run? ~~ It attracts customers who care about fairness.
+Which cost would rise if a pizza shop sold more pizzas? ~~ The cost of cheese.
+What will a firm probably do if it makes losses for many years? ~~ Close down and leave the market.
+
+## 3.2
+What is the difference between production and productivity? ~~ Production is total output. Productivity is output per worker or per input.
+How do you calculate labour productivity? ~~ Output ÷ number of workers.
+What are economies of scale? ~~ Average cost falls as a firm produces more.
+What are the five types of economies of scale? ~~ Purchasing, financial, technical, managerial and risk-bearing.
+What are diseconomies of scale? ~~ Average cost rises because a firm has become too large.
+What causes diseconomies of scale? ~~ Poor communication, weak coordination and low motivation.
+What are the benefits of higher productivity? ~~ Lower costs, higher profit or wages, lower prices and more exports.
+What is meant by labour productivity? ~~ Output per worker. In a period of time.
+What is meant by a purchasing economy of scale? ~~ A lower price for each unit. Because a large firm buys in bulk.
+What is meant by a risk-bearing economy of scale? ~~ A large firm sells many products or in many markets. So one failure harms it less.
+What is "production"? ~~ The total output of goods and services.
+What is "productivity"? ~~ Output for each unit of input, such as per worker.
+How do you work out labour productivity? ~~ Output ÷ number of workers.
+What are "economies of scale"? ~~ Average cost falls as output grows.
+What are "diseconomies of scale"? ~~ Average cost rises because a firm has become too large.
+What is a "purchasing" economy of scale? ~~ A discount for buying large amounts.
+What is a "financial" economy of scale? ~~ Large firms can borrow at lower interest rates.
+What is a "technical" economy of scale? ~~ Large firms can use better, larger machines.
+What is a "managerial" economy of scale? ~~ Large firms can employ specialist managers.
+What is a "risk-bearing" economy of scale? ~~ Large firms can spread risk over many products.
+What does "output" mean? ~~ The amount that is produced.
+What is an "input"? ~~ A resource that is used in production.
+Who can invest in training to raise productivity? ~~ Firms and the government.
+What does "motivation" mean? ~~ The wish to work well.
+Which gives a benefit of higher productivity? ~~ Lower average cost.
+What is "mass production"? ~~ Making large numbers of the same product.
+What does "expansion" of a firm mean? ~~ The firm grows.
+How does a new machine raise labour productivity? ~~ Each worker can make more in the same time.
+How can higher productivity lead to higher wages? ~~ Firms earn more per worker and can afford to pay more.
+How can higher productivity help a country's exports? ~~ Lower costs make its goods cheaper than others.
+
+## 3.3
+What is the difference between a monopoly and an oligopoly? ~~ Monopoly: one firm dominates. Oligopoly: a few large firms do.
+What are the features of a competitive market? ~~ Many firms, similar products, easy entry, low prices and low profits.
+What are barriers to entry? ~~ Things that keep new firms out, such as high start-up costs or patents.
+What are the disadvantages of monopoly for consumers? ~~ Higher prices, less choice and perhaps worse quality.
+What can be the advantages of a monopoly? ~~ Economies of scale and money for research.
+What is a cartel? ~~ Firms that secretly agree on prices. It's against the law.
+How can firms compete without cutting prices? ~~ Quality, service, design, brand and adverts.
+What is meant by a barrier to entry? ~~ Something that makes it hard for new firms to join a market. For example, high start-up costs.
+What is meant by a competitive market? ~~ A market with many firms that sell similar products. So no firm can control the price.
+What is a "competitive" market? ~~ Many firms sell similar products.
+What is a "monopoly"? ~~ One firm dominates the whole market.
+What is an "oligopoly"? ~~ A few large firms dominate the market.
+Which market is an oligopoly in the UK? ~~ Supermarkets.
+Which market is close to perfectly competitive? ~~ Fruit stalls at a street market.
+What are "barriers to entry"? ~~ Things that make it hard for new firms to join a market.
+What is "product differentiation"? ~~ Making a product seem different from those of rivals.
+What are prices usually like in a competitive market? ~~ Low.
+What are prices usually like in a monopoly? ~~ Higher than in a competitive market.
+Why do firms compete? ~~ To win customers and make a profit.
+How can firms compete without cutting the price? ~~ By better quality and service.
+What does "market structure" describe? ~~ How many firms there are and how they compete.
+What is a "brand"? ~~ A name or image that makes a product stand out.
+What is a "price war"? ~~ Firms keep cutting prices to beat each other.
+What is a "cartel"? ~~ Firms that secretly agree on prices or output.
+What is a "patent"? ~~ A right to be the only one to use an invention.
+What are profits usually like in a competitive market? ~~ Low, because rivals keep prices down.
+How much choice do consumers have in a monopoly? ~~ Little or none.
+Who protects consumers against unfair monopolies in the UK? ~~ The Competition and Markets Authority.
+Why do new firms enter a competitive market easily? ~~ Start-up costs are low, and few rules stop them.
+Why might a monopoly be slow to improve its products? ~~ It isn't afraid of losing customers to rivals.
+
+## 3.4
+What is the difference between gross and net pay? ~~ Gross: before deductions. Net: after tax, National Insurance and pension.
+How are wages determined? ~~ By the demand for labour (firms) and the supply of labour (workers).
+What happens to wages if demand for workers rises? ~~ They rise, and more people are employed.
+What happens to wages if the supply of workers rises? ~~ They fall, and more people are employed.
+Why do wages differ between jobs? ~~ Skills, training, danger, responsibility, demand and region.
+What is the minimum wage? ~~ The lowest hourly pay that the law allows.
+What do trade unions do? ~~ They bargain for better pay and conditions for their members.
+What is meant by the labour market? ~~ The market in which workers sell their labour. And employers buy it.
+Who demands labour in the labour market? ~~ Firms and other employers.
+Who supplies labour in the labour market? ~~ Workers.
+What is a "wage"? ~~ The price of labour.
+What happens to wages if the demand for workers rises? ~~ They rise.
+What is "gross pay"? ~~ Pay before anything is taken away.
+What is "net pay"? ~~ Pay after deductions such as tax.
+What is "National Insurance"? ~~ A payment from earnings that helps to fund benefits and the state pension.
+What is a "pension contribution"? ~~ Money that is saved from pay for retirement.
+What is the "minimum wage"? ~~ The lowest hourly pay that the law allows.
+What is a "wage differential"? ~~ A difference in pay between workers.
+What is a "trade union"? ~~ An organisation of workers that tries to improve pay and conditions.
+What is "overtime"? ~~ Extra hours of work beyond the normal ones.
+What does a "salary" usually mean? ~~ A fixed amount per year, paid monthly.
+Which job needs the longest training? ~~ Surgeon.
+What is the "equilibrium wage"? ~~ The wage at which demand for and supply of labour are equal.
+What does "skilled" work need? ~~ Training or special knowledge.
+Why do surgeons earn more than cleaners? ~~ Few people have the skills, and training takes years.
+Why might an oil worker at sea earn more than one on land? ~~ The job is dangerous and far from home.
+How can a trade union raise the pay of its members? ~~ By bargaining for all of them together.
+What is a benefit of a higher minimum wage? ~~ Low-paid workers have more money to spend.
+Why may two people in the same job earn different wages? ~~ One has more experience or works in a dearer city.
+How is the labour market linked to the product market? ~~ Demand for a product creates demand for the workers who make it.
+
+## 4.1
+What is an externality? ~~ A cost or benefit to third parties outside the deal.
+What is the formula for social cost? ~~ Social cost = private cost + external cost.
+What is the formula for social benefit? ~~ Social benefit = private benefit + external benefit.
+Which policies correct externalities? ~~ Taxes, subsidies, state provision, regulation and information.
+Why are goods with negative externalities overproduced? ~~ The price doesn't include the external cost.
+What is a weakness of taxes on harmful goods? ~~ If demand is inelastic, consumption hardly falls, and the poor are hit hardest.
+What is a weakness of subsidies and state provision? ~~ They're expensive, so there's an opportunity cost.
+What is meant by a subsidy? ~~ Money paid by the government to producers or consumers. To encourage production or consumption.
+What is "market failure"? ~~ When a market doesn't allocate resources in the best way.
+What is an "externality"? ~~ An effect on people who aren't part of the deal.
+What is a "negative externality"? ~~ A cost to third parties.
+What is a "positive externality"? ~~ A benefit to third parties.
+Who is a "third party"? ~~ Someone who neither buys nor sells the product.
+What are "private costs"? ~~ Costs to the person or firm that makes the decision.
+What is "social cost"? ~~ Private cost plus external cost.
+What is "social benefit"? ~~ Private benefit plus external benefit.
+What does a tax on a harmful product do? ~~ It raises the price.
+What does a subsidy on a useful product do? ~~ It lowers the price.
+Which product is taxed heavily in the UK because of its external costs? ~~ Cigarettes.
+What is "regulation"? ~~ Rules that firms and people must follow by law.
+What does "state provision" mean? ~~ The government itself provides a good or service.
+Which service does the UK government provide free of charge at the point of use? ~~ NHS hospital treatment.
+What might be an external cost of building a new airport? ~~ More noise for people who live nearby.
+Which policy gives people facts about the harm of smoking? ~~ Information provision.
+What is the "sugar tax" in the UK placed on? ~~ Soft drinks with a lot of sugar.
+Why does pollution show that a market has failed? ~~ The price doesn't include the full cost to society.
+Why are goods with positive externalities underconsumed? ~~ People think only of their own benefit when they decide.
+How does a tax on petrol reduce an external cost? ~~ The price rises, so people drive less.
+Why is a tax on cigarettes only partly effective? ~~ Demand is price inelastic, as smokers are addicted.
+What is an advantage of taxes over a ban? ~~ The government gets revenue, and people still have a choice.
+
+## 5.1
+What are the main economic objectives of a government? ~~ Growth, full employment, price stability, a sound balance of payments, less inequality, a clean environment.
+What is the UK's inflation target? ~~ 2% a year.
+Why can growth cause inflation? ~~ If demand rises faster than output, prices go up.
+Why can low unemployment cause inflation? ~~ Workers are scarce, so wages and costs rise.
+What does sustainable growth mean? ~~ Growth that doesn't harm future generations.
+Which objectives usually go together? ~~ Growth and low unemployment.
+How can growth harm the balance of trade? ~~ People with higher incomes buy more imports.
+What is meant by sustainability? ~~ Meeting today's needs. Without making it harder for future generations to meet theirs.
+What is meant by a conflict between objectives? ~~ When a policy helps one objective. But makes another harder to reach.
+What is meant by the inflation target? ~~ The rate of inflation the government wants. 2% in the UK.
+What does "price stability" mean? ~~ Prices rise only slowly.
+What does "full employment" mean? ~~ Nearly everyone who wants to work has a job.
+What does "economic growth" mean? ~~ The output of an economy increases.
+What is the inflation target in the UK? ~~ 2%.
+What does "sustainable" growth mean? ~~ Growth that doesn't harm future generations.
+What is a "balance of payments" objective? ~~ To avoid a large, lasting deficit with other countries.
+What does "macroeconomics" study? ~~ The economy as a whole.
+What does "redistribution of income" mean? ~~ Moving income from richer to poorer people.
+What is a "conflict" between objectives? ~~ When reaching one makes another harder to reach.
+Which objective do governments follow when they try to create jobs? ~~ Full employment.
+Which statistic shows economic growth? ~~ GDP.
+Which statistic shows inflation in the UK? ~~ The Consumer Prices Index.
+Who sets the UK's inflation target? ~~ The government.
+Who is responsible for keeping inflation close to its target in the UK? ~~ The Bank of England.
+What might be harmed by very fast economic growth? ~~ The environment.
+What is an "ethical" question? ~~ A question about what is right or wrong.
+What is a "budget deficit"? ~~ The government spends more than it receives.
+What do governments want inflation to be? ~~ Low and stable.
+Why might a government's objectives change? ~~ The economic situation changes.
+Why might fast growth lead to inflation? ~~ Demand grows faster than firms can produce.
+
+## 5.2
+What is GDP? ~~ The value of all goods and services produced in a country in a year.
+What is the difference between GDP and real GDP? ~~ Real GDP takes out the effect of inflation.
+How do you work out the growth rate? ~~ Change in real GDP ÷ old real GDP × 100.
+How do you work out GDP per capita? ~~ GDP ÷ population.
+What are the causes of growth? ~~ Investment, technology, workforce, education, natural resources, government policy.
+What are the costs of growth? ~~ Pollution, used-up resources, inflation and perhaps more inequality.
+What is a recession? ~~ Real GDP falls for two quarters in a row.
+What is meant by gross domestic product (GDP)? ~~ The total value of goods and services. Produced in a country in a period, usually a year.
+What does GDP stand for? ~~ Gross domestic product.
+What does GDP measure? ~~ The value of all goods and services produced in a country in a year.
+What is "economic growth"? ~~ An increase in real GDP over time.
+What is "real GDP"? ~~ GDP after the effect of inflation has been removed.
+What does "GDP per capita" mean? ~~ GDP per person.
+What is a "recession"? ~~ A period when real GDP falls for at least two quarters.
+What is a "boom"? ~~ A period of fast growth.
+What is "investment"? ~~ Spending on capital such as machines and buildings.
+What is a benefit of growth for workers? ~~ More jobs and higher incomes.
+What is a benefit of growth for the government? ~~ More tax revenue.
+What is a possible cost of growth? ~~ More pollution.
+What are "natural resources"? ~~ Things from nature, such as oil, water and soil.
+What does "standard of living" describe? ~~ How well off people in a country are.
+What does "productivity" mean? ~~ Output per worker in a period of time.
+Which policy may increase economic growth in the long run? ~~ Better schools.
+Why do economists use real GDP? ~~ Higher prices alone don't mean that more has been produced.
+How does education lead to growth? ~~ Skilled workers are more productive.
+How does a larger workforce lead to growth? ~~ More people can produce goods and services.
+How can new technology raise GDP? ~~ More output can be made with the same resources.
+What might happen to unemployment in a recession? ~~ It rises, because firms sell less.
+What is an environmental cost of growth? ~~ Forests are cut down to build factories and roads.
+Why does GDP not show how equally income is shared? ~~ It's a total, so it says nothing about who gets how much.
+
+## 5.3
+How do you work out the unemployment rate? ~~ Unemployed ÷ labour force × 100.
+What are the four types of unemployment? ~~ Cyclical, structural, frictional and seasonal.
+What causes cyclical unemployment? ~~ Low total demand, especially in a recession.
+What causes structural unemployment? ~~ Industries decline or technology changes, so skills no longer fit.
+What are the effects of unemployment on the government? ~~ Less tax revenue and more spending on benefits.
+How can governments reduce cyclical unemployment? ~~ By raising demand: more spending, lower taxes, lower interest rates.
+How can governments reduce structural unemployment? ~~ Training, help with moving and new firms for the region.
+What is meant by unemployment? ~~ When people who are willing and able to work. Can't find a job.
+What is meant by structural unemployment? ~~ When an industry declines or technology changes. So workers' skills no longer match the jobs.
+What is meant by the unemployment rate? ~~ The percentage of the labour force. That is out of work and looking for a job.
+What is meant by cyclical unemployment? ~~ Unemployment caused by a fall in demand. For example, in a recession.
+What is meant by frictional unemployment? ~~ Short-term unemployment. When people are moving between jobs.
+What is meant by seasonal unemployment? ~~ When work is available only at certain times of the year. For example, in tourism.
+Who is "unemployed"? ~~ A person who wants to work but can't find a job.
+What does the "Claimant Count" measure? ~~ People who claim benefits because they're out of work.
+Who belongs to the labour force? ~~ People with a job and people looking for one.
+What is "seasonal" unemployment? ~~ People have no work at certain times of the year.
+What is "frictional" unemployment? ~~ People are moving between jobs.
+What is "cyclical" unemployment? ~~ Unemployment caused by low demand in a recession.
+What is "structural" unemployment? ~~ Industries decline, and workers' skills no longer fit.
+How does unemployment affect a person's income? ~~ It falls.
+How does unemployment affect the government's budget? ~~ Less tax revenue, more spending on benefits.
+What helps workers whose skills are no longer needed? ~~ Training in new skills.
+What is a "vacancy"? ~~ A job that is free.
+What might long-term unemployment do to a person? ~~ Harm their health and confidence.
+Which office helps people in the UK to find work? ~~ The Jobcentre.
+Why does a fall in demand for goods cause unemployment? ~~ Firms produce less, so they need fewer workers.
+Which policy would best reduce structural unemployment? ~~ Retraining workers for growing industries.
+Which policy would best reduce cyclical unemployment? ~~ Higher government spending to raise demand.
+Which policy would best reduce frictional unemployment? ~~ A website that lists all vacancies.
+
+## 5.4
+What is inflation? ~~ A general rise in prices over time.
+How is inflation measured in the UK? ~~ With the CPI, a weighted basket of goods and services.
+How do you work out inflation from an index? ~~ Change in the index ÷ old index × 100.
+What is the difference between demand-pull and cost-push? ~~ Demand-pull: too much spending. Cost-push: higher costs for firms.
+What is the difference between nominal and real? ~~ Nominal is in money terms. Real is adjusted for inflation.
+Who gains and who loses from inflation? ~~ Borrowers may gain. Savers and people on fixed incomes lose.
+How can inflation be reduced? ~~ Higher interest rates, higher taxes, lower spending, supply-side policies.
+What is meant by the Consumer Prices Index (CPI)? ~~ A measure of the price changes. Of a basket of goods and services that an average household buys.
+What is meant by demand-pull inflation? ~~ When total demand grows faster than supply. So prices are pulled up.
+What is meant by cost-push inflation? ~~ When firms' costs rise. And they pass them on through higher prices.
+What is meant by real income? ~~ Income adjusted for inflation. So what a person can really buy.
+What is meant by nominal value? ~~ The value in money terms. Without taking inflation into account.
+What is "inflation"? ~~ A general rise in prices over time.
+What does CPI stand for? ~~ Consumer Prices Index.
+What is measured in order to work out the CPI? ~~ The prices of a basket of goods and services.
+What is "demand-pull" inflation? ~~ Prices rise because total demand is too high.
+What is "cost-push" inflation? ~~ Prices rise because firms' costs go up.
+What is the UK government's target for CPI inflation? ~~ 2%.
+What happens to the value of money when there's inflation? ~~ You can buy less with the same amount.
+What does "nominal" mean? ~~ In money terms, without adjusting for inflation.
+What does "real" income mean? ~~ What you can buy with your income.
+What is "deflation"? ~~ A general fall in prices.
+Who loses most from inflation? ~~ People on fixed incomes.
+Who may gain from inflation? ~~ People who have borrowed money.
+Who in the UK raises interest rates to fight inflation? ~~ The Bank of England.
+What do higher interest rates do to spending? ~~ They reduce it.
+What is a "price index"? ~~ A number that shows how prices have changed compared with a base year.
+What value does an index usually have in the base year? ~~ 100.
+Why are some goods given more weight in the CPI? ~~ Families spend a larger part of their income on them.
+Why does inflation make it harder for a country to export? ~~ Its goods become dearer than those of its rivals.
+
+## 5.5
+What is the balance of trade? ~~ Exports minus imports of goods and services.
+What is the difference between the balance of trade and the current account? ~~ The current account also includes income from abroad and transfers.
+What is the difference between a deficit and a surplus? ~~ Deficit: imports are higher. Surplus: exports are higher.
+What are the causes of a trade deficit? ~~ High prices, poor quality, high incomes at home, a strong currency.
+Why can a deficit be a problem? ~~ The country must borrow or sell assets, and jobs may be lost.
+How can a government reduce a deficit? ~~ Supply-side policies, lower demand, tariffs or a weaker currency.
+Is a British tourist's hotel in Spain a UK export or import? ~~ An import of services, because money leaves the UK.
+What is meant by the current account? ~~ The part of the balance of payments that records trade in goods and services. And flows of income and transfers.
+What is the "balance of payments"? ~~ A record of all money flows between a country and the rest of the world.
+What is the "balance of trade"? ~~ The value of exports minus the value of imports.
+What are "exports"? ~~ Goods and services sold to other countries.
+What are "imports"? ~~ Goods and services bought from other countries.
+What is a "trade deficit"? ~~ Imports are worth more than exports.
+What is a "trade surplus"? ~~ Exports are worth more than imports.
+Which part of the balance of payments includes trade in goods and services? ~~ The current account.
+Which kind of trade usually brings the UK a surplus? ~~ Trade in services.
+What might cause a trade deficit? ~~ Goods from abroad are cheaper or better.
+What happens to imports when people's incomes rise? ~~ They usually rise.
+What is a "transfer" in the current account? ~~ Money that workers send home to family abroad.
+Which service does London sell to customers all over the world? ~~ Banking and insurance.
+Why may a high rate of inflation cause a deficit? ~~ A country's goods become dearer than foreign ones.
+Why can a deficit grow in a boom? ~~ People have more income and buy more from abroad.
+How does a weaker pound affect the UK's exports? ~~ They become cheaper for foreign buyers.
+What is a possible danger of a long-lasting deficit? ~~ The country has to borrow from abroad or sell assets.
+What does a deficit mean for consumers in the short run? ~~ They can enjoy more goods than the country produces.
+Why might a surplus not always be good? ~~ It may mean that people at home consume too little.
+Which policy could increase exports in the long run? ~~ Investment in training and research.
+How might higher interest rates reduce a deficit? ~~ People spend less, so they buy fewer imports.
+What is a tariff? ~~ A tax on imports.
+What is a danger if a country puts tariffs on foreign goods? ~~ Other countries may do the same to its exports.
+
+## 5.6
+What is the difference between income and wealth? ~~ Income is a flow over time. Wealth is what you own at one moment.
+What types of income are there? ~~ Wages, profit, rent, interest, dividends, benefits and pensions.
+What are the causes of unequal incomes? ~~ Skills, education, unemployment, discrimination, region and wealth.
+What are the causes of unequal wealth? ~~ Inheritance, property prices, high incomes and saving.
+What is the difference between progressive and regressive taxes? ~~ Progressive: the rich pay a higher percentage. Regressive: the poor do.
+How can a government redistribute income? ~~ Progressive taxes, benefits and free public services.
+What is a risk of too much redistribution? ~~ Weaker incentives to work, save and invest.
+What is meant by a regressive tax? ~~ A tax that takes a larger percentage of income. From people with lower incomes.
+What is meant by redistribution of income? ~~ When the government takes from the better-off through taxes. And gives to the less well-off.
+What is meant by inheritance? ~~ Wealth that is passed on. When a person dies.
+What is "income"? ~~ Money that a person receives over a period of time.
+What is "wealth"? ~~ The value of everything a person owns at one time.
+What is "rent"? ~~ Income from letting out property.
+What is "interest"? ~~ Income from savings.
+What is a "dividend"? ~~ Income from owning shares.
+What does "distribution of income" describe? ~~ How income is shared among people.
+What is a "progressive tax"? ~~ The rich pay a higher percentage of income than the poor.
+Which UK tax is progressive? ~~ Income tax.
+What are "benefits"? ~~ Payments from the state to people in need.
+What does "inequality" mean? ~~ Income or wealth isn't shared equally.
+What does "poverty" mean? ~~ Not having enough money for basic needs.
+Why do people have different incomes? ~~ They have different skills and jobs.
+How do many people get wealth without working for it? ~~ They inherit it.
+Which tax can reduce inequality of wealth? ~~ Inheritance tax.
+Which service helps poor families most, because it's free for everyone? ~~ State schools.
+Why does wealth create more income? ~~ Property and savings bring in rent, interest or dividends.
+Why is VAT often called a regressive tax? ~~ It takes a larger part of a poor person's income.
+What is a possible drawback of very high taxes on top incomes? ~~ Some people may work less or leave the country.
+What is a possible drawback of high benefits? ~~ They may weaken the incentive to look for work.
+How can free education reduce inequality in the long run? ~~ Children from poor families get skills for better jobs.
+
+## 6.1
+What is an interest rate? ~~ The cost of borrowing or the reward for saving, as a percentage.
+Who sets the base rate in the UK, and what's the target? ~~ The Bank of England, to keep inflation at 2%.
+What happens when interest rates rise? ~~ Borrowing, spending and investment fall. Saving rises. Inflation falls.
+What happens when interest rates fall? ~~ Borrowing, spending and investment rise. Growth and jobs rise.
+Why do interest rates differ between loans? ~~ Risk, length, amount and security.
+How do you work out compound interest? ~~ Amount × (1 + rate) to the power of the number of years.
+What are the weaknesses of monetary policy? ~~ It takes 1–2 years, hurts borrowers and can't remove high costs.
+What is meant by saving? ~~ Not spending part of your income now. In order to have it later.
+What is meant by compound interest? ~~ Interest on the original amount. And also on the interest that has already been added.
+What is meant by the money supply? ~~ The total amount of money in an economy. Cash and money in bank accounts.
+What is an "interest rate"? ~~ The cost of borrowing or the reward for saving, in per cent.
+Who sets the base rate in the UK? ~~ The Bank of England.
+What is "monetary policy"? ~~ Using interest rates and the money supply to influence the economy.
+What happens to borrowing when interest rates rise? ~~ It falls.
+What happens to saving when interest rates rise? ~~ It becomes more attractive.
+What happens to consumer spending when interest rates fall? ~~ It tends to rise.
+What happens to investment by firms when interest rates fall? ~~ It tends to rise, as loans are cheaper.
+What is a "mortgage"? ~~ A long-term loan to buy a house.
+Which main aim does the Bank of England have when it sets the base rate? ~~ Inflation of 2%.
+What does "borrowing" mean? ~~ Getting money that you must pay back later.
+Which loan usually has a high interest rate? ~~ A credit card debt.
+Why do people save? ~~ To have money for later.
+What is the "base rate"? ~~ The rate that the Bank of England sets.
+Who gains from higher interest rates? ~~ People with savings.
+Who loses from higher interest rates? ~~ People with a variable-rate mortgage.
+What do banks do with much of the money that people save? ~~ Lend it to others.
+Why is interest on a credit card higher than on a mortgage? ~~ There's no house as security, so the risk is higher.
+How does a higher interest rate lower inflation? ~~ Demand falls, so firms can't raise prices as easily.
+How may a higher interest rate affect the pound? ~~ It may rise, as foreigners put money into UK banks.
+Why may a fall in interest rates not lead to more investment? ~~ Firms expect low sales and don't want to expand.
+
+## 6.2
+What is fiscal policy? ~~ Using government spending and taxes to influence the economy.
+What is the difference between direct and indirect taxes? ~~ Direct: on income, profit, wealth. Indirect: on spending.
+What are the largest areas of government spending in the UK? ~~ Pensions and benefits, health and education.
+What is the difference between a budget deficit and the national debt? ~~ Deficit: shortfall in one year. Debt: everything the government owes.
+What fiscal policy helps in a recession? ~~ More spending and lower taxes.
+What fiscal policy helps against inflation? ~~ Less spending and higher taxes.
+What are the weaknesses of fiscal policy? ~~ Debt, time to plan projects, people may save tax cuts, opportunity cost.
+What is meant by a direct tax? ~~ A tax on income or wealth. For example, income tax.
+What is meant by an indirect tax? ~~ A tax on spending. For example, VAT.
+What is "fiscal policy"? ~~ Using government spending and taxes to influence the economy.
+Where does the UK government get most of its money? ~~ From taxes.
+What does VAT stand for? ~~ Value added tax.
+What do companies pay on their profits? ~~ Corporation tax.
+What is a "budget deficit"? ~~ The government spends more than it receives.
+What is a "budget surplus"? ~~ The government receives more than it spends.
+What is a "balanced budget"? ~~ Government revenue and spending are equal.
+Which is one of the largest areas of UK government spending? ~~ Health care.
+What is the "national debt"? ~~ All the money that a government owes.
+What happens to disposable income if income tax is cut? ~~ It rises.
+What can a government do to raise demand in a recession? ~~ Spend more and cut taxes.
+Who presents the UK government's budget? ~~ The Chancellor of the Exchequer.
+What does a government have to do if it has a budget deficit? ~~ Borrow money.
+Which tax takes a higher percentage of income from richer people? ~~ A progressive tax.
+Which spending helps people without a job? ~~ Benefits.
+What is the "opportunity cost" of more spending on defence? ~~ What the money could have been used for instead.
+How does higher government spending reduce unemployment? ~~ It raises demand, so firms need more workers.
+Why does the budget often go into deficit in a recession? ~~ Tax revenue falls, and spending on benefits rises.
+Why does VAT hit poor people harder? ~~ They spend a larger part of their income.
+What is a disadvantage of a large national debt? ~~ Interest has to be paid, so less is left for services.
+How can higher corporation tax affect the economy? ~~ Firms may invest less, because they keep less profit.
+
+## 6.3
+What are supply-side policies? ~~ Measures that raise productivity and the amount an economy can produce.
+What examples of supply-side policies are there? ~~ Education and training, tax cuts, union reform, privatisation, deregulation, infrastructure.
+What is the difference between privatisation and deregulation? ~~ Privatisation: selling state firms. Deregulation: removing rules.
+How do supply-side policies affect inflation? ~~ They lower firms' costs, so prices rise more slowly.
+What are the main drawbacks of supply-side policies? ~~ They take years, cost a lot and may increase inequality.
+Why does privatisation need competition or a regulator? ~~ Otherwise, a private monopoly can charge high prices.
+When don't supply-side policies help quickly? ~~ In a recession, when the problem is a lack of demand.
+What are "supply-side policies"? ~~ Measures that help the economy to produce more.
+What is "privatisation"? ~~ Selling state-owned firms to private owners.
+What is "deregulation"? ~~ Removing rules that limit firms.
+What is the aim of supply-side policies in the long run? ~~ More output and higher productivity.
+How does education help the supply side? ~~ Workers become more productive.
+What is a "trade union reform" as a supply-side policy? ~~ Laws that limit the power of unions, for example over strikes.
+Why may lower income tax increase the supply of labour? ~~ Working is worth more, so more people want to work.
+Why may lower corporation tax increase investment? ~~ Firms keep more of their profit.
+Which UK firm was once owned by the state and was privatised? ~~ British Telecom (BT).
+What is "infrastructure"? ~~ Roads, railways, power lines and internet networks.
+How does better infrastructure help firms? ~~ Goods can be moved faster and more cheaply.
+What is an "apprenticeship"? ~~ Learning a job while working and earning money.
+What is "research and development"? ~~ Work to find new products and methods.
+What do supply-side policies do to a production possibility curve? ~~ They shift it outwards.
+How quickly do most supply-side policies work? ~~ They often take years.
+Which effect may supply-side policies have on inflation? ~~ They can lower it, because costs fall.
+What is a disadvantage of better education as a policy? ~~ It's expensive and takes a long time.
+Who might lose if rules on safety are removed? ~~ Workers.
+What is "competition policy" for? ~~ To stop firms from abusing their market power.
+How do supply-side policies differ from fiscal and monetary policy? ~~ They aim at what firms can produce rather than at total demand.
+Why may privatisation raise efficiency? ~~ Private owners want profit, so they cut costs.
+What may be a drawback of privatising a railway? ~~ Lines with few passengers may be closed.
+Why might weaker trade unions raise output? ~~ There are fewer strikes, and wages follow productivity.
+
+## 7.1
+Why do countries trade with each other? ~~ Different resources, lower costs, more choice and larger markets.
+What is the difference between a tariff and a quota? ~~ Tariff: a tax on imports. Quota: a limit on their quantity.
+What are the benefits of free trade? ~~ Choice, lower prices, larger markets, competition and growth.
+What are the arguments for protectionism? ~~ Jobs, new industries, safe supplies and unfair competition.
+What are the drawbacks of protectionism? ~~ Higher prices, less choice, inefficient firms and retaliation.
+What is a customs union? ~~ No tariffs inside, and one common tariff for everyone outside.
+What has changed for the UK since it left the EU in 2020? ~~ More forms and checks in trade with the EU, but it can make its own deals.
+What is meant by interdependence? ~~ When countries depend on each other. For goods, services or resources.
+What is meant by a customs union? ~~ A group of countries with no tariffs between them. And the same tariff for everyone outside.
+What is "international trade"? ~~ Buying and selling goods and services between countries.
+Why do countries trade? ~~ They can't produce everything well themselves.
+What is "free trade"? ~~ Trade without barriers such as tariffs.
+What is a "tariff"? ~~ A tax on imported goods.
+What is a "quota"? ~~ A limit on the quantity of imports.
+What is an "embargo"? ~~ A ban on trade with a country.
+What is "protectionism"? ~~ Limiting imports to protect firms at home.
+What is the EU? ~~ A group of European countries that trade freely with each other.
+What is one benefit of trade for consumers? ~~ A wider choice of goods.
+What does it mean if countries are "interdependent"? ~~ They depend on each other.
+What does a tariff do to the price of an imported good? ~~ It raises it.
+What is a "trade agreement"? ~~ A deal between countries to make trade easier.
+Which organisation sets the rules of world trade? ~~ The World Trade Organization.
+What does "specialisation" by countries mean? ~~ Each concentrates on what it does best.
+What can happen to firms at home if imports are cheaper? ~~ They may lose customers and close.
+What is an advantage of trade for producers? ~~ They can sell to a larger market.
+Why can trade lower firms' average costs? ~~ They produce more for a larger market: economies of scale.
+How does competition from abroad affect firms at home? ~~ They must become more efficient or lose customers.
+Why might a government protect a new industry? ~~ It can't compete yet, because it's too small.
+What is a danger of protecting firms at home? ~~ They have less reason to improve.
+Who gains from a tariff on foreign steel? ~~ Steel firms and steelworkers at home.
+
+## 7.2
+What is an exchange rate? ~~ The price of one currency in terms of another.
+How do you change pounds into a foreign currency? ~~ Multiply by the rate. To change back, divide by it.
+What makes the pound stronger? ~~ Higher demand: more exports, foreign tourists, higher interest rates or investment in the UK.
+What makes the pound weaker? ~~ More imports, more holidays abroad, lower interest rates or high inflation.
+What are the effects of a strong pound? ~~ Imports are cheap, exports are dear. SPICED: strong pound, imports cheap, exports dear.
+What are the effects of a weak pound? ~~ Imports are dear, exports are cheap: more jobs in export firms, but more inflation.
+Who gains from a weak pound? ~~ Exporters, UK hotels and foreign tourists.
+What is meant by a strong currency? ~~ A currency whose value has risen. So it buys more of other currencies.
+What is meant by a floating exchange rate? ~~ An exchange rate that's determined by demand and supply. On the currency market.
+What is meant by a weak currency? ~~ A currency whose value has fallen. So it buys less of other currencies.
+What is meant by the foreign exchange market? ~~ The market in which currencies are bought and sold. For example, pounds for dollars.
+What is an "exchange rate"? ~~ The price of one currency in terms of another.
+What is a "currency"? ~~ The money that's used in a country.
+What does it mean if the pound becomes "stronger"? ~~ You get more foreign money for a pound.
+What does it mean if the pound becomes "weaker"? ~~ You get less foreign money for a pound.
+What determines a floating exchange rate? ~~ Demand for and supply of the currency.
+Who needs pounds? ~~ An American who buys goods from the UK.
+What happens to the value of the pound if demand for it rises? ~~ It rises.
+Who gains from a strong pound? ~~ British tourists abroad.
+Which currency is used in France and Germany? ~~ The euro.
+What do you call the currency of the USA? ~~ The dollar.
+What happens to the number of pounds supplied if British people buy more from abroad? ~~ It rises.
+What does a firm that imports goods prefer? ~~ A strong home currency.
+What does a bureau de change do? ~~ It exchanges foreign money.
+How can a weak pound lead to inflation? ~~ Imported goods and materials cost more.
+How can a weak pound create jobs? ~~ Exports and tourism in the UK grow.
+Why do firms dislike exchange rates that change a lot? ~~ They can't plan their costs and revenue.
+How may a strong pound affect a hotel in London? ~~ Fewer foreign guests, because Britain is dear.
+How does high inflation in a country usually affect its currency? ~~ It gets weaker, as its goods become less competitive.
+What is an advantage of the euro for firms in France and Germany? ~~ They don't have to change money when they trade.
+
+## 7.3
+What is globalisation? ~~ Countries become more connected through trade, money, people and ideas.
+What has caused globalisation? ~~ Cheaper transport, the internet, multinational companies and freer trade.
+What are multinational companies? ~~ Firms that produce in more than one country.
+How can you measure development? ~~ GDP per capita, life expectancy, education, health care and access to technology.
+What are the benefits of globalisation for less developed countries? ~~ Jobs, skills, technology, exports and tax revenue.
+What are the costs of globalisation for less developed countries? ~~ Low pay, poor conditions, pollution, dependence, and profits that leave.
+What are the effects of globalisation on developed countries? ~~ Cheap goods and new markets, but lost jobs in old industries.
+What is meant by foreign direct investment? ~~ When a firm builds or buys a business. In another country.
+What is "globalisation"? ~~ Countries becoming more and more connected through trade, money, people and ideas.
+What is a "multinational company"? ~~ A firm that produces or sells in several countries.
+What does MNC stand for? ~~ Multinational company.
+Which invention made trade by sea much cheaper? ~~ The shipping container.
+Which technology has helped globalisation most in the last 30 years? ~~ The internet.
+What is a "developed country"? ~~ A country with high incomes and good services.
+What is a "less developed country"? ~~ A country with low average incomes.
+What does "life expectancy" mean? ~~ How long people live on average.
+How can a new foreign factory help a poorer country? ~~ It creates jobs.
+What is a disadvantage of globalisation for some workers in rich countries? ~~ Their jobs move to countries with lower wages.
+How do consumers gain from globalisation? ~~ More choice and lower prices.
+What is "GDP per capita" used for? ~~ To compare average income between countries.
+What is an "ethical" problem of globalisation? ~~ Children work in factories in some countries.
+What is "Fairtrade"? ~~ A label that guarantees farmers a fair minimum price.
+What harms the environment when goods travel round the world? ~~ Emissions from ships, planes and lorries.
+What is "outsourcing"? ~~ Paying another firm, often abroad, to do some of the work.
+What does "migration" mean? ~~ People moving to live in another country.
+How have lower transport costs led to globalisation? ~~ It pays to produce far away and ship goods all over the world.
+Why might a multinational company build a factory in Vietnam? ~~ Lower labour costs and access to new customers.
+Why isn't GDP per capita enough to measure development? ~~ It says nothing about health, education or equality.
+What is a danger if a poor country depends on one multinational firm? ~~ The firm can leave, and all of the jobs are lost.
+Where do the profits of a multinational company often go? ~~ Back to its home country.
+
+## 8.1
+What are the four functions of money? ~~ Medium of exchange, unit of account, store of value, standard of deferred payment.
+What is the problem with barter? ~~ Both people must want exactly what the other has.
+What does the Bank of England do? ~~ Issues banknotes, sets the base rate, helps banks in a crisis and is the government's bank.
+What do commercial banks do? ~~ Accept deposits, give loans and make payments possible.
+What is the difference between a bank and a building society? ~~ A bank belongs to shareholders, a building society to its members.
+What do insurance companies do? ~~ They take regular payments and pay for losses.
+Why is the financial sector important? ~~ It brings savers and borrowers together, so firms can invest and people can buy houses.
+What is meant by a commercial bank? ~~ A business that accepts deposits and gives loans. In order to make a profit.
+What is meant by a central bank? ~~ A country's main bank. Which issues banknotes and sets the interest rate.
+What is meant by an insurance company? ~~ A firm that takes regular payments. And pays if a certain loss happens.
+What is "money"? ~~ Anything that's generally accepted as payment.
+What is "barter"? ~~ Swapping goods without using money.
+What does "medium of exchange" mean? ~~ Money can be used to buy goods and services.
+What does "store of value" mean? ~~ Money can be saved and spent later.
+What does "unit of account" mean? ~~ Money lets us compare the value of things.
+What is a "standard of deferred payment"? ~~ Money lets us buy now and pay later.
+Which bank is the UK's central bank? ~~ The Bank of England.
+What is a "building society"? ~~ An organisation owned by its members that offers savings and mortgages.
+What does an insurance company do? ~~ It pays for losses in return for regular payments.
+What is a "premium" in insurance? ~~ The amount that you pay for insurance.
+Who issues banknotes in England and Wales? ~~ The Bank of England.
+Where are most payments made today? ~~ Electronically, for example by card.
+What is a "deposit"? ~~ Money that you put into a bank account.
+What is an "overdraft"? ~~ Spending more than you have in your account.
+What does the Bank of England try to keep low and stable? ~~ Inflation.
+What is a "share"? ~~ A part of the ownership of a company.
+What is one problem with barter? ~~ You must find somebody who has what you want and wants what you have.
+Why must money be hard to copy? ~~ Otherwise, people would lose trust in it.
+Why is money better than ice cream as a store of value? ~~ It doesn't melt or go off.
+How do banks help the economy to grow? ~~ They lend savers' money to firms that want to invest.

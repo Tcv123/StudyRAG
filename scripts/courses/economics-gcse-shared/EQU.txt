@@ -1,0 +1,96 @@
+# Equilibrium, excess demand and supply, intermarket relationships, revenue (a o)
+## green
+What is the "equilibrium price"? | The price at which quantity demanded equals quantity supplied | The price at which a firm makes its highest profit | The price that the government sets for all shops | The lowest price that a shop has ever charged
+Where is the equilibrium on a diagram? | Where the demand and supply curves cross | Where the demand curve meets the price axis | Where the supply curve meets the price axis | Where the two axes meet each other
+What is "excess demand"? | More is demanded than supplied at that price | More is supplied than demanded at that price | Demand and supply are equal at that price | Nobody wants to buy at that price
+What is "excess supply"? | More is supplied than demanded at that price | More is demanded than supplied at that price | Demand and supply are equal at that price | Nobody wants to sell at that price
+What is another word for excess demand? | A shortage | A surplus | A profit | A subsidy
+What is another word for excess supply? | A surplus | A shortage | A loss | A tax
+What happens to the price when there's excess demand? | It rises | It falls | It stays the same | It becomes zero
+What happens to the price when there's excess supply? | It falls | It rises | It stays the same | It doubles
+What happens to the equilibrium price if demand increases? | It rises | It falls | It stays the same | It disappears
+What happens to the equilibrium price if supply increases? | It falls | It rises | It stays the same | It disappears
+What happens to the equilibrium quantity if demand falls? | It falls | It rises | It stays the same | It doubles
+What happens to the equilibrium quantity if supply falls? | It falls | It rises | It stays the same | It doubles
+What does the "market-clearing price" mean? | The price at which everything offered is sold | The price at which a shop closes down | The price at which nobody wants to buy | The price that clears the air of smoke
+How do you work out revenue at the equilibrium? | Price × quantity | Price + quantity | Price ÷ quantity | Quantity − price
+What are "market forces"? | Demand and supply | Police and courts | Banks and shops | Taxes and laws
+Too many umbrellas are left in the shops. What is this? | Excess supply | Excess demand | Equilibrium | A subsidy
+A concert sells out in a minute, and many fans have no ticket. What is this? | Excess demand | Excess supply | Equilibrium | A surplus
+What does "price as a signal" mean? | Prices tell producers and consumers what to do | Prices are shown on a bright sign in the shop | Prices are sent to customers by phone message | Prices are always the same in every market
+Which goods have linked markets because they're used instead of each other? | Substitutes | Complements | Raw materials | Services
+Which goods have linked markets because they're used together? | Complements | Substitutes | Rivals | Imports
+## amber
+At £6, 80 units are demanded and 50 are supplied. What is the situation? | Excess demand of 30 | Excess supply of 30 | Equilibrium at 65 | Excess supply of 130
+At £9, 40 units are demanded and 100 are supplied. What will probably happen to the price? | It will fall | It will rise | It will stay at £9 | It will go up to £15
+A hot summer increases the demand for fans. What happens in the market? | Price and quantity both rise | Price rises and quantity falls | Price falls and quantity rises | Price and quantity both fall
+A bad harvest reduces the supply of wheat. What happens in the market? | Price rises and quantity falls | Price and quantity both rise | Price falls and quantity rises | Price and quantity both fall
+New technology increases the supply of TVs. What happens in the market? | Price falls and quantity rises | Price rises and quantity falls | Price and quantity both rise | Price and quantity both fall
+A toy goes out of fashion. What happens in the market? | Price and quantity both fall | Price falls and quantity rises | Price rises and quantity falls | Price and quantity both rise
+Why does a price above the equilibrium not last? | Sellers cut prices to get rid of unsold goods | Buyers offer more to get the few goods left | The government cuts all prices at once | Producers make even more goods each day
+Why does a price below the equilibrium not last? | Buyers compete, and sellers can raise the price | Sellers have too many goods that nobody buys | The number of buyers falls to zero at once | Producers stop caring about their profit
+The equilibrium is £7 and 300 units. What is total revenue? | £2,100 | £307 | £43 | £3,700
+How is revenue shown on a supply and demand diagram? | As the rectangle under the price up to the quantity | As the triangle between the demand and supply curves | As the point at which the two axes of the diagram meet | As the distance between the two curves at the price
+The price of beef rises. What happens in the market for chicken, a substitute? | Demand, price and quantity rise | Demand, price and quantity fall | Supply rises and the price falls | Nothing changes in the market
+Printers become much cheaper. What happens in the market for ink, a complement? | Demand, price and quantity rise | Demand, price and quantity fall | Supply falls and the price falls | Nothing changes in the market
+The price of steel rises. What happens in the market for cars? | Supply falls, so the price rises | Supply rises, so the price falls | Demand rises, so the price rises | Demand falls, so the price rises
+A subsidy is paid to makers of solar panels. What is the most likely effect? | A lower price and more panels sold | A higher price and fewer panels sold | A higher price and more panels sold | A lower price and fewer panels sold
+A new tax is put on sugary drinks. What is the most likely effect? | A higher price and fewer drinks sold | A lower price and more drinks sold | A lower price and fewer drinks sold | A higher price and more drinks sold
+More tourists visit a town in August. What happens to hotel prices? | They rise, because demand shifts to the right | They fall, because demand shifts to the right | They rise, because supply shifts to the right | They fall, because supply shifts to the left
+Which change explains a lower price and a higher quantity? | Supply has increased | Demand has increased | Supply has decreased | Demand has decreased
+Which change explains a higher price and a higher quantity? | Demand has increased | Supply has increased | Demand has decreased | Supply has decreased
+A ticket has a fixed price of £50. Fans sell it online for £200. What does this suggest? | The official price was below the equilibrium | The official price was above the equilibrium | The official price was exactly the equilibrium | The supply of tickets was larger than demand
+How do prices help to allocate resources? | High prices attract firms to produce what people want | High prices tell firms that a good isn't wanted | Low prices attract firms to produce more of a good | Prices make sure that everybody gets the same goods
+## red
+Demand and supply both increase. What can we say for certain? | Quantity rises, but the price may rise or fall | The price rises, but quantity may rise or fall | Quantity and price both rise in every case | Quantity and price both fall in every case
+Demand rises, and supply falls. What can we say for certain? | The price rises, but quantity may rise or fall | Quantity rises, but the price may rise or fall | The price falls, but quantity may rise or fall | Quantity falls, but the price may rise or fall
+Demand is 100 at £2, 80 at £3 and 60 at £4. Supply is 40 at £2, 60 at £3 and 80 at £4. Where is the equilibrium? | Between £3 and £4 | At exactly £3 | At exactly £4 | Between £2 and £3
+The price rises from £4 to £5, and quantity falls from 200 to 170. What happens to revenue? | It rises by £50 | It falls by £50 | It falls by £30 | It stays the same
+House prices rise although many new homes are built. What is the best explanation? | Demand has grown faster than supply | Supply has grown faster than demand | Demand has fallen while supply has grown | Supply and demand have both fallen
+A government holds rents below the equilibrium. What is the likely result? | More people look for flats, and fewer are offered | Fewer people look for flats, and more are offered | The number of flats wanted and offered is equal | Landlords build many new flats at the low rent
+A coffee disease raises the price of coffee. Put the effects in the right order. | Coffee supply falls, coffee price rises, tea demand rises | Tea demand rises, coffee supply falls, coffee price falls | Coffee price falls, coffee supply falls, tea demand falls | Coffee supply rises, coffee price rises, tea supply falls
+A price is £12, demand is 90, and supply is 150. The price falls to £10, and both are 120. How many more units are now sold? | 30 | 60 | 120 | 240
+A good becomes fashionable, and at the same time it becomes much cheaper to make. The price falls. What does this tell us? | The shift of supply was larger than that of demand | The shift of demand was larger than that of supply | Only demand has shifted, and supply has not moved | Neither curve has shifted, and the price moved alone
+Why might the market price not lead to a fair allocation? | People with little money can't pay for things that they need | People with little money can pay for things that they need | Prices never give producers any information about demand | Producers always make too many of the things that people need
+## w-green
+D | the equilibrium price | the price at which the quantity demanded equals the quantity supplied; there's no shortage or surplus
+D | excess supply | when more is supplied than demanded at a given price; so some goods aren't sold
+S | things that a price can tell producers or consumers. | how scarce the good is; if it's worth producing; what others will pay; whether to buy less
+P | reason why the price rises when there's excess demand. | buyers compete for too few goods; so sellers can charge more
+## w-amber
+N | The price of oil has risen. Petrol is made from oil. ~ the effect on the market for petrol, using a diagram. | cost of production up; supply shifts left; new equilibrium: higher price, lower quantity; contraction of demand along D; labels; size depends on demand
+N | A new study says that blueberries are very healthy. Farmers need three years to grow new plants. ~ the effect on the price and quantity of blueberries. | demand shifts right; excess demand at the old price; price rises; supply extends little at first; later more plants: supply shifts right, price falls again
+P | way in which a fall in the price of flights affects the market for hotels. | complements: more people travel; so demand for hotel rooms rises, and so does their price
+C2 | At £8, demand is 240 and supply is 360. At £6, both are 300. Work out the excess supply at £8 and the revenue at the equilibrium. | excess supply: 120; revenue: £6 × 300 = £1,800
+## w-red
+E | In a city, rents have risen by 30% in five years. The council thinks about limiting rents by law. ~ the effects of a maximum rent on the market for flats. | below equilibrium: excess demand; tenants with flats pay less; fewer flats offered, worse quality, waiting lists; better to build more; judgement
+J | A band could sell 20,000 tickets at £40 or ask for £90, the price at which demand equals supply. At £40, 80,000 fans want one. ~ Do you think that the band should charge £90? | revenue £1.8m or £0.8m; no shortage, no resale; fans with less money, reputation; lottery; judgement
+## practice
+D | excess demand | when more is demanded than supplied at a given price; so there's a shortage
+D | market forces | demand and supply; which together set the price in a market
+D | equilibrium quantity | the quantity that is bought and sold at the equilibrium price; where demand equals supply
+D | a surplus | more of a good is supplied than demanded at the current price; so goods are left over
+S | possible causes of a rise in the price of bread. | bad wheat harvest; dearer energy; higher wages; more demand; new tax
+S | possible causes of a fall in the price of phones. | better technology; more competition; lower demand; cheaper parts; new model
+S | labels that a supply and demand diagram needs. | price; quantity; D; S; equilibrium
+P | reason why shops cut the price of winter coats in March. | demand falls and there's excess supply; a lower price helps to sell the rest
+P | effect of a fall in the price of tea on the market for coffee. | substitutes: demand for coffee shifts left; price and quantity of coffee fall
+P | effect of a subsidy for bus companies on the price of bus tickets. | costs fall and supply shifts right; so the price falls
+P | way in which prices act as a signal for producers. | a rising price shows that people want more; so firms move resources to this good
+C2 | The equilibrium changes from £5 and 400 units to £6 and 350 units. Work out the change in revenue. | £2,000 and £2,100; revenue rises by £100
+C2 | A price rises from £2.40 to £3.00. Work out the percentage change. | 0.60 ÷ 2.40 × 100; 25%
+C2 | At £10, demand is 500 and supply is 380. What is the excess demand, and what percentage of demand is not met? | 120; 24%
+N | A heatwave has reduced the potato harvest. Chips are made from potatoes. ~ the effect on the market for chips, using a diagram. | potatoes dearer; cost up; supply of chips shifts left; higher price, lower quantity; substitutes such as rice gain demand
+N | A popular electric scooter is now made in a larger factory, and it has won a prize for safety. ~ what may happen to the equilibrium price and quantity. | supply shifts right; demand shifts right; quantity rises for certain; price depends on which shift is larger; two diagrams or one
+E | Football clubs often charge different prices for different matches. ~ whether this is a good way to set ticket prices. | reacts to demand; fills seats, more revenue; unfair, fans annoyed, complicated; judgement
+E | A supermarket wants to sell a fruit at a price below the equilibrium. ~ the effects on customers and farmers. | cheap for buyers, attracts customers; shortage; farmers earn less, supply less; short term; judgement
+J | In a drought, the price of bottled water rises from £1 to £4. ~ Do you think that the government should stop sellers from raising the price? | need, poor, fairness; price signals: more water is brought, people use less; shortage; alternative: state gives water; judgement
+J | A country's farmers earn little because milk prices have fallen. ~ Do you think that the government should buy the extra milk to keep prices high? | farmers' income, jobs; cost, waste, higher price for consumers; excess supply grows; alternatives; judgement
+## cards
+What is the equilibrium price? ~~ The price at which quantity demanded equals quantity supplied.
+What happens when the price is above the equilibrium? ~~ There's excess supply (a surplus), so the price falls.
+What happens when the price is below the equilibrium? ~~ There's excess demand (a shortage), so the price rises.
+What happens to price and quantity if demand rises? ~~ Both rise.
+What happens to price and quantity if supply falls? ~~ The price rises, and the quantity falls.
+How is revenue shown on a diagram? ~~ As the rectangle price × quantity at the equilibrium.
+What do prices tell producers? ~~ A high price signals that more should be made. A low one signals less.

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 3.9 — Market Failure and Externalities</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.9 Market Failure and Externalities</h1>
+<p class="spec-ref">OCR GCSE Economics (J205) &mdash; Component 02: Economic objectives and the role of government</p>
+
+<h2>What this topic covers</h2>
+
+<p>Markets are often good at sharing out resources. But a factory can poison a river and pay <strong>nothing</strong> for it. The market has <strong>failed</strong>. This topic explains why this happens and what governments can do about it.</p>
+
+<h2>1. What is market failure?</h2>
+
+<div class="definition">
+    <strong>Market failure</strong> is when a market doesn't allocate resources <strong>efficiently</strong>. Too much or too little of something is produced.
+</div>
+
+<table>
+    <tr><th>Too <strong>much</strong></th><th>Too <strong>little</strong></th></tr>
+    <tr><td>Cigarettes, pollution, traffic</td><td>Education, vaccinations, parks</td></tr>
+    <tr><td>Harm to others is <strong>ignored</strong></td><td>Benefits to others are <strong>ignored</strong></td></tr>
+</table>
+
+<p>What does this cost society? Resources are <strong>wasted</strong>, people become ill, nature is damaged, and useful things aren't made.</p>
+
+<h2>2. Externalities</h2>
+
+<div class="definition">
+    An <strong>externality</strong> is an effect on a <strong>third party</strong>, someone who neither buys nor sells the product.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Social cost is private cost plus external cost" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="eg_ext" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Private cost</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">paid by the buyer</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">or the seller</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">External cost</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">paid by third</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">parties</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_ext)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Social cost</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the full cost</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">to society</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_ext)"/>
+</svg></div>
+
+<table>
+    <tr><th></th><th>Production</th><th>Consumption</th></tr>
+    <tr><td><strong>Negative</strong></td><td>A chemical plant pollutes a river</td><td>A driver adds to traffic and fumes</td></tr>
+    <tr><td><strong>Positive</strong></td><td>A beekeeper's bees pollinate a farmer's trees</td><td>A vaccination protects others too</td></tr>
+</table>
+
+<h3>Costs and benefits</h3>
+
+<div class="definition">
+    <strong>Private</strong> costs and benefits go to the person or firm that <strong>decides</strong>. <strong>External</strong> ones go to <strong>others</strong>. <strong>Social</strong> ones are both together.
+</div>
+
+<ul>
+    <li><strong>Social cost = private cost + external cost</strong></li>
+    <li><strong>Social benefit = private benefit + external benefit</strong></li>
+</ul>
+
+<p><em>A steel firm's private cost is £50 a tonne. Pollution costs the town £12 a tonne. What is the social cost?</em></p>
+
+<div class="answer">
+    <p>£50 + £12 = <strong>£62</strong> a tonne. The firm pays only £50. So steel is <strong>too cheap</strong>, and too much of it is made.</p>
+</div>
+
+<p><em>A factory has private costs of £80,000 and private benefits of £110,000. External costs are £45,000. Is it good for society?</em></p>
+
+<div class="answer">
+    <p>Social cost: £80,000 + £45,000 = £125,000. Social benefit: £110,000. Society <strong>loses £15,000</strong>, although the owner makes a profit of £30,000.</p>
+</div>
+
+<p><em>A tree gives its owner a benefit of £40. Neighbours gain £15, and the council saves £5. What is the social benefit?</em></p>
+
+<div class="answer">
+    <p>External benefit: £15 + £5 = £20. Social benefit: £40 + £20 = <strong>£60</strong>. The owner sees only £40, so <strong>too few</strong> trees are planted.</p>
+</div>
+
+<h2>3. Why does the market fail?</h2>
+
+<p>People and firms think about their <strong>own</strong> costs and benefits. A driver thinks about petrol, not about the neighbour's lungs. The <strong>price</strong> doesn't show the full cost, so it gives the wrong <strong>signal</strong>.</p>
+
+<h2>4. What can governments do?</h2>
+
+<h3>1 Taxes</h3>
+
+<p>A tax <strong>raises</strong> the price of a harmful good, so people buy less. <strong>UK examples:</strong> cigarettes, alcohol, petrol, sugary drinks.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Makes the <strong>polluter</strong> pay</td><td>Little effect if demand is <strong>inelastic</strong></td></tr>
+    <tr><td>Brings <strong>revenue</strong> for hospitals and schools</td><td>Hits <strong>poor</strong> people hardest</td></tr>
+    <tr><td>People can still <strong>choose</strong></td><td>Hard to know the right <strong>level</strong></td></tr>
+</table>
+
+<h3>2 Subsidies</h3>
+
+<p>A subsidy <strong>lowers</strong> the price of a useful good, so people buy more. <strong>Examples:</strong> buses, electric vehicles, home insulation.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td>Encourages <strong>good</strong> choices</td><td><strong>Expensive</strong> for taxpayers</td></tr>
+    <tr><td>Helps new, clean <strong>technology</strong></td><td>Some would have bought it <strong>anyway</strong></td></tr>
+</table>
+
+<h3>3 State provision</h3>
+
+<p>The government <strong>provides</strong> a good itself and pays for it through taxes. <strong>Examples:</strong> NHS hospitals, state schools, street lights.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td><strong>Everyone</strong> can use it, rich or poor</td><td>Very <strong>high</strong> cost, so an opportunity cost</td></tr>
+    <tr><td>Large positive <strong>externalities</strong></td><td>May be <strong>inefficient</strong>, long waiting lists</td></tr>
+</table>
+
+<h3>4 Laws and regulation</h3>
+
+<p>Rules can <strong>limit</strong> or <strong>ban</strong> something. <strong>Examples:</strong> no smoking inside pubs, a minimum age for alcohol, limits for car fumes.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td><strong>Quick</strong> and clear</td><td>Checks cost <strong>money</strong></td></tr>
+    <tr><td>Works even if demand is <strong>inelastic</strong></td><td>Firms may move <strong>abroad</strong> or break the rules</td></tr>
+</table>
+
+<h3>5 Information</h3>
+
+<p>Campaigns and labels help people to make <strong>better</strong> choices. <strong>Examples:</strong> health warnings, traffic-light labels on food.</p>
+
+<table>
+    <tr><th>Strengths</th><th>Weaknesses</th></tr>
+    <tr><td><strong>Cheap</strong>, people stay free</td><td>Easy to <strong>ignore</strong></td></tr>
+    <tr><td>Can change habits for <strong>good</strong></td><td>Works <strong>slowly</strong></td></tr>
+</table>
+
+<div class="exam-tip">In evaluation questions, the best policy is often a <strong>mixture</strong>. Explain why two policies work well together, such as a tax on cars plus better buses.</div>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 6-mark "evaluate" question.</p>
+
+<p><em>A city wants to charge drivers £10 a day to enter its centre. Is this a good way to reduce the external costs of driving?</em></p>
+
+<div class="answer">
+    <p>Drivers cause external costs such as fumes, noise and traffic jams, but they don't pay for them. A charge of £10 makes driving dearer, so some people will take the bus, cycle or share a car. Third parties, such as people who live there, breathe cleaner air. The city also earns money, which it can spend on buses. On the other hand, people who have to drive to work may have no alternative. Their demand is inelastic, so they pay but don't change. For low earners, £10 is a much larger part of their income. Overall, I think the charge is a good idea if the city improves public transport first, because then more people have a real choice.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Calling every cost an external cost. The firm's <strong>wages</strong> and materials are <strong>private</strong> costs.</li>
+    <li>Forgetting <strong>who</strong> the third party is. Name them.</li>
+    <li>Saying that a tax "stops" pollution. It only <strong>reduces</strong> it.</li>
+    <li>Leaving out <strong>opportunity cost</strong> when you assess subsidies or state provision.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give one example of each of the four types of externality?</li>
+    <li>Can you work out social cost and social benefit?</li>
+    <li>Can you explain why harmful goods are overproduced?</li>
+    <li>Can you name five policies and give a strength and a weakness of each?</li>
+    <li>Can you explain why elasticity matters for a tax?</li>
+</ul>
+
+</div>
+</body>
+</html>

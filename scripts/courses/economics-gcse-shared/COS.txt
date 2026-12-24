@@ -1,0 +1,96 @@
+# Business objectives, costs, revenue, profit (a o)
+## green
+What are "fixed costs"? | Costs that don't change with output | Costs that rise when output rises | Costs that are paid only by customers | Costs that are the same for all firms
+What are "variable costs"? | Costs that change with output | Costs that stay the same at any output | Costs that a firm pays only once in its life | Costs that the government pays for a firm
+Which of these is a fixed cost for a bakery? | Rent | Flour | Sugar | Paper bags
+Which of these is a variable cost for a bakery? | Flour | Rent | Insurance | The manager's yearly salary
+How do you work out total cost? | Fixed costs + variable costs | Fixed costs − variable costs | Fixed costs × variable costs | Price × quantity
+How do you work out average cost? | Total cost ÷ output | Total cost × output | Total cost + output | Output ÷ total cost
+What is "total revenue"? | All the money that a firm gets from its sales | All the money that a firm spends on production | The money that's left after costs have been paid | The money that a firm has borrowed from a bank
+How do you work out total revenue? | Price × quantity sold | Price + quantity sold | Price ÷ quantity sold | Price − total cost
+How do you work out profit? | Total revenue − total cost | Total cost − total revenue | Total revenue + total cost | Total revenue × total cost
+What is a "loss"? | Total cost is higher than total revenue | Total revenue is higher than total cost | Total cost and total revenue are equal | Fixed costs are higher than variable costs
+What is "average revenue"? | Total revenue ÷ quantity sold | Total revenue × quantity sold | Total cost ÷ quantity sold | Total revenue − total cost
+When every unit is sold at the same price, average revenue equals... | the price | the profit | the total cost | the output
+What is the main objective of many firms? | To make as much profit as possible | To pay as much tax as possible | To have as few customers as possible | To raise their costs each year
+What does "market share" mean? | A firm's sales as a percentage of all sales in the market | A firm's profit as a percentage of its total costs | The part of a market hall that a firm rents each week | The number of markets in which a firm sells its goods
+What is "sales growth"? | An increase in the amount that a firm sells | An increase in the price of raw materials | An increase in the number of rival firms | An increase in the taxes that a firm pays
+What is another objective besides profit? | Protecting the environment | Losing all customers | Raising average cost | Making products unsafe
+Fixed costs are £500, and variable costs are £300. What is the total cost? | £800 | £200 | £150,000 | £500
+Total cost is £1,000 for 50 units. What is the average cost? | £20 | £50 | £950 | £1,050
+A firm sells 200 units at £4. What is its total revenue? | £800 | £204 | £50 | £196
+Total revenue is £900, and total cost is £650. What is the profit? | £250 | £1,550 | £900 | £650
+## amber
+A firm makes nothing this month. What does it still have to pay? | Its fixed costs | Its variable costs | Its total revenue | Nothing at all
+Fixed costs are £2,000. Each unit costs £3 to make. What is the total cost of 500 units? | £3,500 | £1,500 | £2,003 | £2,500
+Fixed costs are £1,200 for 400 units. What is the average fixed cost? | £3 | £4 | £1,600 | £800
+What happens to average fixed cost when output rises? | It falls, because the cost is spread over more units | It rises, because the firm has to pay more rent | It stays the same, because fixed costs never change | It doubles, because more raw materials are needed
+A firm makes 1,000 mugs. Total cost is £4,000, and each mug sells for £5.50. What is its profit? | £1,500 | £5,500 | £4,000 | £9,500
+Total cost is £7,200, and revenue is £6,500. What is the result? | A loss of £700 | A profit of £700 | A loss of £13,700 | A profit of £6,500
+How can a firm raise its profit without selling more? | By cutting its average cost | By raising its fixed costs | By paying more for materials | By cutting its price
+Why does a rise in the price of a good often encourage a firm to produce more? | The profit on each unit is higher | The cost of each unit is lower | The firm has to pay less rent | The number of rivals gets smaller
+A firm cuts its price to win customers from rivals. Which objective does it have? | A larger market share | A higher profit per unit | A lower output | A cleaner environment
+Why may a new firm aim to survive and not to make the highest profit? | It has few customers and high costs at the start | It has too many customers and no costs at the start | It isn't allowed to make a profit in the first year | It already has the largest share of the market
+A firm moves production to a country with very low wages and no safety rules. What conflict does this show? | Profit against ethics | Growth against market share | Fixed against variable costs | Revenue against sales
+How may ethical behaviour raise a firm's profit in the long run? | It attracts customers who care about fairness | It makes every product cheaper to produce | It means that the firm pays no wages at all | It stops all other firms from competing
+Which of these is a variable cost for a taxi firm? | Fuel | Car insurance | Office rent | Licence fees
+Total cost is £900 at 100 units and £1,500 at 250 units. What happens to average cost? | It falls from £9 to £6 | It rises from £6 to £9 | It falls from £9 to £5 | It stays at £9
+A firm has 12,000 customers in a market of 80,000. What is its market share? | 15% | 12% | 6.7% | 68%
+Revenue rises by 10%, and total cost rises by 20%. What happens to profit? | It depends on the size of the two amounts | It must rise, because revenue has gone up | It must stay the same, because both went up | It becomes exactly zero in every case
+Which cost would rise if a pizza shop sold more pizzas? | The cost of cheese | The cost of the shop sign | The rent for the building | The interest on its loan
+A firm's average cost is £8, and its price is £11. It sells 300 units. What is its profit? | £900 | £3,300 | £2,400 | £300
+What will a firm probably do if it makes losses for many years? | Close down and leave the market | Employ many more workers | Lower its price even further | Open more factories
+Why do shareholders care about profit? | They receive part of it and want the firm to be worth more | They have to pay the firm's costs with their own wages | They want the firm to stay as small as it possibly can | They get a fixed wage, whether the firm does well or not
+## red
+Fixed costs are £6,000, variable cost is £4 a unit, and the price is £10. How many units must be sold to cover all costs? | 1,000 | 600 | 1,500 | 429
+A firm sells 2,000 units at £6 with an average cost of £5. It cuts the price to £5.50 and sells 3,000, with an average cost of £4.40. What happens to profit? | It rises by £1,300 | It falls by £1,000 | It rises by £3,300 | It stays the same
+Total costs are £5,000 at 0 units and £9,000 at 800 units. What is the variable cost per unit? | £5 | £11.25 | £6.25 | £4
+Why might a firm accept a lower profit today? | To gain market share and earn more in future | To pay more tax than its rivals in future | To make sure that its costs stay high in future | To reduce the number of its customers in future
+A firm's revenue rises, but its profit falls. Which explanation is possible? | Its costs have risen by more than its revenue | Its costs have fallen by more than its revenue | It has sold fewer goods at the same price | Its fixed costs have been spread over more units
+A company advertises that it's "green", but it still pollutes rivers. Why might this harm it? | Customers may lose trust, so sales may fall | Customers may gain trust, so sales may rise | Its raw materials become cheaper straight away | Its fixed costs are certain to fall to zero
+A small shop has an average cost of £2.10 for milk. A supermarket has £1.60. What follows? | The supermarket can sell at £1.90 and make a profit, but the shop can't | The shop can sell at £1.90 and make a profit, but the supermarket can't | Both can sell at £1.90 and make the same amount of profit on each | Neither can make a profit on milk, whatever the price is in the area
+Raising wages above the legal minimum costs a firm more. Why may profit still rise? | Workers may stay longer and produce more | Workers may leave sooner and produce less | Wages aren't part of the firm's total costs | Revenue is always higher when costs are higher
+Which statement about profit is correct? | It is the reward for enterprise and shows where resources are wanted | It is the reward for labour and shows how hard the staff have worked | It is the same as revenue when a firm has only variable costs to pay | It is a cost that firms have to pay to the owners of land each month
+A firm doubles output. Total cost rises from £10,000 to £16,000. What happens to average cost? | It falls by 20% | It rises by 60% | It falls by 40% | It stays the same
+## w-green
+D | variable costs | costs that change with output; for example, raw materials
+D | profit | the money that is left; when total cost is taken away from total revenue
+S | objectives of a business, other than profit. | sales growth; market share; survival; ethics; environment; customer satisfaction
+P | way in which a firm could reduce its average costs. | buy cheaper materials or use better machines; so each unit costs less to make
+## w-amber
+N | A T-shirt company has fixed costs of £8,000 a month. It has doubled its output from 2,000 to 4,000 shirts. ~ the effect of higher output on the company's costs and profit. | average fixed cost from £4 to £2; variable total rises; average cost falls; profit per shirt rises if price is the same; must be able to sell them; perhaps lower price
+N | The price of cotton has risen by 30%. A clothes firm sells its shirts in a market with many rivals. ~ the effect on the firm's costs, revenue and profit. | variable cost up; average cost up; supply left; if price rises, elastic demand: revenue falls; if not, profit per shirt falls; find other suppliers
+P | reason why some firms don't only aim for the highest profit. | they may want to protect the environment or treat workers well; because of owners' values or their reputation
+C2 | A firm has fixed costs of £1,500 and variable costs of £2.50 a unit. It makes and sells 1,000 units at £6. Work out its profit. | total cost: 1,500 + 2,500 = £4,000; revenue £6,000; profit £2,000
+## w-red
+E | A café owner has falling profits. She thinks about buying cheaper coffee beans. ~ whether cheaper beans are a good way to increase profit. | variable and average cost fall; higher profit per cup; worse quality, customers leave, revenue falls; alternatives: price, energy, new products; judgement
+J | A fashion company can produce in a country with wages of £1 an hour and poor safety or in the UK at much higher cost. ~ Do you think that the company should produce in the UK? | ethics, reputation, quality, transport; cost, price, rivals, jobs abroad; improve conditions there; customers' PED; judgement
+## practice
+D | fixed costs | costs that stay the same whatever the output is; for example, rent
+D | total revenue | all the money that a firm receives from sales; price × quantity
+D | average cost | the cost of each unit; total cost ÷ output
+D | market share | a firm's sales as a percentage of the total sales in the market
+D | a loss | when total cost is higher than total revenue
+S | fixed costs of a gym. | rent; insurance; equipment loan; managers' salaries
+S | variable costs of a pizza restaurant. | cheese; flour; boxes; hourly wages; delivery fuel
+P | reason why average cost usually falls when output rises. | fixed costs are spread over more units; so each unit carries less of them
+P | way in which a firm can increase its total revenue. | cut its price if demand is elastic; many more units are sold
+P | reason why profit is important for a firm. | it can be invested in new machines; so the firm can grow
+P | way in which the aim of profit can harm the environment. | cleaner production costs more; so a firm may choose to pollute
+C2 | Total cost is £12,600 for 1,800 units. The price is £9.50. Work out the profit per unit. | average cost: £7; profit per unit: £2.50
+C2 | A firm's total revenue is £48,000 from 3,200 units. Work out its average revenue. | £15
+C2 | Fixed costs are £3,600, and output is 900 units. Average cost is £7. Work out the total variable cost. | total cost: £6,300; variable cost: £2,700
+N | A hairdresser's rent has risen by £600 a month. ~ the effect on her costs and possible decisions. | fixed cost up; average cost up; profit falls; raise price: depends on PED; more customers to spread cost; move
+N | A maker of phone cases has sold more, but its profit has fallen. ~ possible reasons for the lower profit. | lower price; higher costs, overtime, adverts; fixed costs for new building; numbers; long term
+E | A streaming company makes a loss every year but gains millions of customers. ~ whether this is a sensible strategy. | market share, later raise price, spread fixed costs; needs loans, rivals, customers may leave; judgement
+E | A supermarket wants to sell only Fairtrade bananas. ~ the effects on its profit. | higher cost, price; loyal, ethical customers, reputation; others switch; demand elastic; judgement
+J | A family bakery makes a small profit. It could raise prices by 10% or open a second shop. ~ Do you think that it should open a second shop? | more revenue, lower average cost; risk, loan, rent; price: quick, loyal customers, rivals; judgement
+J | Some people say that firms have no duty except to make a profit. ~ Do you think that firms should aim only for profit? | jobs, innovation, tax; environment, workers, customers; law; long-term reputation; judgement
+## cards
+What is the difference between fixed and variable costs? ~~ Fixed costs don't change with output. Variable costs do.
+What is the formula for total cost? ~~ Fixed costs + variable costs.
+What is the formula for average cost? ~~ Total cost ÷ output.
+What is the formula for total revenue? ~~ Price × quantity sold.
+What is the formula for profit? ~~ Total revenue − total cost.
+What objectives can a firm have? ~~ Profit, sales growth, market share, survival and ethical aims.
+Why does average fixed cost fall when output rises? ~~ The same cost is spread over more units.

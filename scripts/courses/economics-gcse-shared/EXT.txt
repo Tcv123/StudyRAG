@@ -1,0 +1,97 @@
+# Market failure and externalities (a o)
+## green
+What is "market failure"? | When a market doesn't allocate resources in the best way | When a market is closed because of bad weather | When a firm in a market has to close down | When a price in a market is very low
+What is an "externality"? | An effect on people who aren't part of the deal | A product that is sold in a foreign country | A cost that a firm pays to its own workers | A price that is set by the government
+What is a "negative externality"? | A cost to third parties | A benefit to third parties | A loss made by a firm | A fall in the price
+What is a "positive externality"? | A benefit to third parties | A cost to third parties | A profit made by a firm | A rise in the price
+Which of these is a negative externality? | Smoke from a factory | The wages paid by a factory | The price of the factory's goods | The profit of the factory
+Which of these is a positive externality? | A vaccination that protects other people too | A noisy party that keeps your neighbours awake | A car that adds to the traffic in a city | A chemical that a company puts in a river
+Who is a "third party"? | Someone who neither buys nor sells the product | The third customer who enters a shop | A government that sets the price | The firm that sells the product
+What are "private costs"? | Costs to the person or firm that makes the decision | Costs to everybody except the decision maker | Costs that a firm keeps secret from its rivals | Costs that are paid by the government
+What is "social cost"? | Private cost plus external cost | Private cost minus external cost | The cost of a party with friends | The cost of using social media
+What is "social benefit"? | Private benefit plus external benefit | Private benefit minus external benefit | Money that is paid to people without a job | The profit of all firms in a country
+What does a tax on a harmful product do? | It raises the price | It lowers the price | It makes it illegal | It has no effect at all
+What does a subsidy on a useful product do? | It lowers the price | It raises the price | It bans the product | It makes it scarce
+Which product is taxed heavily in the UK because of its external costs? | Cigarettes | Bread | Books | Children's clothes
+What is "regulation"? | Rules that firms and people must follow by law | Money that is given to firms by the state | An advert that informs people about a product | A tax on the income of people with high pay
+What does "state provision" mean? | The government itself provides a good or service | The government forbids a good or service | Private firms provide a good at a high price | People have to make the good themselves
+Which service does the UK government provide free of charge at the point of use? | NHS hospital treatment | Hairdressing | Cinema tickets | Car repairs
+What might be an external cost of building a new airport? | More noise for people who live nearby | The wages of the builders | The price of the land that is bought | The cost of concrete and glass
+Which policy gives people facts about the harm of smoking? | Information provision | A subsidy | A minimum wage | State provision
+What is the "sugar tax" in the UK placed on? | Soft drinks with a lot of sugar | All kinds of food in shops | Fruit and vegetables | Bags of sugar for baking
+Why does pollution show that a market has failed? | The price doesn't include the full cost to society | The price is much too high for consumers to pay | The firm hasn't been able to sell its products | The government has produced too many goods
+## amber
+A steel firm's private cost is £50 a tonne, and external cost is £12. What is the social cost? | £62 | £38 | £50 | £600
+A course gives a student a benefit of £900 and society another £300. What is the social benefit? | £1,200 | £600 | £900 | £300
+Why are goods with negative externalities overproduced? | Producers don't have to pay the full social cost | Producers have to pay more than the social cost | Consumers don't want to buy any of these goods | The government always pays producers a subsidy
+Why are goods with positive externalities underconsumed? | People think only of their own benefit when they decide | People think of the benefit to society when they decide | The price of these goods is always equal to zero | The law allows people to buy only one of them
+Driving to work causes traffic jams for others. What kind of externality is this? | A negative externality of consumption | A negative externality of production | A positive externality of consumption | A positive externality of production
+A beekeeper's bees pollinate a farmer's apple trees. What is this? | A positive externality of production | A negative externality of production | A negative externality of consumption | A private cost to the farmer
+A farm's chemicals kill fish in a river. What is this? | A negative externality of production | A negative externality of consumption | A positive externality of production | A private benefit for the fishermen
+How does a tax on petrol reduce an external cost? | The price rises, so people drive less | The price falls, so people drive more | People drive more to use up the tax | It makes the roads in cities wider
+Why is a tax on cigarettes only partly effective? | Demand is price inelastic, as smokers are addicted | Demand is price elastic, as there are many substitutes | The tax lowers the price that smokers have to pay | Smokers don't pay any taxes to the government
+What is an advantage of taxes over a ban? | The government gets revenue, and people still have a choice | The government loses revenue, and people have no choice at all | The harmful product disappears completely in a very short time | No one has to pay a higher price than they did before
+What is a problem with subsidies? | They cost taxpayers money that could be used elsewhere | They bring the government more money than it needs | They make useful goods more expensive for consumers | They reduce the number of people who use the good
+What is a drawback of regulation? | It costs money to check that firms obey the rules | It has no effect, because firms may choose to ignore it | It gives the government too much tax revenue | It lowers the price of all goods in the market
+Why does the government provide street lights? | Private firms couldn't charge people for using them | Private firms would make far too much profit on them | Nobody would benefit from having them in the street | They have a high negative externality for people nearby
+Which policy would best increase the number of people who get a flu vaccination? | Offering it free of charge | Taxing each vaccination | Limiting it to a few cities | Raising its price each month
+A company must pay for every tonne of carbon it releases. What is the aim? | To make the polluter pay the external cost | To make consumers pay less for the product | To help the company to increase its output | To stop the company from paying wages
+Which is an external benefit of a new railway line? | Less traffic on the roads near it | The ticket income of the operator | Shorter journeys for its passengers | The profit of the building firm
+Which is a private benefit of going to university? | A higher salary for the graduate | A lower crime rate in the country | New ideas that help other firms | More tax revenue for the government
+Why may a campaign against junk food fail? | People may ignore the information | People may pay a higher price | Junk food may become illegal | Junk food may be given out free
+What is an external cost of drinking too much alcohol? | Police and hospitals have more work | The drinker has a headache the next day | The drinker spends money on drinks | The pub has to pay for its beer
+What is the opportunity cost of a government subsidy for solar panels? | Other spending, such as on schools, that is given up | The money that households save on electricity bills | The sunlight that is lost on cloudy days in winter | The number of solar panels that are fitted to roofs
+## red
+A factory's private costs are £80,000 and its private benefits £110,000. External costs are £45,000, and there are no external benefits. Should society want this production? | No, the social cost is £15,000 higher than the social benefit | Yes, the private benefit is £30,000 higher than the private cost | Yes, the social benefit is £15,000 higher than the social cost | No, the private cost is £45,000 higher than the private benefit
+When does a tax correct a negative externality perfectly? | When it's equal to the external cost | When it's equal to the private cost | When it's as high as possible | When it brings in no revenue
+Why is it hard to set the right level of a pollution tax? | It's difficult to measure the external cost in money | It's difficult to find any firms that pollute the air | It's easy to know the exact cost to each person | It's against the law to tax a company that pollutes
+A tax is placed on plastic bags, and their use falls by 95%. What does this suggest? | Demand for bags was elastic, because people could reuse others | Demand for bags was inelastic, because people had no choice | The supply of bags was perfectly inelastic before the tax | The tax raised a very large amount of money for shops
+Strict pollution rules in one country make a firm move abroad. What is this an example of? | Government action with an unintended effect | A positive externality of a government tax | Perfect allocation of resources by markets | A private cost turning into a social benefit
+Why might a government use a tax and information together? | Demand is inelastic, and facts may change people's habits | Demand is elastic, and facts may make people buy more | The tax lowers the price, and facts raise it once again | Neither of them has any effect on people's behaviour
+Why is climate change especially hard to solve? | Emissions in one country harm people in all countries | Emissions in one country harm only that country | No country produces any emissions at the moment | It has no external costs for people in the future
+Which policy would harm poor families most? | A higher tax on petrol and heating | A subsidy for bus tickets | Free vaccinations at school | A ban on a dangerous chemical
+How do subsidies for electric cars lead to a better allocation of resources? | More people choose a product with lower external costs | Fewer people choose a product with lower external costs | The government earns money from each car that is sold | Carmakers are forced by law to stop using any metals
+Who bears most of a tax on a product with very inelastic demand? | Consumers, through a higher price | Producers, through a lower price | The government, through lower revenue | Third parties, through more pollution
+## w-green
+D | an externality | a cost or benefit to third parties; who are not involved in producing or buying the good
+D | market failure | when the market allocates resources inefficiently; for example, too much of a harmful good is produced
+S | ways in which a government can reduce negative externalities. | taxes; regulation; bans; information; subsidies for alternatives
+P | reason why a factory's pollution is a negative externality. | it harms people nearby who don't buy or sell the goods; and the firm doesn't pay for this
+## w-amber
+N | More and more people are ordering parcels online. Vans fill the streets of a city all day. ~ the externalities of these deliveries. | negative: noise, air pollution, jams; third parties: residents; production; positive: fewer car trips to shops; social cost is higher than private cost
+N | A government gives families £500 if they buy an electric bike. ~ how this subsidy may correct market failure. | price falls, demand extends; fewer cars: less pollution, jams, better health; external benefits; under-consumption corrected
+P | benefit to society of free school education. | educated people are more productive; so there's more growth, less crime and more tax revenue
+C2 | A power station's private cost is £64 per unit, and its external cost is £18. The price is £70. Work out by how much the social cost is above the price. | social cost 64 + 18 = £82; 82 − 70 = £12
+## w-red
+E | A city wants to charge drivers £10 a day to enter its centre. ~ whether this charge is a good way to reduce the external costs of driving. | fewer cars, cleaner air, revenue for buses; inelastic for workers, unfair to poor, shops lose; alternatives needed; judgement
+J | Sugary drinks cause health problems that cost hospitals billions. A government can tax them more heavily or run a campaign in schools. ~ Do you think that the tax is the better policy? | price up, demand down, revenue, firms use less sugar; inelastic, regressive; campaign: cheap, slow, long-term habits; both; judgement
+## practice
+D | a negative externality | a cost to third parties; for example, noise from an airport
+D | a positive externality | a benefit to third parties; for example, fewer infections because others are vaccinated
+D | social cost | the total cost to society; private cost plus external cost
+D | a subsidy | money paid by the government to producers or consumers; to encourage production or consumption
+D | state provision | when the government supplies goods or services itself; paid for by taxes
+S | external costs of air travel. | noise; air pollution; carbon emissions; traffic near airports
+S | external benefits of education. | higher productivity; less crime; new ideas; more tax revenue
+S | goods that the UK government taxes to reduce external costs. | cigarettes; alcohol; petrol; sugary drinks
+P | reason why a tax on pollution can reduce it. | firms' costs rise; so they produce less or switch to cleaner technology
+P | disadvantage of regulation as a way of correcting market failure. | inspectors are expensive; and some firms may break the rules anyway
+P | reason why healthcare has positive externalities. | a healthy person doesn't infect others; and can go on working and paying taxes
+P | way in which information can correct a market failure. | people learn about the harm; so they buy less of the harmful good
+C2 | The private benefit of a tree is £40. Neighbours gain £15 and the council £5. Work out the social benefit. | external 15 + 5 = £20; £60
+C2 | A tax of 24p a litre is put on a drink that costs £1.20. Work out the percentage increase in price if all the tax is passed on. | 0.24 ÷ 1.20 × 100; 20%
+C2 | A town's 8,000 smokers each cost the health service £450 a year. A campaign makes 15% of them quit. How much is saved? | 1,200 quit; £540,000
+N | A paper mill puts waste into a river. ~ why this is a market failure. | external cost: fish, swimmers, water firms; not in price; overproduction; resources misallocated; social cost above private
+N | A country bans petrol cars in cities. ~ the effects of this regulation. | clean air, health; costs for drivers, firms; new demand for electric cars, buses; checks; quick and certain
+E | A government gives all pupils a free breakfast. ~ this kind of state provision. | concentration, health, equality, parents work; cost, taxes, opportunity cost, waste; only for those in need; judgement
+E | A country is thinking of a high tax on flights. ~ the advantages and disadvantages of such a tax. | fewer flights, emissions, revenue; tourism, jobs, poorer families; people fly from neighbours; judgement
+J | Some people say that all vaccinations should be compulsory. ~ Do you think that the government should force people? | external benefit, protects weak; freedom, cost, checks; alternative: free, information; judgement
+J | A chemical firm employs 900 people but pollutes the air. ~ Do you think that the government should close it? | external costs, health; jobs, output, tax; alternative: tax, limits, filters; judgement
+## cards
+What is an externality? ~~ A cost or benefit to third parties outside the deal.
+What is the formula for social cost? ~~ Social cost = private cost + external cost.
+What is the formula for social benefit? ~~ Social benefit = private benefit + external benefit.
+Which policies correct externalities? ~~ Taxes, subsidies, state provision, regulation and information.
+Why are goods with negative externalities overproduced? ~~ The price doesn't include the external cost.
+What is a weakness of taxes on harmful goods? ~~ If demand is inelastic, consumption hardly falls, and the poor are hit hardest.
+What is a weakness of subsidies and state provision? ~~ They're expensive, so there's an opportunity cost.

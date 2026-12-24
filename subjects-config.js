@@ -106,6 +106,8 @@
     'Psychology': ['Eduqas'],
     // OCR has no GCSE Sociology.
     'Sociology': ['OCR'],
+    // GCSE Economics is AQA 8136 and OCR J205 only.
+    'Economics': ['Edexcel A', 'Edexcel B', 'Eduqas'],
   };
 
   // Subjects that are visible at A-Level / AS but not yet ready — render
@@ -115,7 +117,8 @@
   // GCSE subjects that are listed but have no notes or diagnostics yet.
   // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,
   // Computer Science, English Language, English Literature, History,
-  // Religious Studies, French, German, Spanish, Business Studies, Psychology, Sociology.
+  // Religious Studies, French, German, Spanish, Business Studies, Psychology, Sociology,
+  // Economics.
   const comingSoonGcse = [];
 
   // Despite the name (kept for existing callers), this checks the list for
@@ -125,7 +128,7 @@
     return comingSoonGcse.includes(subjectName);
   }
 
-  // Subject set restricted to GCSE. Further Maths and Economics are not
+  // Subject set restricted to GCSE. Further Maths is not
   // offered at GCSE on this platform; the
   // MFL subjects are GCSE-only for now (no A-Level content yet).
   const gcseSubjectNames = [
@@ -146,6 +149,7 @@
     'Business Studies',
     'Psychology',
     'Sociology',
+    'Economics',
   ];
 
   // Subjects that only have GCSE content — hidden at AS / A-Level.

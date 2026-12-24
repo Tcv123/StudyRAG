@@ -1,0 +1,97 @@
+# Unemployment: types, rate, causes, consequences, policies (a o)
+## green
+Who is "unemployed"? | A person who wants to work but can't find a job | A person who has retired and gets a pension | A child who goes to school all day | A person who works only at weekends
+What does the "Claimant Count" measure? | People who claim benefits because they're out of work | All people who have a part-time job in the country | People who have asked their boss for higher pay | All families who have more than three children
+How do you work out the unemployment rate? | Unemployed ÷ labour force × 100 | Labour force ÷ unemployed × 100 | Unemployed ÷ population of the world × 100 | Employed ÷ unemployed × 100
+Who belongs to the labour force? | People with a job and people looking for one | Only people who have a full-time job | Everyone in the country from birth to death | Only people who work with their hands
+What is "seasonal" unemployment? | People have no work at certain times of the year | People have no work because of a recession | People have no work because their industry has died | People are between two jobs for a few weeks
+What is "frictional" unemployment? | People are moving between jobs | People's skills are no longer needed | People have no work in winter | People lose their jobs in a recession
+What is "cyclical" unemployment? | Unemployment caused by low demand in a recession | Unemployment caused by bad weather in the winter | Unemployment of people who ride a bike to work | Unemployment of people who have just left school
+What is "structural" unemployment? | Industries decline, and workers' skills no longer fit | Workers take a few weeks to choose between new jobs | Builders can't work because of the snow and ice | People work fewer hours because they want more free time
+A ski instructor has no work in July. What kind of unemployment is this? | Seasonal | Cyclical | Structural | Frictional
+A miner loses their job because the last coal mine in the region closes. What kind is this? | Structural | Seasonal | Frictional | Voluntary
+A shop worker loses their job in a recession because fewer people go shopping. What kind is this? | Cyclical | Seasonal | Frictional | Structural
+A student has just finished university and is applying for jobs. What kind is this? | Frictional | Cyclical | Structural | Seasonal
+How does unemployment affect a person's income? | It falls | It rises | It stays the same | It doubles
+How does unemployment affect the government's budget? | Less tax revenue, more spending on benefits | More tax revenue, less spending on benefits | More tax revenue and more spending on benefits | It has no effect on tax or benefits
+What helps workers whose skills are no longer needed? | Training in new skills | A longer holiday | A higher rent | Fewer job adverts
+What is a "vacancy"? | A job that is free | A person without a job | A holiday from work | A closed factory
+4 people out of a labour force of 50 are unemployed. What is the unemployment rate? | 8% | 4% | 12.5% | 2%
+What might long-term unemployment do to a person? | Harm their health and confidence | Improve their skills at work | Raise their pension | Make them richer
+Which of these isn't part of the labour force? | A retired person | A part-time worker | A person looking for a job | A self-employed plumber
+Which office helps people in the UK to find work? | The Jobcentre | The Post Office | The Town Hall library | The Royal Mint
+## amber
+A town has 46,000 people in work and 4,000 who are looking for work. What is the unemployment rate? | 8% | 8.7% | 4% | 92%
+The labour force is 32 million, and the unemployment rate is 5%. How many people are unemployed? | 1.6 million | 6.4 million | 0.16 million | 5 million
+Why does a fall in demand for goods cause unemployment? | Firms produce less, so they need fewer workers | Firms produce more, so they need fewer workers | Firms raise wages, so more people want to work | Firms can't find workers, so they have to close
+Which policy would best reduce structural unemployment? | Retraining workers for growing industries | Lower interest rates for a few months | Paying higher benefits for a longer time | Longer school holidays in the summer
+Which policy would best reduce cyclical unemployment? | Higher government spending to raise demand | Lower government spending to reduce demand | Higher interest rates to make loans dearer | Higher income tax to reduce spending
+Which policy would best reduce frictional unemployment? | A website that lists all vacancies | A higher rate of income tax | A new motorway in ten years | A ban on part-time jobs
+Why may a whole region suffer if one large factory closes? | Local shops and suppliers lose customers too | Local shops and suppliers gain customers | Everybody else in the region gets a pay rise | House prices in the region rise quickly
+Why may the Claimant Count be lower than the true number of unemployed people? | Some unemployed people can't or don't claim benefits | Some employed people pretend that they have no job | It counts every unemployed person at least twice | It includes all people who look after their children
+Why might unemployment harm growth? | Fewer goods are made, as labour isn't being used | More goods are made, as labour is used better | People without a job spend more than before | Firms have fewer workers to choose from
+What is a possible benefit of some unemployment for firms? | It's easier to find workers, and wages rise less | It's harder to find workers, and wages rise faster | Customers have more money to spend on products | The government lowers all taxes for the firms
+How could unemployment affect crime? | It may rise, because people are poor or bored | It must fall, because people stay at home | It may fall, because people have more income | There's no possible link between the two
+Many tasks in banks are now done by computers. What kind of unemployment may follow? | Structural | Seasonal | Frictional | Cyclical
+Unemployment falls from 6% to 4.5%. How has it changed? | By 1.5 percentage points | By 1.5 people | By 4.5 percentage points | By 6 percentage points
+Why may very high benefits lead to more unemployment? | Some people may have less reason to look for work | Some people may have more reason to look for work | Firms may want to take on more people than before | The state may collect far too much money in tax
+What makes it hard for unemployed people to move to regions with more jobs? | High house prices and family ties | Low house prices and good trains | Too many vacancies in their home town | The minimum wage is the same everywhere
+How can unemployment lead to skills being lost? | People forget or don't update what they used to do | People learn new skills in every week without work | Firms train the unemployed better than their own staff | Schools stop teaching pupils to read and write
+How might lower interest rates reduce unemployment? | People and firms borrow and spend more | People and firms save more and spend less | Banks have to give jobs to their customers | Firms pay more for the loans that they have
+How might a cut in taxes on employers affect jobs? | It's cheaper to employ people, so there may be more | It's dearer to employ people, so there may be fewer | Workers have to pay the tax themselves in full | It has no effect, as firms don't pay any taxes
+Which event would probably increase unemployment? | A sharp fall in exports | A rise in consumer spending | A boom in house building | A new car factory opening
+Farm workers pick strawberries in June and July only. How could a farmer reduce their unemployment? | By growing other crops for the rest of the year | By growing even more strawberries in June | By paying them less during the summer months | By selling strawberries at a lower price
+## red
+In a town, 2,400 of 40,000 people in the labour force are unemployed. A factory with 1,000 workers closes. What is the new rate? | 8.5% | 6% | 2.5% | 3.4%
+The number of unemployed people rises, but the unemployment rate falls. How is this possible? | The labour force has grown even faster | The labour force has become much smaller | The rate counts only people with a job | It isn't possible in any circumstances
+Why is it difficult to reduce structural unemployment? | New skills take time to learn, and new jobs may be far away | New jobs can be learnt in a day and are always close to home | Higher demand solves it at once in every industry and region | The people concerned already have the skills that firms want
+Unemployment is 3.5%, and firms can't find workers. What would higher government spending probably cause? | Higher wages and prices rather than many more jobs | Many more jobs without any effect on wages and prices | A large rise in the number of unemployed people | A fall in the price of most goods and services
+Which cost of unemployment is an external cost? | More stress for families and more crime in the area | The worker's own loss of income from the job | The worker's own loss of skills over the years | The worker's lower pension when they're old
+A government spends £12,000 a year on each unemployed person and loses £5,000 in tax. How much do 50,000 more unemployed people cost it? | £850 million | £600 million | £250 million | £85 million
+Which figure would best show that unemployment is mainly structural? | Many vacancies for engineers, and many unemployed miners | Few vacancies in any industry, and falling GDP in all regions | Higher unemployment each winter, and lower each summer | Most unemployed people find a new job within two weeks
+Why may unemployment stay high for a while after a recession has ended? | Firms wait until they're sure that demand will last | Firms employ more people than they need at once | GDP must keep falling before firms take on staff | The government doesn't allow firms to employ people
+A policy pays firms £3,000 for each unemployed person that they employ. What is a risk? | They may sack old workers in order to get the money | They may employ too few people because of the money | It makes it more expensive for firms to take on people | Unemployed people may lose the right to have a job
+Why might a fall in the Claimant Count not be good news? | The rules for claiming benefits may have become stricter | More people may have found a well-paid job in their region | The labour market may have become better than it was before | More firms may have advertised vacancies than in the past
+## w-green
+D | unemployment | when people who are willing and able to work; can't find a job
+D | structural unemployment | when an industry declines or technology changes; so workers' skills no longer match the jobs
+S | types of unemployment. | cyclical; structural; seasonal; frictional
+P | effect of unemployment on the government. | it pays more in benefits; and receives less income tax
+## w-amber
+N | A steel plant with 3,000 workers is the largest employer in a small town. It's going to close. ~ the consequences for the town. | structural unemployment; income, spending falls; shops, suppliers; young people leave; skills lost; crime, health; council loses revenue
+N | A country is in recession. GDP has fallen by 4% in a year. ~ why unemployment is likely to rise and how this may make the recession worse. | lower demand, less output, derived demand for labour; cyclical; less income, less spending; further job losses: circle; confidence, investment
+P | reason why long-term unemployed people find it hard to get a job. | their skills are out of date; so employers prefer other people
+C2 | A country has 27.6 million people in work and 2.4 million unemployed. Work out the unemployment rate. | labour force 30 million; 2.4 ÷ 30 × 100 = 8%
+## w-red
+E | Robots have replaced many factory workers in a region. The government wants to offer free training courses. ~ whether training is a good way to reduce unemployment there. | fits structural; skills, productivity, higher wages; cost, time, older workers, no jobs nearby; attract firms as well; judgement
+J | Unemployment has gone up from 4% to 9% in a recession. A government can cut income tax or build new schools. ~ Do you think that building schools is the better way to create jobs? | direct jobs, materials, long-term education; slow planning; tax cut: quick, more spending, but saved or spent on imports; debt; judgement
+## practice
+D | the unemployment rate | the percentage of the labour force; that is out of work and looking for a job
+D | the Claimant Count | the number of people; who claim unemployment-related benefits
+D | cyclical unemployment | unemployment caused by a fall in demand; for example, in a recession
+D | frictional unemployment | short-term unemployment; when people are moving between jobs
+D | seasonal unemployment | when work is available only at certain times of the year; for example, in tourism
+S | consequences of unemployment for an individual. | less income; poorer health; lost skills; loss of confidence; debt
+S | policies to reduce unemployment. | more government spending; lower taxes; lower interest rates; training; job centres
+S | causes of unemployment. | recession; new technology; decline of an industry; seasons; competition from abroad
+P | reason why technology can lead to unemployment. | machines do the work of people; so workers whose skills aren't needed lose their jobs
+P | way in which unemployment affects firms. | people have less income; so firms sell fewer goods
+P | reason why a low unemployment rate benefits an economy. | more output is produced; and more people pay taxes
+P | way in which better public transport may reduce unemployment. | people can reach jobs in other towns; so vacancies are filled faster
+C2 | In a region, 1.2 million people work and 84,000 are unemployed. Work out the unemployment rate to 1 decimal place. | labour force 1,284,000; 6.5%
+C2 | Unemployment falls from 1.5 million to 1.26 million. Work out the percentage change. | −0.24 ÷ 1.5 × 100; −16%
+C2 | The labour force is 18 million. The unemployment rate rises from 4% to 5.5%. How many more people are out of work? | 1.5% of 18 million; 270,000
+N | In a seaside town, unemployment is 4% in summer and 11% in winter. ~ the causes and consequences of this. | seasonal, tourism; low yearly income, young people leave, shops close in winter; tax; idea: conferences, other industries
+N | A country's unemployment rate is only 2.5%. ~ how this may affect workers, firms and prices. | easy to find work, wages up; costs, shortage of workers, output limited; inflation; machines, migration
+E | A government wants to stop paying benefits after three months without a job. ~ the effects of this policy. | incentive to look, lower spending; poverty, bad matches, crime, health; depends on vacancies; judgement
+E | In a recession, a government pays part of the wages if firms keep their workers. ~ this policy. | jobs, skills, spending saved, fast recovery; cost, debt, keeps weak firms alive; short-term only; judgement
+J | Some people say that artificial intelligence will make millions of people unemployed. ~ Do you think that governments should limit its use? | jobs lost, inequality; productivity, new jobs, falling behind; training instead; judgement
+J | A region has 12% unemployment. A company offers 500 jobs if it gets a subsidy of £10 million. ~ Do you think that the region should pay? | £20,000 per job, less benefits, local spending; firm may leave, opportunity cost; conditions; judgement
+## cards
+How do you work out the unemployment rate? ~~ Unemployed ÷ labour force × 100.
+What are the four types of unemployment? ~~ Cyclical, structural, frictional and seasonal.
+What causes cyclical unemployment? ~~ Low total demand, especially in a recession.
+What causes structural unemployment? ~~ Industries decline or technology changes, so skills no longer fit.
+What are the effects of unemployment on the government? ~~ Less tax revenue and more spending on benefits.
+How can governments reduce cyclical unemployment? ~~ By raising demand: more spending, lower taxes, lower interest rates.
+How can governments reduce structural unemployment? ~~ Training, help with moving and new firms for the region.

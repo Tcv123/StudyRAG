@@ -1,0 +1,96 @@
+# Labour market, wage determination, differentials, gross and net pay (a o)
+## green
+Who demands labour in the labour market? | Firms and other employers | Workers and their families | Only trade unions | Only students
+Who supplies labour in the labour market? | Workers | Employers | Customers | Shareholders
+What is a "wage"? | The price of labour | The price of land | The price of a loan | The price of a machine
+What happens to wages if the demand for workers rises? | They rise | They fall | They stay the same | They become zero
+What happens to wages if the supply of workers rises? | They fall | They rise | They stay the same | They double
+What is "gross pay"? | Pay before anything is taken away | Pay after tax has been taken away | Pay for work at weekends only | Pay for the most dangerous jobs
+What is "net pay"? | Pay after deductions such as tax | Pay before deductions such as tax | Pay for people who work online | Pay for the first month of a job
+Which of these is taken from gross pay? | Income tax | Rent for a flat | Food for the family | A bus ticket
+What is "National Insurance"? | A payment from earnings that helps to fund benefits and the state pension | A private insurance that pays if your home is damaged by fire or by water | A payment from the government to every person who has found a new job | A tax on goods in shops that is collected by the owner of the shop
+What is a "pension contribution"? | Money that is saved from pay for retirement | Money that is paid for a new car or house | Money that an old person earns from a job | Money that a school pays for its pupils
+What is the "minimum wage"? | The lowest hourly pay that the law allows | The highest hourly pay that the law allows | The average pay of all workers in a country | The pay that a worker gets in the first hour
+What is a "wage differential"? | A difference in pay between workers | A difference between prices in two shops | The time between two days of payment | The tax that is taken from a wage
+What is a "trade union"? | An organisation of workers that tries to improve pay and conditions | An organisation of firms that agree on the price of their products | An agreement between countries to trade without any extra taxes | A government office that helps people who want to start a business
+What is "overtime"? | Extra hours of work beyond the normal ones | A break in the middle of the working day | Arriving at work later than you should | Leaving your job before you're 65
+What does a "salary" usually mean? | A fixed amount per year, paid monthly | An amount that is paid for each item made | An amount that a customer adds to a bill | A fixed amount for each hour of overtime
+Which job needs the longest training? | Surgeon | Shop assistant | Cleaner | Waiter
+A worker earns £12 an hour for 30 hours. What is the gross pay? | £360 | £42 | £250 | £420
+Gross pay is £500, and deductions are £90. What is the net pay? | £410 | £590 | £500 | £90
+What is the "equilibrium wage"? | The wage at which demand for and supply of labour are equal | The wage that is paid to everyone in the same company | The wage that the government pays to people without a job | The wage at which nobody wants to work any more
+What does "skilled" work need? | Training or special knowledge | No training at all | Only physical strength | Only a good friend
+## amber
+Demand for electric cars rises. What happens in the market for battery engineers? | Demand for engineers and their wages rise | Demand for engineers and their wages fall | The supply of engineers falls to zero | Nothing, because cars aren't workers
+Many people train as web designers. What is the likely effect on their wages? | They fall, because supply has shifted to the right | They rise, because supply has shifted to the right | They rise, because demand has shifted to the left | They don't change, because skills don't matter
+Why do surgeons earn more than cleaners? | Few people have the skills, and training takes years | Many people have the skills, and training is short | Hospitals need more surgeons than cleaners | Cleaners refuse to accept a higher wage
+Why might an oil worker at sea earn more than one on land? | The job is dangerous and far from home | The job is easy and close to home | The worker has fewer skills than others | The company sells less oil from the sea
+A robot can do the work of packers. What is the likely effect on the packers? | Demand for them falls, and so do their wages | Demand for them rises, and so do their wages | Supply of them falls to zero in a week | They earn exactly what a robot costs
+Gross pay is £2,400 a month. Income tax is £271, National Insurance £108 and pension £120. What is net pay? | £1,901 | £2,021 | £1,941 | £2,899
+A worker earns £15 an hour for 40 hours and 1.5 times this rate for 6 hours of overtime. What is the gross pay? | £735 | £690 | £600 | £825
+A salary is £30,000 a year. What is the gross pay per month? | £2,500 | £3,000 | £2,000 | £600
+Income tax is 20% of earnings above £12,570. How much tax is paid on £22,570? | £2,000 | £4,514 | £2,514 | £1,000
+How can a trade union raise the pay of its members? | By bargaining for all of them together | By asking each member to work for less | By increasing the supply of workers | By buying goods for them in bulk
+If the minimum wage is set above the equilibrium wage, what may happen? | Some workers may lose their jobs | Firms will want more workers | Fewer people will look for work | Wages will fall for everybody
+What is a benefit of a higher minimum wage? | Low-paid workers have more money to spend | Firms have lower costs and more profit | All prices in shops fall by the same amount | People need fewer skills to get a job
+Why may two people in the same job earn different wages? | One has more experience or works in a dearer city | The law says that nobody may earn the same wage | One has a longer name or a better car | The government sets each worker's wage by itself
+A care home can't find enough staff. How can it attract more? | Offer higher pay or better conditions | Offer lower pay and longer hours | Ask for more qualifications than before | Reduce the number of days off
+Immigration brings more fruit pickers to a country. What is the likely effect? | More workers are employed at a lower wage | Fewer workers are employed at a higher wage | More workers are employed at a higher wage | Fewer workers are employed at a lower wage
+How is the labour market linked to the product market? | Demand for a product creates demand for the workers who make it | Demand for a product has no effect on the workers who make it | A higher wage always creates more demand for a product | A lower price of a product always creates higher wages
+What might discrimination in the labour market mean? | Some groups are paid less for the same work | All groups are paid the same for the same work | Skilled workers are paid more than unskilled ones | Workers are paid more for work at night
+How does better education affect the labour market? | The supply of skilled workers rises | The supply of skilled workers falls | The demand for all workers falls | The number of unskilled workers rises
+Why do some people accept lower pay for a certain job? | They enjoy it, or it has other benefits | They don't know that wages exist | They're forced to by the minimum wage | They want to pay a higher tax
+A bus company raises wages because many drivers have left. What does this suggest? | There was excess demand for drivers | There was excess supply of drivers | The market was in equilibrium | Nobody wants to travel by bus
+## red
+A nurse's gross pay rises by 5%, and prices rise by 7%. What happens to what the nurse can buy? | It falls | It rises | It stays the same | It doubles
+Income tax is 20% above £12,570, and National Insurance is 8% above £12,570. What is the net pay on £32,570? | £26,970 | £23,450 | £28,570 | £27,970
+Demand for nurses rises, but nurses must train for three years. What happens in the short run? | Wages rise a lot, as supply is inelastic | Wages rise little, as supply is elastic | Wages fall, as supply can't change | Wages stay the same, as training is free
+Why do footballers earn so much more than nurses? | Few people have their talent, and it brings clubs huge revenue | Many people have their talent, and clubs have little revenue | Football is more important for a country's health than nursing | The government decides what every footballer is allowed to earn
+Workers' productivity rises by 10%, and their wages rise by 4%. What happens to the labour cost of each unit? | It falls | It rises | It stays the same | It doubles
+A town has only one large employer. How does this affect wages? | They may be low, because workers have no other choice | They may be high, because workers have many other choices | They're always equal to those in the largest city | They're set by the workers, because there are more of them
+A firm pays more than its rivals do. Why might this lower its costs? | Fewer workers leave, so it spends less on training | More workers leave, so it spends less on training | It attracts workers who have fewer skills | It has to pay less income tax on its profit
+Employers must pay a new tax for every worker. What is the most likely effect? | Demand for labour shifts to the left | Demand for labour shifts to the right | Supply of labour shifts to the right | There's a movement along supply only
+Which statement about the effect of a minimum wage is the most accurate? | It depends on how elastic the demand for labour is | It always causes a large rise in unemployment | It never causes any unemployment at all | It affects only the pay of managers and owners
+The supply of workers in a country falls because many have retired. Wages rise. What may firms do? | Invest in machines and train the workers they have | Employ many more people at the wage they paid before | Stop using machines and ask for more retired people | Lower the price of their goods as costs have fallen
+## w-green
+D | gross pay | the total pay that a worker earns; before deductions such as tax
+D | net pay | the pay that a worker takes home; after income tax, National Insurance and pension have been deducted
+S | deductions from a worker's gross pay. | income tax; National Insurance; pension contribution; student loan
+P | reason why wages rise when the demand for workers increases. | firms compete for workers; so they offer higher pay to attract them
+## w-amber
+N | A new film studio has opened near a small town. It needs 400 carpenters and electricians. ~ the effect on the local labour market, using a diagram. | demand for skilled workers shifts right, D1 to D2; wage W1 to W2; more employed; supply extends; other firms must pay more; training
+N | A town has shortages of dentists but too many people who want to work in shops. ~ why there are differences in wages between the two jobs. | dentists: long training, few, inelastic supply, high demand; shop: many can do it, supply large, easy to replace; importance, skills; diagram
+P | reason why people in dangerous jobs may be paid more. | fewer people want to do them; so employers must offer more to attract workers
+C2 | Zara works 35 hours at £14 an hour and 5 hours at time and a half. Deductions are £92. Work out her net pay. | £490 + £105 = £595; £595 − £92 = £503
+## w-red
+E | A government plans to raise the minimum wage by 12%. Many cafés say that they'll have to close. ~ the effects of a higher minimum wage on workers and firms. | more income, spending, motivation, less inequality; costs up, fewer jobs, higher prices, machines; depends on elasticity; judgement
+J | A hospital can't find enough nurses. It can raise pay by 10% or bring in nurses from other countries. ~ Do you think that raising pay is the better solution? | attracts, keeps staff, motivation; cost, opportunity cost, training takes years; foreign nurses: quick, trained; language, other countries lose; judgement
+## practice
+D | the labour market | the market in which workers sell their labour; and employers buy it
+D | a wage differential | a difference in pay between jobs or workers; for example, between doctors and cleaners
+D | the minimum wage | the lowest hourly rate that employers may pay; set by law
+D | a trade union | an organisation of workers; that bargains with employers for better pay and conditions
+S | reasons for differences in wages between jobs. | skills; training; danger; demand; responsibility; region
+S | factors that affect the supply of labour to a job. | pay; training; conditions; population; migration; status
+S | factors that affect the demand for labour. | demand for the product; productivity; wage; machines; taxes on employers
+P | reason why wages may be higher in London than in other cities. | living costs are higher, so workers need more; or many firms compete for workers
+P | way in which an employer can attract workers without higher pay. | flexible hours, training or free meals; so the job is more attractive
+P | effect of more training on a worker's wage. | the worker is more productive and has rarer skills; so employers pay more
+P | reason why teenagers may be paid less than adults. | less experience and lower productivity; the minimum wage for them is lower
+C2 | Omar's salary is £27,600 a year. He pays £3,006 income tax, £1,202 National Insurance and £1,380 for his pension. What is his net pay per month? | £22,012 a year; £1,834.33 a month
+C2 | A worker's pay rises from £12.50 to £13.25 an hour. Work out the percentage increase. | 0.75 ÷ 12.50 × 100; 6%
+C2 | Pay is taxed at 20% above £12,570. How much tax does a person pay on £18,000? | £5,430 is taxed; £1,086
+N | Supermarkets are introducing self-service tills. ~ the effect on the market for cashiers. | capital replaces labour; demand for cashiers shifts left; lower wage and fewer jobs; some new jobs: technicians; retraining
+N | More people in a country are going to university. ~ how this may affect wages. | supply of graduates right; their wages may fall; fewer people for practical jobs: plumbers' wages rise; productivity
+E | A bus company wants to pay drivers a bonus if they're never late. ~ the effects of this bonus. | motivation, better service; unsafe driving, stress, traffic isn't their fault; cost; judgement
+E | A country invites skilled workers from abroad. ~ the effects on its labour market. | fills shortages, growth, taxes; lower wages for some, housing; other countries lose; judgement
+J | Some people say that no manager should earn more than 20 times as much as the firm's lowest-paid worker. ~ Do you think that there should be such a limit? | fairness, motivation; talent leaves, reward for responsibility; how to control; taxes instead; judgement
+J | A student can start work as a plumber at 18 or go to university. ~ Do you think that university is the better choice? | higher lifetime pay in many jobs; debt, lost wages; plumber: skills shortage, own business; interests; judgement
+## cards
+What is the difference between gross and net pay? ~~ Gross: before deductions. Net: after tax, National Insurance and pension.
+How are wages determined? ~~ By the demand for labour (firms) and the supply of labour (workers).
+What happens to wages if demand for workers rises? ~~ They rise, and more people are employed.
+What happens to wages if the supply of workers rises? ~~ They fall, and more people are employed.
+Why do wages differ between jobs? ~~ Skills, training, danger, responsibility, demand and region.
+What is the minimum wage? ~~ The lowest hourly pay that the law allows.
+What do trade unions do? ~~ They bargain for better pay and conditions for their members.

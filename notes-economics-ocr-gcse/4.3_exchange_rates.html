@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 4.3 — Exchange Rates</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.3 Exchange Rates</h1>
+<p class="spec-ref">OCR GCSE Economics (J205) &mdash; Component 02: International trade and the global economy</p>
+
+<h2>What this topic covers</h2>
+
+<p>If you go on holiday to Spain, you need <strong>euros</strong>. How many do you get for your pounds? That depends on the <strong>exchange rate</strong>. This topic shows you how to convert money, why rates change and who gains or loses.</p>
+
+<h2>1. What is an exchange rate?</h2>
+
+<div class="definition">
+    The <strong>exchange rate</strong> is the <strong>price</strong> of one currency in terms of another. For example, £1 = €1.20.
+</div>
+
+<table>
+    <tr><th></th><th>Example</th><th>You get</th></tr>
+    <tr><td>The pound becomes <strong>stronger</strong></td><td>€1.20 → €1.30</td><td><strong>More</strong> euros for £1</td></tr>
+    <tr><td>The pound becomes <strong>weaker</strong></td><td>€1.20 → €1.10</td><td><strong>Fewer</strong> euros for £1</td></tr>
+</table>
+
+<p>If the pound gets stronger against the euro, the euro automatically gets <strong>weaker</strong> against the pound.</p>
+
+<h2>2. Converting money</h2>
+
+<ul>
+    <li>Pounds → foreign currency: <strong>multiply</strong> by the rate.</li>
+    <li>Foreign currency → pounds: <strong>divide</strong> by the rate.</li>
+</ul>
+
+<p><em>£1 = €1.16. How much is a bike that costs €638 in pounds?</em></p>
+
+<div class="answer">
+    <p>€638 ÷ 1.16 = <strong>£550</strong>.</p>
+</div>
+
+<p><em>A family changes £850 into dollars at £1 = $1.28 and spends $960. How many pounds does it get for the rest?</em></p>
+
+<div class="answer">
+    <p>£850 × 1.28 = $1,088. $1,088 − $960 = $128. $128 ÷ 1.28 = <strong>£100</strong>.</p>
+</div>
+
+<div class="exam-tip">Check your answer: if £1 is worth more than one euro, the number of euros must be <strong>larger</strong> than the number of pounds.</div>
+
+<p><em>The pound falls from €1.25 to €1.15. What is the percentage change?</em></p>
+
+<div class="answer">
+    <p>−0.10 ÷ 1.25 × 100 = <strong>−8%</strong>. A stay in Spain now costs a British family more.</p>
+</div>
+
+<h2>3. What determines the rate?</h2>
+
+<p>A currency is bought and sold like any other good. <strong>Demand</strong> and <strong>supply</strong> decide its price.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 305" style="width:100%;max-width:700px;height:auto" role="img" aria-label="The exchange rate is set by demand and supply" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="178" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">The market for pounds</text><line x1="58" y1="262" x2="58" y2="43.599999999999994" stroke="#1f2937" stroke-width="2.4"/><line x1="58" y1="262" x2="307.6" y2="262" stroke="#1f2937" stroke-width="2.4"/><text x="50" y="45.599999999999994" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">$ per £</text><text x="298" y="296" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Pounds</text><line x1="58" y1="157" x2="178" y2="157" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="178" y1="157" x2="178" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="51" y="161" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">e</text><text x="178" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q</text><line x1="82" y1="73" x2="274" y2="241" stroke="#1d4ed8" stroke-width="2.4"/><text x="280" y="245" text-anchor="start" font-size="13" font-weight="700" fill="#1d4ed8">D</text><line x1="82" y1="241" x2="274" y2="73" stroke="#b91c1c" stroke-width="2.4"/><text x="280" y="77" text-anchor="start" font-size="13" font-weight="700" fill="#b91c1c">S</text>
+<text x="528" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">More demand for pounds</text><line x1="408" y1="262" x2="408" y2="43.599999999999994" stroke="#1f2937" stroke-width="2.4"/><line x1="408" y1="262" x2="657.6" y2="262" stroke="#1f2937" stroke-width="2.4"/><text x="400" y="45.599999999999994" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">$ per £</text><text x="648" y="296" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Pounds</text><line x1="408" y1="176.32" x2="505.91999999999996" y2="176.32" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="505.91999999999996" y1="176.32" x2="505.91999999999996" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="401" y="180.32" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">e1</text><text x="505.91999999999996" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q1</text><line x1="408" y1="131.79999999999998" x2="556.8" y2="131.79999999999998" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="556.8" y1="131.79999999999998" x2="556.8" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="401" y="135.79999999999998" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">e2</text><text x="556.8" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q2</text><line x1="420" y1="104.5" x2="580.8" y2="245.2" stroke="#1d4ed8" stroke-width="2.4"/><text x="586.8" y="249.2" text-anchor="start" font-size="13" font-weight="700" fill="#1d4ed8">D1</text><line x1="480" y1="62.5" x2="636" y2="192.7" stroke="#1d4ed8" stroke-width="2.4"/><text x="642" y="196.7" text-anchor="start" font-size="13" font-weight="700" fill="#1d4ed8">D2</text><line x1="432" y1="241" x2="624" y2="73" stroke="#b91c1c" stroke-width="2.4"/><text x="630" y="77" text-anchor="start" font-size="13" font-weight="700" fill="#b91c1c">S</text>
+</svg></div>
+
+<table>
+    <tr><th>Who <strong>demands</strong> pounds?</th><th>Who <strong>supplies</strong> pounds?</th></tr>
+    <tr><td>Foreigners who buy UK <strong>exports</strong></td><td>Britons who buy <strong>imports</strong></td></tr>
+    <tr><td>Foreign <strong>tourists</strong> in the UK</td><td>British tourists <strong>abroad</strong></td></tr>
+    <tr><td>Foreigners who <strong>save</strong> or invest in the UK</td><td>Britons who save or invest <strong>abroad</strong></td></tr>
+</table>
+
+<h3>What can change it?</h3>
+
+<table>
+    <tr><th>Change</th><th>Effect on the pound</th></tr>
+    <tr><td>UK <strong>exports</strong> rise</td><td>Demand up → <strong>stronger</strong></td></tr>
+    <tr><td>UK <strong>interest rates</strong> rise</td><td>Foreigners save here → <strong>stronger</strong></td></tr>
+    <tr><td><strong>Foreign</strong> firms build factories in the UK</td><td>Demand up → <strong>stronger</strong></td></tr>
+    <tr><td>Britons buy more <strong>imports</strong></td><td>Supply up → <strong>weaker</strong></td></tr>
+    <tr><td>High <strong>inflation</strong> in the UK</td><td>Exports fall → <strong>weaker</strong></td></tr>
+    <tr><td>Investors are <strong>worried</strong></td><td>They sell pounds → <strong>weaker</strong></td></tr>
+</table>
+
+<p><strong>Example:</strong> in June 2016, the UK voted to leave the EU. Many investors were worried and sold pounds. Within hours, the pound had fallen by about <strong>8%</strong> against the dollar.</p>
+
+<h2>4. How do exports and imports change?</h2>
+
+<p><em>A jacket from the UK costs £120, and a laptop from the USA costs $900.</em></p>
+
+<table>
+    <tr><th>Rate</th><th>Jacket in the USA</th><th>Laptop in the UK</th></tr>
+    <tr><td>£1 = <strong>$1.20</strong></td><td>$144</td><td>£750</td></tr>
+    <tr><td>£1 = <strong>$1.50</strong> (stronger)</td><td><strong>$180</strong></td><td><strong>£600</strong></td></tr>
+</table>
+
+<p>So with a strong pound, exports are <strong>dearer</strong> and imports <strong>cheaper</strong>.</p>
+
+<div class="exam-tip">Learn the word <strong>SPICED</strong>: <strong>S</strong>trong <strong>P</strong>ound, <strong>I</strong>mports <strong>C</strong>heap, <strong>E</strong>xports <strong>D</strong>ear.</div>
+
+<h2>5. Who gains and who loses?</h2>
+
+<table>
+    <tr><th></th><th><strong>Strong</strong> pound</th><th><strong>Weak</strong> pound</th></tr>
+    <tr><td><strong>Consumers</strong></td><td>Gain: <strong>cheap</strong> imports and holidays</td><td>Lose: dearer food, fuel and phones</td></tr>
+    <tr><td><strong>Exporters</strong></td><td><strong>Lose</strong> foreign customers</td><td><strong>Gain</strong> customers</td></tr>
+    <tr><td><strong>Importers</strong></td><td><strong>Gain</strong></td><td><strong>Lose</strong></td></tr>
+    <tr><td>Firms that use foreign <strong>materials</strong></td><td><strong>Lower</strong> costs</td><td><strong>Higher</strong> costs</td></tr>
+    <tr><td>UK <strong>hotels</strong></td><td>Fewer foreign guests</td><td><strong>More</strong> foreign guests</td></tr>
+</table>
+
+<h3>Effects on the whole economy</h3>
+
+<table>
+    <tr><th></th><th>Strong pound</th><th>Weak pound</th></tr>
+    <tr><td><strong>Inflation</strong></td><td><strong>Lower</strong></td><td><strong>Higher</strong></td></tr>
+    <tr><td><strong>Growth</strong> and jobs</td><td>May <strong>fall</strong></td><td>May <strong>rise</strong></td></tr>
+    <tr><td><strong>Balance of trade</strong></td><td>May get <strong>worse</strong></td><td>May get <strong>better</strong></td></tr>
+</table>
+
+<p>How strong the effect is depends on <strong>elasticity</strong>. A firm that makes special engines nobody else can make will sell them even if the pound is strong. And if people can't do without imported gas, they'll buy it even at a higher price.</p>
+
+<h2>6. The risk for firms</h2>
+
+<p><em>A British firm sells a machine for $54,000. When the contract is signed, £1 = $1.20. When the money arrives, £1 = $1.35.</em></p>
+
+<div class="answer">
+    <p>Expected: $54,000 ÷ 1.20 = £45,000. Received: $54,000 ÷ 1.35 = £40,000.</p>
+</div>
+
+<div class="answer">
+    <p>The firm loses <strong>£5,000</strong>, although it hasn't made any mistake.</p>
+</div>
+
+<p>So many firms agree on a rate in advance or build factories in the <strong>country</strong> where they sell their goods.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 6-mark "analyse" question.</p>
+
+<p><em>The pound has fallen from $1.40 to $1.15 in a year. What are the effects on consumers and producers in the UK?</em></p>
+
+<div class="answer">
+    <p>A weak pound makes goods from abroad dearer. Oil is paid for in dollars, for example, so petrol becomes more expensive for consumers. Their real income falls, and trips to the USA cost more. Producers are affected in different ways. Exporters gain, because their goods are cheaper for Americans. They can sell more and may employ more people. Hotels also have more foreign guests. But firms that need materials from abroad have higher costs. If they pass these on, prices rise, and inflation goes up.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Multiplying instead of <strong>dividing</strong> when you change back into pounds.</li>
+    <li>Saying that a strong currency is always <strong>good</strong>. It harms exporters.</li>
+    <li>Mixing up the <strong>exchange</strong> rate and the <strong>interest</strong> rate.</li>
+    <li>Leaving the <strong>labels</strong> off the diagram: price of pounds in dollars, quantity of pounds.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you convert in both directions?</li>
+    <li>Can you say who demands and who supplies pounds?</li>
+    <li>Can you show a change on a diagram?</li>
+    <li>Can you explain SPICED?</li>
+    <li>Can you say who gains from a weak pound and who loses?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.3 — Equilibrium Price</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.3 Equilibrium Price</h1>
+<p class="spec-ref">AQA GCSE Economics (8136) &mdash; Paper 1: How prices are determined</p>
+
+<h2>What this topic covers</h2>
+
+<p>Now we put <strong>demand</strong> and <strong>supply</strong> together. They decide the <strong>price</strong> of a good and how much of it is sold. This is the most useful diagram in the whole course.</p>
+
+<h2>1. Equilibrium</h2>
+
+<div class="definition">
+    The <strong>equilibrium price</strong> is the price at which the quantity <strong>demanded</strong> equals the quantity <strong>supplied</strong>. It's also called the <strong>market-clearing price</strong>.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 305" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Equilibrium price and quantity, and an increase in demand" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="178" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Equilibrium</text><line x1="58" y1="262" x2="58" y2="43.599999999999994" stroke="#1f2937" stroke-width="2.4"/><line x1="58" y1="262" x2="307.6" y2="262" stroke="#1f2937" stroke-width="2.4"/><text x="50" y="45.599999999999994" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Price</text><text x="298" y="296" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Quantity</text><line x1="58" y1="157" x2="178" y2="157" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="178" y1="157" x2="178" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="51" y="161" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Pe</text><text x="178" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Qe</text><line x1="82" y1="73" x2="274" y2="241" stroke="#1d4ed8" stroke-width="2.4"/><text x="280" y="245" text-anchor="start" font-size="13" font-weight="700" fill="#1d4ed8">D</text><line x1="82" y1="241" x2="274" y2="73" stroke="#b91c1c" stroke-width="2.4"/><text x="280" y="77" text-anchor="start" font-size="13" font-weight="700" fill="#b91c1c">S</text>
+<text x="528" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Demand increases</text><line x1="408" y1="262" x2="408" y2="43.599999999999994" stroke="#1f2937" stroke-width="2.4"/><line x1="408" y1="262" x2="657.6" y2="262" stroke="#1f2937" stroke-width="2.4"/><text x="400" y="45.599999999999994" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Price</text><text x="648" y="296" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Quantity</text><line x1="408" y1="176.32" x2="505.91999999999996" y2="176.32" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="505.91999999999996" y1="176.32" x2="505.91999999999996" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="401" y="180.32" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">P1</text><text x="505.91999999999996" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q1</text><line x1="408" y1="131.79999999999998" x2="556.8" y2="131.79999999999998" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="556.8" y1="131.79999999999998" x2="556.8" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="401" y="135.79999999999998" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">P2</text><text x="556.8" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q2</text><line x1="420" y1="104.5" x2="580.8" y2="245.2" stroke="#1d4ed8" stroke-width="2.4"/><text x="586.8" y="249.2" text-anchor="start" font-size="13" font-weight="700" fill="#1d4ed8">D1</text><line x1="480" y1="62.5" x2="636" y2="192.7" stroke="#1d4ed8" stroke-width="2.4"/><text x="642" y="196.7" text-anchor="start" font-size="13" font-weight="700" fill="#1d4ed8">D2</text><line x1="432" y1="241" x2="624" y2="73" stroke="#b91c1c" stroke-width="2.4"/><text x="630" y="77" text-anchor="start" font-size="13" font-weight="700" fill="#b91c1c">S</text>
+</svg></div>
+
+<table>
+    <tr><th>Price of a T-shirt</th><th>Demanded</th><th>Supplied</th><th>Situation</th></tr>
+    <tr><td>£6</td><td>500</td><td>100</td><td><strong>Excess demand</strong> of 400</td></tr>
+    <tr><td>£8</td><td>400</td><td>200</td><td><strong>Excess demand</strong> of 200</td></tr>
+    <tr><td><strong>£10</strong></td><td><strong>300</strong></td><td><strong>300</strong></td><td><strong>Equilibrium</strong></td></tr>
+    <tr><td>£12</td><td>200</td><td>400</td><td><strong>Excess supply</strong> of 200</td></tr>
+</table>
+
+<h2>2. Why does the price move to the equilibrium?</h2>
+
+<table>
+    <tr><th>Price is too <strong>low</strong></th><th>Price is too <strong>high</strong></th></tr>
+    <tr><td><strong>Excess demand</strong> (a shortage)</td><td><strong>Excess supply</strong> (a surplus)</td></tr>
+    <tr><td>Buyers <strong>compete</strong> for too few goods</td><td>Sellers have goods <strong>left over</strong></td></tr>
+    <tr><td>Sellers can <strong>raise</strong> the price</td><td>Sellers <strong>cut</strong> the price</td></tr>
+    <tr><td>→ The price <strong>rises</strong> to the equilibrium</td><td>→ The price <strong>falls</strong> to the equilibrium</td></tr>
+</table>
+
+<p>Demand and supply are called <strong>market forces</strong>, because they push the price to this point.</p>
+
+<h2>3. What happens when a curve shifts?</h2>
+
+<table>
+    <tr><th>Change</th><th>Example</th><th>Price</th><th>Quantity</th></tr>
+    <tr><td>Demand <strong>rises</strong></td><td>A hot summer and fans</td><td><strong>Up</strong></td><td><strong>Up</strong></td></tr>
+    <tr><td>Demand <strong>falls</strong></td><td>A toy goes out of fashion</td><td><strong>Down</strong></td><td><strong>Down</strong></td></tr>
+    <tr><td>Supply <strong>rises</strong></td><td>New technology for TVs</td><td><strong>Down</strong></td><td><strong>Up</strong></td></tr>
+    <tr><td>Supply <strong>falls</strong></td><td>A bad wheat harvest</td><td><strong>Up</strong></td><td><strong>Down</strong></td></tr>
+</table>
+
+<p>If <strong>demand</strong> shifts, price and quantity move in the <strong>same</strong> direction. If <strong>supply</strong> shifts, they move in <strong>opposite</strong> directions.</p>
+
+<h3>Four steps for every question</h3>
+
+<ol>
+    <li><strong>Which</strong> curve? Does the event affect buyers (D) or sellers (S)?</li>
+    <li>Which <strong>direction</strong>? More → right. Less → left.</li>
+    <li>Draw the new curve and mark the new <strong>equilibrium</strong>.</li>
+    <li>Say what happens to <strong>price</strong> and <strong>quantity</strong>.</li>
+</ol>
+
+<h3>If both curves shift</h3>
+
+<p>If demand <strong>and</strong> supply both rise, the quantity rises for certain. But the price may go up or down. It depends on which shift is <strong>larger</strong>.</p>
+
+<h2>4. Linked markets</h2>
+
+<p>A change in one market often spreads to others.</p>
+
+<table>
+    <tr><th>Link</th><th>Example</th></tr>
+    <tr><td><strong>Substitutes</strong></td><td>Beef gets dearer → demand for <strong>chicken</strong> rises → chicken gets dearer</td></tr>
+    <tr><td><strong>Complements</strong></td><td>Printers get cheaper → more are sold → demand for <strong>ink</strong> rises</td></tr>
+    <tr><td><strong>Raw materials</strong></td><td>Steel gets dearer → supply of <strong>cars</strong> falls → cars get dearer</td></tr>
+    <tr><td><strong>Factor markets</strong></td><td>More cakes are sold → demand for <strong>bakers</strong> rises → wages rise</td></tr>
+</table>
+
+<div class="exam-tip">In a linked-market question, draw <strong>two</strong> diagrams and explain the first one before the second.</div>
+
+<h3>A chain through several markets</h3>
+
+<p>Think of a bad year for coffee. The supply of <strong>coffee</strong> shifts left, and its price rises. Some people switch to <strong>tea</strong>, so the demand for tea shifts right, and tea gets dearer too. Cafés have higher <strong>costs</strong>, so the supply of drinks in cafés shifts left. People who drink less coffee also buy less <strong>milk</strong> and sugar, because these are complements. So one event can change the price in four or five markets. In the exam, two or three links explained <strong>well</strong> are better than a long list.</p>
+
+<h2>5. Price as a signal</h2>
+
+<p>Prices help to <strong>allocate resources</strong>.</p>
+
+<ul>
+    <li>They <strong>signal</strong> what people want.</li>
+    <li>They give firms a <strong>reason</strong> (profit) to make more of it.</li>
+    <li>They <strong>ration</strong> scarce goods: only people who are willing and able to pay get them.</li>
+</ul>
+
+<p><strong>But is it fair?</strong> People with little money may not be able to buy what they <strong>need</strong>. That's one reason why governments step in, for example with free health care.</p>
+
+<h2>6. Revenue on the diagram</h2>
+
+<p><strong>Total revenue = price × quantity.</strong> On the diagram, it's the <strong>rectangle</strong> between the axes and the equilibrium point.</p>
+
+<p><em>The equilibrium changes from £5 and 400 units to £6 and 350 units. What happens to revenue?</em></p>
+
+<div class="answer">
+    <p>£5 × 400 = £2,000. £6 × 350 = £2,100. Revenue <strong>rises by £100</strong>.</p>
+</div>
+
+<h3>A shortage with numbers</h3>
+
+<p>At a price of £8, 400 T-shirts are demanded and 200 are supplied. The shortage is 400 − 200 = <strong>200</strong>.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 6-mark "analyse" question.</p>
+
+<p><em>The price of oil has risen. Petrol is made from oil. Show the effect on the market for petrol, using a diagram.</em></p>
+
+<div class="answer">
+    <p>Oil is the main raw material for petrol, so producers' costs rise. They supply less petrol at every price, and the supply curve shifts to the left, from S1 to S2. At the old price P1, there's now excess demand. Drivers compete for the petrol, and the price rises to P2. As the price rises, demand contracts along the curve, and the quantity falls from Q1 to Q2. Many people need their car to get to work, so the quantity may fall only a little, but the price may rise a lot.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Shifting <strong>both</strong> curves when only one is affected.</li>
+    <li>Saying "the price rises, so demand shifts left". That's a <strong>movement</strong> along D.</li>
+    <li>Mixing up <strong>excess demand</strong> (too low a price) and excess supply (too high a price).</li>
+    <li>Leaving out the new <strong>labels</strong> P2 and Q2.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain why a price above the equilibrium falls?</li>
+    <li>Can you say what happens to price and quantity for all four shifts?</li>
+    <li>Can you explain a change in a linked market?</li>
+    <li>Can you show revenue on a diagram?</li>
+    <li>Can you explain what happens if both curves shift?</li>
+</ul>
+
+</div>
+</body>
+</html>

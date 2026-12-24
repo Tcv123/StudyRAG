@@ -1,0 +1,97 @@
+# Inflation: CPI, causes, consequences, policies, real and nominal values (a o)
+## green
+What is "inflation"? | A general rise in prices over time | A rise in the price of one product | A general fall in prices over time | A rise in the number of jobs
+What does CPI stand for? | Consumer Prices Index | Company Profit Income | Central Price Institute | Consumer Product Insurance
+What is measured in order to work out the CPI? | The prices of a basket of goods and services | The wages of one hundred bank managers | The number of goods sold in one supermarket | The profits of the largest companies
+What is "demand-pull" inflation? | Prices rise because total demand is too high | Prices rise because firms' costs go up | Prices fall because there are no customers | Prices rise because firms make a mistake
+What is "cost-push" inflation? | Prices rise because firms' costs go up | Prices rise because total demand is too high | Prices fall because firms' costs go down | Prices rise because people save too much
+What is the UK government's target for CPI inflation? | 2% | 0% | 5% | 12%
+What happens to the value of money when there's inflation? | You can buy less with the same amount | You can buy more with the same amount | You can buy the same with the same amount | Coins become larger and heavier
+What does "nominal" mean? | In money terms, without adjusting for inflation | Adjusted for the effects of inflation | Belonging to a person with a famous name | Lower than it was the year before
+What does "real" income mean? | What you can buy with your income | The number that's printed on your payslip | Income that's paid only in cash | Income from a job that you like
+What is "deflation"? | A general fall in prices | A slower rise in prices | A sudden rise in prices | A fall in one price
+Which of these can cause cost-push inflation? | A sharp rise in the price of oil | A sharp fall in the price of oil | Lower wages for all workers | Better machines in factories
+Which of these can cause demand-pull inflation? | A large cut in income tax | A large rise in income tax | A fall in consumer spending | A fall in exports
+Who loses most from inflation? | People on fixed incomes | People whose wages rise faster than prices | People who have a large debt at a fixed rate | Firms that can raise their prices easily
+Who may gain from inflation? | People who have borrowed money | People who keep cash at home | Pensioners on a fixed pension | People who have saved money at 0% interest
+A basket costs £200, and a year later it's £206. What is the rate of inflation? | 3% | 6% | 2% | 0.3%
+Who in the UK raises interest rates to fight inflation? | The Bank of England | The Prime Minister | The largest supermarket | The trade unions
+What do higher interest rates do to spending? | They reduce it | They increase it | They have no effect on it | They double it
+What is a "price index"? | A number that shows how prices have changed compared with a base year | A list of all the shops in a town with their addresses and opening times | The price of the most expensive product that a shop has ever sold | The page of a newspaper that has adverts for things that are on sale
+What value does an index usually have in the base year? | 100 | 0 | 1,000 | 50
+Your wage rises by 2%, and prices rise by 5%. What happens to your real income? | It falls | It rises | It stays the same | It doubles
+## amber
+The CPI rises from 120 to 126. What is the rate of inflation? | 5% | 6% | 4.8% | 26%
+Someone's wage rises by 6%, and inflation is 4%. What is the approximate rise in their real wage? | 2% | 10% | 1.5% | 24%
+Inflation falls from 8% to 3%. What does this mean for prices? | They're still rising, but more slowly | They're falling by 5% a year | They're back to where they were before | They've stopped changing completely
+You have £1,000 in a savings account at 1% interest. Inflation is 4%. What happens? | The money grows but can buy less | The money grows and can buy more | The money shrinks but can buy more | Nothing changes for you in any way
+Why are some goods given more weight in the CPI? | Families spend a larger part of their income on them | They're heavier to carry home from the shop | They're made by more important companies | Their prices never change from year to year
+Food has a weight of 0.2 and rises by 10%. All other prices stay the same. What is inflation? | 2% | 10% | 0.2% | 20%
+A country's workers get a 12% pay rise, but they don't produce more. What is likely to follow? | Cost-push inflation | A fall in all prices | Lower costs for firms | Higher exports
+Why does inflation make it harder for a country to export? | Its goods become dearer than those of its rivals | Its goods become cheaper than those of its rivals | Other countries aren't allowed to buy its goods | Its firms can't produce any goods for export
+Why do firms invest less when inflation is high and unstable? | They can't predict their costs and revenue | They know their costs and revenue exactly | They have too much money in the bank | They don't need any machines when prices rise
+What is a "wage-price spiral"? | Higher prices lead to higher wages, which lead to higher prices | Lower prices lead to higher wages, which lead to lower prices | Wages and prices are both fixed by the government for a year | Wages rise while prices in the shops keep falling every year
+Why does low, stable inflation help an economy? | People and firms can make plans with confidence | People and firms never have to look at any prices | Everybody's income grows at the same rate as profits | It makes every product cheaper than it was before
+Which policy would reduce demand-pull inflation? | A higher rate of income tax | A lower rate of income tax | A lower interest rate | More government spending
+What is a disadvantage of high interest rates as a way of fighting inflation? | Growth may slow down, and people may lose their jobs | People may spend too much money and firms invest too much | Prices may go up faster than ever before in the country | Savers may lose all of the money that they have saved
+How can supply-side policies lower inflation in the long run? | They help firms to produce more at lower cost | They help firms to produce less at higher cost | They raise consumers' demand for foreign goods | They force shops to sell their goods at a loss
+Why may the CPI not show how prices have changed for you? | You may not buy the same things as an average family | You may live in a house with fewer rooms than others | You may not have been born in the country itself | You may earn exactly the average income in the UK
+Why do some workers ask for a pay rise of at least the rate of inflation? | So that their real income doesn't fall | So that their real income falls slowly | So that they pay less income tax than before | So that their firm can lower its prices
+The pound becomes weaker, and imported materials cost more. What may follow? | Cost-push inflation | Lower prices in shops | Deflation | A rise in real wages
+What is a danger of deflation? | People wait to buy, so demand falls further | People buy too quickly, so shops are empty | Workers' wages rise too fast for firms to pay | Debts lose their value too quickly for banks
+Why do pensioners often suffer from rising energy prices? | Heating takes up a large part of their income | Heating takes up a small part of their income | They're paid more when energy becomes dearer | They're not allowed to buy gas or electricity
+A chocolate bar costs the same as last year but weighs 10% less. What is this really? | A hidden price rise | A real price cut | An example of deflation | A subsidy for buyers
+## red
+A salary rises from £25,000 to £26,000, and inflation is 6%. What salary would keep its real value the same? | £26,500 | £26,000 | £25,600 | £31,000
+A price index is 100 in 2022, 110 in 2023 and 115.5 in 2024. What was inflation in 2024? | 5% | 5.5% | 15.5% | 10%
+Prices rise by 10% one year and by 10% the next. By how much have they risen altogether? | 21% | 20% | 10% | 100%
+Energy prices rise by 40%, and there's a recession at the same time. Why is this hard for a central bank? | Higher rates fight inflation but make the recession deeper | Higher rates fight the recession but raise inflation further | Interest rates can't be changed during a recession by law | Energy prices have no effect on inflation in a recession
+Food (weight 0.3) rises by 8%, housing (0.4) by 5% and the rest (0.3) by 2%. What is overall inflation? | 5% | 15% | 4% | 8%
+Why does the same rate of inflation hurt poor families more in some years? | Food and energy may rise most, and they spend more of their income on these | Luxury goods may rise most, and they spend more of their income on these | They have more savings in the bank than rich families do on average | Their wages always rise much faster than those of all other people
+A person borrows £10,000 at 3% for a year. Inflation is 7%. Who gains in real terms? | The borrower, as the money paid back is worth less | The lender, as the money paid back is worth more | Both, because interest has to be paid on the loan | Neither, as inflation doesn't affect any loans
+Which policy would be least useful against inflation caused by a bad world harvest? | Raising taxes on incomes at home | Buying food from other regions | Lowering taxes on imported food | Helping farmers to raise output
+Why might a government not want inflation to be 0%? | Prices could easily start to fall, and demand might drop | Prices would then rise faster than they've ever done before | The value of savings would fall too quickly for people | It would make it impossible to measure the CPI at all
+Which evidence suggests demand-pull rather than cost-push inflation? | Factories are working at full capacity, and shops are full | Oil has doubled in price, and factories are cutting output | Wages have gone up although fewer goods are being sold | The pound has lost value, and materials are more expensive
+## w-green
+D | inflation | a sustained rise in the general level of prices; so money loses value
+D | the Consumer Prices Index (CPI) | a measure of the price changes; of a basket of goods and services that an average household buys
+S | causes of inflation. | higher demand; higher wages; dearer raw materials; higher import prices; higher indirect taxes
+P | reason why savers may lose from inflation. | the interest may be lower than inflation; so the savings can buy less than before
+## w-amber
+N | The price of gas has risen by 60% in a year. ~ how this may lead to inflation. | costs of firms, energy, transport; supply falls, prices up: cost-push; heating in CPI; workers want higher wages; spiral
+N | Inflation in a country is 9%. Pensions have risen by only 3%. ~ the effects of inflation on different groups. | pensioners: real income falls; savers; borrowers gain; workers depend on wage rises; firms: costs, menus, plans; poor hit by food and energy
+P | reason why higher wages can lead to inflation. | firms' costs rise; so they raise prices to protect their profit
+C2 | A price index rises from 112.5 to 117. Work out the rate of inflation. | 4.5 ÷ 112.5 × 100; 4%
+## w-red
+E | Inflation has reached 8%. The Bank of England raises interest rates from 2% to 5%. ~ the effects of this decision. | borrowing dearer, saving attractive, demand down, pound up, imports cheaper; mortgage costs, jobs, growth; weak against cost-push, time; judgement
+J | Because of high inflation, nurses ask for a pay rise of 10%. ~ Do you think that the government should agree? | real wages, staff shortage, fairness; cost, taxes, example for others, spiral; part of demand; judgement
+## practice
+D | demand-pull inflation | when total demand grows faster than supply; so prices are pulled up
+D | cost-push inflation | when firms' costs rise; and they pass them on through higher prices
+D | real income | income adjusted for inflation; so what a person can really buy
+D | deflation | a sustained fall in the general price level; so inflation is negative
+D | nominal value | the value in money terms; without taking inflation into account
+S | groups of people who lose from inflation. | savers; pensioners on fixed incomes; lenders; workers with small pay rises
+S | policies to reduce inflation. | higher interest rates; higher taxes; lower government spending; supply-side policies
+S | items in the CPI basket. | food; clothes; energy; transport; restaurants; phones
+P | reason why borrowers may gain from inflation. | their wages rise with prices, but the debt stays the same; so it's easier to pay back
+P | way in which inflation can harm firms. | costs rise and are hard to predict; so they invest less
+P | reason why the CPI basket is updated each year. | people's habits change; so new products come in and old ones go
+P | way in which higher taxes can lower inflation. | people have less to spend; so total demand falls
+C2 | A basket costs £640 in one year and £672 in the next. Work out inflation. | 32 ÷ 640 × 100; 5%
+C2 | A wage rises from £500 to £520 a week. Inflation is 2.5%. By roughly how much does the real wage rise? | nominal 4%; about 1.5%
+C2 | A student spends £9,000 a year. Prices rise by 3.5%. How much is needed to buy the same things? | 9,000 × 1.035; £9,315
+N | The government has cut income tax. The economy is already growing fast. ~ why this may lead to inflation. | more disposable income; demand up; firms at capacity, few workers; prices pulled up; wages; interest rates
+N | Inflation in a country has been below zero for two years. ~ the effects of this on the economy. | people wait, demand down, profits, jobs; debts worth more; but fixed incomes gain; circle; low interest rates
+E | A government wants to freeze the prices of bread, milk and energy for a year. ~ this policy. | helps the poor, lower CPI; shortages, loss for firms, quality; subsidies needed; cause remains; judgement
+E | Some economists say that low inflation is good for a country. ~ this statement. | wages can adjust, no waiting, profits; savings, menu costs; stable and predictable is key; judgement
+J | Inflation is at 6% because of dear imports, and unemployment is rising. ~ Do you think that the interest rate should be raised? | brings down demand, expectations, stronger pound; cause is costs, more jobs lost, mortgages; wait; judgement
+J | Family A has £20,000 in savings. Family B has a mortgage of £200,000 at a fixed rate. Inflation is 7%. ~ Do you think that family A suffers more from inflation? | savings lose value; debt loses real value; depends on wages, interest, spending; judgement
+## cards
+What is inflation? ~~ A general rise in prices over time.
+How is inflation measured in the UK? ~~ With the CPI, a weighted basket of goods and services.
+How do you work out inflation from an index? ~~ Change in the index ÷ old index × 100.
+What is the difference between demand-pull and cost-push? ~~ Demand-pull: too much spending. Cost-push: higher costs for firms.
+What is the difference between nominal and real? ~~ Nominal is in money terms. Real is adjusted for inflation.
+Who gains and who loses from inflation? ~~ Borrowers may gain. Savers and people on fixed incomes lose.
+How can inflation be reduced? ~~ Higher interest rates, higher taxes, lower spending, supply-side policies.

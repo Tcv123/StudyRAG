@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 2.4 — Price Elasticity of Demand and Supply</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Price Elasticity of Demand and Supply</h1>
+<p class="spec-ref">AQA GCSE Economics (8136) &mdash; Paper 1: How prices are determined</p>
+
+<h2>What this topic covers</h2>
+
+<p>You know that people buy less when the price rises. But <strong>how much</strong> less? A little, or a lot? <strong>Elasticity</strong> measures this. It helps firms to choose their prices and governments to choose their taxes.</p>
+
+<h2>1. Price elasticity of demand (PED)</h2>
+
+<div class="definition">
+    <strong>PED</strong> measures how much the quantity demanded <strong>reacts</strong> to a change in price.
+</div>
+
+<p><strong>PED = % change in quantity demanded ÷ % change in price</strong></p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 305" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Inelastic and elastic demand" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="178" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Inelastic: quantity changes little</text><line x1="58" y1="262" x2="58" y2="43.599999999999994" stroke="#1f2937" stroke-width="2.4"/><line x1="58" y1="262" x2="307.6" y2="262" stroke="#1f2937" stroke-width="2.4"/><text x="50" y="45.599999999999994" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Price</text><text x="298" y="296" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Quantity</text><line x1="58" y1="112.9" x2="166" y2="112.9" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="166" y1="112.9" x2="166" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="51" y="116.9" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">P2</text><text x="166" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q2</text><line x1="58" y1="175.89999999999998" x2="190" y2="175.89999999999998" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="190" y1="175.89999999999998" x2="190" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="51" y="179.89999999999998" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">P1</text><text x="190" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q1</text><line x1="149.2" y1="68.79999999999998" x2="216.4" y2="245.2" stroke="#1d4ed8" stroke-width="2.4"/><text x="222.4" y="249.2" text-anchor="start" font-size="13" font-weight="700" fill="#1d4ed8">D</text>
+<text x="528" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Elastic: quantity changes a lot</text><line x1="408" y1="262" x2="408" y2="43.599999999999994" stroke="#1f2937" stroke-width="2.4"/><line x1="408" y1="262" x2="657.6" y2="262" stroke="#1f2937" stroke-width="2.4"/><text x="400" y="45.599999999999994" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Price</text><text x="648" y="296" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">Quantity</text><line x1="408" y1="133.9" x2="463.2" y2="133.9" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="463.2" y1="133.9" x2="463.2" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="401" y="137.9" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">P2</text><text x="463.2" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q2</text><line x1="408" y1="175.89999999999998" x2="580.8" y2="175.89999999999998" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><line x1="580.8" y1="175.89999999999998" x2="580.8" y2="262" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/><text x="401" y="179.89999999999998" text-anchor="end" font-size="12" font-weight="400" fill="#1f2937">P1</text><text x="580.8" y="278" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Q1</text><line x1="422.4" y1="119.19999999999999" x2="633.6" y2="194.8" stroke="#1d4ed8" stroke-width="2.4"/><text x="639.6" y="198.8" text-anchor="start" font-size="13" font-weight="700" fill="#1d4ed8">D</text>
+</svg></div>
+
+<table>
+    <tr><th></th><th>Inelastic</th><th>Elastic</th></tr>
+    <tr><td><strong>Meaning</strong></td><td>Demand changes by a <strong>smaller</strong> % than the price</td><td>Demand changes by a <strong>larger</strong> % than the price</td></tr>
+    <tr><td><strong>PED</strong></td><td>Between <strong>0 and −1</strong>, e.g. −0.4</td><td>Below <strong>−1</strong>, e.g. −2.5</td></tr>
+    <tr><td><strong>Curve</strong></td><td><strong>Steep</strong></td><td><strong>Flat</strong></td></tr>
+    <tr><td><strong>Examples</strong></td><td>Salt, petrol, medicine</td><td>One brand of crisps, foreign holidays</td></tr>
+</table>
+
+<p>PED is <strong>negative</strong>, because price and quantity move in opposite directions. Some books leave out the minus sign.</p>
+
+<h3>Worked example</h3>
+
+<p><em>A game's price falls from £50 to £40. Sales rise from 600 to 900 a week. What is the PED?</em></p>
+
+<div class="answer">
+    <p><strong>Step 1:</strong> % change in price = −10 ÷ 50 × 100 = −20%.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Step 2:</strong> % change in quantity = 300 ÷ 600 × 100 = +50%.</p>
+</div>
+
+<div class="answer">
+    <p><strong>Step 3:</strong> PED = 50 ÷ −20 = <strong>−2.5</strong>. Demand is <strong>elastic</strong>.</p>
+</div>
+
+<div class="exam-tip">Quantity goes on <strong>top</strong>. Always divide by the <strong>original</strong> number when you work out a percentage change.</div>
+
+<h3>What affects PED?</h3>
+
+<table>
+    <tr><th>Factor</th><th>Demand is more <strong>inelastic</strong> if ...</th></tr>
+    <tr><td><strong>Substitutes</strong></td><td>there are <strong>few</strong> of them</td></tr>
+    <tr><td><strong>Necessity</strong></td><td>people really <strong>need</strong> the good</td></tr>
+    <tr><td><strong>Habit</strong></td><td>it's <strong>addictive</strong></td></tr>
+    <tr><td><strong>Share of income</strong></td><td>it costs <strong>little</strong> in relation to income</td></tr>
+    <tr><td><strong>Time</strong></td><td>people have had <strong>no time</strong> to find something else</td></tr>
+</table>
+
+<p>Demand for bread as a whole is inelastic. Demand for <strong>one brand</strong> of bread is elastic, because people can switch.</p>
+
+<h2>2. Price elasticity of supply (PES)</h2>
+
+<div class="definition">
+    <strong>PES</strong> measures how much the quantity supplied <strong>reacts</strong> to a change in price.
+</div>
+
+<p><strong>PES = % change in quantity supplied ÷ % change in price</strong></p>
+
+<p>PES is <strong>positive</strong>. If it's above 1, supply is elastic. If it's below 1, supply is inelastic.</p>
+
+<p><em>The price rises by 12%, and supply rises by 18%. What is the PES?</em></p>
+
+<div class="answer">
+    <p>18 ÷ 12 = <strong>1.5</strong>. Supply is elastic.</p>
+</div>
+
+<h3>What affects PES?</h3>
+
+<table>
+    <tr><th>Factor</th><th>Supply is more <strong>elastic</strong> if ...</th></tr>
+    <tr><td><strong>Time</strong></td><td>production is <strong>quick</strong></td></tr>
+    <tr><td><strong>Stock</strong></td><td>the firm has goods in its <strong>warehouse</strong></td></tr>
+    <tr><td><strong>Spare capacity</strong></td><td>machines aren't fully <strong>used</strong></td></tr>
+    <tr><td><strong>Factors</strong></td><td>workers and materials are <strong>easy</strong> to find</td></tr>
+</table>
+
+<p>A T-shirt printer can react tomorrow. An olive farmer needs <strong>years</strong>.</p>
+
+<h2>3. Why does it matter?</h2>
+
+<h3>For producers</h3>
+
+<p><strong>Revenue = price × quantity.</strong></p>
+
+<table>
+    <tr><th>Demand is ...</th><th>Price <strong>up</strong></th><th>Price <strong>down</strong></th></tr>
+    <tr><td><strong>Inelastic</strong></td><td>Revenue <strong>rises</strong></td><td>Revenue <strong>falls</strong></td></tr>
+    <tr><td><strong>Elastic</strong></td><td>Revenue <strong>falls</strong></td><td>Revenue <strong>rises</strong></td></tr>
+</table>
+
+<p>Firms often try to make demand <strong>less</strong> elastic, for example with a strong brand or loyalty cards. Then they can raise the price without losing many customers. A producer with <strong>elastic supply</strong> can use a price rise quickly and earn more.</p>
+
+<h3>For consumers</h3>
+
+<ul>
+    <li>If demand is <strong>inelastic</strong>, firms can charge high prices, and people have to pay. This hits <strong>poorer</strong> people hardest.</li>
+    <li>If <strong>supply</strong> is inelastic, like housing, a rise in demand leads mainly to higher <strong>prices</strong>.</li>
+</ul>
+
+<h3>For the government</h3>
+
+<p>Taxes on goods with <strong>inelastic</strong> demand, such as petrol, bring in a lot of money. But they don't <strong>change</strong> behaviour very much.</p>
+
+<h2>4. Different prices for different people</h2>
+
+<p>Firms can use PED to split their customers into groups.</p>
+
+<table>
+    <tr><th>Group</th><th>PED</th><th>Price</th></tr>
+    <tr><td><strong>Commuters</strong> at 8 a.m.</td><td>Inelastic: they must get to work</td><td><strong>High</strong></td></tr>
+    <tr><td><strong>Tourists</strong> at 11 a.m.</td><td>Elastic: they can stay at home or drive</td><td><strong>Low</strong></td></tr>
+</table>
+
+<p>That's why peak trains cost more. Cinemas do the same with cheaper tickets on quiet days. The firm earns more, and empty seats are filled. But customers may feel that it's <strong>unfair</strong>.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 6-mark "analyse" question.</p>
+
+<p><em>A coffee shop has five rivals on the same street. The owner thinks about raising her prices by 15%. What is the likely effect on revenue?</em></p>
+
+<div class="answer">
+    <p>Demand for this shop's coffee is probably elastic, because customers have five close substitutes on the same street. If she raises her prices by 15%, the number of cups sold is likely to fall by more than 15%. For example, if the PED is −2, she'll lose 30% of her sales. Each cup brings in more money, but so many fewer are sold that total revenue falls. The effect would be smaller if her coffee were better than that of her rivals, or if they raised their prices too.</p>
+</div>
+
+<h3>A test with numbers</h3>
+
+<p>You can <strong>prove</strong> the effect: 100 cups at £3 = £300. After the rise: 70 cups at £3.45 = £241.50.</p>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Putting the <strong>price</strong> on top of the formula.</li>
+    <li>Thinking that inelastic means that demand doesn't change <strong>at all</strong>.</li>
+    <li>Using the change in <strong>pounds</strong> and not in per cent.</li>
+    <li>Mixing up <strong>PED</strong> and PES. Look at who reacts: buyers or sellers?</li>
+    <li>Saying that a price rise <strong>always</strong> increases revenue.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you calculate PED and PES in three steps?</li>
+    <li>Can you explain what −0.4 and −2.5 mean?</li>
+    <li>Can you name five factors that affect PED and four that affect PES?</li>
+    <li>Can you say what happens to revenue in all four cases?</li>
+    <li>Can you explain why governments tax petrol?</li>
+</ul>
+
+</div>
+</body>
+</html>

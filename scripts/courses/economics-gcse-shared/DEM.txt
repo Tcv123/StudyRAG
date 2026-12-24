@@ -1,0 +1,96 @@
+# Demand: curve, shifts, movements (a o)
+## green
+What is "demand"? | The quantity that consumers are willing and able to buy at a given price | The quantity that producers are willing and able to sell at a given price | The number of people who would like to have a product for free | The amount of money that a shop earns in a certain period of time
+What usually happens to the quantity demanded when the price falls? | It rises | It falls | It stays the same | It becomes zero
+What usually happens to the quantity demanded when the price rises? | It falls | It rises | It stays the same | It doubles
+Which way does a demand curve usually slope? | Downwards from left to right | Upwards from left to right | It is a vertical line | It is a horizontal line
+What goes on the vertical axis of a demand diagram? | Price | Quantity | Time | Income
+What goes on the horizontal axis of a demand diagram? | Quantity | Price | Profit | Tax
+What causes a movement along a demand curve? | A change in the price of the good | A change in people's incomes | A change in fashion | A change in population
+What does a shift of the demand curve to the right mean? | More is demanded at every price | Less is demanded at every price | The price has been cut by the seller | The supply of the good has fallen
+What does a shift of the demand curve to the left mean? | Less is demanded at every price | More is demanded at every price | The price has been raised by the seller | The supply of the good has increased
+What is a "substitute"? | A good that can be used instead of another | A good that is used together with another | A good that has no price in any market | A good that only rich people can afford
+What is a "complement"? | A good that is used together with another | A good that can be used instead of another | A good that is sold only once in a year | A good that a firm makes for its workers
+Which goods are complements? | Printers and ink | Tea and coffee | Butter and margarine | Buses and trains
+Which goods are substitutes? | Tea and coffee | Cars and petrol | Shoes and laces | Printers and ink
+What is "individual" demand? | The demand of one consumer | The demand of all consumers | The demand of one producer | The demand of one country
+What is "market" demand? | The total demand of all consumers | The demand of the richest consumer | The demand of one local shop | The demand for fruit and vegetables
+What is an "extension" of demand? | A rise in quantity demanded because the price fell | A rise in quantity demanded because incomes rose | A fall in quantity demanded because the price rose | A fall in quantity demanded because fashion changed
+What is a "contraction" of demand? | A fall in quantity demanded because the price rose | A fall in quantity demanded because incomes fell | A rise in quantity demanded because the price fell | A rise in quantity demanded because of an advert
+Which of these can shift the demand curve for umbrellas to the right? | Rainy weather | A lower price of umbrellas | A higher price of umbrellas | A cheaper way to make umbrellas
+What does "disposable income" mean? | Money that people have left after tax | Money that people throw away each week | Money that people borrow from a bank | Money that people pay to the state
+What does "effective demand" need, apart from the wish to buy? | The ability to pay | A friend's advice | A good reason | A large house
+## amber
+Incomes rise. What happens to the demand for restaurant meals? | It shifts to the right | It shifts to the left | There's a movement down the curve | There's a movement up the curve
+The price of coffee rises. What happens to the demand for tea? | It shifts to the right | It shifts to the left | It moves along the curve | It doesn't change at all
+The price of games consoles falls. What happens to the demand for games? | It shifts to the right | It shifts to the left | There's a contraction | It doesn't change at all
+A report says that sugar is bad for your teeth. What happens to the demand for sweets? | It shifts to the left | It shifts to the right | There's an extension | It doesn't change at all
+A shop cuts the price of jeans, and more are sold. How is this shown on a diagram? | A movement down along the demand curve | A shift of the demand curve to the right | A shift of the demand curve to the left | A movement up along the demand curve
+A successful advert makes a brand popular. How is this shown on a diagram? | A shift of the demand curve to the right | A movement down along the demand curve | A movement up along the demand curve | A shift of the demand curve to the left
+Why does the demand curve slope downwards? | At a lower price, more people can afford the good | At a lower price, producers want to make more of it | At a higher price, more people can afford the good | At a higher price, people think that it is worth less
+At £3, Amy buys 4 coffees a week, and Bob buys 2. What is their total demand at £3? | 6 coffees | 2 coffees | 8 coffees | 18 coffees
+At £10, demand is 40 tickets. At £8, it is 60. What happened when the price fell? | Demand extended by 20 tickets | Demand contracted by 20 tickets | Demand shifted left by 20 tickets | Demand shifted right by 60 tickets
+The population of a town grows. What happens to the demand for homes there? | It shifts to the right | It shifts to the left | There's a movement along the curve | It stays where it was
+People expect the price of petrol to rise tomorrow. What happens to demand today? | It shifts to the right | It shifts to the left | It becomes zero | It contracts
+When incomes rise, people buy fewer cheap supermarket noodles. What kind of good is this? | An inferior good | A normal good | A luxury good | A free good
+Which change would shift the demand for train travel to the left? | Cheaper bus tickets | Dearer petrol | More commuters | Higher incomes
+The government cuts income tax. How does this affect the demand for most goods? | It rises, because people have more to spend | It falls, because people have less to spend | It rises, because goods cost less to produce | It falls, because the state has less to spend
+Which mistake is in this sentence: "The price fell, so the demand curve shifted to the right"? | A price change causes a movement and not a shift | A price change makes the curve shift to the left | A fall in price means that less will be bought | A demand curve can't be drawn for a price change
+A cinema sells 200 tickets at £9. What is its revenue? | £1,800 | £209 | £2,250 | £191
+A celebrity is seen with a certain bag. Which factor affects demand? | Fashion and taste | Price of the bag | Size of the population | Cost of production
+Which event shifts the demand for ice cream to the right? | A very hot summer | A lower price of ice cream | A higher price of ice cream | A new machine that makes it
+The price of cars rises. What is the likely effect on the demand for petrol? | It falls, because the two are complements | It rises, because the two are complements | It falls, because the two are substitutes | It rises, because the two are substitutes
+Which of these would be plotted as one point on a demand curve? | At £5, people want to buy 300 units | At £5, a firm wants to sell 300 units | In May, the price rose from £5 to £6 | In May, 300 firms joined the market
+## red
+A firm raises its price and still sells more than last year. Which explanation fits the theory of demand? | Demand has shifted to the right for another reason | The demand curve slopes upwards for every good | There has been a movement down the demand curve | A higher price always makes consumers buy more
+At £2, demand is 100. At £4, it is 60. The line is straight. What is demand at £3? | 80 | 70 | 90 | 50
+Incomes rise by 10%, and at the same time a substitute becomes cheaper. What happens to demand? | It depends on which effect is stronger | It must shift to the right | It must shift to the left | It must stay exactly the same
+A phone maker sells more phones after cutting its price and running adverts. How should this be shown? | A shift to the right and a movement along the new curve | A shift to the left and a movement along the new curve | Only a movement along the curve that it had before | Only a shift, because the price isn't on the diagram
+How do you get a market demand curve from individual demand curves? | Add the quantities at each price | Add the prices at each quantity | Take the average of all the prices | Take the largest quantity at each price
+Every pupil wants a £1,000 laptop, but few can pay for it. What is the effective demand? | Only the number who are able to pay | The number of pupils who want one | The number of pupils in the school | Zero, because the price is too high for some
+A bus company says, "Fares rose, and demand fell, so fares must be the only reason." What else could explain it? | Petrol became cheaper, so more people drove | Petrol became dearer, so more people drove | The number of people in the area went up | The buses became faster and more comfortable
+Which pair of events would certainly shift the demand for butter to the right? | Dearer margarine and a report that butter is healthy | Cheaper margarine and a report that butter is healthy | Dearer margarine and a report that butter is unhealthy | Cheaper butter and a report that butter is unhealthy
+Why might the demand for umbrellas in Spain and Scotland differ at the same price? | Tastes and conditions such as weather are different | The law of demand works in only one of the countries | Umbrellas are inferior goods in all warm countries | Prices can't be compared between two countries
+A demand curve shifts to the right by 30 units at every price. At £5, demand was 45. What is it now? | 75 | 30 | 50 | 15
+## w-green
+D | demand | the quantity of a good that consumers are willing and able to buy; at a given price
+D | a substitute | a good that can be used instead of another; for example, butter and margarine
+S | factors, other than price, that can change the demand for cars. | income; price of petrol; price of buses; tastes; population; advertising
+P | reason why a demand curve slopes downwards. | when the price falls, more people can afford the good; so the quantity demanded rises
+## w-amber
+N | A town's population is growing, and average incomes are rising. Many families want to live there. ~ the effect on the demand for houses in the town, using a diagram. | demand curve shifts right, D1 to D2; more buyers; higher incomes: able to pay; at each price more is demanded; axes labelled; likely effect on price
+N | The price of electric cars has fallen by 15%. ~ how this may affect the demand for electric cars and for petrol. | extension of demand along the curve for electric cars; substitutes for petrol cars; demand for petrol (complement of petrol cars) shifts left; size depends on charging and tastes
+P | difference between a movement along a demand curve and a shift of the curve. | movement: caused by a change in the good's own price; shift: caused by another factor such as income
+C2 | At £20, a band sells 500 tickets. At £16, it sells 700. Work out the change in its revenue. | £10,000 and £11,200; revenue rises by £1,200
+## w-red
+E | A café sells fewer hot drinks in summer. The owner thinks about cutting the price of coffee by 20%. ~ whether cutting the price is the best way to increase the café's sales. | extension of demand; but cause is weather: curve has shifted left; less revenue per cup; alternatives: iced drinks, adverts; costs; judgement
+J | A company's sales of running shoes have fallen. It can spend £1 million on adverts or lower its prices. ~ Do you think that the company should spend the money on adverts? | adverts shift demand right, keep price; expensive, uncertain; price cut: movement, quick, rivals follow, lower profit per pair; depends on cause and rivals; judgement
+## practice
+D | a complement | a good that is used together with another; for example, a printer and ink
+D | market demand | the total quantity demanded by all consumers in a market; at each price
+D | an extension of demand | a rise in the quantity demanded; caused by a fall in the price
+D | an inferior good | a good for which demand falls; when people's incomes rise
+D | disposable income | the income that people have left to spend or save; after taxes and benefits
+S | causes of a shift in the demand for holidays abroad. | income; exchange rate; fashion; weather at home; price of holidays at home
+S | examples of complementary goods. | cars and petrol; bread and butter; phone and case; consoles and games
+P | reason why the demand for sun cream may rise. | hot weather or health advice; so people want more at every price
+P | way in which a rise in income tax affects demand. | people have less disposable income; so demand for normal goods falls
+P | effect of a fall in the price of cinema tickets on the demand for popcorn. | complements: more people go to the cinema; so demand for popcorn shifts right
+P | reason why demand isn't the same as wanting something. | you must also be able to pay; for example, a child who wants a car has no effective demand
+C2 | At £4, Ali buys 3 burgers a month, Ben 5 and Cara 2. What is the market demand of the three, and how much do they spend? | 10 burgers; £40
+C2 | Demand for a magazine falls from 80,000 to 68,000 copies. Work out the percentage change. | 12,000 ÷ 80,000 × 100; 15% fall
+C2 | At £6, demand is 150. For each £1 that the price falls, demand rises by 25. What is demand at £3? | 3 × 25 = 75; demand is 225
+N | During a bus strike, people look for other ways to travel. ~ the effect on the demand for bicycles, using a diagram. | substitutes; demand shifts right; more at each price; hire and shops; temporary; price may rise
+N | A health campaign tells people to drink less alcohol. ~ the likely effect on the demand for alcoholic and alcohol-free drinks. | tastes change; alcohol shifts left; alcohol-free, substitute, shifts right; depends on success; firms move resources
+E | A government wants people to use trains instead of cars. ~ whether lower train fares would achieve this. | movement along the train curve, car demand shifts left; other factors: time, comfort, habit, stations; cost to state; judgement
+E | A streaming service plans to raise its price by £2 a month. ~ the possible effects on its customers and its revenue. | contraction; substitutes; loyalty, only-here shows; revenue may rise or fall; depends on elasticity; judgement
+J | A small town wants more tourists. It can pay for adverts or build a new swimming lake. ~ Do you think that adverts would be the better choice? | adverts: quick, shift demand; no new reason to come; lake: lasting, also for locals, cost; opportunity cost; judgement
+J | A clothing shop says that fashion affects its sales more than price does. ~ Do you think that price is less important than fashion for the demand for clothes? | tastes shift the curve, brands; price: young people's income, substitutes, sales; depends on customers; judgement
+## cards
+What causes a movement along a demand curve? ~~ Only a change in the good's own price.
+What causes a shift of a demand curve? ~~ Anything except its own price: income, tastes, other goods' prices, population, adverts.
+What is the difference between substitutes and complements? ~~ Substitutes are used instead of each other. Complements are used together.
+What is demand? ~~ The quantity that people are willing and able to buy at a given price.
+What happens to demand if a substitute becomes dearer? ~~ It shifts to the right.
+What happens to demand if a complement becomes dearer? ~~ It shifts to the left.
+How do you find market demand? ~~ Add up the quantities that all consumers want at each price.

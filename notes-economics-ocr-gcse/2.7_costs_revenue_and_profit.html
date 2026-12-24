@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR 2.7 — Costs, Revenue and Profit</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #1d4ed8; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+        h3 { font-size: 1.15rem; color: #1e3a8a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #eff6ff; color: #1e40af; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.7 Costs, Revenue and Profit</h1>
+<p class="spec-ref">OCR GCSE Economics (J205) &mdash; Component 01: The role of markets and money</p>
+
+<h2>What this topic covers</h2>
+
+<p>Why do firms produce anything at all? Mostly to make a <strong>profit</strong>. In this topic, you'll learn the formulas for <strong>costs</strong>, <strong>revenue</strong> and <strong>profit</strong>. They come up in almost every exam.</p>
+
+<h2>1. What do firms want?</h2>
+
+<table>
+    <tr><th>Objective</th><th>Meaning</th></tr>
+    <tr><td><strong>Profit</strong></td><td>Earn as much as possible <strong>above</strong> costs</td></tr>
+    <tr><td><strong>Sales growth</strong></td><td>Sell <strong>more</strong> every year</td></tr>
+    <tr><td><strong>Market share</strong></td><td>Have a larger <strong>part</strong> of the market than rivals</td></tr>
+    <tr><td><strong>Survival</strong></td><td>Stay in business, above all for <strong>new</strong> firms</td></tr>
+    <tr><td><strong>Ethical</strong> aims</td><td>Treat workers, animals and the <strong>environment</strong> well</td></tr>
+</table>
+
+<div class="definition">
+    <strong>Market share</strong> = the firm's sales ÷ total sales in the market × 100.
+</div>
+
+<p>Objectives can <strong>clash</strong>. A firm that cuts its price may win market share but lose profit for a while.</p>
+
+<h2>2. Costs</h2>
+
+<table>
+    <tr><th>Type</th><th>Meaning</th><th>Examples for a bakery</th></tr>
+    <tr><td><strong>Fixed costs</strong></td><td><strong>Don't change</strong> with output</td><td>Rent, insurance, loan</td></tr>
+    <tr><td><strong>Variable costs</strong></td><td><strong>Rise</strong> when output rises</td><td>Flour, sugar, bags</td></tr>
+</table>
+
+<div class="exam-tip">Test: "If the firm makes <strong>nothing</strong> this month, does it still have to pay?" If yes, it's a fixed cost.</div>
+
+<table>
+    <tr><th>Formula</th><th></th></tr>
+    <tr><td><strong>Total cost</strong></td><td>Fixed costs + variable costs</td></tr>
+    <tr><td><strong>Average cost</strong></td><td>Total cost ÷ output</td></tr>
+    <tr><td><strong>Average fixed cost</strong></td><td>Fixed costs ÷ output</td></tr>
+</table>
+
+<h3>Example: a mug factory</h3>
+
+<p>Fixed costs are £2,000 a week. Each mug needs materials for £3.</p>
+
+<table>
+    <tr><th>Output</th><th>Fixed</th><th>Variable</th><th>Total</th><th>Average</th></tr>
+    <tr><td>0</td><td>£2,000</td><td>£0</td><td>£2,000</td><td>–</td></tr>
+    <tr><td>500</td><td>£2,000</td><td>£1,500</td><td>£3,500</td><td><strong>£7.00</strong></td></tr>
+    <tr><td>1,000</td><td>£2,000</td><td>£3,000</td><td>£5,000</td><td><strong>£5.00</strong></td></tr>
+    <tr><td>2,000</td><td>£2,000</td><td>£6,000</td><td>£8,000</td><td><strong>£4.00</strong></td></tr>
+</table>
+
+<p>The <strong>average</strong> cost falls. Why? The same rent is <strong>spread</strong> over more mugs.</p>
+
+<h2>3. Revenue</h2>
+
+<table>
+    <tr><th>Formula</th><th></th></tr>
+    <tr><td><strong>Total revenue</strong></td><td>Price × quantity sold</td></tr>
+    <tr><td><strong>Average revenue</strong></td><td>Total revenue ÷ quantity sold</td></tr>
+</table>
+
+<p>If all units are sold at the same price, average revenue is simply the <strong>price</strong>.</p>
+
+<h2>4. Profit</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="From price to profit" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="eg_pro" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Total revenue</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">price ×</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">quantity sold</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Total cost</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">fixed costs +</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">variable costs</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_pro)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Profit</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">revenue −</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">total cost</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#eg_pro)"/>
+</svg></div>
+
+<div class="definition">
+    <strong>Profit</strong> = total revenue − total cost. If the result is negative, the firm makes a <strong>loss</strong>.
+</div>
+
+<p><em>The factory makes and sells 1,000 mugs at £6. What is its profit?</em></p>
+
+<div class="answer">
+    <p>Revenue: £6 × 1,000 = £6,000. Cost: £5,000. Profit: <strong>£1,000</strong>.</p>
+</div>
+
+<p>You can also work with <strong>one</strong> unit: price £6 − average cost £5 = £1 per mug. £1 × 1,000 = £1,000.</p>
+
+<h3>How can a firm raise its profit?</h3>
+
+<table>
+    <tr><th>Lower costs</th><th>Higher revenue</th></tr>
+    <tr><td>Cheaper <strong>materials</strong></td><td><strong>Lower</strong> price, if demand is <strong>elastic</strong></td></tr>
+    <tr><td>Better <strong>machines</strong></td><td><strong>Higher</strong> price, if demand is <strong>inelastic</strong></td></tr>
+    <tr><td>Less <strong>waste</strong> and energy</td><td>More <strong>adverts</strong>, better quality</td></tr>
+</table>
+
+<p>Each idea has a <strong>risk</strong>. Cheaper materials may mean worse quality, and then customers leave.</p>
+
+<h3>Why is profit important?</h3>
+
+<ul>
+    <li>It <strong>rewards</strong> the entrepreneur for taking a risk.</li>
+    <li>It can be <strong>invested</strong> in new machines or shops.</li>
+    <li>It's a <strong>signal</strong>. High profit attracts new firms to a market, and losses drive firms out.</li>
+    <li>If the <strong>price</strong> of a good rises, profit per unit rises, so firms want to <strong>expand</strong>.</li>
+</ul>
+
+<h3>How many units must be sold to cover all costs?</h3>
+
+<p>Fixed costs are £6,000. Each unit costs £4 to make and sells for £10.</p>
+
+<div class="answer">
+    <p>Each unit brings in £10 − £4 = £6 that helps to pay the fixed costs. £6,000 ÷ £6 = <strong>1,000 units</strong>. If the firm sells fewer, it makes a loss. If it sells more, it makes a profit.</p>
+</div>
+
+<h2>5. Profit and ethics</h2>
+
+<p>What is good for profit isn't always <strong>right</strong>.</p>
+
+<table>
+    <tr><th>Decision</th><th>Good for profit</th><th>Ethical problem</th></tr>
+    <tr><td>Produce where wages are very <strong>low</strong></td><td>Lower costs</td><td>Workers may be <strong>exploited</strong></td></tr>
+    <tr><td>Pour waste into a <strong>river</strong></td><td>No cleaning costs</td><td>Harm to people and <strong>nature</strong></td></tr>
+    <tr><td>Sell <strong>unhealthy</strong> snacks to children</td><td>High sales</td><td>Harm to <strong>health</strong></td></tr>
+</table>
+
+<p>But ethical behaviour may also <strong>pay</strong>. Some customers choose Fairtrade or green products, good workers want to stay, and a scandal can destroy a brand.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> 6-mark "analyse" question.</p>
+
+<p><em>A T-shirt company has fixed costs of £8,000 a month. It has doubled its output from 2,000 to 4,000 shirts. What is the effect on its costs and profit?</em></p>
+
+<div class="answer">
+    <p>The company's fixed costs stay at £8,000. With 2,000 shirts, this was £4 per shirt. With 4,000 shirts, it's only £2. So the average fixed cost has halved. Total variable costs have risen, because more cotton is needed, but the average cost of each shirt is lower than before. If the price doesn't change, the company earns £2 more on every shirt. However, this is true only if it can <strong>sell</strong> all 4,000. If it has to cut the price to find enough buyers, profit may rise less or even fall.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>revenue</strong> and <strong>profit</strong>. Revenue is before costs.</li>
+    <li>Dividing output by cost. Average cost is cost <strong>÷</strong> output.</li>
+    <li>Calling fixed costs "costs that never change". They can change, for example if the rent rises, but not because of <strong>output</strong>.</li>
+    <li>Forgetting the <strong>£</strong> sign or the working.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three fixed and three variable costs of a business?</li>
+    <li>Can you calculate total cost, average cost, revenue and profit?</li>
+    <li>Can you explain why average cost falls when output rises?</li>
+    <li>Can you explain three ways to increase profit, with a risk for each?</li>
+    <li>Can you give an example of a clash between profit and ethics?</li>
+</ul>
+
+</div>
+</body>
+</html>

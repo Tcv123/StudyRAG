@@ -1,0 +1,97 @@
+# Distribution of income and wealth; redistribution (a o)
+## green
+What is "income"? | Money that a person receives over a period of time | Everything valuable that a person owns at one time | Money that a person has to pay to the state | A house that a person has bought with a loan
+What is "wealth"? | The value of everything a person owns at one time | The money that a person earns in one month | The number of hours that a person works | The amount of tax that a person pays
+Which of these is income? | A monthly salary | A house | A gold watch | A painting
+Which of these is wealth? | Shares that you own | A weekly wage | A state pension payment | Interest that was paid today
+What is "rent"? | Income from letting out property | Income from working | Income from selling food | Income from the government
+What is "interest"? | Income from savings | Income from a job | Income from benefits | Income from a gift
+What is a "dividend"? | Income from owning shares | Income from owning land | Income from a job at night | Income from a state benefit
+What does "distribution of income" describe? | How income is shared among people | How wages are paid into accounts | How goods are taken to shops | How a firm splits its costs
+What is a "progressive tax"? | The rich pay a higher percentage of income than the poor | The poor pay a higher percentage of income than the rich | Everybody pays exactly the same amount in pounds | Nobody has to pay any tax on what they earn
+Which UK tax is progressive? | Income tax | VAT | The TV licence fee | Tax on fuel
+What are "benefits"? | Payments from the state to people in need | Payments from workers to the state | Profits that are shared among owners | Prices that are lower in the sales
+Which of these helps to redistribute income? | Universal Credit | A lottery ticket | A higher VAT rate on heating | A cut in the top rate of tax
+What does "inequality" mean? | Income or wealth isn't shared equally | Everybody has the same income and wealth | A country has more imports than exports | Prices are different in every shop
+What does "poverty" mean? | Not having enough money for basic needs | Not having the newest mobile phone | Having less money than a millionaire | Having a job with a low status
+Why do people have different incomes? | They have different skills and jobs | They live in the same country | They all work the same hours | They all have the same employer
+How do many people get wealth without working for it? | They inherit it | They pay taxes | They claim benefits | They borrow it
+Which tax can reduce inequality of wealth? | Inheritance tax | VAT on clothes | Tax on tobacco | Road tax
+Someone earns £2,000 a month, gets £50 interest and £450 in rent. What's their total income? | £2,500 | £2,000 | £2,450 | £500
+A family has a house for £250,000, savings of £10,000 and debts of £160,000. What's its net wealth? | £100,000 | £260,000 | £420,000 | £90,000
+Which service helps poor families most, because it's free for everyone? | State schools | Private hospitals | Luxury hotels | Taxi rides
+## amber
+Why does wealth create more income? | Property and savings bring in rent, interest or dividends | Property and savings always cost more than they bring in | Rich people have to work more hours than anyone else | Banks pay higher wages to people who own a house
+Person A earns £20,000 and pays £1,500 tax. Person B earns £80,000 and pays £19,500. Which kind of tax is this? | Progressive, as B pays a higher percentage | Regressive, as A pays a higher percentage | Proportional, as both pay the same percentage | Regressive, as B pays more in pounds
+Why is VAT often called a regressive tax? | It takes a larger part of a poor person's income | It takes a larger part of a rich person's income | It's paid only by people with very high incomes | It's paid only by companies and not by people
+What is a possible drawback of very high taxes on top incomes? | Some people may work less or leave the country | Some people may work more and never want to leave | The gap between rich and poor may become larger | Poor families may have to pay the tax instead
+What is a possible drawback of high benefits? | They may weaken the incentive to look for work | They may make the poorest people even poorer | They bring the government too much revenue | They stop people from buying any goods at all
+How can free education reduce inequality in the long run? | Children from poor families get skills for better jobs | Children from poor families have to leave school early | Teachers earn more than any other workers in a country | Rich families have to give up part of their own wealth
+How does the minimum wage affect the distribution of income? | It raises the income of the lowest-paid workers | It raises the income of the highest-paid workers | It lowers the income of all workers in the country | It has an effect only on people who don't work
+A country's richest 10% earn 45% of all income. What does this show? | Income is very unevenly distributed | Income is almost evenly distributed | Everyone earns 45% of the average | The country must be very poor
+Which consequence can high inequality have? | Children from poor families have worse chances | Every child in the country has the same chances | Poor families can afford better healthcare | All groups trust each other more than before
+Why might some inequality be useful? | It gives people a reason to work hard and take risks | It gives people a reason to stop working altogether | It makes sure that nobody in a country is ever poor | It makes all goods affordable for every single family
+Someone earns £36,000 and pays £4,686 income tax and £1,874 National Insurance. What is their disposable income? | £29,440 | £31,314 | £34,126 | £42,560
+Why are pensioners sometimes rich in wealth but poor in income? | They own a house but have only a small pension | They have a large salary but don't own anything | They have a large pension but no place to live | They earn more than they ever did when working
+A doctor and a waiter both buy a £20 meal with £3.33 VAT. For whom is the tax a larger share of income? | For the waiter, who has the lower income | For the doctor, who has the higher income | It's exactly the same share for both of them | For neither, because VAT is paid by the café
+How does unemployment affect the distribution of income? | It becomes more unequal | It becomes more equal | It stays exactly the same | It can't be measured any more
+Which measure would redistribute wealth rather than income? | A tax on large inheritances | A higher minimum wage | More child benefit | A tax on monthly pay
+Why does discrimination cause inequality? | Some groups get worse jobs or less pay for the same work | Some groups get exactly the same pay for the same work | All groups have the same chance of getting a good job | It affects only the prices of goods and not any incomes
+What is the opportunity cost of higher benefits? | Other government spending that has to be given up | The food that families buy with the benefits | The amount that each family receives per month | The taxes that the families don't have to pay
+How do house prices affect wealth inequality? | When they rise, owners get richer, and renters don't | When they rise, renters get richer, and owners don't | They have the same effect on owners and renters | When they fall, owners become richer than before
+Why might greater equality help economic growth? | More people can afford education and buy goods | Fewer people can afford education or buy goods | Nobody has any reason to work any longer | Rich people take all their money out of banks
+Which statement about income and wealth is correct? | Income is a flow, and wealth is a stock | Income is a stock, and wealth is a flow | Both of them are measured only once in life | Both of them mean exactly the same thing
+## red
+Tax is 0% up to £12,500, 20% from there to £50,000 and 40% above. How much tax is paid on £60,000? | £11,500 | £24,000 | £12,000 | £9,500
+The tax on £60,000 is £11,500. What percentage of the whole income is this? | About 19% | 40% | 20% | About 52%
+Everyone gets a pay rise of 5%. What happens to the gap between £20,000 and £100,000? | It grows from £80,000 to £84,000 | It shrinks from £80,000 to £76,000 | It stays at £80,000 as before | It falls to 5% of what it was
+A government cuts income tax and raises VAT by the same total amount. What is the likely effect? | Inequality rises, because VAT hits the poor harder | Inequality falls, because VAT hits the rich harder | There's no effect, because the total is the same | Everybody pays less tax than they did before
+Someone who earns £100 more loses £60 of benefits and pays £20 in tax. What is the problem? | There's little reason to work more | There's a strong reason to work more | The person's total income falls by £80 | The government loses £80 because of this
+Why is wealth usually more unequal than income? | It's built up over many years and passed on to children | It's paid out equally to everyone at the end of a month | Poor people save a larger part of what they earn | The state takes all wealth away from people when they die
+Which policy reduces inequality without directly taking from the rich today? | Better schools in poor areas, paid for by growth in tax revenue | A new tax of 60% on all income above a very high level | A tax of 2% each year on wealth above £10 million | A higher inheritance tax for families with several homes
+Average income in a country rises by 10%, but the income of the poorest fifth falls by 2%. Who has gained? | Mainly people with higher incomes | Mainly people with the lowest incomes | Everybody in the country equally | Nobody, as the average is wrong
+Why might two people with the same income have a different standard of living? | One may have more children or higher rent to pay | One may have a longer job title than the other one | People with the same income always live the same way | One may have been born in a different month of the year
+In a country, a wealth tax makes many rich people move away. What might be the result? | Lower tax revenue than before | Much higher tax revenue than before | More jobs in the luxury industry | Lower taxes for all poor people
+## w-green
+D | income | money that a person receives over a period of time; for example, wages, rent or interest
+D | wealth | the value of all assets that a person owns at one point in time; for example, a house or shares
+S | types of income. | wages; rent; interest; dividends; profit; benefits; pensions
+P | way in which progressive taxes reduce inequality. | the rich pay a higher percentage; so the gap in income after tax is smaller
+## w-amber
+N | In a country, the top 10% own 60% of all wealth. ~ the causes of this distribution. | inheritance; property prices; high incomes, savings; wealth creates income: shares, rent; education; low taxes; age
+N | A country has large differences in income between rich and poor. ~ the possible consequences for the people and the economy. | poverty, health, education, crime; less demand, lost talent; but incentives, investment by the rich; social tension
+P | reason why income is distributed unequally. | people have different skills; so some earn much more than others
+C2 | Kim earns £2,300 a month and gets £600 rent and £35 interest. Tax is £415. Work out the monthly income after tax. | 2,300 + 600 + 35 = £2,935; £2,520
+## w-red
+E | A government wants to raise the top rate of income tax from 45% to 60% and spend the money on benefits. ~ whether this is a good way to reduce inequality. | progressive, redistribution, poor spend more: demand; rich leave, avoid, less work, investment; benefits: incentives; judgement
+J | Some people say that better education, rather than higher benefits, is the best way to reduce poverty. ~ Do you think that they're right? | skills, jobs, growth, long-term; takes 15 years, old and sick people; benefits help now, incentives; both; judgement
+## practice
+D | a progressive tax | a tax that takes a larger percentage of income; from people with higher incomes
+D | a regressive tax | a tax that takes a larger percentage of income; from people with lower incomes
+D | distribution of income | how a country's total income is shared; among its people
+D | redistribution of income | when the government takes from the better-off through taxes; and gives to the less well-off
+D | inheritance | wealth that is passed on; when a person dies
+S | assets that count as wealth. | house; land; shares; savings; art; pension fund
+S | causes of an unequal distribution of wealth. | inheritance; property prices; differences in income; saving; low wealth taxes
+S | ways in which a government can reduce inequality. | progressive taxes; benefits; free education; healthcare; minimum wage
+P | reason why wealth may lead to a higher income. | shares, savings and property; bring in dividends, interest and rent
+P | consequence of poverty for children. | worse food, housing or education; so lower chances of a good job later
+P | reason why VAT may increase inequality. | poor families spend nearly all of their income; so VAT takes a larger percentage of it
+P | way in which free healthcare redistributes income. | it's paid for mainly by the taxes of the better-off; but everyone can use it
+C2 | A couple own a house worth £320,000, a car worth £9,000 and shares worth £15,000. They owe £184,000. Work out their net wealth. | 344,000 − 184,000; £160,000
+C2 | The bottom half of a country's 40 million people earn £180 billion of its total income of £900 billion. Work out their share. | 180 ÷ 900 × 100; 20%
+C2 | Tax is 20% on income above £12,500. Work out the tax on £35,000 as a percentage of the whole income. | £4,500; 12.9%
+N | House prices in a city have doubled in ten years. ~ how this affects the distribution of wealth. | owners richer; renters pay more, can't save; young people; inheritance; regions; more unequal
+N | A government gives all families £100 a month per child. ~ the effects on the distribution of income. | larger percentage for poor families; poverty falls; but goes to the rich as well; cost, taxes; spending rises
+E | A country wants to introduce a tax of 1% a year on wealth above £2 million. ~ this idea. | revenue, fairness, concentration; valuing, avoidance, leave, houses but no cash; few people pay; judgement
+E | A government pays benefits only to people who take part in a training course. ~ this rule. | skills, incentive, less abuse; cost, stress, sick people, quality; judgement
+J | Some economists say that inequality is necessary for growth. ~ Do you think that they're right? | incentives, investment; waste of talent, demand, unrest; moderate level; judgement
+J | A government has £2 billion to help poor families. It can spend it on food vouchers or on cash payments. ~ Do you think that it should pay cash? | free choice, simple, dignity; vouchers: surely food, no misuse; stigma, cost; judgement
+## cards
+What is the difference between income and wealth? ~~ Income is a flow over time. Wealth is what you own at one moment.
+What types of income are there? ~~ Wages, profit, rent, interest, dividends, benefits and pensions.
+What are the causes of unequal incomes? ~~ Skills, education, unemployment, discrimination, region and wealth.
+What are the causes of unequal wealth? ~~ Inheritance, property prices, high incomes and saving.
+What is the difference between progressive and regressive taxes? ~~ Progressive: the rich pay a higher percentage. Regressive: the poor do.
+How can a government redistribute income? ~~ Progressive taxes, benefits and free public services.
+What is a risk of too much redistribution? ~~ Weaker incentives to work, save and invest.
