@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel A 4.2 — A Major UK City: London</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.2 A Major UK City: London</h1>
+<p class="spec-ref">Edexcel A GCSE Geography (1GA0) &mdash; Paper 2: The Human Environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to study one major UK city in detail. These notes use London. You need to know its site and structure, how people move in and out, how its economy has changed, and how life can be made more sustainable.</p>
+
+<h2>1. Site, situation and connections</h2>
+
+<div class="definition">
+    <strong>Site</strong> is the land that a city is built on. <strong>Situation</strong> is where the city is compared with other places.
+</div>
+
+<ul>
+    <li><strong>Site:</strong> London grew where the River Thames was narrow enough to bridge but deep enough for ships. The land was flat, with firm gravel to build on.</li>
+    <li><strong>Situation:</strong> it is in south-east England, close to mainland Europe.</li>
+    <li><strong>National links:</strong> main railways and motorways meet at London.</li>
+    <li><strong>Global links:</strong> Heathrow is one of the busiest airports in the world. The City of London is a centre of world finance.</li>
+</ul>
+
+<h2>2. The structure of the city</h2>
+
+<table>
+    <tr><th>Zone</th><th>Land use</th><th>Buildings</th><th>Example</th></tr>
+    <tr><td><strong>CBD</strong></td><td>Offices, shops, theatres</td><td>Tall, old and modern</td><td>The City, the West End</td></tr>
+    <tr><td><strong>Inner city</strong></td><td>Homes, small shops, old industry</td><td>Victorian terraces, tower blocks, new flats</td><td>Newham</td></tr>
+    <tr><td><strong>Suburbs</strong></td><td>Homes, schools, parks</td><td>Semi-detached houses from the 1920s to 1960s</td><td>Bromley</td></tr>
+    <tr><td><strong>Urban-rural fringe</strong></td><td>Retail parks, golf courses, farms</td><td>Modern estates</td><td>Near the M25</td></tr>
+</table>
+
+<p>Land costs most in the CBD, so buildings there are tall and close together. Further out, there is more space and more green land.</p>
+
+<h2>3. Case Study: London — A Major UK City</h2>
+<div class="case-study">
+  <strong>London: location and importance</strong>
+  <ul style="margin-top:8px;">
+    <li>Located in south-east England on the <strong>River Thames</strong>, close to mainland Europe. Greater London has about <strong>9 million people</strong>.</li>
+    <li><strong>Within the UK:</strong> the capital and seat of government; generates around a <strong>quarter of UK GDP</strong>; the hub of the national road, rail and air networks.</li>
+    <li><strong>In the wider world:</strong> a <strong>world city</strong> and one of the two leading global financial centres (with New York); Heathrow is one of the world's busiest international airports; home to many company headquarters, universities and cultural institutions.</li>
+  </ul>
+</div>
+
+<h3>Impacts of national and international migration</h3>
+<table>
+  <thead><tr><th>Type</th><th>Pattern</th><th>Impact on London</th></tr></thead>
+  <tbody>
+    <tr><td><strong>International migration</strong></td><td>Over a third of Londoners were born outside the UK. Waves of migration from the Caribbean (Windrush generation, from 1948), South Asia, Africa, EU countries (especially after 2004) and more recently Hong Kong and Ukraine.</td><td>A young, diverse workforce; over 300 languages spoken; vibrant cultural districts (e.g. Brick Lane, Southall, Brixton); pressure on housing and school places in some boroughs; enriches food, music and festivals (Notting Hill Carnival).</td></tr>
+    <tr><td><strong>National migration</strong></td><td>Young adults (20s) move to London from the rest of the UK for university and jobs; many older people and families move out to the South East and beyond.</td><td>London has a younger average age than the UK; a "brain drain" from other regions to London; outward movement of families fuels commuter settlements around the city.</td></tr>
+  </tbody>
+</table>
+
+<h3>Opportunities</h3>
+<table>
+  <thead><tr><th>Type</th><th>Examples</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Social and economic — cultural mix</strong></td><td>Cultural diversity gives a wide range of food, festivals, music, theatre and faith communities.</td></tr>
+    <tr><td><strong>Recreation and entertainment</strong></td><td>West End theatres, museums (most of the national ones are free), the Olympic Park at Stratford, the Royal Parks.</td></tr>
+    <tr><td><strong>Employment</strong></td><td>Finance (the City and Canary Wharf), creative and tech industries (Shoreditch "Tech City"), tourism, government, health and education.</td></tr>
+    <tr><td><strong>Integrated transport</strong></td><td>The Underground, Overground, buses, DLR, trams and the <strong>Elizabeth line</strong> (opened 2022) link together with one ticketing system (Oyster/contactless), reducing car use. Over 70% of journeys into central London are by public transport.</td></tr>
+    <tr><td><strong>Environmental — urban greening</strong></td><td>About half of London's area is green or blue space. In 2019 it became the world's first <strong>National Park City</strong>. Queen Elizabeth Olympic Park turned contaminated industrial land into parkland and wetlands.</td></tr>
+  </tbody>
+</table>
+
+<h3>Challenges</h3>
+<table>
+  <thead><tr><th>Type</th><th>Examples</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Urban deprivation and inequality</strong></td><td>Some of the richest and poorest areas in the UK sit close together. Life expectancy can differ by around 15–20 years between wealthy areas (e.g. Kensington) and deprived areas (e.g. parts of Tower Hamlets and Newham).</td></tr>
+    <tr><td><strong>Housing</strong></td><td>Average house prices are over £500,000 — around 12 times average earnings. Overcrowding, long social housing waiting lists and high rents push key workers out.</td></tr>
+    <tr><td><strong>Education and health</strong></td><td>Wide gaps in exam results and health outcomes between boroughs, although London's state schools have improved significantly since the 2000s.</td></tr>
+    <tr><td><strong>Employment</strong></td><td>Despite high average incomes, some inner boroughs have higher unemployment, and many people work in low-paid, insecure jobs.</td></tr>
+    <tr><td><strong>Environmental — dereliction and brownfield sites</strong></td><td>Former docks and industrial areas in East London were left derelict after deindustrialisation. Brownfield sites are being redeveloped (Docklands, Stratford, King's Cross).</td></tr>
+    <tr><td><strong>Greenfield sites and urban sprawl</strong></td><td>The <strong>green belt</strong> limits outward growth, but there is pressure to build on it. Sprawl affects the <strong>rural–urban fringe</strong> — loss of farmland, more traffic and the growth of <strong>commuter settlements</strong> such as Sevenoaks, Reading and Chelmsford, where house prices rise and village services may decline.</td></tr>
+    <tr><td><strong>Waste and pollution</strong></td><td>London produces millions of tonnes of household waste a year. Air pollution from traffic contributes to thousands of early deaths each year — the <strong>Ultra Low Emission Zone (ULEZ)</strong>, expanded to all of Greater London in 2023, charges the most polluting vehicles.</td></tr>
+  </tbody>
+</table>
+<div class="exam-tip"><strong>Exam Tip:</strong> Exam questions on your UK city often ask you to "evaluate" the opportunities or challenges. Use the categories in the specification — social, economic and environmental — and make sure each point has a specific London fact (a place, a number or a scheme).</div>
+
+<h2>4. How people move</h2>
+
+<table>
+    <tr><th>Process</th><th>What it means</th><th>Why it happens in London</th></tr>
+    <tr><td><strong>Urbanisation</strong></td><td>People move into the city</td><td>Factory and dock jobs in the 1800s</td></tr>
+    <tr><td><strong>Suburbanisation</strong></td><td>People move to the edge</td><td>Railways and cheaper homes from the 1920s</td></tr>
+    <tr><td><strong>Counter-urbanisation</strong></td><td>People move out to towns and villages</td><td>High house prices, noise and home working</td></tr>
+    <tr><td><strong>Re-urbanisation</strong></td><td>People move back to the centre</td><td>New flats and jobs in places such as Docklands</td></tr>
+</table>
+
+<h2>5. Changing UK Cities — Deindustrialisation</h2>
+
+<div class="definition">
+<strong>Deindustrialisation:</strong> The process by which <strong>manufacturing and heavy industry declines</strong> in a country or region, as a proportion of both employment and economic output. In the UK, this occurred most dramatically from the 1970s onwards. The UK lost approximately <strong>5 million manufacturing jobs between 1971 and 2011</strong> — a fall from 8 million to under 3 million workers in the sector.
+</div>
+
+<h3>Why Did UK Industry Decline?</h3>
+<table>
+  <tr><th>Cause</th><th>Detail</th></tr>
+  <tr><td>Cheaper foreign competition</td><td>Countries like China, South Korea, India could produce steel, textiles, and electronics far more cheaply using lower wages and newer equipment</td></tr>
+  <tr><td>Mechanisation / automation</td><td>New technologies replaced human workers in mines, factories, and docks — fewer workers needed even where industry remained</td></tr>
+  <tr><td>Oil price shocks (1970s)</td><td>Rising energy costs hit energy-intensive industries (steel, chemicals, ceramics) particularly hard</td></tr>
+  <tr><td>Poor industrial relations</td><td>Strikes (miners 1984–85, Winter of Discontent 1978–79) damaged production and investor confidence</td></tr>
+  <tr><td>Government policy (Thatcherism)</td><td>Conservative governments of the 1980s deliberately ran down nationalised industries (coal, steel); reduced subsidies; pursued free market policies</td></tr>
+  <tr><td>Globalisation</td><td>Manufacturing shifted to global locations with lower costs; UK shifted to a service-based economy</td></tr>
+</table>
+
+<h3>The Multiplier Effect in Reverse — Negative Multiplier</h3>
+<p>When an anchor industry such as a coal mine or steelworks closes, the effects ripple outward through the local economy in a <strong>negative multiplier (downward spiral)</strong>:</p>
+<ol>
+  <li>Mine / factory closes → workers made redundant</li>
+  <li>Workers have less money → spend less in local shops, pubs, services</li>
+  <li>Local shops and services lose customers → some close → more unemployment</li>
+  <li>Less spending → local tax revenues fall → council cuts services further</li>
+  <li>Deprivation increases → population out-migrates → shops lose more customers</li>
+  <li>Area becomes unattractive to new businesses → no investment → cycle continues</li>
+</ol>
+<p>This spiral of decline is why deindustrialisation has been so hard to reverse in places like Merthyr Tydfil, Barnsley, and Hartlepool — despite decades of regeneration funding.</p>
+
+<h3>Urban Inequality — IMD Data and Specific Comparisons</h3>
+<p>Despite the UK being a wealthy developed country, significant pockets of deprivation persist — concentrated in former industrial areas and some inner-city neighbourhoods. The most deprived areas in England (2019 IMD) are concentrated in <strong>Blackpool, Middlesbrough, Kingston upon Hull, Liverpool, and Manchester</strong>. Key contrasts reveal the scale of inequality:</p>
+
+<table>
+  <tr><th>Measure</th><th>Most deprived (example)</th><th>Least deprived (example)</th><th>Gap</th></tr>
+  <tr><td>Life expectancy (male)</td><td>Blackpool, Lancs: 74.2 years</td><td>Hart, Hampshire: 83.5 years</td><td>9.3 years difference within the same country</td></tr>
+  <tr><td>Child poverty rate</td><td>Tower Hamlets, London: 57% of children in poverty (2022)</td><td>Wokingham, Berkshire: 8% of children in poverty</td><td>Seven-fold difference</td></tr>
+  <tr><td>Unemployment rate</td><td>Middlesbrough: 8.2% (2022)</td><td>Surrey: 2.1% (2022)</td><td>Nearly 4× higher in deprived areas</td></tr>
+  <tr><td>GCSE attainment</td><td>Knowsley, Merseyside: 40% achieving grade 5+ in English and Maths (2022)</td><td>Richmond upon Thames: 71% achieving grade 5+</td><td>31 percentage point gap</td></tr>
+  <tr><td>IMD rank</td><td>Blackpool: 1st most deprived LA in England (2019)</td><td>Wokingham: least deprived LA in England (2019)</td><td>The top 10% most deprived LSOAs are overwhelmingly in northern and Midlands post-industrial areas</td></tr>
+</table>
+
+<h2>6. Retail Change and Urban–Rural Links</h2>
+<ul>
+  <li><strong>Retail change:</strong> out-of-town shopping centres (e.g. Westfield Stratford, Bluewater) and online shopping have reduced footfall on high streets; many town-centre shops have closed. Councils are responding by converting shops to homes, cafés and leisure.</li>
+  <li><strong>Urban–rural links:</strong> cities depend on rural areas for food, water and recreation; rural areas depend on cities for jobs, services and markets. Commuting creates daily flows of people between them.</li>
+  <li><strong>The rural–urban fringe:</strong> where city meets countryside — retail parks, business parks, golf courses and housing compete with farmland and green belt.</li>
+</ul>
+
+<h2>7. Case Study: Urban Regeneration — London Docklands (LDDC)</h2>
+
+<div class="case-study">
+<strong>Case Study: London Docklands Development Corporation (LDDC)</strong>
+
+<p><strong>Background — why the docks declined:</strong> London's docklands (Wapping, Poplar, Isle of Dogs, Bermondsey, Surrey Quays) were once the world's busiest port. From the 1960s, <strong>containerisation</strong> revolutionised global shipping — standard shipping containers required deeper water, larger ships, and far fewer dock workers. The old docks were too small and shallow. By the 1970s the docks were almost entirely closed. The area was a wasteland of derelict warehouses, closed factories, and high unemployment. The resident population (mainly white working-class Cockneys) fell by around a fifth in the 1970s, and unemployment was more than double the London average.</p>
+
+<p><strong>LDDC established 1981</strong> under Margaret Thatcher as an Urban Development Corporation (UDC) — a government body with powers to buy land, grant planning permission, attract private investment, and build infrastructure, bypassing normal local democratic controls (the local councils — Tower Hamlets and Southwark — were largely sidelined).</p>
+
+<p><strong>What was built:</strong>
+<ul>
+  <li><strong>Canary Wharf</strong> — transformed the Isle of Dogs into one of Europe's largest financial centres; One Canada Square (1991) was the UK's tallest building for about 20 years; now home to HSBC, Barclays, Citibank, Reuters, the Daily Mirror, and 120,000 workers</li>
+  <li><strong>22,000 new homes</strong> built (though mainly luxury apartments and market-rate; very limited affordable housing)</li>
+  <li><strong>Docklands Light Railway (DLR)</strong> opened 1987 — connecting the Docklands to the City and carrying around 100–120 million passengers/year</li>
+  <li><strong>London City Airport</strong> opened 1987 — handling about 5 million passengers/year before the pandemic</li>
+  <li><strong>ExCeL London</strong> conference and exhibition centre</li>
+  <li>Surrey Quays shopping centre; Tobacco Dock retail conversion</li>
+</ul>
+</p>
+
+<p><strong>Economic achievements:</strong> The Docklands GDP grew enormously; 100,000+ jobs created; land values increased 20× between 1981 and 1998; major tax revenues generated. Canary Wharf now generates billions of pounds a year in tax revenue. The financial district has become a genuine rival to the City of London.</p>
+
+<p><strong>Criticisms and limitations:</strong>
+<ul>
+  <li>Primarily benefited incoming wealthy workers and businesses, not the existing local community</li>
+  <li>Original Docklanders (working-class community) were displaced by rising rents and house prices — unable to afford new housing in their own area</li>
+  <li>Affordable housing was a very small fraction (target 20%, actual &lt;10%) of new homes built; much housing priced at £300,000–£1m+ by the 1990s</li>
+  <li>Community infrastructure (schools, health centres, community halls) lagged far behind housing and commercial development — a House of Commons Committee report (1988) criticised this explicitly</li>
+  <li>Local councils and communities had no meaningful input into plans — top-down, profit-driven model imposed by central government</li>
+  <li>LDDC wound up in 1998; some argue the approach favoured developers over residents</li>
+  <li>Tower Hamlets, the host borough, remained in the top 5% most deprived areas of England throughout the LDDC period and beyond — indicating regeneration did not "trickle down" effectively</li>
+</ul>
+</p>
+
+<p><strong>Overall evaluation:</strong> The Docklands regeneration was economically transformative — creating a major world financial district where derelict docks stood. However, it is frequently cited as an example of <strong>regeneration that prioritised economic growth over social equity</strong>. The benefits were not equally distributed — the original community saw relatively few gains while property investors and global corporations profited enormously. The key lesson: flagship economic regeneration can succeed without achieving social regeneration. This gap between economic and social outcomes has shaped subsequent UK regeneration policy, though affordable housing delivery remains contested in 2024. A comparison table is given below.</p>
+
+<table>
+  <tr><th>Criterion</th><th>Evidence of Success</th><th>Evidence of Failure / Criticism</th></tr>
+  <tr><td>Economic</td><td>100,000+ jobs; Canary Wharf as global financial hub; billions of pounds a year in tax revenue</td><td>Jobs required high skill levels not available to original community; benefits accrued mainly to corporations and developers</td></tr>
+  <tr><td>Social</td><td>22,000 new homes built; DLR improved connectivity for all residents; arts and cultural venues</td><td>&lt;10% affordable housing; Tower Hamlets stayed in top 5% most deprived; original community displaced</td></tr>
+  <tr><td>Environmental</td><td>Derelict wasteland transformed; dock water cleaned; new parks and public spaces on waterfront</td><td>Large-scale brownfield contamination cleared, but original industrial character and community lost</td></tr>
+  <tr><td>Process</td><td>UDC model enabled fast decision-making without bureaucratic delays</td><td>Democratic deficit — local councils and residents excluded from decision-making</td></tr>
+</table>
+</div>
+
+<h2>8. Sustainable Urban Living</h2>
+
+<div class="definition">
+<strong>Sustainable City:</strong> An urban area designed and managed to meet the needs of its current population <strong>without compromising the ability of future generations</strong> to meet their needs. Sustainability in cities involves environmental, economic, AND social dimensions.
+</div>
+
+<h3>Features of a Sustainable City</h3>
+<table>
+  <tr><th>Feature</th><th>Detail</th><th>Example</th></tr>
+  <tr><td>Renewable energy</td><td>Solar panels on buildings, wind turbines, district heating from renewables; zero-carbon energy supply</td><td>Freiburg (Germany): 'plus-energy' solar houses in its Solarsiedlung produce more energy than they use; Masdar City (UAE): solar-powered</td></tr>
+  <tr><td>Public transport</td><td>Efficient, affordable public transport reduces car dependency; integrated bus/tram/metro systems</td><td>Freiburg's tram network; Copenhagen, where around 60% of commutes to work and study are by bike; London's Oyster card integrated ticketing</td></tr>
+  <tr><td>Pedestrianisation</td><td>Car-free zones in city centres; walking encouraged; reduces pollution and accidents</td><td>Norwich, Exeter, York city centres; Copenhagen's Strøget — one of Europe's longest pedestrian shopping streets</td></tr>
+  <tr><td>Recycling and waste</td><td>High recycling rates; composting; waste-to-energy; producer responsibility</td><td>Freiburg: 70%+ recycling rate; Sweden: &lt;1% of waste goes to landfill</td></tr>
+  <tr><td>Green spaces</td><td>Parks, allotments, tree planting; urban parks maintain biodiversity and mental health</td><td>London: 47% green space; Sheffield: 61 parks; Singapore: "City in a Garden" approach</td></tr>
+  <tr><td>Mixed-use development</td><td>Combining residential, commercial, and leisure uses in same area reduces travel distances</td><td>BedZED (London); most traditional European city districts</td></tr>
+  <tr><td>Energy-efficient buildings</td><td>High insulation standards; passive solar design; Passivhaus standard</td><td>BedZED: uses 88% less heating energy than standard UK homes</td></tr>
+</table>
+
+<div class="case-study">
+<strong>Case Study: BedZED, London (Sustainable Development)</strong><br>
+Beddington Zero Energy Development in Sutton, South London — completed 2002, designed by architect Bill Dunster for the Peabody Trust. A mixed-use development of 82 homes plus work spaces. Features include: super-insulation eliminating need for central heating; on-site combined heat and power (CHP) plant using wood chip waste; rooftop wind cowls for ventilation; solar panels; rainwater harvesting; green roofs; car club and electric vehicle charging. Monitoring found residents used ~88% less space-heating energy and about a quarter less electricity than average UK homes. Carbon-neutral design. Limitations: expensive to build; some systems (CHP plant) broke down and are now switched off; showed that high sustainability standards are technically achievable but may need more robust maintenance planning.
+</div>
+
+<div class="case-study">
+<strong>Case Study: Freiburg, Germany (Sustainable City)</strong><br>
+Often cited as Europe's "green capital." Key features: 30% of journeys by bicycle (400 km of cycle lanes); an excellent tram system; a strong solar industry and 'plus-energy' solar housing; Vauban district (population 5,500) is almost entirely car-free with high-quality public transport; 42% of city is forest (owned by the city). Key lesson: sustainable transport, renewable energy, and green spaces can coexist with a thriving urban economy.
+</div>
+
+<h2>9. Transport Solutions</h2>
+<table>
+  <tr><th>Solution</th><th>Detail</th><th>Effectiveness / Evidence</th></tr>
+  <tr><td>Congestion charging</td><td>Drivers pay to enter a designated zone at peak times. Reduces traffic, raises revenue for public transport investment.</td><td>London (introduced 2003): reduced traffic within the zone by ~15–30%; raised £160m+/year for TfL (reinvested in buses). Extended as ULEZ (Ultra Low Emission Zone) 2019, expanded 2021 and 2023 to all London boroughs.</td></tr>
+  <tr><td>Park and Ride</td><td>Large car parks on city fringe with frequent bus/tram service into centre. Reduces inner-city traffic and car park demand.</td><td>Oxford, Cambridge, York, Edinburgh — all have extensive P&amp;R systems. Reduces city centre traffic by 3–8% in most studies. Limitations: adds journey time; attracts car journeys that would otherwise not happen.</td></tr>
+  <tr><td>Tram / light rail systems</td><td>High-capacity public transport on dedicated tracks; reduces need for cars; links suburbs to city centre efficiently.</td><td>Manchester Metrolink: 100 tram stops, 100km of track, 44 million journeys/year (2019). Sheffield Supertram, Edinburgh Trams. Evidence of significant modal shift from car where trams have good coverage.</td></tr>
+  <tr><td>Cycle infrastructure</td><td>Dedicated cycle lanes (separated from traffic); secure parking; bike hire schemes; reduced risk increases cycling uptake.</td><td>London's segregated Cycle Superhighways greatly increased cycling on their routes; TfL Santander Cycles (Boris Bikes): 10+ million hires/year. Still far behind Amsterdam/Copenhagen model. UK average: 3% cycle mode share vs Netherlands 27%.</td></tr>
+  <tr><td>ULEZ (Ultra Low Emission Zone)</td><td>Older, high-polluting vehicles charged to enter the zone; aims to improve air quality. Works alongside congestion charging.</td><td>London ULEZ (expanded to all boroughs August 2023): reduced NO₂ by 44% in the original zone; reduced toxic air pollution hospital admissions. Politically controversial — many drivers unable to afford newer compliant vehicles.</td></tr>
+  <tr><td>Pedestrianisation</td><td>Excluding vehicles from city centre streets; creates pleasant, safer urban space; increases retail footfall.</td><td>UK city centres (Exeter, Norwich, York, Oxford High Street): evidence of increased retail spending, reduced accidents, improved air quality. Some resistance from disabled and elderly residents who depended on vehicles.</td></tr>
+</table>
+
+<div class="exam-tip">You will be asked about "a named city". Use facts that fit only that city, such as the name of an area or a project.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Describe London's site and situation.</li>
+    <li>How is the CBD different from the suburbs?</li>
+    <li>Why did the London Docklands decline?</li>
+    <li>Give two ways to make life in London more sustainable.</li>
+</ul>
+
+</div>
+</body>
+</html>

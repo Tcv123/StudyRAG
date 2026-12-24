@@ -994,7 +994,7 @@ function renderSelected() {
               <button type="button" class="board-pill ${subjectBoards[s.name] === b ? 'active' : ''}"
                    aria-pressed="${subjectBoards[s.name] === b}"
                    onclick="setBoard('${s.name}','${b}')">
-                ${b}
+                ${window.SUBJECTS_CONFIG.boardLabel(s.name, b, selectedLevel)}
               </button>`).join('')}
           </div>
           ${optionGroupsFor(s.name).map(g => `

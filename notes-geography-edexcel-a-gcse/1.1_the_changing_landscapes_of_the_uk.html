@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel A 1.1 — The Changing Landscapes of the UK</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.1 The Changing Landscapes of the UK</h1>
+<p class="spec-ref">Edexcel A GCSE Geography (1GA0) &mdash; Paper 1: The Physical Environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know why the UK's landscapes look different from place to place. Rock type, past processes and people have all played a part. This is tested in Section A of Paper 1, where everyone answers the first question.</p>
+
+<h2>1. The UK's Physical Landscapes</h2>
+  <p>Edexcel B asks you to know how <strong>geology, past tectonic and glacial processes, and human activity</strong> have shaped the UK's upland and lowland landscapes, before studying coasts (4A) and rivers (4B) in detail.</p>
+  <table>
+    <thead><tr><th>Landscape</th><th>Where</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Upland areas</strong></td><td>Mainly the north and west: Scottish Highlands (Ben Nevis 1,345 m), Southern Uplands, Lake District, Pennines, Snowdonia, Brecon Beacons, Dartmoor</td><td>Hard, resistant igneous and metamorphic rocks (granite, slate) and older sedimentary rocks; shaped by glaciers during past ice ages</td></tr>
+      <tr><td><strong>Lowland areas</strong></td><td>Mainly the south and east: East Anglia, the Fens, Midlands plains, Thames Basin, Somerset Levels</td><td>Softer, younger sedimentary rocks (chalk, clay, sandstone) that erode more easily; covered in glacial deposits in places</td></tr>
+      <tr><td><strong>Major rivers</strong></td><td>Severn (longest, 354 km), Thames, Trent, Tees, Tyne, Clyde, Spey, Wye</td><td>Rivers rise in the uplands where rainfall is high and flow to the sea, often across lowland floodplains</td></tr>
+    </tbody>
+  </table>
+  <div class="exam-tip"><strong>Exam Tip:</strong> A useful rule is the <em>Tees–Exe line</em>: a line drawn from the mouth of the River Tees (north-east) to the mouth of the River Exe (south-west) roughly separates the upland, harder-rock north and west from the lowland, softer-rock south and east.</div>
+
+<h2>2. Geology and the UK's Physical Landscapes</h2>
+  <table>
+    <thead><tr><th>Rock type</th><th>How it forms</th><th>UK examples</th><th>Landscape</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Igneous</strong></td><td>Cooling of molten magma or lava — hard and resistant</td><td>Granite (Dartmoor, Cairngorms), basalt (Giant's Causeway)</td><td>Rugged uplands, tors, steep cliffs</td></tr>
+      <tr><td><strong>Sedimentary</strong></td><td>Layers of sediment compressed over millions of years</td><td>Chalk (South Downs, White Cliffs of Dover), clay (London Basin), limestone (Pennines), sandstone</td><td>Lowlands and rolling hills; chalk forms escarpments and white cliffs; clay forms flat vales</td></tr>
+      <tr><td><strong>Metamorphic</strong></td><td>Existing rocks changed by heat and pressure — very hard</td><td>Slate (Snowdonia), schist (Scottish Highlands)</td><td>Rugged mountains in the north and west</td></tr>
+    </tbody>
+  </table>
+  <h3>How the UK's landscapes formed</h3>
+  <ul>
+    <li><strong>Tectonic history:</strong> past plate collisions and volcanic activity (hundreds of millions of years ago) formed the hard rocks of Scotland, Wales and the Lake District.</li>
+    <li><strong>Glaciation:</strong> ice sheets during the last glacial period (ending about 11,700 years ago) eroded the uplands into corries and glacial troughs and deposited till over lowland areas.</li>
+    <li><strong>Physical processes today:</strong> weathering, mass movement, river erosion and coastal processes continue to shape landscapes.</li>
+    <li><strong>Human activity:</strong> farming (field patterns, hedgerows), forestry (conifer plantations), settlement and quarrying have shaped what UK landscapes look like.</li>
+  </ul>
+
+<h2>3. How past tectonics shaped the UK</h2>
+
+<p>The UK is not near a plate boundary today, but it was in the past.</p>
+
+<ul>
+    <li><strong>Collisions:</strong> plates pushed together and folded rock into mountains. This happened in Scotland, Wales and the Lake District.</li>
+    <li><strong>Magma:</strong> molten rock rose and cooled. It formed granite under Dartmoor and the Cairngorms, and basalt in Northern Ireland.</li>
+    <li><strong>Heat and pressure:</strong> these changed mudstone into slate and formed schist in the Highlands.</li>
+    <li><strong>Moving plates:</strong> the UK has drifted from south of the Equator. Limestone and chalk show that parts of it were once under warm seas.</li>
+</ul>
+
+<h2>4. Upland and lowland</h2>
+
+<table>
+    <tr><th>Feature</th><th>Upland</th><th>Lowland</th></tr>
+    <tr><td><strong>Where</strong></td><td>Mostly north and west</td><td>Mostly south and east</td></tr>
+    <tr><td><strong>Rock</strong></td><td>Igneous and metamorphic, hard</td><td>Sedimentary, usually softer</td></tr>
+    <tr><td><strong>Relief</strong></td><td>High and steep</td><td>Low, flat or gently rolling</td></tr>
+    <tr><td><strong>Example</strong></td><td>Cairngorms, Snowdonia (Eryri)</td><td>London Basin, the Fens</td></tr>
+</table>
+
+<h2>5. The work of ice</h2>
+
+<p>During the last glacial period, ice covered most of the UK north of a line from the Bristol Channel to the Thames.</p>
+
+<ul>
+    <li>Ice wore away rock in the uplands. It left U-shaped valleys, corries and sharp ridges.</li>
+    <li>It dropped clay, sand and stones over lowland areas such as East Anglia.</li>
+    <li>The far south had no ice, but the ground was frozen. This helped to carve dry valleys in the chalk.</li>
+</ul>
+
+<h2>6. Processes that work today</h2>
+
+<ol>
+    <li><strong>Freeze-thaw weathering:</strong> water in cracks freezes, expands and breaks the rock.</li>
+    <li><strong>Mass movement:</strong> loose rock and soil move down the slope. Scree collects at the bottom.</li>
+    <li><strong>Rivers:</strong> they cut into valleys and leave sediment on the floor.</li>
+    <li><strong>Climate:</strong> the wetter, colder uplands have more freeze-thaw and faster streams.</li>
+</ol>
+
+<h2>7. How people change landscapes</h2>
+
+<table>
+    <tr><th>Activity</th><th>What it does</th><th>Example</th></tr>
+    <tr><td><strong>Farming</strong></td><td>Sheep keep hills free of trees. Hedges and walls divide the land.</td><td>Yorkshire Dales</td></tr>
+    <tr><td><strong>Forestry</strong></td><td>Conifers are planted in blocks with straight edges.</td><td>Kielder Forest</td></tr>
+    <tr><td><strong>Settlement</strong></td><td>Towns grow on flat land by rivers and coasts.</td><td>London</td></tr>
+    <tr><td><strong>Quarrying</strong></td><td>Rock is removed and leaves large holes.</td><td>Peak District limestone</td></tr>
+    <tr><td><strong>Water supply</strong></td><td>Dams flood valleys to make reservoirs.</td><td>Elan Valley, Wales</td></tr>
+</table>
+
+<div class="exam-tip">In an 8-mark question on geology, do not write only about rock. Compare it with ice, rivers and people, and then say which matters most.</div>
+
+<h2>8. Reading maps</h2>
+
+<ul>
+    <li><strong>Geological map:</strong> the colours show rock types. Compare it with a relief map to see how they are linked.</li>
+    <li><strong>OS map:</strong> contour lines that are close together show steep land. Lines that are far apart show flat land.</li>
+    <li><strong>Cross-section:</strong> a side view that shows the height of the land and the rock below it.</li>
+</ul>
+
+<h3>Worked example</h3>
+
+<p>An area on a map has rock symbols, close contour lines and a small round lake.</p>
+
+<ol>
+    <li>Close contours show that the land is steep, so it is likely to be upland.</li>
+    <li>The round lake in a steep hollow may be a tarn in a corrie.</li>
+    <li>This suggests that ice shaped the area.</li>
+</ol>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Name an igneous, a sedimentary and a metamorphic rock found in the UK.</li>
+    <li>Why are most uplands in the north and west?</li>
+    <li>Give two ways that ice changed the UK's landscape.</li>
+    <li>How has forestry changed some upland areas?</li>
+</ul>
+
+</div>
+</body>
+</html>

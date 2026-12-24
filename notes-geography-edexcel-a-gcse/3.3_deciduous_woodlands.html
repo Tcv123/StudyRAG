@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel A 3.3 — Deciduous Woodlands</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Deciduous Woodlands</h1>
+<p class="spec-ref">Edexcel A GCSE Geography (1GA0) &mdash; Paper 1: The Physical Environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know what deciduous woodlands are like, how plants and animals survive the winter, why woodlands are under threat, and how a named woodland is managed.</p>
+
+<div class="definition">
+    <strong>Deciduous</strong> trees lose their leaves every year, usually in autumn.
+</div>
+
+<h2>1. Where they are found</h2>
+
+<p>Deciduous woodlands grow at about 40° to 60° north. They cover parts of western Europe, the eastern USA and eastern Asia. The UK's natural vegetation is mostly deciduous woodland.</p>
+
+<h2>2. Climate and soil</h2>
+
+<table>
+    <tr><th>Factor</th><th>What it is like</th></tr>
+    <tr><td><strong>Temperature</strong></td><td>Mild. About 5°C in winter and 17°C in summer.</td></tr>
+    <tr><td><strong>Rainfall</strong></td><td>About 500 to 1,500 mm a year, spread over all months</td></tr>
+    <tr><td><strong>Seasons</strong></td><td>Four clear seasons, with a growing season of about seven months</td></tr>
+    <tr><td><strong>Soil</strong></td><td>Brown earth. It is deep and fertile, because leaves are broken down each year.</td></tr>
+</table>
+
+<h2>3. The structure of a woodland</h2>
+
+<table>
+    <tr><th>Layer</th><th>Height</th><th>Plants</th></tr>
+    <tr><td><strong>Canopy</strong></td><td>20 to 30 m</td><td>Oak, ash, beech</td></tr>
+    <tr><td><strong>Sub-canopy</strong></td><td>5 to 15 m</td><td>Hazel, holly, young trees</td></tr>
+    <tr><td><strong>Shrub layer</strong></td><td>1 to 5 m</td><td>Bramble, hawthorn</td></tr>
+    <tr><td><strong>Ground layer</strong></td><td>Under 1 m</td><td>Bluebells, ferns, wild garlic, moss</td></tr>
+</table>
+
+<p>Below these is the <strong>leaf litter</strong>, where fungi, beetles and worms live.</p>
+
+<h2>4. How the parts depend on each other</h2>
+
+<ul>
+    <li>Trees give animals food and shelter.</li>
+    <li>Animals spread seeds. Squirrels bury acorns and forget some of them.</li>
+    <li>Worms and fungi break down leaves and feed the soil.</li>
+    <li>People have cut, planted and grazed woodlands for thousands of years.</li>
+</ul>
+
+<p>If one part changes, the others change too. If deer numbers rise, they eat young trees. Fewer trees grow, so there are fewer places for birds to nest.</p>
+
+<h2>5. The nutrient cycle</h2>
+
+<ol>
+    <li>Leaves fall in autumn and form litter.</li>
+    <li>Fungi, bacteria and worms break the litter down.</li>
+    <li>Nutrients pass into the soil.</li>
+    <li>Roots take them up in spring, when the trees grow new leaves.</li>
+</ol>
+
+<table>
+    <tr><th>Store</th><th>Deciduous woodland</th><th>Tropical rainforest</th></tr>
+    <tr><td><strong>Biomass</strong></td><td>Medium</td><td>Very large</td></tr>
+    <tr><td><strong>Litter</strong></td><td>Medium, because leaves rot slowly in cool weather</td><td>Small</td></tr>
+    <tr><td><strong>Soil</strong></td><td>Large</td><td>Small</td></tr>
+</table>
+
+<div class="exam-tip">In a woodland, the soil is the largest store. In a rainforest, it is the biomass. This is a common question with a Gersmehl diagram.</div>
+
+<h2>6. How plants are adapted</h2>
+
+<ul>
+    <li><strong>They drop their leaves in winter.</strong> Leaves lose water, and there is too little light to make much food.</li>
+    <li><strong>They have broad, thin leaves.</strong> These take in as much light as possible in summer.</li>
+    <li><strong>They have thick bark.</strong> It protects the tree from frost.</li>
+    <li><strong>They have wide roots.</strong> These reach water and nutrients in the upper soil.</li>
+    <li><strong>Flowers bloom early.</strong> Bluebells use the spring light before the canopy closes.</li>
+</ul>
+
+<h2>7. How animals are adapted</h2>
+
+<table>
+    <tr><th>Adaptation</th><th>Example</th><th>How it helps</th></tr>
+    <tr><td><strong>Hibernation</strong></td><td>Hedgehog</td><td>It uses very little energy when there is no food</td></tr>
+    <tr><td><strong>Migration</strong></td><td>Swallow</td><td>It flies to Africa, where there are insects to eat</td></tr>
+    <tr><td><strong>Storing food</strong></td><td>Squirrel</td><td>It has nuts to eat in winter</td></tr>
+    <tr><td><strong>Camouflage</strong></td><td>Tawny owl</td><td>It is hard to see against bark</td></tr>
+</table>
+
+<p>Biodiversity is <strong>moderate</strong>. There are fewer species than in a rainforest, because it is cooler and the growing season is shorter.</p>
+
+<h2>8. Goods and services</h2>
+
+<table>
+    <tr><th>Goods</th><th>Services</th></tr>
+    <tr><td>Timber for building and furniture</td><td>Storing carbon</td></tr>
+    <tr><td>Wood for fuel</td><td>Slowing run-off, so there are fewer floods</td></tr>
+    <tr><td>Berries, nuts and mushrooms</td><td>A home for wildlife</td></tr>
+    <tr><td>Deer for meat</td><td>Walking, cycling and camping</td></tr>
+</table>
+
+<h2>9. Threats</h2>
+
+<h3>Climate change</h3>
+
+<ul>
+    <li>Hot, dry summers weaken trees.</li>
+    <li>Pests and diseases spread more easily when winters are mild.</li>
+    <li>Strong storms blow trees down.</li>
+    <li>Spring comes earlier, so caterpillars may hatch before young birds need them.</li>
+</ul>
+
+<h3>Deforestation</h3>
+
+<ul>
+    <li><strong>Farming:</strong> most woodland was cleared long ago for crops and animals. Some was lost in the 1900s to make larger fields.</li>
+    <li><strong>Urbanisation and population growth:</strong> homes, roads and railways split woods into small pieces.</li>
+    <li><strong>Timber:</strong> trees were cut for ships, fuel and building. After 1919, many old woods were replaced by fast-growing conifers.</li>
+</ul>
+
+<p>Woodland now covers about 13% of the UK. This is more than 100 years ago, but much of it is conifer plantation.</p>
+
+<h2>10. Case study: the New Forest</h2>
+
+<p>The New Forest is in Hampshire, in southern England. William the Conqueror made it a royal hunting forest in 1079. It became a National Park in 2005. It has ancient oak and beech woods, heath and bogs.</p>
+
+<h3>Pressures</h3>
+
+<ul>
+    <li>Millions of people visit each year, many of them by car.</li>
+    <li>Feet, bikes and horses wear away paths.</li>
+    <li>Dogs and walkers disturb birds that nest on the ground.</li>
+    <li>Animals that roam free are hit by cars.</li>
+    <li>There is demand for new homes near the forest.</li>
+</ul>
+
+<h3>How it is managed</h3>
+
+<table>
+    <tr><th>Method</th><th>How it helps</th><th>Drawback</th></tr>
+    <tr><td><strong>National Park rules</strong></td><td>Limit new building</td><td>Homes become expensive for local people</td></tr>
+    <tr><td><strong>Grazing by commoners' animals</strong></td><td>Keeps heath open and stops scrub from spreading</td><td>Too many animals eat young trees</td></tr>
+    <tr><td><strong>Marked car parks and camp sites</strong></td><td>Keep visitors away from the most sensitive areas</td><td>Some areas become very crowded</td></tr>
+    <tr><td><strong>Cutting small areas in turn</strong></td><td>Gives timber and lets light in for flowers</td><td>Costs more than clearing a large area</td></tr>
+    <tr><td><strong>Speed limits on roads</strong></td><td>Fewer animals are killed</td><td>Some drivers ignore them</td></tr>
+    <tr><td><strong>Removing conifers</strong></td><td>Native trees and heath can return</td><td>Less income from timber</td></tr>
+</table>
+
+<h3>Has it worked?</h3>
+
+<p>The ancient woodland is still there, and rare species have survived. Tourism brings jobs. However, visitor numbers keep rising and disease is a threat that local rules cannot stop.</p>
+
+<div class="exam-tip">For 8 marks, use facts about your named woodland and finish with a judgement. Say which method has worked best and why.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why do deciduous trees lose their leaves?</li>
+    <li>Draw the nutrient cycle of a deciduous woodland.</li>
+    <li>Give three threats to woodlands in the UK.</li>
+    <li>How is one named woodland managed?</li>
+</ul>
+
+</div>
+</body>
+</html>

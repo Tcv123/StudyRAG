@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel A 4.3 — A Major City in an Emerging Country: Mumbai</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.3 A Major City in an Emerging Country: Mumbai</h1>
+<p class="spec-ref">Edexcel A GCSE Geography (1GA0) &mdash; Paper 2: The Human Environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to study one major city in a developing or emerging country. These notes use Mumbai in India. You need to know why it has grown, what life is like there, and how it can be improved.</p>
+
+<h2>1. Site, situation and connections</h2>
+
+<ul>
+    <li><strong>Site:</strong> Mumbai stands on a narrow strip of land with sea on three sides. It was once seven islands that were joined together. It has a deep natural harbour.</li>
+    <li><strong>Situation:</strong> it is on the west coast of India, in the state of Maharashtra. It faces the Arabian Sea.</li>
+    <li><strong>National links:</strong> two main railway networks end in Mumbai. It is India's centre for finance.</li>
+    <li><strong>Global links:</strong> its port and airport join it to the Middle East, Europe and the rest of Asia. Many foreign companies have their Indian offices there.</li>
+</ul>
+
+<h2>2. The structure of the city</h2>
+
+<table>
+    <tr><th>Zone</th><th>What it is like</th></tr>
+    <tr><td><strong>CBD</strong></td><td>At the southern tip, near the old harbour. Offices, banks and expensive flats.</td></tr>
+    <tr><td><strong>Inner areas</strong></td><td>Old mill districts and crowded housing. Dharavi is close to the centre.</td></tr>
+    <tr><td><strong>Suburbs</strong></td><td>Along the railway lines to the north. A mix of flats and slums.</td></tr>
+    <tr><td><strong>Navi Mumbai</strong></td><td>A new city across the creek. It was planned from the 1970s to take some of the growth.</td></tr>
+</table>
+
+<h2>3. Case Study: Mumbai, India (emerging country) — Squatter Settlements and Improvement</h2>
+
+<div class="case-study">
+<strong>Case Study: Mumbai (emerging country) — Urbanisation, Slums, and Improvement</strong>
+
+<p><strong>Location and status:</strong> Mumbai (formerly Bombay) is India's financial capital, located on the west coast. It is India's largest city with ~12.5 million people in Greater Mumbai (2011 census) and over 20 million in the wider metropolitan region. It is one of the world's most densely populated cities. Around 40–50% of Mumbai's population lives in informal settlements occupying under 10% of the city's land area.</p>
+
+<p><strong>Why it grew so rapidly:</strong> Mumbai was the centre of British colonial trade (textiles, finance); post-independence it became India's financial and entertainment (Bollywood) hub. Millions migrated from rural Maharashtra, Uttar Pradesh, and Bihar seeking work and better wages.</p>
+
+<p><strong>Dharavi — Key Data:</strong> Located in central Mumbai, Dharavi covers approximately 2.1 km² and is home to an estimated 600,000–1 million people — making it one of Asia's most densely populated areas and one of its largest informal settlements.
+<ul>
+  <li><strong>Population density:</strong> Up to 300,000 people per km² — approximately 10 times the density of Manhattan, New York</li>
+  <li><strong>Sanitation crisis:</strong> 1 toilet per ~1,440 residents (compared to UN standard of 1 per 50)</li>
+  <li><strong>Living space:</strong> Most homes are 10–15 m² housing 5–10 people</li>
+  <li><strong>Average income:</strong> Approximately $500 per year — well below Mumbai's average of ~$3,000</li>
+  <li><strong>Child health:</strong> Infant mortality in Dharavi is approximately 68 per 1,000 live births vs. 36 per 1,000 for Mumbai as a whole</li>
+  <li><strong>Education:</strong> An estimated 25% of children in Dharavi do not attend school regularly; many work in family businesses</li>
+</ul>
+</p>
+
+<p><strong>Dharavi's informal economy:</strong> Despite its challenges, Dharavi is a productive economic zone with an estimated annual turnover of <strong>$600–700 million USD</strong>. It contains ~15,000 single-room factories and 5,000 businesses including:
+<ul>
+  <li><strong>Recycling:</strong> Processes up to 80% of Mumbai's plastic waste; workers (called "kabariwalas") sort and sell recyclables</li>
+  <li><strong>Leather goods:</strong> Many bags and accessories sold globally are produced in Dharavi workshops</li>
+  <li><strong>Pottery (Kumbharwada):</strong> Traditional pottery quarter has operated for over 100 years</li>
+  <li><strong>Food production and garment manufacturing</strong></li>
+</ul>
+This demonstrates that informal settlements are not simply places of poverty — they are functional communities with complex economies.
+</p>
+
+<p><strong>Dharavi Redevelopment Project:</strong> A proposed redevelopment (approved in principle 2022, led by the Adani Group) aims to rehouse all residents in modern apartment blocks on the same site, while building additional flats for sale on the open market to fund the project. Critics argue: community businesses and social networks will be destroyed; many residents will not qualify for free housing due to technicalities; high-rise living may not suit residents' occupational needs (potters, leather workers need ground-floor space). Supporters say it will deliver piped water, sewage, electricity, and schools to all residents.</p>
+</div>
+
+<h3>Squatter Settlement Improvement Schemes</h3>
+<p>Three main approaches are used by governments and NGOs to improve informal settlements:</p>
+
+<table>
+  <tr><th>Approach</th><th>How it works</th><th>Advantages</th><th>Disadvantages</th></tr>
+  <tr><td><strong>Self-Help Schemes (SHS)</strong></td><td>Government provides materials (bricks, cement, roofing), legal land tenure, loans, and technical advice; residents build/improve homes themselves</td><td>Cheaper per family than government-built housing; community ownership and investment; preserves social networks; houses tailored to residents' needs</td><td>Quality depends on residents' skills; can be slow; corruption in allocation; may exclude the poorest who cannot contribute labour</td></tr>
+  <tr><td><strong>Site and Service Schemes</strong></td><td>Government provides serviced plots (road access, basic water supply, sewerage connection) and residents build their own home on the plot</td><td>More affordable than completed housing; residents invest in and maintain their own property; builds permanent community; used widely in East Africa and South Asia</td><td>Residents still bear building costs; initial site may lack full services; risk of subletting or resale to higher-income groups ("elite capture")</td></tr>
+  <tr><td><strong>Slum Clearance / Forced Relocation</strong></td><td>Government demolishes informal settlement and rehouses residents in purpose-built blocks elsewhere in the city</td><td>Can deliver high-quality permanent housing quickly; clears land for infrastructure development; improves area statistics</td><td>Destroys community and economic networks; new housing often far from residents' workplaces; high-rise flats unsuitable for families with outdoor businesses; residents may return to new slums; social trauma; often used to clear land for commercial development rather than residents' benefit</td></tr>
+</table>
+
+<div class="case-study">
+<strong>Mumbai — Slum Rehabilitation Authority (SRA) Data:</strong>
+<ul>
+  <li>Established 1995; has rehoused an estimated 600,000+ slum dwellers in permanent buildings under the Slum Rehabilitation Scheme</li>
+  <li>The scheme provides free flats (raised to 300 sq ft / ~28 m² in 2016) to qualifying slum dwellers; developers are rewarded with additional "sale component" apartments for the market</li>
+  <li>Despite this, Mumbai still has thousands of slum pockets, home to an estimated 5–6 million people</li>
+  <li><strong>Criticism:</strong> Many residents are excluded for not meeting the "cutoff date" criteria (originally residents had to have lived there before 1 January 1995, later extended to 2000); the small flats are considered too small for families; buildings have had maintenance problems and lift failures</li>
+</ul>
+</div>
+
+<div class="exam-tip">
+<strong>Exam Tip — Squatter Settlement Questions:</strong> Exam questions often ask you to "evaluate" improvement schemes. Always discuss at least two approaches and weigh pros vs. cons. The key evaluative point is that self-help and site-and-service schemes respect community agency, while slum clearance often serves developer or government interests more than residents. Support with specific Dharavi or Mumbai SRA data for top marks.
+</div>
+
+<h2>4. Why Mumbai keeps growing</h2>
+
+<ul>
+    <li><strong>Natural increase:</strong> many people in the city are young adults, so many babies are born.</li>
+    <li><strong>Migration:</strong> about 1,000 people a day were once said to arrive. Many come from villages in Maharashtra, Bihar and Uttar Pradesh.</li>
+    <li><strong>Investment:</strong> banks, film companies and IT firms bring jobs.</li>
+</ul>
+
+<h3>Effects of growth</h3>
+
+<table>
+    <tr><th>Good</th><th>Bad</th></tr>
+    <tr><td>Workers for industry and services</td><td>Not enough homes, so slums spread</td></tr>
+    <tr><td>More tax for the city</td><td>Trains so full that people hang from the doors</td></tr>
+    <tr><td>A mix of cultures and skills</td><td>Water comes for only a few hours a day in many areas</td></tr>
+    <tr><td>Money sent home to villages</td><td>Waste and sewage enter rivers and the sea</td></tr>
+</table>
+
+<h2>5. Inequality</h2>
+
+<p>Mumbai has some of the most expensive flats in the world. Close by, whole families live in one room.</p>
+
+<ul>
+    <li>Rich people have good hospitals, private schools and piped water.</li>
+    <li>Many poor people work in the <strong>informal economy</strong>. They have no contract, no sick pay and no pension.</li>
+    <li>Slum homes are often next to railways or on land that floods in the monsoon.</li>
+</ul>
+
+<h2>6. Mumbai: Top-Down and Bottom-Up Strategies</h2>
+  <table>
+    <thead><tr><th>Strategy</th><th>Type</th><th>Detail and evaluation</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Dharavi Redevelopment Project</strong></td><td>Top-down</td><td>A government-backed plan (led by the Adani Group since 2022) to rehouse residents in high-rise flats and redevelop the land. It could improve sanitation and housing, but many residents fear losing their workshops and community, and those who cannot prove residence may be excluded.</td></tr>
+      <tr><td><strong>Mumbai Metro and coastal road</strong></td><td>Top-down</td><td>New metro lines and the Mumbai Coastal Road reduce congestion and journey times, but are very expensive and have displaced some residents and fishing communities.</td></tr>
+      <tr><td><strong>SPARC and Mahila Milan</strong></td><td>Bottom-up</td><td>An NGO and a network of women's savings groups that help slum dwellers build community toilet blocks, save money and negotiate with the city for housing. Low-cost and community-led, but small in scale.</td></tr>
+      <tr><td><strong>Slum Sanitation Programme</strong></td><td>Partnership</td><td>Hundreds of community toilet blocks built with communities who maintain them through small fees — improving health at low cost.</td></tr>
+    </tbody>
+  </table>
+  <div class="exam-tip"><strong>Exam Tip:</strong> Edexcel asks you to evaluate top-down and bottom-up strategies for improving quality of life in your megacity. Use one of each and finish with a judgement — many geographers argue that the most successful schemes combine government funding with community participation.</div>
+
+<h2>7. Does government policy help?</h2>
+
+<ul>
+    <li>Laws give some slum families a free flat if they can prove that they have lived there since before a set date.</li>
+    <li>Newer migrants do not qualify, so they may be made homeless.</li>
+    <li>New metro lines cut travel times, but some people cannot afford the fares.</li>
+</ul>
+
+<div class="exam-tip">Compare a top-down and a bottom-up project by asking four questions. How many people does it help? What does it cost? Who decides? Will it last?</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why did Mumbai begin to grow?</li>
+    <li>Give two push and two pull factors for migrants.</li>
+    <li>What is good and bad about life in Dharavi?</li>
+    <li>Which strategy do you think helps poor people most, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

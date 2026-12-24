@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel A 2.2 — The UK's Climate</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.2 The UK's Climate</h1>
+<p class="spec-ref">Edexcel A GCSE Geography (1GA0) &mdash; Paper 1: The Physical Environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to describe the UK's climate, explain why it differs from place to place, and know how it has changed over the last 1,000 years.</p>
+
+<div class="definition">
+    <strong>Weather</strong> is what happens from day to day. <strong>Climate</strong> is the average weather over at least 30 years.
+</div>
+
+<h2>1. The UK's climate today</h2>
+
+<p>The UK has a mild, wet climate. Winters are cool but not very cold, and summers are warm but not very hot. Rain falls in every month.</p>
+
+<table>
+    <tr><th>Region</th><th>Winter</th><th>Summer</th><th>Rainfall</th></tr>
+    <tr><td><strong>North-west</strong></td><td>Mild</td><td>Cool</td><td>Very wet</td></tr>
+    <tr><td><strong>North-east</strong></td><td>Cold</td><td>Cool</td><td>Fairly dry</td></tr>
+    <tr><td><strong>South-west</strong></td><td>Very mild</td><td>Warm</td><td>Wet</td></tr>
+    <tr><td><strong>South-east</strong></td><td>Cool</td><td>Warmest</td><td>Driest</td></tr>
+</table>
+
+<ul>
+    <li>Parts of the western mountains have over 3,000 mm of rain a year.</li>
+    <li>Parts of East Anglia have about 600 mm.</li>
+</ul>
+
+<h2>2. Factors Affecting UK Climate</h2>
+
+<table>
+  <tr><th>Factor</th><th>Effect on UK Climate</th><th>Example</th></tr>
+  <tr>
+    <td><strong>Latitude</strong></td>
+    <td>The UK (50&ndash;61&deg;N) receives less concentrated solar radiation than tropical regions because the Sun is lower in the sky. The same amount of solar energy is spread over a larger surface area. Higher latitudes are cooler.</td>
+    <td>Scotland is colder than southern England because it is at higher latitude (more northerly)</td>
+  </tr>
+  <tr>
+    <td><strong>Altitude</strong></td>
+    <td>Temperature decreases with height at an average rate of <strong>6.5&deg;C per 1,000 m</strong> (the environmental lapse rate). High ground is colder and receives more precipitation. Snow more likely on summits.</td>
+    <td>Cairngorm summit (1,245 m) is on average ~8&deg;C colder than nearby Aviemore in the valley; over 100 days of snow cover/year</td>
+  </tr>
+  <tr>
+    <td><strong>Distance from the sea (continentality)</strong></td>
+    <td>The sea heats and cools more slowly than the land (<em>maritime effect</em>). Areas near the sea have smaller temperature ranges (mild winters, cool summers). Inland areas have a <em>continental climate</em> &mdash; hotter summers, colder winters, less rainfall.</td>
+    <td>London (inland) is hotter in summer and colder in winter than Plymouth (coastal). Eastern Europe has extremes not seen in W England.</td>
+  </tr>
+  <tr>
+    <td><strong>Prevailing winds</strong></td>
+    <td>UK's prevailing winds come from the <strong>south-west</strong>, bringing warm, moist air from the Atlantic Ocean. This gives the west coast more rainfall. Easterly winds from continental Europe bring cold, dry conditions in winter and hot, dry air in summer.</td>
+    <td>Cardiff receives c. 1,150 mm rain/year; London receives c. 590 mm/year (sheltered from south-westerly winds by Wales)</td>
+  </tr>
+  <tr>
+    <td><strong>Ocean currents (North Atlantic Drift)</strong></td>
+    <td>The North Atlantic Drift (NAD) &mdash; an extension of the Gulf Stream &mdash; flows north-eastward past the British Isles, bringing warm tropical water. This keeps the UK significantly warmer than other places at the same latitude (e.g. Newfoundland, Canada).</td>
+    <td>Stornoway, Scotland (58&deg;N) has January average of 5&deg;C; Labrador, Canada (same latitude) averages &minus;15&deg;C in January</td>
+  </tr>
+</table>
+
+<h2>3. Relief Rainfall</h2>
+
+<div class="definition">
+  <strong>Relief (orographic) rainfall:</strong> Rainfall caused when moist air is forced to rise over a mountain barrier (orographic uplift). As the air rises, it cools (at the dry adiabatic lapse rate &mdash; 9.8&deg;C/1,000 m until saturation; then at the saturated adiabatic lapse rate &mdash; ~6&deg;C/1,000 m). Once cooled to the dew point, water vapour condenses into clouds and falls as rain on the <em>windward</em> side. On the <em>leeward</em> side (the rain shadow), descending air warms and dries out, producing lower rainfall.
+</div>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 620 240" style="max-width:620px;width:100%;height:auto;background:#f0f8ff;border:1px solid #cbd5e1;border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="rarr" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#2563eb"/></marker>
+    <marker id="rarrg" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#16a34a"/></marker>
+  </defs>
+  <text x="310" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a2e">Relief (Orographic) Rainfall</text>
+  
+  <path d="M 20 200 L 20 200 Q 100 200 200 200 Q 260 200 310 90 Q 360 200 420 200 L 600 200" stroke="#8B7355" stroke-width="3" fill="none"/>
+  <path d="M 20 200 Q 100 200 200 200 Q 260 200 310 90 Q 360 200 420 200 L 600 200 L 600 230 L 20 230 Z" fill="#d4c5a9" opacity="0.6"/>
+  
+  <rect x="20" y="188" width="80" height="15" fill="#bfdbfe" rx="2" opacity="0.7"/>
+  <text x="60" y="199" text-anchor="middle" font-size="10" fill="#1e40af">Atlantic Ocean</text>
+  
+  <path d="M 25 160 Q 80 155 140 148" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#rarr)"/>
+  <text x="75" y="148" text-anchor="middle" font-size="10" fill="#2563eb">Moist SW wind</text>
+  
+  <path d="M 200 168 Q 240 130 280 95" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#rarr)"/>
+  <text x="205" y="148" text-anchor="start" font-size="10" fill="#2563eb">Air rises &amp;</text>
+  <text x="205" y="160" text-anchor="start" font-size="10" fill="#2563eb">cools</text>
+  
+  <ellipse cx="270" cy="68" rx="35" ry="18" fill="#94a3b8" opacity="0.75"/>
+  <ellipse cx="295" cy="62" rx="22" ry="14" fill="#94a3b8" opacity="0.75"/>
+  <ellipse cx="252" cy="64" rx="20" ry="13" fill="#94a3b8" opacity="0.75"/>
+  <text x="272" y="70" text-anchor="middle" font-size="10" fill="#1a1a2e">Cloud forms</text>
+  
+  <line x1="255" y1="83" x2="248" y2="110" stroke="#3b82f6" stroke-width="1.5"/>
+  <line x1="267" y1="85" x2="260" y2="115" stroke="#3b82f6" stroke-width="1.5"/>
+  <line x1="279" y1="85" x2="271" y2="115" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="220" y="125" text-anchor="middle" font-size="10" fill="#3b82f6">Heavy rain</text>
+  <text x="220" y="137" text-anchor="middle" font-size="10" fill="#3b82f6">(windward)</text>
+  
+  <path d="M 330 90 Q 365 130 400 175" stroke="#16a34a" stroke-width="2" fill="none" marker-end="url(#rarrg)"/>
+  <text x="395" y="135" text-anchor="start" font-size="10" fill="#16a34a">Air descends,</text>
+  <text x="395" y="147" text-anchor="start" font-size="10" fill="#16a34a">warms &amp; dries</text>
+  
+  <rect x="420" y="168" width="100" height="24" fill="#fef3c7" rx="4" opacity="0.85"/>
+  <text x="470" y="183" text-anchor="middle" font-size="11" fill="#b45309" font-weight="bold">Rain Shadow</text>
+  
+  <text x="310" y="82" text-anchor="middle" font-size="11" fill="#1a1a2e" font-weight="bold">Summit</text>
+  
+  <text x="310" y="220" text-anchor="middle" font-size="10" fill="#64748b">Example: Pennines &mdash; W side (Manchester) wet; E side (York) drier</text>
+</svg>
+</div>
+
+<p><strong>Named example &mdash; the Pennines:</strong> The Pennine hills run north&ndash;south through northern England. Prevailing south-westerly winds bring moist Atlantic air that rises over the Pennines. Manchester (west side) receives c. 850 mm of rain/year; York (east side, in the rain shadow) receives c. 650 mm/year. The difference is even more pronounced in the higher Lake District fells &mdash; Seathwaite in the Lake District averages over 3,000 mm/year (one of England's wettest places), while the Vale of York to the east averages c. 600 mm/year.</p>
+
+<h2>4. Why the UK's location matters</h2>
+
+<ul>
+    <li><strong>Latitude:</strong> the UK is between about 50°N and 60°N. The sun is lower in the sky than at the Equator, so it gives less heat.</li>
+    <li><strong>An island:</strong> no place is far from the sea. The sea warms and cools slowly, so it keeps summers cooler and winters milder.</li>
+    <li><strong>The North Atlantic Drift:</strong> this warm current heats the air that blows over the UK.</li>
+    <li><strong>Prevailing wind:</strong> it comes from the south-west and brings moist air from the Atlantic.</li>
+    <li><strong>Between air masses:</strong> air can arrive from the Arctic, the Atlantic, Europe or North Africa, so the weather changes often.</li>
+</ul>
+
+<h3>Why the west is wetter</h3>
+
+<ol>
+    <li>Moist air from the Atlantic reaches the west coast.</li>
+    <li>It rises over high land and cools.</li>
+    <li>Water vapour condenses into cloud, and rain falls.</li>
+    <li>The air sinks on the eastern side and warms. This side is drier and is called the <strong>rain shadow</strong>.</li>
+</ol>
+
+<h2>5. The last 1,000 years</h2>
+
+<table>
+    <tr><th>Period</th><th>When</th><th>What it was like</th></tr>
+    <tr><td><strong>Medieval Warm Period</strong></td><td>About 950 to 1250</td><td>Warm enough to grow grapes in parts of England</td></tr>
+    <tr><td><strong>Little Ice Age</strong></td><td>About 1300 to 1870</td><td>Colder winters. The Thames in London froze over at times, and people held frost fairs on it.</td></tr>
+    <tr><td><strong>Modern warming</strong></td><td>Since about 1900</td><td>Average temperatures have risen by more than 1°C, with faster warming since the 1980s</td></tr>
+</table>
+
+<h3>How do we know?</h3>
+
+<ul>
+    <li><strong>Diaries and letters</strong> describe frozen rivers and poor harvests.</li>
+    <li><strong>Paintings</strong> show frost fairs on the Thames.</li>
+    <li><strong>Tree rings</strong> are wide in warm, wet years and narrow in cold, dry years.</li>
+    <li><strong>The Central England Temperature record</strong> has monthly figures since 1659.</li>
+</ul>
+
+<div class="exam-tip">Diaries and paintings are useful, but they show one person's view and give no exact figures. Say this if you are asked how reliable the evidence is.</div>
+
+<h2>6. Reading a climate graph</h2>
+
+<ul>
+    <li>The <strong>bars</strong> show rainfall. The <strong>line</strong> shows temperature.</li>
+    <li>To find the <strong>range</strong>, take the lowest temperature away from the highest.</li>
+    <li>To find the <strong>total</strong> rainfall, add all twelve bars.</li>
+</ul>
+
+<h3>Worked example</h3>
+
+<p>A place has 17°C in July and 5°C in January.</p>
+
+<ol>
+    <li>Range = 17 − 5 = 12°C.</li>
+    <li>This is a small range, so the place is probably near the sea.</li>
+</ol>
+
+<h2>7. Depressions</h2>
+
+<div class="definition">
+  <strong>Depression (mid-latitude cyclone):</strong> An area of low atmospheric pressure formed when cold polar air meets warm tropical air. The boundary between these air masses is called the <strong>polar front</strong>. Warm air rises over cold air, creating low pressure at the surface. Depressions bring unsettled, cloudy, wet, and windy weather to the UK. They move broadly west to east across the UK, driven by the jet stream.
+</div>
+
+<h3>Structure of a Depression</h3>
+<table>
+  <tr><th>Feature</th><th>Description</th></tr>
+  <tr><td><strong>Warm front</strong></td><td>Leading edge of the warm air mass, shown on maps as a line with semicircles. Warm air rises gently over cold air ahead of it &mdash; produces wide cloud cover and steady, prolonged rain (or drizzle). Passes before the warm sector arrives.</td></tr>
+  <tr><td><strong>Warm sector</strong></td><td>Area of warm air between the warm and cold fronts. Relatively mild, drier, and clearer spells (though some low cloud possible).</td></tr>
+  <tr><td><strong>Cold front</strong></td><td>Trailing edge where cold air undercuts and lifts the warm air rapidly &mdash; shown on maps as a line with triangles. Produces brief but intense rainfall, heavy showers, thunderstorms, then cold, showery conditions as the front passes.</td></tr>
+  <tr><td><strong>Occluded front</strong></td><td>As the faster cold front catches up with the warm front, the warm sector is lifted off the ground, forming an occluded front. The depression is weakening at this stage.</td></tr>
+</table>
+
+
+<div style="margin: 20px auto; text-align: center;">
+<svg viewBox="0 0 640 280" style="max-width:640px;width:100%;height:auto;background:#f0f8ff;border:1px solid #cbd5e1;border-radius:8px;" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="darr2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#1a1a2e"/></marker>
+  </defs>
+  <text x="320" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a1a2e">Depression Cross-Section &mdash; Weather Sequence</text>
+  
+  <rect x="20" y="215" width="600" height="20" fill="#d4c5a9" opacity="0.5"/>
+  
+  <rect x="20" y="50" width="140" height="165" fill="#dbeafe" opacity="0.4" rx="4"/>
+  <text x="90" y="70" text-anchor="middle" font-size="11" fill="#1d4ed8" font-weight="bold">Cold Air</text>
+  
+  <rect x="160" y="110" width="160" height="105" fill="#fef3c7" opacity="0.6" rx="4"/>
+  <text x="240" y="140" text-anchor="middle" font-size="11" fill="#b45309" font-weight="bold">Warm Sector</text>
+  <text x="240" y="155" text-anchor="middle" font-size="10" fill="#b45309">Mild, drier, some cloud</text>
+  
+  <rect x="320" y="50" width="300" height="165" fill="#dbeafe" opacity="0.4" rx="4"/>
+  <text x="460" y="70" text-anchor="middle" font-size="11" fill="#1d4ed8" font-weight="bold">Cold Air (advancing)</text>
+  
+  <path d="M 160 215 Q 200 170 250 120 Q 270 95 300 50" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+  
+  <circle cx="160" cy="215" r="5" fill="#dc2626"/>
+  <circle cx="180" cy="200" r="5" fill="#dc2626"/>
+  <circle cx="200" cy="185" r="5" fill="#dc2626"/>
+  <text x="130" y="230" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">Warm front</text>
+  
+  <path d="M 320 215 Q 330 180 340 130 Q 350 90 360 50" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  
+  <polygon points="320,215 310,205 330,205" fill="#2563eb"/>
+  <polygon points="326,200 316,190 336,190" fill="#2563eb"/>
+  <polygon points="332,183 322,173 342,173" fill="#2563eb"/>
+  <text x="380" y="230" text-anchor="middle" font-size="10" fill="#2563eb" font-weight="bold">Cold front</text>
+  
+  <ellipse cx="130" cy="120" rx="55" ry="20" fill="#94a3b8" opacity="0.7"/>
+  <ellipse cx="105" cy="110" rx="35" ry="15" fill="#94a3b8" opacity="0.7"/>
+  <ellipse cx="155" cy="107" rx="30" ry="13" fill="#94a3b8" opacity="0.7"/>
+  <text x="130" y="100" text-anchor="middle" font-size="9" fill="#475569">Nimbostratus</text>
+  <text x="130" y="112" text-anchor="middle" font-size="9" fill="#475569">Cirrostratus</text>
+  
+  <ellipse cx="410" cy="90" rx="40" ry="35" fill="#6b7280" opacity="0.65"/>
+  <ellipse cx="385" cy="100" rx="28" ry="25" fill="#6b7280" opacity="0.65"/>
+  <ellipse cx="435" cy="105" rx="25" ry="22" fill="#6b7280" opacity="0.65"/>
+  <text x="410" y="75" text-anchor="middle" font-size="9" fill="#1a1a2e" transform="translate(0 4)">Cumulonimbus</text>
+  
+  <line x1="95" y1="140" x2="88" y2="165" stroke="#3b82f6" stroke-width="1.5"/>
+  <line x1="108" y1="138" x2="101" y2="163" stroke="#3b82f6" stroke-width="1.5"/>
+  <line x1="121" y1="138" x2="114" y2="163" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="100" y="185" text-anchor="middle" font-size="9" fill="#3b82f6">Steady rain</text>
+  
+  <line x1="390" y1="130" x2="382" y2="160" stroke="#3b82f6" stroke-width="2"/>
+  <line x1="405" y1="128" x2="397" y2="158" stroke="#3b82f6" stroke-width="2"/>
+  <line x1="420" y1="130" x2="411" y2="160" stroke="#3b82f6" stroke-width="2"/>
+  <text x="405" y="185" text-anchor="middle" font-size="9" fill="#3b82f6">Heavy, brief</text>
+  <text x="405" y="197" text-anchor="middle" font-size="9" fill="#3b82f6">showers</text>
+  
+  <text x="555" y="48" text-anchor="middle" font-size="10" fill="#64748b">Depression</text>
+  <text x="555" y="60" text-anchor="middle" font-size="10" fill="#64748b">moves E &rarr;</text>
+  
+  <text x="320" y="258" text-anchor="middle" font-size="10" fill="#64748b">Observer on ground experiences: cloud thickens &rarr; steady rain &rarr; mild &amp; drier &rarr; heavy showers &rarr; cold, clearer</text>
+</svg>
+</div>
+
+<p><strong>Weather sequence as a depression passes over the UK (west to east):</strong></p>
+<ol>
+  <li><strong>Before warm front:</strong> Cirrus clouds high in sky, then thickening cloud (cirrostratus, altostratus, nimbostratus). Pressure falling. Steady, prolonged rain begins.</li>
+  <li><strong>In warm sector:</strong> Warmer temperatures. Rain eases. Possible drizzle; low cloud. Wind veers (e.g. from S to SW).</li>
+  <li><strong>Cold front passes:</strong> Heavy, brief rain or thunderstorms. Winds strengthen and veer to NW. Temperature drops sharply.</li>
+  <li><strong>After cold front:</strong> Cold, bright, showery conditions. Cumulus/cumulonimbus clouds. Good visibility between showers. Pressure rising.</li>
+</ol>
+
+<h2>8. Anticyclones</h2>
+
+<div class="definition">
+  <strong>Anticyclone:</strong> An area of <strong>high atmospheric pressure</strong> where air descends from upper levels towards the surface, then diverges outward. Descending air is warmed by compression, which suppresses cloud formation. Anticyclones bring settled, dry, calm weather. They rotate clockwise in the Northern Hemisphere. They can persist for days or weeks, causing blocking weather patterns.
+</div>
+
+<table>
+  <tr><th>Feature</th><th>Summer Anticyclone</th><th>Winter Anticyclone</th></tr>
+  <tr><td>Temperature</td><td>Hot, sunny (can reach 30&deg;C+ in SE England)</td><td>Very cold (frost common; temperatures below 0&deg;C at night)</td></tr>
+  <tr><td>Precipitation</td><td>Dry; drought risk with prolonged anticyclones</td><td>Dry; any moisture forms fog or frost rather than rain</td></tr>
+  <tr><td>Cloud cover</td><td>Clear skies; intense sunshine</td><td>Clear at night (radiation fog); possible low stratus by day</td></tr>
+  <tr><td>Wind</td><td>Calm, light winds</td><td>Calm; cold temperatures persist because winds don&rsquo;t bring Atlantic warmth</td></tr>
+  <tr><td>Hazards</td><td>Heatwave, drought, UV risk, hosepipe bans</td><td>Black ice, freezing fog, hypothermia risk for elderly</td></tr>
+  <tr><td>Air quality</td><td>Poor in urban areas &mdash; pollutants trapped (temperature inversions possible)</td><td>Smog possible; poor visibility in fog</td></tr>
+</table>
+
+<h3>Depression vs Anticyclone Comparison</h3>
+
+<table>
+  <tr><th>Feature</th><th>Depression</th><th>Anticyclone</th></tr>
+  <tr><td>Pressure</td><td>Low (&lt;1000 mb)</td><td>High (&gt;1013 mb)</td></tr>
+  <tr><td>Air movement</td><td>Air converges and rises</td><td>Air descends and diverges</td></tr>
+  <tr><td>Wind speed</td><td>Strong; isobars close together</td><td>Light or calm; isobars widely spaced</td></tr>
+  <tr><td>Wind direction (N. Hemisphere)</td><td>Anticlockwise (cyclonic)</td><td>Clockwise (anticyclonic)</td></tr>
+  <tr><td>Cloud / precipitation</td><td>Heavy cloud; prolonged rain or showers</td><td>Clear skies; dry</td></tr>
+  <tr><td>Duration</td><td>Days (pass through quickly)</td><td>Days to weeks (blocking high)</td></tr>
+  <tr><td>Temperature</td><td>Variable; warm sector, then colder</td><td>Hot in summer; very cold in winter</td></tr>
+</table>
+
+<div class="exam-tip">
+  <strong>Exam tip:</strong> A common 4-mark question asks you to describe the weather associated with either a depression or anticyclone. Use the table above and refer to temperature, precipitation, cloud cover, and wind. Always specify summer or winter for anticyclones as they produce very different conditions.
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Why is the west of the UK wetter than the east?</li>
+    <li>What was the Little Ice Age, and how do we know about it?</li>
+    <li>How does the North Atlantic Drift affect the UK?</li>
+    <li>Why does an island have a small range of temperature?</li>
+</ul>
+
+</div>
+</body>
+</html>

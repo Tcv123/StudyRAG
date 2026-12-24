@@ -679,7 +679,7 @@ function refreshBoards() {
   const subject = document.getElementById('cSubject').value;
   const list    = SUBJECTS_CONFIG.getBoardsFor(subject, level) || [];
   document.getElementById('cBoard').innerHTML =
-    list.map(b => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join('');
+    list.map(b => `<option value="${escapeHtml(b)}">${escapeHtml(SUBJECTS_CONFIG.boardLabel(subject, b, level))}</option>`).join('');
   checkCoverage();
 }
 

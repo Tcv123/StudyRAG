@@ -819,7 +819,7 @@
       ],
     },
     'Geography_Edexcel|gcse': {
-      label: 'Geography — Edexcel',
+      label: 'Geography — Edexcel B',
       emoji: '🌍',
       page: 'diagnostics/geography-edexcel-gcse-diagnostic.html',
       topics: [
@@ -5201,6 +5201,58 @@
         { id: '39.1.5', name: 'Civil Rights USA: The New Deal and Race, 1933–41', sub: 'Alphabet agencies, relief, politics' },
         { id: '39.1.6', name: 'Civil Rights USA: ‘I Have a Dream’, 1954–68', sub: 'Montgomery to Selma, Black Power' },
         { id: '39.1.7', name: 'Civil Rights USA: Obama’s Campaign, 2004–09', sub: 'Obama’s rise and the election of 2008' },
+      ],
+    },
+    'Geography_Edexcel A|gcse': {
+      label: 'Geography — Edexcel A (GCSE)',
+      emoji: '🌍',
+      page: 'diagnostics/geography-edexcel-a-gcse-diagnostic.html',
+      examinedTotal: 19,
+      /* Paper 1 has two of three landscapes and Paper 2 has energy or water,
+         so 19 of these 21 topics can be examined. */
+      optionGroups: [
+        {
+          key: 'landscapes',
+          label: 'Paper 1 landscapes',
+          prompt: 'Which two UK landscapes are you studying?',
+          choices: [
+            { value: 'CR', label: 'Coasts and Rivers', hides: ['1.4'] },
+            { value: 'CG', label: 'Coasts and Glaciated Uplands', hides: ['1.3'] },
+            { value: 'RG', label: 'Rivers and Glaciated Uplands', hides: ['1.2'] },
+          ],
+        },
+        {
+          key: 'resource',
+          label: 'Paper 2 resource',
+          prompt: 'Which resource are you studying?',
+          choices: [
+            { value: 'E', label: 'Energy', hides: ['6.3'] },
+            { value: 'W', label: 'Water', hides: ['6.2'] },
+          ],
+        },
+      ],
+      topics: [
+        { id: '1.1', name: 'The Changing Landscapes of the UK', sub: 'Rock types, geology, past processes, upland and lowland, human activity' },
+        { id: '1.2', name: 'Coastal Landscapes and Processes', sub: 'Option 1A: waves, processes, landforms, human activity, management' },
+        { id: '1.3', name: 'River Landscapes and Processes', sub: 'Option 1B: processes, landforms, flooding, hydrographs, management' },
+        { id: '1.4', name: 'Glaciated Upland Landscapes', sub: 'Option 1C: glacial processes, landforms, human activity' },
+        { id: '2.1', name: 'Global Circulation and Climate Change', sub: 'Heat transfer, natural and human causes, evidence, effects' },
+        { id: '2.2', name: 'The UK\'s Climate', sub: 'Regional variation, the last 1000 years, why location matters' },
+        { id: '2.3', name: 'Tropical Cyclones', sub: 'Formation, distribution, impacts and responses in two countries' },
+        { id: '2.4', name: 'Drought', sub: 'Arid places and drought, causes, impacts and responses in two countries' },
+        { id: '3.1', name: 'Global and UK Ecosystems', sub: 'Biomes, the biosphere, UK ecosystems, marine ecosystems' },
+        { id: '3.2', name: 'Tropical Rainforests', sub: 'Features, nutrient cycle, adaptations, deforestation, management' },
+        { id: '3.3', name: 'Deciduous Woodlands', sub: 'Climate, nutrient cycle, adaptations, uses, threats, management' },
+        { id: '4.1', name: 'Urbanisation', sub: 'World and UK trends, why urbanisation happens at different rates' },
+        { id: '4.2', name: 'A Major UK City: London', sub: 'Site, structure, migration, deindustrialisation, retail, sustainability' },
+        { id: '4.3', name: 'A Major City in an Emerging Country: Mumbai', sub: 'Site, growth, inequality, challenges, top-down and bottom-up' },
+        { id: '5.1', name: 'Global Development', sub: 'Definitions, measures, patterns, causes, consequences, strategies' },
+        { id: '5.2', name: 'Development in an Emerging Country: India', sub: 'Location, sectors, trade, population, geopolitics, technology, impacts' },
+        { id: '6.1', name: 'Resources and How We Use Them', sub: 'Types of resource, exploitation, global and UK distribution and use' },
+        { id: '6.2', name: 'Energy Resource Management', sub: 'Option 6A: energy types and mix, demand, views, sustainable energy' },
+        { id: '6.3', name: 'Water Resource Management', sub: 'Option 6B: supply, use, problems, desalination, sustainable water' },
+        { id: '7.1', name: 'Geographical Investigations: Fieldwork', sub: 'Enquiry stages, rivers or coasts, urban or rural, data and evaluation' },
+        { id: '8.1', name: 'UK Challenges', sub: 'Resources, settlement, landscapes and climate change; the 12-mark question' },
       ],
     },
     'Politics_AQA|alevel': {

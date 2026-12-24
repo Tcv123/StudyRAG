@@ -79,7 +79,7 @@
       name: n,
       display: display[n] || n,
       icon: ICON_HTML[n] || config.emojiFor(n),
-      boards: config.getBoardsFor(n, level).join(' · '),
+      boards: config.getBoardsFor(n, level).map(b => config.boardLabel(n, b, level)).join(' · '),
       soon: config.isComingSoonAlevel(n, level),
     }));
   }

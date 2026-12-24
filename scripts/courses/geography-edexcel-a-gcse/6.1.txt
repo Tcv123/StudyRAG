@@ -1,0 +1,7 @@
+r Which best explains why some countries with many resources stay poor? || Profits may leave the country or be shared by few people || Resources can never be sold to any other country || Resources always run out within a year of being found || Countries with resources never trade with their neighbours
+wg 2 State the difference between a biotic and an abiotic resource. || A biotic resource comes from living things, such as timber; an abiotic resource comes from non-living things, such as metal ores or water
+wg 2 State two ways that using resources can damage the environment. || Deforestation; soil erosion; overfishing; air or water pollution (any two)
+wr 8 Assess the environmental impacts of exploiting natural resources. || Deforestation cuts biodiversity; mining and fossil fuels pollute air and water; intensive farming erodes soil; overfishing upsets food webs; some impacts are local and some, such as climate change, are global; impacts can be cut by good management; uses examples; reaches a judgement
+g Which of these is an abiotic resource? || Iron ore || Timber || Fish || Cotton
+g What is a non-renewable resource? || One that will run out || One that grows again || One that costs nothing || One that is always clean
+a How does overfishing damage the sea? || Fish are caught faster than they breed || Fish breed faster than they are caught || Boats add too much oxygen to the water || Nets make the sea too warm for all fish

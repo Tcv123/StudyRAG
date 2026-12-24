@@ -1,0 +1,52 @@
+g In which continent is India? || Asia || Africa || Europe || South America
+g When did India become independent from Britain? || 1947 || 1847 || 1977 || 1991
+g What is India's approximate population? || 1.4 billion || 140 million || 400 million || 4 billion
+g In which year did India open its economy to more foreign trade? || 1991 || 1947 || 1971 || 2011
+g Which country has a border dispute with India over Kashmir? || Pakistan || Sri Lanka || Nepal || Bhutan
+g Which Indian city is known for its technology companies? || Bengaluru || Varanasi || Agra || Patna
+g What does FDI stand for? || Foreign direct investment || Free development income || Foreign debt interest || Final domestic industry
+g What is the quaternary sector? || Research and information technology || Farming, fishing and mining || Making goods in factories || Shops, hospitals and hotels
+g Which sector employs the most people in India? || Primary || Secondary || Tertiary || Quaternary
+g Which group of countries does India belong to? || The G20 || The European Union || The African Union || OPEC
+g What is a middle class? || People with enough income to buy more than basic needs || People who work only in farming and fishing || People who live on less than two dollars a day || People who are too young to work
+g What is a core region? || A richer area with more jobs and services || A poorer area with fewer jobs and services || An area in the centre of a desert || An area where nobody lives
+a Why do foreign companies invest in India? || It has many skilled workers and lower wages || It has few workers and very high wages || It has no laws that protect any workers || It has a small market with few customers
+a How has India's birth rate changed since 1990? || It has fallen as incomes and education improved || It has risen as incomes and education improved || It has stayed the same in every state of India || It has fallen because most women left the country
+a Why is Bihar poorer than Maharashtra? || It has less industry and relies more on farming || It has more industry and relies less on farming || It has the largest port and the main stock market || It has a small population and very large farms
+a How has mobile technology helped farmers in India? || They can check prices and weather || They no longer need any rain || They can grow crops without soil || They have stopped selling food
+a What has happened to India's life expectancy over the last 30 years? || It has risen by about ten years || It has fallen by about ten years || It has risen by about forty years || It has not changed at all
+a What does India export to other countries? || Medicines, software and clothing || Only raw cotton and tea || Mostly crude oil and coal || Mostly gold and diamonds in raw form
+a Why does India have a stronger voice in the world than in 1990? || Its economy is much larger || Its population is much smaller || It has joined the European Union || It has stopped trading with others
+a What is one environmental effect of rapid growth in India? || Poor air quality in cities such as Delhi || Cleaner water in the River Ganges || More forest in all of the large cities || Less waste from homes and factories
+a What does a public investment mean? || Money spent by the government || Money spent by foreign tourists || Money saved by poor families || Money lent between two friends
+a Why has the share of workers in farming fallen in India? || More people work in services and industry || More people have moved back to villages || Machines need more people to use them || Farms now need no land or any water
+a What does a population pyramid with a narrowing base show? || Fewer children are being born || More children are being born || More people are moving in || Fewer people reach old age
+a Why does India spend a large sum on defence? || It has tense borders with Pakistan and China || It shares a long border with the United States || It has no army and must pay other countries || It wants to stop tourists from coming in
+a How has the 'Make in India' plan tried to help the economy? || By attracting companies to build factories || By closing all of the foreign-owned firms || By stopping goods from leaving the country || By moving all city workers back to farms
+a What is one social benefit of economic growth in India? || More children go to school || More people live in slums || Air pollution has increased || Water supplies are smaller
+r Which best explains why growth has not helped all of India equally? || Jobs and investment are centred in certain cities and states || Every state received the same investment in the same year || Rural areas have more foreign companies than the large cities || People in all parts of India earn almost the same income
+r India's GDP is one of the world's largest, but its GDP per person is low. Why? || The total is shared between over a billion people || The total does not count any of its service jobs || The total is measured only once in ten years || The total includes the income of other countries
+r Which is the best judgement about foreign investment in India? || It brings jobs and skills, but some profits leave the country || It brings jobs and skills, and all of the profits stay there || It brings no jobs, and all of the profits leave the country || It brings no jobs, but it has cleaned up the environment
+r Why may a falling birth rate help India for some years? || It has many workers for each child and older person || It has many children for each worker in the country || It has fewer workers and many more older people || It has no older people who need any health care
+r Which best shows how trade and politics are linked for India? || Good relations with other countries can lead to trade deals || Border disputes always lead to more trade with a neighbour || Countries that trade with India cannot disagree with it || Trade has no link to how countries behave to each other
+r Who gains least from India's new technology? || Poor rural women who have no internet access || Young graduates who work in Bengaluru || Farmers who use phones to check prices || Owners of companies that write software
+r Which way of managing pollution would have the longest effect? || Moving to clean energy and enforcing limits on factories || Closing schools for a few days when the air is very bad || Asking people to stay inside on days with poor air || Spraying water on roads when a visitor is coming
+r Why is GDP growth alone a poor measure of India's development? || It does not show inequality, health or damage to nature || It does not include any goods that are made in factories || It shows only what life is like for the poorest people || It falls each time that a country's population goes up
+wg 2 State two changes in the structure of India's economy since 1990. || A smaller share of jobs in farming; growth in services such as IT; growth in manufacturing (any two)
+wg 2 State two ways that India's population has changed in the last 30 years. || Birth rate has fallen; life expectancy has risen; more people live in cities (any two)
+wg 2 State what is meant by foreign direct investment. || Money that a company from one country spends; on a business or site in another country
+wg 2 State two environmental impacts of rapid development in India. || Air pollution in cities; water pollution in rivers; loss of forest; more greenhouse gases (any two)
+wa 4 Explain how foreign companies have affected people in an emerging country you have studied. || Names a country, such as India; jobs and training in IT, cars and phones; higher incomes and a growing middle class; some workers have low pay and long hours; some profits leave the country
+wa 4 Explain why there are differences in wealth between regions of India. || States such as Maharashtra have ports, finance and industry; investment brings more jobs there; states such as Bihar depend on farming; they have fewer roads, schools and jobs, so people move away
+wa 4 Explain how technology has affected development in a named country. || Names a country, such as India; mobile phones give people banking and information; IT services bring jobs and export income; farmers can check prices and weather; poor rural areas have less access, so the gap can grow
+wa 4 Explain how India's place in the world has changed. || Its economy is now one of the five largest or so; it is a member of the G20 and BRICS; it has nuclear weapons and a space programme; it has disputes with Pakistan and China; it wants a permanent seat on the UN Security Council
+wr 8 Assess the impacts of rapid economic growth on people in a named emerging or developing country. || Names a country, such as India; poverty has fallen and the middle class has grown; health and education have improved; cities have poor air and crowded slums; rural areas and some states gain less; women may gain through work; reaches a judgement about who gains and who loses
+wr 8 Assess how far international trade and investment explain the development of a named country. || Names a country, such as India; reforms in 1991 opened trade; FDI brought jobs; exports of software and medicines; other causes include education, government projects and a young population; aid and bottom-up projects; reaches a judgement
+c Where is India? ~~ South Asia. It borders Pakistan, China, Nepal and Bangladesh and has a long coast on the Indian Ocean.
+c What changed in India's economy in 1991? ~~ The government opened it to more foreign trade and investment.
+c Name one core region and one periphery region in India. ~~ Core: Maharashtra (Mumbai). Periphery: Bihar.
+c How do India's jobs and GDP differ? ~~ About 45% of workers are in farming, but services make over half of GDP.
+c Give two social benefits of growth in India. ~~ Longer lives, higher literacy, less extreme poverty (any two).
+c Give two environmental costs of growth in India. ~~ Air pollution in cities such as Delhi, and polluted rivers such as the Ganges.
+c What is a demographic dividend? ~~ A time when a country has many workers and fewer children and older people to support.
+g What does India produce more of than most other countries? || Medicines || Whisky || Olive oil || Salmon

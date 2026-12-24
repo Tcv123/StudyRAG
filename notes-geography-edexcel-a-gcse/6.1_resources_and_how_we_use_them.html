@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel A 6.1 — Resources and How We Use Them</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>6.1 Resources and How We Use Them</h1>
+<p class="spec-ref">Edexcel A GCSE Geography (1GA0) &mdash; Paper 2: The Human Environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know what natural resources are, how using them changes the environment, and how supply and use differ around the world and across the UK. Everyone answers questions on this. You then choose energy or water.</p>
+
+<h2>1. Types of resource</h2>
+
+<div class="definition">
+    A <strong>natural resource</strong> is something from nature that people use.
+</div>
+
+<table>
+    <tr><th>Type</th><th>What it means</th><th>Examples</th></tr>
+    <tr><td><strong>Biotic</strong></td><td>From living things</td><td>Timber, fish, crops</td></tr>
+    <tr><td><strong>Abiotic</strong></td><td>From non-living things</td><td>Water, metal ores, wind</td></tr>
+    <tr><td><strong>Renewable</strong></td><td>Will not run out, or grows again</td><td>Wind, sun, well-managed forest</td></tr>
+    <tr><td><strong>Non-renewable</strong></td><td>Will run out</td><td>Coal, oil, gas</td></tr>
+</table>
+
+<p>Some resources fit two groups. Coal is non-renewable, and it was made from plants that lived long ago.</p>
+
+<h2>2. How using resources changes the environment</h2>
+
+<table>
+    <tr><th>Activity</th><th>Change</th></tr>
+    <tr><td><strong>Burning fossil fuels</strong></td><td>Dirty air and more greenhouse gases</td></tr>
+    <tr><td><strong>Fishing</strong></td><td>Fewer fish and damaged sea beds</td></tr>
+    <tr><td><strong>Farming</strong></td><td>Soil erosion, and chemicals in rivers</td></tr>
+    <tr><td><strong>Deforestation</strong></td><td>Loss of habitats and biodiversity</td></tr>
+    <tr><td><strong>Mining</strong></td><td>Large holes, waste heaps and dirty water</td></tr>
+</table>
+
+<p>Damage in one place can cause problems in another. Clearing trees on a hillside leaves bare soil. Rain washes the soil into a river, the river bed rises and towns downstream may flood.</p>
+
+<h2>3. The Significance of Food, Water and Energy</h2>
+  <p>Food, water and energy are fundamental resources. Everyone needs them for <strong>economic and social wellbeing</strong>:</p>
+  <ul>
+    <li><strong>Food</strong> — a healthy, balanced diet is needed for good health, growth and the ability to work and learn. Undernourishment reduces productivity and leaves people vulnerable to disease.</li>
+    <li><strong>Water</strong> — needed for drinking, sanitation, food production and industry. Unsafe water spreads diseases such as cholera and typhoid.</li>
+    <li><strong>Energy</strong> — needed for heating, cooking, lighting, transport and industry. Access to electricity allows businesses to grow and children to study after dark.</li>
+  </ul>
+  <div class="definition"><strong>Resource security</strong> — having reliable access to enough affordable, good-quality resources to meet needs. <strong>Resource insecurity</strong> is when this access is not guaranteed.</div>
+
+<h2>4. Global Inequalities in Supply and Consumption</h2>
+  <table>
+    <thead><tr><th>Resource</th><th>Global pattern</th></tr></thead>
+    <tbody>
+      <tr><td>Food</td><td>Enough food is produced to feed everyone, but around 700 million people are undernourished, mostly in sub-Saharan Africa and South Asia. People in developed countries consume more than 3,400 calories a day on average; in some developing countries it is under 2,200. About a third of food produced is wasted.</td></tr>
+      <tr><td>Water</td><td>About 2 billion people lack safely managed drinking water. developed countries use far more per person: an American uses around 300–400 litres a day, a UK resident about 140 litres, but many people in sub-Saharan Africa have less than 20 litres.</td></tr>
+      <tr><td>Energy</td><td>Around 700 million people (mostly in sub-Saharan Africa) have no electricity. The richest countries consume many times more energy per person than the poorest; China, the USA and India are the largest consumers overall.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Why the inequality?</strong> Wealth (ability to pay), climate and physical geography (rainfall, fertile soil, fossil fuel reserves), technology, conflict and political stability.</p>
+
+<h2>5. Where resources are found</h2>
+
+<ul>
+    <li><strong>Energy:</strong> the Middle East has much of the world's oil. China, India and Australia have large amounts of coal. Iceland uses heat from the ground.</li>
+    <li><strong>Water:</strong> Brazil, Canada and Russia have a lot. North Africa and the Middle East have very little.</li>
+    <li><strong>Food:</strong> North America and Europe grow more than they need. Parts of Africa south of the Sahara do not grow enough.</li>
+</ul>
+
+<h3>In the UK</h3>
+
+<table>
+    <tr><th>Resource</th><th>Where</th><th>Problem</th></tr>
+    <tr><td><strong>Water</strong></td><td>Wettest in the north and west</td><td>Most people live in the drier south-east</td></tr>
+    <tr><td><strong>Food</strong></td><td>Crops in the east, animals in the west</td><td>About 40% is brought from abroad</td></tr>
+    <tr><td><strong>Oil and gas</strong></td><td>Under the North Sea</td><td>Supplies are falling</td></tr>
+    <tr><td><strong>Wind</strong></td><td>Strongest at sea and in Scotland</td><td>Power must be sent to cities</td></tr>
+</table>
+
+<h2>6. Water in the UK</h2>
+  <h3>Changing demand</h3>
+  <ul>
+    <li>UK water demand is expected to rise, driven by population growth (especially in the South East), more households (smaller households use more water per person), and appliances such as dishwashers and power showers.</li>
+    <li>Climate change is expected to bring hotter, drier summers, reducing supply when demand is highest.</li>
+  </ul>
+  <h3>Water quality and pollution management</h3>
+  <ul>
+    <li>Sources of pollution: fertiliser and pesticide run-off from farms, sewage overflows (storm overflows discharged untreated sewage into rivers and seas hundreds of thousands of times a year in recent years), industrial discharges and plastic waste.</li>
+    <li>Management: the Environment Agency monitors water quality; water companies treat water; stricter laws limit farm run-off (Nitrate Vulnerable Zones); the Thames Tideway Tunnel ("super sewer", completed 2025) captures sewage overflows in London; fines for companies that pollute.</li>
+  </ul>
+  <h3>Matching supply and demand — areas of deficit and surplus</h3>
+  <svg viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:420px;margin:20px auto;display:block;border:1px solid #cbd5e1;border-radius:8px;background:#eff6ff;">
+    <path d="M150,20 L200,30 L215,60 L195,85 L230,120 L250,170 L290,210 L310,240 L280,260 L220,262 L170,270 L130,250 L150,215 L130,190 L150,150 L120,120 L140,90 L120,60 Z" fill="#e2e8f0" stroke="#475569"/>
+    <path d="M150,20 L200,30 L215,60 L195,85 L230,120 L200,150 L150,150 L120,120 L140,90 L120,60 Z" fill="#93c5fd" stroke="#475569"/>
+    <path d="M150,150 L200,150 L190,220 L150,215 L130,190 Z" fill="#93c5fd" opacity="0.8"/>
+    <path d="M200,150 L230,120 L250,170 L290,210 L310,240 L280,260 L220,262 L190,220 Z" fill="#fca5a5" stroke="#475569"/>
+    <text x="165" y="95" font-size="11" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle" font-weight="600">Water surplus</text>
+    <text x="165" y="110" font-size="9" font-family="sans-serif" fill="#1e3a5f" text-anchor="middle">High rainfall, low population</text>
+    <text x="245" y="225" font-size="11" font-family="sans-serif" fill="#7f1d1d" text-anchor="middle" font-weight="600">Water deficit</text>
+    <text x="245" y="240" font-size="9" font-family="sans-serif" fill="#7f1d1d" text-anchor="middle">Low rainfall, high population</text>
+    <text x="210" y="290" font-size="10" font-family="sans-serif" fill="#64748b" text-anchor="middle">Simplified map of UK water surplus and deficit</text>
+  </svg>
+  <ul>
+    <li>The <strong>north and west</strong> (Scotland, Wales, northern England) have high rainfall (over 1,500 mm a year in uplands) and lower populations — a <strong>water surplus</strong>.</li>
+    <li>The <strong>south and east</strong> (London, the South East, East Anglia) have low rainfall (around 600 mm) and high populations — a <strong>water deficit</strong>. Parts of the South East have less water available per person than some Mediterranean countries.</li>
+  </ul>
+  <h3>Water transfer to maintain supplies</h3>
+  <ul>
+    <li><strong>Water transfer</strong> moves water from areas of surplus to areas of deficit, via pipelines, canals or rivers. Examples: the Elan Valley reservoirs in Wales supply Birmingham through a 118 km aqueduct (since 1904); Kielder Water in Northumberland can transfer water to the Tees, Wear and Tyne.</li>
+    <li>A national water grid has been proposed but is very expensive. Issues include the cost of pumping, environmental impacts of mixing water from different river basins, and political opposition (e.g. in Wales).</li>
+  </ul>
+
+<h2>7. Energy in the UK</h2>
+  <h3>The changing energy mix</h3>
+  <table>
+    <thead><tr><th>Source</th><th>Change</th></tr></thead>
+    <tbody>
+      <tr><td>Coal</td><td>Supplied around 40% of electricity as recently as 2012; the last coal power station (Ratcliffe-on-Soar) closed in September 2024.</td></tr>
+      <tr><td>Natural gas</td><td>Now the largest single source of electricity (roughly a third) and the main fuel for home heating.</td></tr>
+      <tr><td>Renewables</td><td>Grew from under 5% of electricity in 2005 to around half today — wind (especially offshore) is now the largest renewable source; also solar, biomass and hydro.</td></tr>
+      <tr><td>Nuclear</td><td>Around 13–15% of electricity; several older plants are closing. Hinkley Point C (Somerset) is under construction and Sizewell C has been approved.</td></tr>
+    </tbody>
+  </table>
+  <h3>Reduced domestic supply of fossil fuels</h3>
+  <ul>
+    <li>North Sea oil and gas production peaked around 1999–2000 and has declined since. The UK now imports around half of its gas (by pipeline from Norway and as liquefied natural gas by ship), making it vulnerable to world price rises, as in 2022.</li>
+  </ul>
+  <h3>Economic and environmental issues of exploiting energy sources</h3>
+  <table>
+    <thead><tr><th>Source</th><th>Economic issues</th><th>Environmental issues</th></tr></thead>
+    <tbody>
+      <tr><td>Fracking (shale gas)</td><td>Could reduce imports and create jobs</td><td>Risk of earth tremors (Preston New Road, Lancashire, 2019) and groundwater pollution; a moratorium has been in place in England since 2019</td></tr>
+      <tr><td>Nuclear</td><td>Very expensive to build and decommission (Hinkley Point C is expected to cost over £30 billion); reliable low-carbon power</td><td>Low carbon emissions but radioactive waste must be stored safely for thousands of years</td></tr>
+      <tr><td>Wind</td><td>Costs have fallen dramatically; creates jobs (e.g. turbine factories in Hull); intermittent supply</td><td>Low carbon; visual and noise impact onshore; risk to birds; offshore farms such as Hornsea (the world's largest) avoid many land conflicts</td></tr>
+      <tr><td>North Sea oil and gas</td><td>Jobs (especially around Aberdeen) and tax revenue; declining reserves are more costly to extract</td><td>Greenhouse gas emissions; risk of oil spills</td></tr>
+    </tbody>
+  </table>
+  <div class="exam-tip"><strong>Exam Tip:</strong> Be ready to describe supply and demand in the UK for each resource, and to say why they do not match.<strong>one</strong> of food (2.5), water (2.6) or energy (2.7). Make sure you revise this overview topic as well as your chosen option.</div>
+
+<div class="exam-tip">Learn the words "surplus" (more than is needed) and "deficit" (less than is needed). They are useful when you describe a map.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is the difference between biotic and abiotic resources?</li>
+    <li>Give three ways that using resources harms the environment.</li>
+    <li>Why do rich countries use more resources?</li>
+    <li>Which part of the UK has a water deficit, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

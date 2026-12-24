@@ -1,0 +1,58 @@
+g Which rock type forms when existing rock is changed by heat and pressure? || Metamorphic || Sedimentary || Igneous || Volcanic
+g Which rock is sedimentary? || Sandstone || Granite || Slate || Basalt
+g Which rock is igneous? || Basalt || Chalk || Schist || Sandstone
+g Which rock is metamorphic? || Slate || Chalk || Granite || Clay
+g Where are most of the UK's upland areas? || In the north and west || In the south and east || Along the south coast || Around the River Thames
+g What is a lowland landscape usually made of? || Softer sedimentary rock || Hard igneous rock || Hard metamorphic rock || Cooled volcanic rock
+g What covered much of the UK in past ice ages? || Ice sheets and glaciers || Hot sandy deserts || Tropical rainforest || Shallow warm lakes
+g What is scree? || Loose, broken rock at the foot of a slope || Soft mud on the bed of a slow river || A layer of ice at the top of a mountain || Fine sand that is carried by the wind
+g Which human activity uses most of the UK's land? || Farming || Housing || Quarrying || Tourism
+g What is relief in geography? || The height and shape of the land || The amount of rain that falls || The type of rock underground || The number of people in an area
+g Which map shows the rocks that lie under the ground? || A geological map || A road map || A weather map || A political map
+a Why do igneous rocks often form upland areas? || They are hard and wear away slowly || They are soft and wear away quickly || They let water pass through easily || They were laid down in warm seas
+a Why is the south-east of England mainly lowland? || Its rocks are young and less resistant || Its rocks are old and very resistant || It had more volcanoes in the past || It lies close to a plate boundary
+a How did ice change upland valleys? || It made them deeper and wider || It filled them with lava flows || It raised them above the peaks || It turned them into limestone
+a What does basalt in Northern Ireland show about the past? || There was volcanic activity there || There was a warm, shallow sea there || There was a hot sandy desert there || There was a large tropical forest there
+a What does chalk in the South Downs show about the past? || The area was once under the sea || The area was once a large volcano || The area was once covered in lava || The area was once a high mountain
+a How does freeze-thaw weathering break rock? || Water in cracks freezes and expands || Acid rain dissolves the whole rock || Plant roots melt the rock from below || Wind carries the rock to the sea
+a How has farming changed upland landscapes? || Sheep grazing keeps trees from growing || Rice fields cover most of the slopes || Large wheat fields cover the summits || Greenhouses cover most of the valleys
+a How can forestry change a landscape? || Straight-edged blocks of conifers cover hillsides || Rocks under the ground change to another type || River valleys become steeper and much deeper || Mountains become higher over a few years
+a Why did many early settlements grow in lowland areas? || Flat, fertile land was easy to farm || Hard rock was easy to build tunnels in || Steep slopes gave shelter from the sun || High ground had the warmest weather
+a What do slope processes do to upland valleys today? || Move loose material downhill || Push the valley floor upwards || Turn soil into igneous rock || Stop rivers from flowing
+a What is a dry valley in chalk? || A valley with no stream, because water sinks into the rock || A valley with no soil, because wind blows it all away || A valley with no farms, because the slopes are too steep || A valley with no rain, because the hills are too high
+a On an OS map, contour lines are very close together. What does this show? || A steep slope || A flat plain || A wide river || A deep lake
+a How do rivers change a valley that was made by ice? || They leave sediment on its flat floor || They make its sides much higher || They turn it into a volcanic crater || They change its rock to granite
+r Granite and clay are found side by side. Which landscape is most likely? || High ground on the granite and low ground on the clay || High ground on the clay and low ground on the granite || Flat land on both rocks, because they erode at one speed || High ground on both rocks, because they both resist erosion
+r Which statement best explains why the Lake District looks as it does? || Hard volcanic rock was shaped by ice, then by rivers and people || Soft clay was shaped by the sea, then by wind and people || Hard chalk was shaped by deserts, then by ice and volcanoes || Soft sand was shaped by rivers, then by lava and earthquakes
+r Why is it too simple to say that rock type alone explains a landscape? || Ice, weather, rivers and people have also shaped the land || Every rock in the UK is exactly the same age and hardness || Rock type has no effect on the height of the land at all || Rocks in the UK change from one type to another each year
+r Why do rounded hills in the south look different from jagged peaks in the north-west? || The rocks are softer and most of the area had no ice cover || The rocks are harder and the area had much thicker ice cover || The hills are newer because volcanoes made them recently || The hills are lower because the sea covers them in winter
+r What is the strongest evidence that ice once covered a valley? || A U-shaped trough with moraine on its floor || A V-shaped valley with a stream on its floor || A flat plain with many fields and hedges || A chalk hill with a dry valley on its side
+r Which is the best example of people and physical processes working together to shape a landscape? || Walkers wear away a path and rain then washes out the soil || Heat and pressure turn mudstone into slate deep underground || Magma cools slowly underground and forms granite || Ice moves down a valley and widens it over time
+r A student says the UK's landscapes no longer change. What is the best reply? || Weathering, rivers and people still change them, often slowly || They are right, because the ice melted a long time ago || They are right, because the UK is not on a plate boundary || Landscapes change only when there is a large earthquake
+r Why might a cross-section help more than a geological map alone? || It shows how rock type and height are linked || It shows how the weather changes each day || It shows how many people live in each area || It shows how old each settlement is
+r Why were igneous rocks formed in the UK when there are no active volcanoes today? || Plates have moved, so the UK used to be near plate boundaries || Ice sheets melted the rock and it cooled again on the surface || Rivers carried igneous rock to the UK from other continents || Limestone turned into igneous rock when sea level fell
+r Which factor best explains why conifer plantations are common in uplands? || Conifers cope with thin, acidic soil that is poor for crops || Conifers need the deep, fertile soil found on high ground || Conifers grow only where there is no rain in winter || Conifers make the soil warm enough for growing wheat
+wg 2 State two differences between upland and lowland landscapes in the UK. || Uplands are higher and steeper; uplands are often made of igneous or metamorphic rock, and lowlands of sedimentary rock (accept other valid differences)
+wg 2 Name one igneous rock and one sedimentary rock found in the UK. || Granite or basalt; chalk, clay, limestone or sandstone
+wg 2 State two ways that people have changed the UK's landscapes. || Farming, such as hedges and fields; forestry, settlement or quarrying (any two)
+wg 2 State what is meant by a metamorphic rock. || A rock that has been changed; by heat or pressure
+wa 4 Explain how geology affects the height of the land in the UK. || Igneous and metamorphic rocks are hard; they wear away slowly and form uplands, such as the Cairngorms; many sedimentary rocks are softer; they wear away faster and form lowlands, such as the London Basin
+wa 4 Explain how past glaciers have shaped upland areas of the UK. || Ice moved down river valleys; it wore away the floor and sides by plucking and abrasion; this left U-shaped troughs, corries and arêtes; it dropped material, such as moraine, on valley floors
+wa 4 Explain how human activity has changed one UK landscape. || Names a landscape, such as the Lake District; sheep farming has cleared woodland and left short grass; stone walls divide the land; tourism has led to car parks and worn paths
+wa 3 Explain how tectonic processes in the past have influenced the UK's landscape. || Plates collided and pushed rock up into mountains; magma cooled and formed granite and basalt; these hard rocks now form uplands
+wr 8 Assess the importance of geology in creating the distinctive landscapes of the UK. || Hard rock forms uplands in the north and west; softer rock forms lowlands in the south and east; ice deepened valleys and shaped peaks; weathering, rivers and slope processes still change the land; people have added farms, forests and towns; uses named examples; reaches a judgement about how important geology is compared with other factors
+wr 8 Assess how far human activity has shaped upland landscapes in the UK. || Farming, such as sheep grazing, stops trees from growing; forestry adds blocks of conifers; reservoirs flood valleys; tourism wears away paths; but rock type and ice made the main shape of the land; uses a named upland area; reaches a judgement
+p 2 Explain Dartmoor in south-west England is made of granite. It rises to over 600 m.¦¦Explain one way in which geology has influenced the height of Dartmoor. || Granite is a hard, igneous rock (1) so it has worn away more slowly than the rocks around it (1)
+p 4 Explain Large parts of the Lake District have no trees. Stone walls divide the land into fields, and some valleys hold reservoirs.¦¦Explain two ways in which human activity has changed the landscape of the Lake District. || Sheep farming (1) stops young trees from growing, so slopes are covered in short grass (1); people built reservoirs (1) that flood valley floors to supply water to cities (1)
+p 1 Identify Identify which one of these is a metamorphic rock.¦¦A chalk¦B granite¦C schist¦D sandstone || C schist (1)
+p 2 Describe On a 1:25 000 OS map, one area has contour lines close together and rock symbols. Another has few contour lines and many roads.¦¦Describe two differences between the landscapes in the two areas. || The first area is steeper (1); the first area is less developed, or is likely to be an upland (1). Accept other valid differences.
+g Which UK upland area is made mainly of granite? || The Cairngorms || The South Downs || The London Basin || The Fens
+c Name the three main rock types. ~~ Igneous, sedimentary and metamorphic.
+c Give one example of each rock type. ~~ Igneous: granite. Sedimentary: chalk. Metamorphic: slate.
+c Why are the UK's uplands mostly in the north and west? ~~ The rocks there are hard igneous and metamorphic rocks, which wear away slowly.
+c How does a geological map help a geographer? ~~ It shows which rocks lie under the ground, so you can link rock type to the landscape.
+c What did ice sheets do to the UK's uplands? ~~ They deepened valleys into U-shaped troughs and shaped corries, arêtes and peaks.
+c Name three human activities that change landscapes. ~~ Farming, forestry and settlement.
+c Why do conifer plantations look unnatural? ~~ They have straight edges and trees of one species and age.
+c What do close contour lines show? ~~ A steep slope.
+c What processes shape UK valleys today? ~~ Weathering, mass movement and river erosion and deposition.

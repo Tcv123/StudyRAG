@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel A 2.4 — Drought</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>2.4 Drought</h1>
+<p class="spec-ref">Edexcel A GCSE Geography (1GA0) &mdash; Paper 1: The Physical Environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to know how drought is different from a dry climate, what causes it, and how its impacts and responses differ between a developed country and an emerging or developing country.</p>
+
+<div class="definition">
+    A <strong>drought</strong> is a long period with much less rain than is normal for that place.
+</div>
+
+<div class="definition">
+    An <strong>arid</strong> environment is one that is always dry. It usually has less than 250 mm of rain a year.
+</div>
+
+<p>The Sahara is arid, but it is not in drought every year. South-east England can have a drought, but it is not arid.</p>
+
+<h2>1. Types and causes</h2>
+
+<table>
+    <tr><th>Cause</th><th>How it leads to drought</th></tr>
+    <tr><td><strong>Meteorological</strong></td><td>High pressure stays for a long time. Sinking air stops clouds from forming, so little rain falls.</td></tr>
+    <tr><td><strong>Hydrological</strong></td><td>Water levels in rivers, lakes and the ground fall, because less water goes in than comes out.</td></tr>
+    <tr><td><strong>Human: farming</strong></td><td>Too much water is taken from rivers and wells for crops and animals.</td></tr>
+    <tr><td><strong>Human: dams</strong></td><td>A dam holds water back, so places downstream get less.</td></tr>
+    <tr><td><strong>Human: deforestation</strong></td><td>Fewer trees return water to the air, so less rain may fall. Bare soil also holds less water.</td></tr>
+</table>
+
+<h2>2. Why some places have more droughts</h2>
+
+<ol>
+    <li>Air rises at the Equator, where it is hot. This brings heavy rain.</li>
+    <li>The air moves away and sinks at about 30° north and south.</li>
+    <li>Sinking air gives high pressure, clear skies and little rain.</li>
+    <li>These belts move north and south with the seasons. If they move too far, or not far enough, the rains can fail.</li>
+</ol>
+
+<p>Places on the edge of the belts, such as the Sahel in Africa, are at most risk.</p>
+
+<h2>3. El Niño and La Niña</h2>
+  <p>The <strong>El Niño Southern Oscillation (ENSO)</strong> is a natural cycle of changes in ocean temperatures and winds across the Pacific Ocean, occurring every 2–7 years.</p>
+  <table>
+    <thead><tr><th></th><th>Normal conditions</th><th>El Niño</th><th>La Niña</th></tr></thead>
+    <tbody>
+      <tr><td>Trade winds</td><td>Blow east to west across the Pacific</td><td>Weaken or reverse</td><td>Stronger than normal</td></tr>
+      <tr><td>Warm water</td><td>Piles up in the western Pacific (near Australia/Indonesia)</td><td>Spreads east towards South America</td><td>Pushed even further west</td></tr>
+      <tr><td>Australia / Indonesia</td><td>Rising air and rain</td><td>Sinking air — <strong>drought</strong> and wildfires</td><td>Heavy rain and <strong>flooding</strong></td></tr>
+      <tr><td>Peru / western South America</td><td>Cold upwelling water, dry</td><td>Heavy rain and <strong>flooding</strong>; fish stocks collapse</td><td>Drier, cooler than normal</td></tr>
+    </tbody>
+  </table>
+  <div class="exam-tip"><strong>Exam Tip:</strong> El Niño and La Niña show how changes in atmospheric and ocean circulation can cause extreme weather thousands of kilometres apart — drought in one place and floods in another at the same time.</div>
+
+<h2>4. Why droughts are hazardous</h2>
+
+<p>A drought begins slowly, so people may not act in time. It can last for years and cover a very large area.</p>
+
+<ul>
+    <li>Crops fail and animals die, so food costs more.</li>
+    <li>People may have to drink dirty water, which spreads disease.</li>
+    <li>Dry plants burn easily, so there are more wildfires.</li>
+    <li>Soil dries out and blows away.</li>
+</ul>
+
+<h2>5. Case Study: The Millennium Drought, Australia (1997–2009)</h2>
+  <div class="case-study">
+    <strong>The Millennium Drought — south-east Australia</strong>
+    <p style="margin-top:10px;"><strong>Causes:</strong> repeated El Niño events and persistent high pressure over southern Australia reduced rainfall for over a decade; rising temperatures increased evaporation.</p>
+    <h3 style="margin-top:12px;">Impacts</h3>
+    <ul>
+      <li><strong>Environmental:</strong> river flows in the <strong>Murray–Darling Basin</strong> fell to record lows; wetlands dried out; fish and bird populations declined; dust storms.</li>
+      <li><strong>Economic:</strong> farm output fell sharply — rice and cotton production collapsed in some years; the drought cost the economy billions of dollars and thousands of farming jobs.</li>
+      <li><strong>Social:</strong> strict water restrictions in cities such as Melbourne and Brisbane; stress and financial hardship for farming families; some rural towns declined.</li>
+      <li>Dry conditions contributed to the <strong>Black Saturday bushfires</strong> (Victoria, February 2009), which killed 173 people.</li>
+    </ul>
+    <h3 style="margin-top:12px;">Responses</h3>
+    <ul>
+      <li>Water restrictions — hosepipe bans and limits on garden watering; targets such as Melbourne's 155 litres per person per day.</li>
+      <li>Large <strong>desalination plants</strong> built in Perth, Sydney, Melbourne, Adelaide and on the Gold Coast.</li>
+      <li>The <strong>Murray–Darling Basin Plan</strong> (2012) set limits on how much water can be taken for irrigation, returning water to rivers.</li>
+      <li>Water recycling, rainwater tanks and more efficient irrigation on farms.</li>
+    </ul>
+  </div>
+  <div class="exam-tip"><strong>Exam Tip:</strong> Compare a drought in a developed country (Australia) with a tropical storm in an emerging country (Haiyan) — wealthier countries can afford expensive responses such as desalination, but drought still causes serious economic and environmental damage.</div>
+
+<h2>6. Case study: Ethiopia, 2015–16</h2>
+
+<p>Ethiopia is a developing country in the Horn of Africa. Most people live in the countryside, and most farmers depend on rain.</p>
+
+<h3>Causes</h3>
+
+<ul>
+    <li>A very strong El Niño in 2015 cut the summer rains.</li>
+    <li>The spring rains had already failed in some areas.</li>
+    <li>Trees had been cleared and land overgrazed, so the soil held less water.</li>
+</ul>
+
+<h3>Impacts</h3>
+
+<table>
+    <tr><th>Type</th><th>Impact</th></tr>
+    <tr><td><strong>Social</strong></td><td>Over 10 million people needed food aid. Many children were malnourished, and some left school to look for water.</td></tr>
+    <tr><td><strong>Economic</strong></td><td>Harvests failed and hundreds of thousands of animals died, so families lost their income.</td></tr>
+    <tr><td><strong>Environmental</strong></td><td>Rivers and wells dried up, and grassland turned to bare soil.</td></tr>
+</table>
+
+<h3>Responses</h3>
+
+<ul>
+    <li><strong>Government:</strong> it used its own money and grain stores to buy and share food.</li>
+    <li><strong>Organisations:</strong> the United Nations, Save the Children and others gave food, clean water and medical help.</li>
+    <li><strong>Individuals:</strong> herders moved their animals to find water, or sold them.</li>
+    <li><strong>Long term:</strong> the Productive Safety Net Programme gives about 8 million people food or cash. In return, they work on projects such as terraces and ponds that store rainwater.</li>
+</ul>
+
+<h2>7. Comparing the two countries</h2>
+
+<table>
+    <tr><th>Question</th><th>Australia</th><th>Ethiopia</th></tr>
+    <tr><td><strong>Who was hit hardest?</strong></td><td>Farmers in the Murray–Darling Basin</td><td>Small farmers and herders</td></tr>
+    <tr><td><strong>Was there enough food?</strong></td><td>Yes</td><td>No, millions needed aid</td></tr>
+    <tr><td><strong>What was the main response?</strong></td><td>Desalination, water limits and recycling</td><td>Food aid and work projects</td></tr>
+    <tr><td><strong>Who paid?</strong></td><td>The government and water users</td><td>The government and other countries</td></tr>
+</table>
+
+<div class="exam-tip">The best answers explain why the impacts differ. Wealth is one reason. Dependence on rain, population and government planning are others.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What is the difference between arid and drought?</li>
+    <li>Give two human causes of drought.</li>
+    <li>Why did a drought cause hunger in Ethiopia but not in Australia?</li>
+    <li>Which response do you think works best in the long term, and why?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel A 5.2 — Development in an Emerging Country: India</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #059669; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #047857; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
+        h3 { font-size: 1.15rem; color: #064e3b; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #ecfdf5; color: #047857; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #ecfdf5; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+        .equation { background: #ecfdf5; border: 1px solid #d1fae5; padding: 12px 18px; margin: 14px 0; border-radius: 8px; text-align: center; overflow-x: auto; }
+        .worked-example { background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #059669; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .step { margin: 6px 0; }
+        .practical-card, .case-study, .theorem-box, .theorem-card, .eval-box { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .higher-tag, .higher-label { background: #1e40af; color: #fff; font-size: 0.7em; padding: 2px 8px; border-radius: 10px; vertical-align: middle; }
+        .diagram-wrap, .diagram-box, .svg-container { text-align: center; margin: 18px 0; overflow-x: auto; }
+        .diagram-caption, .diagram-label { font-size: 0.9rem; color: #6b7280; text-align: center; margin-top: 6px; }
+        .cs-title { font-weight: 700; margin-bottom: 6px; }
+        h4 { font-size: 1.02rem; margin-top: 20px; margin-bottom: 8px; }
+        table.tt { width: auto; } table.tt th, table.tt td { text-align: center; padding: 6px 14px; }
+        svg { max-width: 100%; height: auto; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.2 Development in an Emerging Country: India</h1>
+<p class="spec-ref">Edexcel A GCSE Geography (1GA0) &mdash; Paper 2: The Human Environment</p>
+
+<h2>What this topic covers</h2>
+
+<p>You need to study how one developing or emerging country is developing. These notes use India. You need to know about its location, economy, population, links with other countries and the impacts of fast growth.</p>
+
+<h2>1. Case Study: India — An Emerging Country</h2>
+  <div class="case-study">
+    <strong>India — location and context</strong>
+    <ul style="margin-top:8px;">
+      <li>In South Asia, bordered by Pakistan, China, Nepal and Bangladesh, with coasts on the Arabian Sea and Bay of Bengal.</li>
+      <li>The world's most populous country (about 1.45 billion people) and one of the fastest-growing major economies; the world's fifth-largest economy by GDP.</li>
+      <li>Ruled by Britain until independence in 1947; a democratic republic. Economic reforms in <strong>1991</strong> opened the economy to foreign trade and investment.</li>
+    </ul>
+  </div>
+  <h3>Economic change and globalisation</h3>
+  <ul>
+    <li>GDP has grown at around 6–8% a year for much of the period since the 1990s.</li>
+    <li>The economic structure has shifted from agriculture towards services: agriculture employs about 45% of workers but produces under 20% of GDP; services produce over half of GDP.</li>
+    <li>India is a global centre for <strong>IT and business services</strong> — Bengaluru ("India's Silicon Valley"), Hyderabad and Pune host firms such as Infosys, Tata Consultancy Services and Wipro, and offices of Google, Microsoft and Amazon.</li>
+    <li><strong>TNCs</strong> invest in India because of a large, young, English-speaking workforce, lower labour costs and a huge domestic market. Examples: Unilever (Hindustan Unilever), Apple suppliers making iPhones near Chennai, and car makers such as Suzuki and Hyundai.</li>
+  </ul>
+  <h3>Impacts of rapid development</h3>
+  <table>
+    <thead><tr><th>Positive</th><th>Negative</th></tr></thead>
+    <tbody>
+      <tr><td>Hundreds of millions lifted out of extreme poverty; a growing middle class</td><td>Large regional disparities — states such as Kerala, Maharashtra and Tamil Nadu are much richer than Bihar and Uttar Pradesh</td></tr>
+      <tr><td>Life expectancy has risen to about 70; literacy over 75%</td><td>Inequality between rich and poor and between urban and rural areas</td></tr>
+      <tr><td>Improved infrastructure: highways, metro systems, airports, near-universal electrification of villages</td><td>Air pollution — Delhi is regularly among the world's most polluted cities; water pollution in the Ganges</td></tr>
+      <tr><td>Growing global influence (G20, space programme)</td><td>Rapid urbanisation and slums; pressure on water resources</td></tr>
+    </tbody>
+  </table>
+  <h3>Demographic and geopolitical change</h3>
+  <ul>
+    <li>Birth rate and fertility have fallen (fertility is now about 2 children per woman), giving a large working-age population — a potential "demographic dividend".</li>
+    <li>Geopolitically, India is a nuclear power, a leading member of the G20 and BRICS, and seeks a permanent seat on the UN Security Council.</li>
+  </ul>
+  <h3>Top-down vs bottom-up in India</h3>
+  <ul>
+    <li><strong>Top-down — Sardar Sarovar Dam</strong> on the Narmada River (Gujarat, completed 2017): provides irrigation water to millions of hectares, drinking water and hydroelectricity, but displaced tens of thousands of families and flooded farmland and forests; the Narmada Bachao Andolan protest movement campaigned against it for decades.</li>
+    <li><strong>Bottom-up — Barefoot College</strong> (Tilonia, Rajasthan): trains rural women, many of them illiterate, as "solar engineers" who install and maintain solar lighting in their villages; cheap, sustainable and empowering, but small-scale.</li>
+    <li><strong>Bottom-up — self-help groups and microfinance:</strong> millions of women's groups save and borrow together to start small businesses.</li>
+  </ul>
+  <div class="exam-tip"><strong>Exam Tip:</strong> A common 8-mark question is "Assess the extent to which India's economic growth has benefited all of its people." Use regional disparity, urban–rural inequality and environmental costs to balance the evidence of rising incomes and falling poverty.</div>
+
+<h2>2. Core and periphery</h2>
+
+<div class="definition">
+    A <strong>core</strong> region has more wealth, jobs and services. A <strong>periphery</strong> region has fewer.
+</div>
+
+<table>
+    <tr><th>Measure</th><th>Maharashtra (core)</th><th>Bihar (periphery)</th></tr>
+    <tr><td><strong>Main work</strong></td><td>Finance, industry, films, IT</td><td>Farming</td></tr>
+    <tr><td><strong>Largest city</strong></td><td>Mumbai</td><td>Patna</td></tr>
+    <tr><td><strong>Income per person</strong></td><td>Several times higher</td><td>Among the lowest in India</td></tr>
+    <tr><td><strong>Migration</strong></td><td>People move in</td><td>People move out</td></tr>
+</table>
+
+<p>Investment goes to the core because it has ports, skilled workers and good roads. More jobs then bring more investment. The periphery loses its young workers, so the gap grows.</p>
+
+<h2>3. Social, political and cultural context</h2>
+
+<ul>
+    <li><strong>Social:</strong> hundreds of languages are spoken. The old caste system still affects some people's lives, although treating people unfairly because of caste is against the law.</li>
+    <li><strong>Political:</strong> India is the world's largest democracy. States have their own governments.</li>
+    <li><strong>Cultural:</strong> most people are Hindu, and there are large Muslim, Christian and Sikh groups. Indian films and food are known around the world.</li>
+    <li><strong>Environmental:</strong> the Himalayas are in the north, with fertile river plains below them. There is desert in the west. The monsoon brings most of the rain between June and September.</li>
+</ul>
+
+<h2>4. Trade, aid and investment</h2>
+
+<ul>
+    <li><strong>Exports</strong> once were mostly cotton, tea and other farm goods. Now they include medicines, software, machines and refined oil.</li>
+    <li><strong>Aid</strong> matters less than it did. India now gives aid to some of its neighbours.</li>
+    <li><strong>Public investment</strong> is money from the government, such as the Golden Quadrilateral. This road network joins Delhi, Mumbai, Chennai and Kolkata.</li>
+    <li><strong>Private investment</strong> comes from companies. Foreign firms make cars and phones in India.</li>
+</ul>
+
+<h2>5. Population change</h2>
+
+<table>
+    <tr><th>Measure</th><th>About 1990</th><th>Now</th></tr>
+    <tr><td><strong>Life expectancy</strong></td><td>58 years</td><td>About 70 years</td></tr>
+    <tr><td><strong>Children per woman</strong></td><td>4</td><td>About 2</td></tr>
+    <tr><td><strong>People living in cities</strong></td><td>26%</td><td>About 36%</td></tr>
+</table>
+
+<ul>
+    <li>The base of India's population pyramid is getting narrower, because families have fewer children.</li>
+    <li>A large share of people are of working age.</li>
+    <li>The middle class is growing and spends more on phones, cars and holidays.</li>
+    <li>More girls go to school than in 1990, but women still have less paid work than men.</li>
+</ul>
+
+<h2>6. Geopolitics</h2>
+
+<div class="definition">
+    <strong>Geopolitics</strong> is how countries use power and work with, or against, each other.
+</div>
+
+<ul>
+    <li>India and <strong>Pakistan</strong> both claim Kashmir and have fought several wars.</li>
+    <li>India and <strong>China</strong> disagree about their border in the Himalayas.</li>
+    <li>India has nuclear weapons and a large army.</li>
+    <li>It works with the USA, Japan and Australia in a group called the Quad. It is also in BRICS with China and Russia.</li>
+</ul>
+
+<p>These links affect trade. After tension on the border in 2020, India banned many Chinese phone apps.</p>
+
+<h2>7. Technology and connections</h2>
+
+<ul>
+    <li>Over a billion mobile phone connections are in use.</li>
+    <li>People can pay with a phone, even at a market stall.</li>
+    <li>Farmers check prices and weather before they sell their crops.</li>
+    <li>IT companies in Bengaluru work for customers around the world.</li>
+</ul>
+
+<p>Not everyone gains. Older people, women in rural areas and very poor families are less likely to be online. This is called the <strong>digital divide</strong>.</p>
+
+<h2>8. Managing the impacts</h2>
+
+<table>
+    <tr><th>Impact</th><th>How it is managed</th></tr>
+    <tr><td><strong>Dirty air in Delhi</strong></td><td>Cleaner fuel for buses, a metro and limits on some lorries</td></tr>
+    <tr><td><strong>Pollution in the Ganges</strong></td><td>New sewage works paid for by the government</td></tr>
+    <tr><td><strong>Rural poverty</strong></td><td>A law that promises paid work for rural families, and small loans to women's groups</td></tr>
+    <tr><td><strong>Power cuts</strong></td><td>Large solar farms in Rajasthan and Gujarat</td></tr>
+</table>
+
+<div class="exam-tip">For "Assess the impacts", write about social, economic and environmental impacts. Then say who gains, who loses and whether the good outweighs the bad.</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>What changed in India in 1991?</li>
+    <li>Compare a core region and a periphery region.</li>
+    <li>How has India's population structure changed?</li>
+    <li>Give two benefits and two costs of rapid growth.</li>
+</ul>
+
+</div>
+</body>
+</html>
