@@ -1,16 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edexcel IGCSE Biology 2.8 — Excretion</title>
-<style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; padding: 40px; } .container { max-width: 820px; margin: 0 auto; } h1 { font-size: 2rem; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; } .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; } h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; } h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; } p, ul { margin-bottom: 14px; } ul { padding-left: 24px; } li { margin-bottom: 6px; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; } th, td { border: 1px solid #d1d5db; padding: 10px 14px; } th { background: #f0f4ff; color: #1e40af; } tr:nth-child(even) { background: #f9fafb; } .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; } @media print { body { padding: 20px; font-size: 11pt; } }
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -18,11 +54,26 @@
 <h1>2.8 Excretion</h1>
 <p class="spec-ref">Edexcel International GCSE Biology (4BI1) &mdash; Paper 1</p>
 
-<h2>2.8.1 What is excretion?</h2>
+<h2>1. What is excretion?</h2>
 <div class="definition">The removal of <strong>metabolic waste products</strong> (and substances in excess) from the body. Major wastes: CO₂ (respiration) excreted by lungs; urea (from breakdown of excess amino acids in liver) excreted by kidneys; excess water and salts excreted by kidneys and sweat glands.</div>
 <p><em>Plants</em> excrete O₂ and CO₂ through stomata and lenticels; excess water as vapour (transpiration). Some waste ions and organic molecules may be stored in leaves that fall (leaf senescence).</p>
 
-<h2>2.8.2 The urinary system</h2>
+<h2>2. Urea Formation</h2>
+<p>Your body cannot store excess amino acids or protein. Instead, the liver breaks down surplus amino acids in a process called <strong>deamination</strong>:</p>
+
+<ol>
+    <li>The amine group (&minus;NH&#8322;) is removed from each surplus amino acid in the liver.</li>
+    <li>The amine group is converted to <strong>ammonia</strong> (NH&#8323;), which is very <strong>toxic</strong>.</li>
+    <li>Ammonia is quickly combined with CO&#8322; to form <strong>urea</strong>, which is much less toxic but still must be removed.</li>
+    <li>Urea travels in the blood to the kidneys, where it is filtered out in ultrafiltration and excreted in the urine.</li>
+    <li>The remaining carbon-containing part of the amino acid is converted to glucose or fat and used for respiration or stored.</li>
+</ol>
+
+<div class="definition">
+    <strong>Deamination</strong>: the removal of the amine group from an amino acid in the liver, producing ammonia (toxic), which is then converted to urea (less toxic) for excretion by the kidneys.
+</div>
+
+<h2>3. The urinary system</h2>
 <p>Kidneys (×2) → ureters → bladder → urethra.<br>Each kidney contains ~1 million <strong>nephrons</strong> where urine is made.</p>
 
 <svg viewBox="0 0 700 260" style="width:100%;max-width:700px;margin:20px auto;display:block;">
@@ -62,11 +113,151 @@
 <li><strong>Selective reabsorption</strong> in proximal tubule: <em>all</em> glucose, most salts, and much water returned to blood by active transport and osmosis.</li>
 <li><strong>Water reabsorption (ADH-controlled)</strong> in collecting duct: ADH from pituitary makes walls more permeable when blood too concentrated. Small volume of concentrated urine excreted.</li></ol>
 
-<h2>2.8.3 ADH — negative feedback</h2>
+<h2>4. The Kidney</h2>
+<p>The kidneys are bean-shaped organs in the lower back that filter blood to remove waste (urea), regulate water balance and adjust ion concentrations. Each kidney contains about a million filtering units called <strong>nephrons</strong>.</p>
+
+<h3>Kidney structure</h3>
+<ul>
+    <li><strong>Cortex</strong> &mdash; dark outer region where most filtration occurs (contains glomeruli and Bowman's capsules).</li>
+    <li><strong>Medulla</strong> &mdash; inner region where loops of Henle and collecting ducts sit (concentrating urine).</li>
+    <li><strong>Pelvis</strong> &mdash; central cavity where urine collects before leaving down the ureter.</li>
+    <li><strong>Renal artery</strong> brings blood in; <strong>renal vein</strong> takes cleaned blood out; <strong>ureter</strong> carries urine to the bladder.</li>
+</ul>
+
+<h3>The nephron &mdash; two key processes</h3>
+<ol>
+    <li><strong>Ultrafiltration</strong> (in Bowman's capsule/glomerulus): high pressure in the glomerular capillaries forces water, glucose, ions, urea and other small molecules out of the blood into the Bowman's capsule. Blood cells and large proteins stay in the blood.</li>
+    <li><strong>Selective reabsorption</strong> (mainly in the proximal convoluted tubule): all the glucose, most of the water and useful ions are reabsorbed back into the blood. Urea is not reabsorbed.</li>
+</ol>
+
+<p>The <strong>loop of Henle</strong> creates a salt gradient in the medulla so that water can be reabsorbed from the <strong>collecting duct</strong>. ADH controls how permeable the collecting duct is &mdash; the final step in adjusting urine concentration.</p>
+
+<!-- Kidney + nephron diagram -->
+<svg viewBox="-35 0 797 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Kidney Cross-Section and Nephron</text>
+  <!-- Left: kidney cross-section -->
+  <text x="130" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Kidney</text>
+  <path d="M 80 80 C 40 90 30 180 50 280 C 70 360 140 370 170 320 C 180 305 170 280 170 250 L 170 200 C 170 170 180 145 170 115 C 160 90 120 70 80 80 Z" fill="#fca5a5" stroke="#7f1d1d" stroke-width="1.5"/>
+  <!-- medulla shapes (pyramids) -->
+  <path d="M 90 120 L 150 160 L 90 200 Z" fill="#fda4af" stroke="#7f1d1d" stroke-width="0.8"/>
+  <path d="M 90 210 L 150 245 L 90 280 Z" fill="#fda4af" stroke="#7f1d1d" stroke-width="0.8"/>
+  <!-- pelvis -->
+  <path d="M 150 160 L 170 170 L 170 240 L 150 245 Z" fill="#fde68a" stroke="#92400e" stroke-width="1"/>
+  <!-- ureter -->
+  <rect x="160" y="240" width="12" height="90" fill="#fde68a" stroke="#92400e" stroke-width="1"/>
+  <!-- renal vessels -->
+  <line x1="170" y1="150" x2="220" y2="140" stroke="#b91c1c" stroke-width="3"/>
+  <line x1="170" y1="170" x2="220" y2="180" stroke="#1e3a8a" stroke-width="3"/>
+  <!-- labels -->
+  <line x1="60" y1="110" x2="10" y2="90" stroke="#7f1d1d" stroke-width="0.8"/><text x="8" y="87" font-size="10" fill="#7f1d1d" text-anchor="end">cortex</text>
+  <line x1="110" y1="160" x2="10" y2="160" stroke="#7f1d1d" stroke-width="0.8"/><text x="8" y="162" font-size="10" fill="#7f1d1d" text-anchor="end">medulla</text>
+  <line x1="160" y1="200" x2="10" y2="230" stroke="#92400e" stroke-width="0.8"/><text x="8" y="233" font-size="10" fill="#92400e" text-anchor="end">pelvis</text>
+  <line x1="166" y1="330" x2="10" y2="340" stroke="#92400e" stroke-width="0.8"/><text x="8" y="343" font-size="10" fill="#92400e" text-anchor="end">ureter</text>
+  <text x="224" y="140" font-size="10" fill="#7f1d1d">renal artery</text>
+  <text x="224" y="186" font-size="10" fill="#1e3a8a">renal vein</text>
+  <!-- Right: nephron -->
+  <text x="500" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Nephron (one filtering unit)</text>
+  <!-- Bowman's capsule + glomerulus -->
+  <circle cx="360" cy="110" r="28" fill="#fff" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- knot of capillaries -->
+  <path d="M 348 100 Q 360 90 372 100 Q 378 112 370 120 Q 360 128 350 120 Q 344 110 348 100 Z" fill="#fecaca" stroke="#7f1d1d" stroke-width="1"/>
+  <circle cx="360" cy="110" r="5" fill="none" stroke="#7f1d1d" stroke-width="0.8"/>
+  <!-- afferent/efferent arteriole -->
+  <path d="M 320 105 Q 340 90 348 100" stroke="#7f1d1d" stroke-width="2" fill="none"/>
+  <path d="M 372 100 Q 380 88 395 95" stroke="#7f1d1d" stroke-width="2" fill="none"/>
+  <!-- Proximal convoluted tubule -->
+  <path d="M 388 115 Q 430 130 420 170 Q 400 200 440 210" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <!-- Loop of Henle -->
+  <path d="M 440 210 L 450 310 Q 460 360 490 360 Q 510 360 510 300 L 505 210" stroke="#7c3aed" stroke-width="2.5" fill="none"/>
+  <!-- Distal convoluted tubule -->
+  <path d="M 505 210 Q 530 195 540 215 Q 550 240 580 235 Q 600 230 600 200" stroke="#0891b2" stroke-width="2.5" fill="none"/>
+  <!-- Collecting duct -->
+  <path d="M 600 200 L 620 220 L 620 360 Q 620 390 600 400" stroke="#16a34a" stroke-width="3" fill="none"/>
+  <text x="620" y="425" font-size="10" fill="#166534" text-anchor="middle">to pelvis &rarr;</text>
+  <!-- Labels with lines -->
+  <line x1="332" y1="108" x2="290" y2="75" stroke="#374151" stroke-width="0.8"/>
+  <text x="288" y="73" font-size="10" fill="#374151" text-anchor="end">Bowman's capsule</text>
+  <line x1="360" y1="110" x2="285" y2="110" stroke="#7f1d1d" stroke-width="0.8"/>
+  <text x="283" y="113" font-size="10" fill="#7f1d1d" text-anchor="end">glomerulus</text>
+  <text x="356" y="155" font-size="9" fill="#dc2626" text-anchor="middle" font-style="italic">ULTRAFILTRATION</text>
+  <line x1="420" y1="180" x2="475" y2="160" stroke="#2563eb" stroke-width="0.8"/>
+  <text x="480" y="158" font-size="10" fill="#1e3a8a">Proximal convoluted tubule</text>
+  <text x="480" y="172" font-size="9" fill="#2563eb" font-style="italic">selective reabsorption</text>
+  <line x1="475" y1="335" x2="540" y2="335" stroke="#7c3aed" stroke-width="0.8"/>
+  <text x="545" y="338" font-size="10" fill="#4c1d95">Loop of Henle (salt gradient)</text>
+  <line x1="560" y1="225" x2="620" y2="180" stroke="#0891b2" stroke-width="0.8"/>
+  <text x="623" y="178" font-size="10" fill="#0e7490">Distal convoluted tubule</text>
+  <line x1="620" y1="300" x2="680" y2="300" stroke="#16a34a" stroke-width="0.8"/>
+  <text x="684" y="303" font-size="10" fill="#166534">Collecting duct</text>
+  <text x="684" y="316" font-size="9" fill="#16a34a" font-style="italic">(ADH acts here)</text>
+</svg>
+
+<div class="exam-tip">For a "what is reabsorbed?" question: <strong>all glucose, most water, useful ions</strong> are reabsorbed (selective reabsorption). <strong>Urea is NOT reabsorbed</strong> &mdash; that's how we excrete it. Blood cells and big proteins never leave the blood in the first place because they are too large to pass through the filter.</div>
+
+<h2>5. ADH and Water Balance (Osmoregulation)</h2>
+<p><strong>Osmoregulation</strong> is the control of water and ion concentration in the body's cells and blood. Water is gained through drinking and food; it is lost in urine, sweat, breath and faeces. The body must balance these so that the blood plasma has a constant water potential &mdash; if it became too dilute or too concentrated, cells could swell and burst or shrink and lose function by osmosis.</p>
+
+<div class="definition">
+    <strong>ADH (antidiuretic hormone)</strong> is released from the <strong>pituitary gland</strong> when the blood is too concentrated. It acts on the <strong>kidney tubules</strong> (especially the collecting duct and distal tubule), making them <strong>more permeable to water</strong> so more water is reabsorbed into the blood. The result: less, more concentrated urine.
+</div>
+
+<table>
+    <tr><th>Trigger</th><th>ADH level</th><th>Kidney response</th><th>Urine produced</th></tr>
+    <tr><td>Blood too concentrated (exercise, sweating, low water intake, salty food)</td><td><strong>High</strong></td><td>Collecting duct very permeable &mdash; lots of water reabsorbed</td><td>Small volume, concentrated (dark yellow)</td></tr>
+    <tr><td>Blood too dilute (drinking a lot)</td><td><strong>Low</strong></td><td>Collecting duct less permeable &mdash; less water reabsorbed</td><td>Large volume, dilute (pale / clear)</td></tr>
+</table>
+
+<!-- ADH negative feedback SVG -->
+<svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">ADH &mdash; Negative Feedback Water Balance</text>
+  <!-- Centre box -->
+  <rect x="260" y="155" width="200" height="60" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="360" y="180" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">Normal blood water</text>
+  <text x="360" y="198" text-anchor="middle" font-size="11" fill="#92400e">(normal water potential)</text>
+  <!-- Too concentrated (left) -->
+  <rect x="30" y="50" width="180" height="55" rx="8" fill="#fecaca" stroke="#7f1d1d" stroke-width="2"/>
+  <text x="120" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">Blood too concentrated</text>
+  <text x="120" y="90" text-anchor="middle" font-size="10" fill="#7f1d1d">(sweating, low water)</text>
+  <rect x="30" y="125" width="180" height="40" rx="6" fill="#fff" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="120" y="150" text-anchor="middle" font-size="11" fill="#7f1d1d">Pituitary releases MORE ADH</text>
+  <rect x="30" y="185" width="180" height="55" rx="6" fill="#fff" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="120" y="207" text-anchor="middle" font-size="11" fill="#7f1d1d">Kidney tubules more</text>
+  <text x="120" y="222" text-anchor="middle" font-size="11" fill="#7f1d1d">permeable &mdash; reabsorb water</text>
+  <rect x="30" y="260" width="180" height="45" rx="6" fill="#fff" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="120" y="282" text-anchor="middle" font-size="11" fill="#7f1d1d">Less, concentrated urine</text>
+  <text x="120" y="297" text-anchor="middle" font-size="10" fill="#7f1d1d">water stays in blood</text>
+  <path d="M 120 105 L 120 125" stroke="#7f1d1d" stroke-width="2" fill="none" marker-end="url(#arrAH)"/>
+  <path d="M 120 165 L 120 185" stroke="#7f1d1d" stroke-width="2" fill="none" marker-end="url(#arrAH)"/>
+  <path d="M 120 240 L 120 260" stroke="#7f1d1d" stroke-width="2" fill="none" marker-end="url(#arrAH)"/>
+  <path d="M 210 278 Q 280 275 285 210" stroke="#7f1d1d" stroke-width="1.5" stroke-dasharray="4,3" fill="none" marker-end="url(#arrAH)"/>
+  <!-- Too dilute (right) -->
+  <rect x="510" y="50" width="180" height="55" rx="8" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="600" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#1e3a8a">Blood too dilute</text>
+  <text x="600" y="90" text-anchor="middle" font-size="10" fill="#1e3a8a">(drinking a lot of water)</text>
+  <rect x="510" y="125" width="180" height="40" rx="6" fill="#fff" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="600" y="150" text-anchor="middle" font-size="11" fill="#1e3a8a">Pituitary releases LESS ADH</text>
+  <rect x="510" y="185" width="180" height="55" rx="6" fill="#fff" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="600" y="207" text-anchor="middle" font-size="11" fill="#1e3a8a">Kidney tubules less</text>
+  <text x="600" y="222" text-anchor="middle" font-size="11" fill="#1e3a8a">permeable &mdash; reabsorb less</text>
+  <rect x="510" y="260" width="180" height="45" rx="6" fill="#fff" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="600" y="282" text-anchor="middle" font-size="11" fill="#1e3a8a">Lots of dilute urine</text>
+  <text x="600" y="297" text-anchor="middle" font-size="10" fill="#1e3a8a">excess water leaves blood</text>
+  <path d="M 600 105 L 600 125" stroke="#1e3a8a" stroke-width="2" fill="none" marker-end="url(#arrAL)"/>
+  <path d="M 600 165 L 600 185" stroke="#1e3a8a" stroke-width="2" fill="none" marker-end="url(#arrAL)"/>
+  <path d="M 600 240 L 600 260" stroke="#1e3a8a" stroke-width="2" fill="none" marker-end="url(#arrAL)"/>
+  <path d="M 510 278 Q 440 275 435 210" stroke="#1e3a8a" stroke-width="1.5" stroke-dasharray="4,3" fill="none" marker-end="url(#arrAL)"/>
+  <defs>
+    <marker id="arrAH" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L8,5 L0,10 z" fill="#7f1d1d"/></marker>
+    <marker id="arrAL" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L8,5 L0,10 z" fill="#1e3a8a"/></marker>
+  </defs>
+  <text x="360" y="355" text-anchor="middle" font-size="11" fill="#4b5563">Each path is negative feedback: the response reverses the initial change and restores the set point.</text>
+</svg>
+
+<h2>6. ADH — negative feedback</h2>
 <ul><li>Blood too concentrated (e.g. sweating, salty food): osmoreceptors → more ADH → more H₂O reabsorbed → small dark urine.</li>
 <li>Blood too dilute (drunk lots of water): less ADH → less H₂O reabsorbed → large pale urine.</li></ul>
 
-<h2>2.8.4 Kidney failure — dialysis vs transplant</h2>
+<h2>7. Kidney failure — dialysis vs transplant</h2>
 <table><tr><th></th><th>Dialysis</th><th>Transplant</th></tr>
 <tr><td>Method</td><td>Blood passed through machine with partially permeable membrane against dialysis fluid; urea diffuses out</td><td>Donor kidney surgically implanted</td></tr>
 <tr><td>Frequency</td><td>3×/week, several hours each</td><td>Once (ideally)</td></tr>

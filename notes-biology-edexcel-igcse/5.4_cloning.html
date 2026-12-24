@@ -1,16 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edexcel IGCSE Biology 5.4 — Cloning</title>
-<style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; padding: 40px; } .container { max-width: 820px; margin: 0 auto; } h1 { font-size: 2rem; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; } .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; } h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; } p, ul, ol { margin-bottom: 14px; } ul, ol { padding-left: 24px; } li { margin-bottom: 6px; } .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; } @media print { body { padding: 20px; font-size: 11pt; } }
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -18,10 +54,38 @@
 <h1>5.4 Cloning</h1>
 <p class="spec-ref">Edexcel International GCSE Biology (4BI1) &mdash; Paper 2</p>
 
-<h2>5.4.1 What is a clone?</h2>
+<h2>1. What is a clone?</h2>
 <div class="definition">A <strong>clone</strong> is a genetically identical organism or cell produced asexually from a single parent. Some clones occur naturally (bacterial binary fission, strawberry runners, identical twins). Others are created in the lab.</div>
 
-<h2>5.4.2 Plant cloning — micropropagation</h2>
+<h2>2. Tissue Culture in Plants</h2>
+<div class="definition">
+    <strong>Tissue culture</strong> is the growth of new tissues or whole organisms from small samples of cells in a sterile nutrient medium. In plants, this produces genetically identical <strong>clones</strong> of the parent.
+</div>
+
+<h3>The Method (plants)</h3>
+
+<ol>
+    <li>Take a small piece of tissue &mdash; the <strong>explant</strong> &mdash; from a parent plant (usually from a fast-growing region such as a meristem at a shoot tip).</li>
+    <li>Sterilise the explant with dilute bleach to kill any bacteria and fungi.</li>
+    <li>Place the explant on a sterile <strong>agar growth medium</strong> containing nutrients (sugars, minerals) and <strong>plant growth hormones</strong> (auxin, cytokinin).</li>
+    <li>The cells divide by mitosis and form a mass of undifferentiated cells called a <strong>callus</strong>.</li>
+    <li>Changing the ratio of hormones triggers the callus to develop roots and shoots, producing tiny plantlets.</li>
+    <li>The plantlets are transferred to soil and grow into full plants, all genetically identical to the parent.</li>
+</ol>
+
+<h3>Why Use Tissue Culture?</h3>
+
+<ul>
+    <li><strong>Conservation of endangered plants.</strong> Orchids and other rare plants can be multiplied from a single specimen without damaging wild populations.</li>
+    <li><strong>Commercial horticulture.</strong> Growers produce thousands of identical plants (e.g. strawberry, banana, orchid) with the desired traits.</li>
+    <li><strong>Disease-free stock.</strong> Starting from a meristem produces virus-free plants.</li>
+    <li><strong>Fast propagation.</strong> Much faster than growing from seed.</li>
+    <li><strong>Year-round production</strong> in sterile labs, independent of season.</li>
+</ul>
+
+<div class="exam-tip">Key word: <strong>clone</strong>. Tissue culture produces genetically identical copies, because it uses <strong>mitosis</strong>. This means the offspring inherit every useful trait of the parent &mdash; but there is no genetic variation, and a single disease could wipe out the entire crop.</div>
+
+<h2>3. Plant cloning — micropropagation</h2>
 <ol><li>Take small pieces (explants) of tissue from a chosen parent plant.</li>
 <li>Sterilise with bleach to kill microbes.</li>
 <li>Place on nutrient agar with auxin and cytokinin hormones in sterile conditions.</li>
@@ -29,7 +93,7 @@
 <li>Transfer plantlets to compost; they grow into mature plants identical to the parent.</li></ol>
 <p>Uses: mass-produce virus-free commercial crops (bananas, orchids, strawberries); preserve rare varieties.</p>
 
-<h2>5.4.3 Animal cloning — nuclear transfer</h2>
+<h2>4. Animal cloning — nuclear transfer</h2>
 <p>Famous example: <strong>Dolly the sheep (1996)</strong>.</p>
 <ol><li>Nucleus removed from a Finn-Dorset ewe's udder cell.</li>
 <li>Egg cell from a Scottish Blackface ewe had its nucleus removed (enucleation).</li>
@@ -38,10 +102,10 @@
 <li>Embryo implanted into a Scottish Blackface surrogate.</li>
 <li>Dolly was born — a clone of the Finn-Dorset udder-cell donor.</li></ol>
 
-<h2>5.4.4 Embryo splitting</h2>
+<h2>5. Embryo splitting</h2>
 <p>Used to produce identical twin cattle from the embryo of a prize cow. The early embryo is split into cells, each implanted into a surrogate mother — giving multiple genetically identical calves.</p>
 
-<h2>5.4.5 Advantages and disadvantages</h2>
+<h2>6. Advantages and disadvantages</h2>
 <ul><li>✓ Preserves a desirable combination of alleles.</li><li>✓ Many copies produced quickly.</li><li>✓ Plant cloning: cheap mass production of virus-free stock.</li>
 <li>✗ Low genetic variation — population vulnerable to disease.</li>
 <li>✗ Animal cloning has a low success rate; many clones suffer premature ageing or developmental problems.</li>

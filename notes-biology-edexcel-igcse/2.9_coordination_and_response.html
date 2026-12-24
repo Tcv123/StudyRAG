@@ -1,16 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edexcel IGCSE Biology 2.9 — Coordination &amp; Response</title>
-<style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; padding: 40px; } .container { max-width: 820px; margin: 0 auto; } h1 { font-size: 2rem; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; } .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; } h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; } h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; } p, ul { margin-bottom: 14px; } ul { padding-left: 24px; } li { margin-bottom: 6px; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; } th, td { border: 1px solid #d1d5db; padding: 10px 14px; } th { background: #f0f4ff; color: #1e40af; } tr:nth-child(even) { background: #f9fafb; } .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; } @media print { body { padding: 20px; font-size: 11pt; } }
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -18,36 +54,730 @@
 <h1>2.9 Coordination &amp; Response</h1>
 <p class="spec-ref">Edexcel International GCSE Biology (4BI1) &mdash; Paper 1</p>
 
-<h2>2.9.1 Plant responses — tropisms</h2>
+<h2>1. Homeostasis</h2>
+<div class="definition">
+    <strong>Homeostasis</strong> is the regulation of the <strong>internal conditions</strong> of a cell or organism, to keep the <strong>best conditions</strong> for it to work, in response to <strong>internal and external changes</strong>.
+</div>
+
+<p>Homeostasis keeps conditions right for <strong>enzyme action</strong> and all cell functions. In the human body it controls:</p>
+
+<ul>
+    <li><strong>blood glucose concentration</strong></li>
+    <li><strong>body temperature</strong></li>
+    <li><strong>water levels</strong></li>
+</ul>
+
+<p>These automatic control systems may use <strong>nervous</strong> responses or <strong>chemical</strong> responses (hormones). Every one has three parts:</p>
+
+<table>
+    <tr><th>Part</th><th>What it does</th><th>Examples</th></tr>
+    <tr><td><strong>Receptor</strong></td><td>Detects a <strong>stimulus</strong> (a change in the environment)</td><td>Cells in the skin or eyes</td></tr>
+    <tr><td><strong>Coordination centre</strong></td><td>Receives and processes the information</td><td>Brain, spinal cord, pancreas</td></tr>
+    <tr><td><strong>Effector</strong></td><td>Brings about the <strong>response</strong> that restores the best conditions</td><td>Muscles and glands</td></tr>
+</table>
+
+<div class="exam-tip">If you are asked what homeostasis is, do not only write "keeping things the same". The mark scheme wants <strong>internal conditions</strong>, kept at the <strong>optimum</strong>, in response to <strong>changes</strong>.</div>
+
+<h2>2. Plant responses — tropisms</h2>
 <ul><li><strong>Phototropism:</strong> shoots grow towards light (positive); roots away (negative).</li>
 <li><strong>Geotropism (gravitropism):</strong> roots grow downwards (positive); shoots upwards (negative).</li></ul>
 <p><strong>Auxin</strong> (made at tips) promotes cell elongation in shoots but inhibits it in roots. In unilateral light, auxin accumulates on the shaded side of a shoot → cells there elongate more → shoot bends <em>towards</em> the light.</p>
 
-<h2>2.9.2 The nervous system</h2>
-<p>CNS (brain + spinal cord) + PNS (all other nerves). Uses electrical impulses in neurones — fast and localised.</p>
+<h2>3. Plant Hormones &mdash; Auxins</h2>
+<div class="definition">
+    <strong>Auxins</strong> are plant hormones produced in the <strong>tips</strong> of growing shoots and roots. They move down from the tip to the <strong>zone of elongation</strong>, where they cause cells to elongate (grow longer).
+</div>
 
-<svg viewBox="0 0 720 180" style="width:100%;max-width:720px;margin:20px auto;display:block;">
-<text x="360" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Reflex arc</text>
-<g font-size="10" text-anchor="middle"><rect x="20" y="60" width="95" height="40" fill="#fecaca" stroke="#b91c1c"/><text x="67" y="85">Stimulus</text>
-<rect x="130" y="60" width="95" height="40" fill="#fed7aa" stroke="#c2410c"/><text x="177" y="78">Receptor</text><text x="177" y="92" font-size="9">(e.g. skin)</text>
-<rect x="240" y="60" width="95" height="40" fill="#fef3c7" stroke="#d97706"/><text x="287" y="78">Sensory</text><text x="287" y="92">neurone</text>
-<rect x="350" y="60" width="95" height="40" fill="#dcfce7" stroke="#15803d"/><text x="397" y="78">Relay neurone</text><text x="397" y="92" font-size="9">(spinal cord)</text>
-<rect x="460" y="60" width="95" height="40" fill="#dbeafe" stroke="#1e40af"/><text x="507" y="78">Motor</text><text x="507" y="92">neurone</text>
-<rect x="570" y="60" width="90" height="40" fill="#e9d5ff" stroke="#7c3aed"/><text x="615" y="78">Effector</text><text x="615" y="92" font-size="9">(muscle)</text></g>
-<g stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#rc)"><line x1="115" y1="80" x2="130" y2="80"/><line x1="225" y1="80" x2="240" y2="80"/><line x1="335" y1="80" x2="350" y2="80"/><line x1="445" y1="80" x2="460" y2="80"/><line x1="555" y1="80" x2="570" y2="80"/></g>
-<defs><marker id="rc" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#374151"/></marker></defs>
-<text x="360" y="135" text-anchor="middle" font-size="11" fill="#6b7280" font-style="italic">Fast, automatic, protective — bypasses the brain (no conscious thought).</text>
+<p>Key facts about auxin:</p>
+<ul>
+    <li>Made at the tip (apex) of shoots and roots.</li>
+    <li>Moves down from the tip in a concentration gradient.</li>
+    <li>Causes <strong>cell elongation</strong> in the region just below the tip.</li>
+    <li>Its effect depends on concentration <strong>and</strong> tissue type:
+        <ul>
+            <li><strong>In shoots</strong>: higher auxin concentration &rarr; more elongation.</li>
+            <li><strong>In roots</strong>: higher auxin concentration <em>inhibits</em> elongation (the root cells grow less, not more).</li>
+        </ul>
+    </li>
+</ul>
+
+<h2>4. Tropisms &mdash; Phototropism and Gravitropism</h2>
+<div class="definition">
+    A <strong>tropism</strong> is a directional growth response to a stimulus. "Positive" = growth towards the stimulus; "negative" = growth away from it.
+</div>
+
+<table>
+    <tr><th>Tropism</th><th>Stimulus</th><th>Shoots</th><th>Roots</th></tr>
+    <tr><td>Phototropism</td><td>Light</td><td>Positive &mdash; grow towards light</td><td>Negative &mdash; grow away from light</td></tr>
+    <tr><td>Gravitropism (geotropism)</td><td>Gravity</td><td>Negative &mdash; grow upwards (against gravity)</td><td>Positive &mdash; grow downwards (with gravity)</td></tr>
+</table>
+
+<h3>How auxin causes phototropism (shoot bending towards light)</h3>
+<ol>
+    <li>Light hits the shoot tip from one side.</li>
+    <li>Auxin is redistributed &mdash; it moves to the <strong>shaded</strong> side of the shoot.</li>
+    <li>More auxin on the shaded side &rarr; cells on that side elongate <em>more</em>.</li>
+    <li>The shaded side grows longer than the lit side &mdash; the shoot <strong>bends towards the light</strong>.</li>
+</ol>
+
+<h3>How auxin causes gravitropism in roots</h3>
+<ol>
+    <li>When a root is horizontal, auxin accumulates on the <strong>lower</strong> side due to gravity.</li>
+    <li>In roots, high auxin <em>inhibits</em> cell elongation.</li>
+    <li>So the lower side elongates less than the upper side &mdash; the root <strong>bends downwards</strong> (positively gravitropic).</li>
+    <li>In shoots, the same redistribution of auxin to the lower side <em>stimulates</em> elongation there, so shoots bend upwards (negatively gravitropic).</li>
+</ol>
+
+<!-- Phototropism diagram -->
+<svg viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Phototropism in a shoot</text>
+  <!-- straight shoot, even light -->
+  <text x="130" y="50" text-anchor="middle" font-size="12" font-weight="bold" fill="#14532d">Even light</text>
+  <rect x="115" y="80" width="30" height="150" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+  <circle cx="130" cy="80" r="15" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+  <text x="130" y="84" text-anchor="middle" font-size="10" fill="#14532d">tip</text>
+  <!-- even auxin dots -->
+  <g fill="#dc2626">
+    <circle cx="123" cy="110" r="2"/><circle cx="137" cy="110" r="2"/>
+    <circle cx="123" cy="130" r="2"/><circle cx="137" cy="130" r="2"/>
+    <circle cx="123" cy="150" r="2"/><circle cx="137" cy="150" r="2"/>
+  </g>
+  <text x="130" y="250" text-anchor="middle" font-size="10" fill="#1f2937">Auxin even on both sides</text>
+  <text x="130" y="263" text-anchor="middle" font-size="10" fill="#1f2937">&mdash; shoot grows straight up</text>
+
+  <!-- one-sided light -->
+  <text x="430" y="50" text-anchor="middle" font-size="12" font-weight="bold" fill="#14532d">Light from one side</text>
+  <!-- sun -->
+  <circle cx="250" cy="140" r="18" fill="#fde047" stroke="#a16207" stroke-width="1.5"/>
+  <g stroke="#f59e0b" stroke-width="2">
+    <line x1="232" y1="140" x2="220" y2="140"/>
+    <line x1="268" y1="140" x2="280" y2="140"/>
+    <line x1="250" y1="158" x2="250" y2="170"/>
+    <line x1="250" y1="122" x2="250" y2="110"/>
+  </g>
+  <path d="M 275 140 L 380 140" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arr5)"/>
+  <!-- bent shoot -->
+  <path d="M 400 230 L 400 130 Q 400 100 430 80" stroke="#166534" stroke-width="1.5" fill="none"/>
+  <path d="M 430 230 L 430 130 Q 430 100 460 80" stroke="#166534" stroke-width="1.5" fill="none"/>
+  <path d="M 400 230 L 430 230 L 430 150 Q 430 110 460 85 L 440 75 Q 405 100 400 140 Z" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+  <circle cx="450" cy="80" r="15" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+  <!-- more auxin on shaded side (right) -->
+  <g fill="#dc2626">
+    <circle cx="407" cy="110" r="2"/>
+    <circle cx="423" cy="110" r="3"/><circle cx="423" cy="125" r="3"/><circle cx="423" cy="140" r="3"/><circle cx="423" cy="155" r="3"/>
+    <circle cx="407" cy="140" r="2"/>
+  </g>
+  <text x="550" y="105" font-size="10" fill="#dc2626">More auxin on shaded side</text>
+  <text x="550" y="120" font-size="10" fill="#1f2937">&rarr; cells elongate more</text>
+  <text x="550" y="135" font-size="10" fill="#1f2937">&rarr; shoot bends towards light</text>
+  <text x="200" y="195" font-size="10" fill="#f59e0b">Light</text>
+  <defs>
+    <marker id="arr5" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#f59e0b"/>
+    </marker>
+  </defs>
 </svg>
 
-<h3>Synapse</h3>
-<ul><li>Gap between neurones.</li><li>Electrical impulse arrives → vesicles release <strong>neurotransmitter</strong> → diffuses across synapse → binds receptors on next neurone → new impulse starts.</li><li>One-way transmission only (vesicles only on pre-synaptic side).</li></ul>
+<h2>5. The Nervous System &mdash; Overview</h2>
+<p>The nervous system allows organisms to respond quickly to changes in their environment. It consists of two parts:</p>
 
-<h2>2.9.3 The eye</h2>
-<ul><li><strong>Cornea &amp; lens</strong> refract light onto the <strong>retina</strong> (contains rods + cones).</li>
-<li><strong>Iris</strong> controls pupil size — circular muscles contract in bright light (pupil constricts); radial muscles contract in dim light (pupil dilates).</li>
-<li><strong>Accommodation</strong> — near object: ciliary muscles contract, suspensory ligaments slacken, lens becomes fatter. Distant object: muscles relax, ligaments tight, lens flatter.</li></ul>
+<table>
+    <tr><th>System</th><th>Includes</th><th>Role</th></tr>
+    <tr><td><strong>Central nervous system (CNS)</strong></td><td>Brain &amp; spinal cord</td><td>Processes information from receptors and coordinates a response via motor neurones</td></tr>
+    <tr><td><strong>Peripheral nervous system (PNS)</strong></td><td>All other nerves (sensory and motor neurones) that connect the CNS to the rest of the body</td><td>Carries signals between receptors, the CNS, and effectors (muscles/glands)</td></tr>
+</table>
 
-<h2>2.9.4 Hormones and homeostasis</h2>
+<p>A typical nervous response follows this pathway: <strong>stimulus &rarr; receptor &rarr; sensory neurone &rarr; CNS (relay neurone) &rarr; motor neurone &rarr; effector &rarr; response</strong>. The CNS makes sense of the information and decides what to do.</p>
+
+<h2>6. Neurones</h2>
+<div class="definition">
+    A <strong>neurone</strong> is a specialised nerve cell that carries electrical impulses. Neurones have a cell body, dendrites (receive impulses) and an axon (transmits impulses away).
+</div>
+
+<h3>Three Types of Neurone</h3>
+
+<table>
+    <tr><th>Neurone</th><th>Role</th><th>Structure</th></tr>
+    <tr><td><strong>Sensory neurone</strong></td><td>Carries impulses from receptors (skin, eyes, etc.) to the CNS</td><td>Long <strong>dendron</strong> and short axon; cell body sticks out on a branch</td></tr>
+    <tr><td><strong>Relay (interneurone)</strong></td><td>Connects sensory and motor neurones inside the CNS</td><td>Short; found in brain and spinal cord</td></tr>
+    <tr><td><strong>Motor neurone</strong></td><td>Carries impulses from CNS to an effector (muscle or gland)</td><td>Short dendrites and a <strong>long axon</strong> ending in motor end plates on the muscle</td></tr>
+</table>
+
+<h3>Adaptations of Neurones</h3>
+
+<ul>
+    <li><strong>Long</strong>: to carry messages over long distances (up to 1 m in humans).</li>
+    <li><strong>Myelin sheath</strong>: a layer of fatty material (made by Schwann cells) that insulates the axon and greatly speeds up the impulse.</li>
+    <li><strong>Nodes of Ranvier</strong>: gaps in the myelin sheath where the impulse "jumps" from node to node (saltatory conduction), making transmission even faster.</li>
+    <li><strong>Axon terminals (synaptic knobs)</strong>: branches at the end of the axon that connect to many other cells, allowing the impulse to influence multiple targets.</li>
+    <li><strong>Many mitochondria</strong>: provide ATP for active transport of ions to reset the neurone after an impulse.</li>
+</ul>
+
+<!-- Motor neurone SVG -->
+<svg viewBox="-11 0 711 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Motor Neurone (labelled)</text>
+  <!-- Cell body -->
+  <circle cx="120" cy="140" r="38" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <circle cx="115" cy="135" r="14" fill="#fca5a5" stroke="#991b1b" stroke-width="1.5"/>
+  <!-- Dendrites -->
+  <path d="M 95 115 L 70 85 M 95 115 L 55 105 M 95 115 L 60 130" stroke="#92400e" stroke-width="2" fill="none"/>
+  <path d="M 100 170 L 70 195 M 100 170 L 55 180 M 100 170 L 65 160" stroke="#92400e" stroke-width="2" fill="none"/>
+  <!-- Axon -->
+  <line x1="158" y1="140" x2="580" y2="140" stroke="#92400e" stroke-width="6"/>
+  <!-- Myelin sheath segments -->
+  <ellipse cx="210" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <ellipse cx="290" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <ellipse cx="370" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <ellipse cx="450" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <ellipse cx="530" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <!-- Axon terminals -->
+  <line x1="580" y1="140" x2="620" y2="110" stroke="#92400e" stroke-width="2"/>
+  <line x1="580" y1="140" x2="630" y2="140" stroke="#92400e" stroke-width="2"/>
+  <line x1="580" y1="140" x2="620" y2="170" stroke="#92400e" stroke-width="2"/>
+  <circle cx="625" cy="108" r="5" fill="#14532d"/>
+  <circle cx="635" cy="140" r="5" fill="#14532d"/>
+  <circle cx="625" cy="172" r="5" fill="#14532d"/>
+  <!-- Muscle (effector) -->
+  <rect x="620" y="95" width="60" height="80" rx="6" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="650" y="140" text-anchor="middle" font-size="9" fill="#991b1b">muscle</text>
+  <!-- Labels -->
+  <line x1="60" y1="95" x2="40" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="40" y="58" text-anchor="end" font-size="10" fill="#1f2937">dendrites</text>
+  <line x1="120" y1="140" x2="120" y2="220" stroke="#374151" stroke-width="1"/>
+  <text x="120" y="235" text-anchor="middle" font-size="10" fill="#1f2937">cell body (with nucleus)</text>
+  <line x1="210" y1="128" x2="210" y2="80" stroke="#374151" stroke-width="1"/>
+  <text x="210" y="72" text-anchor="middle" font-size="10" fill="#1f2937">myelin sheath</text>
+  <line x1="250" y1="140" x2="250" y2="210" stroke="#374151" stroke-width="1"/>
+  <text x="250" y="225" text-anchor="middle" font-size="10" fill="#1f2937">axon</text>
+  <line x1="330" y1="128" x2="330" y2="80" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="72" text-anchor="middle" font-size="10" fill="#1f2937">node of Ranvier</text>
+  <line x1="625" y1="110" x2="625" y2="70" stroke="#374151" stroke-width="1"/>
+  <text x="625" y="62" text-anchor="middle" font-size="10" fill="#1f2937">axon terminals</text>
+</svg>
+
+<h2>7. Synapses</h2>
+<div class="definition">
+    A <strong>synapse</strong> is a junction between two neurones (or between a neurone and an effector). The two cells are separated by a small gap called the <strong>synaptic cleft</strong>.
+</div>
+
+<p>Electrical impulses cannot cross the synaptic cleft directly. Instead, the signal is carried across by chemicals called <strong>neurotransmitters</strong>:</p>
+
+<ol>
+    <li>An impulse arrives at the end of the first neurone (the pre-synaptic neurone).</li>
+    <li>This triggers <strong>vesicles</strong> in the axon terminal to fuse with the membrane and release neurotransmitter molecules into the synaptic cleft.</li>
+    <li>The neurotransmitters <strong>diffuse</strong> across the cleft.</li>
+    <li>They bind to <strong>specific receptors</strong> on the next (post-synaptic) neurone. Only neurotransmitters with the right shape can fit the receptors.</li>
+    <li>This triggers a new electrical impulse in the next neurone.</li>
+    <li>The neurotransmitter is then broken down or reabsorbed, so the signal stops.</li>
+</ol>
+
+<!-- Synapse SVG -->
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">A Synapse</text>
+  <!-- Pre-synaptic neurone -->
+  <path d="M 50 140 L 280 140 L 310 100 L 310 200 L 280 160 L 50 160 Z" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <text x="150" y="135" font-size="10" fill="#7c2d12">pre-synaptic neurone (axon)</text>
+  <!-- Vesicles -->
+  <circle cx="250" cy="125" r="7" fill="#60a5fa" stroke="#1e40af" stroke-width="1"/>
+  <circle cx="275" cy="145" r="7" fill="#60a5fa" stroke="#1e40af" stroke-width="1"/>
+  <circle cx="255" cy="175" r="7" fill="#60a5fa" stroke="#1e40af" stroke-width="1"/>
+  <!-- neurotransmitter dots inside vesicles -->
+  <circle cx="250" cy="125" r="2" fill="#1e40af"/>
+  <circle cx="275" cy="145" r="2" fill="#1e40af"/>
+  <circle cx="255" cy="175" r="2" fill="#1e40af"/>
+  <!-- Synaptic cleft -->
+  <rect x="310" y="100" width="40" height="100" fill="#e0e7ff" stroke="none"/>
+  <!-- Neurotransmitter molecules in cleft -->
+  <circle cx="320" cy="130" r="3" fill="#1e40af"/>
+  <circle cx="330" cy="150" r="3" fill="#1e40af"/>
+  <circle cx="325" cy="170" r="3" fill="#1e40af"/>
+  <circle cx="340" cy="140" r="3" fill="#1e40af"/>
+  <!-- Post-synaptic neurone -->
+  <path d="M 650 140 L 420 140 L 390 100 L 390 200 L 420 160 L 650 160 Z" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+  <text x="500" y="135" font-size="10" fill="#7f1d1d">post-synaptic neurone</text>
+  <!-- Receptors -->
+  <path d="M 390 115 L 400 110 L 410 115" stroke="#7f1d1d" stroke-width="1.5" fill="#fee2e2"/>
+  <path d="M 390 140 L 400 135 L 410 140" stroke="#7f1d1d" stroke-width="1.5" fill="#fee2e2"/>
+  <path d="M 390 165 L 400 160 L 410 165" stroke="#7f1d1d" stroke-width="1.5" fill="#fee2e2"/>
+  <path d="M 390 185 L 400 180 L 410 185" stroke="#7f1d1d" stroke-width="1.5" fill="#fee2e2"/>
+  <!-- Labels -->
+  <line x1="330" y1="200" x2="330" y2="230" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="245" text-anchor="middle" font-size="10" fill="#1f2937">synaptic cleft</text>
+  <line x1="260" y1="125" x2="260" y2="70" stroke="#374151" stroke-width="1"/>
+  <text x="260" y="62" text-anchor="middle" font-size="10" fill="#1f2937">vesicles of neurotransmitter</text>
+  <line x1="400" y1="110" x2="470" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="475" y="62" font-size="10" fill="#1f2937">receptors (complementary shape)</text>
+  <!-- Impulse arrow -->
+  <path d="M 100 180 L 250 180" stroke="#166534" stroke-width="2" marker-end="url(#arrSn)"/>
+  <defs><marker id="arrSn" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#166534"/></marker></defs>
+  <text x="175" y="175" text-anchor="middle" font-size="9" fill="#166534">impulse</text>
+</svg>
+
+<div class="exam-tip">Why is the synapse one-way only? Because vesicles containing neurotransmitters are only on the pre-synaptic side and receptors are only on the post-synaptic side. The signal cannot travel backwards.</div>
+
+<h2>8. The Reflex Arc</h2>
+<div class="definition">
+    A <strong>reflex action</strong> is an automatic, rapid response to a stimulus that does not involve conscious thought. The pathway is called a <strong>reflex arc</strong>.
+</div>
+
+<p>Reflex actions protect the body from harm &mdash; e.g. pulling your hand away from a hot plate, blinking when something comes near your eye, the knee-jerk reflex. Because the impulse goes to the spinal cord (not the brain), the response is much faster than a conscious reaction.</p>
+
+<h3>The Reflex Arc Pathway</h3>
+
+<p><strong>stimulus &rarr; receptor &rarr; sensory neurone &rarr; relay neurone (in spinal cord) &rarr; motor neurone &rarr; effector &rarr; response</strong></p>
+
+<ol>
+    <li><strong>Stimulus</strong> (e.g. hot plate) is detected by a <strong>receptor</strong> in the skin (temperature/pain receptor).</li>
+    <li>A <strong>sensory neurone</strong> carries the impulse along a nerve to the spinal cord.</li>
+    <li>In the spinal cord, a <strong>relay neurone</strong> passes the impulse across to a motor neurone (via synapses).</li>
+    <li>The <strong>motor neurone</strong> carries the impulse to a muscle in the arm.</li>
+    <li>The muscle (<strong>effector</strong>) contracts and pulls the hand away &mdash; the <strong>response</strong>.</li>
+</ol>
+
+<!-- Reflex arc SVG -->
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Reflex Arc (hand on hot plate)</text>
+  <!-- Spinal cord -->
+  <rect x="285" y="50" width="130" height="260" rx="20" fill="#e5e7eb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="350" cy="180" rx="30" ry="60" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+  <text x="350" y="40" text-anchor="middle" font-size="11" fill="#374151">spinal cord (cross-section)</text>
+  <!-- Relay neurone (inside cord) -->
+  <circle cx="350" cy="180" r="6" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+  <path d="M 320 190 Q 340 180 350 180 Q 360 180 380 170" stroke="#991b1b" stroke-width="1.5" fill="none"/>
+  <text x="395" y="185" font-size="9" fill="#991b1b">relay neurone</text>
+  <!-- Receptor (hand) -->
+  <path d="M 40 200 Q 50 180 80 180 L 100 180 L 100 220 L 80 220 Q 50 220 40 200 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="70" y="250" text-anchor="middle" font-size="9" fill="#7c2d12">skin (receptor)</text>
+  <!-- Hot plate (stimulus) -->
+  <rect x="20" y="170" width="20" height="60" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+  <text x="30" y="160" text-anchor="middle" font-size="9" fill="#7f1d1d">stimulus</text>
+  <text x="30" y="250" text-anchor="middle" font-size="9" fill="#7f1d1d" transform="translate(0 -8)">(hot plate)</text>
+  <!-- Sensory neurone -->
+  <line x1="100" y1="200" x2="285" y2="195" stroke="#92400e" stroke-width="3"/>
+  <circle cx="180" cy="200" r="4" fill="#fde68a" stroke="#92400e" stroke-width="1"/>
+  <text x="180" y="225" text-anchor="middle" font-size="9" fill="#7c2d12">sensory neurone</text>
+  <!-- arrow along sensory -->
+  <polygon points="280,195 270,190 270,200" fill="#92400e"/>
+  <!-- Motor neurone -->
+  <line x1="415" y1="190" x2="600" y2="270" stroke="#065f46" stroke-width="3"/>
+  <circle cx="510" cy="230" r="4" fill="#a7f3d0" stroke="#065f46" stroke-width="1"/>
+  <text x="510" y="255" text-anchor="middle" font-size="9" fill="#065f46">motor neurone</text>
+  <polygon points="600,270 590,260 585,272" fill="#065f46"/>
+  <!-- Muscle (effector) -->
+  <rect x="595" y="255" width="55" height="60" rx="6" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="622" y="290" text-anchor="middle" font-size="9" fill="#991b1b">muscle</text>
+  <text x="622" y="335" text-anchor="middle" font-size="9" fill="#1f2937">(effector)</text>
+  <!-- Direction label -->
+  <text x="150" y="175" font-size="9" fill="#7c2d12" font-style="italic">impulse &rarr;</text>
+  <text x="510" y="175" font-size="9" fill="#065f46" font-style="italic">impulse &rarr;</text>
+  <!-- Response -->
+  <path d="M 650 270 Q 680 240 660 210" stroke="#991b1b" stroke-width="1.5" fill="none" marker-end="url(#arrSn2)"/>
+  <defs><marker id="arrSn2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#991b1b"/></marker></defs>
+  <text x="675" y="205" font-size="9" fill="#991b1b">response</text>
+</svg>
+
+<div class="exam-tip">Why are reflexes fast? Two reasons: (1) The impulse does NOT go to the brain &mdash; it takes the shortcut through the spinal cord. (2) Only two synapses are involved (sensory &rarr; relay, relay &rarr; motor), and synapses are the slow step. Don't just write "fast" &mdash; explain <strong>why</strong>.</div>
+
+<h2>9. The Eye</h2>
+<p>The eye is a sense organ that detects light. Light entering the eye is focused onto the <strong>retina</strong>, which contains <strong>photoreceptor</strong> cells that send impulses to the brain via the <strong>optic nerve</strong>.</p>
+
+<h3>Parts of the Eye</h3>
+
+<table>
+    <tr><th>Part</th><th>Function</th></tr>
+    <tr><td><strong>Cornea</strong></td><td>Transparent front of the eye. Refracts (bends) most of the light entering the eye.</td></tr>
+    <tr><td><strong>Pupil</strong></td><td>Hole in the centre of the iris that lets light through.</td></tr>
+    <tr><td><strong>Iris</strong></td><td>Coloured ring of muscle around the pupil. Controls pupil size to regulate how much light enters (bright: circular muscles contract &rarr; pupil small; dim: radial muscles contract &rarr; pupil large).</td></tr>
+    <tr><td><strong>Lens</strong></td><td>Transparent, flexible structure that fine-focuses light onto the retina. Changes shape (accommodation).</td></tr>
+    <tr><td><strong>Ciliary muscles</strong></td><td>Ring of muscles that change the shape of the lens.</td></tr>
+    <tr><td><strong>Suspensory ligaments</strong></td><td>Connect the ciliary muscles to the lens; transmit tension to flatten the lens.</td></tr>
+    <tr><td><strong>Retina</strong></td><td>Light-sensitive layer at the back of the eye. Contains <strong>rods</strong> (sensitive to dim light, no colour) and <strong>cones</strong> (colour, need bright light; three types: red, green, blue).</td></tr>
+    <tr><td><strong>Fovea</strong></td><td>Central region of the retina packed with cones; gives sharpest colour vision.</td></tr>
+    <tr><td><strong>Optic nerve</strong></td><td>Carries impulses from the retina to the brain.</td></tr>
+    <tr><td><strong>Sclera</strong></td><td>Tough white outer layer that protects the eye and keeps its shape.</td></tr>
+    <tr><td><strong>Blind spot</strong></td><td>Point where the optic nerve leaves the eye &mdash; no photoreceptors here.</td></tr>
+</table>
+
+<!-- Eye cross-section SVG -->
+<svg viewBox="0 0 700 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Cross-section of the Eye</text>
+  <!-- Sclera (outer white) -->
+  <path d="M 170 200 A 170 170 0 1 1 510 200 Q 510 210 505 215 L 330 215 Q 190 210 170 200 Z" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <!-- Cornea (bulge at front) -->
+  <path d="M 170 180 Q 140 200 170 220" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/>
+  <!-- Iris -->
+  <rect x="185" y="165" width="18" height="20" fill="#16a34a"/>
+  <rect x="185" y="215" width="18" height="20" fill="#16a34a"/>
+  <!-- Pupil (gap) -->
+  <line x1="185" y1="200" x2="203" y2="200" stroke="#1f2937" stroke-width="3"/>
+  <!-- Lens -->
+  <ellipse cx="230" cy="200" rx="15" ry="35" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- Ciliary muscles -->
+  <rect x="215" y="155" width="15" height="12" fill="#fca5a5" stroke="#991b1b" stroke-width="1"/>
+  <rect x="215" y="233" width="15" height="12" fill="#fca5a5" stroke="#991b1b" stroke-width="1"/>
+  <!-- Suspensory ligaments -->
+  <line x1="230" y1="167" x2="240" y2="175" stroke="#374151" stroke-width="1"/>
+  <line x1="230" y1="233" x2="240" y2="225" stroke="#374151" stroke-width="1"/>
+  <!-- Retina (back inner layer) -->
+  <path d="M 185 200 A 150 150 0 0 1 480 200 Q 480 208 478 212 L 230 212 Q 190 208 185 200 Z" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <!-- Fovea -->
+  <circle cx="478" cy="200" r="5" fill="#991b1b"/>
+  <!-- Optic nerve -->
+  <rect x="478" y="215" width="50" height="28" rx="6" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <path d="M 528 215 Q 560 200 600 220" stroke="#92400e" stroke-width="8" fill="none"/>
+  <!-- Aqueous humour (front) -->
+  <text x="210" y="260" font-size="9" fill="#1f2937" font-style="italic">aqueous humour</text>
+  <!-- Vitreous humour (back) -->
+  <text x="370" y="200" font-size="9" fill="#1f2937" font-style="italic">vitreous humour</text>
+  <!-- Light ray -->
+  <line x1="30" y1="200" x2="170" y2="200" stroke="#f59e0b" stroke-width="1.5"/>
+  <polygon points="170,200 160,196 160,204" fill="#f59e0b"/>
+  <text x="60" y="195" font-size="9" fill="#92400e">light</text>
+  <!-- Labels -->
+  <line x1="150" y1="200" x2="80" y2="130" stroke="#374151" stroke-width="1"/>
+  <text x="80" y="122" text-anchor="middle" font-size="10" fill="#1f2937">Cornea</text>
+  <line x1="195" y1="175" x2="130" y2="80" stroke="#374151" stroke-width="1"/>
+  <text x="130" y="72" text-anchor="middle" font-size="10" fill="#1f2937">Iris</text>
+  <line x1="193" y1="200" x2="200" y2="70" stroke="#374151" stroke-width="1"/>
+  <text x="200" y="62" text-anchor="middle" font-size="10" fill="#1f2937">Pupil</text>
+  <line x1="230" y1="170" x2="280" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="280" y="58" text-anchor="middle" font-size="10" fill="#1f2937">Lens</text>
+  <line x1="222" y1="160" x2="355" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="360" y="58" font-size="10" fill="#1f2937">Ciliary muscle</text>
+  <line x1="237" y1="175" x2="450" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="455" y="58" font-size="10" fill="#1f2937">Suspensory ligament</text>
+  <line x1="420" y1="135" x2="520" y2="80" stroke="#374151" stroke-width="1"/>
+  <text x="525" y="78" font-size="10" fill="#1f2937">Retina</text>
+  <line x1="478" y1="200" x2="610" y2="130" stroke="#374151" stroke-width="1"/>
+  <text x="615" y="130" font-size="10" fill="#1f2937">Fovea</text>
+  <line x1="565" y1="220" x2="620" y2="260" stroke="#374151" stroke-width="1"/>
+  <text x="625" y="265" font-size="10" fill="#1f2937">Optic nerve</text>
+  <line x1="340" y1="300" x2="340" y2="330" stroke="#374151" stroke-width="1"/>
+  <text x="340" y="345" text-anchor="middle" font-size="10" fill="#1f2937">Sclera (tough white layer)</text>
+</svg>
+
+<h2>10. How the Eye Focuses &mdash; Accommodation</h2>
+<div class="definition">
+    <strong>Accommodation</strong> is the process by which the eye changes the shape of the lens to focus on objects at different distances.
+</div>
+
+<p>When you switch your gaze between a distant tree and a book in your hand, your eye must change how much it bends the light. The cornea does most of the bending, but the <strong>lens</strong> provides the fine focus by changing shape.</p>
+
+<table>
+    <tr><th></th><th>Distant object (far)</th><th>Near object (close)</th></tr>
+    <tr><td>Ciliary muscles</td><td>Relax</td><td>Contract</td></tr>
+    <tr><td>Suspensory ligaments</td><td>Pulled tight</td><td>Slacken</td></tr>
+    <tr><td>Lens</td><td>Pulled thin and flat</td><td>Becomes thick and rounded</td></tr>
+    <tr><td>Light refraction by lens</td><td>Less bending (light already nearly parallel)</td><td>More bending (light rays diverging strongly)</td></tr>
+</table>
+
+<!-- Accommodation SVG -->
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Accommodation: Focusing on Near vs Far</text>
+  <!-- Far -->
+  <text x="175" y="50" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">Far object</text>
+  <text x="175" y="65" text-anchor="middle" font-size="9" fill="#374151">ciliary muscles relax, lens thin</text>
+  <ellipse cx="175" cy="170" rx="70" ry="80" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="145" cy="170" rx="5" ry="30" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- Ciliary muscles (relaxed = further apart) -->
+  <rect x="135" y="130" width="10" height="8" fill="#fca5a5" stroke="#991b1b" stroke-width="1"/>
+  <rect x="135" y="202" width="10" height="8" fill="#fca5a5" stroke="#991b1b" stroke-width="1"/>
+  <!-- Suspensory ligaments (tight) -->
+  <line x1="145" y1="138" x2="150" y2="147" stroke="#374151" stroke-width="1"/>
+  <line x1="145" y1="202" x2="150" y2="193" stroke="#374151" stroke-width="1"/>
+  <!-- Light rays (parallel for far) -->
+  <line x1="50" y1="150" x2="140" y2="150" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="50" y1="170" x2="140" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="50" y1="190" x2="140" y2="190" stroke="#f59e0b" stroke-width="1"/>
+  <!-- Refracted to retina -->
+  <line x1="150" y1="150" x2="235" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="150" y1="170" x2="235" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="150" y1="190" x2="235" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="237" cy="170" r="3" fill="#dc2626"/>
+  <text x="175" y="265" text-anchor="middle" font-size="9" fill="#1f2937">focused on retina</text>
+  <!-- Near -->
+  <text x="525" y="50" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">Near object</text>
+  <text x="525" y="65" text-anchor="middle" font-size="9" fill="#374151">ciliary muscles contract, lens fat</text>
+  <ellipse cx="525" cy="170" rx="70" ry="80" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="495" cy="170" rx="13" ry="28" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- Ciliary muscles (contracted = closer) -->
+  <rect x="480" y="140" width="14" height="10" fill="#991b1b" stroke="#7f1d1d" stroke-width="1"/>
+  <rect x="480" y="192" width="14" height="10" fill="#991b1b" stroke="#7f1d1d" stroke-width="1"/>
+  <!-- Suspensory ligaments (slack) -->
+  <path d="M 494 150 Q 488 155 495 160" stroke="#374151" stroke-width="1" fill="none"/>
+  <path d="M 494 192 Q 488 188 495 182" stroke="#374151" stroke-width="1" fill="none"/>
+  <!-- Light rays diverging from near object -->
+  <line x1="400" y1="170" x2="480" y2="145" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="400" y1="170" x2="480" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="400" y1="170" x2="480" y2="195" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="400" cy="170" r="3" fill="#f59e0b"/>
+  <!-- Refracted to retina -->
+  <line x1="510" y1="145" x2="585" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="510" y1="170" x2="585" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="510" y1="195" x2="585" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="587" cy="170" r="3" fill="#dc2626"/>
+  <text x="525" y="265" text-anchor="middle" font-size="9" fill="#1f2937">focused on retina</text>
+</svg>
+
+<div class="exam-tip">Common mistake: students say "the lens contracts" &mdash; the lens doesn't contract, only muscles do. Be precise: "ciliary muscles contract, suspensory ligaments slacken, lens becomes thicker/fatter."</div>
+
+<h2>11. Thermoregulation (Control of Body Temperature)</h2>
+<p>Core body temperature must be kept close to 37&nbsp;&deg;C because enzymes have a narrow optimum. The <strong>hypothalamus</strong> in the brain monitors blood temperature and also receives input from temperature receptors in the skin. It coordinates responses through the nervous system (mostly) and hormones.</p>
+
+<h3>Too Hot</h3>
+<ul>
+    <li><strong>Sweating</strong> &mdash; sweat glands release sweat onto the skin; evaporation of water removes heat (it takes a lot of energy to evaporate water).</li>
+    <li><strong>Vasodilation</strong> &mdash; arterioles supplying skin capillaries widen, so more blood flows close to the surface &rarr; more heat lost by radiation. Skin appears red.</li>
+    <li><strong>Hairs lie flat</strong> &mdash; erector muscles relax; no insulating air layer is trapped.</li>
+    <li>Behavioural: removing clothing, drinking cold water, moving to shade.</li>
+</ul>
+
+<h3>Too Cold</h3>
+<ul>
+    <li><strong>Shivering</strong> &mdash; rapid involuntary muscle contractions; respiration in the contracting muscles releases heat.</li>
+    <li><strong>Vasoconstriction</strong> &mdash; arterioles supplying skin capillaries narrow; less blood flows near the surface &rarr; less heat lost. Skin appears pale.</li>
+    <li><strong>Hairs stand up</strong> &mdash; erector muscles contract; hairs trap an insulating layer of air. (Not very effective in humans, but visible as "goosebumps".)</li>
+    <li><strong>Reduced sweating</strong>.</li>
+    <li>Behavioural: putting on clothes, curling up, drinking hot drinks.</li>
+</ul>
+
+<div class="exam-tip">A common trap: vasodilation does NOT mean blood vessels move closer to the skin. The capillaries are always where they are; the arterioles <strong>widen</strong> so more blood flows through the capillaries near the surface. Write "arterioles dilate so more blood flows through capillaries near the skin surface".</div>
+
+<!-- Skin in hot vs cold -->
+<svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Skin in Hot vs Cold Conditions</text>
+  <!-- HOT side -->
+  <rect x="30" y="50" width="320" height="300" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="190" y="75" text-anchor="middle" font-size="14" font-weight="bold" fill="#7f1d1d">HOT (need to lose heat)</text>
+  <!-- skin surface -->
+  <line x1="50" y1="100" x2="330" y2="100" stroke="#111827" stroke-width="2"/>
+  <!-- epidermis layer -->
+  <rect x="50" y="100" width="280" height="20" fill="#fecaca" stroke="#7f1d1d" stroke-width="0.5"/>
+  <!-- dermis -->
+  <rect x="50" y="120" width="280" height="200" fill="#fff" stroke="#7f1d1d" stroke-width="0.5"/>
+  <!-- sweat on surface -->
+  <circle cx="100" cy="94" r="4" fill="#60a5fa"/>
+  <circle cx="170" cy="94" r="3" fill="#60a5fa"/>
+  <circle cx="250" cy="94" r="4" fill="#60a5fa"/>
+  <text x="105" y="92" font-size="9" fill="#1e3a8a">sweat (evaporates)</text>
+  <!-- hair flat -->
+  <line x1="130" y1="100" x2="170" y2="95" stroke="#44403c" stroke-width="1.5"/>
+  <line x1="220" y1="100" x2="260" y2="95" stroke="#44403c" stroke-width="1.5"/>
+  <text x="255" y="88" font-size="9" fill="#44403c">hair lies flat</text>
+  <!-- dilated arteriole + capillary near surface -->
+  <path d="M 70 300 Q 90 220 110 180 Q 130 140 200 135 Q 260 130 320 150" stroke="#dc2626" stroke-width="6" fill="none"/>
+  <text x="185" y="165" font-size="10" fill="#7f1d1d" font-weight="bold">vasoDILATION</text>
+  <text x="185" y="178" font-size="9" fill="#7f1d1d">arterioles widen &mdash; more blood near surface</text>
+  <!-- sweat gland -->
+  <circle cx="170" cy="270" r="12" fill="#93c5fd" stroke="#1e3a8a" stroke-width="1"/>
+  <path d="M 170 258 L 170 100" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="180" y="275" font-size="9" fill="#1e3a8a">sweat gland</text>
+  <!-- erector muscle relaxed -->
+  <text x="250" y="260" font-size="9" fill="#44403c">erector muscle relaxed</text>
+  <!-- COLD side -->
+  <rect x="370" y="50" width="320" height="300" fill="#dbeafe" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="530" y="75" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e3a8a">COLD (need to conserve heat)</text>
+  <!-- skin -->
+  <line x1="390" y1="100" x2="670" y2="100" stroke="#111827" stroke-width="2"/>
+  <rect x="390" y="100" width="280" height="20" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="0.5"/>
+  <rect x="390" y="120" width="280" height="200" fill="#fff" stroke="#1e3a8a" stroke-width="0.5"/>
+  <!-- hair upright -->
+  <line x1="480" y1="100" x2="480" y2="60" stroke="#44403c" stroke-width="1.5"/>
+  <line x1="560" y1="100" x2="560" y2="60" stroke="#44403c" stroke-width="1.5"/>
+  <text x="485" y="56" font-size="9" fill="#44403c">hair stands up &rarr; air layer traps heat</text>
+  <!-- constricted arteriole (thin line, deeper) -->
+  <path d="M 410 300 Q 430 280 460 260 Q 520 250 560 255 Q 620 260 660 275" stroke="#1e3a8a" stroke-width="2" fill="none"/>
+  <text x="485" y="290" font-size="10" fill="#1e3a8a" font-weight="bold">vasoCONSTRICTION</text>
+  <text x="485" y="303" font-size="9" fill="#1e3a8a">arterioles narrow &mdash; less blood near surface</text>
+  <!-- sweat gland inactive -->
+  <circle cx="510" cy="200" r="12" fill="#cbd5e1" stroke="#1e293b" stroke-width="1"/>
+  <text x="520" y="205" font-size="9" fill="#334155">sweat gland inactive</text>
+  <!-- shivering marker -->
+  <text x="620" y="180" font-size="10" fill="#1e3a8a" font-weight="bold">SHIVER</text>
+  <text x="614" y="194" font-size="9" fill="#1e3a8a">muscles respire</text>
+  <text x="614" y="206" font-size="9" fill="#1e3a8a">&rarr; release heat</text>
+  <text x="610" y="225" font-size="9" fill="#1e3a8a">erector muscles contract</text>
+</svg>
+
+<h2>12. The Endocrine System</h2>
+<div class="definition">
+    The <strong>endocrine system</strong> is a collection of <strong>glands</strong> that secrete chemical messengers called <strong>hormones</strong> directly into the <strong>blood</strong>. Blood carries the hormone to <strong>target organs</strong>, where it produces an effect by binding to specific receptors on target cells.
+</div>
+
+<p>Key features of hormonal communication:</p>
+<ul>
+    <li><strong>Slow</strong> to take effect &mdash; blood has to carry the hormone.</li>
+    <li><strong>Long-lasting</strong> &mdash; hormones persist in the blood until broken down (often by the liver).</li>
+    <li><strong>Wide-reaching</strong> &mdash; a single hormone can affect many organs at once.</li>
+    <li><strong>Specific</strong> &mdash; only cells with the correct receptor respond.</li>
+</ul>
+
+<h3>Nervous vs Endocrine Systems</h3>
+
+<table>
+    <tr><th>Feature</th><th>Nervous System</th><th>Endocrine System</th></tr>
+    <tr><td>Type of signal</td><td>Electrical impulses along neurones</td><td>Chemical hormones in the blood</td></tr>
+    <tr><td>Speed of response</td><td>Very fast (milliseconds)</td><td>Slower (seconds to minutes)</td></tr>
+    <tr><td>Duration of response</td><td>Short-lived</td><td>Long-lasting</td></tr>
+    <tr><td>Area affected</td><td>Very precise &mdash; one effector (e.g. a muscle)</td><td>Can be widespread &mdash; any cell with the receptor</td></tr>
+    <tr><td>Transmission path</td><td>Neurones (axons)</td><td>Bloodstream</td></tr>
+    <tr><td>Example response</td><td>Pulling hand off a hot plate (reflex)</td><td>Puberty, blood glucose control, menstrual cycle</td></tr>
+</table>
+
+<div class="exam-tip">If an exam asks you to compare nervous and hormonal control, always cover: (1) signal type, (2) speed, (3) duration, (4) how precisely targeted. Use the word "target organ" when describing hormone action.</div>
+
+<h2>13. Major Endocrine Glands</h2>
+<p>You need to know the position and function of the main endocrine glands in the body.</p>
+
+<table>
+    <tr><th>Gland</th><th>Location</th><th>Main hormones</th></tr>
+    <tr><td><strong>Pituitary</strong> ("master gland")</td><td>Base of the brain</td><td>FSH, LH, ADH, growth hormone &mdash; many control other glands</td></tr>
+    <tr><td><strong>Thyroid</strong></td><td>Neck (in front of the windpipe)</td><td>Thyroxine</td></tr>
+    <tr><td><strong>Adrenal glands</strong></td><td>One on top of each kidney</td><td>Adrenaline</td></tr>
+    <tr><td><strong>Pancreas</strong></td><td>Just below the stomach</td><td>Insulin, glucagon</td></tr>
+    <tr><td><strong>Ovaries</strong> (in females)</td><td>Lower abdomen</td><td>Oestrogen, progesterone</td></tr>
+    <tr><td><strong>Testes</strong> (in males)</td><td>In the scrotum</td><td>Testosterone</td></tr>
+</table>
+
+<p>The <strong>pituitary gland</strong> is called the "master gland" because it secretes hormones that act on other endocrine glands (e.g. FSH acts on the ovaries, TSH acts on the thyroid) &mdash; so it coordinates much of the endocrine system.</p>
+
+<!-- Endocrine glands body diagram -->
+<svg viewBox="0 0 500 620" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;margin:20px auto;display:block;">
+  <text x="250" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Major Endocrine Glands</text>
+  <!-- Body outline -->
+  <path d="M 250 60 C 215 60 200 95 200 130 C 200 150 210 165 220 175 L 220 190 L 180 210 C 140 220 125 260 125 310 L 130 440 L 160 440 L 170 590 L 200 590 L 205 450 L 250 450 L 295 450 L 300 590 L 330 590 L 340 440 L 370 440 L 375 310 C 375 260 360 220 320 210 L 280 190 L 280 175 C 290 165 300 150 300 130 C 300 95 285 60 250 60 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <!-- Head marker -->
+  <circle cx="250" cy="115" r="4" fill="#dc2626"/>
+  <!-- Pituitary -->
+  <circle cx="250" cy="108" r="6" fill="#ef4444" stroke="#7f1d1d" stroke-width="1"/>
+  <line x1="256" y1="108" x2="370" y2="90" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="375" y="93" font-size="11" fill="#7f1d1d">Pituitary (master gland)</text>
+  <!-- Thyroid -->
+  <ellipse cx="250" cy="175" rx="16" ry="7" fill="#f59e0b" stroke="#78350f" stroke-width="1"/>
+  <line x1="266" y1="175" x2="370" y2="170" stroke="#78350f" stroke-width="1"/>
+  <text x="375" y="173" font-size="11" fill="#78350f">Thyroid</text>
+  <!-- Adrenals on kidneys -->
+  <ellipse cx="210" cy="275" rx="10" ry="5" fill="#10b981" stroke="#064e3b" stroke-width="1"/>
+  <ellipse cx="290" cy="275" rx="10" ry="5" fill="#10b981" stroke="#064e3b" stroke-width="1"/>
+  <!-- Kidneys -->
+  <ellipse cx="210" cy="295" rx="16" ry="22" fill="#fca5a5" stroke="#7f1d1d" stroke-width="1"/>
+  <ellipse cx="290" cy="295" rx="16" ry="22" fill="#fca5a5" stroke="#7f1d1d" stroke-width="1"/>
+  <line x1="194" y1="275" x2="80" y2="250" stroke="#064e3b" stroke-width="1"/>
+  <text x="5" y="253" font-size="11" fill="#064e3b">Adrenal glands</text>
+  <line x1="194" y1="295" x2="80" y2="295" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="30" y="298" font-size="11" fill="#7f1d1d">Kidneys</text>
+  <!-- Pancreas -->
+  <path d="M 225 235 Q 260 230 285 240 L 280 250 Q 250 245 225 245 Z" fill="#a78bfa" stroke="#4c1d95" stroke-width="1"/>
+  <line x1="285" y1="240" x2="370" y2="225" stroke="#4c1d95" stroke-width="1"/>
+  <text x="375" y="228" font-size="11" fill="#4c1d95">Pancreas</text>
+  <!-- Ovaries (left side) -->
+  <ellipse cx="225" cy="375" rx="7" ry="5" fill="#ec4899" stroke="#831843" stroke-width="1"/>
+  <ellipse cx="275" cy="375" rx="7" ry="5" fill="#ec4899" stroke="#831843" stroke-width="1"/>
+  <line x1="218" y1="375" x2="80" y2="395" stroke="#831843" stroke-width="1"/>
+  <text x="10" y="398" font-size="11" fill="#831843">Ovaries (female)</text>
+  <!-- Testes -->
+  <ellipse cx="235" cy="470" rx="8" ry="10" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1"/>
+  <ellipse cx="265" cy="470" rx="8" ry="10" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1"/>
+  <line x1="273" y1="470" x2="370" y2="500" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="375" y="503" font-size="11" fill="#1e3a8a">Testes (male)</text>
+</svg>
+
+<h2>14. Key Hormones and Their Functions</h2>
+<table>
+    <tr><th>Gland</th><th>Hormone</th><th>Target &amp; function</th></tr>
+    <tr><td rowspan="4"><strong>Pituitary</strong></td><td>FSH (follicle-stimulating hormone)</td><td>Ovaries &mdash; stimulates follicle development &amp; oestrogen release</td></tr>
+    <tr><td>LH (luteinising hormone)</td><td>Ovaries &mdash; triggers ovulation at mid-cycle</td></tr>
+    <tr><td>ADH (antidiuretic hormone)</td><td>Kidneys &mdash; increases water reabsorption (water balance)</td></tr>
+    <tr><td>Growth hormone</td><td>Most tissues &mdash; stimulates growth in children/adolescents</td></tr>
+    <tr><td><strong>Thyroid</strong></td><td>Thyroxine</td><td>Most cells &mdash; controls basal metabolic rate, growth, heat production</td></tr>
+    <tr><td><strong>Adrenal glands</strong></td><td>Adrenaline</td><td>Heart, muscles, liver &mdash; "fight-or-flight" response</td></tr>
+    <tr><td rowspan="2"><strong>Pancreas</strong></td><td>Insulin</td><td>Liver &amp; muscle &mdash; lowers blood glucose (stores it as glycogen)</td></tr>
+    <tr><td>Glucagon</td><td>Liver &mdash; raises blood glucose (breaks glycogen down to glucose)</td></tr>
+    <tr><td rowspan="2"><strong>Ovaries</strong></td><td>Oestrogen</td><td>Uterus &amp; pituitary &mdash; builds uterine lining, controls menstrual cycle, female secondary sexual characteristics</td></tr>
+    <tr><td>Progesterone</td><td>Uterus &mdash; maintains uterine lining during cycle/pregnancy</td></tr>
+    <tr><td><strong>Testes</strong></td><td>Testosterone</td><td>Reproductive organs &amp; body &mdash; sperm production, male secondary sexual characteristics</td></tr>
+</table>
+
+<h3>Adrenaline &mdash; the Fight-or-Flight Hormone</h3>
+
+<p>Adrenaline is released by the <strong>adrenal glands</strong> when the body is under stress (fear, excitement, danger). Its effects prepare the body for rapid action:</p>
+
+<ul>
+    <li><strong>Heart rate increases</strong> &mdash; more oxygen and glucose to muscles per minute.</li>
+    <li><strong>Breathing rate increases</strong> &mdash; more oxygen taken in.</li>
+    <li><strong>Pupils dilate</strong> &mdash; more light enters the eye, better vision.</li>
+    <li><strong>Blood vessels to muscles dilate, those to gut constrict</strong> &mdash; blood is redirected to muscles.</li>
+    <li><strong>Liver releases glucose from glycogen</strong> &mdash; more respiratory substrate for muscles.</li>
+    <li><strong>Sweating</strong> &mdash; prepares to lose heat from extra respiration.</li>
+</ul>
+
+<div class="exam-tip">Adrenaline effects and vital statistics (heart rate, breathing, pupil size) are popular 4- and 6-mark questions. Always link each effect back to "more oxygen and glucose reach the muscles faster" so they can respire and power action.</div>
+
+<h3>Thyroxine and Negative Feedback</h3>
+
+<p>Thyroxine from the thyroid controls the <strong>basal metabolic rate</strong> &mdash; the rate at which cells respire and use energy at rest. Its release is itself controlled by negative feedback:</p>
+<ol>
+    <li>Pituitary releases <strong>TSH</strong> (thyroid-stimulating hormone).</li>
+    <li>TSH stimulates the thyroid to release thyroxine.</li>
+    <li>Rising blood thyroxine feeds back on the pituitary to inhibit TSH.</li>
+    <li>If thyroxine falls, inhibition weakens and TSH rises again.</li>
+</ol>
+
+<h2>15. Blood Glucose Regulation</h2>
+<p>Blood glucose must be kept close to a set point (~5 mmol dm&minus;³ when fasting, ~7 mmol dm&minus;³ after a meal). If it falls too low, cells &mdash; especially brain cells &mdash; cannot respire enough; if it rises too high it damages tissues. The <strong>pancreas</strong> monitors blood glucose and responds by releasing either <strong>insulin</strong> or <strong>glucagon</strong>.</p>
+
+<table>
+    <tr><th>Condition</th><th>Hormone released</th><th>Target</th><th>Effect on glucose</th></tr>
+    <tr><td><strong>Blood glucose too high</strong> (after a meal)</td><td>Insulin (from &beta;-cells)</td><td>Liver &amp; muscle cells</td><td>Glucose taken up from blood; stored as <strong>glycogen</strong> &rarr; blood glucose falls</td></tr>
+    <tr><td><strong>Blood glucose too low</strong> (between meals, exercise)</td><td>Glucagon (from &alpha;-cells)</td><td>Liver cells</td><td>Glycogen broken down to glucose; glucose released into blood &rarr; blood glucose rises</td></tr>
+</table>
+
+<div class="exam-tip">Don't muddle up the words &mdash; <strong>glucose</strong> (the sugar in blood), <strong>glycogen</strong> (storage polymer in liver/muscle), <strong>glucagon</strong> (the hormone that raises blood glucose). Spell each one correctly!</div>
+
+<!-- Blood glucose negative feedback SVG -->
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Blood Glucose &mdash; Negative Feedback</text>
+  <!-- Central setpoint box -->
+  <rect x="280" y="230" width="160" height="60" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="360" y="255" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">Normal blood glucose</text>
+  <text x="360" y="275" text-anchor="middle" font-size="12" fill="#92400e">~5 mmol dm&#8315;&sup3;</text>
+  <!-- HIGH path (top) -->
+  <rect x="60" y="60" width="180" height="60" rx="10" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+  <text x="150" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">Blood glucose HIGH</text>
+  <text x="150" y="105" text-anchor="middle" font-size="11" fill="#7f1d1d">(after meal)</text>
+  <path d="M 240 90 L 290 90 L 290 150 L 340 150" stroke="#7f1d1d" stroke-width="2" fill="none" marker-end="url(#arrH)"/>
+  <rect x="340" y="130" width="200" height="50" rx="8" fill="#fff" stroke="#7f1d1d" stroke-width="1.5"/>
+  <text x="440" y="152" text-anchor="middle" font-size="12" fill="#7f1d1d">Pancreas releases INSULIN</text>
+  <text x="440" y="168" text-anchor="middle" font-size="11" fill="#7f1d1d">(&beta;-cells)</text>
+  <path d="M 540 155 L 590 155 L 590 215 L 540 215" stroke="#7f1d1d" stroke-width="2" fill="none" marker-end="url(#arrH)"/>
+  <rect x="340" y="195" width="200" height="50" rx="8" fill="#fff" stroke="#7f1d1d" stroke-width="1.5"/>
+  <text x="440" y="218" text-anchor="middle" font-size="12" fill="#7f1d1d">Liver/muscle take up glucose</text>
+  <text x="440" y="234" text-anchor="middle" font-size="11" fill="#7f1d1d">store as GLYCOGEN</text>
+  <path d="M 340 220 L 290 220 L 290 230" stroke="#7f1d1d" stroke-width="2" fill="none" marker-end="url(#arrH)"/>
+  <!-- LOW path (bottom) -->
+  <rect x="480" y="400" width="180" height="60" rx="10" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="570" y="425" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">Blood glucose LOW</text>
+  <text x="570" y="445" text-anchor="middle" font-size="11" fill="#1e3a8a">(exercise, fasting)</text>
+  <path d="M 480 430 L 430 430 L 430 370 L 380 370" stroke="#1e3a8a" stroke-width="2" fill="none" marker-end="url(#arrL)"/>
+  <rect x="180" y="350" width="200" height="50" rx="8" fill="#fff" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="280" y="372" text-anchor="middle" font-size="12" fill="#1e3a8a">Pancreas releases GLUCAGON</text>
+  <text x="280" y="388" text-anchor="middle" font-size="11" fill="#1e3a8a">(&alpha;-cells)</text>
+  <path d="M 180 375 L 130 375 L 130 315 L 180 315" stroke="#1e3a8a" stroke-width="2" fill="none" marker-end="url(#arrL)"/>
+  <rect x="180" y="285" width="200" height="50" rx="8" fill="#fff" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="280" y="308" text-anchor="middle" font-size="12" fill="#1e3a8a">Liver breaks GLYCOGEN</text>
+  <text x="280" y="324" text-anchor="middle" font-size="11" fill="#1e3a8a">down &rarr; glucose to blood</text>
+  <path d="M 380 310 L 430 310 L 430 290" stroke="#1e3a8a" stroke-width="2" fill="none" marker-end="url(#arrL)"/>
+  <!-- return arrows -->
+  <path d="M 360 290 L 360 340 L 280 350" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3" fill="none"/>
+  <path d="M 360 230 L 360 180 L 440 180" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3" fill="none"/>
+  <defs>
+    <marker id="arrH" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L8,5 L0,10 z" fill="#7f1d1d"/></marker>
+    <marker id="arrL" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L8,5 L0,10 z" fill="#1e3a8a"/></marker>
+  </defs>
+  <text x="360" y="495" text-anchor="middle" font-size="11" fill="#4b5563">Negative feedback: each response returns blood glucose towards the set point.</text>
+</svg>
+
+<h2>16. Hormones and homeostasis</h2>
 <p>Hormones are chemical messengers secreted by endocrine glands into the blood. Slower than nerves but longer-lasting.</p>
 <table><tr><th>Hormone</th><th>From</th><th>Effect</th></tr>
 <tr><td>Insulin</td><td>Pancreas (β-cells)</td><td>Lowers blood glucose (→ glycogen)</td></tr>

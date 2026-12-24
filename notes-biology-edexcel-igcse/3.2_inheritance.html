@@ -1,16 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edexcel IGCSE Biology 3.2 — Inheritance</title>
-<style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; padding: 40px; } .container { max-width: 820px; margin: 0 auto; } h1 { font-size: 2rem; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; } .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; } h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; } h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; } p, ul { margin-bottom: 14px; } ul { padding-left: 24px; } li { margin-bottom: 6px; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; } th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: center; } th { background: #f0f4ff; color: #1e40af; } .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; } @media print { body { padding: 20px; font-size: 11pt; } }
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -18,7 +54,7 @@
 <h1>3.2 Inheritance</h1>
 <p class="spec-ref">Edexcel International GCSE Biology (4BI1) &mdash; Paper 2</p>
 
-<h2>3.2.1 Key terms</h2>
+<h2>1. Key terms</h2>
 <div class="definition"><strong>Gene</strong> — a length of DNA coding for a protein.<br>
 <strong>Allele</strong> — a different version of a gene.<br>
 <strong>Genotype</strong> — the alleles present for a gene (e.g. Bb).<br>
@@ -30,57 +66,265 @@
 
 <p>Human body cells contain <strong>46</strong> chromosomes (23 pairs) — diploid.<br>Gametes contain <strong>23</strong> — haploid. Fertilisation restores the diploid number.</p>
 
-<h2>3.2.2 Punnett squares</h2>
+<h2>2. DNA Structure</h2>
+<div class="definition">
+    <strong>DNA (deoxyribonucleic acid)</strong> is the chemical that stores genetic information. It is made of two strands wound around each other to form a <strong>double helix</strong>. Each strand is a polymer of smaller units called <strong>nucleotides</strong>.
+</div>
 
-<svg viewBox="0 0 700 260" style="width:100%;max-width:700px;margin:20px auto;display:block;">
-<text x="350" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Monohybrid cross Bb × Bb</text>
-<!-- labels -->
-<text x="200" y="55" text-anchor="middle" font-size="12" font-weight="bold">Father's gametes</text>
-<text x="60" y="150" text-anchor="middle" font-size="12" font-weight="bold" transform="rotate(-90 60 150)">Mother's gametes</text>
-<!-- Top row (father) -->
-<rect x="140" y="70" width="80" height="50" fill="#dbeafe" stroke="#1e40af"/><text x="180" y="100" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e3a8a">B</text>
-<rect x="220" y="70" width="80" height="50" fill="#dbeafe" stroke="#1e40af"/><text x="260" y="100" text-anchor="middle" font-size="18" font-weight="bold" fill="#1e3a8a">b</text>
-<!-- Left column (mother) -->
-<rect x="90" y="120" width="50" height="50" fill="#fecaca" stroke="#b91c1c"/><text x="115" y="150" text-anchor="middle" font-size="18" font-weight="bold" fill="#7f1d1d">B</text>
-<rect x="90" y="170" width="50" height="50" fill="#fecaca" stroke="#b91c1c"/><text x="115" y="200" text-anchor="middle" font-size="18" font-weight="bold" fill="#7f1d1d">b</text>
-<!-- Grid -->
-<rect x="140" y="120" width="80" height="50" fill="#dcfce7" stroke="#374151"/><text x="180" y="150" text-anchor="middle" font-size="16" font-weight="bold">BB</text>
-<rect x="220" y="120" width="80" height="50" fill="#fef3c7" stroke="#374151"/><text x="260" y="150" text-anchor="middle" font-size="16" font-weight="bold">Bb</text>
-<rect x="140" y="170" width="80" height="50" fill="#fef3c7" stroke="#374151"/><text x="180" y="200" text-anchor="middle" font-size="16" font-weight="bold">Bb</text>
-<rect x="220" y="170" width="80" height="50" fill="#fecaca" stroke="#374151"/><text x="260" y="200" text-anchor="middle" font-size="16" font-weight="bold">bb</text>
-<!-- Results -->
-<text x="500" y="85" font-size="12" font-weight="bold" fill="#1a1a2e">Genotypic ratio:</text>
-<text x="500" y="105" font-size="12" fill="#1a1a2e">1 BB : 2 Bb : 1 bb</text>
-<text x="500" y="145" font-size="12" font-weight="bold" fill="#1a1a2e">Phenotypic ratio:</text>
-<text x="500" y="165" font-size="12" fill="#1a1a2e">3 dominant : 1 recessive</text>
-<text x="500" y="205" font-size="11" fill="#6b7280" font-style="italic">Probability of recessive trait: 25%.</text>
+<p>DNA is found in the nucleus of every eukaryotic cell, organised into chromosomes. Every living organism uses DNA (with the exception of some viruses that use RNA). The molecular structure of DNA was worked out in 1953 by James Watson and Francis Crick, using X-ray diffraction images produced by Rosalind Franklin and Maurice Wilkins.</p>
+
+<h3>Nucleotides</h3>
+
+<p>Each nucleotide has three parts:</p>
+<ul>
+    <li>A <strong>sugar</strong> (deoxyribose)</li>
+    <li>A <strong>phosphate group</strong></li>
+    <li>A <strong>base</strong> &mdash; one of four: Adenine (A), Thymine (T), Cytosine (C), Guanine (G)</li>
+</ul>
+
+<p>The sugars and phosphates link alternately to form the <strong>backbone</strong> of each strand. The bases stick out sideways from the backbone and pair up with bases on the opposite strand.</p>
+
+<h3>Complementary Base Pairing</h3>
+
+<p>The two strands are held together by <strong>hydrogen bonds</strong> between specific base pairs:</p>
+
+<table>
+    <tr><th>Base</th><th>Pairs with</th></tr>
+    <tr><td>Adenine (A)</td><td>Thymine (T)</td></tr>
+    <tr><td>Cytosine (C)</td><td>Guanine (G)</td></tr>
+</table>
+
+<p>A pairs only with T; C pairs only with G. This means if you know the sequence of one strand, you automatically know the other. For example, if one strand reads <code>ATTGCA</code>, the complementary strand must read <code>TAACGT</code>.</p>
+
+<div class="exam-tip">Remember the pairing with <strong>"Apples in the Tree, Cars in the Garage"</strong> &mdash; A-T and C-G. The pairs are <em>complementary</em>, not identical.</div>
+
+<!-- DNA Structure SVG -->
+<svg viewBox="0 0 640 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+  <text x="320" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">DNA Structure &mdash; Double Helix</text>
+
+  <!-- Left helix backbone -->
+  <path d="M 180 55 Q 120 95, 180 135 Q 240 175, 180 215 Q 120 255, 180 295 Q 240 335, 180 375 Q 220 395, 180 415"
+        fill="none" stroke="#2563eb" stroke-width="5"/>
+
+  <!-- Right helix backbone -->
+  <path d="M 280 55 Q 340 95, 280 135 Q 220 175, 280 215 Q 340 255, 280 295 Q 220 335, 280 375 Q 240 395, 280 415"
+        fill="none" stroke="#dc2626" stroke-width="5"/>
+
+  <!-- Rungs (base pairs) -->
+  <g font-size="11" font-weight="bold" text-anchor="middle">
+    <!-- A-T pair -->
+    <rect x="200" y="78" width="30" height="14" fill="#16a34a"/>
+    <rect x="230" y="78" width="30" height="14" fill="#f59e0b"/>
+    <text x="215" y="89" fill="#fff">A</text>
+    <text x="245" y="89" fill="#fff">T</text>
+
+    <!-- T-A pair -->
+    <rect x="200" y="128" width="30" height="14" fill="#f59e0b"/>
+    <rect x="230" y="128" width="30" height="14" fill="#16a34a"/>
+    <text x="215" y="139" fill="#fff">T</text>
+    <text x="245" y="139" fill="#fff">A</text>
+
+    <!-- C-G pair -->
+    <rect x="200" y="178" width="30" height="14" fill="#7c3aed"/>
+    <rect x="230" y="178" width="30" height="14" fill="#db2777"/>
+    <text x="215" y="189" fill="#fff">C</text>
+    <text x="245" y="189" fill="#fff">G</text>
+
+    <!-- G-C pair -->
+    <rect x="200" y="228" width="30" height="14" fill="#db2777"/>
+    <rect x="230" y="228" width="30" height="14" fill="#7c3aed"/>
+    <text x="215" y="239" fill="#fff">G</text>
+    <text x="245" y="239" fill="#fff">C</text>
+
+    <!-- A-T pair -->
+    <rect x="200" y="278" width="30" height="14" fill="#16a34a"/>
+    <rect x="230" y="278" width="30" height="14" fill="#f59e0b"/>
+    <text x="215" y="289" fill="#fff">A</text>
+    <text x="245" y="289" fill="#fff">T</text>
+
+    <!-- C-G pair -->
+    <rect x="200" y="328" width="30" height="14" fill="#7c3aed"/>
+    <rect x="230" y="328" width="30" height="14" fill="#db2777"/>
+    <text x="215" y="339" fill="#fff">C</text>
+    <text x="245" y="339" fill="#fff">G</text>
+
+    <!-- T-A pair -->
+    <rect x="200" y="378" width="30" height="14" fill="#f59e0b"/>
+    <rect x="230" y="378" width="30" height="14" fill="#16a34a"/>
+    <text x="215" y="389" fill="#fff">T</text>
+    <text x="245" y="389" fill="#fff">A</text>
+  </g>
+
+  <!-- Labels -->
+  <line x1="175" y1="55" x2="80" y2="55" stroke="#374151" stroke-width="1"/>
+  <text x="15" y="60" font-size="11" fill="#1f2937">Sugar-phosphate</text>
+  <text x="15" y="73" font-size="11" fill="#1f2937">backbone (strand 1)</text>
+
+  <line x1="285" y1="55" x2="430" y2="55" stroke="#374151" stroke-width="1"/>
+  <text x="438" y="60" font-size="11" fill="#1f2937">Sugar-phosphate</text>
+  <text x="438" y="73" font-size="11" fill="#1f2937">backbone (strand 2)</text>
+
+  <line x1="260" y1="185" x2="430" y2="215" stroke="#374151" stroke-width="1"/>
+  <text x="438" y="215" font-size="11" fill="#1f2937">Base pair</text>
+  <text x="438" y="228" font-size="11" fill="#1f2937">(held by H-bonds)</text>
+
+  <line x1="260" y1="335" x2="430" y2="360" stroke="#374151" stroke-width="1"/>
+  <text x="438" y="360" font-size="11" fill="#1f2937">C always pairs with G</text>
+
+  <line x1="200" y1="85" x2="60" y2="120" stroke="#374151" stroke-width="1"/>
+  <text x="15" y="125" font-size="11" fill="#1f2937">A always pairs with T</text>
+
+  <!-- Bottom key -->
+  <text x="320" y="440" text-anchor="middle" font-size="11" fill="#6b7280">Bases: A = Adenine &nbsp; T = Thymine &nbsp; C = Cytosine &nbsp; G = Guanine</text>
 </svg>
 
-<h2>3.2.3 Sex determination</h2>
-<p>Males are <strong>XY</strong>, females <strong>XX</strong>. Mother gives X; father gives X or Y. Equal 50:50 chance of either sex.</p>
+<h3>Chromosomes, Genes and DNA</h3>
 
-<h2>3.2.4 Mutation</h2>
-<p>A random change in the DNA base sequence. Can be:</p>
-<ul><li>Neutral (no effect) — most mutations</li><li>Harmful (some)</li><li>Occasionally beneficial — raw material of evolution.</li></ul>
-<p>Rate increased by <strong>mutagens</strong>: ionising radiation, UV light, chemicals (tar, mustard gas).</p>
+<p>DNA is very long &mdash; if unwound, one human cell contains about 2 metres of DNA. It is coiled up tightly around proteins (histones) to form <strong>chromosomes</strong>.</p>
 
-<h2>3.2.5 Evolution by natural selection</h2>
-<ol><li>Variation exists in population (mutation + sexual reproduction).</li>
-<li>Too many offspring — competition.</li>
-<li>Best-adapted individuals survive to reproduce.</li>
-<li>They pass on advantageous alleles.</li>
-<li>Over generations, allele frequency shifts — evolution.</li></ol>
+<ul>
+    <li>A <strong>chromosome</strong> is a single long molecule of DNA wrapped around proteins.</li>
+    <li>A <strong>gene</strong> is a section of DNA on a chromosome that codes for a particular protein.</li>
+    <li>An <strong>allele</strong> is a different version of the same gene (e.g. the gene for eye colour has alleles for brown, blue, green).</li>
+</ul>
 
-<div class="exam-tip">Antibiotic resistance in bacteria is a classic example. Random mutation gives a resistance allele; antibiotic kills non-resistant; resistant survive and reproduce → allele becomes common. <em>Never</em> say bacteria "try" or "want" to become resistant.</div>
+<h2>3. The Genome</h2>
+<div class="definition">
+    The <strong>genome</strong> of an organism is the entire set of its genetic material &mdash; all of its DNA.<br>
+    A <strong>gene</strong> is a section of DNA that codes for a specific protein (or sequence of amino acids).
+</div>
 
-<h2>3.2.6 Variation</h2>
-<ul><li><strong>Continuous</strong> — many genes + environment, e.g. height, mass. Normal distribution curve.</li>
-<li><strong>Discontinuous</strong> — single gene, distinct categories, e.g. blood group, tongue rolling. Bar chart.</li></ul>
+<p>The human genome is about <strong>3.2 billion base pairs</strong> long, organised onto 23 pairs of chromosomes, and contains roughly <strong>20,000 genes</strong>. Most of the DNA does not code for proteins &mdash; these non-coding regions regulate when genes are switched on or off.</p>
 
-<h2>3.2.7 Codominance, Polygenic Inheritance and Protein Synthesis</h2>
+<h3>The Human Genome Project</h3>
+
+<p>The Human Genome Project (1990&ndash;2003) was an international research project that sequenced all 3.2 billion base pairs of the human genome. It has had far-reaching consequences for medicine and biology.</p>
+
+<h3>Benefits of Understanding the Human Genome</h3>
+
+<table>
+    <tr><th>Benefit</th><th>Description</th></tr>
+    <tr><td>Searching for genes linked to disease</td><td>Scientists can identify genes that increase the risk of conditions like breast cancer (BRCA1/BRCA2), cystic fibrosis, sickle-cell anaemia.</td></tr>
+    <tr><td>Understanding inherited disorders</td><td>Knowing which mutations cause a disorder makes it easier to diagnose, predict and potentially treat it.</td></tr>
+    <tr><td>Tracing human migration patterns</td><td>Comparing genomes reveals how populations have moved and mixed across the world over thousands of years.</td></tr>
+    <tr><td>Personalised medicine</td><td>Drugs and doses can be tailored to a patient's genotype for better effectiveness and fewer side effects.</td></tr>
+    <tr><td>Developing new treatments</td><td>Targeted drugs (e.g. for specific cancers) and gene therapy are based on detailed knowledge of gene function.</td></tr>
+</table>
+
+<div class="exam-tip">Be able to state BOTH that the genome is the complete set of DNA AND that a gene is a section of DNA coding for a protein. Questions often mix the two definitions.</div>
+
+<h2>4. Protein synthesis</h2>
+<p>DNA is a <strong>polymer</strong> of repeating units called <strong>nucleotides</strong>. Each nucleotide has a sugar, a phosphate group and one of four bases: <strong>A, C, G or T</strong>. The sugar and phosphate groups alternate to form the backbone.</p>
+
+<p>A sequence of <strong>three bases</strong> is the code for one amino acid. The order of the bases controls the order of the amino acids in a protein.</p>
+
+<p>In the complementary strands a C is always linked to a G on the opposite strand, and a T to an A (Higher).</p>
+
+<h3>Making Proteins (Higher)</h3>
+
+<ol>
+    <li>The code of a gene is copied to make a template (mRNA) in the nucleus.</li>
+    <li>The template leaves the nucleus and joins a <strong>ribosome</strong> in the cytoplasm.</li>
+    <li>Carrier molecules bring specific amino acids in the correct order.</li>
+    <li>When the chain is complete it folds into a unique shape. This shape lets the protein work as an <strong>enzyme</strong>, a <strong>hormone</strong> or a <strong>structural protein</strong> such as collagen.</li>
+</ol>
+
+<h3>Mutations (Higher)</h3>
+
+<p>Mutations happen all the time. Most do not change the protein, or change it only slightly. A few code for a protein with a different shape: an enzyme's substrate may no longer fit, or a structural protein may lose its strength. Not all parts of DNA code for proteins. <strong>Non-coding</strong> parts can switch genes on and off, so changes there may affect how genes are expressed.</p>
+
+<h2>5. Genotype and Phenotype</h2>
+<div class="definition">
+    <strong>Genotype</strong> = the combination of alleles an organism has for a gene (e.g. BB, Bb, bb).<br>
+    <strong>Phenotype</strong> = the observable physical characteristic produced by the genotype (e.g. brown eyes, blue eyes).
+</div>
+
+<h3>Key Vocabulary</h3>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th></tr>
+    <tr><td><strong>Allele</strong></td><td>A version of a gene. Humans have two alleles for each gene &mdash; one on each chromosome of a pair.</td></tr>
+    <tr><td><strong>Homozygous</strong></td><td>The two alleles are <em>the same</em>, e.g. BB or bb.</td></tr>
+    <tr><td><strong>Heterozygous</strong></td><td>The two alleles are <em>different</em>, e.g. Bb.</td></tr>
+    <tr><td><strong>Dominant</strong></td><td>An allele that is always expressed if present. Shown with a <strong>capital letter</strong> (B).</td></tr>
+    <tr><td><strong>Recessive</strong></td><td>An allele that is only expressed if the organism has two copies of it (homozygous). Shown with a <strong>lowercase letter</strong> (b).</td></tr>
+</table>
+
+<p>For a gene with a dominant allele B and a recessive allele b:</p>
+<ul>
+    <li><code>BB</code> &mdash; homozygous dominant &mdash; phenotype: dominant trait</li>
+    <li><code>Bb</code> &mdash; heterozygous &mdash; phenotype: dominant trait (the B masks the b)</li>
+    <li><code>bb</code> &mdash; homozygous recessive &mdash; phenotype: recessive trait</li>
+</ul>
+
+<div class="exam-tip">Always use the <em>same letter</em> for both alleles of a gene, with capital = dominant and lowercase = recessive. Using B and b (not B and n) makes it clear they are two alleles of the same gene.</div>
+
+<h2>6. Monohybrid Inheritance and Punnett Squares</h2>
+<div class="definition">
+    <strong>Monohybrid inheritance</strong> is the inheritance of a single characteristic controlled by one gene.<br>
+    A <strong>Punnett square</strong> is a diagram used to predict the possible offspring of a genetic cross.
+</div>
+
+<p>To build a Punnett square:</p>
+<ol>
+    <li>Write the possible gametes of one parent along the top.</li>
+    <li>Write the possible gametes of the other parent down the side.</li>
+    <li>Combine the row and column alleles in each box to give the possible offspring genotypes.</li>
+    <li>Work out the phenotype ratio from the offspring.</li>
+</ol>
+
+<h3>Example 1: BB &times; bb (Homozygous Dominant &times; Homozygous Recessive)</h3>
+
+<p>A homozygous brown-eyed parent (BB) crosses with a homozygous blue-eyed parent (bb). B = brown (dominant), b = blue (recessive).</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">B</th><th class="parent">B</th></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">Bb</td></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">Bb</td></tr>
+</table>
+
+<p><strong>Results:</strong> 100% Bb (heterozygous). All offspring have brown eyes but carry the blue allele. Phenotype ratio: <strong>all brown eyes (4:0)</strong>.</p>
+
+<h3>Example 2: Bb &times; Bb (Heterozygous &times; Heterozygous)</h3>
+
+<p>Two brown-eyed parents who both carry the blue allele.</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">B</th><th class="parent">b</th></tr>
+    <tr><th class="parent">B</th><td class="offspring">BB</td><td class="offspring">Bb</td></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">bb</td></tr>
+</table>
+
+<p><strong>Results:</strong> 1 BB : 2 Bb : 1 bb. Phenotype ratio: <strong>3 brown : 1 blue</strong>. There is a 25% (1 in 4) chance of a blue-eyed child.</p>
+
+<h3>Example 3: Bb &times; bb (Heterozygous &times; Homozygous Recessive &mdash; "Test Cross")</h3>
+
+<p>A brown-eyed carrier parent crosses with a blue-eyed parent.</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">B</th><th class="parent">b</th></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">bb</td></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">bb</td></tr>
+</table>
+
+<p><strong>Results:</strong> 2 Bb : 2 bb. Phenotype ratio: <strong>1 brown : 1 blue</strong>. There is a 50% chance of a blue-eyed child.</p>
+
+<h3>Example 4: BB &times; Bb</h3>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">B</th><th class="parent">B</th></tr>
+    <tr><th class="parent">B</th><td class="offspring">BB</td><td class="offspring">BB</td></tr>
+    <tr><th class="parent">b</th><td class="offspring">Bb</td><td class="offspring">Bb</td></tr>
+</table>
+
+<p><strong>Results:</strong> 2 BB : 2 Bb. Phenotype ratio: <strong>all brown eyes</strong>. No blue-eyed offspring possible.</p>
+
+<div class="exam-tip">Always <strong>state the phenotype ratio</strong> after doing the Punnett square &mdash; a common mistake is just listing genotypes. If the question asks for probability, express it as a percentage or fraction (e.g. 25%, 1/4).</div>
+
+<h2>7. Codominance, Polygenic Inheritance and Protein Synthesis</h2>
 <p><strong>Codominance</strong> means that two alleles both show in the phenotype, such as blood group AB.</p>
 <p><strong>Polygenic</strong> inheritance means that a characteristic is controlled by many genes. Most human features, such as height and skin colour, are polygenic and show a range.</p>
-<h3>Protein synthesis (Biology only, Paper 2)</h3>
+<h3>Protein synthesis</h3>
 <ul>
   <li><strong>Transcription</strong> takes place in the nucleus. The two DNA strands separate, and RNA nucleotides line up against one strand (A with U, T with A, C with G) to make mRNA.</li>
   <li>mRNA leaves through a nuclear pore and joins a ribosome.</li>
@@ -88,5 +332,660 @@
   <li>tRNA molecules with matching <strong>anticodons</strong> bring amino acids, which join to make a protein.</li>
 </ul>
 <p>A mutation changes the base sequence. It may change an amino acid and so the shape of a protein, but many mutations have no effect because several codons code for the same amino acid.</p>
+
+<h2>8. Pedigree Diagrams</h2>
+<div class="definition">
+    A <strong>pedigree diagram</strong> is a family tree that shows how a genetic trait is inherited across generations.
+</div>
+
+<h3>Conventions</h3>
+
+<ul>
+    <li><strong>Circles</strong> = female; <strong>squares</strong> = male</li>
+    <li><strong>Shaded</strong> = affected (has the trait/disorder); <strong>unshaded</strong> = unaffected</li>
+    <li>A horizontal line between two people = a mating/couple</li>
+    <li>A vertical line going down = children of that couple</li>
+    <li>Half-shaded = known carrier (heterozygous for a recessive disorder)</li>
+</ul>
+
+<!-- Pedigree SVG -->
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+  <text x="320" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Pedigree Diagram &mdash; Cystic Fibrosis (Recessive Inheritance)</text>
+
+  <!-- Generation I -->
+  <text x="30" y="70" font-size="12" font-weight="bold" fill="#1f2937">I</text>
+  <rect x="200" y="55" width="30" height="30" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="215" y="100" text-anchor="middle" font-size="10" fill="#1f2937">Ff</text>
+  <line x1="230" y1="70" x2="310" y2="70" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="325" cy="70" r="15" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="325" y="100" text-anchor="middle" font-size="10" fill="#1f2937">Ff</text>
+
+  <!-- Drop to generation II -->
+  <line x1="270" y1="70" x2="270" y2="115" stroke="#1f2937" stroke-width="2"/>
+  <line x1="160" y1="115" x2="430" y2="115" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Generation II (four children) -->
+  <text x="30" y="160" font-size="12" font-weight="bold" fill="#1f2937">II</text>
+
+  <line x1="160" y1="115" x2="160" y2="145" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="160" cy="160" r="15" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="160" y="190" text-anchor="middle" font-size="10" fill="#1f2937">FF or Ff</text>
+
+  <line x1="250" y1="115" x2="250" y2="145" stroke="#1f2937" stroke-width="2"/>
+  <rect x="235" y="145" width="30" height="30" fill="#1f2937" stroke="#1f2937" stroke-width="2"/>
+  <text x="250" y="190" text-anchor="middle" font-size="10" fill="#1f2937">ff (affected)</text>
+
+  <line x1="340" y1="115" x2="340" y2="145" stroke="#1f2937" stroke-width="2"/>
+  <rect x="325" y="145" width="30" height="30" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="340" y="190" text-anchor="middle" font-size="10" fill="#1f2937">Ff (carrier)</text>
+
+  <line x1="430" y1="115" x2="430" y2="145" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="430" cy="160" r="15" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="430" y="190" text-anchor="middle" font-size="10" fill="#1f2937">Ff</text>
+
+  <!-- II-3 partners with someone outside family -->
+  <line x1="355" y1="160" x2="420" y2="160" stroke="#1f2937" stroke-width="0"/>
+  <line x1="445" y1="160" x2="510" y2="160" stroke="#1f2937" stroke-width="2"/>
+  <rect x="510" y="145" width="30" height="30" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="525" y="190" text-anchor="middle" font-size="10" fill="#1f2937">FF (unaffected)</text>
+
+  <!-- Drop to gen III -->
+  <line x1="480" y1="160" x2="480" y2="215" stroke="#1f2937" stroke-width="2"/>
+  <line x1="430" y1="215" x2="530" y2="215" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Gen III -->
+  <text x="30" y="260" font-size="12" font-weight="bold" fill="#1f2937">III</text>
+  <line x1="430" y1="215" x2="430" y2="245" stroke="#1f2937" stroke-width="2"/>
+  <rect x="415" y="245" width="30" height="30" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="430" y="290" text-anchor="middle" font-size="10" fill="#1f2937">FF or Ff</text>
+
+  <line x1="530" y1="215" x2="530" y2="245" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="530" cy="260" r="15" fill="#fff" stroke="#1f2937" stroke-width="2"/>
+  <text x="530" y="290" text-anchor="middle" font-size="10" fill="#1f2937">FF or Ff</text>
+
+  <!-- Key -->
+  <rect x="40" y="310" width="18" height="18" fill="#fff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="65" y="324" font-size="11" fill="#1f2937">Male unaffected</text>
+
+  <rect x="180" y="310" width="18" height="18" fill="#1f2937" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="205" y="324" font-size="11" fill="#1f2937">Male affected</text>
+
+  <circle cx="325" cy="319" r="9" fill="#fff" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="340" y="324" font-size="11" fill="#1f2937">Female unaffected</text>
+
+  <circle cx="475" cy="319" r="9" fill="#1f2937" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="490" y="324" font-size="11" fill="#1f2937">Female affected</text>
+</svg>
+
+<h3>Interpreting a Pedigree</h3>
+
+<p>Key things to check when deducing the inheritance pattern of a trait:</p>
+<ul>
+    <li><strong>Does it skip generations?</strong> If yes, it is likely <strong>recessive</strong> (carriers pass it on invisibly).</li>
+    <li><strong>Do two unaffected parents have an affected child?</strong> The trait must be <strong>recessive</strong> (both parents are heterozygous carriers).</li>
+    <li><strong>Does every affected person have an affected parent?</strong> Likely <strong>dominant</strong>.</li>
+    <li><strong>Is it mostly males?</strong> Might be <strong>X-linked</strong> recessive (e.g. red-green colour blindness, haemophilia).</li>
+</ul>
+
+<div class="exam-tip">If two unaffected parents produce an affected child, the disorder must be <strong>recessive</strong>. Both parents must be heterozygous carriers (Aa &times; Aa).</div>
+
+<h2>9. Probability of Inheritance</h2>
+<p>Punnett squares give the <em>probability</em> of each genotype and phenotype occurring in the offspring. They do not guarantee exact numbers &mdash; these are predictions.</p>
+
+<h3>Common Ratios</h3>
+
+<table>
+    <tr><th>Cross</th><th>Genotype ratio</th><th>Phenotype ratio</th><th>Probability of recessive</th></tr>
+    <tr><td>BB &times; bb</td><td>All Bb</td><td>All dominant</td><td>0%</td></tr>
+    <tr><td>Bb &times; Bb</td><td>1 BB : 2 Bb : 1 bb</td><td>3 : 1 (dominant : recessive)</td><td>25% (1 in 4)</td></tr>
+    <tr><td>Bb &times; bb</td><td>1 Bb : 1 bb</td><td>1 : 1</td><td>50% (1 in 2)</td></tr>
+    <tr><td>BB &times; BB</td><td>All BB</td><td>All dominant</td><td>0%</td></tr>
+    <tr><td>bb &times; bb</td><td>All bb</td><td>All recessive</td><td>100%</td></tr>
+</table>
+
+<h3>Worked Example: Cystic Fibrosis</h3>
+
+<p>Cystic fibrosis is caused by a recessive allele (f). Both parents are heterozygous carriers (Ff). What is the probability that their child will have cystic fibrosis?</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">F</th><th class="parent">f</th></tr>
+    <tr><th class="parent">F</th><td class="offspring">FF</td><td class="offspring">Ff</td></tr>
+    <tr><th class="parent">f</th><td class="offspring">Ff</td><td class="offspring">ff</td></tr>
+</table>
+
+<p>Genotypes: 1 FF : 2 Ff : 1 ff. Only ff individuals have CF.</p>
+<ul>
+    <li>Probability of unaffected (FF or Ff): <strong>3/4 = 75%</strong></li>
+    <li>Probability of carrier (Ff): <strong>2/4 = 50%</strong></li>
+    <li>Probability of having CF (ff): <strong>1/4 = 25%</strong></li>
+</ul>
+
+<h3>Worked Example: Polydactyly</h3>
+
+<p>Polydactyly (extra fingers/toes) is caused by a dominant allele (P). If one parent is heterozygous (Pp) and the other is unaffected (pp), what is the probability their child has polydactyly?</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">P</th><th class="parent">p</th></tr>
+    <tr><th class="parent">p</th><td class="offspring">Pp</td><td class="offspring">pp</td></tr>
+    <tr><th class="parent">p</th><td class="offspring">Pp</td><td class="offspring">pp</td></tr>
+</table>
+
+<p>Phenotype ratio: 1 polydactyly : 1 unaffected &mdash; <strong>50%</strong> chance of polydactyly.</p>
+
+<div class="exam-tip">Probabilities do NOT guarantee numbers. "25% chance" means <em>each</em> child has a 1 in 4 chance; it does NOT mean exactly 1 in every 4 children will have the disorder. Small families may not match the predicted ratio at all.</div>
+
+<h2>10. Sex Determination in Humans</h2>
+<div class="definition">
+    In humans, sex is determined by the 23rd pair of chromosomes, called the <strong>sex chromosomes</strong>.<br>
+    <strong>XX = female</strong><br>
+    <strong>XY = male</strong>
+</div>
+
+<p>The Y chromosome carries a gene (SRY) that triggers the development of male sex characteristics in the embryo. Without a Y, the default pathway is female. All the other 22 pairs are called <strong>autosomes</strong> and are the same in males and females.</p>
+
+<h3>Sex Inheritance Punnett Square</h3>
+
+<p>Females (XX) can only produce eggs containing X. Males (XY) produce sperm containing <em>either</em> X <em>or</em> Y in roughly equal numbers. The sex of the baby is therefore determined by the father's sperm.</p>
+
+<table class="punnett">
+    <tr><th></th><th class="parent">X</th><th class="parent">Y</th></tr>
+    <tr><th class="parent">X</th><td class="offspring">XX (&female;)</td><td class="offspring">XY (&male;)</td></tr>
+    <tr><th class="parent">X</th><td class="offspring">XX (&female;)</td><td class="offspring">XY (&male;)</td></tr>
+</table>
+
+<p><strong>Results:</strong> 2 XX : 2 XY = <strong>1 female : 1 male</strong>. So there is a 50% chance of a boy and a 50% chance of a girl at each pregnancy.</p>
+
+<div class="exam-tip">The <strong>father determines the sex</strong> of the baby, not the mother &mdash; because he provides either X or Y, while the mother always provides X. Historically this was often misunderstood, sometimes with tragic consequences for women.</div>
+
+<h2>11. The Cell Cycle</h2>
+<div class="definition">
+    The <strong>cell cycle</strong> is the series of stages that a cell passes through each time it divides. It consists of a long growth stage called <strong>interphase</strong>, followed by a short division stage: <strong>mitosis</strong> (nuclear division) and <strong>cytokinesis</strong> (division of the cytoplasm).
+</div>
+
+<p>All body (somatic) cells of multicellular organisms divide by mitosis to produce two genetically identical daughter cells. Before a cell can divide, it must grow, copy all of its DNA, and duplicate its organelles. This preparation happens during interphase, which is much longer than the actual division stages &mdash; a typical human cell spends 90% or more of its life in interphase.</p>
+
+<h3>Stages of the Cell Cycle</h3>
+
+<table>
+    <tr><th>Stage</th><th>What happens</th></tr>
+    <tr><td><strong>G1</strong> (Gap 1)</td><td>The cell grows larger. Organelles such as mitochondria and ribosomes are produced in large numbers. Proteins required for DNA synthesis are made.</td></tr>
+    <tr><td><strong>S</strong> (Synthesis)</td><td>DNA is replicated: each chromosome is copied so that it now consists of two identical strands joined at the centromere (sister chromatids).</td></tr>
+    <tr><td><strong>G2</strong> (Gap 2)</td><td>The cell continues to grow. More organelles are made and proteins needed for cell division (e.g. spindle fibres) are synthesised. The cell checks the DNA for errors.</td></tr>
+    <tr><td><strong>Mitosis</strong></td><td>The nucleus divides. The duplicated chromosomes separate into two identical sets.</td></tr>
+    <tr><td><strong>Cytokinesis</strong></td><td>The cytoplasm splits, forming two new daughter cells, each with a full set of chromosomes and organelles.</td></tr>
+</table>
+
+<!-- Cell cycle diagram -->
+<svg viewBox="0 0 600 414" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="300" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">The Cell Cycle</text>
+  <!-- Outer circle -->
+  <circle cx="300" cy="210" r="150" fill="none" stroke="#374151" stroke-width="2"/>
+  <!-- Arcs for each stage -->
+  <!-- G1: top-right quarter (0 to 90 deg from top) — large -->
+  <path d="M 300 60 A 150 150 0 0 1 450 210" stroke="#60a5fa" stroke-width="28" fill="none"/>
+  <!-- S: right-bottom -->
+  <path d="M 450 210 A 150 150 0 0 1 355 348" stroke="#fbbf24" stroke-width="28" fill="none"/>
+  <!-- G2: bottom -->
+  <path d="M 355 348 A 150 150 0 0 1 245 348" stroke="#34d399" stroke-width="28" fill="none"/>
+  <!-- Mitosis + cytokinesis: left -->
+  <path d="M 245 348 A 150 150 0 0 1 300 60" stroke="#f87171" stroke-width="28" fill="none"/>
+  <!-- Labels -->
+  <text x="400" y="120" font-size="12" fill="#1e3a8a" font-weight="bold">G1 (growth)</text>
+  <text x="405" y="138" font-size="10" fill="#1f2937">cell grows, organelles made</text>
+  <text x="470" y="230" font-size="12" fill="#92400e" font-weight="bold">S phase</text>
+  <text x="470" y="246" font-size="10" fill="#1f2937">DNA replicated</text>
+  <text x="300" y="390" text-anchor="middle" font-size="12" fill="#065f46" font-weight="bold">G2 (growth)</text>
+  <text x="300" y="405" text-anchor="middle" font-size="10" fill="#1f2937">check DNA, more organelles</text>
+  <text x="100" y="230" font-size="12" fill="#991b1b" font-weight="bold">Mitosis + Cytokinesis</text>
+  <text x="100" y="246" font-size="10" fill="#1f2937">nucleus &amp; cell divide</text>
+  <!-- Central label -->
+  <text x="300" y="205" text-anchor="middle" font-size="12" fill="#374151" font-weight="bold">INTERPHASE</text>
+  <text x="300" y="222" text-anchor="middle" font-size="10" fill="#374151">(G1 + S + G2)</text>
+  <!-- Arrows -->
+  <polygon points="300,58 306,70 294,70" fill="#1e3a8a"/>
+</svg>
+
+<div class="exam-tip">Interphase is NOT "resting". It is the most active part of the cycle &mdash; the cell is growing, copying DNA and making organelles. Don't write that cells "rest" between divisions. Use the word <strong>interphase</strong>.</div>
+
+<h2>12. Mitosis</h2>
+<div class="definition">
+    <strong>Mitosis</strong> is a type of cell division in which a parent cell divides to produce <strong>two genetically identical daughter cells</strong>, each with the same number of chromosomes as the parent (diploid in humans &mdash; 46 chromosomes).
+</div>
+
+<p>Mitosis itself has four stages, remembered by the mnemonic <strong>PMAT</strong>: <strong>P</strong>rophase, <strong>M</strong>etaphase, <strong>A</strong>naphase, <strong>T</strong>elophase. After telophase the cytoplasm divides (cytokinesis) to produce the two daughter cells.</p>
+
+<h3>Stages of Mitosis</h3>
+
+<table>
+    <tr><th>Stage</th><th>What happens</th></tr>
+    <tr><td><strong>Prophase</strong></td><td>Chromosomes (already replicated in S phase) condense and become visible as X-shaped structures, each made of two sister chromatids joined at the centromere. The nuclear membrane breaks down. Spindle fibres form from the centrioles at opposite poles of the cell.</td></tr>
+    <tr><td><strong>Metaphase</strong></td><td>Chromosomes line up single file across the centre (equator) of the cell. Spindle fibres attach to each centromere.</td></tr>
+    <tr><td><strong>Anaphase</strong></td><td>Spindle fibres contract, pulling sister chromatids apart. One chromatid from each pair is pulled to each pole of the cell.</td></tr>
+    <tr><td><strong>Telophase</strong></td><td>Chromatids reach the poles and uncoil back into chromatin. A new nuclear membrane forms around each set. The cell now has two identical nuclei.</td></tr>
+    <tr><td><strong>Cytokinesis</strong></td><td>The cytoplasm splits in two. In animal cells the membrane pinches inwards (cleavage furrow); in plant cells a new cell wall forms across the middle (cell plate).</td></tr>
+</table>
+
+<!-- Mitosis stages SVG -->
+<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Stages of Mitosis</text>
+  <!-- Prophase -->
+  <circle cx="80" cy="140" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <path d="M 65 120 L 70 140 L 60 160 L 65 120 M 95 115 L 100 135 L 90 155 L 95 115 M 55 100 L 60 120 L 50 140 L 55 100" stroke="#7f1d1d" stroke-width="2" fill="#7f1d1d"/>
+  <text x="80" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Prophase</text>
+  <text x="80" y="232" text-anchor="middle" font-size="9" fill="#374151">chromosomes condense</text>
+  <!-- Metaphase -->
+  <circle cx="220" cy="140" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <line x1="220" y1="90" x2="220" y2="190" stroke="#6b7280" stroke-width="1" stroke-dasharray="3,3"/>
+  <rect x="212" y="115" width="16" height="6" fill="#7f1d1d"/>
+  <rect x="212" y="135" width="16" height="6" fill="#7f1d1d"/>
+  <rect x="212" y="155" width="16" height="6" fill="#7f1d1d"/>
+  <!-- spindle fibres -->
+  <line x1="170" y1="140" x2="212" y2="118" stroke="#065f46" stroke-width="1"/>
+  <line x1="170" y1="140" x2="212" y2="138" stroke="#065f46" stroke-width="1"/>
+  <line x1="170" y1="140" x2="212" y2="158" stroke="#065f46" stroke-width="1"/>
+  <line x1="270" y1="140" x2="228" y2="118" stroke="#065f46" stroke-width="1"/>
+  <line x1="270" y1="140" x2="228" y2="138" stroke="#065f46" stroke-width="1"/>
+  <line x1="270" y1="140" x2="228" y2="158" stroke="#065f46" stroke-width="1"/>
+  <text x="220" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Metaphase</text>
+  <text x="220" y="232" text-anchor="middle" font-size="9" fill="#374151">line up at equator</text>
+  <!-- Anaphase -->
+  <circle cx="360" cy="140" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <rect x="318" y="118" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="390" y="118" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="318" y="138" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="390" y="138" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="318" y="158" width="12" height="6" fill="#7f1d1d"/>
+  <rect x="390" y="158" width="12" height="6" fill="#7f1d1d"/>
+  <path d="M 340 120 L 325 120 M 380 120 L 395 120" stroke="#374151" stroke-width="1" marker-end="url(#arrA)"/>
+  <defs><marker id="arrA" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#374151"/></marker></defs>
+  <text x="360" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Anaphase</text>
+  <text x="360" y="232" text-anchor="middle" font-size="9" fill="#374151">chromatids pulled apart</text>
+  <!-- Telophase -->
+  <circle cx="500" cy="140" r="55" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <circle cx="475" cy="140" r="18" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <circle cx="525" cy="140" r="18" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <circle cx="470" cy="140" r="3" fill="#7f1d1d"/>
+  <circle cx="480" cy="135" r="3" fill="#7f1d1d"/>
+  <circle cx="475" cy="145" r="3" fill="#7f1d1d"/>
+  <circle cx="520" cy="140" r="3" fill="#7f1d1d"/>
+  <circle cx="530" cy="135" r="3" fill="#7f1d1d"/>
+  <circle cx="525" cy="145" r="3" fill="#7f1d1d"/>
+  <text x="500" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Telophase</text>
+  <text x="500" y="232" text-anchor="middle" font-size="9" fill="#374151">new nuclei form</text>
+  <!-- Cytokinesis -->
+  <ellipse cx="640" cy="140" rx="35" ry="25" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <ellipse cx="640" cy="140" rx="8" ry="25" fill="#fef3c7" stroke="#fef3c7" stroke-width="0"/>
+  <circle cx="618" cy="140" r="10" fill="none" stroke="#991b1b" stroke-width="1.5"/>
+  <circle cx="662" cy="140" r="10" fill="none" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="640" y="215" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Cytokinesis</text>
+  <text x="640" y="232" text-anchor="middle" font-size="9" fill="#374151">cytoplasm divides</text>
+</svg>
+
+<div class="exam-tip">A common exam question is to identify a mitosis stage from a diagram. Key clues: chromosomes lined up in the <strong>middle</strong> = metaphase. Chromatids being pulled to opposite <strong>poles</strong> = anaphase. Two nuclei forming = telophase. Learn these visual markers.</div>
+
+<h2>13. Meiosis</h2>
+<div class="definition">
+    <strong>Meiosis</strong> is a type of cell division that produces <strong>four genetically different haploid gametes</strong> from one diploid parent cell. It involves <strong>two rounds of division</strong> following a single round of DNA replication.
+</div>
+
+<p>Meiosis only happens in the reproductive organs (testes, ovaries, anthers, ovaries of a plant). It is essential for sexual reproduction because it halves the chromosome number and shuffles the genetic material, so that fertilisation can restore the diploid number and produce a unique individual.</p>
+
+<h3>Overview of the Stages</h3>
+
+<p>Before meiosis begins, the DNA is replicated during interphase, so every chromosome is copied into two identical sister chromatids (as in mitosis). Then two divisions follow:</p>
+
+<ol>
+    <li><strong>Meiosis I</strong> &mdash; homologous chromosomes (one from mum, one from dad) pair up and then separate. This halves the chromosome number (diploid &rarr; haploid). Crossing over occurs between pairs, swapping sections of DNA.</li>
+    <li><strong>Meiosis II</strong> &mdash; the sister chromatids are separated (like mitosis). This produces four haploid daughter cells.</li>
+</ol>
+
+<h3>Why Meiosis Creates Genetic Variation</h3>
+
+<ul>
+    <li><strong>Independent assortment</strong> &mdash; homologous pairs line up randomly, so each gamete gets a random mixture of maternal and paternal chromosomes.</li>
+    <li><strong>Crossing over</strong> &mdash; at the start of meiosis I, chromatids of homologous pairs swap sections of DNA, creating new combinations of alleles.</li>
+    <li><strong>Random fertilisation</strong> &mdash; any sperm can fertilise any egg, adding a further layer of variation.</li>
+</ul>
+
+<!-- Mitosis vs Meiosis SVG -->
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#166534">Mitosis vs Meiosis</text>
+
+  <!-- Titles -->
+  <text x="180" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">MITOSIS</text>
+  <text x="540" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">MEIOSIS</text>
+
+  <!-- Parent cell (mitosis) -->
+  <circle cx="180" cy="100" r="32" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+  <line x1="170" y1="92" x2="170" y2="108" stroke="#dc2626" stroke-width="3"/>
+  <line x1="190" y1="92" x2="190" y2="108" stroke="#2563eb" stroke-width="3"/>
+  <text x="180" y="150" text-anchor="middle" font-size="11" fill="#1f2937">Diploid parent (2n)</text>
+
+  <!-- Arrow -->
+  <path d="M 180 160 L 180 195" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="195" y="180" font-size="10" fill="#6b7280">1 division</text>
+
+  <!-- Daughter cells (mitosis) -->
+  <circle cx="140" cy="230" r="22" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="134" y1="225" x2="134" y2="235" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="146" y1="225" x2="146" y2="235" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="220" cy="230" r="22" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="214" y1="225" x2="214" y2="235" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="226" y1="225" x2="226" y2="235" stroke="#2563eb" stroke-width="2.5"/>
+
+  <text x="180" y="275" text-anchor="middle" font-size="11" fill="#1f2937">2 identical diploid cells (2n)</text>
+  <text x="180" y="292" text-anchor="middle" font-size="10" fill="#6b7280">(growth / repair)</text>
+
+  <!-- Parent cell (meiosis) -->
+  <circle cx="540" cy="100" r="32" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+  <line x1="530" y1="92" x2="530" y2="108" stroke="#dc2626" stroke-width="3"/>
+  <line x1="550" y1="92" x2="550" y2="108" stroke="#2563eb" stroke-width="3"/>
+  <text x="540" y="150" text-anchor="middle" font-size="11" fill="#1f2937">Diploid parent (2n)</text>
+
+  <!-- Arrow to meiosis I -->
+  <path d="M 540 160 L 540 185" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="555" y="178" font-size="10" fill="#6b7280">Meiosis I</text>
+
+  <!-- After meiosis I -->
+  <circle cx="490" cy="215" r="22" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="485" y1="210" x2="485" y2="220" stroke="#dc2626" stroke-width="2.5"/>
+  <circle cx="590" cy="215" r="22" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="587" y1="210" x2="587" y2="220" stroke="#2563eb" stroke-width="2.5"/>
+
+  <!-- Arrow to meiosis II -->
+  <path d="M 490 240 L 470 275" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 590 240 L 610 275" stroke="#374151" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="540" y="265" text-anchor="middle" font-size="10" fill="#6b7280">Meiosis II</text>
+
+  <!-- Four gametes -->
+  <circle cx="450" cy="300" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="446" y1="297" x2="446" y2="304" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="500" cy="300" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="496" y1="297" x2="496" y2="304" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="580" cy="300" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="576" y1="297" x2="576" y2="304" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="630" cy="300" r="18" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+  <line x1="626" y1="297" x2="626" y2="304" stroke="#2563eb" stroke-width="2"/>
+
+  <text x="540" y="345" text-anchor="middle" font-size="11" fill="#1f2937">4 haploid gametes (n)</text>
+  <text x="540" y="362" text-anchor="middle" font-size="10" fill="#6b7280">(all genetically different)</text>
+
+  <!-- Comparison table -->
+  <rect x="60" y="395" width="600" height="105" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="280" y1="395" x2="280" y2="500" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="470" y1="395" x2="470" y2="500" stroke="#d1d5db" stroke-width="1"/>
+  <line x1="60" y1="420" x2="660" y2="420" stroke="#d1d5db" stroke-width="1"/>
+
+  <text x="170" y="413" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Feature</text>
+  <text x="375" y="413" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Mitosis</text>
+  <text x="565" y="413" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Meiosis</text>
+
+  <text x="70" y="440" font-size="11" fill="#1f2937">Divisions</text>
+  <text x="290" y="440" font-size="11" fill="#1f2937">1</text>
+  <text x="480" y="440" font-size="11" fill="#1f2937">2</text>
+  <text x="70" y="458" font-size="11" fill="#1f2937">Daughter cells</text>
+  <text x="290" y="458" font-size="11" fill="#1f2937">2 (diploid)</text>
+  <text x="480" y="458" font-size="11" fill="#1f2937">4 (haploid)</text>
+  <text x="70" y="476" font-size="11" fill="#1f2937">Genetic variation</text>
+  <text x="290" y="476" font-size="11" fill="#1f2937">None (identical)</text>
+  <text x="480" y="476" font-size="11" fill="#1f2937">Yes (all different)</text>
+  <text x="70" y="494" font-size="11" fill="#1f2937">Purpose</text>
+  <text x="290" y="494" font-size="11" fill="#1f2937">Growth, repair</text>
+  <text x="480" y="494" font-size="11" fill="#1f2937">Gamete formation</text>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/>
+    </marker>
+  </defs>
+</svg>
+
+<div class="exam-tip">Remember: meiosis = <strong>m</strong>any cells, <strong>m</strong>ore different. Mitosis = two identical cells. You do NOT need to learn the detailed stages of meiosis (prophase I, metaphase I, etc.) at GCSE &mdash; just the outcome: one diploid cell &rarr; four haploid, genetically different gametes.</div>
+
+<h2>14. Variation</h2>
+<div class="definition">
+    <strong>Variation</strong> is the differences between individuals of the same species. It can be caused by genes, the environment, or a combination of both.
+</div>
+
+<h3>Genetic Variation</h3>
+
+<p>Inherited differences in DNA. Caused by:</p>
+<ul>
+    <li><strong>Mutations</strong> &mdash; random changes in DNA that introduce new alleles.</li>
+    <li><strong>Meiosis</strong> &mdash; independent assortment and crossing over.</li>
+    <li><strong>Sexual reproduction</strong> &mdash; random fertilisation combines alleles from two parents.</li>
+</ul>
+
+<p>Examples of purely genetic characteristics: ABO blood group, earlobe shape (attached or free), natural hair colour, sex.</p>
+
+<h3>Environmental Variation</h3>
+
+<p>Differences caused by the environment &mdash; <strong>not</strong> inherited (usually). Includes:</p>
+<ul>
+    <li>Diet and nutrition (affects growth, body mass)</li>
+    <li>Climate (skin darkens with sun exposure)</li>
+    <li>Lifestyle (exercise, smoking)</li>
+    <li>Disease or accident (scars, amputation)</li>
+    <li>Language spoken / culture / accent</li>
+</ul>
+
+<h3>Both Genetic and Environmental</h3>
+
+<p>Most human characteristics are controlled by a combination of genes AND environment. Examples:</p>
+<ul>
+    <li><strong>Height:</strong> determined by many genes, but also affected by childhood nutrition.</li>
+    <li><strong>Body mass:</strong> genes set a tendency; diet and exercise determine the actual weight.</li>
+    <li><strong>Skin colour:</strong> genes determine base tone; UV exposure affects darkness.</li>
+    <li><strong>Intelligence test scores:</strong> genes and upbringing/education both contribute.</li>
+</ul>
+
+<h3>Continuous vs Discontinuous Variation</h3>
+
+<table>
+    <tr><th>Feature</th><th>Continuous variation</th><th>Discontinuous variation</th></tr>
+    <tr><td>Definition</td><td>Values can take any value in a range</td><td>Values fall into distinct categories</td></tr>
+    <tr><td>Controlled by</td><td>Many genes (polygenic) + environment</td><td>Usually one gene (monogenic), little environmental effect</td></tr>
+    <tr><td>Graph</td><td>Normal distribution curve (bell-shaped)</td><td>Bar chart</td></tr>
+    <tr><td>Examples</td><td>Height, body mass, leaf length, hand span</td><td>Blood group (A, B, AB, O); gender; tongue rolling; earlobes</td></tr>
+</table>
+
+<!-- Normal distribution SVG -->
+<svg viewBox="0 0 665 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:640px;margin:20px auto;display:block;">
+  <text x="320" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Continuous Variation &mdash; Normal Distribution (Student Heights)</text>
+
+  <!-- Axes -->
+  <line x1="80" y1="280" x2="600" y2="280" stroke="#1f2937" stroke-width="2"/>
+  <line x1="80" y1="280" x2="80" y2="60" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Bars -->
+  <rect x="110" y="265" width="40" height="15" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="150" y="240" width="40" height="40" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="190" y="200" width="40" height="80" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="230" y="140" width="40" height="140" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="270" y="85" width="40" height="195" fill="#4ade80" stroke="#166534" stroke-width="1"/>
+  <rect x="310" y="85" width="40" height="195" fill="#4ade80" stroke="#166534" stroke-width="1"/>
+  <rect x="350" y="140" width="40" height="140" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="390" y="200" width="40" height="80" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="430" y="240" width="40" height="40" fill="#86efac" stroke="#166534" stroke-width="1"/>
+  <rect x="470" y="265" width="40" height="15" fill="#86efac" stroke="#166534" stroke-width="1"/>
+
+  <!-- Bell curve overlay -->
+  <path d="M 110 272 Q 140 265, 170 245 Q 200 215, 230 165 Q 260 100, 290 90 Q 320 88, 330 88 Q 360 95, 390 165 Q 420 215, 450 245 Q 480 265, 510 272"
+        fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="4,2"/>
+
+  <!-- X-axis labels -->
+  <text x="130" y="300" text-anchor="middle" font-size="10" fill="#1f2937">140</text>
+  <text x="170" y="300" text-anchor="middle" font-size="10" fill="#1f2937">145</text>
+  <text x="210" y="300" text-anchor="middle" font-size="10" fill="#1f2937">150</text>
+  <text x="250" y="300" text-anchor="middle" font-size="10" fill="#1f2937">155</text>
+  <text x="290" y="300" text-anchor="middle" font-size="10" fill="#1f2937">160</text>
+  <text x="330" y="300" text-anchor="middle" font-size="10" fill="#1f2937">165</text>
+  <text x="370" y="300" text-anchor="middle" font-size="10" fill="#1f2937">170</text>
+  <text x="410" y="300" text-anchor="middle" font-size="10" fill="#1f2937">175</text>
+  <text x="450" y="300" text-anchor="middle" font-size="10" fill="#1f2937">180</text>
+  <text x="490" y="300" text-anchor="middle" font-size="10" fill="#1f2937">185</text>
+
+  <text x="340" y="324" text-anchor="middle" font-size="12" fill="#1f2937">Height (cm)</text>
+
+  <!-- Y-axis label -->
+  <text x="40" y="170" text-anchor="middle" font-size="12" fill="#1f2937" transform="rotate(-90, 40, 170)">Number of students</text>
+
+  <!-- Labels -->
+  <text x="310" y="75" text-anchor="middle" font-size="11" fill="#dc2626" font-weight="bold">Mean / mode</text>
+
+  <line x1="520" y1="155" x2="560" y2="130" stroke="#6b7280" stroke-width="1"/>
+  <text x="560" y="125" font-size="11" fill="#6b7280">Normal distribution</text>
+  <text x="560" y="139" font-size="11" fill="#6b7280">(bell curve)</text>
+</svg>
+
+<div class="exam-tip">If you see a <strong>bell-shaped graph</strong> or data that can take any value in a range, it's continuous variation &mdash; controlled by <em>many</em> genes and affected by environment. If it falls into clear <strong>categories</strong>, it's discontinuous &mdash; usually one gene.</div>
+
+<h2>15. Mutations</h2>
+<div class="definition">
+    A <strong>mutation</strong> is a random change in the base sequence of DNA. Mutations occur continuously in every cell, and they are the ultimate source of all new genetic variation.
+</div>
+
+<h3>Effects of Mutations</h3>
+
+<p>Most mutations have no effect on the phenotype. Some are harmful; a few are beneficial.</p>
+
+<table>
+    <tr><th>Type of effect</th><th>Explanation</th><th>Example</th></tr>
+    <tr><td><strong>Neutral</strong> (most)</td><td>The change is in non-coding DNA or does not alter the protein (silent mutation); phenotype unchanged.</td><td>A base change that codes for the same amino acid (the genetic code is degenerate).</td></tr>
+    <tr><td><strong>Harmful</strong></td><td>The protein produced is faulty or missing; the organism's function is impaired.</td><td>CFTR mutation &rarr; cystic fibrosis; mutation in a proto-oncogene &rarr; cancer.</td></tr>
+    <tr><td><strong>Beneficial</strong> (rare)</td><td>The new protein has an improved function or gives some advantage.</td><td>Lactase persistence in adults; sickle-cell allele confers malaria resistance in heterozygotes.</td></tr>
+</table>
+
+<h3>How Mutations Cause Variation</h3>
+
+<p>A mutation in a gamete can be passed on to offspring, introducing a <strong>new allele</strong> into the population. Natural selection then acts on this new allele: if it improves survival or reproduction, it will become more common over generations. If it is harmful, it will usually be eliminated.</p>
+
+<h3>Causes of Mutations</h3>
+
+<ul>
+    <li>Errors during DNA replication (copying mistakes).</li>
+    <li><strong>Mutagens</strong> &mdash; agents that increase mutation rate, e.g. UV light, X-rays, tobacco smoke, some chemicals.</li>
+</ul>
+
+<h3>Effects on the Phenotype</h3>
+
+<p>A mutation in a gene may:</p>
+<ul>
+    <li>Change a single amino acid in the protein &mdash; may affect protein shape and function.</li>
+    <li>Introduce a stop signal early &mdash; the protein is truncated and non-functional.</li>
+    <li>Shift the reading frame (insertion or deletion) &mdash; most of the protein becomes nonsense.</li>
+    <li>Have no effect (silent mutation or in a non-coding region).</li>
+</ul>
+
+<div class="exam-tip">Key examination phrase: most mutations are <strong>neutral</strong>. A common mistake is to say most mutations are harmful. Only a small proportion have any phenotypic effect at all, and of those, most are harmful but a few are beneficial.</div>
+
+<h3>Mutations in Non-Coding DNA</h3>
+
+<p>Not all DNA codes for proteins. Some non-coding regions control <em>when</em> and <em>how much</em> a gene is expressed. A mutation here can affect the amount of protein made, which can still alter the phenotype &mdash; even without changing the protein itself.</p>
+
+<div class="definition">
+    <strong>Summary of Topic 3:</strong> Sexual reproduction uses meiosis to produce genetically varied haploid gametes. DNA stores information in a double helix; genes code for proteins; the full set is the genome. Alleles determine traits; Punnett squares predict offspring ratios. Sex is determined by X and Y chromosomes. Genetic disorders like cystic fibrosis (recessive) and polydactyly (dominant) can be screened for in embryos &mdash; a technology with both medical benefits and ethical concerns. Variation is continuous or discontinuous, caused by genes, environment, or both. Mutations &mdash; random changes in DNA &mdash; are the source of all new alleles.
+</div>
+
+<h2>16. Darwin's Theory of Evolution by Natural Selection</h2>
+<div class="definition">
+    <strong>Evolution</strong> is the gradual change in the inherited characteristics of a population over many generations, through the process of <strong>natural selection</strong>, which may result in the formation of new species.
+</div>
+
+<p>In 1859, Charles Darwin published <em>On the Origin of Species</em>, presenting the theory of evolution by natural selection. Darwin spent five years sailing on HMS <em>Beagle</em>, observing living things across the globe &mdash; most famously in the Galápagos Islands &mdash; and built up a huge body of evidence. His co-worker <strong>Alfred Russel Wallace</strong> independently reached the same conclusions at the same time; their ideas were first announced together in 1858.</p>
+
+<p>Darwin's theory explains how species change over time using four key observations:</p>
+
+<h3>The Four Steps of Natural Selection</h3>
+
+<ol>
+    <li><strong>Variation</strong> &mdash; individuals within a species show a range of inherited characteristics. This variation comes from random mutations in DNA, and is passed on through alleles.</li>
+    <li><strong>Competition (struggle for existence)</strong> &mdash; more offspring are produced than the environment can support. Individuals compete for limited resources: food, water, mates, space and light.</li>
+    <li><strong>Survival of the fittest</strong> &mdash; individuals whose characteristics are best suited to the environment are more likely to survive and reproduce.</li>
+    <li><strong>Inheritance</strong> &mdash; these successful individuals pass their advantageous alleles to their offspring. Over many generations, the frequency of advantageous alleles in the population increases, and the species changes.</li>
+</ol>
+
+<div class="exam-tip">Natural selection acts on <strong>phenotypes</strong> (what you see), but only <strong>inherited</strong> characteristics can be passed on. A scar from an accident is not inherited, so it cannot evolve. A mutation in a gamete &mdash; a change to DNA &mdash; <em>can</em> be passed on.</div>
+
+<!-- Natural selection flow SVG -->
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">The Four Steps of Natural Selection</text>
+  <g font-size="12" fill="#1a1a2e">
+    <rect x="20" y="60" width="150" height="120" rx="8" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="95" y="85" text-anchor="middle" font-weight="bold">1. Variation</text>
+    <text x="95" y="110" text-anchor="middle">Individuals differ in</text>
+    <text x="95" y="128" text-anchor="middle">inherited traits</text>
+    <text x="95" y="150" text-anchor="middle">(caused by</text>
+    <text x="95" y="168" text-anchor="middle">mutations in DNA)</text>
+    <rect x="195" y="60" width="150" height="120" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+    <text x="270" y="85" text-anchor="middle" font-weight="bold">2. Competition</text>
+    <text x="270" y="110" text-anchor="middle">More offspring than</text>
+    <text x="270" y="128" text-anchor="middle">resources to support</text>
+    <text x="270" y="150" text-anchor="middle">them (food, mates,</text>
+    <text x="270" y="168" text-anchor="middle">space, light)</text>
+    <rect x="370" y="60" width="150" height="120" rx="8" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+    <text x="445" y="85" text-anchor="middle" font-weight="bold">3. Survival</text>
+    <text x="445" y="110" text-anchor="middle">Best-adapted</text>
+    <text x="445" y="128" text-anchor="middle">individuals survive</text>
+    <text x="445" y="150" text-anchor="middle">and reproduce</text>
+    <text x="445" y="168" text-anchor="middle">("fittest")</text>
+    <rect x="545" y="60" width="150" height="120" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+    <text x="620" y="85" text-anchor="middle" font-weight="bold">4. Inheritance</text>
+    <text x="620" y="110" text-anchor="middle">Advantageous</text>
+    <text x="620" y="128" text-anchor="middle">alleles passed on;</text>
+    <text x="620" y="150" text-anchor="middle">population changes</text>
+    <text x="620" y="168" text-anchor="middle">over generations</text>
+    <!-- Arrows -->
+    <path d="M 170 120 L 195 120" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+    <path d="M 345 120 L 370 120" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+    <path d="M 520 120 L 545 120" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  </g>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="360" y="220" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Repeat over many generations &rarr; species changes &rarr; new species may form</text>
+</svg>
+
+<div class="case-study">
+    <strong>Galápagos finches.</strong> Darwin observed 13 species of finch across the Galápagos Islands, all descended from a single ancestor that arrived from South America. On each island, the finches faced different food sources. Finches born with beak shapes best suited to the local food (e.g. large crushing beaks for hard seeds, long slim beaks for insects in bark, short sharp beaks for cactus flowers) were more likely to survive and reproduce. Over thousands of generations, beak variation became fixed in each population, producing distinct species. Modern work by Peter and Rosemary Grant has shown measurable beak-size changes in the medium ground finch during droughts &mdash; evolution happening within a human lifetime.
+</div>
+
+<h3>Speciation</h3>
+
+<p>If two populations of the same species become <strong>isolated</strong> (e.g. separated by a mountain, river, or ocean) and experience different selection pressures, they gradually accumulate different alleles. Eventually the two populations are so different that they can no longer interbreed to produce fertile offspring &mdash; they are now separate <strong>species</strong>.</p>
+
+<h2>17. Antibiotic Resistance &mdash; Evolution in Action</h2>
+<div class="definition">
+    <strong>Antibiotic resistance</strong> is the ability of a bacterium to survive exposure to an antibiotic that would normally kill it. Resistance arises by <strong>mutation</strong> and spreads by <strong>natural selection</strong>.
+</div>
+
+<p>Antibiotics (such as penicillin, methicillin and streptomycin) kill bacteria or stop them reproducing, and have saved millions of lives since the 1940s. Resistance has evolved alarmingly quickly because bacteria reproduce very fast &mdash; a population can double every 20 minutes, so many generations pass in a single day.</p>
+
+<h3>How Resistance Evolves</h3>
+
+<ol>
+    <li>A large population of bacteria contains random <strong>mutations</strong>. By chance, one bacterium has a mutation that makes it resistant to an antibiotic (e.g. it produces an enzyme that breaks down the drug, or changes the shape of the protein the drug targets).</li>
+    <li>When the antibiotic is used, the non-resistant bacteria are killed but the resistant one <strong>survives</strong>.</li>
+    <li>With its competitors gone, the resistant bacterium <strong>reproduces rapidly</strong> by binary fission, passing on the resistance allele to all its offspring.</li>
+    <li>Within days, the whole infection may be resistant &mdash; the antibiotic no longer works.</li>
+</ol>
+
+<div class="case-study">
+    <strong>MRSA (methicillin-resistant <em>Staphylococcus aureus</em>).</strong> <em>S. aureus</em> is a common skin bacterium that can cause serious wound and blood infections. In hospitals, the heavy use of the antibiotic methicillin killed off non-resistant strains &mdash; but strains with a mutated <em>mecA</em> gene (which produces a penicillin-binding protein the antibiotic cannot bind to) survived and multiplied. MRSA now causes tens of thousands of hospital deaths worldwide each year and must be treated with rarer last-line antibiotics such as vancomycin. Some strains have now developed resistance to vancomycin too (VRSA).
+</div>
+
+<h3>Slowing the Spread of Resistance</h3>
+
+<ul>
+    <li>Doctors avoid prescribing antibiotics for viral infections (antibiotics don't work on viruses anyway).</li>
+    <li>Patients must complete the full course even if they feel better, so no partly-treated bacteria are left alive.</li>
+    <li>Antibiotic use in agriculture (healthy farm animals) is being restricted.</li>
+    <li>Pharmaceutical companies are investing in developing new antibiotics &mdash; but it takes 10+ years and is often not profitable.</li>
+    <li>Hospitals enforce strict hand-washing and isolation procedures.</li>
+</ul>
+
+<div class="exam-tip">Key language: antibiotics do <strong>not</strong> "cause" resistance. Mutations happen randomly, independently of the antibiotic. The antibiotic <strong>selects for</strong> already-resistant bacteria by killing the rest. Be careful never to write "the bacteria developed resistance because of the antibiotic" &mdash; this is the Lamarckian mistake.</div>
 
 </div></body></html>

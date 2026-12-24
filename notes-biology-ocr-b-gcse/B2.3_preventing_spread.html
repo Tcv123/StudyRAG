@@ -5,28 +5,48 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
 .container { max-width: 820px; margin: 0 auto; }
-h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
 .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
 p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-strong { color: #1a1a2e; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
 th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-th { background: #ecfdf5; color: #14532d; font-weight: 600; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
 tr:nth-child(even) { background: #f9fafb; }
-.definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -35,7 +55,63 @@ tr:nth-child(even) { background: #f9fafb; }
 <h1>B2.3 How can we prevent the spread of infections?</h1>
 <p class="spec-ref">OCR B GCSE Biology (J257) Twenty First Century Science — Topic B2: Keeping healthy</p>
 
-<h2>1. Public-health measures</h2>
+<h2>1. Communicable (Infectious) Diseases</h2>
+<div class="definition">
+    A <strong>pathogen</strong> is a microorganism that causes infectious disease. Pathogens may infect <strong>plants or animals</strong>. The four types are <strong>viruses, bacteria, protists and fungi</strong>.
+</div>
+
+<div class="definition">
+    A <strong>communicable disease</strong> is a disease that can be <strong>passed from one organism to another</strong>. A non-communicable disease, such as coronary heart disease, cannot be passed on.
+</div>
+
+<h3>How Pathogens Make Us Ill</h3>
+<p>Once inside the body, bacteria and viruses can reproduce rapidly. They cause illness in different ways:</p>
+
+<table>
+    <tr><th>Feature</th><th>Bacteria</th><th>Viruses</th></tr>
+    <tr><td><strong>Size</strong></td><td>Small cells, about 1 &mu;m long (much smaller than animal cells)</td><td>Much smaller than bacteria. They are not cells</td></tr>
+    <tr><td><strong>Where they reproduce</strong></td><td>In the body, often outside our cells</td><td>Only <strong>inside living cells</strong></td></tr>
+    <tr><td><strong>How they cause illness</strong></td><td>They may produce <strong>poisons (toxins)</strong> that damage tissues and make us feel ill</td><td>They reproduce inside cells, which <strong>damages the cells</strong></td></tr>
+    <tr><td><strong>Killed by antibiotics?</strong></td><td>Yes, unless they are resistant</td><td>No</td></tr>
+</table>
+
+<!-- Diagram 1: bacteria v virus -->
+<svg viewBox="0 0 720 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:12px 0 20px;" role="img" aria-label="Bacteria release toxins that damage cells. Viruses reproduce inside cells and burst them.">
+  <rect x="5" y="5" width="345" height="220" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <rect x="370" y="5" width="345" height="220" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="177" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">Bacteria: release toxins</text>
+  <text x="542" y="30" text-anchor="middle" font-size="14" font-weight="700" fill="#1e40af">Viruses: reproduce inside cells</text>
+  <rect x="30" y="70" width="62" height="26" rx="13" fill="#86efac" stroke="#166534" stroke-width="2"/>
+  <rect x="45" y="125" width="62" height="26" rx="13" fill="#86efac" stroke="#166534" stroke-width="2"/>
+  <g fill="#dc2626"><circle cx="118" cy="82" r="4"/><circle cx="138" cy="92" r="4"/><circle cx="158" cy="84" r="4"/><circle cx="128" cy="136" r="4"/><circle cx="150" cy="128" r="4"/><circle cx="172" cy="116" r="4"/></g>
+  <text x="140" y="172" text-anchor="middle" font-size="12" fill="#b91c1c">toxins</text>
+  <circle cx="260" cy="108" r="52" fill="#fef3c7" stroke="#b45309" stroke-width="2" stroke-dasharray="10 5"/>
+  <circle cx="260" cy="108" r="16" fill="#f59e0b"/>
+  <text x="260" y="182" text-anchor="middle" font-size="12" fill="#92400e">damaged body cell</text>
+  <text x="177" y="211" text-anchor="middle" font-size="12" fill="#111">Toxins damage tissues and make us feel ill</text>
+  <circle cx="445" cy="108" r="46" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <circle cx="445" cy="108" r="13" fill="#f59e0b"/>
+  <g fill="#7c3aed"><circle cx="420" cy="85" r="5"/><circle cx="470" cy="90" r="5"/><circle cx="423" cy="132" r="5"/><circle cx="468" cy="130" r="5"/><circle cx="445" cy="78" r="5"/></g>
+  <text x="445" y="182" text-anchor="middle" font-size="12" fill="#5b21b6">virus copies inside cell</text>
+  <line x1="500" y1="108" x2="548" y2="108" stroke="#111" stroke-width="2"/><path d="M548 102 L560 108 L548 114 Z" fill="#111"/>
+  <path d="M585 80 A46 46 0 0 1 660 85" fill="none" stroke="#b45309" stroke-width="2"/><path d="M590 142 A46 46 0 0 0 658 135" fill="none" stroke="#b45309" stroke-width="2"/>
+  <g fill="#7c3aed"><circle cx="575" cy="108" r="5"/><circle cx="600" cy="98" r="5"/><circle cx="625" cy="112" r="5"/><circle cx="650" cy="106" r="5"/><circle cx="680" cy="98" r="5"/><circle cx="676" cy="122" r="5"/><circle cx="610" cy="126" r="5"/></g>
+  <text x="625" y="182" text-anchor="middle" font-size="12" fill="#92400e">cell bursts</text>
+  <text x="542" y="211" text-anchor="middle" font-size="12" fill="#111">New viruses go on to infect other cells</text>
+</svg>
+
+<h3>How Pathogens Spread, and How to Stop Them</h3>
+<table>
+    <tr><th>Route</th><th>How it happens</th><th>Example</th><th>How spread can be reduced</th></tr>
+    <tr><td><strong>Air</strong></td><td>Droplets from coughs and sneezes are breathed in</td><td>Measles</td><td>Vaccination; covering coughs and sneezes; keeping infected people apart from others</td></tr>
+    <tr><td><strong>Water or food</strong></td><td>Eating or drinking something that contains the pathogen</td><td>Salmonella</td><td>Clean water; washing hands; cooking food fully; preparing food hygienically</td></tr>
+    <tr><td><strong>Direct contact</strong></td><td>Touching an infected organism or surface, or sexual contact</td><td>Gonorrhoea, HIV, tobacco mosaic virus</td><td>Condoms; not sharing needles; removing infected plants</td></tr>
+    <tr><td><strong>Vector</strong></td><td>Another organism carries the pathogen</td><td>Malaria (mosquito)</td><td>Mosquito nets; stopping mosquitoes from breeding</td></tr>
+</table>
+
+<div class="exam-tip">If you are asked how to <em>reduce the spread</em> of a disease, your answer must match <strong>how that disease spreads</strong>. "Wash your hands" is a good answer for Salmonella but earns nothing for malaria.</div>
+
+<h2>2. Public-health measures</h2>
 <table>
   <tr><th>Measure</th><th>How it reduces spread</th></tr>
   <tr><td>Hand washing with soap</td><td>Removes pathogens from hands; soap disrupts viral/bacterial membranes.</td></tr>
@@ -48,44 +124,63 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td>Safer sex (condoms)</td><td>Prevents transmission of STIs (HIV, gonorrhoea, chlamydia).</td></tr>
 </table>
 
-<h2>2. Vaccination programmes</h2>
-<p>National immunisation schedules (e.g. UK MMR, HPV, COVID-19) prevent epidemics. <strong>Herd immunity</strong> protects those too young or too immunocompromised to be vaccinated. Eradication of <strong>smallpox</strong> (1980) was achieved through global vaccination.</p>
+<h2>3. Vaccines and Herd Immunity</h2>
+<div class="definition">
+    A <strong>vaccine</strong> contains dead or weakened (inactivated) forms of a pathogen, or its antigens alone, introduced to stimulate an immune response <em>without causing the disease</em>.
+</div>
 
-<h2>3. Antibiotics and antibiotic resistance</h2>
-<div class="definition"><strong>Antibiotics</strong> kill bacteria or stop them growing — they do <strong>not</strong> work against viruses. Different antibiotics treat different bacteria and choice depends on the species and tissue infected.</div>
+<h3>How a vaccine works</h3>
 
-<h3>How does antibiotic resistance evolve?</h3>
 <ol>
-  <li>Genetic mutation produces a few bacteria with resistance to the antibiotic.</li>
-  <li>Antibiotic kills non-resistant bacteria.</li>
-  <li>Resistant bacteria survive and reproduce; their offspring inherit the resistance gene.</li>
-  <li>Within generations the resistant strain dominates the population.</li>
-  <li>Bacteria can also share resistance via plasmids — quickly spreading the gene.</li>
+    <li>Weakened/dead pathogen (or its antigens) is injected into the body.</li>
+    <li>The antigens trigger a <strong>primary immune response</strong>: lymphocytes produce antibodies and, crucially, <strong>memory cells</strong>.</li>
+    <li>If the live pathogen later enters the body, memory cells recognise the antigen immediately.</li>
+    <li>A fast, large <strong>secondary response</strong> destroys the pathogen before the person becomes ill. The person is <em>immune</em>.</li>
 </ol>
 
-<h3>What slows resistance?</h3>
+<h3>Herd immunity</h3>
+
+<p>When a high proportion of a population is vaccinated, the pathogen cannot find enough susceptible hosts to spread. People who cannot be vaccinated (newborns, immune-compromised people, the very elderly) are protected indirectly &mdash; this is <strong>herd immunity</strong>. If vaccination rates fall below the threshold (around 90&ndash;95% for measles), outbreaks return.</p>
+
+<div class="case-study">
+    <strong>Smallpox</strong> is the only human disease to be eradicated &mdash; a global vaccination programme ended natural transmission in 1977. It shows what vaccines are capable of. Measles, polio and rubella all fell dramatically after mass vaccination but have rebounded in areas where uptake has dropped.
+</div>
+
+<h2>4. Vaccination programmes</h2>
+<p>National immunisation schedules (e.g. UK MMR, HPV, COVID-19) prevent epidemics. <strong>Herd immunity</strong> protects those too young or too immunocompromised to be vaccinated. Eradication of <strong>smallpox</strong> (1980) was achieved through global vaccination.</p>
+
+<h2>5. Antibiotics and Resistance</h2>
+<div class="definition">
+    <strong>Antibiotics</strong> are chemicals that kill bacteria or stop them reproducing, without harming human cells (e.g. penicillin, amoxicillin, tetracycline). They do <strong>not work against viruses</strong>.
+</div>
+
+<p>Antibiotics target features unique to bacteria &mdash; for example, penicillin blocks the building of bacterial cell walls, which human cells don't have. Viruses have no cell wall and reproduce inside our own cells, so antibiotics cannot reach them. <em>Colds, flu and COVID are viral &mdash; antibiotics do nothing.</em></p>
+
+<h3>Antibiotic resistance</h3>
+<p>Overuse and misuse of antibiotics has led to the evolution of <strong>antibiotic-resistant bacteria</strong> &mdash; a serious public health crisis.</p>
+
+<ol>
+    <li>A random <strong>mutation</strong> arises in a bacterial gene that happens to give some resistance to an antibiotic.</li>
+    <li>When the antibiotic is given, susceptible bacteria die but resistant ones survive &mdash; this is <strong>natural selection</strong>.</li>
+    <li>The resistant bacteria reproduce (every 20 minutes in some species) and pass the resistance gene to their descendants. They can also share it with other bacteria via plasmids.</li>
+    <li>Over time, an increasing proportion of the population is resistant; the antibiotic becomes useless.</li>
+</ol>
+
+<div class="case-study">
+    <strong>MRSA</strong> (methicillin-resistant <em>Staphylococcus aureus</em>) has evolved resistance to most common antibiotics and causes hard-to-treat infections in hospitals. New "last-resort" antibiotics such as vancomycin are being lost to resistance too.
+</div>
+
+<h3>Slowing the evolution of resistance</h3>
 <ul>
-  <li>Doctors only prescribe antibiotics when needed; never for viral infections.</li>
-  <li>Patients finish the full course so all bacteria are killed.</li>
-  <li>Restricted use of antibiotics in agriculture.</li>
-  <li>Hospital hygiene (washing hands, isolating MRSA patients).</li>
-  <li>Developing new antibiotics — slow and expensive.</li>
+    <li>Doctors should only prescribe antibiotics when needed (not for viral infections).</li>
+    <li>Patients must <strong>complete the full course</strong> &mdash; stopping early leaves the more resistant bacteria alive.</li>
+    <li>Rotate antibiotics; use narrow-spectrum where possible.</li>
+    <li>Control use of antibiotics in farming (where they are fed to livestock to promote growth).</li>
+    <li>Improve hygiene to reduce the number of infections in the first place.</li>
+    <li>Research new antibiotics.</li>
 </ul>
 
-<div class="exam-tip">"Why don't antibiotics treat the flu?" — viruses live inside host cells and have no cell walls or bacterial enzymes, so antibiotics have no target. Antiviral drugs are needed instead.</div>
-
-<h2>4. Drug development for infectious disease</h2>
-<table>
-  <tr><th>Stage</th><th>What happens</th></tr>
-  <tr><td>1. Discovery</td><td>Computer modelling and lab screening identify candidate molecules.</td></tr>
-  <tr><td>2. Pre-clinical (cells & animals)</td><td>Tested on cell cultures and animals for toxicity, dose and effectiveness.</td></tr>
-  <tr><td>3. Phase 1 trials</td><td>Small group of healthy volunteers; safety and side-effects.</td></tr>
-  <tr><td>4. Phase 2/3 trials</td><td>Larger groups of patients with the disease; efficacy & dose.</td></tr>
-  <tr><td>5. Approval and monitoring</td><td>Regulator (e.g. MHRA) approves; ongoing safety monitoring.</td></tr>
-</table>
-<p><strong>Double-blind trials</strong> with a <strong>placebo</strong> are the gold standard. Neither the patient nor the doctor knows whether real drug or placebo is given, removing bias.</p>
-
-<h2>5. Summary checklist</h2>
+<h2>6. Summary checklist</h2>
 <ul>
   <li>Describe four public-health measures that reduce the spread of infectious disease.</li>
   <li>Explain herd immunity and the eradication of smallpox.</li>
@@ -93,4 +188,5 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Describe how antibiotic resistance evolves through natural selection.</li>
   <li>Outline the stages of drug trials, including the role of placebos and double-blind design.</li>
 </ul>
+
 </div></body></html>

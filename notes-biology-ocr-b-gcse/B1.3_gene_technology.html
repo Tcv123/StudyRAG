@@ -5,36 +5,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OCR B GCSE Biology — B1.3 How can and should gene technology be used?</title>
     <style>
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
-        .container { max-width: 820px; margin: 0 auto; }
-        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
-        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
-        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-        strong { color: #1a1a2e; }
-        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
-        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-        th { background: #ecfdf5; color: #14532d; font-weight: 600; }
-        tr:nth-child(even) { background: #f9fafb; }
-        .definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-        .case { background: #fef9c3; border: 1px solid #ca8a04; padding: 14px 18px; margin: 16px 0; border-radius: 8px; }
-        .case::before { content: "Case study: "; font-weight: 700; color: #854d0e; }
-        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
-    </style>
+</style>
 </head>
 <body>
 <div class="container">
@@ -45,7 +62,6 @@
 <p class="spec-ref">OCR B GCSE Biology (J257) Twenty First Century Science — Topic B1: You and your genes</p>
 
 <h2>1. Selective breeding</h2>
-
 <div class="definition">
     <strong>Selective breeding</strong> (artificial selection) is the process by which humans choose parents with desirable traits and breed them together so that the offspring inherit those traits. Repeated over many generations, it has produced our modern crops, livestock and pets.
 </div>
@@ -62,70 +78,88 @@
 
 <div class="exam-tip">A common drawback question: explain inbreeding. Repeated breeding of close relatives reduces genetic variation; harmful recessive alleles come together more often, increasing genetic disorders and making the population vulnerable to new diseases.</div>
 
-<h2>2. Genetic engineering</h2>
-
+<h2>2. Genetic Engineering</h2>
 <div class="definition">
-    <strong>Genetic engineering</strong> is deliberately modifying the DNA of an organism by adding, removing or editing one or more genes. Organisms whose genes have been changed in this way are called <strong>genetically modified organisms (GMOs)</strong>.
+    <strong>Genetic engineering</strong> (also called genetic modification or GM) is the direct transfer of a specific gene from one organism into the DNA of another. The recipient organism &mdash; called <strong>transgenic</strong> &mdash; then expresses the new gene and produces the associated protein.
 </div>
 
-<h3>Tools used in genetic engineering</h3>
-<table>
-  <tr><th>Tool</th><th>Function</th></tr>
-  <tr><td><strong>Restriction enzymes</strong></td><td>Cut DNA at specific recognition sequences, producing single-stranded "sticky ends".</td></tr>
-  <tr><td><strong>DNA ligase</strong></td><td>Joins two fragments of DNA together by sealing the sugar–phosphate backbone.</td></tr>
-  <tr><td><strong>Vector</strong> (e.g. plasmid or virus)</td><td>Carries the inserted gene into the host cell.</td></tr>
-  <tr><td><strong>Marker gene</strong></td><td>e.g. antibiotic resistance — used to confirm successful insertion.</td></tr>
-</table>
+<h3>The Key Steps</h3>
+<ol>
+    <li><strong>Identify and isolate the gene</strong> of interest from the donor organism (e.g. the human gene coding for insulin).</li>
+    <li><strong>Cut out the gene</strong> using a <strong>restriction enzyme</strong>, which recognises a specific DNA base sequence and cuts at that point. It leaves "sticky ends" &mdash; short, unpaired DNA sequences that can bond to complementary sticky ends.</li>
+    <li><strong>Prepare a vector.</strong> A vector is a piece of DNA used to carry the new gene into the host cell. The most common vector is a <strong>plasmid</strong> &mdash; a small circular piece of bacterial DNA. The plasmid is cut open using the <em>same</em> restriction enzyme, so it has matching sticky ends.</li>
+    <li><strong>Insert the gene into the vector.</strong> The sticky ends of the gene and the plasmid pair up; an enzyme called <strong>DNA ligase</strong> joins the sugar-phosphate backbones, sealing the gene into the plasmid. This is now <strong>recombinant DNA</strong>.</li>
+    <li><strong>Insert the vector into the host</strong> (e.g. a bacterium). The bacterium takes up the plasmid through its cell wall.</li>
+    <li><strong>Select and grow</strong> the modified bacteria, which now produce the new protein (e.g. insulin).</li>
+</ol>
 
-<h3>Producing human insulin in bacteria</h3>
-
-<!-- Genetic engineering insulin SVG -->
-<svg viewBox="0 0 600 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:18px auto;display:block;">
-  <text x="300" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Producing human insulin using GM bacteria</text>
-  <!-- step 1: human DNA -->
-  <rect x="20" y="60" width="120" height="40" rx="6" fill="#fce7f3" stroke="#9d174d"/>
-  <text x="80" y="85" text-anchor="middle" font-size="11" font-weight="bold" fill="#9d174d">Human cell DNA</text>
-  <!-- step 2: cut by restriction enzyme -->
-  <line x1="140" y1="80" x2="200" y2="80" stroke="#374151" stroke-width="2" marker-end="url(#a2)"/>
-  <text x="170" y="72" text-anchor="middle" font-size="9" fill="#374151">restriction enzyme</text>
-  <!-- step 3: insulin gene fragment -->
-  <rect x="200" y="60" width="100" height="40" rx="6" fill="#fef3c7" stroke="#b45309"/>
-  <text x="250" y="85" text-anchor="middle" font-size="11" font-weight="bold" fill="#b45309">Insulin gene</text>
-  <!-- step 4: plasmid -->
-  <circle cx="370" cy="80" r="35" fill="none" stroke="#1e3a8a" stroke-width="3"/>
-  <text x="370" y="84" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e3a8a">Plasmid</text>
-  <line x1="305" y1="80" x2="333" y2="80" stroke="#374151" stroke-width="2" marker-end="url(#a2)"/>
-  <text x="319" y="72" text-anchor="middle" font-size="9" fill="#374151">+ ligase</text>
-  <!-- step 5: recombinant plasmid -->
-  <circle cx="500" cy="80" r="35" fill="#dbeafe" stroke="#1e3a8a" stroke-width="3"/>
-  <rect x="490" y="60" width="20" height="8" fill="#fef3c7" stroke="#b45309"/>
-  <text x="500" y="115" text-anchor="middle" font-size="10" fill="#1e3a8a">Recombinant plasmid</text>
-  <line x1="405" y1="80" x2="465" y2="80" stroke="#374151" stroke-width="2" marker-end="url(#a2)"/>
-  <!-- step 6: bacterium -->
-  <ellipse cx="300" cy="200" rx="55" ry="30" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
-  <circle cx="300" cy="200" r="10" fill="#dbeafe" stroke="#1e3a8a"/>
-  <rect x="295" y="195" width="10" height="4" fill="#fef3c7" stroke="#b45309"/>
-  <text x="300" y="245" text-anchor="middle" font-size="11" font-weight="bold" fill="#166534">Bacterium with insulin gene</text>
-  <line x1="500" y1="115" x2="350" y2="180" stroke="#374151" stroke-width="2" marker-end="url(#a2)"/>
-  <!-- step 7: insulin produced -->
-  <line x1="240" y1="200" x2="180" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#a2)"/>
-  <text x="120" y="200" text-anchor="middle" font-size="11" font-weight="bold" fill="#166534">Insulin</text>
-  <text x="120" y="218" text-anchor="middle" font-size="9" fill="#374151" font-style="italic">grown in fermenter</text>
+<!-- Genetic engineering SVG -->
+<svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Genetic Engineering: Inserting a Gene into a Plasmid</text>
+  <g font-size="11" fill="#1a1a2e">
+    <!-- Step 1 -->
+    <text x="100" y="60" text-anchor="middle" font-weight="bold" fill="#14532d">1. Cut gene from donor DNA</text>
+    <line x1="30" y1="80" x2="170" y2="80" stroke="#2563eb" stroke-width="3"/>
+    <line x1="30" y1="95" x2="170" y2="95" stroke="#2563eb" stroke-width="3"/>
+    <rect x="75" y="72" width="50" height="30" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <text x="100" y="92" text-anchor="middle" font-size="10" font-weight="bold" fill="#92400e">GENE</text>
+    <text x="55" y="120" font-size="10" fill="#b91c1c">&#9986; restriction enzyme cuts here</text>
+    <!-- Step 2 -->
+    <text x="360" y="60" text-anchor="middle" font-weight="bold" fill="#14532d">2. Cut open plasmid (vector)</text>
+    <circle cx="360" cy="100" r="40" fill="none" stroke="#7c3aed" stroke-width="3"/>
+    <path d="M 355 62 L 365 62 M 360 60 L 360 75" stroke="#b91c1c" stroke-width="2"/>
+    <text x="360" y="145" text-anchor="middle" font-size="10" fill="#7c3aed">Plasmid (circular DNA)</text>
+    <text x="360" y="158" text-anchor="middle" font-size="10" fill="#b91c1c">Cut with SAME enzyme &rarr; matching sticky ends</text>
+    <!-- Step 3 -->
+    <text x="610" y="60" text-anchor="middle" font-weight="bold" fill="#14532d">3. Ligase joins gene into plasmid</text>
+    <circle cx="610" cy="110" r="45" fill="none" stroke="#7c3aed" stroke-width="3"/>
+    <rect x="585" y="67" width="50" height="14" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <text x="610" y="78" text-anchor="middle" font-size="9" font-weight="bold" fill="#92400e">GENE</text>
+    <text x="610" y="170" text-anchor="middle" font-size="10" fill="#166534">Recombinant plasmid</text>
+    <!-- Arrow -->
+    <path d="M 170 90 L 300 90" stroke="#374151" stroke-width="2" marker-end="url(#s5-s6-arr3)"/>
+    <path d="M 420 100 L 550 100" stroke="#374151" stroke-width="2" marker-end="url(#s5-s6-arr3)"/>
+    <!-- Step 4 -->
+    <text x="360" y="230" text-anchor="middle" font-weight="bold" fill="#14532d">4. Insert plasmid into bacterium</text>
+    <ellipse cx="260" cy="290" rx="50" ry="35" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="260" y="295" text-anchor="middle" font-size="11" fill="#14532d">Bacterium</text>
+    <circle cx="240" cy="300" r="8" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+    <!-- Step 5 -->
+    <text x="500" y="260" font-weight="bold" fill="#14532d">5. Bacteria reproduce rapidly</text>
+    <ellipse cx="490" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <ellipse cx="540" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <ellipse cx="590" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <ellipse cx="640" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="565" y="335" text-anchor="middle" font-size="10" fill="#166534">Each produces the new protein</text>
+    <!-- Arrow -->
+    <path d="M 320 290 L 465 290" stroke="#374151" stroke-width="2" marker-end="url(#s5-s6-arr3)"/>
+  </g>
   <defs>
-    <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/></marker>
+    <marker id="s5-s6-arr3" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151"/>
+    </marker>
   </defs>
 </svg>
 
-<ol>
-  <li>Restriction enzymes cut the human DNA at the start and end of the insulin gene, leaving sticky ends.</li>
-  <li>The same restriction enzyme cuts open a bacterial plasmid, leaving complementary sticky ends.</li>
-  <li>The sticky ends pair up by complementary base pairing; DNA ligase seals the sugar–phosphate backbone, producing a recombinant plasmid.</li>
-  <li>The recombinant plasmid is taken up by a bacterium (transformation).</li>
-  <li>The bacterium is grown in a fermenter under controlled conditions; it transcribes the gene and produces large quantities of human insulin which is then purified.</li>
-</ol>
+<h3>Why Use the Same Restriction Enzyme?</h3>
+<p>Restriction enzymes cut DNA at <em>specific base sequences</em>. Each enzyme leaves a characteristic "sticky end" &mdash; a short single-stranded overhang of bases. For the gene to fit into the plasmid, the sticky ends must be complementary. Using the same enzyme on both ensures this. Ligase then forms the covalent bonds to seal the join permanently.</p>
 
-<h2>3. GM crops</h2>
+<h2>3. Examples of Genetic Modification</h2>
+<table>
+    <tr><th>Organism</th><th>Gene inserted</th><th>Benefit</th></tr>
+    <tr><td><strong>GM bacteria</strong> (<em>E. coli</em>) producing human insulin</td><td>The human insulin gene</td><td>Pure human insulin for diabetics; cheap, ethical (before GM, insulin was extracted from pig pancreases)</td></tr>
+    <tr><td><strong>Golden Rice</strong></td><td>Genes from daffodils/maize + a soil bacterium that cause the rice to make beta-carotene (vitamin A precursor)</td><td>Prevents childhood blindness from vitamin A deficiency in countries where rice is the staple food</td></tr>
+    <tr><td><strong>Bt maize / Bt cotton</strong></td><td>Gene from <em>Bacillus thuringiensis</em> that produces an insect-killing protein (Bt toxin)</td><td>Plants make their own insecticide &mdash; fewer pesticide sprays, higher yield</td></tr>
+    <tr><td><strong>Herbicide-resistant crops</strong> (Roundup-Ready soya, maize)</td><td>A bacterial gene giving resistance to the herbicide glyphosate</td><td>Farmers can spray herbicide to kill weeds without harming the crop</td></tr>
+    <tr><td><strong>GM salmon (AquAdvantage)</strong></td><td>Growth hormone gene from a Chinook salmon under the promoter of another fish gene</td><td>Grows to market size in half the time</td></tr>
+    <tr><td><strong>GM tomatoes (Flavr Savr)</strong></td><td>Antisense gene silencing a softening enzyme</td><td>Longer shelf life</td></tr>
+</table>
 
+<div class="case-study">
+    <strong>Insulin from GM bacteria.</strong> Before 1982, people with type 1 diabetes relied on insulin extracted from the pancreases of slaughtered pigs and cows. It was expensive, slightly different from human insulin, and caused allergic reactions in some patients. Scientists isolated the human insulin gene, inserted it into a plasmid vector using restriction enzymes and ligase, and transferred the plasmid into <em>E. coli</em>. The bacteria grow in huge fermenters and produce pure human insulin, which is filtered out and purified. This was the first genetically engineered medicine approved for human use and transformed diabetes treatment.
+</div>
+
+<h2>4. GM crops</h2>
 <table>
   <tr><th>GM crop</th><th>Purpose</th></tr>
   <tr><td><strong>Bt maize / cotton</strong></td><td>Carries a gene from Bacillus thuringiensis bacteria producing a toxin that kills certain insect pests, reducing pesticide use.</td></tr>
@@ -144,8 +178,31 @@
 
 <div class="case">In 1996 Bt cotton was introduced in the USA. Pesticide use fell sharply; yields rose. By 2010 some pest populations had evolved resistance, prompting "refuge" planting strategies and gene-stacking (multiple resistance genes) to slow further resistance evolution.</div>
 
-<h2>4. Cloning</h2>
+<h2>5. Benefits and Concerns of Genetic Modification</h2>
+<h3>Benefits</h3>
+<ul>
+    <li><strong>Higher yields</strong> feed more people. GM crops can be pest- or drought-resistant.</li>
+    <li><strong>Improved nutrition.</strong> Golden rice supplies vitamin A, reducing childhood blindness.</li>
+    <li><strong>Reduced pesticide use.</strong> Bt crops produce their own insecticide &mdash; less spraying, lower cost, less chemical pollution.</li>
+    <li><strong>Medical benefits.</strong> Pure insulin, clotting factors, growth hormone and vaccines from GM bacteria.</li>
+    <li><strong>Longer shelf life</strong> &mdash; less food waste.</li>
+    <li><strong>Ability to grow in poor conditions</strong> &mdash; salt-tolerant, drought-tolerant varieties could farm previously unusable land.</li>
+</ul>
 
+<h3>Concerns</h3>
+<ul>
+    <li><strong>Gene transfer to wild species.</strong> Pollen from herbicide-resistant crops could cross-pollinate with wild relatives, producing "superweeds".</li>
+    <li><strong>Harm to non-target species.</strong> Bt toxin might affect beneficial insects (e.g. monarch butterflies feeding on milkweed near Bt maize fields).</li>
+    <li><strong>Reduced biodiversity.</strong> Farms growing one GM variety leave no room for wild plants or the insects that feed on them.</li>
+    <li><strong>Allergens.</strong> A gene transferred from a nut to another crop could carry the allergen into a food people thought was safe.</li>
+    <li><strong>Long-term human health effects</strong> are still debated; most evidence suggests approved GM foods are safe.</li>
+    <li><strong>Ethics.</strong> Concerns about "playing God", animal welfare (GM animals), and large corporations controlling the global seed supply.</li>
+    <li><strong>Farmer dependency.</strong> Seeds from GM crops are often patented; farmers must buy new seeds each year rather than saving their own.</li>
+</ul>
+
+<div class="exam-tip">Exam questions often ask you to "evaluate" GM. A top-mark answer must include specific benefits, specific concerns, and a reasoned conclusion &mdash; not just opinion. Example conclusion: "GM crops can significantly improve yield and nutrition, and their benefits outweigh the risks <em>provided</em> they are carefully tested and regulated."</div>
+
+<h2>6. Cloning</h2>
 <table>
   <tr><th>Method</th><th>How it works</th><th>Used for</th></tr>
   <tr><td><strong>Cuttings / runners</strong></td><td>Pieces of plant grow new roots; offspring are clones of parent.</td><td>Garden plants, strawberries</td></tr>
@@ -154,8 +211,7 @@
   <tr><td><strong>Adult cell cloning (somatic cell nuclear transfer)</strong></td><td>Nucleus from an adult cell inserted into an enucleated egg; embryo grown.</td><td>Dolly the sheep (1996), conservation of rare animals</td></tr>
 </table>
 
-<h2>5. Stem cells</h2>
-
+<h2>7. Stem cells</h2>
 <div class="definition">
     <strong>Stem cells</strong> are unspecialised cells able to divide and differentiate into different cell types. <strong>Embryonic stem cells</strong> can become any cell type. <strong>Adult stem cells</strong> (e.g. in bone marrow) can become a limited range of cell types. <strong>Induced pluripotent stem (iPS) cells</strong> are adult cells reprogrammed into a stem-like state.
 </div>
@@ -174,8 +230,7 @@
   <li>Donor stem cells may be rejected by the immune system; iPS cells from the patient avoid this.</li>
 </ul>
 
-<h2>6. Gene therapy</h2>
-
+<h2>8. Gene therapy</h2>
 <div class="definition">
     <strong>Gene therapy</strong> aims to treat genetic disorders by inserting a working copy of the affected gene into a patient's cells using a vector (often a modified virus).
 </div>
@@ -194,8 +249,7 @@
   <tr><td><strong>Germline</strong></td><td>Sperm, egg or embryo cells</td><td>Yes — passed to descendants</td><td>Highly controversial — future people cannot consent</td></tr>
 </table>
 
-<h2>7. DNA fingerprinting</h2>
-
+<h2>9. DNA fingerprinting</h2>
 <p>Different people have different non-coding regions of DNA with variable repeats. Cutting DNA into fragments and separating them by gel electrophoresis produces a unique banding pattern called a <strong>DNA profile</strong>. Profiles are used to:</p>
 
 <ul>
@@ -207,8 +261,16 @@
 
 <div class="exam-tip">When asked about DNA fingerprinting in court, mention both the very small chance of a coincidental match (less than 1 in a billion) AND the limitations: contamination, sample degradation, identical twins, and the fact that DNA at a scene doesn't prove how it got there.</div>
 
-<h2>8. Should we do all this? Ethical considerations</h2>
+<h2>10. Genetic Testing and Medicine</h2>
+<p>Doctors can test a person's <strong>genome</strong> to look for alleles linked to a disease.</p>
+<ul>
+  <li><strong>Before birth or in embryos:</strong> parents who carry a recessive allele can find out if a child will have the disorder.</li>
+  <li><strong>Predicting risk:</strong> some alleles make a disease more likely. The person can be checked more often or change their lifestyle.</li>
+  <li><strong>Personalised medicine:</strong> doctors can choose the drug that works best with a person's genome.</li>
+</ul>
+<p>There are problems too. A test can give a wrong result, a higher risk does not mean the disease is certain, and people disagree about who should see the results, such as insurers or employers.</p>
 
+<h2>11. Should we do all this? Ethical considerations</h2>
 <p>Gene technology raises important questions. Use a balanced framework when answering:</p>
 
 <table>
@@ -221,7 +283,7 @@
   <tr><td>Scientific community</td><td>Long-term safety; off-target edits; international regulation.</td></tr>
 </table>
 
-<h2>9. Summary checklist</h2>
+<h2>12. Summary checklist</h2>
 <ul>
   <li>Define selective breeding and explain how it differs from genetic engineering.</li>
   <li>Describe the steps in producing human insulin using GM bacteria.</li>

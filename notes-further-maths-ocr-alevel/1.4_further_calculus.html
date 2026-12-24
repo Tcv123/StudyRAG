@@ -64,7 +64,7 @@
   We evaluate by replacing the problematic limit with a parameter and taking a limit.
 </div>
 
-<h3>1.1 Infinite Limits</h3>
+<h3>Infinite Limits</h3>
 <div class="equation">
 $$\int_a^{\infty} f(x)\,dx = \lim_{t\to\infty}\int_a^t f(x)\,dx$$
 </div>
@@ -84,7 +84,7 @@ $$\int_a^{\infty} f(x)\,dx = \lim_{t\to\infty}\int_a^t f(x)\,dx$$
   Diverges.
 </div>
 
-<h3>1.2 The p-Test (Critical Result)</h3>
+<h3>The p-Test (Critical Result)</h3>
 
 <div class="definition">
   $$\int_1^{\infty}\frac{1}{x^p}\,dx \text{ converges if and only if } p > 1$$
@@ -99,7 +99,7 @@ $$\int_a^{\infty} f(x)\,dx = \lim_{t\to\infty}\int_a^t f(x)\,dx$$
   <li>If \(p = 1\): gives \(\ln t \to \infty\). Diverges.</li>
 </ul>
 
-<h3>1.3 Discontinuities within Interval</h3>
+<h3>Discontinuities within Interval</h3>
 <div class="equation">
 $$\int_a^b f(x)\,dx = \lim_{\varepsilon\to 0^+}\int_a^{b-\varepsilon} f(x)\,dx \quad \text{if } f \text{ has singularity at } b$$
 </div>
@@ -144,12 +144,12 @@ $$\int_a^b f(x)\,dx = \lim_{\varepsilon\to 0^+}\int_a^{b-\varepsilon} f(x)\,dx \
   $$\frac{d}{dx}(\arctan x) = \frac{1}{1+x^2}$$
 </div>
 
-<h3>3.1 Proof for arcsin</h3>
+<h3>Proof for arcsin</h3>
 <p>Let \(y = \arcsin x\), so \(\sin y = x\). Differentiating implicitly:</p>
 $$\cos y \cdot \frac{dy}{dx} = 1 \Rightarrow \frac{dy}{dx} = \frac{1}{\cos y} = \frac{1}{\sqrt{1-\sin^2 y}} = \frac{1}{\sqrt{1-x^2}}$$
 <p>(Taking positive root since \(-\pi/2 \leq y \leq \pi/2\) so \(\cos y \geq 0\).)</p>
 
-<h3>3.2 Chain Rule Extensions</h3>
+<h3>Chain Rule Extensions</h3>
 <table>
   <thead><tr><th>Function</th><th>Derivative</th></tr></thead>
   <tbody>
@@ -183,7 +183,7 @@ $$\cos y \cdot \frac{dy}{dx} = 1 \Rightarrow \frac{dy}{dx} = \frac{1}{\cos y} = 
   \(a = 3\). \(\dfrac{1}{3}\arctan\!\left(\dfrac{x}{3}\right) + C\)
 </div>
 
-<h3>4.1 Completing the Square</h3>
+<h3>Completing the Square</h3>
 <p>When the denominator is a quadratic \(ax^2 + bx + c\), complete the square first to write it in the form \((x-h)^2 + k^2\) or \(k^2 - (x-h)^2\).</p>
 
 <div class="example">
@@ -209,7 +209,7 @@ $$\cos y \cdot \frac{dy}{dx} = 1 \Rightarrow \frac{dy}{dx} = \frac{1}{\cos y} = 
 </div>
 
 <h2>5. Partial Fractions — Repeated and Irreducible Quadratic Factors</h2>
-<h3>5.1 Repeated Linear Factors</h3>
+<h3>Repeated Linear Factors</h3>
 <div class="definition">
 $$\frac{f(x)}{(ax+b)^2(cx+d)} = \frac{A}{ax+b} + \frac{B}{(ax+b)^2} + \frac{C}{cx+d}$$
 </div>
@@ -230,7 +230,7 @@ $$\frac{f(x)}{(ax+b)^2(cx+d)} = \frac{A}{ax+b} + \frac{B}{(ax+b)^2} + \frac{C}{c
   Check: \(A+C = 0\) (coefficient of \(x^2\) must be 0) ✓
 </div>
 
-<h3>5.2 Irreducible Quadratic Factors</h3>
+<h3>Irreducible Quadratic Factors</h3>
 <div class="definition">
 $$\frac{f(x)}{(ax^2+bx+c)(dx+e)} = \frac{Ax+B}{ax^2+bx+c} + \frac{C}{dx+e}$$
 where \(ax^2+bx+c\) does not factorise over \(\mathbb{R}\).

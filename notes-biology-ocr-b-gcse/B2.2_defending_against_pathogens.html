@@ -5,28 +5,48 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
 .container { max-width: 820px; margin: 0 auto; }
-h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
 .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
 p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-strong { color: #1a1a2e; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
 th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-th { background: #ecfdf5; color: #14532d; font-weight: 600; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
 tr:nth-child(even) { background: #f9fafb; }
-.definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -35,52 +55,166 @@ tr:nth-child(even) { background: #f9fafb; }
 <h1>B2.2 How do organisms protect themselves against pathogens?</h1>
 <p class="spec-ref">OCR B GCSE Biology (J257) Twenty First Century Science — Topic B2: Keeping healthy</p>
 
-<h2>1. Non-specific human defences</h2>
-<table>
-  <tr><th>Barrier</th><th>How it works</th></tr>
-  <tr><td>Skin</td><td>Tough physical barrier; produces antimicrobial sebum.</td></tr>
-  <tr><td>Mucus + cilia (airways)</td><td>Mucus traps pathogens; cilia waft them up to the throat to be swallowed.</td></tr>
-  <tr><td>Stomach acid</td><td>Hydrochloric acid (pH ~2) kills most pathogens in food and mucus.</td></tr>
-  <tr><td>Tears, saliva</td><td>Contain lysozyme enzyme that destroys bacterial cell walls.</td></tr>
-  <tr><td>Blood clotting</td><td>Platelets form a scab to seal cuts and prevent entry.</td></tr>
-</table>
-
-<h2>2. The immune system — specific defence</h2>
-<div class="definition">If pathogens get past the barriers, white blood cells (lymphocytes and phagocytes) fight them. The immune response is <strong>specific</strong> to the pathogen because each pathogen has unique <strong>antigens</strong> (chemical markers) on its surface.</div>
+<h2>1. The Human Body's Non-Specific Defences</h2>
+<p>Before a pathogen ever reaches the bloodstream, the body has a battery of physical and chemical barriers designed to stop it getting in. These are <strong>non-specific</strong> &mdash; they defend against any pathogen rather than a specific one.</p>
 
 <table>
-  <tr><th>White blood cell</th><th>Action</th></tr>
-  <tr><td><strong>Phagocytes</strong></td><td>Engulf and digest pathogens (phagocytosis). Non-specific.</td></tr>
-  <tr><td><strong>Lymphocytes (B-cells)</strong></td><td>Produce <strong>antibodies</strong> with shapes complementary to specific antigens. Antibodies clump pathogens together (agglutination) so phagocytes can engulf them.</td></tr>
-  <tr><td><strong>Lymphocytes (T-cells / memory cells)</strong></td><td>Some destroy infected body cells; <strong>memory cells</strong> remain after the infection so the response is faster on re-exposure.</td></tr>
+    <tr><th>Defence</th><th>Location</th><th>How it works</th></tr>
+    <tr><td><strong>Skin</strong></td><td>Outer surface of the body</td><td>Thick layer of dead, keratinised cells forms a physical barrier; secretes sebum (slightly acidic and contains antimicrobial chemicals); skin bacteria compete with pathogens.</td></tr>
+    <tr><td><strong>Mucus &amp; cilia</strong></td><td>Lining of airways (trachea, bronchi)</td><td>Sticky mucus <strong>traps</strong> pathogens and dust. Ciliated cells beat the mucus up the airways to the throat, where it is swallowed into stomach acid.</td></tr>
+    <tr><td><strong>Stomach acid (HCl)</strong></td><td>Stomach</td><td>Strongly acidic (pH ~2) &mdash; kills most bacteria and viruses swallowed in food, drink and mucus.</td></tr>
+    <tr><td><strong>Tears (lysozyme)</strong></td><td>Eye surface</td><td>Tears contain <strong>lysozyme</strong>, an enzyme that breaks down bacterial cell walls. Blinking washes pathogens away.</td></tr>
+    <tr><td><strong>Nasal hairs &amp; mucus</strong></td><td>Nose</td><td>Hairs filter out large particles; mucus traps pathogens and is expelled by sneezing or swallowed.</td></tr>
+    <tr><td><strong>Blood clotting</strong></td><td>Wounds</td><td>Platelets and clotting proteins form a scab, sealing breaks in the skin before pathogens can enter.</td></tr>
 </table>
 
-<h3>Antibody specificity</h3>
-<p>An antibody has a region that is complementary in shape to one specific antigen — like a lock and key. Once it has been produced, the body remembers how to make more of it. This is why we usually only get diseases like measles or chickenpox once.</p>
+<div class="exam-tip">When describing defences, be sure to separate <strong>physical</strong> (skin, mucus, hairs, cilia, scab) from <strong>chemical</strong> (lysozyme in tears, stomach acid, sebum). Examiners like seeing both types listed.</div>
 
-<!-- Antibody-antigen SVG -->
-<svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:520px;margin:18px auto;display:block;">
-  <text x="300" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">Antibody binds to specific antigen</text>
-  <!-- pathogen -->
-  <ellipse cx="200" cy="120" rx="60" ry="35" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
-  <polygon points="195,85 200,75 205,85" fill="#dc2626"/>
-  <polygon points="155,108 145,98 153,118" fill="#dc2626"/>
-  <polygon points="245,108 255,98 247,118" fill="#dc2626"/>
-  <text x="200" y="170" text-anchor="middle" font-size="10" fill="#7f1d1d">Pathogen with antigens</text>
-  <!-- antibodies (Y shape) -->
-  <g transform="translate(360,80)">
-    <line x1="0" y1="0" x2="-20" y2="-25" stroke="#1e40af" stroke-width="3"/>
-    <line x1="0" y1="0" x2="20" y2="-25" stroke="#1e40af" stroke-width="3"/>
-    <line x1="0" y1="0" x2="0" y2="30" stroke="#1e40af" stroke-width="3"/>
-    <polygon points="-25,-30 -15,-30 -20,-22" fill="#1e40af"/>
-    <polygon points="15,-30 25,-30 20,-22" fill="#1e40af"/>
+<h2>2. Platelets</h2>
+<p>Platelets are small fragments of cells (they have no nucleus). When a blood vessel is damaged, platelets stick to the wound and release chemicals that trigger a cascade of reactions producing the fibrous protein <strong>fibrin</strong>. Fibrin forms a mesh of threads that traps red blood cells to form a <strong>clot</strong>. The clot:</p>
+
+<ul>
+    <li>Prevents excessive <strong>blood loss</strong>.</li>
+    <li>Stops <strong>pathogens</strong> from entering the body.</li>
+    <li>Forms a scab under which the skin can heal.</li>
+</ul>
+
+<p>People who lack clotting factors (e.g. those with <strong>haemophilia</strong>) bleed for longer because clots do not form normally.</p>
+
+<h2>3. The Immune System</h2>
+<p>If pathogens get past the outer defences, the <strong>immune system</strong> &mdash; largely the <strong>white blood cells</strong> &mdash; takes over. There are two main types of white blood cell on the specification: phagocytes and lymphocytes.</p>
+
+<h3>Phagocytes — non-specific "eaters"</h3>
+<p><strong>Phagocytosis</strong> is the process by which a phagocyte engulfs and digests a pathogen.</p>
+
+<ol>
+    <li>The phagocyte recognises foreign chemicals on the pathogen's surface (non-specific).</li>
+    <li>It flows round the pathogen and engulfs it, taking it inside a vesicle called a <em>phagosome</em>.</li>
+    <li>Lysosomes inside the phagocyte fuse with the vesicle and release enzymes that digest the pathogen.</li>
+    <li>Harmless breakdown products are released or displayed on the surface.</li>
+</ol>
+
+<svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Phagocytosis &mdash; four stages</text>
+  <!-- stage 1 -->
+  <g transform="translate(30,40)">
+    <circle cx="70" cy="80" r="45" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="65" cy="75" r="8" fill="#7f1d1d"/>
+    <circle cx="130" cy="80" r="10" fill="#fde68a" stroke="#92400e"/>
+    <text x="90" y="160" text-anchor="middle" font-size="11" fill="#166534">1. Recognition</text>
   </g>
-  <text x="360" y="155" text-anchor="middle" font-size="10" fill="#1e3a8a">Antibody</text>
-  <text x="360" y="170" text-anchor="middle" font-size="9" fill="#1e3a8a" font-style="italic">specific shape</text>
-  <line x1="265" y1="120" x2="335" y2="80" stroke="#374151" stroke-dasharray="3 3"/>
+  <!-- stage 2 -->
+  <g transform="translate(200,40)">
+    <path d="M 25 80 Q 25 30 70 30 Q 115 30 135 60 Q 120 70 105 80 Q 120 90 135 100 Q 115 130 70 130 Q 25 130 25 80 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="65" cy="80" r="8" fill="#7f1d1d"/>
+    <circle cx="120" cy="80" r="10" fill="#fde68a" stroke="#92400e"/>
+    <text x="80" y="160" text-anchor="middle" font-size="11" fill="#166534">2. Engulfing</text>
+  </g>
+  <!-- stage 3 -->
+  <g transform="translate(380,40)">
+    <circle cx="70" cy="80" r="45" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="60" cy="70" r="8" fill="#7f1d1d"/>
+    <circle cx="90" cy="85" r="14" fill="#fde68a" stroke="#92400e" stroke-width="1.2"/>
+    <circle cx="90" cy="85" r="7" fill="#f59e0b"/>
+    <circle cx="40" cy="95" r="4" fill="#065f46"/>
+    <circle cx="55" cy="105" r="4" fill="#065f46"/>
+    <text x="70" y="160" text-anchor="middle" font-size="11" fill="#166534">3. Enzymes digest</text>
+  </g>
+  <!-- stage 4 -->
+  <g transform="translate(560,40)">
+    <circle cx="70" cy="80" r="45" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="55" cy="70" r="8" fill="#7f1d1d"/>
+    <g fill="#92400e">
+      <rect x="80" y="78" width="4" height="4"/>
+      <rect x="88" y="84" width="4" height="4"/>
+      <rect x="75" y="92" width="4" height="4"/>
+    </g>
+    <text x="70" y="160" text-anchor="middle" font-size="11" fill="#166534">4. Debris released</text>
+  </g>
 </svg>
 
-<h2>3. Vaccination</h2>
+<h3>Lymphocytes — specific "targeters"</h3>
+<p>Lymphocytes are the <strong>specific</strong> part of the immune system. Every pathogen has unique chemical markers on its surface called <strong>antigens</strong>. Lymphocytes produce <strong>antibodies</strong> &mdash; Y-shaped proteins with binding sites that exactly fit the shape of one specific antigen, like a key in a lock.</p>
+
+<ol>
+    <li>A lymphocyte recognises an antigen on the pathogen.</li>
+    <li>It divides rapidly (<em>clonal expansion</em>) to make a clone of cells that all make the same antibody.</li>
+    <li>Antibodies bind to antigens, causing pathogens to clump together (<em>agglutination</em>), or marking them for phagocytes, or neutralising their toxins.</li>
+    <li>Some lymphocytes remain afterwards as <strong>memory cells</strong> (see B2.12).</li>
+</ol>
+
+<svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Antibody binds to a specific antigen</text>
+  <!-- pathogen -->
+  <circle cx="200" cy="110" r="55" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <g fill="#7f1d1d" stroke="#450a0a" stroke-width="1">
+    <polygon points="155,90 165,85 170,95"/>
+    <polygon points="150,125 160,130 165,120"/>
+    <polygon points="200,55 210,62 200,70"/>
+    <polygon points="245,110 250,105 245,95"/>
+    <polygon points="225,155 230,150 218,145"/>
+  </g>
+  <text x="200" y="180" text-anchor="middle" font-size="11" fill="#7f1d1d">pathogen with antigens</text>
+  <!-- antibody Y-shapes -->
+  <g stroke="#1d4ed8" stroke-width="3" fill="#dbeafe">
+    <path d="M 380 95 L 360 75 L 345 85 L 355 100 L 380 105 Z"/>
+    <path d="M 380 115 L 360 135 L 345 125 L 355 110 L 380 105 Z"/>
+    <line x1="380" y1="105" x2="430" y2="105"/>
+    <rect x="430" y="95" width="20" height="20" fill="#dbeafe"/>
+  </g>
+  <g stroke="#1d4ed8" stroke-width="3" fill="#dbeafe">
+    <path d="M 530 95 L 510 75 L 495 85 L 505 100 L 530 105 Z"/>
+    <path d="M 530 115 L 510 135 L 495 125 L 505 110 L 530 105 Z"/>
+    <line x1="530" y1="105" x2="580" y2="105"/>
+    <rect x="580" y="95" width="20" height="20" fill="#dbeafe"/>
+  </g>
+  <text x="490" y="180" text-anchor="middle" font-size="11" fill="#1d4ed8">antibodies (specific shape)</text>
+  <!-- zoom arrow -->
+  <path d="M 255 105 L 340 88" stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#s4-s4-z1)"/>
+  <text x="300" y="80" font-size="10" fill="#374151">binding site</text>
+  <defs><marker id="s4-s4-z1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/></marker></defs>
+</svg>
+
+<div class="exam-tip">Antibodies are <strong>specific</strong> &mdash; each antibody only fits one antigen. This is why the immune system must produce a different antibody for every pathogen, and why vaccines are disease-specific.</div>
+
+<h2>4. The Immune Response — Primary vs Secondary</h2>
+<p>The body responds differently the first time it meets a pathogen (<strong>primary response</strong>) compared with later exposures (<strong>secondary response</strong>). The secondary response is the basis of long-term immunity and of how vaccines work.</p>
+
+<table>
+    <tr><th>Feature</th><th>Primary response (1st exposure)</th><th>Secondary response (subsequent)</th></tr>
+    <tr><td>Speed</td><td>Slow &mdash; takes days to start (lymphocytes must find the antigen, match and divide).</td><td>Fast &mdash; memory cells multiply immediately.</td></tr>
+    <tr><td>Size</td><td>Small &mdash; few matching lymphocytes at first.</td><td>Large &mdash; many more antibodies produced.</td></tr>
+    <tr><td>Duration of symptoms</td><td>Person feels unwell while response builds.</td><td>Pathogen destroyed before symptoms develop.</td></tr>
+    <tr><td>Memory cells?</td><td>Produced for the first time.</td><td>Already present &mdash; rapidly divide.</td></tr>
+</table>
+
+<svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Antibody concentration in primary and secondary responses</text>
+  <!-- axes -->
+  <line x1="70" y1="280" x2="670" y2="280" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="70" y1="280" x2="70" y2="50" stroke="#1a1a2e" stroke-width="1.5"/>
+  <text x="370" y="305" text-anchor="middle" font-size="12" fill="#1a1a2e">Time</text>
+  <text x="30" y="165" text-anchor="middle" font-size="12" transform="rotate(-90 30 165)" fill="#1a1a2e">Antibody concentration</text>
+  <!-- first exposure arrow -->
+  <line x1="150" y1="50" x2="150" y2="280" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="150" y="45" text-anchor="middle" font-size="11" fill="#dc2626">1st exposure</text>
+  <!-- second exposure arrow -->
+  <line x1="430" y1="50" x2="430" y2="280" stroke="#1d4ed8" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="430" y="45" text-anchor="middle" font-size="11" fill="#1d4ed8">2nd exposure</text>
+  <!-- primary curve (small bump) -->
+  <path d="M 150 280 Q 180 270 200 220 Q 220 180 260 190 Q 300 200 340 240 Q 380 270 420 270" stroke="#dc2626" stroke-width="3" fill="none"/>
+  <text x="270" y="170" font-size="11" fill="#dc2626">Primary: slow, small</text>
+  <!-- secondary curve (big fast bump) -->
+  <path d="M 430 270 Q 445 265 460 100 Q 475 60 500 60 Q 560 80 600 160 Q 640 230 665 270" stroke="#1d4ed8" stroke-width="3" fill="none"/>
+  <text x="560" y="90" font-size="11" fill="#1d4ed8">Secondary: fast, large</text>
+  <!-- gridlines -->
+  <line x1="70" y1="100" x2="670" y2="100" stroke="#e5e7eb"/>
+  <line x1="70" y1="180" x2="670" y2="180" stroke="#e5e7eb"/>
+</svg>
+
+<div class="exam-tip">In an exam, label both axes (time, antibody concentration), mark the two exposure arrows, and show the secondary curve as <strong>higher</strong>, <strong>steeper</strong> and starting <strong>sooner</strong> than the primary. Forgetting any of these loses marks.</div>
+
+<h2>5. Vaccination</h2>
 <p>A <strong>vaccine</strong> contains a small amount of dead, weakened or harmless parts of a pathogen. When injected, white blood cells respond, producing antibodies and memory cells. If the real pathogen is later met, the response is faster and stronger so symptoms are reduced or prevented.</p>
 
 <div class="exam-tip">In a "describe how a vaccine works" question always mention: (1) introduces a small amount of inactive pathogen; (2) lymphocytes produce antibodies; (3) memory cells remain; (4) on re-exposure, antibodies produced rapidly so person doesn't get ill.</div>
@@ -88,18 +222,36 @@ tr:nth-child(even) { background: #f9fafb; }
 <h3>Herd immunity</h3>
 <p>If enough people in a population are vaccinated, the pathogen has too few susceptible hosts to spread, so even unvaccinated people are protected. This is called <strong>herd immunity</strong>. It is especially important for those who cannot be vaccinated (very young, immunocompromised).</p>
 
-<h2>4. Plant defences</h2>
-<table>
-  <tr><th>Defence</th><th>How it works</th></tr>
-  <tr><td>Cellulose cell walls</td><td>Physical barrier preventing pathogens entering cells.</td></tr>
-  <tr><td>Tough waxy cuticle on leaves</td><td>Stops pathogens reaching cells underneath.</td></tr>
-  <tr><td>Bark / dead cells</td><td>Tough outer layer; falls off taking pathogens with it.</td></tr>
-  <tr><td>Antibacterial chemicals</td><td>Some plants produce mint, witch hazel etc.</td></tr>
-  <tr><td>Thorns / hairs</td><td>Deter herbivores that may carry pathogens.</td></tr>
-  <tr><td>Mimicry</td><td>Some plants mimic poisonous species to deter feeding.</td></tr>
-</table>
+<h2>6. Plant Defences Against Pathogens</h2>
+<p>Plants are attacked by bacteria, viruses, fungi and protists too &mdash; and they cannot run away or mount an immune response like animals. Instead, plants use a combination of <strong>physical barriers</strong> and <strong>chemical defences</strong>.</p>
 
-<h2>5. Summary checklist</h2>
+<h3>Physical defences</h3>
+
+<ul>
+    <li><strong>Waxy cuticle</strong> &mdash; a waterproof layer on leaves that stops pathogens landing on the surface from entering.</li>
+    <li><strong>Cellulose cell walls</strong> &mdash; a tough physical barrier around every plant cell that most pathogens cannot cross.</li>
+    <li><strong>Bark/dead cells on stems</strong> &mdash; a thick outer layer of dead, lignified cells that pathogens cannot easily penetrate; old bark flakes off, taking pathogens with it.</li>
+    <li><strong>Stomatal closure</strong> &mdash; stomata (pores for gas exchange) can close when a pathogen is detected to stop it entering.</li>
+</ul>
+
+<h3>Chemical defences</h3>
+
+<ul>
+    <li><strong>Antibacterial / antifungal compounds</strong> &mdash; many plants make chemicals that kill microbes (e.g. mint contains menthol; witch hazel contains tannins).</li>
+    <li><strong>Poisons that deter herbivores</strong> &mdash; <em>nicotine</em> (tobacco), <em>caffeine</em> (coffee, tea), <em>pyrethrum</em> (chrysanthemums) &mdash; all evolved to poison insect pests that would otherwise damage the plant and open it to infection.</li>
+</ul>
+
+<h3>Identifying plant diseases</h3>
+
+<p>Plant pathologists use three main approaches to diagnose a sick plant:</p>
+
+<ol>
+    <li><strong>Observation</strong> &mdash; visible symptoms such as leaf spots, wilting, stunted growth, discolouration, unusual growths (galls), rotting or "dieback" of branches.</li>
+    <li><strong>Laboratory testing</strong> &mdash; take a tissue sample, look under a microscope for the pathogen, or use DNA tests (PCR) and monoclonal antibody kits to identify the exact species.</li>
+    <li><strong>Distribution analysis</strong> &mdash; map where infected plants occur. A disease spreading through adjacent plants suggests a contact/vector pathogen; clusters downwind suggest spores in air; patchy distribution may indicate soil-borne pathogens.</li>
+</ol>
+
+<h2>7. Summary checklist</h2>
 <ul>
   <li>List four non-specific human defences and how they work.</li>
   <li>Describe phagocytosis and antibody production.</li>
@@ -108,4 +260,5 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Explain herd immunity and why it matters.</li>
   <li>List physical and chemical plant defences.</li>
 </ul>
+
 </div></body></html>

@@ -5,28 +5,48 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
 .container { max-width: 820px; margin: 0 auto; }
-h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
 .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
 p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-strong { color: #1a1a2e; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
 th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-th { background: #ecfdf5; color: #14532d; font-weight: 600; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
 tr:nth-child(even) { background: #f9fafb; }
-.definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -35,40 +55,228 @@ tr:nth-child(even) { background: #f9fafb; }
 <h1>B3.4 How are populations affected by conditions in an ecosystem?</h1>
 <p class="spec-ref">OCR B GCSE Biology (J257) Twenty First Century Science — Topic B3: Living together — food and ecosystems</p>
 
-<h2>1. Abiotic and biotic factors</h2>
+<h2>1. Abiotic Factors</h2>
+<p>Abiotic factors are the non-living physical and chemical conditions that an organism experiences. Changes in any one of them can shift a population's size up or down, or move the whole community to a different place.</p>
+
 <table>
-  <tr><th>Factor type</th><th>Examples</th></tr>
-  <tr><td><strong>Abiotic</strong> (non-living)</td><td>Light intensity, temperature, water/moisture, pH, mineral ions in soil, oxygen/CO₂ levels, wind speed.</td></tr>
-  <tr><td><strong>Biotic</strong> (living)</td><td>Food availability, predators, pathogens/parasites, competition, mutualism.</td></tr>
+    <tr><th>Abiotic factor</th><th>Why it matters</th><th>Exam-ready example</th></tr>
+    <tr><td>Light intensity</td><td>Drives the rate of photosynthesis in producers, so sets the energy entering the ecosystem</td><td>Bluebells flower early in spring before the tree canopy closes and light falls</td></tr>
+    <tr><td>Temperature</td><td>Controls enzyme activity; all metabolic reactions (including photosynthesis and respiration) are temperature-sensitive</td><td>A warm spring speeds up insect emergence and plant growth</td></tr>
+    <tr><td>Water availability</td><td>Needed for photosynthesis, as a solvent, and for support in plants</td><td>Lack of rain in summer reduces grass growth, so rabbits have less food</td></tr>
+    <tr><td>Soil pH</td><td>Determines which mineral ions are soluble and which plants can grow</td><td>Heather grows on acidic peat; wild garlic prefers near-neutral woodland soil</td></tr>
+    <tr><td>Soil mineral content</td><td>Plants need nitrate, phosphate, potassium and magnesium to grow healthy leaves and roots</td><td>Nitrogen-poor sandy soils support specialist plants (e.g. gorse)</td></tr>
+    <tr><td>CO&#8322; level</td><td>Raw material for photosynthesis; limiting at high light intensity</td><td>In a crowded greenhouse, CO&#8322; concentration may fall and limit growth</td></tr>
+    <tr><td>O&#8322; level</td><td>Needed for aerobic respiration; critical in aquatic systems where solubility is low</td><td>Fish die in a polluted river when dissolved O&#8322; falls</td></tr>
+    <tr><td>Wind intensity</td><td>Increases transpiration; shapes plant growth (e.g. stunted trees on exposed cliffs)</td><td>Windward side of a hill has lower plant biomass</td></tr>
 </table>
 
-<h2>2. Sampling techniques</h2>
+<h2>2. Biotic Factors</h2>
+<p>Biotic factors are the effects other living organisms have on a population. The three big ones are competition, predation and disease.</p>
+
+<h3>Competition</h3>
+<p>Whenever a resource is in short supply, organisms compete for it. Plants compete for <strong>light, water, mineral ions and space</strong>. Animals compete for <strong>food, water, mates, territory and shelter</strong>. There are two flavours:</p>
+<ul>
+    <li><strong>Intra-specific competition</strong> — between individuals of the <em>same</em> species. Typically the strongest form because members of the same species need exactly the same resources. Example: two male red deer competing for mates.</li>
+    <li><strong>Inter-specific competition</strong> — between individuals of <em>different</em> species. Example: red squirrels and introduced grey squirrels both competing for acorns in British woodland.</li>
+</ul>
+
+<h3>Predation</h3>
+<p>Predator and prey populations regulate each other in linked cycles. When prey are abundant, predator numbers rise; this eats down the prey population, which reduces food for predators, so predator numbers fall; prey then recover, and the cycle repeats. Classic example: Canadian lynx and snowshoe hare, with peaks roughly every 10 years.</p>
+
+<h3>Disease</h3>
+<p>A new pathogen can cause a population crash, especially if individuals are not yet resistant. Example: Dutch elm disease (a fungus) wiped out most British elm trees in the 1970s, also affecting insects that depend on them.</p>
+
+<!-- Predator-prey cycle SVG -->
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Predator-prey population cycle</text>
+  <!-- Axes -->
+  <line x1="60" y1="250" x2="660" y2="250" stroke="#374151" stroke-width="1.5"/>
+  <line x1="60" y1="250" x2="60" y2="40" stroke="#374151" stroke-width="1.5"/>
+  <text x="360" y="280" text-anchor="middle" font-size="12" fill="#374151">Time</text>
+  <text x="30" y="145" text-anchor="middle" font-size="12" fill="#374151" transform="rotate(-90 30 145)">Population size</text>
+  <!-- Prey (sine) -->
+  <path d="M 60 145 Q 110 55 160 145 T 260 145 T 360 145 T 460 145 T 560 145 T 660 145" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+  <!-- Predator (sine lagged) -->
+  <path d="M 60 180 Q 130 100 200 180 T 300 180 T 400 180 T 500 180 T 600 180 T 700 180" fill="none" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="600" y="60" font-size="12" fill="#16a34a">Prey (e.g. hare)</text>
+  <text x="580" y="220" font-size="12" fill="#b91c1c">Predator (e.g. lynx)</text>
+</svg>
+
+<div class="exam-tip">Predator peaks <strong>lag behind</strong> prey peaks — the prey population has to grow first before there is enough food to support more predators.</div>
+
+<h2>3. Sampling Techniques</h2>
+<p>Biologists can't count every organism in a field. Instead, they sample a small representative area and scale up. The method depends on whether the organism moves.</p>
 
 <h3>Quadrats</h3>
+<p>A <strong>quadrat</strong> is a square frame (typically 0.5 m or 1 m on each side) placed on the ground. Inside it, count the number of individuals of a species (or estimate % cover for plants). Used for plants, slow-moving or sessile animals (e.g. barnacles, limpets).</p>
+
+<!-- Quadrat SVG -->
+<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;margin:20px auto;display:block;">
+  <text x="300" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">Quadrat sampling</text>
+  <!-- Ground -->
+  <rect x="30" y="40" width="540" height="160" fill="#f0fdf4" stroke="#166534"/>
+  <!-- Grass pattern -->
+  <g fill="#16a34a" opacity="0.6">
+    <circle cx="80" cy="80" r="5"/>
+    <circle cx="120" cy="120" r="5"/>
+    <circle cx="200" cy="100" r="5"/>
+    <circle cx="260" cy="160" r="5"/>
+    <circle cx="320" cy="70" r="5"/>
+    <circle cx="380" cy="130" r="5"/>
+    <circle cx="440" cy="90" r="5"/>
+    <circle cx="500" cy="170" r="5"/>
+    <circle cx="150" cy="180" r="5"/>
+    <circle cx="240" cy="60" r="5"/>
+  </g>
+  <!-- Quadrat frame -->
+  <rect x="180" y="70" width="160" height="100" fill="none" stroke="#b91c1c" stroke-width="3"/>
+  <line x1="180" y1="103" x2="340" y2="103" stroke="#b91c1c" stroke-width="1"/>
+  <line x1="180" y1="136" x2="340" y2="136" stroke="#b91c1c" stroke-width="1"/>
+  <line x1="233" y1="70" x2="233" y2="170" stroke="#b91c1c" stroke-width="1"/>
+  <line x1="286" y1="70" x2="286" y2="170" stroke="#b91c1c" stroke-width="1"/>
+  <text x="260" y="200" text-anchor="middle" font-size="11" fill="#b91c1c">0.5 m &times; 0.5 m quadrat (area 0.25 m&#178;)</text>
+</svg>
+
+<h3>Random vs systematic sampling</h3>
+<ul>
+    <li><strong>Random sampling</strong> — used when a habitat is fairly uniform. Lay two tape measures at right angles to make a grid; use a random-number generator to pick coordinates; place a quadrat there.</li>
+    <li><strong>Systematic sampling</strong> (transect) — used when conditions change across the habitat. See section B3.29.</li>
+</ul>
+
+<h3>Techniques for mobile animals</h3>
+<table>
+    <tr><th>Technique</th><th>What it catches</th><th>How it works</th></tr>
+    <tr><td>Pooter</td><td>Small ground insects</td><td>Suck through a tube; a filter stops insects reaching your mouth</td></tr>
+    <tr><td>Sweep net</td><td>Flying insects and insects in long grass</td><td>Sweep through vegetation in a figure-of-8</td></tr>
+    <tr><td>Pitfall trap</td><td>Ground-dwelling beetles, spiders</td><td>Buried container with a cover to stop rain; animals fall in and cannot climb out</td></tr>
+    <tr><td>Tree beating</td><td>Insects in tree canopy</td><td>Hold a sheet beneath a branch, strike with a stick, collect what falls</td></tr>
+    <tr><td>Kick sampling</td><td>Freshwater invertebrates in rivers</td><td>Disturb the river bed with feet while holding a net downstream</td></tr>
+</table>
+
+<h3>Calculating population size</h3>
+<div class="definition">
+    Estimated population = mean number per m&#178; &times; total area of habitat
+</div>
+<p><strong>Worked example:</strong> A student places 10 quadrats of 0.25 m&#178; randomly in a field of 200 m&#178;. Daisy counts per quadrat: 4, 5, 3, 4, 6, 5, 5, 4, 7, 7. Estimate the total number of daisies.</p>
+<pre>Mean per quadrat = (4+5+3+4+6+5+5+4+7+7) &divide; 10 = 50 &divide; 10 = 5
+Mean per m&#178;     = 5 &divide; 0.25 = 20 daisies per m&#178;
+Total            = 20 &times; 200 = 4000 daisies</pre>
+
+<h2>4. Distribution Along a Transect</h2>
+<p>When a habitat changes gradually &mdash; for example from under a tree canopy to open field &mdash; you need to see how distribution changes along the gradient. Lay a <strong>tape measure (transect)</strong> across the gradient and sample at regular intervals.</p>
+
+<ul>
+    <li><strong>Line transect</strong> &mdash; record every species that touches the line at each interval.</li>
+    <li><strong>Belt transect</strong> &mdash; place a quadrat at each interval and record % cover or counts.</li>
+</ul>
+
+<p>Example investigation: light intensity vs grass cover along a transect from under a tree out into open field. You would expect grass cover to rise as light intensity rises. Use a <strong>light meter</strong> at each point to measure light intensity (lux) and a quadrat to estimate % grass cover.</p>
+
+<!-- Transect SVG -->
+<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">Belt transect from tree canopy into open field</text>
+  <!-- Tree -->
+  <ellipse cx="100" cy="90" rx="60" ry="45" fill="#16a34a" opacity="0.7"/>
+  <rect x="90" y="120" width="20" height="40" fill="#78350f"/>
+  <!-- Ground -->
+  <rect x="0" y="160" width="700" height="60" fill="#f0fdf4"/>
+  <!-- Transect line -->
+  <line x1="100" y1="180" x2="660" y2="180" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 4"/>
+  <!-- Quadrats along transect -->
+  <rect x="95" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="195" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="295" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="395" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="495" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <rect x="595" y="170" width="20" height="20" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+  <!-- Interval ticks -->
+  <text x="105" y="210" text-anchor="middle" font-size="10" fill="#374151">0 m</text>
+  <text x="205" y="210" text-anchor="middle" font-size="10" fill="#374151">1 m</text>
+  <text x="305" y="210" text-anchor="middle" font-size="10" fill="#374151">2 m</text>
+  <text x="405" y="210" text-anchor="middle" font-size="10" fill="#374151">3 m</text>
+  <text x="505" y="210" text-anchor="middle" font-size="10" fill="#374151">4 m</text>
+  <text x="605" y="210" text-anchor="middle" font-size="10" fill="#374151">5 m</text>
+  <text x="400" y="245" text-anchor="middle" font-size="11" fill="#374151">Quadrat placed every metre along the tape; % grass cover and light intensity recorded</text>
+</svg>
+
+<h2>5. Practical: Quadrats and Belt Transects</h2>
+<h3>Aim</h3>
+<p>To estimate the population size of a plant species in a habitat using random quadrats, <strong>and</strong> to investigate how the distribution of organisms changes along an environmental gradient (e.g. light intensity under a tree) using a belt transect.</p>
+
+<h3>Equipment / apparatus</h3>
+<ul>
+    <li>0.5 m &times; 0.5 m (0.25 m&sup2;) wire quadrat frame, or 1 m &times; 1 m</li>
+    <li>Two 20 m measuring tapes (to set up grid coordinates)</li>
+    <li>Random number generator (calculator / phone)</li>
+    <li>Identification keys for plants</li>
+    <li>Light meter (lux), soil thermometer, moisture meter (for environmental factors)</li>
+</ul>
+
+<h3>Method (random sampling — estimating population)</h3>
 <ol>
-  <li>Use a fixed quadrat (e.g. 0.5 m × 0.5 m) placed randomly to count organisms or estimate cover.</li>
-  <li>Random sampling: use a random number generator for coordinates so the sample is unbiased.</li>
-  <li>Calculate <strong>mean count per quadrat</strong>, then scale up to whole habitat: total population = mean × (habitat area ÷ quadrat area).</li>
+    <li>Lay two tapes at right angles to form x- and y-axes of a grid on the field (e.g. 20 m &times; 20 m).</li>
+    <li>Use random numbers to generate coordinate pairs (e.g. 7, 14).</li>
+    <li>Place a 0.25 m&sup2; quadrat at each coordinate.</li>
+    <li>Count the number of individuals of the target species (e.g. daisies) in each quadrat.</li>
+    <li>Repeat for at least 10 quadrats (more is better).</li>
+    <li>Calculate the mean number per quadrat.</li>
+    <li>Estimate the total population: <code>mean per quadrat &times; (total area &divide; quadrat area)</code>.<br>
+        e.g. mean = 5 daisies / 0.25 m&sup2;; field = 400 m&sup2;. Estimated total = 5 &times; (400 &divide; 0.25) = 8000 daisies.</li>
 </ol>
 
-<h3>Transects</h3>
-<p>A line laid across an area; quadrats placed at intervals along it. Used to investigate how distribution changes along a gradient (e.g. light from a tree to open ground).</p>
-
-<h3>Capture-mark-recapture</h3>
-<p>Used for mobile animals.</p>
+<h3>Method (belt transect — distribution)</h3>
 <ol>
-  <li>Capture sample C₁; mark and release.</li>
-  <li>Wait for them to mix back into the population.</li>
-  <li>Capture another sample C₂; count how many are marked (M).</li>
-  <li>Estimate population size N = (C₁ × C₂) ÷ M.</li>
+    <li>Run a tape measure in a straight line along the environmental gradient (e.g. from under a tree into open grass).</li>
+    <li>Place a quadrat every 1 m (or at set intervals).</li>
+    <li>At each quadrat, estimate <strong>percentage cover</strong> of each species and measure light intensity (lux).</li>
+    <li>Plot percentage cover and light intensity against distance.</li>
 </ol>
 
-<div class="exam-tip">Mark-recapture assumes: marks don't harm or change behaviour; marked animals mix randomly; no births/deaths/migration between samples. State at least one assumption when asked about reliability.</div>
+<h3>Variables</h3>
+<ul>
+    <li><strong>Random sampling IV:</strong> position of quadrat (random). <strong>DV:</strong> number of individuals.</li>
+    <li><strong>Transect IV:</strong> distance along gradient. <strong>DV:</strong> % cover or number of species.</li>
+    <li><strong>Control variables:</strong> same observer, same quadrat size, same time of day, same identification key.</li>
+</ul>
 
-<h2>3. Distribution and biodiversity</h2>
-<div class="definition"><strong>Biodiversity</strong> is the variety of all living organisms in an ecosystem. Higher biodiversity → more stable ecosystem because more species can fill each role.</div>
+<h3>Results / expected observations</h3>
+<ul>
+    <li>Under a tree: low light, fewer species, shade-tolerant species (moss, ivy) dominate.</li>
+    <li>In the open: higher light, more grass and daisies.</li>
+    <li>Graph of % cover vs distance shows species replacing each other along the gradient.</li>
+</ul>
 
-<h2>4. Human effects on populations</h2>
+<h3>Safety / risk assessment</h3>
+<ul>
+    <li>Work in pairs, stay in sight of the teacher.</li>
+    <li>Check ground for glass, hazards, nettles.</li>
+    <li>Wash hands after contact with soil.</li>
+    <li>Sun safety: hats, sunscreen, water.</li>
+</ul>
+
+<h3>Improvements / sources of error</h3>
+<ul>
+    <li>Too few quadrats &rarr; larger sample gives a more reliable mean.</li>
+    <li>Identification errors &rarr; use a key, or photograph unknown species.</li>
+    <li>% cover estimates are subjective &rarr; have two observers and take the mean.</li>
+    <li>"Random" sampling not truly random &rarr; use a random-number generator, not guessing.</li>
+    </ul>
+
+<!-- ============================================================ -->
+
+<h2>6. Capture-Recapture (Lincoln Index)</h2>
+<p>For mobile animals you cannot count directly, use the <strong>Lincoln index</strong>:</p>
+<div class="definition">
+    Estimated population size = (n&#8321; &times; n&#8322;) &divide; n&#8323;<br>
+    where n&#8321; = number caught and marked first time; n&#8322; = number caught second time; n&#8323; = number in the second catch that were already marked.
+</div>
+
+<p><strong>Worked example:</strong> A biologist catches 60 woodlice and marks them with a tiny dot of non-toxic paint, then releases them. A week later she catches 80 woodlice; 15 are marked.</p>
+<pre>N = (60 &times; 80) &divide; 15 = 4800 &divide; 15 = 320 woodlice</pre>
+
+<div class="exam-tip">Assumptions for the Lincoln index: (1) the mark does not harm the animal or make it easier to catch/see, (2) marked animals mix fully back into the population, (3) no births, deaths or migration between the two catches.</div>
+
+<h2>7. Human effects on populations</h2>
 <table>
   <tr><th>Human activity</th><th>Effect</th></tr>
   <tr><td>Deforestation</td><td>Loss of habitat → reduced biodiversity; reduces CO₂ absorption.</td></tr>
@@ -80,7 +288,56 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td>Overfishing / overhunting</td><td>Population crash; can drive species to extinction.</td></tr>
 </table>
 
-<h2>5. Indicator species</h2>
+<h2>8. Eutrophication</h2>
+<p>When fertilisers (nitrates, phosphates) wash off fields into rivers and lakes, a chain reaction damages the freshwater ecosystem.</p>
+
+<!-- Eutrophication flowchart SVG -->
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Eutrophication pathway</text>
+  <defs>
+    <marker id="s20-s8-arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a8a"/></marker>
+  </defs>
+  <!-- Boxes -->
+  <g font-size="12" fill="#1e3a8a">
+    <rect x="40" y="50" width="210" height="60" rx="6" fill="#dbeafe" stroke="#1e3a8a"/>
+    <text x="145" y="75" text-anchor="middle">Fertiliser applied to fields</text>
+    <text x="145" y="95" text-anchor="middle">(nitrate / phosphate)</text>
+    <rect x="40" y="170" width="210" height="60" rx="6" fill="#dbeafe" stroke="#1e3a8a"/>
+    <text x="145" y="195" text-anchor="middle">Rainwater washes fertiliser</text>
+    <text x="145" y="215" text-anchor="middle">into river / lake (runoff)</text>
+    <rect x="40" y="290" width="210" height="60" rx="6" fill="#d9f99d" stroke="#3f6212"/>
+    <text x="145" y="315" text-anchor="middle" fill="#365314">Algae grow rapidly</text>
+    <text x="145" y="335" text-anchor="middle" fill="#365314">(algal bloom)</text>
+
+    <rect x="470" y="50" width="210" height="60" rx="6" fill="#fef9c3" stroke="#a16207"/>
+    <text x="575" y="75" text-anchor="middle" fill="#713f12">Algae block sunlight</text>
+    <text x="575" y="95" text-anchor="middle" fill="#713f12">so aquatic plants die</text>
+    <rect x="470" y="170" width="210" height="60" rx="6" fill="#fee2e2" stroke="#991b1b"/>
+    <text x="575" y="195" text-anchor="middle" fill="#7f1d1d">Decomposers feed on dead plants,</text>
+    <text x="575" y="215" text-anchor="middle" fill="#7f1d1d">respire aerobically, use up O&#8322;</text>
+    <rect x="470" y="290" width="210" height="60" rx="6" fill="#111827" stroke="#000"/>
+    <text x="575" y="315" text-anchor="middle" fill="#fff">Fish and aerobic</text>
+    <text x="575" y="335" text-anchor="middle" fill="#fff">invertebrates die (suffocate)</text>
+  </g>
+  <!-- Arrows -->
+  <line x1="145" y1="110" x2="145" y2="170" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s20-s8-arrE)"/>
+  <line x1="145" y1="230" x2="145" y2="290" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s20-s8-arrE)"/>
+  <path d="M 250 320 Q 360 320 470 80" fill="none" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s20-s8-arrE)"/>
+  <line x1="575" y1="110" x2="575" y2="170" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s20-s8-arrE)"/>
+  <line x1="575" y1="230" x2="575" y2="290" stroke="#1e3a8a" stroke-width="2" marker-end="url(#s20-s8-arrE)"/>
+</svg>
+
+<div class="exam-tip">Students often write "algae use up all the oxygen" &mdash; wrong. It is the <strong>decomposers (bacteria)</strong> breaking down the dead plant/algal material that use up the O&#8322; by aerobic respiration.</div>
+
+<h2>9. Bioaccumulation</h2>
+<p>Some poisons, such as certain pesticides and heavy metals, do not break down and are not removed from the body. This leads to <strong>bioaccumulation</strong>.</p>
+<ol>
+  <li>Producers take in a small amount of the poison.</li>
+  <li>Each consumer eats many of the organisms below it in the food chain, and the poison from all of them stays in its body.</li>
+  <li>The amount in each organism goes up at every step, so the <strong>top predator</strong> has the most and may die or fail to breed.</li>
+</ol>
+
+<h2>10. Indicator species</h2>
 <table>
   <tr><th>Species</th><th>Indicates</th></tr>
   <tr><td>Lichens (sensitive to SO₂)</td><td>Air quality — only grow in clean air.</td></tr>
@@ -88,7 +345,7 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td>Bloodworms / sludge worms</td><td>Polluted, low-O₂ water.</td></tr>
 </table>
 
-<h2>6. Conservation</h2>
+<h2>11. Conservation</h2>
 <table>
   <tr><th>Method</th><th>How</th></tr>
   <tr><td>Protected reserves</td><td>National Parks, SSSI, marine protected areas.</td></tr>
@@ -98,7 +355,7 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td>Habitat restoration</td><td>Replant forests, restore wetlands.</td></tr>
 </table>
 
-<h2>7. Summary checklist</h2>
+<h2>12. Summary checklist</h2>
 <ul>
   <li>Distinguish abiotic and biotic factors.</li>
   <li>Describe how to use quadrats, transects and capture-mark-recapture.</li>
@@ -107,4 +364,5 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Give two indicator species and what they show.</li>
   <li>List four conservation methods.</li>
 </ul>
+
 </div></body></html>

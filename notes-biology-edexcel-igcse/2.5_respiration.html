@@ -1,16 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edexcel IGCSE Biology 2.5 — Respiration</title>
-<style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; padding: 40px; } .container { max-width: 820px; margin: 0 auto; } h1 { font-size: 2rem; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; } .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; } h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; } h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; } p, ul { margin-bottom: 14px; } ul { padding-left: 24px; } li { margin-bottom: 6px; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; } th, td { border: 1px solid #d1d5db; padding: 10px 14px; } th { background: #f0f4ff; color: #1e40af; } tr:nth-child(even) { background: #f9fafb; } .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; } @media print { body { padding: 20px; font-size: 11pt; } }
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -18,45 +54,123 @@
 <h1>2.5 Respiration</h1>
 <p class="spec-ref">Edexcel International GCSE Biology (4BI1) &mdash; Paper 1</p>
 
-<h2>2.5.1 What is respiration?</h2>
+<h2>1. What is respiration?</h2>
 <div class="definition">Respiration is the <strong>chemical breakdown of nutrients inside cells to release energy as ATP</strong>. It happens in <strong>every living cell</strong>, not just during exercise. Do not confuse it with "breathing" (ventilation).</div>
 
-<h2>2.5.2 Aerobic Respiration</h2>
-<p>Requires oxygen. Happens mainly in <strong>mitochondria</strong>.<br>
-Word: glucose + oxygen → carbon dioxide + water (+ lots of ATP)<br>
-Symbol: <strong>C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O</strong>.<br>
-Yields about <strong>32 ATP per glucose</strong>.</p>
+<h2>2. Respiration</h2>
+<div class="definition">
+    <strong>Respiration</strong> is a series of chemical reactions in cells that <em>release energy from glucose</em>. The energy is stored temporarily in a molecule called <strong>ATP</strong>, which powers all the energy-requiring processes in the cell. Respiration is <em>not</em> breathing — it happens inside every living cell.
+</div>
 
-<h2>2.5.3 Anaerobic Respiration</h2>
-<table><tr><th></th><th>Animal muscle</th><th>Yeast (fermentation)</th></tr>
-<tr><td>Equation</td><td>glucose → lactic acid</td><td>glucose → ethanol + CO₂</td></tr>
-<tr><td>Energy yield</td><td>Low (2 ATP)</td><td>Low (2 ATP)</td></tr>
-<tr><td>Products build-up</td><td>Lactic acid causes fatigue &amp; oxygen debt</td><td>Ethanol and CO₂ used commercially</td></tr>
-<tr><td>Uses</td><td>Short burst of intense exercise</td><td>Brewing beer, wine; making bread</td></tr></table>
+<h3>Aerobic respiration (with oxygen)</h3>
 
-<svg viewBox="0 0 720 180" style="width:100%;max-width:720px;margin:20px auto;display:block;">
-<text x="360" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e40af">Aerobic vs Anaerobic respiration</text>
-<!-- Aerobic -->
-<rect x="40" y="40" width="310" height="110" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
-<text x="195" y="65" text-anchor="middle" font-size="12" font-weight="bold" fill="#14532d">Aerobic (with O₂)</text>
-<text x="195" y="90" text-anchor="middle" font-size="11" fill="#14532d">glucose + O₂ → CO₂ + H₂O</text>
-<text x="195" y="115" text-anchor="middle" font-size="11" fill="#14532d">~32 ATP / glucose</text>
-<text x="195" y="135" text-anchor="middle" font-size="10" fill="#16a34a">In mitochondria. Full oxidation.</text>
-<!-- Anaerobic -->
-<rect x="370" y="40" width="310" height="110" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
-<text x="525" y="65" text-anchor="middle" font-size="12" font-weight="bold" fill="#7f1d1d">Anaerobic (no O₂)</text>
-<text x="525" y="85" text-anchor="middle" font-size="11" fill="#7f1d1d">Muscle: glucose → lactic acid</text>
-<text x="525" y="100" text-anchor="middle" font-size="11" fill="#7f1d1d">Yeast: glucose → ethanol + CO₂</text>
-<text x="525" y="120" text-anchor="middle" font-size="11" fill="#7f1d1d">~2 ATP / glucose</text>
-<text x="525" y="138" text-anchor="middle" font-size="10" fill="#dc2626">In cytoplasm only. Incomplete breakdown.</text>
-</svg>
+<p>Occurs in the <strong>mitochondria</strong>. Requires oxygen. Releases a large amount of energy per glucose molecule.</p>
 
-<h2>2.5.4 Oxygen Debt</h2>
+<pre>glucose + oxygen  &rarr;  carbon dioxide + water  (+ energy/ATP)
+
+C&#8326;H&#8321;&#8322;O&#8326; + 6 O&#8322;  &rarr;  6 CO&#8322; + 6 H&#8322;O</pre>
+
+<h3>Anaerobic respiration in humans (no oxygen)</h3>
+
+<p>Happens in muscle cells during vigorous exercise when oxygen cannot be supplied fast enough. Glucose is only <em>partially</em> broken down, so much less energy is released.</p>
+
+<pre>glucose  &rarr;  lactic acid  (+ a little energy)</pre>
+
+<p>Lactic acid builds up and lowers the pH of the muscle, causing fatigue and cramp. The oxygen needed after exercise to break down the lactic acid is called the <strong>oxygen debt</strong> — it is why you keep breathing heavily after you stop running.</p>
+
+<h3>Anaerobic respiration in yeast (fermentation)</h3>
+
+<p>Yeast is a single-celled fungus. In the absence of oxygen, it carries out <strong>fermentation</strong>:</p>
+
+<pre>glucose  &rarr;  ethanol + carbon dioxide  (+ a little energy)</pre>
+
+<p>This reaction is used in <strong>brewing</strong> (the ethanol produces alcohol) and <strong>breadmaking</strong> (the CO&#8322; bubbles make the dough rise; the ethanol evaporates during baking).</p>
+
+<h3>Comparison table</h3>
+
+<table>
+    <tr><th>Feature</th><th>Aerobic</th><th>Anaerobic (human muscle)</th><th>Anaerobic (yeast)</th></tr>
+    <tr><td>Oxygen needed?</td><td>Yes</td><td>No</td><td>No</td></tr>
+    <tr><td>Glucose broken down</td><td>Completely</td><td>Partially</td><td>Partially</td></tr>
+    <tr><td>Products</td><td>CO&#8322; + H&#8322;O</td><td>Lactic acid</td><td>Ethanol + CO&#8322;</td></tr>
+    <tr><td>Energy (ATP) released per glucose</td><td>Large (~38 ATP)</td><td>Small (2 ATP)</td><td>Small (2 ATP)</td></tr>
+    <tr><td>Location</td><td>Mitochondria</td><td>Cytoplasm</td><td>Cytoplasm</td></tr>
+    <tr><td>Uses</td><td>Normal cell activity</td><td>Sprinting, heavy lifting</td><td>Brewing, breadmaking</td></tr>
+</table>
+
+<div class="exam-tip">Learn the <strong>symbol equation for aerobic respiration by heart</strong> — it often carries a whole 2 marks on its own. Balance check: 6 C + 12 H + 18 O on each side.</div>
+
+<h2>3. Uses of Energy from Respiration</h2>
+<p>The energy released by respiration is used for:</p>
+
+<ul>
+    <li><strong>Muscle contraction</strong> — movement, posture, heartbeat.</li>
+    <li><strong>Active transport</strong> — moving ions/molecules against a concentration gradient (e.g. mineral ion uptake in root hair cells, glucose reabsorption in kidneys).</li>
+    <li><strong>Synthesis of large molecules</strong> — building proteins from amino acids, DNA replication, making starch/glycogen.</li>
+    <li><strong>Keeping warm</strong> — mammals and birds release heat from respiration to maintain a constant body temperature.</li>
+    <li><strong>Cell division (mitosis)</strong> — growth and repair require large amounts of energy.</li>
+</ul>
+
+<h2>4. Oxygen Debt</h2>
 <p>During intense exercise, O₂ cannot reach muscles fast enough — they respire anaerobically and produce lactic acid, which causes fatigue. After exercise, breathing and heart rate stay high to deliver extra O₂ to the liver, where lactic acid is <strong>oxidised back to CO₂ and water</strong>. This extra O₂ is the <strong>oxygen debt</strong>.</p>
 
 <div class="exam-tip">"Why does breathing stay fast after a sprint?" — because lactic acid built up during anaerobic respiration must be broken down in the liver, and this needs oxygen (oxygen debt repayment).</div>
 
 <h3>Uses of respiration energy</h3>
 <ul><li>Muscle contraction</li><li>Active transport</li><li>Protein synthesis (on ribosomes)</li><li>Cell division</li><li>Maintaining body temperature (mammals &amp; birds)</li><li>Nerve impulse conduction</li></ul>
+
+<h2>5. Investigating Respiration Rate</h2>
+<p>Respiration rate can be measured by either the <strong>uptake of oxygen</strong> or the <strong>release of carbon dioxide</strong>.</p>
+
+<h3>Method 1 &mdash; Limewater (detecting CO&#8322;)</h3>
+
+<p>Breathed-out air is bubbled through limewater. CO&#8322; turns limewater from clear to milky/cloudy. Comparing the speed at which the limewater turns cloudy between rest and after exercise shows that exercise increases the rate of respiration and therefore CO&#8322; production.</p>
+
+<h3>Method 2 &mdash; Respirometer (measuring O&#8322; uptake)</h3>
+
+<ol>
+    <li>Place a small organism (e.g. germinating peas or woodlice) in a sealed test tube containing <strong>soda lime</strong> (absorbs all CO&#8322; produced).</li>
+    <li>Connect a capillary tube containing a coloured liquid drop.</li>
+    <li>As the organism respires, oxygen is taken up but the CO&#8322; is absorbed, so the total gas volume falls and the drop moves <em>towards</em> the organism.</li>
+    <li>The distance moved per minute is a measure of the rate of oxygen consumption (and therefore respiration).</li>
+</ol>
+
+<svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="300" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Respirometer</text>
+  <!-- Test tube -->
+  <rect x="60" y="50" width="180" height="90" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <!-- Soda lime granules -->
+  <g fill="#94a3b8" stroke="#475569" stroke-width="0.5">
+    <circle cx="85" cy="125" r="4"/><circle cx="98" cy="130" r="4"/><circle cx="112" cy="122" r="4"/>
+    <circle cx="130" cy="128" r="4"/><circle cx="145" cy="123" r="4"/><circle cx="165" cy="130" r="4"/>
+    <circle cx="185" cy="125" r="4"/><circle cx="205" cy="128" r="4"/><circle cx="220" cy="122" r="4"/>
+  </g>
+  <text x="150" y="152" text-anchor="middle" font-size="10" fill="#475569">soda lime (absorbs CO&#8322;)</text>
+  <!-- Peas (organisms) -->
+  <g fill="#84cc16" stroke="#365314" stroke-width="1">
+    <circle cx="100" cy="90" r="6"/><circle cx="120" cy="85" r="6"/><circle cx="140" cy="92" r="6"/>
+    <circle cx="160" cy="86" r="6"/><circle cx="180" cy="91" r="6"/>
+  </g>
+  <text x="150" y="70" text-anchor="middle" font-size="10" fill="#365314">germinating peas</text>
+  <!-- Connection tube -->
+  <line x1="240" y1="90" x2="290" y2="90" stroke="#475569" stroke-width="3"/>
+  <!-- Capillary tube + scale -->
+  <rect x="290" y="85" width="260" height="12" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+  <!-- Coloured drop -->
+  <rect x="420" y="86" width="16" height="10" fill="#ef4444"/>
+  <!-- Arrow showing movement -->
+  <line x1="430" y1="75" x2="360" y2="75" stroke="#dc2626" stroke-width="2" marker-end="url(#arr8a)"/>
+  <defs><marker id="arr8a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 10 3, 0 6" fill="#dc2626"/></marker></defs>
+  <text x="395" y="68" text-anchor="middle" font-size="10" fill="#dc2626">drop moves this way as O&#8322; used</text>
+  <!-- Scale marks -->
+  <g stroke="#475569" stroke-width="0.8">
+    <line x1="310" y1="97" x2="310" y2="103"/><line x1="340" y1="97" x2="340" y2="103"/><line x1="370" y1="97" x2="370" y2="103"/>
+    <line x1="400" y1="97" x2="400" y2="103"/><line x1="450" y1="97" x2="450" y2="103"/><line x1="480" y1="97" x2="480" y2="103"/>
+    <line x1="510" y1="97" x2="510" y2="103"/><line x1="540" y1="97" x2="540" y2="103"/>
+  </g>
+  <text x="420" y="120" text-anchor="middle" font-size="10" fill="#475569">capillary tube with scale</text>
+</svg>
+
+<p><strong>Control variables:</strong> temperature (use a water bath), mass of organisms, type of organism. <strong>Control experiment:</strong> a tube with dead/boiled organisms, to rule out any changes caused by temperature or air pressure.</p>
 
 </div></body></html>

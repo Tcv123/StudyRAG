@@ -5,30 +5,48 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
 .container { max-width: 820px; margin: 0 auto; }
-h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
 .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
 p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-strong { color: #1a1a2e; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
 th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-th { background: #ecfdf5; color: #14532d; font-weight: 600; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
 tr:nth-child(even) { background: #f9fafb; }
-.definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-.case { background: #fef9c3; border: 1px solid #ca8a04; padding: 14px 18px; margin: 16px 0; border-radius: 8px; }
-.case::before { content: "Case study: "; font-weight: 700; color: #854d0e; }
-@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -57,14 +75,43 @@ tr:nth-child(even) { background: #f9fafb; }
 <div class="exam-tip">Common error: do NOT say "the giraffe stretched its neck so its offspring had longer necks" — that's Lamarck's incorrect idea. Always frame natural selection in terms of inherited variation already present in the population.</div>
 
 <h2>3. Worked examples</h2>
-
 <div class="case"><strong>Antibiotic-resistant bacteria (MRSA).</strong> Some bacteria randomly mutate to become resistant to an antibiotic. When the antibiotic is used, susceptible bacteria die but resistant bacteria survive and reproduce. Over generations the resistant strain dominates. Plasmids can transfer resistance genes to other bacteria, accelerating spread.</div>
 
 <div class="case"><strong>Peppered moths (Industrial revolution).</strong> Pre-1850, light moths camouflaged on lichen-covered trees; rare dark mutants were eaten by birds. As soot from factories blackened tree trunks (1850–1920), dark moths became better camouflaged → light moths eaten more often → dark form dominated. After clean-air laws, lichen returned and the light form recovered.</div>
 
 <div class="case"><strong>Darwin's finches.</strong> Different islands had different food sources (seeds, insects, cactus). Over generations, finch beak shapes diverged to suit each food, eventually producing distinct species.</div>
 
-<h2>4. Speciation</h2>
+<h2>4. Antibiotic Resistance — Evolution in Action</h2>
+<div class="definition">
+    <strong>Antibiotic resistance</strong> is the ability of a bacterium to survive exposure to an antibiotic that would normally kill it. Resistance arises by <strong>mutation</strong> and spreads by <strong>natural selection</strong>.
+</div>
+
+<p>Antibiotics (such as penicillin, methicillin and streptomycin) kill bacteria or stop them reproducing, and have saved millions of lives since the 1940s. Resistance has evolved alarmingly quickly because bacteria reproduce very fast &mdash; a population can double every 20 minutes, so many generations pass in a single day.</p>
+
+<h3>How Resistance Evolves</h3>
+<ol>
+    <li>A large population of bacteria contains random <strong>mutations</strong>. By chance, one bacterium has a mutation that makes it resistant to an antibiotic (e.g. it produces an enzyme that breaks down the drug, or changes the shape of the protein the drug targets).</li>
+    <li>When the antibiotic is used, the non-resistant bacteria are killed but the resistant one <strong>survives</strong>.</li>
+    <li>With its competitors gone, the resistant bacterium <strong>reproduces rapidly</strong> by binary fission, passing on the resistance allele to all its offspring.</li>
+    <li>Within days, the whole infection may be resistant &mdash; the antibiotic no longer works.</li>
+</ol>
+
+<div class="case-study">
+    <strong>MRSA (methicillin-resistant <em>Staphylococcus aureus</em>).</strong> <em>S. aureus</em> is a common skin bacterium that can cause serious wound and blood infections. In hospitals, the heavy use of the antibiotic methicillin killed off non-resistant strains &mdash; but strains with a mutated <em>mecA</em> gene (which produces a penicillin-binding protein the antibiotic cannot bind to) survived and multiplied. MRSA now causes tens of thousands of hospital deaths worldwide each year and must be treated with rarer last-line antibiotics such as vancomycin. Some strains have now developed resistance to vancomycin too (VRSA).
+</div>
+
+<h3>Slowing the Spread of Resistance</h3>
+<ul>
+    <li>Doctors avoid prescribing antibiotics for viral infections (antibiotics don't work on viruses anyway).</li>
+    <li>Patients must complete the full course even if they feel better, so no partly-treated bacteria are left alive.</li>
+    <li>Antibiotic use in agriculture (healthy farm animals) is being restricted.</li>
+    <li>Pharmaceutical companies are investing in developing new antibiotics &mdash; but it takes 10+ years and is often not profitable.</li>
+    <li>Hospitals enforce strict hand-washing and isolation procedures.</li>
+</ul>
+
+<div class="exam-tip">Key language: antibiotics do <strong>not</strong> "cause" resistance. Mutations happen randomly, independently of the antibiotic. The antibiotic <strong>selects for</strong> already-resistant bacteria by killing the rest. Be careful never to write "the bacteria developed resistance because of the antibiotic" &mdash; this is the Lamarckian mistake.</div>
+
+<h2>5. Speciation</h2>
 <div class="definition"><strong>Speciation</strong> is the formation of a new species. It happens when two populations of one species become reproductively isolated for long enough that they no longer interbreed to produce fertile offspring.</div>
 
 <h3>Steps</h3>
@@ -75,23 +122,165 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Eventually individuals from the two populations can no longer interbreed → new species.</li>
 </ol>
 
-<h2>5. Selective breeding (artificial selection)</h2>
-<p>Humans choose parents with desired traits. Examples: high-yield wheat, woolly sheep, dog breeds. Mechanism is similar to natural selection but the "selection pressure" is human choice. Drawback: reduced genetic variation makes populations vulnerable to new diseases.</p>
+<h2>6. Selective Breeding (Artificial Selection)</h2>
+<div class="definition">
+    <strong>Selective breeding</strong> is the deliberate choice by humans of which organisms to breed together, so that offspring inherit desired characteristics. Over many generations, the population changes in a useful direction.
+</div>
 
-<h2>6. Genetic engineering</h2>
-<p>Faster than selective breeding; transfers specific gene(s) directly. Covered in B1.3.</p>
+<p>Humans have been doing this for at least 10,000 years, since we domesticated wolves into dogs and selectively bred wild grasses into wheat, barley and maize. The principle is identical to natural selection &mdash; except the "selection pressure" is the human farmer, not the environment.</p>
 
-<h2>7. Classification of organisms</h2>
+<h3>The Process</h3>
+<ol>
+    <li>Choose parents that best show the desired characteristic (e.g. highest milk yield, most disease-resistant crop).</li>
+    <li>Breed them together.</li>
+    <li>From their offspring, select those that most strongly show the desired trait.</li>
+    <li>Breed the selected offspring together.</li>
+    <li>Repeat over many generations &mdash; the trait becomes stronger and more uniform in the population.</li>
+</ol>
+
 <table>
-  <tr><th>System</th><th>Detail</th></tr>
-  <tr><td><strong>Linnaean</strong> (1750s)</td><td>Kingdom → Phylum → Class → Order → Family → Genus → Species. Based on observable features.</td></tr>
-  <tr><td><strong>Three-domain (Woese, 1990)</strong></td><td>Archaea, Bacteria, Eukarya — based on genetic and biochemical differences.</td></tr>
+    <tr><th>Example</th><th>Desired trait selected for</th></tr>
+    <tr><td>Dairy cows (Holsteins)</td><td>High milk yield &mdash; modern dairy cows produce ~30 L milk per day, 10× more than 100 years ago</td></tr>
+    <tr><td>Wheat</td><td>Short stems (don't fall over), high yield, disease resistance (e.g. resistance to rust fungi)</td></tr>
+    <tr><td>Domestic dogs</td><td>Docile temperament, specific appearances, working abilities (herding, hunting, retrieving)</td></tr>
+    <tr><td>Racehorses</td><td>Speed, stamina, muscle development</td></tr>
+    <tr><td>Chickens</td><td>Fast growth (broilers), high egg laying (layers)</td></tr>
+    <tr><td>Tomatoes</td><td>Larger fruit, uniform ripening, longer shelf life</td></tr>
 </table>
 
-<h3>Evolutionary trees</h3>
-<p>Show how species are related. Closer branching = more recent common ancestor. Modern trees are based on DNA evidence and are more accurate than those based on shape alone.</p>
+<h3>Problems with Selective Breeding</h3>
+<p>The advantage of selective breeding &mdash; concentrating useful alleles &mdash; is also its main problem: it <strong>reduces the gene pool</strong> (the range of alleles in the population).</p>
 
-<h2>8. Summary checklist</h2>
+<ul>
+    <li><strong>Reduced genetic variation</strong> makes the species vulnerable. If a new disease appears, there are few resistant individuals. An entire crop or herd can be wiped out.</li>
+    <li><strong>Inbreeding depression.</strong> Breeding close relatives together (common to keep a trait "pure") brings together harmful recessive alleles, leading to health problems.</li>
+    <li><strong>Pedigree dog health issues.</strong> Bulldogs bred for flat faces suffer breathing difficulties; German Shepherds bred for sloping backs develop hip dysplasia; Cavalier King Charles Spaniels have skulls too small for their brains (syringomyelia); Dalmatians commonly develop deafness and bladder stones.</li>
+    <li><strong>Animal welfare concerns</strong> &mdash; many "breed standards" prioritise appearance over the animal's quality of life.</li>
+    <li><strong>Loss of useful wild alleles</strong> that might help adapt to future environmental changes.</li>
+</ul>
+
+<h2>7. Classification — The Linnaean System</h2>
+<div class="definition">
+    <strong>Classification</strong> is the grouping of living organisms according to shared characteristics. The <strong>Linnaean system</strong>, devised by Carl Linnaeus in the 1700s, groups organisms into seven nested levels based on their physical features.
+</div>
+
+<h3>The Seven Levels</h3>
+<table>
+    <tr><th>Level</th><th>Meaning</th><th>Human example</th></tr>
+    <tr><td>Kingdom</td><td>Broadest group (e.g. animals, plants)</td><td>Animalia</td></tr>
+    <tr><td>Phylum</td><td>Major body plans (e.g. backbone present)</td><td>Chordata</td></tr>
+    <tr><td>Class</td><td>Major groupings within a phylum</td><td>Mammalia</td></tr>
+    <tr><td>Order</td><td>Related families</td><td>Primates</td></tr>
+    <tr><td>Family</td><td>Closely related genera</td><td>Hominidae</td></tr>
+    <tr><td>Genus</td><td>Very closely related species</td><td><em>Homo</em></td></tr>
+    <tr><td>Species</td><td>Individuals that can interbreed to produce fertile offspring</td><td><em>sapiens</em></td></tr>
+</table>
+
+<div class="exam-tip">Mnemonic: <strong>K</strong>ing <strong>P</strong>hilip <strong>C</strong>ame <strong>O</strong>ver <strong>F</strong>or <strong>G</strong>ood <strong>S</strong>oup &mdash; Kingdom, Phylum, Class, Order, Family, Genus, Species.</div>
+
+<h3>Binomial Naming</h3>
+<p>Linnaeus also introduced the <strong>binomial system</strong> of naming species: every organism has a two-part Latin name consisting of its <strong>Genus</strong> (capitalised) and <strong>species</strong> (lowercase), both in italics. For example:</p>
+
+<ul>
+    <li><em>Homo sapiens</em> &mdash; modern humans</li>
+    <li><em>Panthera leo</em> &mdash; lion</li>
+    <li><em>Panthera tigris</em> &mdash; tiger (same genus as lion, so closely related)</li>
+    <li><em>Canis lupus</em> &mdash; grey wolf</li>
+    <li><em>Canis lupus familiaris</em> &mdash; domestic dog (a subspecies of wolf)</li>
+</ul>
+
+<p>Binomial naming solves the problem of common names: an "elk" in Europe is a different species from an "elk" in North America. The Latin name is universal and unambiguous, allowing scientists worldwide to communicate precisely.</p>
+
+<!-- Classification tree SVG -->
+<svg viewBox="-9 0 729 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Classification of a Lion (<tspan font-style="italic">Panthera leo</tspan>)</text>
+  <g font-size="12" text-anchor="middle">
+    <!-- Kingdom -->
+    <rect x="260" y="40" width="200" height="30" rx="4" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="60" font-weight="bold" fill="#14532d">Kingdom: Animalia</text>
+    <line x1="360" y1="70" x2="360" y2="85" stroke="#374151" stroke-width="1.5"/>
+    <!-- Phylum -->
+    <rect x="260" y="85" width="200" height="30" rx="4" fill="#bbf7d0" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="105" font-weight="bold" fill="#14532d">Phylum: Chordata</text>
+    <line x1="360" y1="115" x2="360" y2="130" stroke="#374151" stroke-width="1.5"/>
+    <!-- Class -->
+    <rect x="260" y="130" width="200" height="30" rx="4" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="150" font-weight="bold" fill="#14532d">Class: Mammalia</text>
+    <line x1="360" y1="160" x2="360" y2="175" stroke="#374151" stroke-width="1.5"/>
+    <!-- Order -->
+    <rect x="260" y="175" width="200" height="30" rx="4" fill="#4ade80" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="195" font-weight="bold" fill="#14532d">Order: Carnivora</text>
+    <line x1="360" y1="205" x2="360" y2="220" stroke="#374151" stroke-width="1.5"/>
+    <!-- Family -->
+    <rect x="260" y="220" width="200" height="30" rx="4" fill="#22c55e" stroke="#166534" stroke-width="1.5"/>
+    <text x="360" y="240" font-weight="bold" fill="#fff">Family: Felidae</text>
+    <line x1="360" y1="250" x2="360" y2="265" stroke="#374151" stroke-width="1.5"/>
+    <!-- Genus -->
+    <rect x="260" y="265" width="200" height="30" rx="4" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+    <text x="360" y="285" font-weight="bold" fill="#fff">Genus: <tspan font-style="italic">Panthera</tspan></text>
+    <line x1="360" y1="295" x2="360" y2="310" stroke="#374151" stroke-width="1.5"/>
+    <!-- Species -->
+    <rect x="260" y="310" width="200" height="30" rx="4" fill="#14532d" stroke="#14532d" stroke-width="1.5"/>
+    <text x="360" y="330" font-weight="bold" fill="#fff">Species: <tspan font-style="italic">leo</tspan></text>
+    <!-- Side examples -->
+    <text x="90" y="60" font-style="italic" fill="#6b7280" font-size="11">All animals</text>
+    <text x="90" y="105" font-style="italic" fill="#6b7280" font-size="11">With backbones</text>
+    <text x="90" y="150" font-style="italic" fill="#6b7280" font-size="11">Warm-blooded, fur</text>
+    <text x="90" y="195" font-style="italic" fill="#6b7280" font-size="11">Meat eaters</text>
+    <text x="90" y="240" font-style="italic" fill="#6b7280" font-size="11">Cats</text>
+    <text x="90" y="285" font-style="italic" fill="#6b7280" font-size="11">Big cats (lion, tiger, leopard, jaguar)</text>
+    <text x="90" y="330" font-style="italic" fill="#6b7280" font-size="11">Lion only</text>
+  </g>
+</svg>
+
+<h2>8. The Three-Domain System</h2>
+<p>Until the late 1970s, scientists used a system of five Kingdoms (proposed by Whittaker in 1969): Animalia, Plantae, Fungi, Protista and Prokaryota (bacteria). In 1977, American microbiologist <strong>Carl Woese</strong> used a new technique &mdash; comparing the sequence of <strong>ribosomal RNA (rRNA)</strong> between organisms &mdash; and made a startling discovery. The "bacteria" were actually <em>two completely different groups</em> whose rRNA sequences were as different from each other as either was from a human. He proposed that all life should be divided into three <strong>domains</strong>:</p>
+
+<table>
+    <tr><th>Domain</th><th>Examples</th><th>Key features</th></tr>
+    <tr><td><strong>Bacteria</strong></td><td><em>E. coli</em>, <em>Streptococcus</em>, cyanobacteria</td><td>True bacteria; prokaryotes; live everywhere &mdash; soil, water, body</td></tr>
+    <tr><td><strong>Archaea</strong></td><td>Methanogens, <em>Sulfolobus</em>, halobacteria</td><td>Look like bacteria but different biochemistry; often found in extreme environments (hot springs, salt lakes, deep-sea vents)</td></tr>
+    <tr><td><strong>Eukarya</strong></td><td>Animals, plants, fungi, protists</td><td>Cells have a true nucleus and membrane-bound organelles</td></tr>
+</table>
+
+<p>The three-domain system is now widely accepted because molecular evidence (DNA and rRNA) is much more powerful than physical appearance alone. It showed that some organisms we had grouped together were actually more distantly related than they appeared, while others were closer.</p>
+
+<!-- Three domain tree SVG -->
+<svg viewBox="0 0 620 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:620px;margin:20px auto;display:block;">
+  <text x="310" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Woese's Three-Domain Tree of Life</text>
+  <!-- Root -->
+  <circle cx="310" cy="230" r="6" fill="#1f2937"/>
+  <text x="310" y="258" text-anchor="middle" font-size="11" fill="#6b7280">Last universal common ancestor (LUCA)</text>
+  <!-- Branches -->
+  <line x1="310" y1="230" x2="120" y2="120" stroke="#b45309" stroke-width="3"/>
+  <line x1="310" y1="230" x2="310" y2="120" stroke="#7c3aed" stroke-width="3"/>
+  <line x1="310" y1="230" x2="500" y2="120" stroke="#1d4ed8" stroke-width="3"/>
+  <!-- Branch splits for Eukarya -->
+  <line x1="500" y1="120" x2="460" y2="70" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="500" y1="120" x2="500" y2="70" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="500" y1="120" x2="540" y2="70" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="500" y1="120" x2="580" y2="70" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- Domain labels -->
+  <rect x="60" y="95" width="120" height="30" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="120" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">Bacteria</text>
+  <rect x="250" y="95" width="120" height="30" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="310" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#5b21b6">Archaea</text>
+  <rect x="440" y="95" width="120" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="500" y="115" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">Eukarya</text>
+  <!-- Eukarya sub-labels -->
+  <g font-size="10" fill="#1e3a8a" text-anchor="middle">
+    <text x="460" y="60">Protists</text>
+    <text x="500" y="60">Plants</text>
+    <text x="540" y="60">Fungi</text>
+    <text x="580" y="60">Animals</text>
+  </g>
+  <!-- Evidence label -->
+  <text x="310" y="180" text-anchor="middle" font-size="11" font-style="italic" fill="#6b7280">Based on rRNA/DNA sequence comparison</text>
+</svg>
+
+<div class="exam-tip">Remember the evidence for the three-domain system is <strong>molecular</strong> &mdash; differences in ribosomal RNA (rRNA) sequences. This was the first time classification was based on genetics, not just appearance.</div>
+
+<h2>9. Summary checklist</h2>
 <ul>
   <li>State three sources of variation.</li>
   <li>Outline the five steps of natural selection.</li>
@@ -100,4 +289,5 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Compare natural and artificial selection.</li>
   <li>Compare Linnaean and three-domain classification systems.</li>
 </ul>
+
 </div></body></html>

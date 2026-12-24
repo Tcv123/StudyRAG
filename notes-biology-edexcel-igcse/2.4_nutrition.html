@@ -1,16 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edexcel IGCSE Biology 2.4 — Nutrition</title>
-<style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; padding: 40px; } .container { max-width: 820px; margin: 0 auto; } h1 { font-size: 2rem; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; } .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; } h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; } h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; } p, ul, ol { margin-bottom: 14px; } ul, ol { padding-left: 24px; } li { margin-bottom: 6px; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; } th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; } th { background: #f0f4ff; color: #1e40af; } tr:nth-child(even) { background: #f9fafb; } .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; } @media print { body { padding: 20px; font-size: 11pt; } }
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -18,37 +54,403 @@
 <h1>2.4 Nutrition</h1>
 <p class="spec-ref">Edexcel International GCSE Biology (4BI1) &mdash; Paper 1</p>
 
-<h2>2.4.1 Plant Nutrition — Photosynthesis</h2>
-<div class="definition">Photosynthesis converts light energy into chemical energy stored in glucose. <br><strong>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</strong> (light, chlorophyll).</div>
+<h2>1. Photosynthesis</h2>
+<div class="definition">
+    <strong>Photosynthesis</strong> is the process by which green plants (and algae) use light energy to convert carbon dioxide and water into glucose and oxygen. It is an <strong>endothermic</strong> reaction &mdash; energy is taken in from the surroundings (in the form of light).
+</div>
 
-<svg viewBox="0 0 764 200" style="width:100%;max-width:720px;margin:20px auto;display:block;">
-<text x="360" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#15803d">Photosynthesis inputs and outputs</text>
-<!-- Leaf -->
-<ellipse cx="360" cy="110" rx="100" ry="50" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
-<text x="360" y="115" text-anchor="middle" font-size="12" font-weight="bold" fill="#15803d">Leaf (chloroplasts)</text>
-<!-- In arrows -->
-<g stroke="#dc2626" stroke-width="2" fill="none" marker-end="url(#ai)"><line x1="100" y1="90" x2="260" y2="100"/><line x1="100" y1="140" x2="260" y2="120"/></g>
-<defs><marker id="ai" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/></marker></defs>
-<text x="80" y="85" text-anchor="end" font-size="11" fill="#dc2626" font-weight="bold">CO₂ (air)</text>
-<text x="80" y="145" text-anchor="end" font-size="11" fill="#dc2626" font-weight="bold">H₂O (soil)</text>
-<!-- Out arrows -->
-<g stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#ao)"><line x1="460" y1="100" x2="620" y2="85"/><line x1="460" y1="120" x2="620" y2="140"/></g>
-<defs><marker id="ao" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/></marker></defs>
-<text x="625" y="85" font-size="11" fill="#2563eb" font-weight="bold">glucose (store as starch)</text>
-<text x="625" y="145" font-size="11" fill="#2563eb" font-weight="bold">O₂ (released)</text>
-<!-- Light arrow -->
-<g stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#asun)"><line x1="360" y1="30" x2="360" y2="65"/></g>
-<defs><marker id="asun" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#f59e0b"/></marker></defs>
-<text x="390" y="40" font-size="11" fill="#f59e0b" font-weight="bold">Light (absorbed by chlorophyll)</text>
+<p>The overall balanced equation for photosynthesis is:</p>
+
+<pre>6CO&#8322; + 6H&#8322;O  &xrarr;  C&#8326;H&#8321;&#8322;O&#8326; + 6O&#8322;
+            (light energy, chlorophyll)</pre>
+
+<p>In words: six molecules of carbon dioxide react with six molecules of water to produce one molecule of glucose and six molecules of oxygen. Light energy is absorbed by the green pigment <strong>chlorophyll</strong>, which is found in <strong>chloroplasts</strong> &mdash; disc-shaped organelles in the cells of leaves (mainly the palisade mesophyll).</p>
+
+<table>
+    <tr><th>Feature</th><th>Detail</th></tr>
+    <tr><td>Reactants</td><td>Carbon dioxide (from air, through stomata) and water (from soil, via roots and xylem)</td></tr>
+    <tr><td>Products</td><td>Glucose (C&#8326;H&#8321;&#8322;O&#8326;) and oxygen (O&#8322;)</td></tr>
+    <tr><td>Energy source</td><td>Light (usually sunlight)</td></tr>
+    <tr><td>Catalyst / absorber</td><td>Chlorophyll inside chloroplasts</td></tr>
+    <tr><td>Type of reaction</td><td>Endothermic &mdash; takes in energy from the surroundings</td></tr>
+    <tr><td>Site in plant</td><td>Mostly the palisade mesophyll cells of leaves</td></tr>
+</table>
+
+<div class="exam-tip">You must be able to recall the word and symbol equations, state that photosynthesis is <strong>endothermic</strong>, and identify chlorophyll/chloroplasts as the site of light absorption. "Endothermic" means energy (light) is absorbed &mdash; the reverse (respiration) is exothermic.</div>
+
+<!-- Chloroplast SVG -->
+<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="300" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Chloroplast &mdash; site of photosynthesis</text>
+  <!-- Outer double membrane -->
+  <ellipse cx="300" cy="140" rx="200" ry="80" fill="#bbf7d0" stroke="#166534" stroke-width="2.5"/>
+  <ellipse cx="300" cy="140" rx="194" ry="74" fill="none" stroke="#166534" stroke-width="1"/>
+  <!-- Stroma (fluid) -->
+  <text x="300" y="225" text-anchor="middle" font-size="11" fill="#166534" font-style="italic">Stroma (fluid)</text>
+  <!-- Thylakoid stacks (grana) -->
+  <g stroke="#14532d" stroke-width="1.2" fill="#4ade80">
+    <ellipse cx="200" cy="120" rx="16" ry="5"/>
+    <ellipse cx="200" cy="130" rx="16" ry="5"/>
+    <ellipse cx="200" cy="140" rx="16" ry="5"/>
+    <ellipse cx="200" cy="150" rx="16" ry="5"/>
+    <ellipse cx="200" cy="160" rx="16" ry="5"/>
+  </g>
+  <g stroke="#14532d" stroke-width="1.2" fill="#4ade80">
+    <ellipse cx="300" cy="115" rx="18" ry="5"/>
+    <ellipse cx="300" cy="126" rx="18" ry="5"/>
+    <ellipse cx="300" cy="137" rx="18" ry="5"/>
+    <ellipse cx="300" cy="148" rx="18" ry="5"/>
+    <ellipse cx="300" cy="159" rx="18" ry="5"/>
+    <ellipse cx="300" cy="170" rx="18" ry="5"/>
+  </g>
+  <g stroke="#14532d" stroke-width="1.2" fill="#4ade80">
+    <ellipse cx="400" cy="125" rx="16" ry="5"/>
+    <ellipse cx="400" cy="135" rx="16" ry="5"/>
+    <ellipse cx="400" cy="145" rx="16" ry="5"/>
+    <ellipse cx="400" cy="155" rx="16" ry="5"/>
+  </g>
+  <!-- Connecting thylakoid (lamellae) -->
+  <line x1="216" y1="140" x2="282" y2="140" stroke="#14532d" stroke-width="1.2"/>
+  <line x1="318" y1="140" x2="384" y2="140" stroke="#14532d" stroke-width="1.2"/>
+  <!-- Labels -->
+  <line x1="110" y1="80" x2="190" y2="110" stroke="#374151" stroke-width="1"/>
+  <text x="10" y="84" font-size="11" fill="#1f2937">Thylakoid (contains chlorophyll)</text>
+  <line x1="490" y1="80" x2="415" y2="115" stroke="#374151" stroke-width="1"/>
+  <text x="440" y="78" font-size="11" fill="#1f2937">Granum (stack)</text>
+  <line x1="95" y1="180" x2="180" y2="160" stroke="#374151" stroke-width="1"/>
+  <text x="10" y="184" font-size="11" fill="#1f2937">Double membrane</text>
 </svg>
 
-<h3>Limiting factors</h3>
-<ul><li><strong>Light intensity</strong> — provides energy. Rate increases with light then plateaus.</li>
-<li><strong>CO₂ concentration</strong> — a reactant. In UK air, CO₂ is typically the limiting factor on a sunny day.</li>
-<li><strong>Temperature</strong> — affects enzyme-controlled reactions. Optimal around 25–30 °C; denatured above 45 °C.</li></ul>
-<div class="exam-tip">Commercial growers enrich CO₂, heat glasshouses and use artificial lights at night to keep <em>all three</em> above limiting values.</div>
+<h2>2. Leaf Structure</h2>
+<p>A leaf is an organ perfectly adapted as the plant's main site of photosynthesis and gas exchange. It is thin and flat, with a huge surface area for absorbing light and CO&#8322;, and a network of vascular tissue to deliver water and remove sugars.</p>
 
-<h2>2.4.2 Human Nutrition</h2>
+<!-- Leaf cross-section SVG -->
+<svg viewBox="-75 0 801 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Leaf cross-section</text>
+  <!-- waxy cuticle top -->
+  <rect x="80" y="45" width="540" height="10" fill="#fde68a" stroke="#92400e" stroke-width="1"/>
+  <!-- upper epidermis -->
+  <rect x="80" y="55" width="540" height="30" fill="#fef3c7" stroke="#374151" stroke-width="1"/>
+  <g stroke="#374151" stroke-width="0.6">
+    <line x1="140" y1="55" x2="140" y2="85"/>
+    <line x1="200" y1="55" x2="200" y2="85"/>
+    <line x1="260" y1="55" x2="260" y2="85"/>
+    <line x1="320" y1="55" x2="320" y2="85"/>
+    <line x1="380" y1="55" x2="380" y2="85"/>
+    <line x1="440" y1="55" x2="440" y2="85"/>
+    <line x1="500" y1="55" x2="500" y2="85"/>
+    <line x1="560" y1="55" x2="560" y2="85"/>
+  </g>
+  <!-- palisade mesophyll (tall cells packed with chloroplasts) -->
+  <rect x="80" y="85" width="540" height="80" fill="#bbf7d0" stroke="#374151" stroke-width="1"/>
+  <g>
+    <rect x="90" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="135" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="180" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="225" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="270" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="315" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="360" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="405" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="450" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="495" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="540" y="90" width="38" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+    <rect x="585" y="90" width="25" height="70" fill="#86efac" stroke="#166534" stroke-width="0.8"/>
+  </g>
+  <!-- chloroplast dots -->
+  <g fill="#14532d">
+    <circle cx="105" cy="108" r="2.5"/><circle cx="115" cy="130" r="2.5"/><circle cx="105" cy="150" r="2.5"/>
+    <circle cx="150" cy="108" r="2.5"/><circle cx="160" cy="130" r="2.5"/><circle cx="150" cy="150" r="2.5"/>
+    <circle cx="195" cy="108" r="2.5"/><circle cx="205" cy="130" r="2.5"/><circle cx="195" cy="150" r="2.5"/>
+    <circle cx="240" cy="108" r="2.5"/><circle cx="250" cy="130" r="2.5"/><circle cx="240" cy="150" r="2.5"/>
+    <circle cx="285" cy="108" r="2.5"/><circle cx="295" cy="130" r="2.5"/><circle cx="285" cy="150" r="2.5"/>
+    <circle cx="330" cy="108" r="2.5"/><circle cx="340" cy="130" r="2.5"/><circle cx="330" cy="150" r="2.5"/>
+    <circle cx="375" cy="108" r="2.5"/><circle cx="385" cy="130" r="2.5"/><circle cx="375" cy="150" r="2.5"/>
+    <circle cx="420" cy="108" r="2.5"/><circle cx="430" cy="130" r="2.5"/><circle cx="420" cy="150" r="2.5"/>
+    <circle cx="465" cy="108" r="2.5"/><circle cx="475" cy="130" r="2.5"/><circle cx="465" cy="150" r="2.5"/>
+    <circle cx="510" cy="108" r="2.5"/><circle cx="520" cy="130" r="2.5"/><circle cx="510" cy="150" r="2.5"/>
+    <circle cx="555" cy="108" r="2.5"/><circle cx="565" cy="130" r="2.5"/><circle cx="555" cy="150" r="2.5"/>
+  </g>
+  <!-- spongy mesophyll (loose cells with air spaces) -->
+  <rect x="80" y="165" width="540" height="110" fill="#dcfce7" stroke="#374151" stroke-width="1"/>
+  <g stroke="#166534" stroke-width="0.8" fill="#bbf7d0">
+    <circle cx="115" cy="200" r="14"/><circle cx="170" cy="215" r="12"/><circle cx="210" cy="195" r="13"/>
+    <circle cx="260" cy="220" r="14"/><circle cx="310" cy="200" r="13"/><circle cx="360" cy="225" r="12"/>
+    <circle cx="405" cy="195" r="14"/><circle cx="450" cy="218" r="12"/><circle cx="500" cy="198" r="14"/>
+    <circle cx="545" cy="222" r="13"/><circle cx="590" cy="202" r="12"/>
+    <circle cx="140" cy="250" r="13"/><circle cx="190" cy="258" r="12"/><circle cx="240" cy="252" r="14"/>
+    <circle cx="295" cy="258" r="12"/><circle cx="345" cy="252" r="13"/><circle cx="395" cy="258" r="12"/>
+    <circle cx="445" cy="252" r="14"/><circle cx="500" cy="258" r="12"/><circle cx="555" cy="252" r="13"/>
+  </g>
+  <text x="135" y="175" font-size="10" fill="#14532d" font-style="italic">air space</text>
+  <!-- xylem + phloem vascular bundle (vein) -->
+  <g>
+    <circle cx="350" cy="225" r="22" fill="#fef9c3" stroke="#a16207" stroke-width="1.2"/>
+    <circle cx="350" cy="218" r="7" fill="#fde047"/>
+    <text x="350" y="222" text-anchor="middle" font-size="8" fill="#78350f">X</text>
+    <circle cx="350" cy="234" r="7" fill="#fca5a5"/>
+    <text x="350" y="238" text-anchor="middle" font-size="8" fill="#7f1d1d">P</text>
+  </g>
+  <!-- lower epidermis -->
+  <rect x="80" y="275" width="540" height="25" fill="#fef3c7" stroke="#374151" stroke-width="1"/>
+  <g stroke="#374151" stroke-width="0.6">
+    <line x1="140" y1="275" x2="140" y2="300"/>
+    <line x1="200" y1="275" x2="200" y2="300"/>
+    <line x1="260" y1="275" x2="260" y2="300"/>
+    <line x1="330" y1="275" x2="330" y2="300"/>
+    <line x1="400" y1="275" x2="400" y2="300"/>
+    <line x1="470" y1="275" x2="470" y2="300"/>
+    <line x1="540" y1="275" x2="540" y2="300"/>
+  </g>
+  <!-- waxy cuticle bottom (thinner) -->
+  <rect x="80" y="300" width="540" height="5" fill="#fde68a" stroke="#92400e" stroke-width="0.8"/>
+  <!-- stoma with guard cells -->
+  <g>
+    <path d="M 280 305 Q 295 320 310 305" stroke="#166534" stroke-width="1.5" fill="#4ade80"/>
+    <path d="M 280 305 Q 295 295 310 305" stroke="#166534" stroke-width="1.5" fill="#4ade80"/>
+    <ellipse cx="295" cy="310" rx="8" ry="3" fill="#ffffff"/>
+  </g>
+  <g>
+    <path d="M 450 305 Q 465 320 480 305" stroke="#166534" stroke-width="1.5" fill="#4ade80"/>
+    <path d="M 450 305 Q 465 295 480 305" stroke="#166534" stroke-width="1.5" fill="#4ade80"/>
+    <ellipse cx="465" cy="310" rx="8" ry="3" fill="#ffffff"/>
+  </g>
+  <!-- arrows in/out -->
+  <path d="M 180 340 L 180 315" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="185" y="355" font-size="10" fill="#2563eb">CO&#8322; in</text>
+  <path d="M 560 315 L 560 340" stroke="#b91c1c" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="520" y="355" font-size="10" fill="#b91c1c">O&#8322; + H&#8322;O out</text>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- Labels -->
+  <line x1="82" y1="50" x2="20" y2="50" stroke="#374151" stroke-width="1"/>
+  <text x="18" y="54" text-anchor="end" font-size="11" fill="#1f2937">Waxy cuticle</text>
+  <line x1="82" y1="70" x2="20" y2="75" stroke="#374151" stroke-width="1"/>
+  <text x="18" y="78" text-anchor="end" font-size="11" fill="#1f2937">Upper epidermis</text>
+  <line x1="620" y1="125" x2="685" y2="125" stroke="#374151" stroke-width="1"/>
+  <text x="620" y="128" text-anchor="start" font-size="11" fill="#1f2937">Palisade mesophyll</text>
+  <line x1="620" y1="225" x2="685" y2="225" stroke="#374151" stroke-width="1"/>
+  <text x="620" y="228" text-anchor="start" font-size="11" fill="#1f2937">Spongy mesophyll</text>
+  <line x1="372" y1="225" x2="430" y2="175" stroke="#374151" stroke-width="1"/>
+  <text x="435" y="175" font-size="11" fill="#1f2937">Vein: X = xylem, P = phloem</text>
+  <line x1="82" y1="290" x2="20" y2="290" stroke="#374151" stroke-width="1"/>
+  <text x="18" y="294" text-anchor="end" font-size="11" fill="#1f2937">Lower epidermis</text>
+  <line x1="295" y1="320" x2="360" y2="400" stroke="#374151" stroke-width="1"/>
+  <text x="365" y="404" font-size="11" fill="#1f2937">Stoma &amp; guard cells</text>
+</svg>
+
+<h3>How each layer is adapted</h3>
+
+<table>
+    <tr><th>Layer</th><th>Feature</th><th>Adaptation / Function</th></tr>
+    <tr><td>Waxy cuticle</td><td>Transparent, waterproof wax on top surface</td><td>Lets light through; reduces water loss by evaporation; barrier against pathogens</td></tr>
+    <tr><td>Upper epidermis</td><td>Single layer of transparent cells &mdash; no chloroplasts</td><td>Lets light pass straight through to the palisade layer below</td></tr>
+    <tr><td>Palisade mesophyll</td><td>Long, column-shaped cells packed with many chloroplasts, near the top surface</td><td>Main site of photosynthesis &mdash; maximises light absorption</td></tr>
+    <tr><td>Spongy mesophyll</td><td>Irregular cells with large air spaces between them; some chloroplasts</td><td>Air spaces allow CO&#8322; to diffuse to photosynthesising cells and O&#8322; / water vapour to diffuse out</td></tr>
+    <tr><td>Vascular bundle (vein)</td><td>Xylem vessels (top) and phloem (bottom)</td><td>Xylem brings water &amp; mineral ions; phloem takes sugars away</td></tr>
+    <tr><td>Lower epidermis</td><td>Contains stomata (pores) controlled by guard cells</td><td>Controls gas exchange &amp; water loss</td></tr>
+    <tr><td>Stomata &amp; guard cells</td><td>Pairs of kidney-shaped cells forming a pore</td><td>Open in the day for CO&#8322; in / O&#8322; out; close at night or in drought to save water</td></tr>
+</table>
+
+<div class="exam-tip">The leaf has <strong>many adaptations to be a good exchange surface</strong>: large SA:V (thin and flat), short diffusion distance (one-cell-thick wall to each mesophyll cell), and a steep concentration gradient (photosynthesis continually uses up CO&#8322;).</div>
+
+<h2>3. Limiting Factors of Photosynthesis</h2>
+<div class="definition">
+    A <strong>limiting factor</strong> is the factor that, at a particular time, stops the rate of photosynthesis from increasing further. If you provide more of that factor, the rate will go up. If any other factor is the limiting one, adding more of this one will not help.
+</div>
+
+<p>The three main limiting factors you must know are:</p>
+<ol>
+    <li><strong>Light intensity</strong> &mdash; provides the energy for the light-dependent stage.</li>
+    <li><strong>Carbon dioxide concentration</strong> &mdash; the raw material joined to hydrogen to form glucose.</li>
+    <li><strong>Temperature</strong> &mdash; affects the enzymes that catalyse the reactions.</li>
+</ol>
+
+<h3>(a) Rate vs Light Intensity</h3>
+
+<p>As light intensity increases, the rate of photosynthesis increases proportionally &mdash; until something else becomes the limiting factor. The graph then <strong>levels off (plateaus)</strong>: light is no longer limiting.</p>
+
+<!-- Graph a: rate vs light intensity -->
+<svg viewBox="0 -4 542 264" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:520px;margin:18px auto;display:block;">
+  <text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Rate of photosynthesis vs light intensity</text>
+  <!-- axes -->
+  <line x1="60" y1="210" x2="480" y2="210" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="60" y1="210" x2="60" y2="45" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="270" y="245" text-anchor="middle" font-size="12" fill="#1f2937">Light intensity</text>
+  <text x="20" y="130" font-size="12" fill="#1f2937" transform="rotate(-90 20 130)">Rate of photosynthesis</text>
+  <!-- curve: linear rise then plateau -->
+  <path d="M 60 210 L 180 120 Q 230 80 320 75 L 470 75" stroke="#16a34a" stroke-width="2.5" fill="none"/>
+  <!-- dashed guide to plateau -->
+  <line x1="320" y1="75" x2="320" y2="210" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="330" y="60" font-size="11" fill="#166534">Plateau &mdash; another factor is now limiting</text>
+  <text x="120" y="160" font-size="11" fill="#166534">Linear: light is limiting</text>
+</svg>
+
+<h3>(b) Rate vs CO&#8322; Concentration</h3>
+
+<p>Identical shape &mdash; rate rises as CO&#8322; rises, then plateaus when something else (light or temperature) becomes limiting. Atmospheric CO&#8322; (~0.04 %) is usually the limiting factor outdoors on a bright, warm day.</p>
+
+<!-- Graph b: rate vs CO2 -->
+<svg viewBox="0 -14 520 254" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:520px;margin:18px auto;display:block;">
+  <text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Rate of photosynthesis vs CO&#8322; concentration</text>
+  <line x1="60" y1="190" x2="480" y2="190" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="60" y1="190" x2="60" y2="45" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="270" y="225" text-anchor="middle" font-size="12" fill="#1f2937">CO&#8322; concentration</text>
+  <text x="20" y="120" font-size="12" fill="#1f2937" transform="rotate(-90 20 120)">Rate of photosynthesis</text>
+  <path d="M 60 190 L 190 110 Q 240 75 320 70 L 470 70" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <line x1="320" y1="70" x2="320" y2="190" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="330" y="58" font-size="11" fill="#1d4ed8">Plateau &mdash; CO&#8322; no longer limiting</text>
+</svg>
+
+<h3>(c) Rate vs Temperature</h3>
+
+<p>Temperature is different: rate increases with temperature up to an <strong>optimum</strong> (typically ~25&ndash;35 &deg;C for most plants), then drops <strong>sharply</strong>. This is because the enzymes that catalyse photosynthesis <strong>denature</strong> at high temperatures &mdash; their active sites change shape and substrates no longer fit.</p>
+
+<!-- Graph c: rate vs temp -->
+<svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:520px;margin:18px auto;display:block;">
+  <text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Rate of photosynthesis vs temperature</text>
+  <line x1="60" y1="210" x2="480" y2="210" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="60" y1="210" x2="60" y2="45" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="270" y="245" text-anchor="middle" font-size="12" fill="#1f2937">Temperature (&deg;C)</text>
+  <text x="20" y="130" font-size="12" fill="#1f2937" transform="rotate(-90 20 130)">Rate of photosynthesis</text>
+  <!-- rising then sharp drop -->
+  <path d="M 60 205 C 140 180, 220 110, 290 70 C 320 60, 340 85, 370 200 L 410 210" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+  <line x1="290" y1="70" x2="290" y2="210" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="220" y="58" font-size="11" fill="#b91c1c">Optimum</text>
+  <text x="345" y="120" font-size="11" fill="#b91c1c">Enzymes denature</text>
+  <!-- x-axis tick for optimum -->
+  <text x="290" y="225" text-anchor="middle" font-size="10" fill="#1f2937">~30&deg;C</text>
+</svg>
+
+<h3>Interaction: raising one factor shifts the plateau of another</h3>
+
+<p>If a graph is plateauing, increasing the <em>limiting</em> factor will make the plateau rise. For example, at high light intensity but low CO&#8322;, adding more CO&#8322; will cause the graph of rate-vs-light to plateau at a higher rate.</p>
+
+<!-- Graph d: interaction -->
+<svg viewBox="0 0 520 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:520px;margin:18px auto;display:block;">
+  <text x="260" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Effect of CO&#8322; on rate-vs-light graph</text>
+  <line x1="60" y1="230" x2="480" y2="230" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="60" y1="230" x2="60" y2="45" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="270" y="265" text-anchor="middle" font-size="12" fill="#1f2937">Light intensity</text>
+  <text x="20" y="140" font-size="12" fill="#1f2937" transform="rotate(-90 20 140)">Rate of photosynthesis</text>
+  <!-- low CO2 curve (lower plateau) -->
+  <path d="M 60 230 L 160 175 Q 200 155 250 153 L 470 153" stroke="#16a34a" stroke-width="2.5" fill="none"/>
+  <text x="380" y="148" font-size="11" fill="#166534">Low CO&#8322;</text>
+  <!-- high CO2 curve (higher plateau, same start) -->
+  <path d="M 60 230 L 180 130 Q 230 80 290 75 L 470 75" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <text x="380" y="68" font-size="11" fill="#1d4ed8">High CO&#8322;</text>
+  <text x="100" y="215" font-size="11" fill="#6b7280">Both limited by light at low intensities</text>
+</svg>
+
+<div class="exam-tip">Read graphs carefully. "Light is limiting" = rising part; "something else is limiting" = flat plateau. You should be able to identify the limiting factor at any point on the graph.</div>
+
+<h2>4. Practical: Light Intensity and Photosynthesis</h2>
+<h3>Aim</h3>
+<p>To investigate how <strong>light intensity</strong> (varied by changing the distance between a lamp and pondweed) affects the rate of photosynthesis, measured as the number of oxygen bubbles released per minute by <em>Cabomba</em> or <em>Elodea</em>. You can also use algal balls (algae held in jelly) in hydrogencarbonate indicator and time the colour change, or the leaf-disc buoyancy method (discs rise as O<sub>2</sub> is produced).</p>
+
+<h3>Equipment / apparatus</h3>
+<ul>
+    <li>Fresh sprig of <em>Elodea</em> / <em>Cabomba</em> pondweed</li>
+    <li>Boiling tube / beaker of sodium hydrogen carbonate solution (NaHCO<sub>3</sub>, ~1%) as a CO<sub>2</sub> source</li>
+    <li>Bench lamp, ruler or metre rule</li>
+    <li>Stopwatch, thermometer</li>
+    <li>Heat-shield (beaker of water) between lamp and plant to prevent warming</li>
+</ul>
+
+<h3>Method</h3>
+<ol>
+    <li>Cut ~8 cm of pondweed, recut the stem underwater at an angle to aid bubble release.</li>
+    <li>Place the sprig in a boiling tube of NaHCO<sub>3</sub> solution, cut end upwards.</li>
+    <li>Put the tube in a water-filled beaker (heat shield). Record the water temperature.</li>
+    <li>Position a lamp 10 cm from the tube. Let the plant acclimatise for 5 minutes.</li>
+    <li>Count the number of bubbles released per minute. Repeat 3 times; take the mean.</li>
+    <li>Move the lamp to 20, 30, 40, 50 cm. Repeat steps 4&ndash;5 at each distance.</li>
+    <li>Calculate light intensity using the <strong>inverse-square law</strong>: <code>I &prop; 1 &divide; d&sup2;</code> (where d is distance in metres).</li>
+    <li>Plot rate (bubbles/min) against 1/d&sup2;.</li>
+</ol>
+
+<h3>Variables</h3>
+<ul>
+    <li><strong>Independent variable:</strong> distance from lamp (converted to light intensity 1/d&sup2;).</li>
+    <li><strong>Dependent variable:</strong> rate of photosynthesis (bubbles per minute).</li>
+    <li><strong>Control variables:</strong> temperature (using heat shield), CO<sub>2</sub> concentration (NaHCO<sub>3</sub> solution), same pondweed sprig, same wavelength / lamp, same acclimatisation time.</li>
+</ul>
+
+<h3>Results / expected observations</h3>
+<ul>
+    <li>As distance decreases (light intensity increases), bubble rate <strong>increases</strong>.</li>
+    <li>At high intensities the rate levels off &mdash; another factor (CO<sub>2</sub>, temperature) becomes <strong>limiting</strong>.</li>
+    <li>Graph vs 1/d&sup2; is approximately linear then plateaus.</li>
+</ul>
+
+<h3>Safety / risk assessment</h3>
+<ul>
+    <li>Lamp gets hot &mdash; do not touch; use a heat shield.</li>
+    <li>Electrical apparatus + water &mdash; keep cables away from spills.</li>
+    <li>Glass tubes &mdash; clamp securely.</li>
+</ul>
+
+<h3>Improvements / sources of error</h3>
+<ul>
+    <li>Bubbles vary in size &rarr; collect gas in an inverted measuring cylinder / gas syringe for <strong>volume per minute</strong>.</li>
+    <li>Background room light &rarr; work in a darkened room.</li>
+    <li>Plant produces O<sub>2</sub> more slowly when stressed &rarr; give 5 min acclimatisation at each new intensity.</li>
+    <li>With algal balls, compare the indicator colour against a set of standard colours (or use a colorimeter) at fixed times rather than judging by eye.</li>
+    <li>Use the <strong>leaf-disc buoyancy method</strong>: punch 10 discs from a leaf, remove air by vacuum, drop into NaHCO<sub>3</sub> solution, count how many rise in each 30 s interval.</li>
+</ul>
+
+<!-- Pondweed apparatus SVG -->
+<svg viewBox="0 0 700 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">CP 6.5 &mdash; Pondweed &amp; Lamp Setup</text>
+  <!-- Lamp -->
+  <rect x="40" y="150" width="40" height="55" fill="#374151"/>
+  <circle cx="95" cy="175" r="25" fill="#fde047" stroke="#ca8a04" stroke-width="2"/>
+  <line x1="110" y1="160" x2="140" y2="150" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="115" y1="175" x2="150" y2="175" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="110" y1="190" x2="140" y2="200" stroke="#fbbf24" stroke-width="2"/>
+  <text x="95" y="230" text-anchor="middle" font-size="11" fill="#1f2937">bench lamp</text>
+  <!-- Heat shield (beaker of water) -->
+  <rect x="200" y="130" width="100" height="130" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5" rx="4"/>
+  <text x="250" y="280" text-anchor="middle" font-size="10" fill="#1e40af">heat shield (water)</text>
+  <!-- Ruler -->
+  <rect x="80" y="260" width="360" height="15" fill="#fef3c7" stroke="#92400e" stroke-width="1"/>
+  <line x1="120" y1="260" x2="120" y2="275" stroke="#92400e"/>
+  <line x1="160" y1="260" x2="160" y2="275" stroke="#92400e"/>
+  <line x1="200" y1="260" x2="200" y2="275" stroke="#92400e"/>
+  <line x1="240" y1="260" x2="240" y2="275" stroke="#92400e"/>
+  <line x1="280" y1="260" x2="280" y2="275" stroke="#92400e"/>
+  <line x1="320" y1="260" x2="320" y2="275" stroke="#92400e"/>
+  <line x1="360" y1="260" x2="360" y2="275" stroke="#92400e"/>
+  <line x1="400" y1="260" x2="400" y2="275" stroke="#92400e"/>
+  <text x="260" y="300" text-anchor="middle" font-size="10" fill="#92400e">distance d (cm)</text>
+  <!-- Boiling tube with pondweed -->
+  <rect x="365" y="100" width="50" height="155" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <path d="M 365 255 Q 365 265 375 265 L 405 265 Q 415 265 415 255" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- Pondweed -->
+  <path d="M 390 240 L 388 210 L 392 200 L 388 180 L 392 170 L 388 150 L 392 140 L 388 120" stroke="#15803d" stroke-width="2.5" fill="none"/>
+  <circle cx="384" cy="205" r="3" fill="#16a34a"/>
+  <circle cx="396" cy="195" r="3" fill="#16a34a"/>
+  <circle cx="384" cy="175" r="3" fill="#16a34a"/>
+  <circle cx="396" cy="160" r="3" fill="#16a34a"/>
+  <circle cx="384" cy="145" r="3" fill="#16a34a"/>
+  <!-- O2 bubbles -->
+  <circle cx="390" cy="130" r="3" fill="white" stroke="#60a5fa"/>
+  <circle cx="395" cy="120" r="4" fill="white" stroke="#60a5fa"/>
+  <circle cx="388" cy="110" r="3" fill="white" stroke="#60a5fa"/>
+  <text x="440" y="115" font-size="11" fill="#1f2937">O&#x2082; bubbles</text>
+  <line x1="410" y1="120" x2="435" y2="115" stroke="#374151" stroke-width="0.8"/>
+  <text x="440" y="175" font-size="11" fill="#1f2937">pondweed in</text>
+  <text x="440" y="190" font-size="11" fill="#1f2937">NaHCO&#x2083; soln.</text>
+  <line x1="415" y1="180" x2="435" y2="180" stroke="#374151" stroke-width="0.8"/>
+  <!-- Base bench -->
+  <line x1="20" y1="275" x2="680" y2="275" stroke="#374151" stroke-width="2"/>
+</svg>
+
+<!-- ============================================================ -->
+
+<h2>5. Human Nutrition</h2>
 <h3>A balanced diet</h3>
 <table><tr><th>Nutrient</th><th>Function</th><th>Source</th><th>Deficiency</th></tr>
 <tr><td>Carbohydrates</td><td>Main energy source</td><td>Bread, rice, pasta</td><td>Lethargy / weight loss</td></tr>
@@ -69,7 +471,126 @@
 
 <div class="exam-tip">Bile is NOT an enzyme. It is made by the liver, stored in the gall bladder, and emulsifies fats into smaller droplets — <em>increasing surface area</em> for lipase. It also neutralises stomach acid to provide optimum pH for intestinal enzymes.</div>
 
-<h2>2.4.3 Measuring Energy in Food (Calorimetry)</h2>
+<h2>6. The Human Digestive System</h2>
+<p>Digestion breaks large, insoluble food molecules into <strong>small, soluble</strong> molecules that can be absorbed into the blood.</p>
+
+<table>
+    <tr><th>Organ</th><th>What it does</th></tr>
+    <tr><td><strong>Mouth and salivary glands</strong></td><td>Teeth break food up; saliva contains amylase</td></tr>
+    <tr><td><strong>Stomach</strong></td><td>Churns food; makes protease; makes hydrochloric acid, which kills bacteria and gives the low pH that this protease needs</td></tr>
+    <tr><td><strong>Liver</strong></td><td>Makes <strong>bile</strong></td></tr>
+    <tr><td><strong>Gall bladder</strong></td><td>Stores bile</td></tr>
+    <tr><td><strong>Pancreas</strong></td><td>Makes amylase, protease and lipase, and releases them into the small intestine</td></tr>
+    <tr><td><strong>Small intestine</strong></td><td>Makes amylase, protease and lipase; finishes digestion; absorbs the products into the blood</td></tr>
+    <tr><td><strong>Large intestine</strong></td><td>Absorbs water, leaving faeces</td></tr>
+</table>
+
+<h3>How Enzymes Work</h3>
+
+<div class="definition">
+    An <strong>enzyme</strong> is a <strong>biological catalyst</strong>. It speeds up a reaction in a living organism and is not used up. Enzymes are proteins.
+</div>
+
+<svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The lock and key model" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">The lock and key model</text>
+<path d="M 50 90 L 80 90 L 95 118 L 110 90 L 140 90 C 165 130, 135 175, 95 175 S 25 130, 50 90 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+<path d="M 300 90 L 330 90 L 345 118 L 360 90 L 390 90 C 415 130, 385 175, 345 175 S 275 130, 300 90 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+<path d="M 560 90 L 590 90 L 605 118 L 620 90 L 650 90 C 675 130, 645 175, 605 175 S 535 130, 560 90 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2.5"/>
+<polygon points="78,48 95,80 112,48" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/><polygon points="331,90 345,117 359,90" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/><polygon points="575,45 588,72 588,45" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/><polygon points="622,45 622,72 635,45" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+<line x1="180" y1="130" x2="258" y2="130" stroke="#1f2937" stroke-width="2.5"/><polygon points="265,130 255,125.5 255,134.5" fill="#1f2937"/>
+<line x1="430" y1="130" x2="518" y2="130" stroke="#1f2937" stroke-width="2.5"/><polygon points="525,130 515,125.5 515,134.5" fill="#1f2937"/>
+<text x="95" y="205" text-anchor="middle" font-size="13" fill="#1f2937">Substrate fits the</text>
+<text x="95" y="222" text-anchor="middle" font-size="13" fill="#1f2937">active site</text>
+<text x="345" y="205" text-anchor="middle" font-size="13" fill="#1f2937">Enzyme and substrate</text>
+<text x="345" y="222" text-anchor="middle" font-size="13" fill="#1f2937">joined, reaction happens</text>
+<text x="605" y="205" text-anchor="middle" font-size="13" fill="#1f2937">Products leave.</text>
+<text x="605" y="222" text-anchor="middle" font-size="13" fill="#1f2937">Enzyme is unchanged</text>
+<text x="130" y="62" text-anchor="start" font-size="13" fill="#dc2626">substrate</text>
+<text x="95" y="155" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">enzyme</text>
+</svg>
+
+<ul>
+    <li>Each enzyme has an <strong>active site</strong> with a particular shape.</li>
+    <li>Only one type of <strong>substrate</strong> fits it, like a key in a lock. This is why enzymes are <strong>specific</strong>.</li>
+    <li>The products leave, and the enzyme can be used again.</li>
+</ul>
+
+<h3>Temperature and pH</h3>
+
+<svg viewBox="0 0 680 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="How temperature and pH affect an enzyme" style="width:100%;max-width:680px;margin:20px auto;display:block;">
+<text x="340" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">How temperature and pH affect an enzyme</text>
+<line x1="50" y1="230" x2="283" y2="230" stroke="#1f2937" stroke-width="2"/><polygon points="290,230 280,225.5 280,234.5" fill="#1f2937"/><line x1="50" y1="230" x2="50" y2="67" stroke="#1f2937" stroke-width="2"/><polygon points="50,60 45.5,70 54.5,70" fill="#1f2937"/><polyline points="50,220 53.7,219.8 57.3,219.4 61,218.7 64.7,217.8 68.3,216.8 72,215.5 75.7,214.1 79.3,212.5 83,210.7 86.7,208.8 90.3,206.7 94,204.4 97.7,202 101.3,199.4 105,196.7 108.7,193.9 112.3,190.8 116,187.7 119.7,184.4 123.3,180.9 127,177.3 130.7,173.6 134.3,169.7 138,165.7 141.7,161.6 145.3,157.3 149,152.9 152.7,148.4 156.3,143.7 160,138.9 163.7,134 167.3,128.9 171,123.8 174.7,118.4 178.3,113 182,107.4 185.7,101.8 189.3,95.9 193,90 196.7,91.2 200.3,94.7 204,100.5 207.7,108.5 211.3,118.4 215,130 218.7,143 222.3,157.2 226,172.1 229.7,187.3 233.3,202.3 237,216.5 240.7,228.4 244.3,230 248,230 251.7,230 255.3,230 259,230 262.7,230 266.3,230 270,230" fill="none" stroke="#2563eb" stroke-width="3"/><text x="170" y="268" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Temperature</text><text transform="translate(36,145) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Rate</text><line x1="193" y1="90" x2="193" y2="230" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4"/><text x="193" y="248" text-anchor="middle" font-size="12" fill="#b45309">optimum</text>
+<line x1="390" y1="230" x2="623" y2="230" stroke="#1f2937" stroke-width="2"/><polygon points="630,230 620,225.5 620,234.5" fill="#1f2937"/><line x1="390" y1="230" x2="390" y2="67" stroke="#1f2937" stroke-width="2"/><polygon points="390,60 385.5,70 394.5,70" fill="#1f2937"/><polyline points="390,229.9 393.7,229.8 397.3,229.7 401,229.5 404.7,229.2 408.3,228.9 412,228.3 415.7,227.6 419.3,226.6 423,225.3 426.7,223.6 430.3,221.3 434,218.4 437.7,214.9 441.3,210.5 445,205.2 448.7,199 452.3,191.9 456,183.8 459.7,174.8 463.3,165.1 467,154.9 470.7,144.4 474.3,134 478,123.9 481.7,114.5 485.3,106.2 489,99.4 492.7,94.2 496.3,91.1 500,90 503.7,91.1 507.3,94.2 511,99.4 514.7,106.2 518.3,114.5 522,123.9 525.7,134 529.3,144.4 533,154.9 536.7,165.1 540.3,174.8 544,183.8 547.7,191.9 551.3,199 555,205.2 558.7,210.5 562.3,214.9 566,218.4 569.7,221.3 573.3,223.6 577,225.3 580.7,226.6 584.3,227.6 588,228.3 591.7,228.9 595.3,229.2 599,229.5 602.7,229.7 606.3,229.8 610,229.9" fill="none" stroke="#2563eb" stroke-width="3"/><text x="510" y="268" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">pH</text><text transform="translate(376,145) rotate(-90)" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">Rate</text><line x1="500" y1="90" x2="500" y2="230" stroke="#b45309" stroke-width="1.5" stroke-dasharray="5 4"/><text x="500" y="248" text-anchor="middle" font-size="12" fill="#b45309">optimum</text>
+<text x="245" y="110" text-anchor="start" font-size="12" fill="#dc2626">denatures</text>
+</svg>
+
+<ul>
+    <li><strong>Below the optimum temperature</strong>, a rise in temperature makes the reaction faster. The molecules have more kinetic energy, so they collide more often.</li>
+    <li><strong>Above the optimum</strong>, the enzyme <strong>denatures</strong>. Its active site changes shape, so the substrate no longer fits and the reaction stops.</li>
+    <li>Each enzyme also has an <strong>optimum pH</strong>. If the pH is too high or too low, the active site changes shape in the same way. Protease in the stomach works best at about pH 2. Enzymes in the small intestine work best at about pH 8.</li>
+</ul>
+
+<div class="exam-tip">Enzymes are not alive, so never write that they are "<strong>killed</strong>". Write that they are <strong>denatured</strong>, and that the <strong>active site changes shape</strong> so the <strong>substrate no longer fits</strong>. That is often three marks. Cold does not denature an enzyme. It only slows it down.</div>
+
+<h3>The Digestive Enzymes</h3>
+
+<table>
+    <tr><th>Enzyme</th><th>Where it is made</th><th>What it breaks down</th><th>Products</th></tr>
+    <tr><td><strong>Amylase</strong> (a carbohydrase)</td><td>Salivary glands, pancreas, small intestine</td><td>Starch</td><td>Simple sugars</td></tr>
+    <tr><td><strong>Protease</strong></td><td>Stomach, pancreas, small intestine</td><td>Proteins</td><td>Amino acids</td></tr>
+    <tr><td><strong>Lipase</strong></td><td>Pancreas, small intestine</td><td>Lipids (fats and oils)</td><td>Glycerol and fatty acids</td></tr>
+</table>
+
+<p>The products are used to build new carbohydrates, proteins and lipids. Some of the <strong>glucose</strong> is used in <strong>respiration</strong>.</p>
+
+<h3>Bile</h3>
+
+<p>Bile is made in the <strong>liver</strong> and stored in the <strong>gall bladder</strong>. It is <strong>not an enzyme</strong>. It does two jobs:</p>
+
+<ol>
+    <li>It is <strong>alkaline</strong>, so it <strong>neutralises</strong> the hydrochloric acid from the stomach. This gives the best pH for the enzymes in the small intestine.</li>
+    <li>It <strong>emulsifies</strong> fat, breaking it into small droplets. This gives a <strong>larger surface area</strong>, so lipase breaks it down faster.</li>
+</ol>
+
+<h3>Required Practical 4: Food Tests</h3>
+
+<p>Grind the food with distilled water, then filter it to get a solution to test.</p>
+
+<table>
+    <tr><th>Testing for</th><th>Reagent</th><th>Method</th><th>Positive result</th></tr>
+    <tr><td><strong>Starch</strong></td><td>Iodine solution</td><td>Add a few drops</td><td>Orange-brown to <strong>blue-black</strong></td></tr>
+    <tr><td><strong>Sugars</strong> (reducing)</td><td>Benedict's solution</td><td>Add, then heat in a water bath at about 80 °C for five minutes</td><td>Blue to <strong>green, yellow or brick red</strong>. Red means the most sugar</td></tr>
+    <tr><td><strong>Protein</strong></td><td>Biuret solution</td><td>Add and shake gently</td><td>Blue to <strong>purple</strong></td></tr>
+    <tr><td><strong>Lipids</strong></td><td>Ethanol</td><td>Shake with ethanol, then pour into water</td><td>A <strong>cloudy white</strong> layer. Keep ethanol away from flames</td></tr>
+</table>
+
+<h3>Required Practical 5: Effect of pH on Amylase</h3>
+
+<ol>
+    <li>Put one drop of <strong>iodine solution</strong> in each well of a spotting tile.</li>
+    <li>Put amylase solution, starch solution and a <strong>buffer solution</strong> in separate tubes in a <strong>water bath at 30 °C</strong>. Wait for them to reach that temperature.</li>
+    <li>Mix the amylase and buffer with the starch, and start a stopclock.</li>
+    <li><strong>Every 30 seconds</strong>, take out a drop with a pipette and add it to a fresh drop of iodine.</li>
+    <li>Stop when the iodine <strong>stays orange-brown</strong>. All the starch has now been broken down. Record the time.</li>
+    <li>Repeat with buffers of different pH values.</li>
+</ol>
+
+<p>A <strong>buffer</strong> keeps the pH constant. The water bath controls the <strong>temperature</strong>. The shortest time shows the pH nearest to the optimum.</p>
+
+<h3>Worked Example 1: Rate of an Enzyme Reaction</h3>
+
+<pre>
+Question: At pH 7, amylase breaks down all the starch in
+          80 seconds. Calculate the rate using rate = 1000 ÷ time.
+
+rate = 1000 ÷ 80 = 12.5 s⁻¹
+
+Answer: 12.5 s⁻¹   (a shorter time gives a bigger rate)
+</pre>
+
+<div class="exam-tip">A common question is how to make the pH practical <strong>more accurate</strong>. Testing every 30 seconds means the end time could be up to 30 seconds out. Sample <strong>every 10 seconds</strong> instead, or test <strong>more pH values</strong> close to the optimum.</div>
+
+<h2>7. Measuring Energy in Food (Calorimetry)</h2>
 <p>In simple <strong>calorimetry</strong> a known mass of food is burned under a measured volume of water and the temperature rise is recorded.</p>
 <p>Energy (J) = mass of water (g) × 4.2 × temperature rise (°C). Divide by the mass of food to get J per g.</p>
 <div class="exam-tip"><strong>Worked Example:</strong> 0.5 g of crisp heats 20 g of water by 30 °C. Energy = 20 × 4.2 × 30 = 2,520 J. Energy per gram = 2,520 ÷ 0.5 = <strong>5,040 J/g</strong>.</div>

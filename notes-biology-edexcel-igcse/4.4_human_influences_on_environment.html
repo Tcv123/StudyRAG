@@ -1,16 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edexcel IGCSE Biology 4.4 — Human Influences on the Environment</title>
-<style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; padding: 40px; } .container { max-width: 820px; margin: 0 auto; } h1 { font-size: 2rem; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; } .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; } h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; } p, ul { margin-bottom: 14px; } ul { padding-left: 24px; } li { margin-bottom: 6px; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; } th, td { border: 1px solid #d1d5db; padding: 10px 14px; } th { background: #f0f4ff; color: #1e40af; } .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; } @media print { body { padding: 20px; font-size: 11pt; } }
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -18,41 +54,166 @@
 <h1>4.4 Human Influences on the Environment</h1>
 <p class="spec-ref">Edexcel International GCSE Biology (4BI1) &mdash; Paper 2</p>
 
-<h2>4.4.1 Greenhouse effect and climate change</h2>
-<p>Greenhouse gases (mainly CO₂ and CH₄) trap infrared radiation that would otherwise escape to space. Human activity — burning fossil fuels, deforestation, intensive livestock, landfill — has increased atmospheric concentrations, causing <strong>enhanced greenhouse effect</strong> and global warming.</p>
-<p>Consequences:</p>
-<ul><li>Sea level rise from ice melt and thermal expansion</li>
-<li>More frequent extreme weather events</li>
-<li>Shifts in species ranges; pollinator–plant mismatches</li>
-<li>Coral bleaching</li>
-<li>Ocean acidification as CO₂ dissolves forming carbonic acid</li></ul>
+<h2>1. Air Pollution by Sulfur Dioxide and Carbon Monoxide</h2>
+<p><strong>Sulfur dioxide</strong> comes from burning coal and oil that contain sulfur. It irritates the lungs and dissolves in rain to make acid rain, which damages leaves, washes nutrients from soil and makes lakes too acidic for fish. It can be cut by removing sulfur from fuels and cleaning waste gases.</p>
+<p><strong>Carbon monoxide</strong> comes from burning fuel with too little oxygen. It binds to haemoglobin more strongly than oxygen does, so the blood carries less oxygen.</p>
 
-<h2>4.4.2 Eutrophication</h2>
+<h2>2. Acid rain</h2>
+<p>SO₂ from burning sulfur-containing fossil fuels and NOₓ from vehicle exhausts react with water vapour → H₂SO₃ / H₂SO₄ / HNO₃ → acid rain (pH &lt; 5). Damages trees, acidifies lakes, corrodes stonework.</p>
+
+<h2>3. Greenhouse Gases and Climate Change</h2>
+<p>Short-wavelength radiation from the Sun passes through the atmosphere and warms the Earth's surface. The Earth re-emits this heat as longer-wavelength <strong>infrared (IR) radiation</strong>. Greenhouse gases (CO&#8322;, methane CH&#8324;, water vapour, N&#8322;O) absorb IR and re-radiate some back towards the surface &mdash; this is the <strong>greenhouse effect</strong>.</p>
+
+<p>Human activities (burning fossil fuels, deforestation, intensive livestock farming, paddy fields, landfill) add extra greenhouse gases, <strong>enhancing the natural greenhouse effect</strong> and warming the planet (anthropogenic climate change).</p>
+
+<!-- Greenhouse effect SVG -->
+<svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#166534">The (enhanced) greenhouse effect</text>
+  <!-- Earth -->
+  <rect x="0" y="280" width="700" height="80" fill="#84cc16"/>
+  <text x="350" y="330" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">Earth's surface</text>
+  <!-- Atmosphere boundary -->
+  <line x1="0" y1="120" x2="700" y2="120" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="30" y="115" font-size="10" fill="#6b7280">Top of atmosphere</text>
+  <!-- Greenhouse gas molecules -->
+  <g fill="#fca5a5" stroke="#b91c1c">
+    <circle cx="120" cy="180" r="10"/>
+    <circle cx="250" cy="210" r="10"/>
+    <circle cx="370" cy="170" r="10"/>
+    <circle cx="500" cy="220" r="10"/>
+    <circle cx="610" cy="190" r="10"/>
+    <circle cx="180" cy="240" r="10"/>
+    <circle cx="420" cy="240" r="10"/>
+  </g>
+  <text x="350" y="260" text-anchor="middle" font-size="11" fill="#b91c1c">greenhouse gases (CO&#8322;, CH&#8324;) in the atmosphere</text>
+  <!-- Incoming solar (wavy) -->
+  <path d="M 100 40 L 140 280" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrG)"/>
+  <path d="M 300 40 L 340 280" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="120" y="55" font-size="10" fill="#a16207">Short-wave</text>
+  <text x="120" y="67" font-size="10" fill="#a16207">solar radiation</text>
+  <!-- Outgoing IR (red) - some escapes, some trapped -->
+  <path d="M 360 280 L 400 40" stroke="#b91c1c" stroke-width="2" marker-end="url(#arrG2)"/>
+  <text x="420" y="55" font-size="10" fill="#7f1d1d">IR escaping</text>
+  <!-- IR trapped: bounces back -->
+  <path d="M 500 280 Q 560 210 540 280" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#arrG2)"/>
+  <text x="560" y="240" font-size="10" fill="#7f1d1d">IR absorbed &amp;</text>
+  <text x="560" y="252" font-size="10" fill="#7f1d1d">re-emitted back</text>
+  <defs>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a16207"/></marker>
+    <marker id="arrG2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+  </defs>
+</svg>
+
+<h3>Consequences of climate change</h3>
+<ul>
+    <li>Rising sea levels (thermal expansion of water; melting of polar ice caps and glaciers) threaten coastal habitats and cities.</li>
+    <li>Shifting species distributions &mdash; organisms move towards poles or to higher altitudes as temperatures rise; slow-moving species may not keep up.</li>
+    <li>Changes to ecosystems &mdash; mismatches in timing (e.g. caterpillars hatching before migrating birds arrive).</li>
+    <li>More extreme weather &mdash; heatwaves, droughts, floods, storms.</li>
+    <li>Ocean acidification from dissolved CO&#8322; damages coral reefs and shellfish.</li>
+</ul>
+
+<h2>4. Ozone layer and CFCs</h2>
+<p>CFCs released from old fridges, aerosols and air-con units destroy stratospheric ozone. Thinner ozone layer → more UV-B reaches surface → skin cancer, cataracts, damage to plankton. Montreal Protocol (1987) banned CFCs; the ozone layer is recovering.</p>
+
+<h2>5. Eutrophication</h2>
 <p>Excess nutrients (nitrates, phosphates) from fertilisers or sewage wash into lakes and rivers:</p>
 <ol><li>Algal bloom on the surface.</li>
 <li>Light blocked → submerged plants die.</li>
 <li>Decomposers multiply, using dissolved O₂.</li>
 <li>Fish and other aerobic organisms suffocate.</li></ol>
+<p>When fertilisers (nitrates, phosphates) wash off fields into rivers and lakes, a chain reaction damages the freshwater ecosystem.</p>
 
-<h2>4.4.3 Acid rain</h2>
-<p>SO₂ from burning sulfur-containing fossil fuels and NOₓ from vehicle exhausts react with water vapour → H₂SO₃ / H₂SO₄ / HNO₃ → acid rain (pH &lt; 5). Damages trees, acidifies lakes, corrodes stonework.</p>
+<!-- Eutrophication flowchart SVG -->
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Eutrophication pathway</text>
+  <defs>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a8a"/></marker>
+  </defs>
+  <!-- Boxes -->
+  <g font-size="12" fill="#1e3a8a">
+    <rect x="40" y="50" width="210" height="60" rx="6" fill="#dbeafe" stroke="#1e3a8a"/>
+    <text x="145" y="75" text-anchor="middle">Fertiliser applied to fields</text>
+    <text x="145" y="95" text-anchor="middle">(nitrate / phosphate)</text>
+    <rect x="40" y="170" width="210" height="60" rx="6" fill="#dbeafe" stroke="#1e3a8a"/>
+    <text x="145" y="195" text-anchor="middle">Rainwater washes fertiliser</text>
+    <text x="145" y="215" text-anchor="middle">into river / lake (runoff)</text>
+    <rect x="40" y="290" width="210" height="60" rx="6" fill="#d9f99d" stroke="#3f6212"/>
+    <text x="145" y="315" text-anchor="middle" fill="#365314">Algae grow rapidly</text>
+    <text x="145" y="335" text-anchor="middle" fill="#365314">(algal bloom)</text>
 
-<h2>4.4.4 Ozone layer and CFCs</h2>
-<p>CFCs released from old fridges, aerosols and air-con units destroy stratospheric ozone. Thinner ozone layer → more UV-B reaches surface → skin cancer, cataracts, damage to plankton. Montreal Protocol (1987) banned CFCs; the ozone layer is recovering.</p>
+    <rect x="470" y="50" width="210" height="60" rx="6" fill="#fef9c3" stroke="#a16207"/>
+    <text x="575" y="75" text-anchor="middle" fill="#713f12">Algae block sunlight</text>
+    <text x="575" y="95" text-anchor="middle" fill="#713f12">so aquatic plants die</text>
+    <rect x="470" y="170" width="210" height="60" rx="6" fill="#fee2e2" stroke="#991b1b"/>
+    <text x="575" y="195" text-anchor="middle" fill="#7f1d1d">Decomposers feed on dead plants,</text>
+    <text x="575" y="215" text-anchor="middle" fill="#7f1d1d">respire aerobically, use up O&#8322;</text>
+    <rect x="470" y="290" width="210" height="60" rx="6" fill="#111827" stroke="#000"/>
+    <text x="575" y="315" text-anchor="middle" fill="#fff">Fish and aerobic</text>
+    <text x="575" y="335" text-anchor="middle" fill="#fff">invertebrates die (suffocate)</text>
+  </g>
+  <!-- Arrows -->
+  <line x1="145" y1="110" x2="145" y2="170" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrE)"/>
+  <line x1="145" y1="230" x2="145" y2="290" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrE)"/>
+  <path d="M 250 320 Q 360 320 470 80" fill="none" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrE)"/>
+  <line x1="575" y1="110" x2="575" y2="170" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrE)"/>
+  <line x1="575" y1="230" x2="575" y2="290" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrE)"/>
+</svg>
 
-<h2>4.4.5 Deforestation and biodiversity loss</h2>
+<div class="exam-tip">Students often write "algae use up all the oxygen" &mdash; wrong. It is the <strong>decomposers (bacteria)</strong> breaking down the dead plant/algal material that use up the O&#8322; by aerobic respiration.</div>
+
+<h2>6. Deforestation</h2>
+<div class="definition">
+    <strong>Deforestation</strong> is the large-scale cutting down of trees.
+</div>
+
+<p>In <strong>tropical areas</strong> it is done to:</p>
+
+<ul>
+    <li>provide land for <strong>cattle</strong> and <strong>rice fields</strong></li>
+    <li>grow crops for <strong>biofuels</strong></li>
+</ul>
+
+<p><strong>Effects:</strong> habitats are lost, so biodiversity falls. Fewer trees take in carbon dioxide by photosynthesis. Burning the wood, and microorganisms that decay it, <strong>release carbon dioxide</strong>.</p>
+
+<h2>7. Deforestation and biodiversity loss</h2>
 <ul><li>Loss of habitats and species extinction</li>
 <li>Soil erosion, flooding, reduced water cycling</li>
 <li>Release of stored carbon (CO₂) as trees burn or decay</li>
 <li>Loss of potential medical and crop diversity</li></ul>
 
-<h2>4.4.6 Sustainable practices</h2>
+<h2>8. Human Impacts on Biodiversity</h2>
+<p><strong>Biodiversity</strong> is the variety of different species in an ecosystem. High biodiversity makes ecosystems stable: if one species fails, others can fill its niche. Humans reduce biodiversity in many ways:</p>
+
+<table>
+    <tr><th>Human activity</th><th>Effect on biodiversity</th></tr>
+    <tr><td><strong>Habitat destruction</strong> &mdash; deforestation for farmland, palm oil, urbanisation</td><td>Loss of habitat &rarr; species with nowhere to live &rarr; local extinction</td></tr>
+    <tr><td><strong>Pollution</strong> &mdash; air (CO&#8322;, NO&#8339;, SO&#8322;), water (fertiliser, sewage, oil), land (pesticides, plastics)</td><td>Kills sensitive species; causes eutrophication; bioaccumulation of toxins up food chains</td></tr>
+    <tr><td><strong>Overfishing / over-hunting</strong></td><td>Stocks fall below replacement rate &rarr; commercial species collapse (e.g. Atlantic cod)</td></tr>
+    <tr><td><strong>Non-native species</strong> &mdash; introduced accidentally or deliberately</td><td>Out-compete natives (grey squirrel vs red squirrel); may carry new diseases</td></tr>
+    <tr><td><strong>Climate change</strong> &mdash; driven by greenhouse gas emissions</td><td>Species ranges shift; those unable to move or adapt die out (e.g. polar bears)</td></tr>
+</table>
+
+<h2>9. Conservation</h2>
+<p>Conservation is the active protection and management of ecosystems and species. Methods include:</p>
+
+<ul>
+    <li><strong>Protected habitats</strong> &mdash; national parks, nature reserves, Sites of Special Scientific Interest (SSSIs) and marine protected areas where damaging activities are restricted.</li>
+    <li><strong>Captive breeding</strong> &mdash; zoos breed endangered species (e.g. Arabian oryx, Californian condor) for later reintroduction.</li>
+    <li><strong>Seed banks</strong> &mdash; cold-storing seeds from thousands of plant species (e.g. the Millennium Seed Bank at Kew) as insurance against extinction.</li>
+    <li><strong>Reintroduction programmes</strong> &mdash; releasing species back into areas where they were lost (e.g. red kites and beavers in the UK).</li>
+    <li><strong>Reforestation</strong> &mdash; planting native trees on cleared land, both to restore habitat and lock up CO&#8322;.</li>
+    <li><strong>Sustainable fishing quotas</strong> &mdash; limiting catch size, setting minimum mesh sizes so young fish can escape, closing nursery grounds.</li>
+    <li><strong>Legislation</strong> &mdash; international treaties like CITES banning trade in endangered species and their products.</li>
+</ul>
+
+<h3>Evaluating captive breeding</h3>
+<p><strong>Advantages:</strong> keeps genetic stock alive even if wild population collapses; can be reintroduced; raises public awareness.<br>
+<strong>Disadvantages:</strong> small gene pool leads to inbreeding; captive-born animals may lack wild survival skills; expensive; reintroduction success rate is variable.</p>
+
+<h2>10. Sustainable practices</h2>
 <ul><li>Reforestation &amp; afforestation</li><li>Renewable energy (solar, wind)</li><li>Fishing quotas, larger mesh sizes, no-take zones</li><li>Protected areas (CITES, national parks)</li><li>Seed banks (e.g. Svalbard)</li><li>Reduce, reuse, recycle</li></ul>
 
 <div class="exam-tip">When discussing climate solutions, always weigh benefits AND costs. Wind power: no CO₂ but intermittent and visual impact. Nuclear: no CO₂ but radioactive waste. There is rarely one "best" solution.</div>
-
-<h2>4.4.7 Air Pollution by Sulfur Dioxide and Carbon Monoxide</h2>
-<p><strong>Sulfur dioxide</strong> comes from burning coal and oil that contain sulfur. It irritates the lungs and dissolves in rain to make acid rain, which damages leaves, washes nutrients from soil and makes lakes too acidic for fish. It can be cut by removing sulfur from fuels and cleaning waste gases.</p>
-<p><strong>Carbon monoxide</strong> comes from burning fuel with too little oxygen. It binds to haemoglobin more strongly than oxygen does, so the blood carries less oxygen.</p>
 
 </div></body></html>

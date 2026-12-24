@@ -5,28 +5,48 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
 .container { max-width: 820px; margin: 0 auto; }
-h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
 .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
 p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-strong { color: #1a1a2e; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
 th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-th { background: #ecfdf5; color: #14532d; font-weight: 600; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
 tr:nth-child(even) { background: #f9fafb; }
-.definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -35,24 +55,17 @@ tr:nth-child(even) { background: #f9fafb; }
 <h1>B2.6 How are non-communicable diseases treated?</h1>
 <p class="spec-ref">OCR B GCSE Biology (J257) Twenty First Century Science — Topic B2: Keeping healthy</p>
 
-<h2>1. Treating cardiovascular disease (CVD)</h2>
+<h2>1. Treating Cardiovascular Disease</h2>
 <table>
-  <tr><th>Treatment</th><th>How it works</th><th>Limitations</th></tr>
-  <tr><td>Lifestyle change</td><td>Stop smoking, healthier diet, exercise — reduces plaque progression.</td><td>Requires sustained patient effort; may not reverse advanced disease.</td></tr>
-  <tr><td>Statins</td><td>Reduce LDL cholesterol made by the liver.</td><td>Side-effects: muscle aches, raised liver enzymes; lifelong daily medication.</td></tr>
-  <tr><td>Blood-pressure drugs</td><td>e.g. ACE inhibitors lower BP, reducing artery damage.</td><td>Side-effects: dizziness, dry cough.</td></tr>
-  <tr><td>Aspirin / antiplatelets</td><td>Reduce blood clotting, lowering risk of further heart attack.</td><td>Risk of bleeding.</td></tr>
-  <tr><td>Stents</td><td>Mesh tube inserted to keep narrowed coronary artery open.</td><td>Surgical risk; stents can re-narrow.</td></tr>
-  <tr><td>Coronary artery bypass graft</td><td>Healthy vessel grafted around blockage.</td><td>Major surgery; recovery weeks.</td></tr>
-  <tr><td>Heart transplant</td><td>For end-stage heart failure.</td><td>Donor shortage; lifelong immunosuppression.</td></tr>
+    <tr><th>Treatment</th><th>How it works</th><th>Pros</th><th>Cons</th></tr>
+    <tr><td><strong>Lifestyle change</strong></td><td>Stop smoking, eat less saturated fat, exercise, lose weight, moderate alcohol.</td><td>Free; addresses the cause; benefits whole body.</td><td>Requires long-term motivation; slow to take effect.</td></tr>
+    <tr><td><strong>Statins</strong></td><td>Drugs that reduce cholesterol made by the liver &mdash; slowing atheroma build-up.</td><td>Proven to reduce heart attacks/strokes long term; taken as a daily pill.</td><td>Side effects in some people (muscle pain, liver issues); must be taken for life.</td></tr>
+    <tr><td><strong>Stents</strong></td><td>A wire mesh tube pushed into a narrowed artery to hold it open.</td><td>Quick surgical fix; immediate improvement in blood flow.</td><td>Risk of blood clots, infection; does not treat underlying cause, which can re-block.</td></tr>
+    <tr><td><strong>Coronary bypass</strong></td><td>A healthy vessel (often from the leg) is grafted in to bypass a blocked coronary artery.</td><td>Effective for severe multi-vessel disease.</td><td>Major surgery, long recovery, risks of anaesthetic/infection.</td></tr>
+    <tr><td><strong>Heart transplant</strong></td><td>Diseased heart replaced with a donor heart.</td><td>Last resort for end-stage heart failure.</td><td>Shortage of donors; lifelong immunosuppressant drugs; rejection risk.</td></tr>
 </table>
 
-<h3>Mechanical / artificial replacements</h3>
-<ul>
-  <li><strong>Pacemakers</strong> — electrical device controls heart rhythm.</li>
-  <li><strong>Mechanical heart valves</strong> — replace damaged valves.</li>
-  <li><strong>Ventricular assist devices</strong> — bridge to transplant.</li>
-</ul>
+<div class="exam-tip">Compare-and-contrast questions on heart treatments expect at least one biological benefit and one drawback per option. "Lifestyle is cheaper but harder to sustain; statins treat chemistry but have side effects; stents are fast but don't address cause" is a strong framing.</div>
 
 <h2>2. Treating cancer</h2>
 <table>
@@ -82,7 +95,30 @@ tr:nth-child(even) { background: #f9fafb; }
   <li><strong>Ethical issues</strong> — opt-in vs opt-out donor systems; living donors; ability to pay.</li>
 </ul>
 
-<h2>5. Public-health vs personal-health interventions</h2>
+<h2>5. Developing New Drugs</h2>
+<p>A new medicine goes through a long, staged development process to make sure it works and is safe. This typically takes 10&ndash;15 years and costs hundreds of millions of pounds.</p>
+
+<table>
+    <tr><th>Stage</th><th>What happens</th><th>Purpose</th></tr>
+    <tr><td>1. <strong>Preclinical &mdash; cells &amp; tissues</strong></td><td>Drug tested on cells and tissue cultures in the lab.</td><td>Does it have the intended effect? Is it cytotoxic?</td></tr>
+    <tr><td>2. <strong>Preclinical &mdash; animals</strong></td><td>Tested on live animals (e.g. rats).</td><td>Check for toxicity and see how it is processed in a whole body.</td></tr>
+    <tr><td>3. <strong>Clinical trial &mdash; healthy volunteers</strong></td><td>Low doses given to healthy humans, increased gradually.</td><td>Check for safety and side effects in humans; determine safe dose.</td></tr>
+    <tr><td>4. <strong>Clinical trial &mdash; patients</strong></td><td>Given to people with the disease; <strong>double-blind</strong>, <strong>placebo-controlled</strong>, random allocation.</td><td>Is the drug actually effective at treating the disease? What is the optimum dose?</td></tr>
+    <tr><td>5. <strong>Peer review &amp; publication</strong></td><td>Results examined by independent scientists before publication.</td><td>Checks methods, statistics and conclusions. Prevents flawed or false claims.</td></tr>
+    <tr><td>6. <strong>Regulatory approval</strong></td><td>e.g. MHRA (UK), FDA (USA) &mdash; agency licenses the drug.</td><td>Independent regulator decides if benefits outweigh risks.</td></tr>
+    <tr><td>7. <strong>Post-marketing surveillance</strong></td><td>Ongoing monitoring after release.</td><td>Catches rare side effects only visible in very large populations.</td></tr>
+</table>
+
+<h3>Placebos and double-blind trials</h3>
+<ul>
+    <li>A <strong>placebo</strong> is a dummy treatment (e.g. a sugar pill) that looks identical to the real drug but has no active ingredient. It controls for the <em>placebo effect</em> &mdash; people can feel better just because they believe they've been treated.</li>
+    <li>In a <strong>single-blind</strong> trial, patients don't know whether they got the drug or placebo.</li>
+    <li>In a <strong>double-blind</strong> trial, neither patients nor the doctors assessing them know, so expectations cannot bias the measurements. The trial code is only broken after the data is collected.</li>
+</ul>
+
+<div class="exam-tip">Spec favourite: "Why must new drugs be tested on healthy volunteers before patients?" &rarr; to check for <em>safety and side effects in humans</em> before testing <em>effectiveness</em> in people with the disease.</div>
+
+<h2>6. Public-health vs personal-health interventions</h2>
 <table>
   <tr><th>Public-health</th><th>Personal-health</th></tr>
   <tr><td>Sugar tax, smoking ban in public, exercise programmes, vaccination schedules.</td><td>Diet plans, gym membership, drug prescription.</td></tr>
@@ -91,7 +127,7 @@ tr:nth-child(even) { background: #f9fafb; }
 
 <div class="exam-tip">"Evaluate" treatments — always weigh effectiveness vs cost, side-effects, ethics and availability. Higher-mark answers compare two options.</div>
 
-<h2>6. Summary checklist</h2>
+<h2>7. Summary checklist</h2>
 <ul>
   <li>List five treatments for CVD and a limitation of each.</li>
   <li>Compare radiotherapy and chemotherapy.</li>
@@ -99,4 +135,5 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Distinguish between public-health and personal-health interventions.</li>
   <li>Discuss ethical issues with organ transplants.</li>
 </ul>
+
 </div></body></html>

@@ -5,28 +5,48 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
 .container { max-width: 820px; margin: 0 auto; }
-h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
 .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
 p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-strong { color: #1a1a2e; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
 th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-th { background: #ecfdf5; color: #14532d; font-weight: 600; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
 tr:nth-child(even) { background: #f9fafb; }
-.definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -35,20 +55,127 @@ tr:nth-child(even) { background: #f9fafb; }
 <h1>B5.3 How do hormones control responses in the human body?</h1>
 <p class="spec-ref">OCR B GCSE Biology (J257) Twenty First Century Science — Topic B5: The human body — staying alive</p>
 
-<h2>1. The endocrine system</h2>
-<div class="definition">The <strong>endocrine system</strong> is a network of glands that release <strong>hormones</strong> directly into the blood. Hormones are chemical messengers that travel to <strong>target organs</strong> to bring about a response.</div>
+<h2>1. The Endocrine System</h2>
+<div class="definition">
+    The <strong>endocrine system</strong> is a collection of <strong>glands</strong> that secrete chemical messengers called <strong>hormones</strong> directly into the <strong>blood</strong>. Blood carries the hormone to <strong>target organs</strong>, where it produces an effect by binding to specific receptors on target cells.
+</div>
 
+<p>Key features of hormonal communication:</p>
+<ul>
+    <li><strong>Slow</strong> to take effect &mdash; blood has to carry the hormone.</li>
+    <li><strong>Long-lasting</strong> &mdash; hormones persist in the blood until broken down (often by the liver).</li>
+    <li><strong>Wide-reaching</strong> &mdash; a single hormone can affect many organs at once.</li>
+    <li><strong>Specific</strong> &mdash; only cells with the correct receptor respond.</li>
+</ul>
+
+<h3>Nervous vs Endocrine Systems</h3>
 <table>
-  <tr><th>Gland</th><th>Hormone</th><th>Target / role</th></tr>
-  <tr><td>Pituitary ("master gland")</td><td>FSH, LH, ADH, growth hormone</td><td>Controls other glands and water balance.</td></tr>
-  <tr><td>Thyroid</td><td>Thyroxine</td><td>Controls metabolic rate.</td></tr>
-  <tr><td>Adrenal glands</td><td>Adrenaline</td><td>"Fight or flight" — heart rate ↑, glucose released.</td></tr>
-  <tr><td>Pancreas</td><td>Insulin & glucagon</td><td>Control blood glucose.</td></tr>
-  <tr><td>Ovaries</td><td>Oestrogen, progesterone</td><td>Female sexual development; menstrual cycle.</td></tr>
-  <tr><td>Testes</td><td>Testosterone</td><td>Male sexual development; sperm production.</td></tr>
+    <tr><th>Feature</th><th>Nervous System</th><th>Endocrine System</th></tr>
+    <tr><td>Type of signal</td><td>Electrical impulses along neurones</td><td>Chemical hormones in the blood</td></tr>
+    <tr><td>Speed of response</td><td>Very fast (milliseconds)</td><td>Slower (seconds to minutes)</td></tr>
+    <tr><td>Duration of response</td><td>Short-lived</td><td>Long-lasting</td></tr>
+    <tr><td>Area affected</td><td>Very precise &mdash; one effector (e.g. a muscle)</td><td>Can be widespread &mdash; any cell with the receptor</td></tr>
+    <tr><td>Transmission path</td><td>Neurones (axons)</td><td>Bloodstream</td></tr>
+    <tr><td>Example response</td><td>Pulling hand off a hot plate (reflex)</td><td>Puberty, blood glucose control, menstrual cycle</td></tr>
 </table>
 
-<h2>2. Nervous vs hormonal communication</h2>
+<div class="exam-tip">If an exam asks you to compare nervous and hormonal control, always cover: (1) signal type, (2) speed, (3) duration, (4) how precisely targeted. Use the word "target organ" when describing hormone action.</div>
+
+<h2>2. Major Endocrine Glands</h2>
+<p>You need to know the position and function of the main endocrine glands in the body.</p>
+
+<table>
+    <tr><th>Gland</th><th>Location</th><th>Main hormones</th></tr>
+    <tr><td><strong>Pituitary</strong> ("master gland")</td><td>Base of the brain</td><td>FSH, LH, growth hormone &mdash; many control other glands</td></tr>
+    <tr><td><strong>Thyroid</strong></td><td>Neck (in front of the windpipe)</td><td>Thyroxine</td></tr>
+    <tr><td><strong>Adrenal glands</strong></td><td>One on top of each kidney</td><td>Adrenaline</td></tr>
+    <tr><td><strong>Pancreas</strong></td><td>Just below the stomach</td><td>Insulin, glucagon</td></tr>
+    <tr><td><strong>Ovaries</strong> (in females)</td><td>Lower abdomen</td><td>Oestrogen, progesterone</td></tr>
+    <tr><td><strong>Testes</strong> (in males)</td><td>In the scrotum</td><td>Testosterone</td></tr>
+</table>
+
+<p>The <strong>pituitary gland</strong> is called the "master gland" because it secretes hormones that act on other endocrine glands (e.g. FSH acts on the ovaries, TSH acts on the thyroid) &mdash; so it coordinates much of the endocrine system.</p>
+
+<!-- Endocrine glands body diagram -->
+<svg viewBox="0 0 500 620" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;margin:20px auto;display:block;">
+  <text x="250" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Major Endocrine Glands</text>
+  <!-- Body outline -->
+  <path d="M 250 60 C 215 60 200 95 200 130 C 200 150 210 165 220 175 L 220 190 L 180 210 C 140 220 125 260 125 310 L 130 440 L 160 440 L 170 590 L 200 590 L 205 450 L 250 450 L 295 450 L 300 590 L 330 590 L 340 440 L 370 440 L 375 310 C 375 260 360 220 320 210 L 280 190 L 280 175 C 290 165 300 150 300 130 C 300 95 285 60 250 60 Z" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+  <!-- Head marker -->
+  <circle cx="250" cy="115" r="4" fill="#dc2626"/>
+  <!-- Pituitary -->
+  <circle cx="250" cy="108" r="6" fill="#ef4444" stroke="#7f1d1d" stroke-width="1"/>
+  <line x1="256" y1="108" x2="370" y2="90" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="375" y="93" font-size="11" fill="#7f1d1d">Pituitary (master gland)</text>
+  <!-- Thyroid -->
+  <ellipse cx="250" cy="175" rx="16" ry="7" fill="#f59e0b" stroke="#78350f" stroke-width="1"/>
+  <line x1="266" y1="175" x2="370" y2="170" stroke="#78350f" stroke-width="1"/>
+  <text x="375" y="173" font-size="11" fill="#78350f">Thyroid</text>
+  <!-- Adrenals on kidneys -->
+  <ellipse cx="210" cy="275" rx="10" ry="5" fill="#10b981" stroke="#064e3b" stroke-width="1"/>
+  <ellipse cx="290" cy="275" rx="10" ry="5" fill="#10b981" stroke="#064e3b" stroke-width="1"/>
+  <!-- Kidneys -->
+  <ellipse cx="210" cy="295" rx="16" ry="22" fill="#fca5a5" stroke="#7f1d1d" stroke-width="1"/>
+  <ellipse cx="290" cy="295" rx="16" ry="22" fill="#fca5a5" stroke="#7f1d1d" stroke-width="1"/>
+  <line x1="194" y1="275" x2="80" y2="250" stroke="#064e3b" stroke-width="1"/>
+  <text x="5" y="253" font-size="11" fill="#064e3b">Adrenal glands</text>
+  <line x1="194" y1="295" x2="80" y2="295" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="30" y="298" font-size="11" fill="#7f1d1d">Kidneys</text>
+  <!-- Pancreas -->
+  <path d="M 225 235 Q 260 230 285 240 L 280 250 Q 250 245 225 245 Z" fill="#a78bfa" stroke="#4c1d95" stroke-width="1"/>
+  <line x1="285" y1="240" x2="370" y2="225" stroke="#4c1d95" stroke-width="1"/>
+  <text x="375" y="228" font-size="11" fill="#4c1d95">Pancreas</text>
+  <!-- Ovaries (left side) -->
+  <ellipse cx="225" cy="375" rx="7" ry="5" fill="#ec4899" stroke="#831843" stroke-width="1"/>
+  <ellipse cx="275" cy="375" rx="7" ry="5" fill="#ec4899" stroke="#831843" stroke-width="1"/>
+  <line x1="218" y1="375" x2="80" y2="395" stroke="#831843" stroke-width="1"/>
+  <text x="10" y="398" font-size="11" fill="#831843">Ovaries (female)</text>
+  <!-- Testes -->
+  <ellipse cx="235" cy="470" rx="8" ry="10" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1"/>
+  <ellipse cx="265" cy="470" rx="8" ry="10" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1"/>
+  <line x1="273" y1="470" x2="370" y2="500" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="375" y="503" font-size="11" fill="#1e3a8a">Testes (male)</text>
+</svg>
+
+<h2>3. Key Hormones and Their Functions</h2>
+<table>
+    <tr><th>Gland</th><th>Hormone</th><th>Target &amp; function</th></tr>
+    <tr><td rowspan="4"><strong>Pituitary</strong></td><td>FSH (follicle-stimulating hormone)</td><td>Ovaries &mdash; stimulates follicle development &amp; oestrogen release</td></tr>
+    <tr><td>LH (luteinising hormone)</td><td>Ovaries &mdash; triggers ovulation at mid-cycle</td></tr>
+    <tr><td>Growth hormone</td><td>Most tissues &mdash; stimulates growth in children/adolescents</td></tr>
+    <tr><td><strong>Thyroid</strong></td><td>Thyroxine</td><td>Most cells &mdash; controls basal metabolic rate, growth, heat production</td></tr>
+    <tr><td><strong>Adrenal glands</strong></td><td>Adrenaline</td><td>Heart, muscles, liver &mdash; "fight-or-flight" response</td></tr>
+    <tr><td rowspan="2"><strong>Pancreas</strong></td><td>Insulin</td><td>Liver &amp; muscle &mdash; lowers blood glucose (stores it as glycogen)</td></tr>
+    <tr><td>Glucagon</td><td>Liver &mdash; raises blood glucose (breaks glycogen down to glucose)</td></tr>
+    <tr><td rowspan="2"><strong>Ovaries</strong></td><td>Oestrogen</td><td>Uterus &amp; pituitary &mdash; builds uterine lining, controls menstrual cycle, female secondary sexual characteristics</td></tr>
+    <tr><td>Progesterone</td><td>Uterus &mdash; maintains uterine lining during cycle/pregnancy</td></tr>
+    <tr><td><strong>Testes</strong></td><td>Testosterone</td><td>Reproductive organs &amp; body &mdash; sperm production, male secondary sexual characteristics</td></tr>
+</table>
+
+<h3>Adrenaline — the Fight-or-Flight Hormone</h3>
+<p>Adrenaline is released by the <strong>adrenal glands</strong> when the body is under stress (fear, excitement, danger). Its effects prepare the body for rapid action:</p>
+
+<ul>
+    <li><strong>Heart rate increases</strong> &mdash; more oxygen and glucose to muscles per minute.</li>
+    <li><strong>Breathing rate increases</strong> &mdash; more oxygen taken in.</li>
+    <li><strong>Pupils dilate</strong> &mdash; more light enters the eye, better vision.</li>
+    <li><strong>Blood vessels to muscles dilate, those to gut constrict</strong> &mdash; blood is redirected to muscles.</li>
+    <li><strong>Liver releases glucose from glycogen</strong> &mdash; more respiratory substrate for muscles.</li>
+    <li><strong>Sweating</strong> &mdash; prepares to lose heat from extra respiration.</li>
+</ul>
+
+<div class="exam-tip">Adrenaline effects and vital statistics (heart rate, breathing, pupil size) are popular 4- and 6-mark questions. Always link each effect back to "more oxygen and glucose reach the muscles faster" so they can respire and power action.</div>
+
+<h3>Thyroxine and Negative Feedback</h3>
+<p>Thyroxine from the thyroid controls the <strong>basal metabolic rate</strong> &mdash; the rate at which cells respire and use energy at rest. Its release is itself controlled by negative feedback:</p>
+<ol>
+    <li>Pituitary releases <strong>TSH</strong> (thyroid-stimulating hormone).</li>
+    <li>TSH stimulates the thyroid to release thyroxine.</li>
+    <li>Rising blood thyroxine feeds back on the pituitary to inhibit TSH.</li>
+    <li>If thyroxine falls, inhibition weakens and TSH rises again.</li>
+</ol>
+
+<h2>4. Nervous vs hormonal communication</h2>
 <table>
   <tr><th></th><th>Nervous</th><th>Hormonal</th></tr>
   <tr><td>Speed</td><td>Very fast</td><td>Slower</td></tr>
@@ -57,61 +184,265 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td>Pathway</td><td>Electrical impulses + neurotransmitters</td><td>Chemicals via bloodstream</td></tr>
 </table>
 
-<h2>3. Blood glucose control</h2>
-<p>Two pancreatic hormones regulate glucose:</p>
-<ul>
-  <li><strong>Insulin</strong> — released when blood glucose is too high; causes liver and muscle cells to take in glucose and store it as glycogen.</li>
-  <li><strong>Glucagon</strong> — released when blood glucose is too low; causes the liver to break glycogen back into glucose, releasing it to the blood.</li>
-</ul>
+<h2>5. Feedback Systems</h2>
+<div class="definition">
+    In <strong>negative feedback</strong>, a change away from the normal level sets off a response that <strong>brings the level back</strong> to normal.
+</div>
 
-<h3>Diabetes</h3>
-<table>
-  <tr><th></th><th>Type 1</th><th>Type 2</th></tr>
-  <tr><td>Cause</td><td>Pancreas can't produce enough insulin (often autoimmune).</td><td>Body cells become resistant to insulin; usually linked to obesity.</td></tr>
-  <tr><td>Onset</td><td>Often childhood</td><td>Usually adulthood</td></tr>
-  <tr><td>Treatment</td><td>Insulin injections + careful diet</td><td>Diet, exercise, weight loss; metformin and other drugs; insulin if severe</td></tr>
-</table>
+<p><strong>Thyroxine</strong> is made by the <strong>thyroid gland</strong>. It stimulates the <strong>basal metabolic rate</strong>, which is how fast the body's reactions happen at rest. It is important in <strong>growth and development</strong>.</p>
 
-<div class="exam-tip">Don't confuse glucose (sugar in blood), glycogen (storage form in liver/muscle) and glucagon (hormone). Carefully spell each.</div>
+<svg viewBox="0 0 700 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Negative feedback: thyroxine" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+<text x="350" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">Negative feedback: thyroxine</text>
+<rect x="15" y="65" width="150" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/><text x="90" y="89.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Thyroxine falls</text><text x="90" y="106.5" text-anchor="middle" font-size="13" fill="#1f2937">below normal</text>
+<rect x="195" y="65" width="150" height="56" rx="8" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="270" y="89.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Pituitary releases</text><text x="270" y="106.5" text-anchor="middle" font-size="13" fill="#1f2937">more TSH</text>
+<rect x="375" y="65" width="150" height="56" rx="8" fill="#fff" stroke="#2563eb" stroke-width="2"/><text x="450" y="89.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Thyroid makes</text><text x="450" y="106.5" text-anchor="middle" font-size="13" fill="#1f2937">more thyroxine</text>
+<rect x="555" y="65" width="130" height="56" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/><text x="620" y="89.5" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Back to</text><text x="620" y="106.5" text-anchor="middle" font-size="13" fill="#1f2937">normal</text>
+<line x1="167" y1="93" x2="186" y2="93" stroke="#1f2937" stroke-width="2.5"/><polygon points="193,93 183,88.5 183,97.5" fill="#1f2937"/>
+<line x1="347" y1="93" x2="366" y2="93" stroke="#1f2937" stroke-width="2.5"/><polygon points="373,93 363,88.5 363,97.5" fill="#1f2937"/>
+<line x1="527" y1="93" x2="546" y2="93" stroke="#1f2937" stroke-width="2.5"/><polygon points="553,93 543,88.5 543,97.5" fill="#1f2937"/>
+<path d="M 620 123 C 620 165, 270 165, 270 128" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="270,123 265.5,133 274.5,133" fill="#dc2626"/>
+<text x="445" y="178" text-anchor="middle" font-size="13" fill="#dc2626">enough thyroxine: the pituitary releases less TSH</text>
+</svg>
 
-<h2>4. The menstrual cycle</h2>
-<p>~28-day cycle controlled by 4 hormones:</p>
-<table>
-  <tr><th>Hormone</th><th>Source</th><th>Role</th></tr>
-  <tr><td>FSH</td><td>Pituitary</td><td>Triggers an egg to mature; stimulates oestrogen production.</td></tr>
-  <tr><td>Oestrogen</td><td>Ovary</td><td>Builds up uterus lining; inhibits FSH; triggers LH surge.</td></tr>
-  <tr><td>LH</td><td>Pituitary</td><td>Triggers ovulation (~day 14).</td></tr>
-  <tr><td>Progesterone</td><td>Corpus luteum</td><td>Maintains uterus lining; inhibits FSH and LH.</td></tr>
-</table>
+<p><strong>Adrenaline</strong> is made by the <strong>adrenal glands</strong> in times of <strong>fear or stress</strong>. It increases the <strong>heart rate</strong> and boosts the delivery of <strong>oxygen and glucose</strong> to the brain and muscles. This gets the body ready for "<strong>fight or flight</strong>". Adrenaline is <strong>not</strong> controlled by negative feedback.</p>
 
-<h2>5. Contraception</h2>
-<table>
-  <tr><th>Method</th><th>How it works</th></tr>
-  <tr><td>Combined pill (oestrogen + progesterone)</td><td>Inhibits FSH so no egg matures.</td></tr>
-  <tr><td>Condom / diaphragm</td><td>Physical barrier preventing sperm reaching egg.</td></tr>
-  <tr><td>IUD (intrauterine device)</td><td>Prevents implantation; some release hormones.</td></tr>
-  <tr><td>Sterilisation</td><td>Surgical — vasectomy or tubal ligation.</td></tr>
-  <tr><td>Spermicide</td><td>Chemicals kill sperm.</td></tr>
-  <tr><td>Natural / abstinence</td><td>Avoid intercourse around ovulation.</td></tr>
-</table>
-
-<h2>6. Treating infertility</h2>
-<ul>
-  <li><strong>Fertility drugs</strong> — FSH and LH stimulate egg production.</li>
-  <li><strong>IVF (In-vitro fertilisation)</strong> — eggs collected, fertilised in lab, embryos transferred to uterus.</li>
-  <li>Pros: helps couples have biological children. Cons: low success rate per cycle (~25-30%); expensive; emotionally and physically demanding; multiple births more risky.</li>
-</ul>
-
-<h2>7. Adrenaline and thyroxine</h2>
+<h2>6. Adrenaline and thyroxine</h2>
 <ul>
   <li><strong>Adrenaline</strong> — released in stressful or exciting situations; increases heart and breathing rates and prepares body for action.</li>
   <li><strong>Thyroxine</strong> — sets the basal metabolic rate. Its level is controlled by <strong>negative feedback</strong>: too much thyroxine inhibits TSH from the pituitary so thyroxine production drops.</li>
 </ul>
 
-<h2>8. Plant hormones (briefly)</h2>
-<p>Plants use hormones too: <strong>auxin</strong> controls phototropism (growth towards light) and gravitropism. Synthetic hormones are used as weed killers (selectively kill broad-leaf weeds), rooting powders and to ripen fruit (ethene).</p>
+<h2>7. Blood Glucose Regulation</h2>
+<p>Blood glucose must be kept close to a set point (~5 mmol dm&minus;³ when fasting, ~7 mmol dm&minus;³ after a meal). If it falls too low, cells &mdash; especially brain cells &mdash; cannot respire enough; if it rises too high it damages tissues. The <strong>pancreas</strong> monitors blood glucose and responds by releasing either <strong>insulin</strong> or <strong>glucagon</strong>.</p>
 
-<h2>9. Summary checklist</h2>
+<table>
+    <tr><th>Condition</th><th>Hormone released</th><th>Target</th><th>Effect on glucose</th></tr>
+    <tr><td><strong>Blood glucose too high</strong> (after a meal)</td><td>Insulin (from &beta;-cells)</td><td>Liver &amp; muscle cells</td><td>Glucose taken up from blood; stored as <strong>glycogen</strong> &rarr; blood glucose falls</td></tr>
+    <tr><td><strong>Blood glucose too low</strong> (between meals, exercise)</td><td>Glucagon (from &alpha;-cells)</td><td>Liver cells</td><td>Glycogen broken down to glucose; glucose released into blood &rarr; blood glucose rises</td></tr>
+</table>
+
+<div class="exam-tip">Don't muddle up the words &mdash; <strong>glucose</strong> (the sugar in blood), <strong>glycogen</strong> (storage polymer in liver/muscle), <strong>glucagon</strong> (the hormone that raises blood glucose). Spell each one correctly!</div>
+
+<!-- Blood glucose negative feedback SVG -->
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Blood Glucose &mdash; Negative Feedback</text>
+  <!-- Central setpoint box -->
+  <rect x="280" y="230" width="160" height="60" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="360" y="255" text-anchor="middle" font-size="13" font-weight="bold" fill="#92400e">Normal blood glucose</text>
+  <text x="360" y="275" text-anchor="middle" font-size="12" fill="#92400e">~5 mmol dm&#8315;&sup3;</text>
+  <!-- HIGH path (top) -->
+  <rect x="60" y="60" width="180" height="60" rx="10" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+  <text x="150" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">Blood glucose HIGH</text>
+  <text x="150" y="105" text-anchor="middle" font-size="11" fill="#7f1d1d">(after meal)</text>
+  <path d="M 240 90 L 290 90 L 290 150 L 340 150" stroke="#7f1d1d" stroke-width="2" fill="none" marker-end="url(#s14-s2-arrH)"/>
+  <rect x="340" y="130" width="200" height="50" rx="8" fill="#fff" stroke="#7f1d1d" stroke-width="1.5"/>
+  <text x="440" y="152" text-anchor="middle" font-size="12" fill="#7f1d1d">Pancreas releases INSULIN</text>
+  <text x="440" y="168" text-anchor="middle" font-size="11" fill="#7f1d1d">(&beta;-cells)</text>
+  <path d="M 540 155 L 590 155 L 590 215 L 540 215" stroke="#7f1d1d" stroke-width="2" fill="none" marker-end="url(#s14-s2-arrH)"/>
+  <rect x="340" y="195" width="200" height="50" rx="8" fill="#fff" stroke="#7f1d1d" stroke-width="1.5"/>
+  <text x="440" y="218" text-anchor="middle" font-size="12" fill="#7f1d1d">Liver/muscle take up glucose</text>
+  <text x="440" y="234" text-anchor="middle" font-size="11" fill="#7f1d1d">store as GLYCOGEN</text>
+  <path d="M 340 220 L 290 220 L 290 230" stroke="#7f1d1d" stroke-width="2" fill="none" marker-end="url(#s14-s2-arrH)"/>
+  <!-- LOW path (bottom) -->
+  <rect x="480" y="400" width="180" height="60" rx="10" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="570" y="425" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e3a8a">Blood glucose LOW</text>
+  <text x="570" y="445" text-anchor="middle" font-size="11" fill="#1e3a8a">(exercise, fasting)</text>
+  <path d="M 480 430 L 430 430 L 430 370 L 380 370" stroke="#1e3a8a" stroke-width="2" fill="none" marker-end="url(#s14-s2-arrL)"/>
+  <rect x="180" y="350" width="200" height="50" rx="8" fill="#fff" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="280" y="372" text-anchor="middle" font-size="12" fill="#1e3a8a">Pancreas releases GLUCAGON</text>
+  <text x="280" y="388" text-anchor="middle" font-size="11" fill="#1e3a8a">(&alpha;-cells)</text>
+  <path d="M 180 375 L 130 375 L 130 315 L 180 315" stroke="#1e3a8a" stroke-width="2" fill="none" marker-end="url(#s14-s2-arrL)"/>
+  <rect x="180" y="285" width="200" height="50" rx="8" fill="#fff" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="280" y="308" text-anchor="middle" font-size="12" fill="#1e3a8a">Liver breaks GLYCOGEN</text>
+  <text x="280" y="324" text-anchor="middle" font-size="11" fill="#1e3a8a">down &rarr; glucose to blood</text>
+  <path d="M 380 310 L 430 310 L 430 290" stroke="#1e3a8a" stroke-width="2" fill="none" marker-end="url(#s14-s2-arrL)"/>
+  <!-- return arrows -->
+  <path d="M 360 290 L 360 340 L 280 350" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3" fill="none"/>
+  <path d="M 360 230 L 360 180 L 440 180" stroke="#6b7280" stroke-width="1" stroke-dasharray="4,3" fill="none"/>
+  <defs>
+    <marker id="s14-s2-arrH" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L8,5 L0,10 z" fill="#7f1d1d"/></marker>
+    <marker id="s14-s2-arrL" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L8,5 L0,10 z" fill="#1e3a8a"/></marker>
+  </defs>
+  <text x="360" y="495" text-anchor="middle" font-size="11" fill="#4b5563">Negative feedback: each response returns blood glucose towards the set point.</text>
+</svg>
+
+<h2>8. Diabetes</h2>
+<p>Diabetes is a condition in which blood glucose is not properly regulated, so it rises dangerously high after meals (<strong>hyperglycaemia</strong>) and cannot be brought back to normal.</p>
+
+<table>
+    <tr><th>Feature</th><th>Type 1 diabetes</th><th>Type 2 diabetes</th></tr>
+    <tr><td>Cause</td><td>Autoimmune destruction of &beta;-cells in the pancreas &mdash; little or no insulin produced</td><td>Body cells become <strong>resistant</strong> to insulin; pancreas may also produce less</td></tr>
+    <tr><td>Age of onset</td><td>Usually childhood/adolescence</td><td>Usually adulthood (risk rises with age)</td></tr>
+    <tr><td>Risk factors</td><td>Genetic predisposition; not linked to lifestyle</td><td><strong>Obesity</strong>, poor diet, inactivity, ethnicity, family history</td></tr>
+    <tr><td>Treatment</td><td>Regular <strong>insulin injections</strong>; monitor blood glucose; carbohydrate-controlled diet; exercise</td><td>Diet control (low sugar, low refined carbs), exercise, weight loss; later, oral drugs (e.g. metformin) or insulin</td></tr>
+    <tr><td>Cure?</td><td>No cure &mdash; lifelong</td><td>Often controlled / reversed by lifestyle changes in early stages</td></tr>
+</table>
+
+<p>A healthy person's blood glucose rises after a meal but is brought back to the normal range within about 2 hours by insulin. In untreated Type 1 diabetes, blood glucose rises much higher after a meal and stays elevated for much longer because no insulin is available to trigger uptake. Excess glucose spills into the urine (<strong>glycosuria</strong>) and draws water out by osmosis, causing dehydration and thirst.</p>
+
+<!-- Blood glucose after meal: healthy vs Type 1 -->
+<svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Blood Glucose after a Meal: Healthy vs Untreated Type 1</text>
+  <!-- Axes -->
+  <line x1="80" y1="320" x2="680" y2="320" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="80" y1="60" x2="80" y2="320" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- x ticks -->
+  <g font-size="11" fill="#1f2937" text-anchor="middle">
+    <line x1="80" y1="320" x2="80" y2="325"/><text x="80" y="340">0</text>
+    <line x1="200" y1="320" x2="200" y2="325"/><text x="200" y="340">1</text>
+    <line x1="320" y1="320" x2="320" y2="325"/><text x="320" y="340">2</text>
+    <line x1="440" y1="320" x2="440" y2="325"/><text x="440" y="340">3</text>
+    <line x1="560" y1="320" x2="560" y2="325"/><text x="560" y="340">4</text>
+    <line x1="680" y1="320" x2="680" y2="325"/><text x="680" y="340">5</text>
+  </g>
+  <text x="380" y="365" text-anchor="middle" font-size="12" fill="#1f2937">Time after meal (hours)</text>
+  <!-- y ticks -->
+  <g font-size="11" fill="#1f2937" text-anchor="end">
+    <line x1="75" y1="300" x2="80" y2="300"/><text x="72" y="304">4</text>
+    <line x1="75" y1="260" x2="80" y2="260"/><text x="72" y="264">6</text>
+    <line x1="75" y1="220" x2="80" y2="220"/><text x="72" y="224">8</text>
+    <line x1="75" y1="180" x2="80" y2="180"/><text x="72" y="184">10</text>
+    <line x1="75" y1="140" x2="80" y2="140"/><text x="72" y="144">12</text>
+    <line x1="75" y1="100" x2="80" y2="100"/><text x="72" y="104">14</text>
+    <line x1="75" y1="60" x2="80" y2="60"/><text x="72" y="64">16</text>
+  </g>
+  <text x="20" y="200" text-anchor="middle" font-size="12" fill="#1f2937" transform="rotate(-90 20 200)">Blood glucose (mmol dm&#8315;&sup3;)</text>
+  <!-- Normal range band -->
+  <rect x="80" y="250" width="600" height="40" fill="#bbf7d0" fill-opacity="0.5"/>
+  <text x="670" y="248" text-anchor="end" font-size="10" fill="#166534">normal range 4&ndash;7 mmol dm&#8315;&sup3;</text>
+  <!-- Healthy curve (green) -->
+  <path d="M 80 270 Q 150 245 200 240 Q 260 230 320 260 Q 400 285 500 275 L 680 275" fill="none" stroke="#16a34a" stroke-width="3"/>
+  <!-- Type 1 curve (red) -->
+  <path d="M 80 270 Q 150 180 250 100 Q 350 85 440 90 Q 550 110 680 130" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <!-- Legend -->
+  <rect x="480" y="60" width="190" height="60" rx="6" fill="#fff" stroke="#9ca3af" stroke-width="1"/>
+  <line x1="490" y1="80" x2="520" y2="80" stroke="#16a34a" stroke-width="3"/>
+  <text x="528" y="84" font-size="12" fill="#166534">Healthy person</text>
+  <line x1="490" y1="105" x2="520" y2="105" stroke="#dc2626" stroke-width="3"/>
+  <text x="528" y="109" font-size="12" fill="#7f1d1d">Untreated Type 1</text>
+</svg>
+
+<div class="exam-tip">A classic 6-mark question: "Explain the difference in blood glucose between a healthy person and someone with untreated Type 1 diabetes after a meal." Walk through: meal &rarr; glucose absorbed &rarr; healthy person secretes insulin &rarr; glucose taken up by liver/muscle &rarr; returns to set point. Type 1: no insulin, glucose stays high.</div>
+
+<h2>9. The Menstrual Cycle</h2>
+<p>The menstrual cycle is a roughly 28-day cycle controlled by hormones from the pituitary gland and the ovaries. It prepares the body for pregnancy each month. Four main phases:</p>
+
+<table>
+    <tr><th>Days</th><th>Phase</th><th>What happens</th></tr>
+    <tr><td>1&ndash;5</td><td>Menstruation</td><td>Uterus lining (endometrium) breaks down and is shed if there is no pregnancy</td></tr>
+    <tr><td>5&ndash;14</td><td>Follicular phase</td><td>FSH stimulates a follicle in the ovary to develop. The follicle secretes <strong>oestrogen</strong>, which rebuilds the uterus lining</td></tr>
+    <tr><td>~14</td><td>Ovulation</td><td>A surge of <strong>LH</strong> (triggered by high oestrogen) causes the follicle to burst and release an egg</td></tr>
+    <tr><td>14&ndash;28</td><td>Luteal phase</td><td>The empty follicle (now called the <strong>corpus luteum</strong>) secretes <strong>progesterone</strong>, which maintains the uterus lining. If no fertilisation occurs, progesterone falls and menstruation begins again</td></tr>
+</table>
+
+<!-- Menstrual cycle hormone graph -->
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Hormone Levels and Uterine Lining over the 28-day Menstrual Cycle</text>
+  <!-- Upper panel: hormones -->
+  <rect x="60" y="45" width="620" height="280" fill="#fff" stroke="#9ca3af" stroke-width="0.5"/>
+  <line x1="60" y1="325" x2="680" y2="325" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="60" y1="45" x2="60" y2="325" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- x day ticks -->
+  <g font-size="10" fill="#1f2937" text-anchor="middle">
+    <line x1="60" y1="325" x2="60" y2="330"/><text x="60" y="343">1</text>
+    <line x1="170" y1="325" x2="170" y2="330"/><text x="170" y="343">7</text>
+    <line x1="280" y1="325" x2="280" y2="330"/><text x="280" y="343">14</text>
+    <line x1="390" y1="325" x2="390" y2="330"/><text x="390" y="343">21</text>
+    <line x1="500" y1="325" x2="500" y2="330"/><text x="500" y="343">28</text>
+  </g>
+  <!-- Ovulation line -->
+  <line x1="280" y1="45" x2="280" y2="460" stroke="#b91c1c" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="286" y="58" font-size="10" fill="#b91c1c">Day 14: ovulation</text>
+  <!-- FSH (blue) - slight rise start, small peak just before ovulation -->
+  <path d="M 60 260 L 110 250 L 170 235 L 240 200 L 275 170 L 310 220 L 400 275 L 500 280 L 600 275" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- LH (purple) - big spike at ovulation -->
+  <path d="M 60 290 L 150 285 L 230 275 L 270 150 L 280 85 L 290 130 L 320 265 L 400 290 L 500 290 L 600 290" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <!-- Oestrogen (red) - rises to peak just before ovulation, dips, small 2nd rise -->
+  <path d="M 60 295 L 120 290 L 180 240 L 240 130 L 270 100 L 285 180 L 330 200 L 390 170 L 440 175 L 500 250 L 600 290" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <!-- Progesterone (green) - low first half, rises after ovulation to big peak ~day 21, falls -->
+  <path d="M 60 295 L 180 293 L 260 290 L 290 275 L 330 210 L 380 120 L 430 105 L 470 130 L 510 220 L 560 280 L 600 292" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+  <!-- y axis label -->
+  <text x="25" y="185" font-size="11" fill="#1f2937" text-anchor="middle" transform="rotate(-90 25 185)">Hormone concentration</text>
+  <!-- Legend -->
+  <rect x="500" y="60" width="170" height="95" fill="#fff" stroke="#9ca3af" stroke-width="0.5"/>
+  <line x1="510" y1="78" x2="540" y2="78" stroke="#2563eb" stroke-width="2.5"/><text x="548" y="82" font-size="11" fill="#1e3a8a">FSH</text>
+  <line x1="510" y1="98" x2="540" y2="98" stroke="#7c3aed" stroke-width="2.5"/><text x="548" y="102" font-size="11" fill="#4c1d95">LH</text>
+  <line x1="510" y1="118" x2="540" y2="118" stroke="#dc2626" stroke-width="2.5"/><text x="548" y="122" font-size="11" fill="#7f1d1d">Oestrogen</text>
+  <line x1="510" y1="138" x2="540" y2="138" stroke="#16a34a" stroke-width="2.5"/><text x="548" y="142" font-size="11" fill="#166534">Progesterone</text>
+  <!-- Lower panel: uterine lining thickness -->
+  <text x="70" y="365" font-size="12" fill="#1f2937" font-weight="bold">Uterine lining (endometrium)</text>
+  <rect x="60" y="380" width="620" height="80" fill="#fff" stroke="#9ca3af" stroke-width="0.5"/>
+  <!-- lining shape: shedding (1-5), rebuilding (5-14), thick (14-28) -->
+  <path d="M 60 455 L 60 440 Q 80 425 100 420 L 100 455 Z" fill="#fca5a5" stroke="#7f1d1d" stroke-width="1"/>
+  <path d="M 100 455 L 100 430 Q 170 400 230 395 L 280 390 L 280 455 Z" fill="#fda4af" stroke="#7f1d1d" stroke-width="1"/>
+  <path d="M 280 455 L 280 390 Q 340 383 400 385 L 500 395 Q 560 410 600 430 L 600 455 Z" fill="#f9a8d4" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="80" y="470" font-size="10" fill="#7f1d1d" text-anchor="middle">shed</text>
+  <text x="190" y="470" font-size="10" fill="#7f1d1d" text-anchor="middle">rebuilds (oestrogen)</text>
+  <text x="440" y="470" font-size="10" fill="#7f1d1d" text-anchor="middle">maintained (progesterone)</text>
+  <text x="360" y="495" text-anchor="middle" font-size="12" fill="#1f2937">Day of cycle</text>
+</svg>
+
+<h2>10. Role of FSH, LH, Oestrogen and Progesterone</h2>
+<table>
+    <tr><th>Hormone</th><th>Origin</th><th>Action</th></tr>
+    <tr><td><strong>FSH</strong> (follicle-stimulating hormone)</td><td>Pituitary</td><td>Stimulates a <strong>follicle</strong> (containing an egg) to develop in the ovary; stimulates the ovary to release oestrogen</td></tr>
+    <tr><td><strong>Oestrogen</strong></td><td>Ovary (follicle)</td><td>Rebuilds the uterus lining; inhibits FSH (negative feedback); at very high levels triggers LH surge (positive feedback just before ovulation)</td></tr>
+    <tr><td><strong>LH</strong> (luteinising hormone)</td><td>Pituitary</td><td>A surge around day 14 triggers <strong>ovulation</strong> and converts the empty follicle into the corpus luteum</td></tr>
+    <tr><td><strong>Progesterone</strong></td><td>Ovary (corpus luteum)</td><td>Maintains the uterus lining ready for implantation; inhibits FSH and LH; falling progesterone triggers menstruation</td></tr>
+</table>
+
+<div class="exam-tip">A common 4-mark question asks you to describe the sequence: "FSH &rarr; follicle &amp; oestrogen &rarr; high oestrogen triggers LH &rarr; LH triggers ovulation &rarr; corpus luteum secretes progesterone &rarr; progesterone maintains lining." Learning this loop gets you most menstrual cycle marks.</div>
+
+<h2>11. Hormonal Contraception</h2>
+<p>Hormonal contraceptives use synthetic oestrogen and/or progesterone to stop the ovary releasing an egg.</p>
+
+<table>
+    <tr><th>Method</th><th>Hormone(s)</th><th>How it works</th></tr>
+    <tr><td>Combined pill</td><td>Oestrogen + progesterone</td><td>Inhibit FSH &rarr; no follicle develops; progesterone thickens cervical mucus (blocks sperm)</td></tr>
+    <tr><td>Progesterone-only pill (mini-pill)</td><td>Progesterone</td><td>Thickens cervical mucus; thins uterus lining; sometimes stops ovulation</td></tr>
+    <tr><td>Implant</td><td>Progesterone (slow release from rod under skin in arm)</td><td>As above; lasts up to 3 years</td></tr>
+    <tr><td>Injection</td><td>Progesterone</td><td>As above; lasts ~3 months per injection</td></tr>
+    <tr><td>Intra-uterine device (IUD)</td><td>Some release progesterone (hormonal IUDs)</td><td>Prevent implantation; thicken mucus</td></tr>
+</table>
+
+<h3>Advantages and Disadvantages</h3>
+<ul>
+    <li><strong>Advantages:</strong> very effective (&gt;99% when used correctly), reversible, long-lasting options available.</li>
+    <li><strong>Disadvantages:</strong> do not protect against STIs, can have side effects (headaches, weight change, mood changes, small increase in blood clot risk with combined pill), user has to remember to take the pill daily.</li>
+</ul>
+
+<h2>12. Barrier Methods of Contraception</h2>
+<p>Barrier methods physically stop sperm reaching the egg.</p>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>STI protection?</th></tr>
+    <tr><td><strong>Condom</strong> (male/female)</td><td>Latex sheath physically blocks sperm</td><td>Yes &mdash; only effective method against most STIs including HIV</td></tr>
+    <tr><td><strong>Diaphragm / cervical cap</strong></td><td>Dome-shaped cap placed over the cervix before intercourse; usually used with spermicide</td><td>Partial; not reliable for STIs</td></tr>
+    <tr><td><strong>Spermicide</strong></td><td>Chemical kills sperm; used with another method</td><td>No</td></tr>
+</table>
+
+<p>Surgical methods (<strong>sterilisation</strong> &mdash; cutting/tying the oviducts in women or sperm ducts in men) are permanent, highly effective but are not easily reversible. <strong>Natural family planning</strong> (abstaining during fertile days detected by temperature or mucus) has a high failure rate in practice.</p>
+
+<h2>13. Infertility Treatments</h2>
+<p>If a couple cannot conceive, hormonal or assisted reproductive treatments can help.</p>
+
+<table>
+    <tr><th>Treatment</th><th>How it works</th><th>Notes</th></tr>
+    <tr><td><strong>Clomifene</strong></td><td>Blocks oestrogen's negative feedback on the pituitary &rarr; pituitary releases more FSH and LH &rarr; stimulates ovulation</td><td>Used when a woman does not ovulate regularly; can cause multiple ovulations (twins/triplets)</td></tr>
+    <tr><td><strong>IVF</strong> (in-vitro fertilisation)</td><td>(1) Woman given FSH &amp; LH to stimulate multiple eggs. (2) Eggs collected from ovaries. (3) Eggs mixed with sperm in a dish &mdash; fertilisation occurs outside the body. (4) Embryos grown for a few days. (5) One or two embryos placed into the uterus</td><td>Expensive, emotionally demanding; success rate per cycle ~30%; risk of multiple births</td></tr>
+</table>
+
+<h3>Ethical Issues with IVF</h3>
+<ul>
+    <li>Unused embryos are usually frozen or discarded &mdash; some people believe an embryo has the same moral status as a child.</li>
+    <li>Multiple births (twins/triplets) carry risks for mother and babies.</li>
+    <li>Cost and availability on the NHS are limited &mdash; is it fair that some can pay privately?</li>
+    <li>Concerns about screening embryos (pre-implantation genetic diagnosis) leading to "designer babies".</li>
+    <li>Religious objections to fertilisation occurring outside the body.</li>
+</ul>
+
+<h2>14. Summary checklist</h2>
 <ul>
   <li>Match six glands to their hormones.</li>
   <li>Compare nervous and hormonal control (4 differences).</li>
@@ -121,4 +452,5 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>List three contraceptive methods and how they work.</li>
   <li>Outline IVF and one advantage and disadvantage.</li>
 </ul>
+
 </div></body></html>

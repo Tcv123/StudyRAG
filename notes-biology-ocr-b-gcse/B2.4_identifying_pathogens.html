@@ -5,28 +5,48 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
 .container { max-width: 820px; margin: 0 auto; }
-h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
 .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
 p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-strong { color: #1a1a2e; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
 th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-th { background: #ecfdf5; color: #14532d; font-weight: 600; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
 tr:nth-child(even) { background: #f9fafb; }
-.definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -45,47 +65,158 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td><strong>PCR / DNA sequencing</strong></td><td>Detect pathogen DNA/RNA with high specificity (HIV, COVID-19 PCR test).</td></tr>
 </table>
 
-<h2>2. Monoclonal antibodies (mAbs)</h2>
-<div class="definition"><strong>Monoclonal antibodies</strong> are identical antibodies produced by clones of one B-lymphocyte. Each is specific to one antigen, so they can target a single substance with high precision.</div>
+<h2>2. Culturing Microorganisms</h2>
+<p>Bacteria multiply by <strong>binary fission</strong> (simple cell division) as often as once every 20 minutes if they have enough nutrients and a suitable temperature. They can be grown in a nutrient broth solution or as colonies on an agar gel plate.</p>
 
-<h3>How they are made</h3>
-<ol>
-  <li>A mouse is injected with the antigen so it makes antibody-producing B-lymphocytes.</li>
-  <li>Lymphocytes are removed and fused with a tumour cell to make a <strong>hybridoma</strong> (divides indefinitely AND produces antibodies).</li>
-  <li>Single hybridomas are cloned and screened.</li>
-  <li>The chosen clone is grown in fermenters and antibodies are purified.</li>
-</ol>
+<h3>Aseptic Technique</h3>
 
-<h3>Uses</h3>
+<p><strong>Aseptic technique</strong> stops unwanted microorganisms getting into the culture and stops the culture getting out.</p>
+
 <table>
-  <tr><th>Application</th><th>How it works</th></tr>
-  <tr><td>Pregnancy tests</td><td>mAbs bind to hCG hormone in urine; coloured line shows result.</td></tr>
-  <tr><td>Cancer detection / treatment</td><td>mAbs bind antigens on tumour cells; deliver drugs or radioactive markers directly to the tumour.</td></tr>
-  <tr><td>Lab tests / research</td><td>Identify and quantify proteins (ELISAs).</td></tr>
-  <tr><td>Therapy</td><td>Treat rheumatoid arthritis, infections (mAbs against COVID-19 spike protein).</td></tr>
+    <tr><th>Step</th><th>Why it is done</th></tr>
+    <tr><td>Sterilise Petri dishes and culture media before use</td><td>Kills microorganisms already there</td></tr>
+    <tr><td>Pass the inoculating loop through a flame</td><td>Sterilises the loop</td></tr>
+    <tr><td>Lift the lid as little as possible, near a flame</td><td>Stops microorganisms in the air getting in</td></tr>
+    <tr><td>Secure the lid with tape, but do not seal it all the way round</td><td>Oxygen can get in, so harmful anaerobic bacteria do not grow</td></tr>
+    <tr><td>Store the dish upside down</td><td>Condensation does not drip on the colonies</td></tr>
+    <tr><td>Incubate at a maximum of 25 °C in schools</td><td>Human pathogens are less likely to grow</td></tr>
 </table>
 
-<div class="exam-tip">Many mAb questions ask "advantages and disadvantages". Advantages: highly specific so target the disease without harming healthy cells. Disadvantages: side-effects worse than expected; ethical concerns over animal use; expensive to produce.</div>
+<h3>Required Practical 2: Antiseptics or Antibiotics</h3>
 
-<h2>3. Drug development</h2>
-<p>Once a pathogen has been identified, scientists screen molecules that disrupt its life cycle. Trials follow the steps in B2.3 (preclinical → phase 1/2/3 → approval). Drugs include:</p>
 <ul>
-  <li><strong>Antibiotics</strong> — bacteria only.</li>
-  <li><strong>Antivirals</strong> — slow viral replication (acyclovir for herpes, oseltamivir for flu).</li>
-  <li><strong>Antifungals</strong> — clotrimazole.</li>
-  <li><strong>Antimalarials</strong> — chloroquine, artemisinin combinations.</li>
+    <li>Spread bacteria evenly on an agar plate.</li>
+    <li>Place paper discs soaked in different antiseptics or antibiotics on the agar, with a control disc soaked in sterile water.</li>
+    <li>Tape the lid and incubate at 25 °C for 48 hours.</li>
+    <li>Measure the diameter of the clear <strong>zone of inhibition</strong> around each disc in two directions and find the mean.</li>
+    <li>Work out the area using πr². A larger area means the substance is more effective.</li>
 </ul>
 
-<h3>Sources of drugs</h3>
+<h3>Worked Example: Zone of Inhibition</h3>
+
+<p><strong>Question:</strong> A clear zone has a diameter of 18 mm. Calculate its area.</p>
+
+<p>Radius = 18 ÷ 2 = 9 mm. Area = π × 9² = <strong>254 mm²</strong> (3 significant figures).</p>
+
+<h3>Worked Example: Growth of a Population</h3>
+
+<p><strong>Question:</strong> Bacteria divide every 30 minutes. How many bacteria come from one cell in 5 hours?</p>
+
+<p>Number of divisions = 5 × 60 ÷ 30 = 10. Number of bacteria = 2¹⁰ = 1,024 = <strong>1.02 × 10³</strong>.</p>
+
+<p><strong>Serial dilution</strong> can be used to make a range of concentrations: for example, 1 cm³ of a solution mixed with 9 cm³ of water is ten times more dilute. Repeating this gives 1 in 100, then 1 in 1,000.</p>
+
+<h2>3. Plant Disease</h2>
+<h3>Detecting and Identifying Plant Diseases</h3>
+
+<p>Signs of disease include stunted growth, spots on leaves, areas of decay (rot), growths, malformed stems or leaves, discolouration and the presence of pests.</p>
+
+<p>The disease can be identified by using a gardening manual or website, by taking infected plants to a laboratory to find the pathogen, or by testing kits that contain monoclonal antibodies (Higher).</p>
+
 <table>
-  <tr><th>Drug</th><th>Source</th></tr>
-  <tr><td>Aspirin</td><td>Willow bark (salicylic acid)</td></tr>
-  <tr><td>Digitalis (heart drug)</td><td>Foxglove plant</td></tr>
-  <tr><td>Penicillin</td><td>Penicillium fungus (Alexander Fleming, 1928)</td></tr>
-  <tr><td>Modern drugs</td><td>Mostly synthesised in labs from candidate molecules</td></tr>
+    <tr><th>Cause</th><th>Example</th></tr>
+    <tr><td>Virus</td><td>Tobacco mosaic virus: a mosaic pattern of discoloured leaves, so less photosynthesis</td></tr>
+    <tr><td>Fungus</td><td>Rose black spot: purple or black spots, and leaves turn yellow and drop</td></tr>
+    <tr><td>Insect</td><td><strong>Aphids</strong> suck sap from the phloem, so the plant grows less. They can also carry viruses. Ladybirds can be used to control them</td></tr>
+    <tr><td>Nitrate deficiency</td><td><strong>Stunted growth</strong>, because nitrate ions are needed to make amino acids and so proteins</td></tr>
+    <tr><td>Magnesium deficiency</td><td><strong>Chlorosis</strong> (yellow leaves), because magnesium ions are needed to make chlorophyll</td></tr>
 </table>
 
-<h2>4. Summary checklist</h2>
+<h3>Plant Defence Responses</h3>
+
+<table>
+    <tr><th>Physical</th><th>Chemical</th><th>Mechanical</th></tr>
+    <tr><td>Cellulose cell walls</td><td>Antibacterial chemicals, as in mint and witch hazel</td><td>Thorns and hairs deter animals</td></tr>
+    <tr><td>Tough waxy cuticle on leaves</td><td>Poisons that deter herbivores, as in foxgloves and tobacco</td><td>Leaves droop or curl when touched, as in <em>Mimosa</em></td></tr>
+    <tr><td>Layers of dead cells around stems (bark), which fall off</td><td></td><td><strong>Mimicry</strong> to trick animals: passion flowers have spots that look like butterfly eggs</td></tr>
+</table>
+
+<h2>4. Monoclonal Antibodies</h2>
+<div class="definition">
+    A <strong>monoclonal antibody</strong> is a pure population of identical antibodies, all specific to one antigen. They are made from a single clone of B-lymphocytes.
+</div>
+
+<h3>How they are made &mdash; hybridoma cells</h3>
+
+<p>B-lymphocytes make antibodies but don't divide in culture. Tumour cells divide indefinitely but don't make antibodies. By <strong>fusing</strong> the two you get a <strong>hybridoma</strong> cell that does both &mdash; making unlimited identical antibodies.</p>
+
+<ol>
+    <li>Inject a mouse with the target antigen &mdash; its immune system makes B-lymphocytes that produce the wanted antibody.</li>
+    <li>Extract B-lymphocytes from the mouse's spleen.</li>
+    <li>Fuse them with tumour cells (myelomas) to form hybridoma cells.</li>
+    <li>Screen hybridomas to find the one making the right antibody; clone it.</li>
+    <li>Grow the clone in large cultures &mdash; they produce unlimited quantities of a single (monoclonal) antibody.</li>
+</ol>
+
+<svg viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Making monoclonal antibodies: B-lymphocyte + tumour cell &rarr; hybridoma</text>
+  <!-- mouse -->
+  <g transform="translate(30,80)">
+    <ellipse cx="40" cy="40" rx="30" ry="18" fill="#d1d5db" stroke="#374151"/>
+    <circle cx="14" cy="34" r="8" fill="#d1d5db" stroke="#374151"/>
+    <circle cx="11" cy="32" r="1.5" fill="#1a1a2e"/>
+    <path d="M 70 50 Q 85 60 95 40" stroke="#374151" stroke-width="1.5" fill="none"/>
+    <text x="40" y="78" text-anchor="middle" font-size="10" fill="#374151">inject antigen</text>
+  </g>
+  <path d="M 115 110 L 170 110" stroke="#374151" stroke-width="2" marker-end="url(#hb)"/>
+  <!-- B lymphocyte -->
+  <g transform="translate(180,80)">
+    <circle cx="30" cy="40" r="22" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <circle cx="28" cy="38" r="10" fill="#f59e0b"/>
+    <text x="30" y="80" text-anchor="middle" font-size="10" fill="#b45309">B-lymphocyte</text>
+    <text x="30" y="94" text-anchor="middle" font-size="10" fill="#b45309">(makes antibody)</text>
+  </g>
+  <!-- plus sign -->
+  <text x="280" y="125" font-size="22" fill="#374151">+</text>
+  <!-- tumour cell -->
+  <g transform="translate(300,80)">
+    <circle cx="30" cy="40" r="22" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="28" cy="38" r="10" fill="#dc2626"/>
+    <text x="30" y="80" text-anchor="middle" font-size="10" fill="#b91c1c">tumour cell</text>
+    <text x="30" y="94" text-anchor="middle" font-size="10" fill="#b91c1c">(divides forever)</text>
+  </g>
+  <!-- arrow -->
+  <path d="M 360 110 L 420 110" stroke="#374151" stroke-width="2" marker-end="url(#hb)"/>
+  <text x="390" y="100" text-anchor="middle" font-size="10" fill="#374151">fuse</text>
+  <!-- hybridoma -->
+  <g transform="translate(430,80)">
+    <circle cx="40" cy="40" r="30" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+    <circle cx="32" cy="36" r="10" fill="#f59e0b"/>
+    <circle cx="48" cy="44" r="10" fill="#dc2626"/>
+    <text x="40" y="90" text-anchor="middle" font-size="10" fill="#166534">hybridoma</text>
+    <text x="40" y="104" text-anchor="middle" font-size="10" fill="#166534">(both properties)</text>
+  </g>
+  <!-- divide -->
+  <path d="M 510 110 L 570 110" stroke="#374151" stroke-width="2" marker-end="url(#hb)"/>
+  <text x="540" y="100" text-anchor="middle" font-size="10" fill="#374151">clone &amp; grow</text>
+  <!-- antibodies produced -->
+  <g transform="translate(580,60)">
+    <circle cx="30" cy="40" r="16" fill="#dcfce7" stroke="#166534"/>
+    <circle cx="70" cy="40" r="16" fill="#dcfce7" stroke="#166534"/>
+    <circle cx="30" cy="80" r="16" fill="#dcfce7" stroke="#166534"/>
+    <circle cx="70" cy="80" r="16" fill="#dcfce7" stroke="#166534"/>
+    <g stroke="#1d4ed8" stroke-width="2" fill="none">
+      <path d="M 40 130 l 6 -6 M 60 130 l -6 -6 M 50 126 v 10"/>
+      <path d="M 80 130 l 6 -6 M 100 130 l -6 -6 M 90 126 v 10"/>
+      <path d="M 20 130 l 6 -6 M 40 130 l -6 -6 M 30 126 v 10"/>
+    </g>
+    <text x="50" y="175" text-anchor="middle" font-size="10" fill="#166534">monoclonal antibodies</text>
+  </g>
+  <defs><marker id="hb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#374151"/></marker></defs>
+</svg>
+
+<h3>Uses of monoclonal antibodies</h3>
+
+<ul>
+    <li><strong>Pregnancy tests</strong> &mdash; detect the hormone <strong>hCG</strong> (human chorionic gonadotropin) in urine. Antibodies in the test strip bind hCG and change colour.</li>
+    <li><strong>Diagnosis</strong> &mdash; e.g. detecting antigens of particular pathogens or cancer markers in blood.</li>
+    <li><strong>Targeted drug delivery for cancer</strong> &mdash; a toxin or radioactive substance is attached to an antibody that binds only to tumour cells, so the drug kills cancer cells while sparing healthy cells.</li>
+    <li><strong>Research</strong> &mdash; locating specific molecules inside cells.</li>
+</ul>
+
+<div class="exam-tip">Don't confuse monoclonal antibodies (pure, all identical) with normal antibodies produced in an immune response (polyclonal &mdash; from many lymphocyte clones, directed at many different antigens).</div>
+
+<h2>5. Summary checklist</h2>
 <ul>
   <li>List five methods used to diagnose infection.</li>
   <li>Define a monoclonal antibody and explain how one is produced.</li>
@@ -93,4 +224,5 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Explain why drug development is long, expensive and uses double-blind trials.</li>
   <li>Give three drugs originally derived from natural sources.</li>
 </ul>
+
 </div></body></html>

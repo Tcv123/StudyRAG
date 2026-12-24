@@ -5,34 +5,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OCR A GCSE Biology — B6.2 Feeding the Human Race</title>
     <style>
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
-        .container { max-width: 820px; margin: 0 auto; }
-        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
-        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
-        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-        strong { color: #1a1a2e; }
-        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
-        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-        th { background: #ecfdf5; color: #14532d; font-weight: 600; }
-        tr:nth-child(even) { background: #f9fafb; }
-        .definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
-    </style>
+</style>
 </head>
 <body>
 <div class="container">
@@ -43,25 +62,22 @@
 <p class="spec-ref">OCR A GCSE Biology (J247) Gateway — Topic B6: Global challenges</p>
 
 <h2>1. Food Security</h2>
+<p><strong>Food security</strong> means all people having reliable access to enough safe, nutritious food. The global population is over 8 billion and still rising, so we must produce more food from the same land &mdash; sustainably.</p>
 
-<div class="definition">
-    <strong>Food security</strong> = having enough food for everyone, available, accessible and nutritious. The global population is growing rapidly — predicted to reach ~10 billion by 2050 — placing enormous pressure on food production.
-</div>
-
-<h3>Threats to food security</h3>
-
-<ul>
-  <li><strong>Increasing population</strong> — more mouths to feed</li>
-  <li><strong>Changing diets</strong> — wealthier populations eat more meat, requiring 10× more land than plant-based diets</li>
-  <li><strong>New pests and pathogens</strong> — destroy crops</li>
-  <li><strong>Climate change</strong> — extreme weather, droughts, floods, shifting growing seasons</li>
-  <li><strong>Reduced biodiversity</strong> — fewer pollinators, fewer crop varieties</li>
-  <li><strong>Cost of farming inputs</strong> — fuel, fertilisers, machinery</li>
-  <li><strong>Conflict and political instability</strong> — disrupts trade and farming</li>
-</ul>
+<table>
+    <tr><th>Technique</th><th>How it increases yield</th><th>Trade-offs</th></tr>
+    <tr><td>Selective breeding</td><td>Breed cattle with higher milk yields, wheat with more grain per ear</td><td>Reduces genetic diversity; inbreeding problems</td></tr>
+    <tr><td>Hydroponics</td><td>Grow plants with roots in nutrient solution; precise control; no soil diseases</td><td>Expensive set-up; high energy use (pumps, lights)</td></tr>
+    <tr><td>Controlled environments (glasshouses)</td><td>Control temperature, CO&#8322;, light and humidity to optimise photosynthesis</td><td>High fuel/energy costs; high-tech infrastructure</td></tr>
+    <tr><td>Biological pest control</td><td>Use a natural predator instead of pesticide (e.g. ladybirds vs aphids)</td><td>Predator itself may become a pest if non-native; slower to act</td></tr>
+    <tr><td>Fertilisers</td><td>Replace nitrates, phosphates and potassium removed by crops</td><td>Runoff causes eutrophication; fossil fuels used to make them</td></tr>
+    <tr><td>Pesticides / herbicides</td><td>Kill pests and weeds, reducing competition and damage to crops</td><td>Harm non-target species; bioaccumulation; resistance evolves</td></tr>
+    <tr><td>Genetic modification</td><td>Insert genes for pest-resistance, drought-tolerance, higher vitamin content (e.g. golden rice)</td><td>Expensive; public concern; possible spread to wild populations</td></tr>
+    <tr><td>Limiting human food chain length</td><td>Fewer energy losses if humans eat plants directly rather than feeding crops to animals first</td><td>Cultural and nutritional constraints on vegetarian diets</td></tr>
+    <tr><td>Intensive farming of livestock</td><td>Restricting movement &amp; keeping warm reduces energy loss as heat, increases mass gain</td><td>Welfare concerns; higher disease risk; antibiotic use</td></tr>
+</table>
 
 <h2>2. Improving Food Production</h2>
-
 <h3>Selective breeding</h3>
 
 <p>Plants and animals can be selectively bred for desirable traits:</p>
@@ -97,38 +113,56 @@
   <tr><td>Less land needed</td><td>Public concern / "Frankenfoods" perception</td></tr>
 </table>
 
-<h2>3. Fertilisers</h2>
+<h2>3. Fertilisers and Biological Control</h2>
+<p>To produce enough food for a growing world population, farmers use a range of techniques to boost yield. Two of the most important are fertilisers and pest control.</p>
+
+<h3>Fertilisers</h3>
+
+<p>Plants need mineral ions from the soil to make essential biological molecules. When crops are harvested, these ions are removed with the plant and not returned to the soil, so they must be replaced.</p>
+
+<table>
+    <tr><th>Mineral</th><th>Required for</th><th>Deficiency symptom</th></tr>
+    <tr><td><strong>Nitrogen</strong> (as nitrate ions NO<sub>3</sub><sup>&minus;</sup>)</td><td>Making amino acids &rarr; proteins (for growth, DNA, enzymes)</td><td>Poor growth, yellow leaves (chlorosis)</td></tr>
+    <tr><td><strong>Phosphorus</strong> (as phosphate ions PO<sub>4</sub><sup>3&minus;</sup>)</td><td>Making DNA and cell membranes; root growth</td><td>Poor root growth, discoloured (purplish) leaves</td></tr>
+    <tr><td><strong>Potassium</strong> (as K<sup>+</sup> ions)</td><td>Enzyme function; flowering and fruit production</td><td>Yellow leaves with dead patches; poor fruit</td></tr>
+</table>
+
+<p>Fertilisers may be:</p>
+<ul>
+    <li><strong>Artificial (inorganic)</strong> &mdash; manufactured, releases ions fast, precise N:P:K ratios (e.g. "NPK 15:10:20"). Can leach into rivers and cause eutrophication.</li>
+    <li><strong>Natural (organic)</strong> &mdash; manure, compost, bone meal. Releases nutrients slowly as it decomposes, also improves soil structure.</li>
+</ul>
+
+<h3>Biological Control vs Chemical Pesticides</h3>
 
 <div class="definition">
-    <strong>Fertilisers</strong> are chemicals (or organic matter) added to soil to provide essential mineral ions for plant growth. Plants need <strong>nitrate</strong> (for amino acids/proteins), <strong>phosphate</strong> (for DNA/membranes), <strong>potassium</strong> (for enzymes), and <strong>magnesium</strong> (for chlorophyll).
+    <strong>Biological control</strong> uses a living organism (a natural predator, parasite or disease) to reduce the population of a pest. <strong>Chemical pesticides</strong> are synthetic chemicals sprayed onto crops to kill pests directly.
 </div>
 
 <table>
-  <tr><th>Mineral</th><th>Use in plant</th><th>Symptoms of deficiency</th></tr>
-  <tr><td>Nitrate (N)</td><td>Amino acids → proteins</td><td>Stunted growth; pale yellow leaves</td></tr>
-  <tr><td>Phosphate (P)</td><td>DNA / membranes</td><td>Poor root growth; purple young leaves</td></tr>
-  <tr><td>Potassium (K)</td><td>Enzymes for respiration / photosynthesis</td><td>Yellow leaves with brown spots; poor flower/fruit growth</td></tr>
-  <tr><td>Magnesium (Mg)</td><td>Chlorophyll</td><td>Yellow leaves between green veins (chlorosis)</td></tr>
+    <tr><th></th><th>Chemical pesticides</th><th>Biological control</th></tr>
+    <tr><td>Example</td><td>Organophosphates sprayed on aphids</td><td>Releasing ladybirds to eat aphids; parasitic wasps on whitefly</td></tr>
+    <tr><td>Speed of effect</td><td>Fast &mdash; kills pests within hours</td><td>Slow &mdash; takes weeks as predator population grows</td></tr>
+    <tr><td>Specificity</td><td>Often kills beneficial species too (e.g. bees)</td><td>Usually species-specific</td></tr>
+    <tr><td>Persistence</td><td>Chemicals may accumulate in food chains (bioaccumulation)</td><td>Self-sustaining; no residues in food</td></tr>
+    <tr><td>Resistance</td><td>Pests evolve resistance; pesticide stops working</td><td>Unlikely &mdash; predator evolves alongside</td></tr>
+    <tr><td>Risks</td><td>Toxicity to humans, pollinators and wildlife</td><td>Introduced species may become pests themselves (e.g. cane toads in Australia)</td></tr>
+    <tr><td>Cost</td><td>Must be reapplied each season</td><td>One-off &mdash; cheaper long-term</td></tr>
 </table>
 
-<h2>4. Biological Control of Pests</h2>
-
-<div class="definition">
-    <strong>Biological control</strong> uses a natural predator, parasite or pathogen to control a pest, instead of chemical pesticides.
+<div class="case-study">
+    <strong>Cane toads in Australia.</strong> In 1935, cane toads (<em>Rhinella marina</em>) were introduced to Queensland as a biological control for beetles damaging sugar cane crops. The toads barely touched the beetles &mdash; but thrived on native wildlife. They now number hundreds of millions, have spread across northern Australia, and their toxic skin has killed countless native predators (quolls, goannas, snakes) that try to eat them. A warning that biological control can backfire if the introduced organism has no natural predators.
 </div>
 
-<table>
-  <tr><th>Pros</th><th>Cons</th></tr>
-  <tr><td>No chemical residues</td><td>Slower than pesticides</td></tr>
-  <tr><td>One-off introduction may give long-term control</td><td>Predator may attack non-target species</td></tr>
-  <tr><td>Pests less likely to evolve resistance</td><td>Predator may itself become invasive (e.g. cane toad)</td></tr>
-  <tr><td>Environmentally safer</td><td>Hard to remove if it goes wrong</td></tr>
-</table>
+<h3>Integrated Pest Management</h3>
 
-<p>Example: ladybirds released to eat aphids on rose bushes; parasitic wasps used to control whiteflies in greenhouses.</p>
+<p>Modern farmers often use a combination: crop rotation, resistant varieties, some biological control, and targeted pesticide use only when needed. This approach balances high yields with environmental protection.</p>
 
-<h2>5. Hydroponics</h2>
+<div class="definition">
+    <strong>Summary of Topic 4:</strong> Darwin's theory of natural selection explains how variation + competition + survival + inheritance change species over generations. The evidence is overwhelming: fossils, antibiotic resistance, the peppered moth and molecular data. Classification organises life using the Linnaean system (K-P-C-O-F-G-S) with binomial names; Woese's three-domain system (Bacteria, Archaea, Eukarya) uses molecular data. Humans also shape species by selective breeding (slow, traditional) and genetic engineering (fast, precise &mdash; insulin, golden rice, Bt maize). Tissue culture clones plants and grows animal cells for research and therapy. Fertilisers (N, P, K) and biological control are used to maximise food production &mdash; but each has costs as well as benefits.
+</div>
 
+<h2>4. Hydroponics</h2>
 <div class="definition">
     <strong>Hydroponics</strong> = growing plants in a nutrient solution rather than in soil. Used in commercial greenhouses for tomatoes, lettuce, herbs.
 </div>
@@ -141,8 +175,165 @@
   <tr><td>Less land used per kg produced</td><td>Limited to certain crops</td></tr>
 </table>
 
-<h2>6. Cloning Plants</h2>
+<h2>5. Selective Breeding (Artificial Selection)</h2>
+<div class="definition">
+    <strong>Selective breeding</strong> is the deliberate choice by humans of which organisms to breed together, so that offspring inherit desired characteristics. Over many generations, the population changes in a useful direction.
+</div>
 
+<p>Humans have been doing this for at least 10,000 years, since we domesticated wolves into dogs and selectively bred wild grasses into wheat, barley and maize. The principle is identical to natural selection &mdash; except the "selection pressure" is the human farmer, not the environment.</p>
+
+<h3>The Process</h3>
+<ol>
+    <li>Choose parents that best show the desired characteristic (e.g. highest milk yield, most disease-resistant crop).</li>
+    <li>Breed them together.</li>
+    <li>From their offspring, select those that most strongly show the desired trait.</li>
+    <li>Breed the selected offspring together.</li>
+    <li>Repeat over many generations &mdash; the trait becomes stronger and more uniform in the population.</li>
+</ol>
+
+<table>
+    <tr><th>Example</th><th>Desired trait selected for</th></tr>
+    <tr><td>Dairy cows (Holsteins)</td><td>High milk yield &mdash; modern dairy cows produce ~30 L milk per day, 10× more than 100 years ago</td></tr>
+    <tr><td>Wheat</td><td>Short stems (don't fall over), high yield, disease resistance (e.g. resistance to rust fungi)</td></tr>
+    <tr><td>Domestic dogs</td><td>Docile temperament, specific appearances, working abilities (herding, hunting, retrieving)</td></tr>
+    <tr><td>Racehorses</td><td>Speed, stamina, muscle development</td></tr>
+    <tr><td>Chickens</td><td>Fast growth (broilers), high egg laying (layers)</td></tr>
+    <tr><td>Tomatoes</td><td>Larger fruit, uniform ripening, longer shelf life</td></tr>
+</table>
+
+<h3>Problems with Selective Breeding</h3>
+<p>The advantage of selective breeding &mdash; concentrating useful alleles &mdash; is also its main problem: it <strong>reduces the gene pool</strong> (the range of alleles in the population).</p>
+
+<ul>
+    <li><strong>Reduced genetic variation</strong> makes the species vulnerable. If a new disease appears, there are few resistant individuals. An entire crop or herd can be wiped out.</li>
+    <li><strong>Inbreeding depression.</strong> Breeding close relatives together (common to keep a trait "pure") brings together harmful recessive alleles, leading to health problems.</li>
+    <li><strong>Pedigree dog health issues.</strong> Bulldogs bred for flat faces suffer breathing difficulties; German Shepherds bred for sloping backs develop hip dysplasia; Cavalier King Charles Spaniels have skulls too small for their brains (syringomyelia); Dalmatians commonly develop deafness and bladder stones.</li>
+    <li><strong>Animal welfare concerns</strong> &mdash; many "breed standards" prioritise appearance over the animal's quality of life.</li>
+    <li><strong>Loss of useful wild alleles</strong> that might help adapt to future environmental changes.</li>
+</ul>
+
+<h2>6. Genetic Engineering</h2>
+<div class="definition">
+    <strong>Genetic engineering</strong> (also called genetic modification or GM) is the direct transfer of a specific gene from one organism into the DNA of another. The recipient organism &mdash; called <strong>transgenic</strong> &mdash; then expresses the new gene and produces the associated protein.
+</div>
+
+<h3>The Key Steps</h3>
+<ol>
+    <li><strong>Identify and isolate the gene</strong> of interest from the donor organism (e.g. the human gene coding for insulin).</li>
+    <li><strong>Cut out the gene</strong> using a <strong>restriction enzyme</strong>, which recognises a specific DNA base sequence and cuts at that point. It leaves "sticky ends" &mdash; short, unpaired DNA sequences that can bond to complementary sticky ends.</li>
+    <li><strong>Prepare a vector.</strong> A vector is a piece of DNA used to carry the new gene into the host cell. The most common vector is a <strong>plasmid</strong> &mdash; a small circular piece of bacterial DNA. The plasmid is cut open using the <em>same</em> restriction enzyme, so it has matching sticky ends.</li>
+    <li><strong>Insert the gene into the vector.</strong> The sticky ends of the gene and the plasmid pair up; an enzyme called <strong>DNA ligase</strong> joins the sugar-phosphate backbones, sealing the gene into the plasmid. This is now <strong>recombinant DNA</strong>.</li>
+    <li><strong>Insert the vector into the host</strong> (e.g. a bacterium). The bacterium takes up the plasmid through its cell wall.</li>
+    <li><strong>Select and grow</strong> the modified bacteria, which now produce the new protein (e.g. insulin).</li>
+</ol>
+
+<!-- Genetic engineering SVG -->
+<svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Genetic Engineering: Inserting a Gene into a Plasmid</text>
+  <g font-size="11" fill="#1a1a2e">
+    <!-- Step 1 -->
+    <text x="100" y="60" text-anchor="middle" font-weight="bold" fill="#14532d">1. Cut gene from donor DNA</text>
+    <line x1="30" y1="80" x2="170" y2="80" stroke="#2563eb" stroke-width="3"/>
+    <line x1="30" y1="95" x2="170" y2="95" stroke="#2563eb" stroke-width="3"/>
+    <rect x="75" y="72" width="50" height="30" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <text x="100" y="92" text-anchor="middle" font-size="10" font-weight="bold" fill="#92400e">GENE</text>
+    <text x="55" y="120" font-size="10" fill="#b91c1c">&#9986; restriction enzyme cuts here</text>
+    <!-- Step 2 -->
+    <text x="360" y="60" text-anchor="middle" font-weight="bold" fill="#14532d">2. Cut open plasmid (vector)</text>
+    <circle cx="360" cy="100" r="40" fill="none" stroke="#7c3aed" stroke-width="3"/>
+    <path d="M 355 62 L 365 62 M 360 60 L 360 75" stroke="#b91c1c" stroke-width="2"/>
+    <text x="360" y="145" text-anchor="middle" font-size="10" fill="#7c3aed">Plasmid (circular DNA)</text>
+    <text x="360" y="158" text-anchor="middle" font-size="10" fill="#b91c1c">Cut with SAME enzyme &rarr; matching sticky ends</text>
+    <!-- Step 3 -->
+    <text x="610" y="60" text-anchor="middle" font-weight="bold" fill="#14532d">3. Ligase joins gene into plasmid</text>
+    <circle cx="610" cy="110" r="45" fill="none" stroke="#7c3aed" stroke-width="3"/>
+    <rect x="585" y="67" width="50" height="14" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <text x="610" y="78" text-anchor="middle" font-size="9" font-weight="bold" fill="#92400e">GENE</text>
+    <text x="610" y="170" text-anchor="middle" font-size="10" fill="#166534">Recombinant plasmid</text>
+    <!-- Arrow -->
+    <path d="M 170 90 L 300 90" stroke="#374151" stroke-width="2" marker-end="url(#s4-s6-arr3)"/>
+    <path d="M 420 100 L 550 100" stroke="#374151" stroke-width="2" marker-end="url(#s4-s6-arr3)"/>
+    <!-- Step 4 -->
+    <text x="360" y="230" text-anchor="middle" font-weight="bold" fill="#14532d">4. Insert plasmid into bacterium</text>
+    <ellipse cx="260" cy="290" rx="50" ry="35" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="260" y="295" text-anchor="middle" font-size="11" fill="#14532d">Bacterium</text>
+    <circle cx="240" cy="300" r="8" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+    <!-- Step 5 -->
+    <text x="500" y="260" font-weight="bold" fill="#14532d">5. Bacteria reproduce rapidly</text>
+    <ellipse cx="490" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <ellipse cx="540" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <ellipse cx="590" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <ellipse cx="640" cy="290" rx="25" ry="18" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+    <text x="565" y="335" text-anchor="middle" font-size="10" fill="#166534">Each produces the new protein</text>
+    <!-- Arrow -->
+    <path d="M 320 290 L 465 290" stroke="#374151" stroke-width="2" marker-end="url(#s4-s6-arr3)"/>
+  </g>
+  <defs>
+    <marker id="s4-s6-arr3" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151"/>
+    </marker>
+  </defs>
+</svg>
+
+<h3>Why Use the Same Restriction Enzyme?</h3>
+<p>Restriction enzymes cut DNA at <em>specific base sequences</em>. Each enzyme leaves a characteristic "sticky end" &mdash; a short single-stranded overhang of bases. For the gene to fit into the plasmid, the sticky ends must be complementary. Using the same enzyme on both ensures this. Ligase then forms the covalent bonds to seal the join permanently.</p>
+
+<h2>7. Benefits and Concerns of Genetic Modification</h2>
+<h3>Benefits</h3>
+<ul>
+    <li><strong>Higher yields</strong> feed more people. GM crops can be pest- or drought-resistant.</li>
+    <li><strong>Improved nutrition.</strong> Golden rice supplies vitamin A, reducing childhood blindness.</li>
+    <li><strong>Reduced pesticide use.</strong> Bt crops produce their own insecticide &mdash; less spraying, lower cost, less chemical pollution.</li>
+    <li><strong>Medical benefits.</strong> Pure insulin, clotting factors, growth hormone and vaccines from GM bacteria.</li>
+    <li><strong>Longer shelf life</strong> &mdash; less food waste.</li>
+    <li><strong>Ability to grow in poor conditions</strong> &mdash; salt-tolerant, drought-tolerant varieties could farm previously unusable land.</li>
+</ul>
+
+<h3>Concerns</h3>
+<ul>
+    <li><strong>Gene transfer to wild species.</strong> Pollen from herbicide-resistant crops could cross-pollinate with wild relatives, producing "superweeds".</li>
+    <li><strong>Harm to non-target species.</strong> Bt toxin might affect beneficial insects (e.g. monarch butterflies feeding on milkweed near Bt maize fields).</li>
+    <li><strong>Reduced biodiversity.</strong> Farms growing one GM variety leave no room for wild plants or the insects that feed on them.</li>
+    <li><strong>Allergens.</strong> A gene transferred from a nut to another crop could carry the allergen into a food people thought was safe.</li>
+    <li><strong>Long-term human health effects</strong> are still debated; most evidence suggests approved GM foods are safe.</li>
+    <li><strong>Ethics.</strong> Concerns about "playing God", animal welfare (GM animals), and large corporations controlling the global seed supply.</li>
+    <li><strong>Farmer dependency.</strong> Seeds from GM crops are often patented; farmers must buy new seeds each year rather than saving their own.</li>
+</ul>
+
+<div class="exam-tip">Exam questions often ask you to "evaluate" GM. A top-mark answer must include specific benefits, specific concerns, and a reasoned conclusion &mdash; not just opinion. Example conclusion: "GM crops can significantly improve yield and nutrition, and their benefits outweigh the risks <em>provided</em> they are carefully tested and regulated."</div>
+
+<h2>8. Agrobacterium and Genetic Engineering of Plants</h2>
+<p><em>Agrobacterium tumefaciens</em> is a soil bacterium that inserts part of its plasmid into plant cells. In genetic engineering a restriction enzyme cuts out a useful gene and opens the plasmid, ligase joins them, and the bacterium carries the gene into plant cells. A marker gene, such as one for antibiotic resistance, shows which cells took up the plasmid. Those cells are grown into whole plants.</p>
+
+<h2>9. Tissue Culture in Plants</h2>
+<div class="definition">
+    <strong>Tissue culture</strong> is the growth of new tissues or whole organisms from small samples of cells in a sterile nutrient medium. In plants, this produces genetically identical <strong>clones</strong> of the parent.
+</div>
+
+<h3>The Method (plants)</h3>
+
+<ol>
+    <li>Take a small piece of tissue &mdash; the <strong>explant</strong> &mdash; from a parent plant (usually from a fast-growing region such as a meristem at a shoot tip).</li>
+    <li>Sterilise the explant with dilute bleach to kill any bacteria and fungi.</li>
+    <li>Place the explant on a sterile <strong>agar growth medium</strong> containing nutrients (sugars, minerals) and <strong>plant growth hormones</strong> (auxin, cytokinin).</li>
+    <li>The cells divide by mitosis and form a mass of undifferentiated cells called a <strong>callus</strong>.</li>
+    <li>Changing the ratio of hormones triggers the callus to develop roots and shoots, producing tiny plantlets.</li>
+    <li>The plantlets are transferred to soil and grow into full plants, all genetically identical to the parent.</li>
+</ol>
+
+<h3>Why Use Tissue Culture?</h3>
+
+<ul>
+    <li><strong>Conservation of endangered plants.</strong> Orchids and other rare plants can be multiplied from a single specimen without damaging wild populations.</li>
+    <li><strong>Commercial horticulture.</strong> Growers produce thousands of identical plants (e.g. strawberry, banana, orchid) with the desired traits.</li>
+    <li><strong>Disease-free stock.</strong> Starting from a meristem produces virus-free plants.</li>
+    <li><strong>Fast propagation.</strong> Much faster than growing from seed.</li>
+    <li><strong>Year-round production</strong> in sterile labs, independent of season.</li>
+</ul>
+
+<div class="exam-tip">Key word: <strong>clone</strong>. Tissue culture produces genetically identical copies, because it uses <strong>mitosis</strong>. This means the offspring inherit every useful trait of the parent &mdash; but there is no genetic variation, and a single disease could wipe out the entire crop.</div>
+
+<h2>10. Cloning Plants</h2>
 <p>Two main methods:</p>
 
 <h3>Cuttings</h3>
@@ -168,8 +359,7 @@
   <li>Quickly multiplying GM or selectively-bred individuals</li>
 </ul>
 
-<h2>7. Cloning Animals</h2>
-
+<h2>11. Cloning Animals</h2>
 <table>
   <tr><th>Method</th><th>Brief description</th></tr>
   <tr><td><strong>Embryo splitting</strong></td><td>An embryo is split before cells specialise; each fragment grows into an identical animal</td></tr>
@@ -185,9 +375,6 @@
   <tr><td>Used in research (consistent test subjects)</td><td>Cloned animals may have shorter life span / health problems</td></tr>
   <tr><td>Could help produce transgenic animals (e.g. milk with human proteins)</td><td>Slippery slope to human cloning concerns</td></tr>
 </table>
-
-<h2>8. Agrobacterium and Genetic Engineering of Plants</h2>
-<p><em>Agrobacterium tumefaciens</em> is a soil bacterium that inserts part of its plasmid into plant cells. In genetic engineering a restriction enzyme cuts out a useful gene and opens the plasmid, ligase joins them, and the bacterium carries the gene into plant cells. A marker gene, such as one for antibiotic resistance, shows which cells took up the plasmid. Those cells are grown into whole plants.</p>
 
 </div>
 </body>

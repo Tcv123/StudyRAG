@@ -1,16 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edexcel IGCSE Biology 4.2 — Feeding Relationships</title>
-<style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; padding: 40px; } .container { max-width: 820px; margin: 0 auto; } h1 { font-size: 2rem; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; } .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; } h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; } p, ul { margin-bottom: 14px; } ul { padding-left: 24px; } li { margin-bottom: 6px; } .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; } th, td { border: 1px solid #d1d5db; padding: 10px 14px; } th { background: #f0f4ff; color: #1e40af; } @media print { body { padding: 20px; font-size: 11pt; } }
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -18,11 +54,116 @@
 <h1>4.2 Feeding Relationships</h1>
 <p class="spec-ref">Edexcel International GCSE Biology (4BI1) &mdash; Paper 2</p>
 
-<h2>4.2.1 Food chains and trophic levels</h2>
-<p>Energy and biomass flow through ecosystems from producers (autotrophs) to consumers (heterotrophs). Arrows point from prey to predator — i.e. show the direction of energy and biomass transfer.</p>
-<p>Example chain: <strong>grass → rabbit → fox → eagle</strong>. Trophic levels: producer → primary consumer → secondary consumer → tertiary consumer.</p>
+<h2>1. Food Chains and Food Webs</h2>
+<p>A food chain is a simple sequence; real ecosystems are nearly always more complex, with each organism eating (and being eaten by) several others. These interlocking chains form a <strong>food web</strong>.</p>
 
-<h2>4.2.2 Energy loss at each step</h2>
+<h3>Trophic levels</h3>
+<ol>
+    <li><strong>Producer</strong> (level 1) — green plants and algae that use light energy to make organic molecules.</li>
+    <li><strong>Primary consumer</strong> (level 2) — a herbivore that eats producers (e.g. rabbit).</li>
+    <li><strong>Secondary consumer</strong> (level 3) — a carnivore that eats primary consumers (e.g. fox).</li>
+    <li><strong>Tertiary consumer</strong> (level 4) — a carnivore that eats secondary consumers (e.g. eagle).</li>
+    <li><strong>Quaternary consumer</strong> (level 5) — a carnivore at the top (apex) that eats tertiary consumers.</li>
+</ol>
+
+<!-- Food web SVG -->
+<svg viewBox="0 0 700 430" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Simple woodland food web</text>
+  <!-- Producers row -->
+  <ellipse cx="120" cy="380" rx="60" ry="22" fill="#dcfce7" stroke="#166534"/>
+  <text x="120" y="385" text-anchor="middle" font-size="12" fill="#166534">Grass</text>
+  <ellipse cx="350" cy="380" rx="60" ry="22" fill="#dcfce7" stroke="#166534"/>
+  <text x="350" y="385" text-anchor="middle" font-size="12" fill="#166534">Oak tree</text>
+  <ellipse cx="580" cy="380" rx="60" ry="22" fill="#dcfce7" stroke="#166534"/>
+  <text x="580" y="385" text-anchor="middle" font-size="12" fill="#166534">Berry bush</text>
+  <!-- Primary consumers -->
+  <ellipse cx="110" cy="260" rx="60" ry="22" fill="#fef9c3" stroke="#a16207"/>
+  <text x="110" y="265" text-anchor="middle" font-size="12" fill="#713f12">Rabbit</text>
+  <ellipse cx="280" cy="260" rx="60" ry="22" fill="#fef9c3" stroke="#a16207"/>
+  <text x="280" y="265" text-anchor="middle" font-size="12" fill="#713f12">Caterpillar</text>
+  <ellipse cx="450" cy="260" rx="60" ry="22" fill="#fef9c3" stroke="#a16207"/>
+  <text x="450" y="265" text-anchor="middle" font-size="12" fill="#713f12">Mouse</text>
+  <ellipse cx="610" cy="260" rx="60" ry="22" fill="#fef9c3" stroke="#a16207"/>
+  <text x="610" y="265" text-anchor="middle" font-size="12" fill="#713f12">Thrush</text>
+  <!-- Secondary consumers -->
+  <ellipse cx="200" cy="140" rx="60" ry="22" fill="#fee2e2" stroke="#991b1b"/>
+  <text x="200" y="145" text-anchor="middle" font-size="12" fill="#7f1d1d">Fox</text>
+  <ellipse cx="420" cy="140" rx="60" ry="22" fill="#fee2e2" stroke="#991b1b"/>
+  <text x="420" y="145" text-anchor="middle" font-size="12" fill="#7f1d1d">Owl</text>
+  <ellipse cx="600" cy="140" rx="60" ry="22" fill="#fee2e2" stroke="#991b1b"/>
+  <text x="600" y="145" text-anchor="middle" font-size="12" fill="#7f1d1d">Sparrowhawk</text>
+  <!-- Tertiary -->
+  <ellipse cx="350" cy="50" rx="80" ry="22" fill="#e0e7ff" stroke="#4338ca"/>
+  <text x="350" y="55" text-anchor="middle" font-size="12" fill="#312e81">Buzzard (apex)</text>
+  <!-- Arrows (prey -> predator) -->
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+  </defs>
+  <line x1="120" y1="358" x2="110" y2="282" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="350" y1="358" x2="290" y2="282" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="350" y1="358" x2="450" y2="282" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="580" y1="358" x2="620" y2="282" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="120" y1="240" x2="180" y2="162" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="280" y1="240" x2="410" y2="162" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="450" y1="240" x2="420" y2="162" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="450" y1="240" x2="210" y2="162" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="610" y1="240" x2="600" y2="162" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="200" y1="120" x2="330" y2="70" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="420" y1="120" x2="360" y2="70" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="600" y1="120" x2="380" y2="70" stroke="#374151" stroke-width="1.2" marker-end="url(#arr)"/>
+</svg>
+
+<h2>2. Interdependence</h2>
+<p>A community is interdependent: every species relies, directly or indirectly, on many others. Plants rely on bees to pollinate them; foxes rely on rabbits, which rely on grass; fungi rely on dead leaves that were produced by trees that relied on insects eating caterpillars that would otherwise eat the leaves. Because of these links, <strong>removing one species can affect many others</strong>, sometimes triggering a cascade through the web.</p>
+
+<p>Example: if all the bees in a meadow are killed by a pesticide, the flowers they pollinated produce fewer seeds, the next generation of plants is smaller, the herbivores (rabbits, voles) have less to eat and fall in number, and the carnivores (owls, foxes) lose their food supply. Even the decomposers have less dead material to work with.</p>
+
+<h2>3. Pyramids of Numbers, Biomass and Energy</h2>
+<p>Ecological pyramids show how something decreases at each step up a food chain. Three kinds are used.</p>
+
+<table>
+    <tr><th>Pyramid</th><th>What it shows</th><th>Behaviour</th></tr>
+    <tr><td>Numbers</td><td>Number of individuals at each trophic level</td><td>Usually a pyramid, but can be <em>inverted</em> (e.g. one oak tree supports thousands of caterpillars)</td></tr>
+    <tr><td>Biomass</td><td>Dry mass of organisms at each trophic level (g m&#8315;&#178;)</td><td>Almost always a true pyramid &mdash; biomass decreases at each level</td></tr>
+    <tr><td>Energy</td><td>Energy stored in organisms at each trophic level (kJ m&#8315;&#178; yr&#8315;&#185;)</td><td>Always a true pyramid &mdash; energy can only decrease at each level</td></tr>
+</table>
+
+<h3>Why energy decreases at each trophic level</h3>
+<p>Only about <strong>10% of the energy</strong> available at one trophic level is transferred to the next. The rest is lost:</p>
+<ul>
+    <li><strong>Heat from respiration</strong> — most energy from food is released as heat when organisms respire to stay alive, move and grow.</li>
+    <li><strong>Faeces and urine</strong> — some energy leaves in waste that was never absorbed.</li>
+    <li><strong>Uneaten parts</strong> — bones, feathers, roots, bark etc. are usually not eaten and are lost from the chain (to decomposers).</li>
+</ul>
+
+<!-- Pyramid of biomass + energy SVG -->
+<svg viewBox="0 0 700 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Pyramid of biomass and pyramid of energy</text>
+  <!-- Biomass pyramid -->
+  <text x="170" y="50" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">Biomass (g m&#8315;&#178;)</text>
+  <rect x="30" y="260" width="280" height="40" fill="#dcfce7" stroke="#166534"/>
+  <text x="170" y="285" text-anchor="middle" font-size="11" fill="#166534">Producers  1000</text>
+  <rect x="80" y="210" width="180" height="40" fill="#fef9c3" stroke="#a16207"/>
+  <text x="170" y="235" text-anchor="middle" font-size="11" fill="#713f12">Primary consumers  100</text>
+  <rect x="115" y="160" width="110" height="40" fill="#fee2e2" stroke="#991b1b"/>
+  <text x="170" y="185" text-anchor="middle" font-size="11" fill="#7f1d1d">Secondary  10</text>
+  <rect x="140" y="110" width="60" height="40" fill="#e0e7ff" stroke="#4338ca"/>
+  <text x="170" y="135" text-anchor="middle" font-size="11" fill="#312e81">Tertiary 1</text>
+  <!-- Energy pyramid -->
+  <text x="540" y="50" text-anchor="middle" font-size="12" font-weight="bold" fill="#166534">Energy (kJ m&#8315;&#178; yr&#8315;&#185;)</text>
+  <rect x="400" y="260" width="280" height="40" fill="#dcfce7" stroke="#166534"/>
+  <text x="540" y="285" text-anchor="middle" font-size="11" fill="#166534">Producers  20 000</text>
+  <rect x="450" y="210" width="180" height="40" fill="#fef9c3" stroke="#a16207"/>
+  <text x="540" y="235" text-anchor="middle" font-size="11" fill="#713f12">Primary  2000</text>
+  <rect x="485" y="160" width="110" height="40" fill="#fee2e2" stroke="#991b1b"/>
+  <text x="540" y="185" text-anchor="middle" font-size="11" fill="#7f1d1d">Secondary  200</text>
+  <rect x="510" y="110" width="60" height="40" fill="#e0e7ff" stroke="#4338ca"/>
+  <text x="540" y="135" text-anchor="middle" font-size="11" fill="#312e81">Tertiary 20</text>
+  <!-- Losses label -->
+  <text x="350" y="325" text-anchor="middle" font-size="11" fill="#6b7280">~90% lost at each level: heat (respiration), faeces/urine, uneaten parts</text>
+</svg>
+
+<h2>4. Energy loss at each step</h2>
 <p>Only ~10% of energy is transferred to the next level. Losses include:</p>
 <ul><li>Respiration (heat)</li><li>Movement</li><li>Undigested food (egested as faeces)</li><li>Nitrogenous waste (urine)</li><li>Parts not eaten (bones, fur, roots)</li></ul>
 
@@ -42,12 +183,24 @@
 <h3>Pyramid of numbers vs pyramid of biomass</h3>
 <ul><li><strong>Numbers</strong>: can be inverted (e.g. one oak tree supports thousands of caterpillars).</li><li><strong>Biomass</strong>: nearly always upright, because total mass has to fall as energy is lost.</li></ul>
 
-<h2>4.2.3 Why food chains are short</h2>
+<h2>5. Energy Transfer Efficiency — Worked Example</h2>
+<div class="definition">
+    <strong>Efficiency</strong> (%) = (energy transferred to next level &divide; energy available at previous level) &times; 100
+</div>
+
+<p><strong>Worked example:</strong> Grass in a field contains 20 000 kJ m&#8315;&#178; yr&#8315;&#185; of energy. The rabbits that eat the grass contain 1800 kJ m&#8315;&#178; yr&#8315;&#185;.</p>
+<pre>Efficiency = (1800 &divide; 20 000) &times; 100
+          = 9%</pre>
+<p>That is close to the 10% rule-of-thumb. Most of the missing 91% has been lost as heat from the rabbits' respiration, in their faeces and urine, or as bits of grass they did not eat.</p>
+
+<div class="exam-tip">Show the formula <em>first</em>, substitute numbers, then state the answer with a <strong>% sign</strong>. Missing the unit loses a mark.</div>
+
+<h2>6. Why food chains are short</h2>
 <p>After ~10% efficiency at each step, by the 4th or 5th level there isn't enough energy left to support another trophic level. This is why top predators are typically few in number and over wide territories.</p>
 
 <div class="exam-tip">Eating lower on the food chain (a vegetarian diet) is more energy-efficient — less energy is lost before it reaches the consumer.</div>
 
-<h2>4.2.4 Bioaccumulation</h2>
+<h2>7. Bioaccumulation</h2>
 <p>Fat-soluble toxins (e.g. DDT, mercury) pass up the food chain and accumulate, since they are not excreted. Top predators end up with the highest concentration — e.g. peregrine falcon eggshell thinning in the 20th century from DDT.</p>
 
 </div></body></html>

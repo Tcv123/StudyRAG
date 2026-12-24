@@ -5,28 +5,48 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
 .container { max-width: 820px; margin: 0 auto; }
-h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
 .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
 p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-strong { color: #1a1a2e; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
 th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-th { background: #ecfdf5; color: #14532d; font-weight: 600; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
 tr:nth-child(even) { background: #f9fafb; }
-.definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -35,7 +55,60 @@ tr:nth-child(even) { background: #f9fafb; }
 <h1>B2.5 How can lifestyle, genes and the environment affect health?</h1>
 <p class="spec-ref">OCR B GCSE Biology (J257) Twenty First Century Science — Topic B2: Keeping healthy</p>
 
-<h2>1. Risk factors</h2>
+<h2>1. Non-Communicable Diseases (NCDs)</h2>
+<p>NCDs are not caused by pathogens and cannot be spread from person to person. They tend to develop slowly and are strongly influenced by <strong>lifestyle and genetic</strong> risk factors.</p>
+
+<h3>Cardiovascular disease (CVD)</h3>
+<p><strong>Coronary heart disease (CHD)</strong> is the commonest form of CVD. The coronary arteries supply the heart muscle with oxygenated blood. Fatty deposits called <strong>atheromas (plaques)</strong> build up inside these arteries, narrowing them and reducing blood flow. If blood flow is blocked completely (e.g. by a clot forming on a plaque), part of the heart muscle dies &mdash; a <strong>heart attack</strong>.</p>
+
+<p><em>Risk factors</em>: smoking, high saturated-fat diet, high cholesterol, high blood pressure, obesity, lack of exercise, heavy alcohol use, stress, age, genetics, type 2 diabetes.</p>
+
+<h3>Cancer</h3>
+<div class="definition">
+    Cancer is a disease caused by uncontrolled <strong>cell division</strong>. Cells grow into a lump called a <strong>tumour</strong>.
+</div>
+
+<table>
+    <tr><th>Type of tumour</th><th>Behaviour</th></tr>
+    <tr><td><strong>Benign</strong></td><td>Cells stay in one place inside a capsule; do not invade other tissue; rarely life-threatening (though can press on organs).</td></tr>
+    <tr><td><strong>Malignant (cancerous)</strong></td><td>Cells invade surrounding tissue and can break off, enter the blood and form new (secondary) tumours elsewhere &mdash; <strong>metastasis</strong>.</td></tr>
+</table>
+
+<p><em>Risk factors</em>: smoking (lung, throat, bladder cancers), UV radiation (skin cancer), ionising radiation, asbestos and other carcinogens, certain viruses (HPV &rarr; cervical cancer; HBV &rarr; liver cancer), obesity, alcohol, and inherited mutations (e.g. BRCA1/2 increases breast cancer risk).</p>
+
+<h3>Obesity</h3>
+<p><strong>Obesity</strong> is excess body fat, measured by:</p>
+
+<div class="definition">
+    <strong>Body Mass Index (BMI) = mass (kg) &divide; height² (m²)</strong>
+</div>
+
+<table>
+    <tr><th>BMI (kg/m²)</th><th>Category</th></tr>
+    <tr><td>&lt; 18.5</td><td>Underweight</td></tr>
+    <tr><td>18.5&ndash;24.9</td><td>Healthy weight</td></tr>
+    <tr><td>25.0&ndash;29.9</td><td>Overweight</td></tr>
+    <tr><td>30.0&ndash;39.9</td><td>Obese</td></tr>
+    <tr><td>&ge; 40</td><td>Severely obese</td></tr>
+</table>
+
+<p>BMI is a useful screening tool but has limits: very muscular people can have high BMI without being fat. A better measure of <em>where</em> fat is stored is the <strong>waist-to-hip ratio</strong> (waist circumference &divide; hip circumference). "Apple-shaped" fat around the belly (high ratio) is more dangerous to the heart than "pear-shaped" fat on hips/thighs.</p>
+
+<h3>Effects of alcohol</h3>
+<ul>
+    <li><strong>Liver</strong>: long-term drinking causes fatty liver &rarr; alcoholic hepatitis (inflammation) &rarr; <strong>cirrhosis</strong> (scarring). A scarred liver cannot detoxify, make proteins or store glycogen; eventually fatal.</li>
+    <li><strong>Brain</strong>: impaired judgement and reaction times in the short term; long-term use damages brain cells, causing memory loss, mood problems and dementia-like conditions.</li>
+    <li>Drinking during pregnancy &rarr; fetal alcohol syndrome (developmental/facial abnormalities).</li>
+</ul>
+
+<h3>Effects of smoking</h3>
+<ul>
+    <li><strong>Lungs</strong>: tar damages cilia so mucus (and pathogens) build up &rarr; smoker's cough, bronchitis; tar contains carcinogens &rarr; <strong>lung cancer</strong>; breakdown of alveoli walls &rarr; <strong>emphysema</strong> (shortness of breath).</li>
+    <li><strong>Circulation</strong>: nicotine raises heart rate and blood pressure; carbon monoxide binds strongly to haemoglobin, reducing oxygen carriage; chemicals damage artery linings &rarr; faster build-up of atheromas &rarr; heart attack and stroke risk.</li>
+    <li>In pregnancy: low birth weight, increased miscarriage/stillbirth.</li>
+</ul>
+
+<h2>2. Risk factors</h2>
 <div class="definition">A <strong>risk factor</strong> is a feature of a person's lifestyle, environment or genome that increases their probability of developing a particular disease.</div>
 
 <table>
@@ -50,7 +123,41 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td>Genetic factors</td><td>BRCA1/2 → breast & ovarian cancer; familial hypercholesterolaemia → CVD.</td></tr>
 </table>
 
-<h2>2. Cardiovascular disease (CVD)</h2>
+<h2>3. Risk Factors, Correlation and Causation</h2>
+<div class="definition">
+    A <strong>risk factor</strong> is anything that increases the probability of developing a disease. Risk factors can be <strong>modifiable</strong> (diet, smoking, exercise) or <strong>non-modifiable</strong> (age, sex, genetics).
+</div>
+
+<h3>Reading data on risk</h3>
+<p>Epidemiologists study huge populations to pick out patterns. They express risk in several ways:</p>
+
+<ul>
+    <li><strong>Incidence</strong> &mdash; number of new cases in a year per 100 000 people.</li>
+    <li><strong>Prevalence</strong> &mdash; number of people currently with the disease.</li>
+    <li><strong>Relative risk</strong> &mdash; how much more likely you are to develop the disease if exposed (e.g. "smokers are 20&times; more likely to get lung cancer than non-smokers").</li>
+</ul>
+
+<h3>Correlation vs causation</h3>
+<p>A <strong>correlation</strong> is a statistical link between two variables. <strong>Causation</strong> is when one variable actually causes the other. <em>Correlation does not prove causation.</em></p>
+
+<ul>
+    <li>Ice-cream sales and drownings are correlated &mdash; but neither causes the other. The real cause is hot weather.</li>
+    <li>Smoking and lung cancer were correlated for decades before causation was finally proven by controlled biological studies showing tar causes DNA damage in airway cells.</li>
+</ul>
+
+<p>To go from correlation to causation, scientists look for:</p>
+<ol>
+    <li>A plausible biological mechanism (how could A cause B?).</li>
+    <li>A dose&ndash;response relationship (more A = more B).</li>
+    <li>Consistency across multiple large studies.</li>
+    <li>Experimental evidence &mdash; e.g. animal studies or natural experiments (e.g. smoking rates falling, lung cancer rates falling a decade later).</li>
+</ol>
+
+<div class="case-study">
+    Many NCDs are strongly linked to <em>preventable</em> lifestyle factors. This is why public-health campaigns target smoking, diet, alcohol and exercise &mdash; modest changes across a population can prevent huge numbers of heart attacks, strokes and cancers.
+</div>
+
+<h2>4. Cardiovascular disease (CVD)</h2>
 <p>The leading cause of death in the UK. Includes coronary heart disease (blocked coronary arteries), heart attack, stroke and heart failure. Caused mainly by atherosclerosis — fatty plaque builds up in arteries, narrows them, restricts blood flow.</p>
 
 <table>
@@ -62,7 +169,7 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td>Genetics (family history)</td><td>Inherited high cholesterol or BP.</td></tr>
 </table>
 
-<h2>3. Cancer</h2>
+<h2>5. Cancer</h2>
 <div class="definition"><strong>Cancer</strong> is a group of diseases caused by uncontrolled cell division producing a tumour. <strong>Benign</strong> tumours stay in one place; <strong>malignant</strong> tumours invade neighbouring tissue and can spread (metastasis) via blood or lymph.</div>
 
 <table>
@@ -74,15 +181,15 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td>Bowel cancer</td><td>Low fibre, processed meat, lack of exercise.</td></tr>
 </table>
 
-<h2>4. Mental health</h2>
+<h2>6. Mental health</h2>
 <p>Mental health is part of overall health. <strong>Depression</strong>, <strong>anxiety</strong> and <strong>schizophrenia</strong> are influenced by genes, life events, brain chemistry and lifestyle (sleep, exercise, social contact). Long-term physical illness raises risk; conversely, depression worsens recovery from physical disease.</p>
 
-<h2>5. Sampling and correlation</h2>
+<h2>7. Sampling and correlation</h2>
 <p>Population health data is gathered by surveys and registries. A <strong>positive correlation</strong> between two factors (e.g. smoking and lung cancer) does not by itself prove that one causes the other, but a strong, dose-dependent and biologically plausible link is good evidence.</p>
 
 <div class="exam-tip">Use the Bradford Hill style "evidence" terms when evaluating data: dose–response, consistency across studies, biological plausibility, temporality (cause precedes effect).</div>
 
-<h2>6. Summary checklist</h2>
+<h2>8. Summary checklist</h2>
 <ul>
   <li>Define risk factor and give one example for each: lifestyle, genetic, environmental.</li>
   <li>Explain the role of fatty plaque in CVD.</li>
@@ -91,4 +198,5 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Discuss links between mental and physical health.</li>
   <li>Explain why correlation does not prove causation in health data.</li>
 </ul>
+
 </div></body></html>

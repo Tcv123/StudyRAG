@@ -5,34 +5,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OCR A GCSE Biology — B3.1 Nervous System</title>
     <style>
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
-        .container { max-width: 820px; margin: 0 auto; }
-        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
-        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-        h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-        h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
-        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-        strong { color: #1a1a2e; }
-        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
-        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-        th { background: #ecfdf5; color: #14532d; font-weight: 600; }
-        tr:nth-child(even) { background: #f9fafb; }
-        .definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
-        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
-    </style>
+</style>
 </head>
 <body>
 <div class="container">
@@ -42,217 +61,510 @@
 <h1>B3.1 Coordination &mdash; Nervous System</h1>
 <p class="spec-ref">OCR A GCSE Biology (J247) Gateway — Topic B3: Organism-level systems</p>
 
-<h2>1. The Nervous System Overview</h2>
+<h2>1. The Nervous System — Overview</h2>
+<p>The nervous system allows organisms to respond quickly to changes in their environment. It consists of two parts:</p>
 
-<div class="definition">
-    The nervous system uses <strong>electrical impulses</strong> to allow rapid responses to changes in the environment. It is divided into the <strong>central nervous system (CNS)</strong> — brain and spinal cord — and the <strong>peripheral nervous system (PNS)</strong> — all the nerves connecting the CNS to the rest of the body.
-</div>
+<table>
+    <tr><th>System</th><th>Includes</th><th>Role</th></tr>
+    <tr><td><strong>Central nervous system (CNS)</strong></td><td>Brain &amp; spinal cord</td><td>Processes information from receptors and coordinates a response via motor neurones</td></tr>
+    <tr><td><strong>Peripheral nervous system (PNS)</strong></td><td>All other nerves (sensory and motor neurones) that connect the CNS to the rest of the body</td><td>Carries signals between receptors, the CNS, and effectors (muscles/glands)</td></tr>
+</table>
 
-<p>The basic flow of information is:</p>
-
-<p style="text-align:center;font-weight:bold;color:#166534;">stimulus → receptor → sensory neurone → CNS → motor neurone → effector → response</p>
-
-<ul>
-  <li><strong>Stimulus</strong> = a change in the environment (e.g. heat, light, sound, pressure, chemical)</li>
-  <li><strong>Receptor</strong> = a specialised cell that detects the stimulus (e.g. light receptors in the retina)</li>
-  <li><strong>Sensory neurone</strong> = carries impulse from receptor to CNS</li>
-  <li><strong>CNS</strong> = the brain and spinal cord; processes information and coordinates a response</li>
-  <li><strong>Relay neurone</strong> (in CNS) = passes the signal between sensory and motor neurones</li>
-  <li><strong>Motor neurone</strong> = carries impulse from CNS to effector</li>
-  <li><strong>Effector</strong> = a muscle (which contracts) or a gland (which secretes a hormone)</li>
-</ul>
+<p>A typical nervous response follows this pathway: <strong>stimulus &rarr; receptor &rarr; sensory neurone &rarr; CNS (relay neurone) &rarr; motor neurone &rarr; effector &rarr; response</strong>. The CNS makes sense of the information and decides what to do.</p>
 
 <h2>2. Neurones</h2>
+<div class="definition">
+    A <strong>neurone</strong> is a specialised nerve cell that carries electrical impulses. Neurones have a cell body, dendrites (receive impulses) and an axon (transmits impulses away).
+</div>
 
-<!-- Neurone diagram -->
-<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:18px auto;display:block;">
-  <text x="300" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Motor Neurone Structure</text>
-  <!-- cell body -->
-  <circle cx="120" cy="120" r="35" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/>
-  <text x="120" y="120" text-anchor="middle" font-size="10" font-weight="bold" fill="#1e3a8a">Cell body</text>
-  <text x="120" y="135" text-anchor="middle" font-size="9" fill="#1e3a8a">(nucleus)</text>
-  <!-- dendrites -->
-  <line x1="100" y1="95" x2="60" y2="60" stroke="#1e40af" stroke-width="2"/>
-  <line x1="90" y1="100" x2="50" y2="80" stroke="#1e40af" stroke-width="2"/>
-  <line x1="120" y1="85" x2="100" y2="50" stroke="#1e40af" stroke-width="2"/>
-  <line x1="80" y1="135" x2="40" y2="160" stroke="#1e40af" stroke-width="2"/>
-  <line x1="100" y1="150" x2="50" y2="180" stroke="#1e40af" stroke-width="2"/>
-  <text x="40" y="40" font-size="10" fill="#1e3a8a" font-weight="bold">Dendrites</text>
-  <!-- axon -->
-  <line x1="155" y1="120" x2="450" y2="120" stroke="#1e40af" stroke-width="6"/>
-  <!-- myelin -->
-  <rect x="180" y="113" width="40" height="14" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1"/>
-  <rect x="240" y="113" width="40" height="14" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1"/>
-  <rect x="300" y="113" width="40" height="14" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1"/>
-  <rect x="360" y="113" width="40" height="14" rx="6" fill="#fef3c7" stroke="#92400e" stroke-width="1"/>
-  <text x="290" y="100" text-anchor="middle" font-size="10" fill="#92400e" font-weight="bold">Myelin sheath</text>
-  <text x="290" y="148" text-anchor="middle" font-size="10" fill="#1e3a8a" font-weight="bold">Axon</text>
-  <!-- terminal -->
-  <line x1="450" y1="120" x2="490" y2="100" stroke="#1e40af" stroke-width="2"/>
-  <line x1="450" y1="120" x2="490" y2="120" stroke="#1e40af" stroke-width="2"/>
-  <line x1="450" y1="120" x2="490" y2="140" stroke="#1e40af" stroke-width="2"/>
-  <circle cx="490" cy="100" r="4" fill="#1e40af"/>
-  <circle cx="490" cy="120" r="4" fill="#1e40af"/>
-  <circle cx="490" cy="140" r="4" fill="#1e40af"/>
-  <text x="510" y="123" font-size="10" fill="#1e3a8a" font-weight="bold">Synapse</text>
-  <!-- direction arrow -->
-  <line x1="50" y1="200" x2="500" y2="200" stroke="#16a34a" stroke-width="2" marker-end="url(#na)"/>
-  <text x="275" y="195" text-anchor="middle" font-size="10" fill="#16a34a" font-weight="bold">Direction of impulse</text>
-  <defs><marker id="na" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker></defs>
-</svg>
-
+<h3>Three Types of Neurone</h3>
 <table>
-  <tr><th>Type</th><th>Function</th><th>Special features</th></tr>
-  <tr><td><strong>Sensory neurone</strong></td><td>Carries impulse from receptor → CNS</td><td>Long dendrons; cell body off to the side</td></tr>
-  <tr><td><strong>Relay neurone</strong></td><td>Connects sensory and motor neurones inside CNS</td><td>Short axon and dendrons; located in CNS</td></tr>
-  <tr><td><strong>Motor neurone</strong></td><td>Carries impulse from CNS → effector</td><td>Long axon; many dendrites; ends at muscle/gland</td></tr>
+    <tr><th>Neurone</th><th>Role</th><th>Structure</th></tr>
+    <tr><td><strong>Sensory neurone</strong></td><td>Carries impulses from receptors (skin, eyes, etc.) to the CNS</td><td>Long <strong>dendron</strong> and short axon; cell body sticks out on a branch</td></tr>
+    <tr><td><strong>Relay (interneurone)</strong></td><td>Connects sensory and motor neurones inside the CNS</td><td>Short; found in brain and spinal cord</td></tr>
+    <tr><td><strong>Motor neurone</strong></td><td>Carries impulses from CNS to an effector (muscle or gland)</td><td>Short dendrites and a <strong>long axon</strong> ending in motor end plates on the muscle</td></tr>
 </table>
 
-<h3>Adaptations of a neurone</h3>
+<h3>Adaptations of Neurones</h3>
 <ul>
-  <li><strong>Long axon</strong> — carries the impulse over a long distance</li>
-  <li><strong>Many dendrites</strong> — connect to many other neurones</li>
-  <li><strong>Myelin sheath</strong> (a fatty insulator) — speeds up impulse and prevents short-circuit between neurones</li>
-  <li><strong>Many mitochondria at the synapse</strong> — release energy for neurotransmitter release</li>
+    <li><strong>Long</strong>: to carry messages over long distances (up to 1 m in humans).</li>
+    <li><strong>Myelin sheath</strong>: a layer of fatty material (made by Schwann cells) that insulates the axon and greatly speeds up the impulse.</li>
+    <li><strong>Nodes of Ranvier</strong>: gaps in the myelin sheath where the impulse "jumps" from node to node (saltatory conduction), making transmission even faster.</li>
+    <li><strong>Axon terminals (synaptic knobs)</strong>: branches at the end of the axon that connect to many other cells, allowing the impulse to influence multiple targets.</li>
+    <li><strong>Many mitochondria</strong>: provide ATP for active transport of ions to reset the neurone after an impulse.</li>
 </ul>
 
-<h2>3. Synapses</h2>
+<!-- Motor neurone SVG -->
+<svg viewBox="-11 0 711 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Motor Neurone (labelled)</text>
+  <!-- Cell body -->
+  <circle cx="120" cy="140" r="38" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <circle cx="115" cy="135" r="14" fill="#fca5a5" stroke="#991b1b" stroke-width="1.5"/>
+  <!-- Dendrites -->
+  <path d="M 95 115 L 70 85 M 95 115 L 55 105 M 95 115 L 60 130" stroke="#92400e" stroke-width="2" fill="none"/>
+  <path d="M 100 170 L 70 195 M 100 170 L 55 180 M 100 170 L 65 160" stroke="#92400e" stroke-width="2" fill="none"/>
+  <!-- Axon -->
+  <line x1="158" y1="140" x2="580" y2="140" stroke="#92400e" stroke-width="6"/>
+  <!-- Myelin sheath segments -->
+  <ellipse cx="210" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <ellipse cx="290" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <ellipse cx="370" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <ellipse cx="450" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <ellipse cx="530" cy="140" rx="32" ry="12" fill="#e9d5ff" stroke="#6b21a8" stroke-width="1.5"/>
+  <!-- Axon terminals -->
+  <line x1="580" y1="140" x2="620" y2="110" stroke="#92400e" stroke-width="2"/>
+  <line x1="580" y1="140" x2="630" y2="140" stroke="#92400e" stroke-width="2"/>
+  <line x1="580" y1="140" x2="620" y2="170" stroke="#92400e" stroke-width="2"/>
+  <circle cx="625" cy="108" r="5" fill="#14532d"/>
+  <circle cx="635" cy="140" r="5" fill="#14532d"/>
+  <circle cx="625" cy="172" r="5" fill="#14532d"/>
+  <!-- Muscle (effector) -->
+  <rect x="620" y="95" width="60" height="80" rx="6" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="650" y="140" text-anchor="middle" font-size="9" fill="#991b1b">muscle</text>
+  <!-- Labels -->
+  <line x1="60" y1="95" x2="40" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="40" y="58" text-anchor="end" font-size="10" fill="#1f2937">dendrites</text>
+  <line x1="120" y1="140" x2="120" y2="220" stroke="#374151" stroke-width="1"/>
+  <text x="120" y="235" text-anchor="middle" font-size="10" fill="#1f2937">cell body (with nucleus)</text>
+  <line x1="210" y1="128" x2="210" y2="80" stroke="#374151" stroke-width="1"/>
+  <text x="210" y="72" text-anchor="middle" font-size="10" fill="#1f2937">myelin sheath</text>
+  <line x1="250" y1="140" x2="250" y2="210" stroke="#374151" stroke-width="1"/>
+  <text x="250" y="225" text-anchor="middle" font-size="10" fill="#1f2937">axon</text>
+  <line x1="330" y1="128" x2="330" y2="80" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="72" text-anchor="middle" font-size="10" fill="#1f2937">node of Ranvier</text>
+  <line x1="625" y1="110" x2="625" y2="70" stroke="#374151" stroke-width="1"/>
+  <text x="625" y="62" text-anchor="middle" font-size="10" fill="#1f2937">axon terminals</text>
+</svg>
 
+<h2>3. Synapses</h2>
 <div class="definition">
-    A <strong>synapse</strong> is a small gap between two neurones. Electrical impulses cannot jump the gap, so the message is carried across by chemicals called <strong>neurotransmitters</strong>.
+    A <strong>synapse</strong> is a junction between two neurones (or between a neurone and an effector). The two cells are separated by a small gap called the <strong>synaptic cleft</strong>.
 </div>
 
-<!-- Synapse diagram -->
-<svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:18px auto;display:block;">
-  <text x="300" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Synapse — Chemical Transmission</text>
-  <!-- pre-synaptic -->
-  <rect x="50" y="80" width="220" height="80" rx="20" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/>
-  <text x="160" y="105" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e3a8a">Pre-synaptic neurone</text>
-  <!-- vesicles -->
-  <circle cx="200" cy="135" r="8" fill="#fef3c7" stroke="#92400e"/>
-  <circle cx="225" cy="125" r="7" fill="#fef3c7" stroke="#92400e"/>
-  <circle cx="240" cy="145" r="6" fill="#fef3c7" stroke="#92400e"/>
-  <text x="220" y="170" text-anchor="middle" font-size="9" fill="#92400e">Vesicles with neurotransmitter</text>
-  <!-- gap -->
-  <text x="320" y="78" text-anchor="middle" font-size="10" fill="#dc2626" font-weight="bold">Synaptic gap</text>
-  <!-- neurotransmitters in gap -->
-  <circle cx="290" cy="115" r="3" fill="#dc2626"/>
-  <circle cx="305" cy="125" r="3" fill="#dc2626"/>
-  <circle cx="295" cy="135" r="3" fill="#dc2626"/>
-  <circle cx="320" cy="120" r="3" fill="#dc2626"/>
-  <circle cx="330" cy="135" r="3" fill="#dc2626"/>
-  <!-- post-synaptic -->
-  <rect x="350" y="80" width="220" height="80" rx="20" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
-  <text x="460" y="105" text-anchor="middle" font-size="11" font-weight="bold" fill="#14532d">Post-synaptic neurone</text>
-  <!-- receptors -->
-  <rect x="350" y="110" width="6" height="14" fill="#16a34a"/>
-  <rect x="350" y="130" width="6" height="14" fill="#16a34a"/>
-  <text x="430" y="148" text-anchor="middle" font-size="9" fill="#14532d">Receptors on membrane</text>
-  <!-- direction arrow -->
-  <line x1="80" y1="195" x2="500" y2="195" stroke="#16a34a" stroke-width="2" marker-end="url(#syn)"/>
-  <text x="290" y="190" text-anchor="middle" font-size="10" fill="#16a34a" font-weight="bold">Direction of impulse</text>
-  <defs><marker id="syn" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#16a34a"/></marker></defs>
-</svg>
+<p>Electrical impulses cannot cross the synaptic cleft directly. Instead, the signal is carried across by chemicals called <strong>neurotransmitters</strong>:</p>
 
 <ol>
-  <li>Electrical impulse arrives at the end of the pre-synaptic neurone.</li>
-  <li>Vesicles containing neurotransmitter fuse with the membrane and release neurotransmitter into the synaptic gap.</li>
-  <li>Neurotransmitter diffuses across the gap.</li>
-  <li>Neurotransmitter binds to <strong>receptors</strong> on the post-synaptic neurone — triggering a new electrical impulse.</li>
-  <li>Neurotransmitter is broken down or reabsorbed (so the signal stops).</li>
+    <li>An impulse arrives at the end of the first neurone (the pre-synaptic neurone).</li>
+    <li>This triggers <strong>vesicles</strong> in the axon terminal to fuse with the membrane and release neurotransmitter molecules into the synaptic cleft.</li>
+    <li>The neurotransmitters <strong>diffuse</strong> across the cleft.</li>
+    <li>They bind to <strong>specific receptors</strong> on the next (post-synaptic) neurone. Only neurotransmitters with the right shape can fit the receptors.</li>
+    <li>This triggers a new electrical impulse in the next neurone.</li>
+    <li>The neurotransmitter is then broken down or reabsorbed, so the signal stops.</li>
 </ol>
 
-<h2>4. The Reflex Arc</h2>
-
-<div class="definition">
-    A <strong>reflex action</strong> is a <strong>rapid, automatic, involuntary</strong> response to a stimulus that protects the body from damage (e.g. pulling your hand away from a hot object). It does NOT involve the conscious brain — the path is shorter, so the response is faster.
-</div>
-
-<!-- Reflex arc -->
-<svg viewBox="0 0 600 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:18px auto;display:block;">
-  <text x="300" y="22" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Reflex Arc — Hot Object Withdrawal</text>
-  <!-- spinal cord -->
-  <rect x="240" y="100" width="120" height="100" rx="12" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
-  <text x="300" y="135" text-anchor="middle" font-size="11" font-weight="bold" fill="#92400e">Spinal cord</text>
-  <text x="300" y="155" text-anchor="middle" font-size="9" fill="#92400e">(relay neurone)</text>
-  <!-- stimulus -->
-  <text x="50" y="60" font-size="11" font-weight="bold" fill="#dc2626">Hot object (stimulus)</text>
-  <circle cx="80" cy="80" r="10" fill="#dc2626"/>
-  <text x="80" y="115" text-anchor="middle" font-size="10" fill="#dc2626">Receptors in skin</text>
-  <!-- sensory pathway -->
-  <line x1="100" y1="80" x2="240" y2="125" stroke="#1e40af" stroke-width="2.5" marker-end="url(#refa)"/>
-  <text x="170" y="115" font-size="10" fill="#1e40af" font-weight="bold">Sensory neurone</text>
-  <!-- motor pathway -->
-  <line x1="360" y1="170" x2="510" y2="220" stroke="#16a34a" stroke-width="2.5" marker-end="url(#refa)"/>
-  <text x="430" y="195" font-size="10" fill="#16a34a" font-weight="bold">Motor neurone</text>
-  <!-- effector -->
-  <text x="540" y="220" font-size="11" font-weight="bold" fill="#9f1239">Effector</text>
-  <text x="540" y="235" font-size="10" fill="#9f1239">(arm muscle)</text>
-  <text x="540" y="250" font-size="10" fill="#9f1239">→ contract</text>
-  <text x="540" y="262" font-size="10" fill="#9f1239">(response)</text>
-  <defs><marker id="refa" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0,10 3.5,0 7" fill="#374151"/></marker></defs>
-  <!-- bottom flow -->
-  <text x="300" y="270" text-anchor="middle" font-size="11" fill="#374151" font-style="italic">Stimulus → Receptor → Sensory → Relay → Motor → Effector → Response</text>
+<!-- Synapse SVG -->
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">A Synapse</text>
+  <!-- Pre-synaptic neurone -->
+  <path d="M 50 140 L 280 140 L 310 100 L 310 200 L 280 160 L 50 160 Z" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <text x="150" y="135" font-size="10" fill="#7c2d12">pre-synaptic neurone (axon)</text>
+  <!-- Vesicles -->
+  <circle cx="250" cy="125" r="7" fill="#60a5fa" stroke="#1e40af" stroke-width="1"/>
+  <circle cx="275" cy="145" r="7" fill="#60a5fa" stroke="#1e40af" stroke-width="1"/>
+  <circle cx="255" cy="175" r="7" fill="#60a5fa" stroke="#1e40af" stroke-width="1"/>
+  <!-- neurotransmitter dots inside vesicles -->
+  <circle cx="250" cy="125" r="2" fill="#1e40af"/>
+  <circle cx="275" cy="145" r="2" fill="#1e40af"/>
+  <circle cx="255" cy="175" r="2" fill="#1e40af"/>
+  <!-- Synaptic cleft -->
+  <rect x="310" y="100" width="40" height="100" fill="#e0e7ff" stroke="none"/>
+  <!-- Neurotransmitter molecules in cleft -->
+  <circle cx="320" cy="130" r="3" fill="#1e40af"/>
+  <circle cx="330" cy="150" r="3" fill="#1e40af"/>
+  <circle cx="325" cy="170" r="3" fill="#1e40af"/>
+  <circle cx="340" cy="140" r="3" fill="#1e40af"/>
+  <!-- Post-synaptic neurone -->
+  <path d="M 650 140 L 420 140 L 390 100 L 390 200 L 420 160 L 650 160 Z" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+  <text x="500" y="135" font-size="10" fill="#7f1d1d">post-synaptic neurone</text>
+  <!-- Receptors -->
+  <path d="M 390 115 L 400 110 L 410 115" stroke="#7f1d1d" stroke-width="1.5" fill="#fee2e2"/>
+  <path d="M 390 140 L 400 135 L 410 140" stroke="#7f1d1d" stroke-width="1.5" fill="#fee2e2"/>
+  <path d="M 390 165 L 400 160 L 410 165" stroke="#7f1d1d" stroke-width="1.5" fill="#fee2e2"/>
+  <path d="M 390 185 L 400 180 L 410 185" stroke="#7f1d1d" stroke-width="1.5" fill="#fee2e2"/>
+  <!-- Labels -->
+  <line x1="330" y1="200" x2="330" y2="230" stroke="#374151" stroke-width="1"/>
+  <text x="330" y="245" text-anchor="middle" font-size="10" fill="#1f2937">synaptic cleft</text>
+  <line x1="260" y1="125" x2="260" y2="70" stroke="#374151" stroke-width="1"/>
+  <text x="260" y="62" text-anchor="middle" font-size="10" fill="#1f2937">vesicles of neurotransmitter</text>
+  <line x1="400" y1="110" x2="470" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="475" y="62" font-size="10" fill="#1f2937">receptors (complementary shape)</text>
+  <!-- Impulse arrow -->
+  <path d="M 100 180 L 250 180" stroke="#166534" stroke-width="2" marker-end="url(#s2-s5-arrSn)"/>
+  <defs><marker id="s2-s5-arrSn" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#166534"/></marker></defs>
+  <text x="175" y="175" text-anchor="middle" font-size="9" fill="#166534">impulse</text>
 </svg>
 
+<div class="exam-tip">Why is the synapse one-way only? Because vesicles containing neurotransmitters are only on the pre-synaptic side and receptors are only on the post-synaptic side. The signal cannot travel backwards.</div>
+
+<h2>4. The Reflex Arc</h2>
+<div class="definition">
+    A <strong>reflex action</strong> is an automatic, rapid response to a stimulus that does not involve conscious thought. The pathway is called a <strong>reflex arc</strong>.
+</div>
+
+<p>Reflex actions protect the body from harm &mdash; e.g. pulling your hand away from a hot plate, blinking when something comes near your eye, the knee-jerk reflex. Because the impulse goes to the spinal cord (not the brain), the response is much faster than a conscious reaction.</p>
+
+<h3>The Reflex Arc Pathway</h3>
+<p><strong>stimulus &rarr; receptor &rarr; sensory neurone &rarr; relay neurone (in spinal cord) &rarr; motor neurone &rarr; effector &rarr; response</strong></p>
+
+<ol>
+    <li><strong>Stimulus</strong> (e.g. hot plate) is detected by a <strong>receptor</strong> in the skin (temperature/pain receptor).</li>
+    <li>A <strong>sensory neurone</strong> carries the impulse along a nerve to the spinal cord.</li>
+    <li>In the spinal cord, a <strong>relay neurone</strong> passes the impulse across to a motor neurone (via synapses).</li>
+    <li>The <strong>motor neurone</strong> carries the impulse to a muscle in the arm.</li>
+    <li>The muscle (<strong>effector</strong>) contracts and pulls the hand away &mdash; the <strong>response</strong>.</li>
+</ol>
+
+<!-- Reflex arc SVG -->
+<svg viewBox="0 0 720 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Reflex Arc (hand on hot plate)</text>
+  <!-- Spinal cord -->
+  <rect x="285" y="50" width="130" height="260" rx="20" fill="#e5e7eb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="350" cy="180" rx="30" ry="60" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+  <text x="350" y="40" text-anchor="middle" font-size="11" fill="#374151">spinal cord (cross-section)</text>
+  <!-- Relay neurone (inside cord) -->
+  <circle cx="350" cy="180" r="6" fill="#fecaca" stroke="#991b1b" stroke-width="1.5"/>
+  <path d="M 320 190 Q 340 180 350 180 Q 360 180 380 170" stroke="#991b1b" stroke-width="1.5" fill="none"/>
+  <text x="395" y="185" font-size="9" fill="#991b1b">relay neurone</text>
+  <!-- Receptor (hand) -->
+  <path d="M 40 200 Q 50 180 80 180 L 100 180 L 100 220 L 80 220 Q 50 220 40 200 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="70" y="250" text-anchor="middle" font-size="9" fill="#7c2d12">skin (receptor)</text>
+  <!-- Hot plate (stimulus) -->
+  <rect x="20" y="170" width="20" height="60" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+  <text x="30" y="160" text-anchor="middle" font-size="9" fill="#7f1d1d">stimulus</text>
+  <text x="30" y="250" text-anchor="middle" font-size="9" fill="#7f1d1d" transform="translate(0 -8)">(hot plate)</text>
+  <!-- Sensory neurone -->
+  <line x1="100" y1="200" x2="285" y2="195" stroke="#92400e" stroke-width="3"/>
+  <circle cx="180" cy="200" r="4" fill="#fde68a" stroke="#92400e" stroke-width="1"/>
+  <text x="180" y="225" text-anchor="middle" font-size="9" fill="#7c2d12">sensory neurone</text>
+  <!-- arrow along sensory -->
+  <polygon points="280,195 270,190 270,200" fill="#92400e"/>
+  <!-- Motor neurone -->
+  <line x1="415" y1="190" x2="600" y2="270" stroke="#065f46" stroke-width="3"/>
+  <circle cx="510" cy="230" r="4" fill="#a7f3d0" stroke="#065f46" stroke-width="1"/>
+  <text x="510" y="255" text-anchor="middle" font-size="9" fill="#065f46">motor neurone</text>
+  <polygon points="600,270 590,260 585,272" fill="#065f46"/>
+  <!-- Muscle (effector) -->
+  <rect x="595" y="255" width="55" height="60" rx="6" fill="#fee2e2" stroke="#991b1b" stroke-width="1.5"/>
+  <text x="622" y="290" text-anchor="middle" font-size="9" fill="#991b1b">muscle</text>
+  <text x="622" y="335" text-anchor="middle" font-size="9" fill="#1f2937">(effector)</text>
+  <!-- Direction label -->
+  <text x="150" y="175" font-size="9" fill="#7c2d12" font-style="italic">impulse &rarr;</text>
+  <text x="510" y="175" font-size="9" fill="#065f46" font-style="italic">impulse &rarr;</text>
+  <!-- Response -->
+  <path d="M 650 270 Q 680 240 660 210" stroke="#991b1b" stroke-width="1.5" fill="none" marker-end="url(#s3-s6-arrSn2)"/>
+  <defs><marker id="s3-s6-arrSn2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#991b1b"/></marker></defs>
+  <text x="675" y="205" font-size="9" fill="#991b1b">response</text>
+</svg>
+
+<div class="exam-tip">Why are reflexes fast? Two reasons: (1) The impulse does NOT go to the brain &mdash; it takes the shortcut through the spinal cord. (2) Only two synapses are involved (sensory &rarr; relay, relay &rarr; motor), and synapses are the slow step. Don't just write "fast" &mdash; explain <strong>why</strong>.</div>
+
 <h2>5. The Eye</h2>
+<p>The eye is a sense organ that detects light. Light entering the eye is focused onto the <strong>retina</strong>, which contains <strong>photoreceptor</strong> cells that send impulses to the brain via the <strong>optic nerve</strong>.</p>
+
+<h3>Parts of the Eye</h3>
 
 <table>
-  <tr><th>Structure</th><th>Function</th></tr>
-  <tr><td><strong>Cornea</strong></td><td>Transparent front layer; refracts (bends) light entering the eye</td></tr>
-  <tr><td><strong>Iris</strong></td><td>Coloured ring; controls the size of the pupil — adjusts amount of light entering</td></tr>
-  <tr><td><strong>Pupil</strong></td><td>Hole at centre of iris that lets light through</td></tr>
-  <tr><td><strong>Lens</strong></td><td>Focuses light onto the retina; can change shape (accommodation)</td></tr>
-  <tr><td><strong>Ciliary muscles &amp; suspensory ligaments</strong></td><td>Change the shape of the lens</td></tr>
-  <tr><td><strong>Retina</strong></td><td>Layer of light-sensitive cells (rods and cones) at the back</td></tr>
-  <tr><td><strong>Optic nerve</strong></td><td>Carries impulses to the brain</td></tr>
-  <tr><td><strong>Sclera</strong></td><td>Tough white outer layer that protects the eye</td></tr>
+    <tr><th>Part</th><th>Function</th></tr>
+    <tr><td><strong>Cornea</strong></td><td>Transparent front of the eye. Refracts (bends) most of the light entering the eye.</td></tr>
+    <tr><td><strong>Pupil</strong></td><td>Hole in the centre of the iris that lets light through.</td></tr>
+    <tr><td><strong>Iris</strong></td><td>Coloured ring of muscle around the pupil. Controls pupil size to regulate how much light enters (bright: circular muscles contract &rarr; pupil small; dim: radial muscles contract &rarr; pupil large).</td></tr>
+    <tr><td><strong>Lens</strong></td><td>Transparent, flexible structure that fine-focuses light onto the retina. Changes shape (accommodation).</td></tr>
+    <tr><td><strong>Ciliary muscles</strong></td><td>Ring of muscles that change the shape of the lens.</td></tr>
+    <tr><td><strong>Suspensory ligaments</strong></td><td>Connect the ciliary muscles to the lens; transmit tension to flatten the lens.</td></tr>
+    <tr><td><strong>Retina</strong></td><td>Light-sensitive layer at the back of the eye. Contains <strong>rods</strong> (sensitive to dim light, no colour) and <strong>cones</strong> (colour, need bright light; three types: red, green, blue).</td></tr>
+    <tr><td><strong>Fovea</strong></td><td>Central region of the retina packed with cones; gives sharpest colour vision.</td></tr>
+    <tr><td><strong>Optic nerve</strong></td><td>Carries impulses from the retina to the brain.</td></tr>
+    <tr><td><strong>Sclera</strong></td><td>Tough white outer layer that protects the eye and keeps its shape.</td></tr>
+    <tr><td><strong>Blind spot</strong></td><td>Point where the optic nerve leaves the eye &mdash; no photoreceptors here.</td></tr>
 </table>
 
-<h3>Pupil reflex (response to light)</h3>
+<!-- Eye cross-section SVG -->
+<svg viewBox="0 0 700 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Cross-section of the Eye</text>
+  <!-- Sclera (outer white) -->
+  <path d="M 170 200 A 170 170 0 1 1 510 200 Q 510 210 505 215 L 330 215 Q 190 210 170 200 Z" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <!-- Cornea (bulge at front) -->
+  <path d="M 170 180 Q 140 200 170 220" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/>
+  <!-- Iris -->
+  <rect x="185" y="165" width="18" height="20" fill="#16a34a"/>
+  <rect x="185" y="215" width="18" height="20" fill="#16a34a"/>
+  <!-- Pupil (gap) -->
+  <line x1="185" y1="200" x2="203" y2="200" stroke="#1f2937" stroke-width="3"/>
+  <!-- Lens -->
+  <ellipse cx="230" cy="200" rx="15" ry="35" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- Ciliary muscles -->
+  <rect x="215" y="155" width="15" height="12" fill="#fca5a5" stroke="#991b1b" stroke-width="1"/>
+  <rect x="215" y="233" width="15" height="12" fill="#fca5a5" stroke="#991b1b" stroke-width="1"/>
+  <!-- Suspensory ligaments -->
+  <line x1="230" y1="167" x2="240" y2="175" stroke="#374151" stroke-width="1"/>
+  <line x1="230" y1="233" x2="240" y2="225" stroke="#374151" stroke-width="1"/>
+  <!-- Retina (back inner layer) -->
+  <path d="M 185 200 A 150 150 0 0 1 480 200 Q 480 208 478 212 L 230 212 Q 190 208 185 200 Z" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <!-- Fovea -->
+  <circle cx="478" cy="200" r="5" fill="#991b1b"/>
+  <!-- Optic nerve -->
+  <rect x="478" y="215" width="50" height="28" rx="6" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <path d="M 528 215 Q 560 200 600 220" stroke="#92400e" stroke-width="8" fill="none"/>
+  <!-- Aqueous humour (front) -->
+  <text x="210" y="260" font-size="9" fill="#1f2937" font-style="italic">aqueous humour</text>
+  <!-- Vitreous humour (back) -->
+  <text x="370" y="200" font-size="9" fill="#1f2937" font-style="italic">vitreous humour</text>
+  <!-- Light ray -->
+  <line x1="30" y1="200" x2="170" y2="200" stroke="#f59e0b" stroke-width="1.5"/>
+  <polygon points="170,200 160,196 160,204" fill="#f59e0b"/>
+  <text x="60" y="195" font-size="9" fill="#92400e">light</text>
+  <!-- Labels -->
+  <line x1="150" y1="200" x2="80" y2="130" stroke="#374151" stroke-width="1"/>
+  <text x="80" y="122" text-anchor="middle" font-size="10" fill="#1f2937">Cornea</text>
+  <line x1="195" y1="175" x2="130" y2="80" stroke="#374151" stroke-width="1"/>
+  <text x="130" y="72" text-anchor="middle" font-size="10" fill="#1f2937">Iris</text>
+  <line x1="193" y1="200" x2="200" y2="70" stroke="#374151" stroke-width="1"/>
+  <text x="200" y="62" text-anchor="middle" font-size="10" fill="#1f2937">Pupil</text>
+  <line x1="230" y1="170" x2="280" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="280" y="58" text-anchor="middle" font-size="10" fill="#1f2937">Lens</text>
+  <line x1="222" y1="160" x2="355" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="360" y="58" font-size="10" fill="#1f2937">Ciliary muscle</text>
+  <line x1="237" y1="175" x2="450" y2="65" stroke="#374151" stroke-width="1"/>
+  <text x="455" y="58" font-size="10" fill="#1f2937">Suspensory ligament</text>
+  <line x1="420" y1="135" x2="520" y2="80" stroke="#374151" stroke-width="1"/>
+  <text x="525" y="78" font-size="10" fill="#1f2937">Retina</text>
+  <line x1="478" y1="200" x2="610" y2="130" stroke="#374151" stroke-width="1"/>
+  <text x="615" y="130" font-size="10" fill="#1f2937">Fovea</text>
+  <line x1="565" y1="220" x2="620" y2="260" stroke="#374151" stroke-width="1"/>
+  <text x="625" y="265" font-size="10" fill="#1f2937">Optic nerve</text>
+  <line x1="340" y1="300" x2="340" y2="330" stroke="#374151" stroke-width="1"/>
+  <text x="340" y="345" text-anchor="middle" font-size="10" fill="#1f2937">Sclera (tough white layer)</text>
+</svg>
+
+<h2>6. How the Eye Focuses &mdash; Accommodation</h2>
+<div class="definition">
+    <strong>Accommodation</strong> is the process by which the eye changes the shape of the lens to focus on objects at different distances.
+</div>
+
+<p>When you switch your gaze between a distant tree and a book in your hand, your eye must change how much it bends the light. The cornea does most of the bending, but the <strong>lens</strong> provides the fine focus by changing shape.</p>
 
 <table>
-  <tr><th></th><th>Bright light</th><th>Dim light</th></tr>
-  <tr><td>Circular muscles in iris</td><td>Contract</td><td>Relax</td></tr>
-  <tr><td>Radial muscles in iris</td><td>Relax</td><td>Contract</td></tr>
-  <tr><td>Pupil size</td><td>Small (constricted)</td><td>Large (dilated)</td></tr>
-  <tr><td>Effect</td><td>Less light enters — protects retina</td><td>More light enters — better vision in low light</td></tr>
+    <tr><th></th><th>Distant object (far)</th><th>Near object (close)</th></tr>
+    <tr><td>Ciliary muscles</td><td>Relax</td><td>Contract</td></tr>
+    <tr><td>Suspensory ligaments</td><td>Pulled tight</td><td>Slacken</td></tr>
+    <tr><td>Lens</td><td>Pulled thin and flat</td><td>Becomes thick and rounded</td></tr>
+    <tr><td>Light refraction by lens</td><td>Less bending (light already nearly parallel)</td><td>More bending (light rays diverging strongly)</td></tr>
 </table>
 
-<h3>Accommodation — focusing on near vs distant objects</h3>
+<!-- Accommodation SVG -->
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Accommodation: Focusing on Near vs Far</text>
+  <!-- Far -->
+  <text x="175" y="50" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">Far object</text>
+  <text x="175" y="65" text-anchor="middle" font-size="9" fill="#374151">ciliary muscles relax, lens thin</text>
+  <ellipse cx="175" cy="170" rx="70" ry="80" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="145" cy="170" rx="5" ry="30" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- Ciliary muscles (relaxed = further apart) -->
+  <rect x="135" y="130" width="10" height="8" fill="#fca5a5" stroke="#991b1b" stroke-width="1"/>
+  <rect x="135" y="202" width="10" height="8" fill="#fca5a5" stroke="#991b1b" stroke-width="1"/>
+  <!-- Suspensory ligaments (tight) -->
+  <line x1="145" y1="138" x2="150" y2="147" stroke="#374151" stroke-width="1"/>
+  <line x1="145" y1="202" x2="150" y2="193" stroke="#374151" stroke-width="1"/>
+  <!-- Light rays (parallel for far) -->
+  <line x1="50" y1="150" x2="140" y2="150" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="50" y1="170" x2="140" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="50" y1="190" x2="140" y2="190" stroke="#f59e0b" stroke-width="1"/>
+  <!-- Refracted to retina -->
+  <line x1="150" y1="150" x2="235" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="150" y1="170" x2="235" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="150" y1="190" x2="235" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="237" cy="170" r="3" fill="#dc2626"/>
+  <text x="175" y="265" text-anchor="middle" font-size="9" fill="#1f2937">focused on retina</text>
+  <!-- Near -->
+  <text x="525" y="50" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">Near object</text>
+  <text x="525" y="65" text-anchor="middle" font-size="9" fill="#374151">ciliary muscles contract, lens fat</text>
+  <ellipse cx="525" cy="170" rx="70" ry="80" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="495" cy="170" rx="13" ry="28" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- Ciliary muscles (contracted = closer) -->
+  <rect x="480" y="140" width="14" height="10" fill="#991b1b" stroke="#7f1d1d" stroke-width="1"/>
+  <rect x="480" y="192" width="14" height="10" fill="#991b1b" stroke="#7f1d1d" stroke-width="1"/>
+  <!-- Suspensory ligaments (slack) -->
+  <path d="M 494 150 Q 488 155 495 160" stroke="#374151" stroke-width="1" fill="none"/>
+  <path d="M 494 192 Q 488 188 495 182" stroke="#374151" stroke-width="1" fill="none"/>
+  <!-- Light rays diverging from near object -->
+  <line x1="400" y1="170" x2="480" y2="145" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="400" y1="170" x2="480" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="400" y1="170" x2="480" y2="195" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="400" cy="170" r="3" fill="#f59e0b"/>
+  <!-- Refracted to retina -->
+  <line x1="510" y1="145" x2="585" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="510" y1="170" x2="585" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="510" y1="195" x2="585" y2="170" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="587" cy="170" r="3" fill="#dc2626"/>
+  <text x="525" y="265" text-anchor="middle" font-size="9" fill="#1f2937">focused on retina</text>
+</svg>
+
+<div class="exam-tip">Common mistake: students say "the lens contracts" &mdash; the lens doesn't contract, only muscles do. Be precise: "ciliary muscles contract, suspensory ligaments slacken, lens becomes thicker/fatter."</div>
+
+<h2>7. Eye Defects and Correction</h2>
+<p>Eye defects happen when light does not focus properly onto the retina. The commonest are long-sightedness, short-sightedness, cataracts and colour blindness.</p>
+
+<h3>Long-Sightedness (Hyperopia)</h3>
+
+<ul>
+    <li><strong>Problem</strong>: distant objects are clear, but near objects look blurred.</li>
+    <li><strong>Cause</strong>: the eyeball is too short, or the lens is too thin/cannot become fat enough. Light from near objects is focused <strong>behind</strong> the retina.</li>
+    <li><strong>Correction</strong>: wear glasses with a <strong>convex (converging)</strong> lens, which bends light rays inward before they enter the eye so they focus on the retina.</li>
+</ul>
+
+<h3>Short-Sightedness (Myopia)</h3>
+
+<ul>
+    <li><strong>Problem</strong>: near objects are clear, but distant objects look blurred.</li>
+    <li><strong>Cause</strong>: the eyeball is too long, or the lens is too thick/cannot become thin enough. Light from distant objects is focused <strong>in front of</strong> the retina.</li>
+    <li><strong>Correction</strong>: wear glasses with a <strong>concave (diverging)</strong> lens, which spreads light rays outward before they enter the eye so they focus on the retina.</li>
+</ul>
+
+<!-- Eye defects SVG -->
+<svg viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Long-sightedness (top) &amp; Short-sightedness (bottom)</text>
+  <!-- LONG-SIGHTED (uncorrected) -->
+  <text x="110" y="55" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Hyperopia (uncorrected)</text>
+  <ellipse cx="150" cy="120" rx="60" ry="45" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="115" cy="120" rx="5" ry="18" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <line x1="60" y1="105" x2="115" y2="105" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="60" y1="135" x2="115" y2="135" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="115" y1="105" x2="240" y2="120" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="115" y1="135" x2="240" y2="120" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="240" cy="120" r="3" fill="#dc2626"/>
+  <text x="245" y="138" font-size="9" fill="#dc2626">focus BEHIND retina</text>
+  <!-- Arrow to corrected -->
+  <text x="305" y="125" font-size="14" fill="#374151">&rarr;</text>
+  <!-- LONG-SIGHTED (corrected with convex) -->
+  <text x="470" y="55" text-anchor="middle" font-size="11" font-weight="bold" fill="#166534">Corrected with convex lens</text>
+  <ellipse cx="510" cy="120" rx="60" ry="45" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="475" cy="120" rx="5" ry="18" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- Convex lens -->
+  <ellipse cx="400" cy="120" rx="12" ry="25" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+  <line x1="350" y1="105" x2="400" y2="107" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="350" y1="135" x2="400" y2="133" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="400" y1="107" x2="475" y2="118" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="400" y1="133" x2="475" y2="122" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="475" y1="118" x2="565" y2="120" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="475" y1="122" x2="565" y2="120" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="565" cy="120" r="3" fill="#166534"/>
+  <text x="570" y="138" font-size="9" fill="#166534">focus on retina</text>
+
+  <!-- SHORT-SIGHTED (uncorrected) -->
+  <text x="110" y="240" text-anchor="middle" font-size="11" font-weight="bold" fill="#1f2937">Myopia (uncorrected)</text>
+  <ellipse cx="150" cy="305" rx="70" ry="45" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="105" cy="305" rx="5" ry="18" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <line x1="40" y1="290" x2="105" y2="290" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="40" y1="320" x2="105" y2="320" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="105" y1="290" x2="165" y2="305" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="105" y1="320" x2="165" y2="305" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="165" cy="305" r="3" fill="#dc2626"/>
+  <text x="170" y="325" font-size="9" fill="#dc2626">focus IN FRONT of retina</text>
+  <text x="305" y="310" font-size="14" fill="#374151">&rarr;</text>
+  <!-- SHORT-SIGHTED (corrected with concave) -->
+  <text x="470" y="240" text-anchor="middle" font-size="11" font-weight="bold" fill="#166534">Corrected with concave lens</text>
+  <ellipse cx="510" cy="305" rx="70" ry="45" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="465" cy="305" rx="5" ry="18" fill="#dbeafe" stroke="#1e40af" stroke-width="1.5"/>
+  <!-- Concave lens -->
+  <path d="M 395 280 Q 405 305 395 330 Q 408 330 408 280 Z" fill="#dcfce7" stroke="#166534" stroke-width="1.5"/>
+  <line x1="345" y1="290" x2="400" y2="293" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="345" y1="320" x2="400" y2="317" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="400" y1="293" x2="465" y2="300" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="400" y1="317" x2="465" y2="310" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="465" y1="300" x2="575" y2="305" stroke="#f59e0b" stroke-width="1"/>
+  <line x1="465" y1="310" x2="575" y2="305" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="575" cy="305" r="3" fill="#166534"/>
+  <text x="580" y="325" font-size="9" fill="#166534">focus on retina</text>
+</svg>
+
+<h3>Cataracts</h3>
+
+<ul>
+    <li><strong>Problem</strong>: the lens becomes cloudy. Vision is blurred, colours fade, and bright lights cause glare.</li>
+    <li><strong>Cause</strong>: proteins in the lens clump together, often due to ageing or UV damage.</li>
+    <li><strong>Correction</strong>: the cloudy lens is surgically removed and replaced with an artificial lens.</li>
+</ul>
+
+<h3>Colour Blindness</h3>
+
+<ul>
+    <li><strong>Problem</strong>: the person cannot distinguish certain colours &mdash; most commonly red and green.</li>
+    <li><strong>Cause</strong>: one or more types of cone cell in the retina are missing or not working. Usually inherited (more common in males as it is linked to the X chromosome).</li>
+    <li><strong>Correction</strong>: no cure. Special tinted lenses can help some people distinguish colours more easily.</li>
+</ul>
+
+<div class="exam-tip">Mnemonic: <strong>MY</strong>opia = <strong>MY</strong> eye is too long (light meets short of retina). Hyperopia = eyeball short (light overshoots). Remember <strong>concave = myopia, convex = hyperopia</strong>.</div>
+
+<h2>8. The Brain</h2>
+<p>The brain is the control centre of the nervous system. It is made of billions of interconnected neurones. Different regions carry out different functions.</p>
 
 <table>
-  <tr><th></th><th>Near object</th><th>Distant object</th></tr>
-  <tr><td>Ciliary muscles</td><td>Contract</td><td>Relax</td></tr>
-  <tr><td>Suspensory ligaments</td><td>Slack (loosen)</td><td>Taut (tight)</td></tr>
-  <tr><td>Lens shape</td><td>Fat / rounded</td><td>Thin / flatter</td></tr>
-  <tr><td>Light is refracted</td><td>Strongly</td><td>Less strongly</td></tr>
+    <tr><th>Region</th><th>Function</th></tr>
+    <tr><td><strong>Cerebrum</strong> (cerebral hemispheres)</td><td>The largest part of the brain. Controls conscious thought, memory, language, intelligence, reasoning, and voluntary movement. Divided into left and right hemispheres.</td></tr>
+    <tr><td><strong>Cerebellum</strong></td><td>Found at the back of the brain, under the cerebrum. Coordinates balance, posture and fine muscle movements.</td></tr>
+    <tr><td><strong>Medulla (oblongata)</strong></td><td>At the base of the brain, connected to the spinal cord. Controls unconscious activities such as heart rate and breathing rate.</td></tr>
+    <tr><td><strong>Hypothalamus</strong></td><td>Regulates body temperature and water balance; controls the pituitary gland which releases hormones.</td></tr>
+    <tr><td><strong>Pituitary gland</strong></td><td>"Master gland" &mdash; releases many hormones that control other glands in the body.</td></tr>
 </table>
 
-<h3>Vision defects</h3>
+<!-- Brain SVG -->
+<svg viewBox="0 0 729 346" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:700px;margin:20px auto;display:block;">
+  <text x="350" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Regions of the Human Brain</text>
+  <!-- Cerebrum -->
+  <path d="M 130 180 Q 120 80 260 60 Q 420 50 480 110 Q 520 160 470 220 Q 400 250 330 240 Q 200 240 140 220 Z" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+  <!-- Groove -->
+  <path d="M 200 100 Q 250 130 260 90 M 300 80 Q 340 120 350 90 M 380 90 Q 420 130 440 100" stroke="#991b1b" stroke-width="1" fill="none"/>
+  <!-- Cerebellum -->
+  <ellipse cx="490" cy="220" rx="60" ry="40" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/>
+  <path d="M 445 215 L 535 215 M 450 230 L 530 230 M 455 205 L 525 205" stroke="#1e40af" stroke-width="1" fill="none"/>
+  <!-- Medulla -->
+  <rect x="355" y="240" width="40" height="60" rx="8" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+  <!-- Spinal cord extension -->
+  <rect x="360" y="295" width="30" height="30" fill="#e5e7eb" stroke="#374151" stroke-width="1.5"/>
+  <!-- Hypothalamus -->
+  <ellipse cx="310" cy="200" rx="18" ry="10" fill="#d8b4fe" stroke="#6b21a8" stroke-width="1.5"/>
+  <!-- Pituitary -->
+  <circle cx="310" cy="225" r="8" fill="#c4b5fd" stroke="#6b21a8" stroke-width="1.5"/>
+  <!-- Labels -->
+  <line x1="280" y1="120" x2="180" y2="50" stroke="#374151" stroke-width="1"/>
+  <text x="180" y="42" text-anchor="middle" font-size="11" fill="#1f2937" font-weight="bold">Cerebrum</text>
+  <text x="180" y="56" text-anchor="middle" font-size="9" fill="#374151">(thinking, memory, movement)</text>
+  <line x1="490" y1="220" x2="620" y2="190" stroke="#374151" stroke-width="1"/>
+  <text x="625" y="190" font-size="11" fill="#1f2937" font-weight="bold">Cerebellum</text>
+  <text x="625" y="205" font-size="9" fill="#374151">(balance, coordination)</text>
+  <line x1="375" y1="280" x2="475" y2="310" stroke="#374151" stroke-width="1"/>
+  <text x="480" y="313" font-size="11" fill="#1f2937" font-weight="bold">Medulla</text>
+  <text x="480" y="328" font-size="9" fill="#374151">(heart rate, breathing)</text>
+  <line x1="310" y1="200" x2="160" y2="200" stroke="#374151" stroke-width="1"/>
+  <text x="155" y="198" text-anchor="end" font-size="11" fill="#1f2937" font-weight="bold">Hypothalamus</text>
+  <text x="155" y="213" text-anchor="end" font-size="9" fill="#374151">(temp, hormones)</text>
+  <line x1="310" y1="233" x2="160" y2="260" stroke="#374151" stroke-width="1"/>
+  <text x="155" y="258" text-anchor="end" font-size="11" fill="#1f2937" font-weight="bold">Pituitary gland</text>
+  <line x1="375" y1="325" x2="470" y2="335" stroke="#374151" stroke-width="1"/>
+  <text x="475" y="335" font-size="10" fill="#1f2937" transform="translate(0 2)">spinal cord</text>
+</svg>
+
+<h2>9. Investigating Brain Function</h2>
+<p>The brain is delicate, encased in the skull and protected by the blood-brain barrier. Three main methods are used to study it:</p>
 
 <table>
-  <tr><th>Defect</th><th>Cause</th><th>Correction</th></tr>
-  <tr><td><strong>Long-sightedness</strong> (hyperopia)</td><td>Eyeball too short OR lens too thin → image focused behind retina</td><td>Convex (converging) lens</td></tr>
-  <tr><td><strong>Short-sightedness</strong> (myopia)</td><td>Eyeball too long OR lens too thick → image focused in front of retina</td><td>Concave (diverging) lens</td></tr>
-  <tr><td><strong>Colour blindness</strong></td><td>Faulty/missing cone cells (often red-green)</td><td>No cure — special tinted lenses can help</td></tr>
-  <tr><td><strong>Cataracts</strong></td><td>Cloudy lens</td><td>Lens replacement surgery</td></tr>
+    <tr><th>Method</th><th>How it works</th><th>What it shows</th></tr>
+    <tr><td><strong>Studying patients with brain damage</strong></td><td>If an area is damaged (by stroke, tumour, injury) and the patient loses an ability, scientists infer that the area controls that ability</td><td>The function of brain regions (e.g. damage to cerebellum &rarr; loss of balance)</td></tr>
+    <tr><td><strong>CT scan</strong> (Computed Tomography)</td><td>X-rays from many angles build a 3D image of the brain's structure</td><td>Physical structure &mdash; tumours, bleeding, damaged areas</td></tr>
+    <tr><td><strong>PET scan</strong> (Positron Emission Tomography)</td><td>A radioactive tracer (e.g. radioactive glucose) is injected; active brain cells take it up. Emitted radiation is detected to show which regions are active</td><td>Which regions are <strong>active</strong> during different activities (thinking, moving, listening)</td></tr>
+    <tr><td><strong>MRI</strong></td><td>Uses strong magnetic fields and radio waves to produce detailed images of soft tissue</td><td>High-detail structural images; can show activity (fMRI)</td></tr>
 </table>
 
-<h2>6. The Brain</h2>
+<h3>Why Brain Disorders are Difficult to Treat</h3>
 
-<table>
-  <tr><th>Region</th><th>Function</th></tr>
-  <tr><td><strong>Cerebrum</strong> (largest part)</td><td>Conscious thought, memory, language, intelligence; left/right hemispheres</td></tr>
-  <tr><td><strong>Cerebellum</strong></td><td>Balance, coordination of muscle movements</td></tr>
-  <tr><td><strong>Medulla oblongata</strong></td><td>Controls unconscious processes — heart rate, breathing rate</td></tr>
-  <tr><td><strong>Hypothalamus</strong></td><td>Regulates body temperature, links to endocrine system</td></tr>
-</table>
+<ul>
+    <li><strong>Delicate tissue</strong>: brain tissue is easily damaged by surgery. Damaged neurones do not easily regrow.</li>
+    <li><strong>Complex structure</strong>: each region has different functions and is densely interconnected. Damage to a small area can affect many processes.</li>
+    <li><strong>Blood-brain barrier</strong>: the walls of the capillaries in the brain are very selective about which substances enter. Many drugs cannot cross it, so treating conditions with drugs is difficult.</li>
+    <li><strong>Access</strong>: the brain is surrounded by the skull, making it hard to reach without major surgery.</li>
+</ul>
 
-<p><strong>Studying the brain</strong>: scientists can map function by studying patients with brain damage in specific areas, by stimulating brain electrically during surgery, or by using <strong>MRI</strong> scans to see which areas are active during specific tasks.</p>
-
-<h2>7. Required Practical Link</h2>
-
+<h2>10. Required Practical Link</h2>
 <p>Linked PAG: <strong>investigating reaction times</strong> using the ruler-drop test. Calculate reaction time using the kinematic equation <em>distance = ½ × g × t²</em>, or use a calibrated ruler. Investigate the effect of caffeine, music, or distraction on reaction time. See PAG notes for full method.</p>
 
 </div>

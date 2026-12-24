@@ -1,16 +1,52 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Edexcel IGCSE Biology 3.1 — Reproduction</title>
-<style>*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; padding: 40px; } .container { max-width: 820px; margin: 0 auto; } h1 { font-size: 2rem; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; } .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; } h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; } h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; } p, ul { margin-bottom: 14px; } ul { padding-left: 24px; } li { margin-bottom: 6px; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; } th, td { border: 1px solid #d1d5db; padding: 10px 14px; } th { background: #f0f4ff; color: #1e40af; } tr:nth-child(even) { background: #f9fafb; } .definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; } .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; } @media print { body { padding: 20px; font-size: 11pt; } }
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+.container { max-width: 820px; margin: 0 auto; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
+.spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
+p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
+tr:nth-child(even) { background: #f9fafb; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -18,16 +54,46 @@
 <h1>3.1 Reproduction</h1>
 <p class="spec-ref">Edexcel International GCSE Biology (4BI1) &mdash; Paper 2</p>
 
-<h2>3.1.1 Sexual vs Asexual</h2>
-<table><tr><th></th><th>Sexual</th><th>Asexual</th></tr>
-<tr><td>Parents</td><td>Two</td><td>One</td></tr>
-<tr><td>Gametes</td><td>Yes (fusion at fertilisation)</td><td>No</td></tr>
-<tr><td>Offspring</td><td>Genetically different (variation)</td><td>Genetically identical (clones)</td></tr>
-<tr><td>Advantage</td><td>Variation → adaptation to change</td><td>Fast, no mate needed</td></tr>
-<tr><td>Example</td><td>Humans, flowering plants</td><td>Strawberry runners, Amoeba</td></tr></table>
+<h2>1. Sexual vs Asexual Reproduction</h2>
+<div class="definition">
+    <strong>Sexual reproduction</strong> involves the fusion of male and female gametes (sex cells). Each parent contributes half of the offspring's genetic material, producing offspring that are <em>genetically different</em> from both parents and from one another.<br><br>
+    <strong>Asexual reproduction</strong> involves only one parent and no gametes. The offspring are produced by mitosis and are <em>genetically identical clones</em> of the parent.
+</div>
 
-<h2>3.1.2 Flowering plants</h2>
+<p>Reproduction is the production of new individuals of the same species. Organisms have evolved two very different strategies for doing this. Sexual reproduction mixes the genetic material of two parents, producing variation that is vital for evolution and adaptation. Asexual reproduction produces identical copies quickly without needing a mate &mdash; efficient when conditions are stable and favourable.</p>
 
+<h3>Gametes and Fertilisation</h3>
+
+<p>In animals, the male gamete is the <strong>sperm</strong> and the female gamete is the <strong>egg (ovum)</strong>. In flowering plants, pollen nuclei fertilise the egg cell inside the ovule. Gametes are <strong>haploid</strong> &mdash; they contain only one copy of each chromosome. When a sperm fuses with an egg at <strong>fertilisation</strong>, the resulting <strong>zygote</strong> is <strong>diploid</strong>: it has two copies of each chromosome, one from each parent. In humans this means 23 chromosomes from each gamete combine to give the normal body-cell count of 46.</p>
+
+<div class="exam-tip">Know the numbers: human body cells have <strong>46 chromosomes</strong> (23 pairs &mdash; diploid, <em>2n</em>). Human gametes have <strong>23 chromosomes</strong> (haploid, <em>n</em>). After fertilisation 23 + 23 = 46 restores the diploid number.</div>
+
+<h3>Comparison Table</h3>
+
+<table>
+    <tr><th>Feature</th><th>Sexual reproduction</th><th>Asexual reproduction</th></tr>
+    <tr><td>Number of parents</td><td>Two</td><td>One</td></tr>
+    <tr><td>Gametes?</td><td>Yes (sperm + egg / pollen + ovule)</td><td>No gametes</td></tr>
+    <tr><td>Type of cell division</td><td>Meiosis to make gametes, then mitosis for growth</td><td>Mitosis only</td></tr>
+    <tr><td>Genetic variation in offspring</td><td>Yes &mdash; all offspring genetically different</td><td>No &mdash; offspring are clones (genetically identical)</td></tr>
+    <tr><td>Speed of reproduction</td><td>Slow &mdash; needs a mate and fertilisation</td><td>Fast &mdash; a single organism can reproduce alone</td></tr>
+    <tr><td>Evolutionary advantage</td><td>Variation allows adaptation to changing environments</td><td>Well-adapted organisms spread quickly in stable environments</td></tr>
+    <tr><td>Examples</td><td>Humans, mammals, most plants (by flowers), fish</td><td>Bacteria (binary fission), strawberry runners, potato tubers, Hydra budding, some fungi</td></tr>
+</table>
+
+<h3>Organisms That Use Both</h3>
+
+<p>Some organisms can switch between sexual and asexual reproduction depending on conditions.</p>
+<ul>
+    <li><strong>Malaria parasite (<em>Plasmodium</em>)</strong> &mdash; reproduces asexually inside a human host (fast multiplication), then sexually inside a mosquito.</li>
+    <li><strong>Fungi</strong> &mdash; spread by asexual spores when food is plentiful, but reproduce sexually to create variation under stress.</li>
+    <li><strong>Strawberry plants</strong> &mdash; produce flowers (sexual) <em>and</em> runners (asexual clones).</li>
+    <li><strong>Daphnia (water fleas)</strong> &mdash; reproduce asexually in good conditions, sexually when conditions deteriorate.</li>
+</ul>
+
+<div class="exam-tip">If a question asks for the <strong>advantage of using both</strong>: asexual reproduction produces many offspring rapidly when the environment is favourable; sexual reproduction produces variation to survive when conditions change.</div>
+
+<h2>2. Flowering plants</h2>
 <svg viewBox="0 0 640 280" style="width:100%;max-width:640px;margin:20px auto;display:block;">
 <text x="320" y="20" text-anchor="middle" font-size="13" font-weight="bold" fill="#15803d">Structure of an insect-pollinated flower</text>
 <!-- Petals -->
@@ -59,7 +125,71 @@
 <tr><td>Stigma</td><td>Inside flower</td><td>Large feathery and exposed</td></tr>
 <tr><td>Anthers</td><td>Inside flower</td><td>Hang out — exposed</td></tr></table>
 
-<h2>3.1.3 Human reproduction</h2>
+<h2>3. From pollination to seed</h2>
+<div class="definition"><strong>Pollination</strong> is the transfer of pollen from an anther to a stigma. <strong>Fertilisation</strong> is the joining of the nucleus of the pollen grain with the nucleus of the egg cell. Pollination happens first.</div>
+<table>
+  <tr><th>Part of the flower</th><th>What it does</th></tr>
+  <tr><td>Anther</td><td>Makes pollen grains, which carry the male gametes</td></tr>
+  <tr><td>Filament</td><td>Holds up the anther. The anther and filament together are the stamen</td></tr>
+  <tr><td>Stigma</td><td>Catches the pollen</td></tr>
+  <tr><td>Style</td><td>Joins the stigma to the ovary</td></tr>
+  <tr><td>Ovary</td><td>Contains one or more ovules. Each ovule holds an egg cell (the female gamete)</td></tr>
+  <tr><td>Petals</td><td>Attract insects in insect-pollinated flowers</td></tr>
+  <tr><td>Sepals</td><td>Protect the flower when it is a bud</td></tr>
+</table>
+<ol>
+  <li>A pollen grain lands on a stigma of the same species.</li>
+  <li>The grain grows a <strong>pollen tube</strong> down through the style. It uses enzymes to digest a path.</li>
+  <li>The tube enters the ovule through a small hole.</li>
+  <li>The male nucleus moves down the tube and joins with the nucleus of the egg cell. This makes a <strong>zygote</strong>.</li>
+  <li>The zygote divides by mitosis and becomes the <strong>embryo</strong>. The <strong>ovule becomes the seed</strong> and the <strong>ovary becomes the fruit</strong>.</li>
+</ol>
+<div class="exam-tip">Do not mix up the two changes at the end. The ovule becomes the seed. The ovary becomes the fruit.</div>
+
+<h2>4. Seeds and germination</h2>
+<p>A seed contains an embryo and a food store inside a tough coat. Seeds need three conditions to germinate:</p>
+<table>
+  <tr><th>Condition</th><th>Why it is needed</th></tr>
+  <tr><td>Water</td><td>It makes the seed swell and split its coat. Enzymes also need water to digest the food store</td></tr>
+  <tr><td>Oxygen</td><td>For aerobic respiration, which releases energy for growth</td></tr>
+  <tr><td>Warmth</td><td>Enzymes work faster nearer their optimum temperature</td></tr>
+</table>
+<p>The seedling cannot photosynthesise until its first green leaves reach the light. Before this it uses the starch, proteins and lipids in its <strong>cotyledons</strong> (seed leaves). For this reason the dry mass of a seedling falls at first, and then rises once photosynthesis starts.</p>
+
+<h2>5. Asexual reproduction in plants</h2>
+<p>The new plants are clones of the parent, because they are made by mitosis from one plant.</p>
+<table>
+  <tr><th>Method</th><th>Natural or artificial?</th><th>What happens</th></tr>
+  <tr><td>Runners</td><td>Natural</td><td>A strawberry plant grows a stem along the ground. New roots and shoots grow where the stem touches the soil, and later the stem dies away</td></tr>
+  <tr><td>Cuttings</td><td>Artificial</td><td>A gardener cuts off a short piece of stem and plants it in damp compost. Rooting powder and a plastic cover, which reduces water loss, help it to grow</td></tr>
+</table>
+
+<h2>6. The human reproductive systems</h2>
+<table>
+  <tr><th>Male part</th><th>Function</th></tr>
+  <tr><td>Testes</td><td>Make sperm and the hormone testosterone</td></tr>
+  <tr><td>Scrotum</td><td>Holds the testes outside the body, where it is slightly cooler</td></tr>
+  <tr><td>Sperm duct (vas deferens)</td><td>Carries sperm from the testes to the urethra</td></tr>
+  <tr><td>Prostate gland and seminal vesicles</td><td>Add fluid that sperm swim in and that gives them nutrients</td></tr>
+  <tr><td>Urethra</td><td>Carries semen, and at other times urine, out of the penis</td></tr>
+</table>
+<table>
+  <tr><th>Female part</th><th>Function</th></tr>
+  <tr><td>Ovaries</td><td>Release eggs and make oestrogen and progesterone</td></tr>
+  <tr><td>Oviducts (Fallopian tubes)</td><td>Carry the egg to the uterus. Fertilisation happens here</td></tr>
+  <tr><td>Uterus</td><td>Has a thick lining where the embryo implants, and muscular walls that push the baby out</td></tr>
+  <tr><td>Cervix</td><td>The ring of muscle at the lower end of the uterus</td></tr>
+  <tr><td>Vagina</td><td>Receives sperm, and is the birth canal</td></tr>
+</table>
+
+<h2>7. Puberty</h2>
+<table>
+  <tr><th>Hormone</th><th>Secondary sexual characteristics</th></tr>
+  <tr><td>Testosterone (from the testes)</td><td>The voice gets deeper, hair grows on the face and body, muscles grow, and sperm production starts</td></tr>
+  <tr><td>Oestrogen (from the ovaries)</td><td>Breasts develop, hips get wider, body hair grows, and periods start</td></tr>
+</table>
+
+<h2>8. Human reproduction</h2>
 <ul><li><strong>Sperm</strong> (from testes): small, tail, many mitochondria, haploid nucleus, acrosome with enzymes.</li>
 <li><strong>Ovum</strong> (from ovaries): large, food reserves (cytoplasm), jelly coat, haploid nucleus.</li>
 <li><strong>Fertilisation</strong> in oviduct → zygote → embryo → implants in uterus lining.</li>
@@ -71,12 +201,81 @@
 <li>Day 14: LH surge → ovulation.</li>
 <li>Days 15–28: corpus luteum → progesterone maintains lining. If no fertilisation, progesterone falls, lining shed → cycle restarts.</li></ul>
 
-<h2>3.1.4 STIs and HIV</h2>
+<h2>9. The Menstrual Cycle</h2>
+<p>The menstrual cycle is a roughly 28-day cycle controlled by hormones from the pituitary gland and the ovaries. It prepares the body for pregnancy each month. Four main phases:</p>
+
+<table>
+    <tr><th>Days</th><th>Phase</th><th>What happens</th></tr>
+    <tr><td>1&ndash;5</td><td>Menstruation</td><td>Uterus lining (endometrium) breaks down and is shed if there is no pregnancy</td></tr>
+    <tr><td>5&ndash;14</td><td>Follicular phase</td><td>FSH stimulates a follicle in the ovary to develop. The follicle secretes <strong>oestrogen</strong>, which rebuilds the uterus lining</td></tr>
+    <tr><td>~14</td><td>Ovulation</td><td>A surge of <strong>LH</strong> (triggered by high oestrogen) causes the follicle to burst and release an egg</td></tr>
+    <tr><td>14&ndash;28</td><td>Luteal phase</td><td>The empty follicle (now called the <strong>corpus luteum</strong>) secretes <strong>progesterone</strong>, which maintains the uterus lining. If no fertilisation occurs, progesterone falls and menstruation begins again</td></tr>
+</table>
+
+<!-- Menstrual cycle hormone graph -->
+<svg viewBox="0 0 720 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:720px;margin:20px auto;display:block;">
+  <text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#166534">Hormone Levels and Uterine Lining over the 28-day Menstrual Cycle</text>
+  <!-- Upper panel: hormones -->
+  <rect x="60" y="45" width="620" height="280" fill="#fff" stroke="#9ca3af" stroke-width="0.5"/>
+  <line x1="60" y1="325" x2="680" y2="325" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="60" y1="45" x2="60" y2="325" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- x day ticks -->
+  <g font-size="10" fill="#1f2937" text-anchor="middle">
+    <line x1="60" y1="325" x2="60" y2="330"/><text x="60" y="343">1</text>
+    <line x1="170" y1="325" x2="170" y2="330"/><text x="170" y="343">7</text>
+    <line x1="280" y1="325" x2="280" y2="330"/><text x="280" y="343">14</text>
+    <line x1="390" y1="325" x2="390" y2="330"/><text x="390" y="343">21</text>
+    <line x1="500" y1="325" x2="500" y2="330"/><text x="500" y="343">28</text>
+  </g>
+  <!-- Ovulation line -->
+  <line x1="280" y1="45" x2="280" y2="460" stroke="#b91c1c" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="286" y="58" font-size="10" fill="#b91c1c">Day 14: ovulation</text>
+  <!-- FSH (blue) - slight rise start, small peak just before ovulation -->
+  <path d="M 60 260 L 110 250 L 170 235 L 240 200 L 275 170 L 310 220 L 400 275 L 500 280 L 600 275" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- LH (purple) - big spike at ovulation -->
+  <path d="M 60 290 L 150 285 L 230 275 L 270 150 L 280 85 L 290 130 L 320 265 L 400 290 L 500 290 L 600 290" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <!-- Oestrogen (red) - rises to peak just before ovulation, dips, small 2nd rise -->
+  <path d="M 60 295 L 120 290 L 180 240 L 240 130 L 270 100 L 285 180 L 330 200 L 390 170 L 440 175 L 500 250 L 600 290" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <!-- Progesterone (green) - low first half, rises after ovulation to big peak ~day 21, falls -->
+  <path d="M 60 295 L 180 293 L 260 290 L 290 275 L 330 210 L 380 120 L 430 105 L 470 130 L 510 220 L 560 280 L 600 292" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+  <!-- y axis label -->
+  <text x="25" y="185" font-size="11" fill="#1f2937" text-anchor="middle" transform="rotate(-90 25 185)">Hormone concentration</text>
+  <!-- Legend -->
+  <rect x="500" y="60" width="170" height="95" fill="#fff" stroke="#9ca3af" stroke-width="0.5"/>
+  <line x1="510" y1="78" x2="540" y2="78" stroke="#2563eb" stroke-width="2.5"/><text x="548" y="82" font-size="11" fill="#1e3a8a">FSH</text>
+  <line x1="510" y1="98" x2="540" y2="98" stroke="#7c3aed" stroke-width="2.5"/><text x="548" y="102" font-size="11" fill="#4c1d95">LH</text>
+  <line x1="510" y1="118" x2="540" y2="118" stroke="#dc2626" stroke-width="2.5"/><text x="548" y="122" font-size="11" fill="#7f1d1d">Oestrogen</text>
+  <line x1="510" y1="138" x2="540" y2="138" stroke="#16a34a" stroke-width="2.5"/><text x="548" y="142" font-size="11" fill="#166534">Progesterone</text>
+  <!-- Lower panel: uterine lining thickness -->
+  <text x="70" y="365" font-size="12" fill="#1f2937" font-weight="bold">Uterine lining (endometrium)</text>
+  <rect x="60" y="380" width="620" height="80" fill="#fff" stroke="#9ca3af" stroke-width="0.5"/>
+  <!-- lining shape: shedding (1-5), rebuilding (5-14), thick (14-28) -->
+  <path d="M 60 455 L 60 440 Q 80 425 100 420 L 100 455 Z" fill="#fca5a5" stroke="#7f1d1d" stroke-width="1"/>
+  <path d="M 100 455 L 100 430 Q 170 400 230 395 L 280 390 L 280 455 Z" fill="#fda4af" stroke="#7f1d1d" stroke-width="1"/>
+  <path d="M 280 455 L 280 390 Q 340 383 400 385 L 500 395 Q 560 410 600 430 L 600 455 Z" fill="#f9a8d4" stroke="#7f1d1d" stroke-width="1"/>
+  <text x="80" y="470" font-size="10" fill="#7f1d1d" text-anchor="middle">shed</text>
+  <text x="190" y="470" font-size="10" fill="#7f1d1d" text-anchor="middle">rebuilds (oestrogen)</text>
+  <text x="440" y="470" font-size="10" fill="#7f1d1d" text-anchor="middle">maintained (progesterone)</text>
+  <text x="360" y="495" text-anchor="middle" font-size="12" fill="#1f2937">Day of cycle</text>
+</svg>
+
+<h2>10. Role of FSH, LH, Oestrogen and Progesterone</h2>
+<table>
+    <tr><th>Hormone</th><th>Origin</th><th>Action</th></tr>
+    <tr><td><strong>FSH</strong> (follicle-stimulating hormone)</td><td>Pituitary</td><td>Stimulates a <strong>follicle</strong> (containing an egg) to develop in the ovary; stimulates the ovary to release oestrogen</td></tr>
+    <tr><td><strong>Oestrogen</strong></td><td>Ovary (follicle)</td><td>Rebuilds the uterus lining; inhibits FSH (negative feedback); at very high levels triggers LH surge (positive feedback just before ovulation)</td></tr>
+    <tr><td><strong>LH</strong> (luteinising hormone)</td><td>Pituitary</td><td>A surge around day 14 triggers <strong>ovulation</strong> and converts the empty follicle into the corpus luteum</td></tr>
+    <tr><td><strong>Progesterone</strong></td><td>Ovary (corpus luteum)</td><td>Maintains the uterus lining ready for implantation; inhibits FSH and LH; falling progesterone triggers menstruation</td></tr>
+</table>
+
+<div class="exam-tip">A common 4-mark question asks you to describe the sequence: "FSH &rarr; follicle &amp; oestrogen &rarr; high oestrogen triggers LH &rarr; LH triggers ovulation &rarr; corpus luteum secretes progesterone &rarr; progesterone maintains lining." Learning this loop gets you most menstrual cycle marks.</div>
+
+<h2>11. The Placenta and Umbilical Cord</h2>
+<p>The fetus is joined to the placenta by the <strong>umbilical</strong> cord. Glucose, amino acids, oxygen and some antibodies pass from the mother's blood to the fetus. Urea and carbon dioxide pass the other way. The two bloods do not mix. The placenta has a large surface area, a thin barrier and a good blood supply. The amniotic fluid protects the developing embryo from knocks.</p>
+
+<h2>12. STIs and HIV</h2>
 <p>HIV attacks helper T-lymphocytes — without treatment leads to AIDS. Transmitted via body fluids (unprotected sex, shared needles, mother-to-baby). Reduce spread: condoms, screening donated blood, antiretroviral therapy.</p>
 
 <div class="exam-tip">The placenta is a selective barrier — not a complete one. Alcohol, nicotine, heroin and some viruses (e.g. rubella) can cross; hence the advice to avoid these in pregnancy.</div>
-
-<h2>3.1.5 The Placenta and Umbilical Cord</h2>
-<p>The fetus is joined to the placenta by the <strong>umbilical</strong> cord. Glucose, amino acids, oxygen and some antibodies pass from the mother's blood to the fetus. Urea and carbon dioxide pass the other way. The two bloods do not mix. The placenta has a large surface area, a thin barrier and a good blood supply. The amniotic fluid protects the developing embryo from knocks.</p>
 
 </div></body></html>

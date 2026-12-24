@@ -5,29 +5,48 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
 .container { max-width: 820px; margin: 0 auto; }
-h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #16a34a; padding-bottom: 12px; margin-bottom: 8px; }
+h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #2563eb; padding-bottom: 12px; margin-bottom: 8px; }
 .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
-h2 { font-size: 1.45rem; color: #166534; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #d1fae5; }
-h3 { font-size: 1.15rem; color: #14532d; margin-top: 28px; margin-bottom: 10px; }
+h2 { font-size: 1.45rem; color: #1e40af; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #dbeafe; }
+h3 { font-size: 1.15rem; color: #1e3a5f; margin-top: 28px; margin-bottom: 10px; }
 p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
-strong { color: #1a1a2e; } table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+strong { color: #1a1a2e; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
 th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
-th { background: #ecfdf5; color: #14532d; font-weight: 600; }
+th { background: #f0f4ff; color: #1e40af; font-weight: 600; }
 tr:nth-child(even) { background: #f9fafb; }
-.definition { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.definition { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
 .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
-.equation { background: #f0fdf4; border: 1px dashed #16a34a; padding: 14px 18px; border-radius: 8px; text-align: center; font-family: 'Cambria Math', Cambria, serif; font-size: 1.1rem; margin: 16px 0; }
-@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition { break-inside: avoid; } h2 { break-after: avoid; } }
+.worked { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.worked::before { content: "Worked Example: "; font-weight: 700; color: #0f5132; }
+code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+.eq, .equation { display: block; text-align: center; font-size: 1.1rem; padding: 10px 16px; margin: 10px 0; background: #f0f4ff; border-radius: 6px; border: 1px solid #cfd9ff; }
+pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+sub, sup { font-size: 0.8em; }
+.case-study, .case { background: #ecfdf5; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.apparatus::before { content: "Apparatus: "; font-weight: 700; color: #1e40af; }
+.safety, .hazard, .risk { background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 18px; margin: 12px 0; border-radius: 0 8px 8px 0; }
+.safety::before, .hazard::before, .risk::before { content: "Safety: "; font-weight: 700; color: #991b1b; }
+.pag, .method { background: #f0fdf4; border-left: 4px solid #16a34a; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+.practical-card { border: 1px solid #d1d5db; border-radius: 12px; padding: 22px 26px; margin: 22px 0; }
+.techniques { font-size: 0.93rem; color: #374151; }
+.punnett { width: auto; margin: 16px auto; border-collapse: collapse; }
+.punnett th, .punnett td { border: 2px solid #374151; padding: 14px 20px; text-align: center; font-size: 1.1rem; font-weight: 600; min-width: 60px; }
+.punnett th { background: #1f2937; color: #fff; }
+.punnett td.parent { background: #fef3c7; color: #92400e; }
+.punnett td.offspring { background: #fff; color: #1a1a2e; }
+@media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, .worked, .case-study, .eq, .equation, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
 /* rag:mobile-overflow */
 @media screen and (max-width: 700px) {
-  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
-  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
-  svg[viewBox], img { max-width: 100%; height: auto; }
-  .katex { position: relative; }
-  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
-  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
-  p, li, td { overflow-wrap: anywhere; }
+table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+svg[viewBox], img { max-width: 100%; height: auto; }
+.katex { position: relative; }
+p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+p, li, td { overflow-wrap: anywhere; }
 }
 </style></head><body>
 <div class="container">
@@ -36,33 +55,57 @@ tr:nth-child(even) { background: #f9fafb; }
 <h1>B4.1 What happens during cellular respiration?</h1>
 <p class="spec-ref">OCR B GCSE Biology (J257) Twenty First Century Science — Topic B4: Using food and controlling growth</p>
 
-<h2>1. What is respiration?</h2>
-<div class="definition"><strong>Cellular respiration</strong> releases energy from glucose for use in cell processes. It is an <strong>exothermic</strong> reaction (releases energy). It happens continuously in every living cell.</div>
-
-<h2>2. Aerobic respiration</h2>
-<div class="equation">
-  glucose + oxygen → carbon dioxide + water (+ energy)<br>
-  C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O
+<h2>1. Respiration</h2>
+<div class="definition">
+    <strong>Respiration</strong> is a series of chemical reactions in cells that <em>release energy from glucose</em>. The energy is stored temporarily in a molecule called <strong>ATP</strong>, which powers all the energy-requiring processes in the cell. Respiration is <em>not</em> breathing — it happens inside every living cell.
 </div>
-<p>Mostly in <strong>mitochondria</strong>. Releases the most energy per glucose molecule.</p>
 
-<h2>3. Anaerobic respiration</h2>
+<h3>Aerobic respiration (with oxygen)</h3>
+<p>Occurs in the <strong>mitochondria</strong>. Requires oxygen. Releases a large amount of energy per glucose molecule.</p>
+
+<pre>glucose + oxygen  &rarr;  carbon dioxide + water  (+ energy/ATP)
+
+C&#8326;H&#8321;&#8322;O&#8326; + 6 O&#8322;  &rarr;  6 CO&#8322; + 6 H&#8322;O</pre>
+
+<h3>Anaerobic respiration in humans (no oxygen)</h3>
+<p>Happens in muscle cells during vigorous exercise when oxygen cannot be supplied fast enough. Glucose is only <em>partially</em> broken down, so much less energy is released.</p>
+
+<pre>glucose  &rarr;  lactic acid  (+ a little energy)</pre>
+
+<p>Lactic acid builds up and lowers the pH of the muscle, causing fatigue and cramp. The oxygen needed after exercise to break down the lactic acid is called the <strong>oxygen debt</strong> — it is why you keep breathing heavily after you stop running.</p>
+
+<h3>Anaerobic respiration in yeast (fermentation)</h3>
+<p>Yeast is a single-celled fungus. In the absence of oxygen, it carries out <strong>fermentation</strong>:</p>
+
+<pre>glucose  &rarr;  ethanol + carbon dioxide  (+ a little energy)</pre>
+
+<p>This reaction is used in <strong>brewing</strong> (the ethanol produces alcohol) and <strong>breadmaking</strong> (the CO&#8322; bubbles make the dough rise; the ethanol evaporates during baking).</p>
+
+<h3>Comparison table</h3>
 <table>
-  <tr><th>In animal cells (e.g. muscles)</th><th>In yeast (fermentation)</th></tr>
-  <tr><td>glucose → lactic acid (+ small amount of energy)</td><td>glucose → ethanol + carbon dioxide (+ small amount of energy)</td></tr>
+    <tr><th>Feature</th><th>Aerobic</th><th>Anaerobic (human muscle)</th><th>Anaerobic (yeast)</th></tr>
+    <tr><td>Oxygen needed?</td><td>Yes</td><td>No</td><td>No</td></tr>
+    <tr><td>Glucose broken down</td><td>Completely</td><td>Partially</td><td>Partially</td></tr>
+    <tr><td>Products</td><td>CO&#8322; + H&#8322;O</td><td>Lactic acid</td><td>Ethanol + CO&#8322;</td></tr>
+    <tr><td>Energy (ATP) released per glucose</td><td>Large (~38 ATP)</td><td>Small (2 ATP)</td><td>Small (2 ATP)</td></tr>
+    <tr><td>Location</td><td>Mitochondria</td><td>Cytoplasm</td><td>Cytoplasm</td></tr>
+    <tr><td>Uses</td><td>Normal cell activity</td><td>Sprinting, heavy lifting</td><td>Brewing, breadmaking</td></tr>
 </table>
-<p>Used when there is too little O₂ for aerobic. Releases less energy per glucose because glucose is not fully oxidised.</p>
 
-<h2>4. Energy uses</h2>
+<div class="exam-tip">Learn the <strong>symbol equation for aerobic respiration by heart</strong> — it often carries a whole 2 marks on its own. Balance check: 6 C + 12 H + 18 O on each side.</div>
+
+<h2>2. Uses of Energy from Respiration</h2>
+<p>The energy released by respiration is used for:</p>
+
 <ul>
-  <li>Building larger molecules (proteins, lipids).</li>
-  <li>Movement / muscle contraction.</li>
-  <li>Maintaining body temperature in mammals/birds.</li>
-  <li>Active transport.</li>
-  <li>Cell division.</li>
+    <li><strong>Muscle contraction</strong> — movement, posture, heartbeat.</li>
+    <li><strong>Active transport</strong> — moving ions/molecules against a concentration gradient (e.g. mineral ion uptake in root hair cells, glucose reabsorption in kidneys).</li>
+    <li><strong>Synthesis of large molecules</strong> — building proteins from amino acids, DNA replication, making starch/glycogen.</li>
+    <li><strong>Keeping warm</strong> — mammals and birds release heat from respiration to maintain a constant body temperature.</li>
+    <li><strong>Cell division (mitosis)</strong> — growth and repair require large amounts of energy.</li>
 </ul>
 
-<h2>5. Exercise and respiration</h2>
+<h2>3. Exercise and respiration</h2>
 <p>During exercise:</p>
 <ul>
   <li>Heart rate ↑ and breathing rate ↑ to deliver more O₂ and remove CO₂.</li>
@@ -73,7 +116,7 @@ tr:nth-child(even) { background: #f9fafb; }
 
 <div class="exam-tip">"Why do we breathe deeply after exercise?" — to repay the oxygen debt: extra O₂ converts lactic acid back to glucose/CO₂ and water in the liver.</div>
 
-<h2>6. Comparing aerobic and anaerobic</h2>
+<h2>4. Comparing aerobic and anaerobic</h2>
 <table>
   <tr><th>Feature</th><th>Aerobic</th><th>Anaerobic</th></tr>
   <tr><td>Oxygen</td><td>Required</td><td>Not required</td></tr>
@@ -83,7 +126,59 @@ tr:nth-child(even) { background: #f9fafb; }
   <tr><td>Glucose breakdown</td><td>Complete</td><td>Incomplete</td></tr>
 </table>
 
-<h2>7. Metabolism</h2>
+<h2>5. Investigating Respiration Rate</h2>
+<p>Respiration rate can be measured by either the <strong>uptake of oxygen</strong> or the <strong>release of carbon dioxide</strong>.</p>
+
+<h3>Method 1 — Limewater (detecting CO&#8322;)</h3>
+<p>Breathed-out air is bubbled through limewater. CO&#8322; turns limewater from clear to milky/cloudy. Comparing the speed at which the limewater turns cloudy between rest and after exercise shows that exercise increases the rate of respiration and therefore CO&#8322; production.</p>
+
+<h3>Method 2 — Respirometer (measuring O&#8322; uptake)</h3>
+<ol>
+    <li>Place a small organism (e.g. germinating peas or woodlice) in a sealed test tube containing <strong>soda lime</strong> (absorbs all CO&#8322; produced).</li>
+    <li>Connect a capillary tube containing a coloured liquid drop.</li>
+    <li>As the organism respires, oxygen is taken up but the CO&#8322; is absorbed, so the total gas volume falls and the drop moves <em>towards</em> the organism.</li>
+    <li>The distance moved per minute is a measure of the rate of oxygen consumption (and therefore respiration).</li>
+</ol>
+
+<svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:600px;margin:20px auto;display:block;">
+  <text x="300" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#166534">Respirometer</text>
+  <!-- Test tube -->
+  <rect x="60" y="50" width="180" height="90" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <!-- Soda lime granules -->
+  <g fill="#94a3b8" stroke="#475569" stroke-width="0.5">
+    <circle cx="85" cy="125" r="4"/><circle cx="98" cy="130" r="4"/><circle cx="112" cy="122" r="4"/>
+    <circle cx="130" cy="128" r="4"/><circle cx="145" cy="123" r="4"/><circle cx="165" cy="130" r="4"/>
+    <circle cx="185" cy="125" r="4"/><circle cx="205" cy="128" r="4"/><circle cx="220" cy="122" r="4"/>
+  </g>
+  <text x="150" y="152" text-anchor="middle" font-size="10" fill="#475569">soda lime (absorbs CO&#8322;)</text>
+  <!-- Peas (organisms) -->
+  <g fill="#84cc16" stroke="#365314" stroke-width="1">
+    <circle cx="100" cy="90" r="6"/><circle cx="120" cy="85" r="6"/><circle cx="140" cy="92" r="6"/>
+    <circle cx="160" cy="86" r="6"/><circle cx="180" cy="91" r="6"/>
+  </g>
+  <text x="150" y="70" text-anchor="middle" font-size="10" fill="#365314">germinating peas</text>
+  <!-- Connection tube -->
+  <line x1="240" y1="90" x2="290" y2="90" stroke="#475569" stroke-width="3"/>
+  <!-- Capillary tube + scale -->
+  <rect x="290" y="85" width="260" height="12" fill="#fff" stroke="#475569" stroke-width="1.5"/>
+  <!-- Coloured drop -->
+  <rect x="420" y="86" width="16" height="10" fill="#ef4444"/>
+  <!-- Arrow showing movement -->
+  <line x1="430" y1="75" x2="360" y2="75" stroke="#dc2626" stroke-width="2" marker-end="url(#s1-s2-arr8a)"/>
+  <defs><marker id="s1-s2-arr8a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 10 3, 0 6" fill="#dc2626"/></marker></defs>
+  <text x="395" y="68" text-anchor="middle" font-size="10" fill="#dc2626">drop moves this way as O&#8322; used</text>
+  <!-- Scale marks -->
+  <g stroke="#475569" stroke-width="0.8">
+    <line x1="310" y1="97" x2="310" y2="103"/><line x1="340" y1="97" x2="340" y2="103"/><line x1="370" y1="97" x2="370" y2="103"/>
+    <line x1="400" y1="97" x2="400" y2="103"/><line x1="450" y1="97" x2="450" y2="103"/><line x1="480" y1="97" x2="480" y2="103"/>
+    <line x1="510" y1="97" x2="510" y2="103"/><line x1="540" y1="97" x2="540" y2="103"/>
+  </g>
+  <text x="420" y="120" text-anchor="middle" font-size="10" fill="#475569">capillary tube with scale</text>
+</svg>
+
+<p><strong>Control variables:</strong> temperature (use a water bath), mass of organisms, type of organism. <strong>Control experiment:</strong> a tube with dead/boiled organisms, to rule out any changes caused by temperature or air pressure.</p>
+
+<h2>6. Metabolism</h2>
 <div class="definition"><strong>Metabolism</strong> is the sum of all chemical reactions in cells. The energy from respiration is used to drive other reactions (e.g. building proteins from amino acids, converting glucose to glycogen for storage).</div>
 
 <h3>Examples of metabolic reactions</h3>
@@ -94,10 +189,7 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Breakdown of excess proteins to form urea (excreted).</li>
 </ul>
 
-<h2>8. Investigating respiration</h2>
-<p>Yeast in glucose solution at different temperatures: rate of CO₂ production indicates respiration rate. Higher temperature → faster rate up to optimum (~35–40 °C); above this enzymes denature.</p>
-
-<h2>9. Summary checklist</h2>
+<h2>7. Summary checklist</h2>
 <ul>
   <li>Write word and symbol equations for aerobic respiration.</li>
   <li>State products of anaerobic respiration in muscles and in yeast.</li>
@@ -105,4 +197,5 @@ tr:nth-child(even) { background: #f9fafb; }
   <li>Define oxygen debt and explain how it is repaid.</li>
   <li>Define metabolism; give two examples of metabolic reactions.</li>
 </ul>
+
 </div></body></html>

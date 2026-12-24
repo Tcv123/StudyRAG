@@ -13,7 +13,9 @@
  * 'W name' for scripts/shared-notes/written/name.html. ' > New title' renames it.
  * `drop` removes sections by heading after '*'. `swap` is a list of [from, to].
  * Sections with the same title are joined, and common mistakes and quick checks
- * go last. The script stops if a heading is missing or another course is named.
+ * go last. With `base` (a folder holding the course's earlier pages) the file
+ * name, heading and links come from the earlier page and only the notes change,
+ * so a page needs just { id, sections }. The script stops if a heading is missing or another course is named.
  */
 const fs = require('fs');
 const path = require('path');
@@ -69,8 +71,21 @@ function buildPage(cfg, page) {
     if (!has) { if ((page.swap || []).some(p => p[0] === from)) fail(`not found: ${from}`); continue; }
     body = from instanceof RegExp ? body.replace(from, to) : body.split(from).join(to);
   }
+  body = body.replace(/(<h3[^>]*>\s*)(?:[A-Z]{0,2}\d+(?:\.\d+)+)\s+(?:&mdash;\s*|—\s*)?/g, '$1');
   const bad = body.replace(/<svg[\s\S]*?<\/svg>/g, x => x.replace(/\sid="[^"]*"/g, '')).match(new RegExp(`.{0,60}(?:${cfg.banned}).{0,60}`));
   if (bad) fail(`names another course: ${bad[0]}`);
+  const done = `${ordered.length} sections, ${text(body.replace(/<svg[\s\S]*?<\/svg>/g, ' ')).split(' ').length} words, ${(body.match(/<svg/g) || []).length} diagrams`;
+  if (cfg.base) {
+    const src = sourceFile(cfg.base, page.id);
+    let html = fs.readFileSync(src, 'utf8').replace(/<style>[\s\S]*?<\/style>/, () => `<style>\n${cfg.css}\n</style>`);
+    const start = html.search(/<h2[ >]/), stop = html.search(/<\/div>\s*(?:<script[\s\S]*)?<\/body>/);
+    if (start === -1 || stop === -1) fail('cannot find the body of the base page');
+    const math = cfg.katex && !html.includes('katex') ? KATEX : ['', ''];
+    html = html.slice(0, start).replace('<style>', () => math[0] + '<style>') + body + '\n\n' + html.slice(stop).replace('</body>', () => math[1] + '</body>');
+    fs.writeFileSync(path.join(ROOT, cfg.folder, path.basename(src)), html);
+    console.log(`${path.basename(src)}: ${done}`);
+    return;
+  }
   const math = cfg.katex ? KATEX : ['', ''];
   const html = `<!DOCTYPE html>
 <html lang="en">
@@ -106,7 +121,7 @@ ${math[1]}</body>
   const dir = path.join(ROOT, cfg.folder);
   for (const f of fs.readdirSync(dir)) if (f.startsWith(page.id + '_') && f !== file && f !== file.replace('.html', '.pdf')) { fs.unlinkSync(path.join(dir, f)); console.log(`  removed ${f}`); }
   fs.writeFileSync(path.join(dir, file), html);
-  console.log(`${file}: ${ordered.length} sections, ${text(body.replace(/<svg[\s\S]*?<\/svg>/g, ' ')).split(' ').length} words, ${(body.match(/<svg/g) || []).length} diagrams`);
+  console.log(`${file}: ${done}`);
 }
 
 const sample = fs.readFileSync(path.join(ROOT, 'notes-further-maths-edexcel-alevel/D1.3_critical_path_analysis.html'), 'utf8');
