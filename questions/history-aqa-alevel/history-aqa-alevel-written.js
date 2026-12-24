@@ -2656,6 +2656,474 @@ const HISTORY_AQA_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "2D.1": {
+  "green": [
+   {
+    "q": "Outline two abuses of which the clergy were accused.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pluralism\n• Absenteeism\n• Simony\n• Nepotism\n• Poor learning\n• Broken vows",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two services that monasteries provided.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Alms\n• Lodging\n• Schooling\n• Work\n• Prayers for the dead",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two ways in which people showed their Catholic faith.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pilgrimages\n• Guilds\n• Gifts in wills\n• Church building\n• Saints' days",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three groups or people who criticised the Church by 1529.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Lollards\n• Humanists such as Colet\n• Lutherans\n• Common lawyers\n• Simon Fish\n• Merchants of London",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Church was important in the daily life of ordinary people.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Mass and seasons\n• Birth, marriage and death\n• Charity\n• Guilds\n• Purgatory",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why some people criticised the clergy in the 1520s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tithes and fees\n• Wolsey\n• Courts\n• Hunne\n• Poor learning",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Protestant ideas had limited support by 1529.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Banned books\n• Persecution\n• Few readers\n• Loyalty to old ways\n• King's hostility",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why humanism mattered to the Church.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bible study\n• Greek\n• Colet\n• Erasmus\n• Education\n• Links at court",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Church in England was in good health in 1529.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: gifts, guilds, building, few heretics\n• Against: pluralism, Wolsey, anticlerical feeling, Lollards\n• Judgement: healthy in the parishes, but weak at the top because it relied on the Crown",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From \"A Supplication for the Beggars\" by Simon Fish, about 1529 (adapted). \"These greedy sort of idle holy thieves have got into their hands more than the third part of all your realm. The goodliest lordships and manors are theirs.\"\nSource B: From the will of a widow in Suffolk, 1527. \"I leave to the high altar 12 pence for tithes forgotten, a candle before Our Lady for as long as my cow shall give milk to pay for it, and to our priest my best sheets.\"\nSource C: From a report by a bishop's officer after a visit to parishes in Kent, 1528. \"The vicar has two other livings and has not been seen since harvest. The roof lets in rain. The people say that they would pay their tithes gladly if they knew his face.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying criticism of the clergy in the 1520s..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: propaganda by a banned writer aimed at the king\n• Figures wild, but shows arguments that appealed to him\n• B: private and practical\n• Shows real devotion\n• One person, and wills followed a pattern\n• C: official and critical, but its job was to find faults\n• Shows wish for better clergy, not for a new faith\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2D.2": {
+  "green": [
+   {
+    "q": "Outline two steps in the break with Rome.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Reformation Parliament, 1529\n• Submission of the Clergy, 1532\n• Act of Appeals, 1533\n• Act of Supremacy, 1534",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two arguments used to support the king's annulment.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Book of Leviticus\n• No living son\n• Pope had no right to allow the marriage\n• University opinions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two people who opposed the king's changes before 1536.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Catherine\n• More\n• Fisher\n• Barton\n• Carthusians",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three acts of Parliament that ended papal power in England.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Restraint of Annates\n• Restraint of Appeals\n• Succession\n• Supremacy\n• Treasons\n• First Fruits and Tenths",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Henry VIII broke with Rome.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Need for a son\n• Anne Boleyn\n• Pope and Charles V\n• Power and money\n• Reform ideas\n• Cromwell",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was little successful opposition to Henry VIII's religious changes.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oaths and treason law\n• Executions\n• Gradual steps\n• Gains for gentry\n• Loyalty to the king",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the king failed to get an annulment from the Pope.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Charles V\n• Sack of Rome\n• Earlier permission\n• Catherine's defence\n• Pope's delays",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the clergy gave in to the king in 1532.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Praemunire\n• Supplication\n• King's anger\n• Divided bishops\n• Death of Warham near",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The desire for an annulment was the only important cause of the break with Rome.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: timing, Anne, heir\n• Against: supremacy ideas, money, Cromwell, anticlerical feeling\n• Judgement: the annulment began it, but it does not explain how far the king went",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the Act in Restraint of Appeals, 1533 (adapted). \"This realm of England is an empire, governed by one supreme head and king, to whom both clergy and laymen owe, next to God, natural and humble obedience.\"\nSource B: From a report of the words of a Carthusian prior at his trial, 1535. \"I cannot see how a layman may be head of the Church. I say it with no malice. If it be treason to be puzzled, then I am a traitor.\"\nSource C: From a letter by a justice of the peace in Lincolnshire to Cromwell, 1535. \"All here have sworn, and none has refused. What they say to their wives I cannot tell your lordship.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the royal supremacy..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: official law with a purpose\n• Shows the theory and Cromwell's skill\n• Not proof of consent\n• B: courage of a small group\n• Report of a trial may be shaped\n• Shows the danger of words\n• C: local and practical\n• Keen to please Cromwell, but hints that outward obedience hid doubt\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2D.3": {
+  "green": [
+   {
+    "q": "Outline two results of the dissolution of the monasteries.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Land sold to gentry\n• Monks and nuns lost homes\n• Less charity\n• Money for war\n• Buildings ruined",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two Protestant changes made between 1536 and 1540.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• English Bible\n• Fewer saints' days\n• Shrines destroyed\n• Ten Articles\n• Attack on images",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two Catholic beliefs or customs protected by law in 1539.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Real presence\n• Unmarried clergy\n• Private Masses\n• Confession",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three events of the Pilgrimage of Grace.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Louth\n• York taken\n• Pontefract\n• Doncaster talks\n• December agreement\n• Bigod's rising",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Pilgrimage of Grace took place.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Monasteries\n• Taxes\n• Dislike of Cromwell\n• Northern grievances\n• Food prices\n• Rumours",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the smaller monasteries were closed first.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Valor\n• Reports\n• Less powerful\n• Test of reaction\n• Money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Act of Six Articles was passed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• King's beliefs\n• Fear of invasion\n• Radicals\n• Norfolk and Gardiner\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Protestant cause survived the 1540s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cranmer\n• Katherine Parr\n• Bible\n• Edward's tutors\n• Fall of Norfolk",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Pilgrimage of Grace was a serious threat to Henry VIII and his religious changes.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 30,000 or more, nobles, York and Pontefract\n• Against: loyal to king, no march south, truce\n• Judgement: dangerous for two months, but the pilgrims' trust in the king disarmed them",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a letter by one of Cromwell's visitors, 1535 (adapted). \"The abbot delights much in playing at dice and cards, and there was here such keeping of women that I marvel at it. The house is in decay.\"\nSource B: From the examination of Robert Aske in the Tower, 1537 (adapted). \"The abbeys in the north gave great alms to poor men and served God well. They were one of the beauties of this realm to all men and strangers passing through.\"\nSource C: From a letter by a Yorkshire gentleman to his cousin, 1540. \"I am sorry for the monks, who were good neighbours. I have bought the grange and the lower meadow. If I had not, another would have.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the dissolution of the monasteries..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: written to give Cromwell what he wanted\n• Detail doubtful, but shows the method\n• B: prisoner facing death, but honest and informed\n• Northern view\n• C: private and frank\n• Shows how gain overcame regret\n• One buyer\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2D.4": {
+  "green": [
+   {
+    "q": "Outline two changes seen in parish churches between 1547 and 1553.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Images removed\n• Walls whitewashed\n• Tables for altars\n• English services\n• Silver sold",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons for the Western Rebellion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Prayer Book\n• Chantries\n• Sheep tax\n• Dislike of gentry\n• William Body",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two differences between the Prayer Books of 1549 and 1552.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Words at communion\n• Altars and tables\n• Robes\n• Prayers for the dead\n• Kneeling explained",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three people who shaped religious change under Edward VI.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Edward\n• Somerset\n• Northumberland\n• Cranmer\n• Ridley\n• Hooper\n• Bucer",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why religious change was cautious in the years 1547 to 1549.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Emperor\n• Fear of unrest\n• Child king\n• Conservative bishops\n• Scotland",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the closing of the chantries was unpopular.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prayers for dead\n• Schools\n• Gifts of ancestors\n• Money to Crown",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why a second Prayer Book was thought necessary.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bucer\n• Gardiner's reading of the first\n• Hooper\n• Edward\n• Northumberland",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Western Rebellion failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Exeter\n• Local aims\n• Foreign troops\n• No noble leaders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"England had become a Protestant country by the time of Edward VI's death.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Prayer Books, 42 Articles, no altars, London\n• Against: 1549, wills, quick return of Mass\n• Judgement: Protestant in law and in appearance, but not yet in the belief of most parishes",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the demands of the western rebels, 1549 (adapted). \"We will not receive the new service because it is but like a Christmas game. We will have our old service of Mass and processions in Latin as it was before.\"\nSource B: From Archbishop Cranmer's answer to the rebels, 1549 (adapted). \"Had you rather be like magpies or parrots, that be taught to speak and yet understand not one word, than be true Christian men that pray to God in faith?\"\nSource C: From the diary of a cloth merchant in Exeter, July 1549. \"We are down to bread of bran. Half the city loves the old Mass as well as they do outside, but nobody here would open a gate to men who might burn his shop.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the reaction to the Prayer Book of 1549..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: public demands probably drafted by priests\n• Clear on worship, silent on other grievances\n• B: official scorn from the author of the book\n• Shows aims of reform and distance from the people\n• C: private and close\n• Shows that belief and loyalty to property could differ\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2D.5": {
+  "green": [
+   {
+    "q": "Outline two religious changes under Mary I.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mass restored\n• Papal authority back\n• Married priests removed\n• Heresy laws\n• New training for priests planned",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons why Protestants were burned under Mary.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Heresy laws\n• Queen's belief\n• Example to others\n• Danger to souls\n• Link with treason",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two leading churchmen of Mary's reign.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Pole\n• Gardiner\n• Bonner\n• Tunstall",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three problems that faced the restored Catholic Church.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Few priests\n• Lost land\n• Money\n• Paul IV\n• Protestants\n• Short time\n• No heir",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Mary was able to restore the Mass so quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Popular support\n• Legal claim\n• Parliament\n• Old priests\n• Hidden goods",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the return of monastic land was impossible.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sold to powerful families\n• Parliament\n• Need for support\n• Pope's agreement",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the burnings failed to end Protestantism.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Courage\n• Secret groups\n• Exiles\n• Books\n• Short reign",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Pole's work had only limited results.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Money\n• Paul IV\n• Few priests\n• Time\n• Caution",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Mary I's attempt to restore Catholicism was a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: burnings, land, 1559 reversal\n• Against: popular Mass, better bishops, plans of 1555, early death\n• Judgement: it failed in the end because it was cut short, and not because it was rejected",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a letter by the Spanish ambassador to Philip, February 1555 (adapted). \"Some of the onlookers wept, others prayed God to give him strength. I do not think it well that your Majesty should allow further executions unless the reasons are very strong.\"\nSource B: From John Foxe's account of the deaths of Latimer and Ridley, 1563 (adapted). \"Be of good comfort, Master Ridley, and play the man. We shall this day light such a candle, by God's grace, in England, as I trust shall never be put out.\"\nSource C: From a letter by the Council to a bishop, 1555. \"Their Majesties marvel that so many stubborn persons sent to you have been let go. You are to proceed, that God's glory may be better advanced.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the burning of Protestants under Mary I..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: Catholic ally, private and practical\n• Strong on danger to the regime\n• One London crowd\n• B: Protestant, written to inspire, later than the event\n• Words may be shaped\n• Shows lasting effect\n• C: official pressure from the centre\n• Shows that some bishops held back\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2D.6": {
+  "green": [
+   {
+    "q": "Outline two parts of the settlement of 1559.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Act of Supremacy\n• Act of Uniformity\n• Prayer Book\n• Royal Injunctions\n• Rules on clothing",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons why Puritans were unhappy with the settlement.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Robes\n• Bishops\n• Kneeling\n• Signs of the cross\n• Lack of preaching",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two events that made the Catholic question more serious between 1568 and 1570.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Mary's flight\n• Douai\n• Northern Rebellion\n• Papal bull",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three people who helped to shape the Elizabethan Church.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Elizabeth\n• Cecil\n• Parker\n• Jewel\n• Grindal\n• Foxe",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the religious settlement of 1559 was a compromise.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Divided country\n• Foreign threat\n• Queen's own views\n• Lords\n• Need for order",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why there was so little Catholic resistance before 1568.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Low fines\n• Church papists\n• Pope silent\n• Philip\n• No leader",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the dress of the clergy caused such a bitter quarrel.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Symbol of Rome\n• Queen's order\n• Parker\n• London ministers\n• Who decides?",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Northern Rebellion broke out in 1569.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Religion\n• Loss of power\n• Mary\n• Norfolk marriage plan\n• Durham changes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Elizabethan religious settlement was firmly established by 1570.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: articles, bishops, outward obedience, rebellion crushed\n• Against: Puritans, church papists, bull, few preachers\n• Judgement: safe in law and habit, but not yet in the hearts of many of its people",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the Act of Uniformity, 1559 (adapted). \"All persons shall diligently and faithfully resort to their parish church upon every Sunday and holy day, upon pain that every person so offending shall forfeit for every such offence twelve pence.\"\nSource B: From a letter by John Jewel to a friend in Zurich, 1559 (adapted). \"The slow-paced horses hold back the chariot. That little silver cross, of ill-omened origin, still has its place in the queen's chapel.\"\nSource C: From a speech by a bishop in the House of Lords, March 1559. \"She may feed her flock with bread, my lords, but not with doctrine. No woman was ever given the keys of heaven, and no Parliament can give them.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the religious settlement of 1559..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: law\n• Shows aims and penalty\n• Not proof that it was enforced\n• B: private letter from a future bishop\n• Shows Protestant impatience\n• Hopes still high\n• C: Catholic view with courage\n• Shows where opposition was strongest\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
  "2H.1": {
   "green": [
    {

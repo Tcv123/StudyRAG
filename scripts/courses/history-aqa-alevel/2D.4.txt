@@ -1,0 +1,60 @@
+# A more Protestant nation, 1547-53
+## green
+@history-ocr-alevel/EQ.2.green 1-5,9-12,15,16
+@history-ocr-alevel/EQ.3.green 1,2
+@history-ocr-alevel/Y306.6.green 3,14
+Which reformer refused at first to wear a bishop's robes in 1550? | John Hooper | Thomas Cranmer | Stephen Gardiner | Edmund Bonner
+Who became Bishop of London in 1550 and removed its altars? | Nicholas Ridley | Edmund Bonner | Hugh Latimer | Matthew Parker
+Which German reformer taught at Cambridge from 1549? | Martin Bucer | Martin Luther | John Calvin | Peter Martyr
+Which conservative bishop was in the Tower for most of Edward's reign? | Stephen Gardiner | Nicholas Ridley | John Hooper | Hugh Latimer
+What was the Book of Homilies of 1547? | A set of sermons to be read in every church | A list of the lands that belonged to the Church | A collection of prayers for the souls of the dead | A record of the lives of the Protestant martyrs
+## amber
+@history-ocr-alevel/EQ.2.amber 1,4-14
+@history-ocr-alevel/Y306.6.amber 1,3
+What did the royal injunctions of 1547 order? | Images that were being worshipped had to go, and processions were ended | Monasteries had to be opened again, and their lands were to be returned | Every priest had to leave his wife, and Latin had to be used in church | Every parish had to have a new altar, and candles had to burn before it
+Which of Henry VIII's laws did Parliament repeal in 1547? | The Six Articles, the heresy laws and the harsh treason laws | The Act of Supremacy, the Act of Appeals and the Succession Act | The acts that had closed the monasteries and sold off their land | The acts that had joined Wales to England and taxed the clergy
+What was the effect of ending censorship in 1547? | A flood of Protestant books and pamphlets appeared, many against the Mass | A flood of Catholic books appeared, most of them printed by the monks | Printing stopped, since no writer could be paid without a royal licence | Printing moved abroad, since English readers wanted only Latin books
+What did the new way of making priests in 1550 stress? | Preaching and teaching the Bible, and not offering the sacrifice of the Mass | Loyalty to the Pope and living in a monastery, and not work in the parishes | Collecting tithes and keeping accounts, and not reading or teaching the Bible | Service to the nobles of each county, and not obedience to any of the bishops
+Why were foreign reformers important in Edward's England? | They taught at the universities and pressed Cranmer to go further | They led the armies that put down the rebellions of the year 1549 | They paid for the new Prayer Books to be printed and given away | They persuaded Edward to allow Catholics to keep the Latin Mass
+Why did the Crown collect church silver in 1552 to 1553? | It needed money, and the plain new service had little use for silver | It needed gifts for the Pope, who had agreed to visit the young king | It planned to share the silver out among the poor of every parish | It planned to rebuild the monasteries that had been closed by Henry
+## red
+@history-ocr-alevel/EQ.2.red 4-7
+@history-ocr-alevel/Y306.6.red 1,3
+Who did most to make England more Protestant in 1547 to 1553? | Cranmer wrote the services, but he relied on the rulers' support | Edward did it alone, as neither of his ministers had any interest | Gardiner led the reforms, though he later claimed to have opposed them | Hooper wrote both of the Prayer Books, and Cranmer had no part in them
+Was Northumberland a sincere Protestant? | He backed reform with force, but his return to the Mass in 1553 raises doubt | He opposed reform in secret, and he had tried to stop the Prayer Book of 1552 | He was a Catholic in public, and he had never allowed any reformer at court | He was a sincere Protestant, and he died in 1553 for refusing to hear the Mass
+How different were the Prayer Books of 1549 and 1552? | The first could be read in a Catholic way, and the second could not | The second could be read in a Catholic way, and the first could not | They were the same in every word, though the second was printed in Latin | They were both Lutheran, and each had been written by Bucer in Germany
+How secure was the Protestant Church when Edward died? | Strong in law, but dependent on the ruler and weakly rooted in most areas | Strong in every parish, and so nothing the next ruler did could change it | Weak in law, since Parliament had refused to agree to any of the changes | Weak in London, but strong in the north and the west, where it had begun
+## w-green
+O4 | changes seen in parish churches between 1547 and 1553. | Images removed; Walls whitewashed; Tables for altars; English services; Silver sold
+O4 | reasons for the Western Rebellion. | Prayer Book; Chantries; Sheep tax; Dislike of gentry; William Body
+O4 | differences between the Prayer Books of 1549 and 1552. | Words at communion; Altars and tables; Robes; Prayers for the dead; Kneeling explained
+O6 | people who shaped religious change under Edward VI. | Edward; Somerset; Northumberland; Cranmer; Ridley; Hooper; Bucer
+## w-amber
+P10 | Explain why religious change was cautious in the years 1547 to 1549. | Emperor; Fear of unrest; Child king; Conservative bishops; Scotland
+P10 | Explain why the closing of the chantries was unpopular. | Prayers for dead; Schools; Gifts of ancestors; Money to Crown
+P10 | Explain why a second Prayer Book was thought necessary. | Bucer; Gardiner's reading of the first; Hooper; Edward; Northumberland
+P10 | Explain why the Western Rebellion failed. | Exeter; Local aims; Foreign troops; No noble leaders
+## w-red
+E25 | England had become a Protestant country by the time of Edward VI's death. | For: Prayer Books, 42 Articles, no altars, London; Against: 1549, wills, quick return of Mass; Judgement: Protestant in law and in appearance, but not yet in the belief of most parishes
+V30 | the reaction to the Prayer Book of 1549. ~ From the demands of the western rebels, 1549 (adapted). "We will not receive the new service because it is but like a Christmas game. We will have our old service of Mass and processions in Latin as it was before." ~ From Archbishop Cranmer's answer to the rebels, 1549 (adapted). "Had you rather be like magpies or parrots, that be taught to speak and yet understand not one word, than be true Christian men that pray to God in faith?" ~ From the diary of a cloth merchant in Exeter, July 1549. "We are down to bread of bran. Half the city loves the old Mass as well as they do outside, but nobody here would open a gate to men who might burn his shop." | A: public demands probably drafted by priests; clear on worship, silent on other grievances; B: official scorn from the author of the book; shows aims of reform and distance from the people; C: private and close; shows that belief and loyalty to property could differ; Judge each
+## practice
+O4 | actions taken by Somerset's government on religion. | Injunctions; Homilies; Chantries Act; Six Articles repealed; Prayer Book
+O4 | actions taken by Northumberland's government on religion. | Altars; New bishops; Ordinal; Prayer Book of 1552; 42 Articles
+O4 | reasons why the Crown gained from religious change under Edward. | Chantry lands; Church silver; Bishops' lands; Support of nobles
+O4 | demands made by the western rebels about religion. | Latin Mass; Six Articles; Images; Bread only for people; Pole recalled
+O6 | beliefs of the reformers that shaped the new services. | Faith alone; Bible in English; No sacrifice in the Mass; No purgatory; Married clergy; Plain churches
+O6 | stages in the attack on the Mass. | Communion in both kinds; English prayers in 1548; Prayer Book, 1549; Altars, 1550; Prayer Book, 1552; Articles, 1553
+O6 | groups that supported religious change under Edward VI. | London tradesmen; Printers; University scholars; Foreign refugees; Some gentry; New bishops
+P10 | Explain why Archbishop Cranmer was so important under Edward VI. | Prayer Books; Homilies; Foreign scholars; Articles; Caution
+P10 | Explain why conservative bishops could not stop the changes. | Removed or in prison; Royal supremacy; Obedience; Council
+P10 | Explain why religious change became more radical after 1549. | Fall of Somerset; Edward older; Hooper and Ridley; Bucer; Gains for Crown
+P10 | Explain why most parishes obeyed the new orders. | Inspections; Fines; Obedience to king; Fear after 1549
+E25 | Religious change under Edward VI was driven by greed. | For: chantries, silver, bishops' lands; Against: Cranmer, Edward, beliefs; Judgement
+E25 | Somerset was a cautious reformer in religion. | For: 1549 book, Emperor; Against: chantries, images, end of heresy laws; Judgement
+E25 | Edward VI himself played only a small part in the changes to the Church. | For: age, Council; Against: his views, pressure on Mary, choice of preachers; Judgement
+E25 | The Western Rebellion shows that most people rejected Protestant ideas. | For: demands, size; Against: one region, other causes, other counties quiet; Judgement
+E25 | Foreign reformers had more influence than Cranmer on the English Church. | For: Bucer, Martyr, refugees; Against: Cranmer wrote, invited and decided; Judgement
+E25 | The changes made under Edward VI went further than those made under Henry VIII. | Edward: Mass, belief, look of churches; Henry: Pope, monasteries; Judgement
+E25 | Northumberland, and not Somerset, made England Protestant. | Northumberland: 1552, altars, articles; Somerset: chantries, freedom of print, first book; Judgement
+V30 | the removal of altars and images. ~ From the accounts of churchwardens in a Devon village, 1550. "Paid to William for taking down the altar and carrying the stones, 20 pence. Paid for lime to whiten the wall where Saint George was." ~ From a letter by Bishop Hooper to a friend in Zurich, 1550 (adapted). "The altars are here in many churches changed into tables. The greater number of the people are so fearful of losing their goods that they care little for either side." ~ From a narrative by a Yorkshire priest, written in the reign of Mary I (adapted). "All these abominable changes came first from the south. In the north the ceremonies were kept as long as men dared." | A: routine and exact; proves obedience, not approval; B: informed and honest in a private letter; eager reformer; C: strong regional detail; hostile, and safe to write only under Mary; Judge each
+V30 | the closing of the chantries. ~ From the Chantries Act, 1547 (adapted). "A great part of the superstition in Christian religion has been brought into the minds of men by the devising of vain opinions of purgatory and Masses for the dead." ~ From a petition by the townsmen of a Midland market town, 1548. "Our chantry priest taught thirty boys. We ask that his wages be left, for we have no other master, and the nearest school is a day's walk." ~ From a letter by an officer of the Court of Augmentations, 1549. "The lands sold before the ink was dry. My lord wants the money for the garrisons by Easter, and asks nothing about schools." | A: legal and official; shows Protestant reasons and hides the need for money; B: local and practical; asks for a favour, but such losses were real; C: insider's view of war needs; private and frank; Judge each

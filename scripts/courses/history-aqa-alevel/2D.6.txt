@@ -1,0 +1,68 @@
+# The Church of England, 1558-c1570
+## green
+@history-ocr-alevel/Y107.1.green 1-3,6,7,9,12,15
+@history-edexcel-alevel/1B.2.green 19
+In which month and year did Elizabeth become queen? | November 1558 | July 1553 | January 1547 | February 1570
+How often did most people have to attend church under the law of 1559? | Every Sunday and holy day | Once a month | Only at Easter | Every morning
+Who wrote the "Apology of the Church of England" in 1562? | John Jewel | John Foxe | John Knox | Edmund Bonner
+What were the "Advertisements" of 1566? | Archbishop Parker's rules on clergy dress and services | Posters that asked people to join the army in Scotland | Attacks on the queen that were printed by Catholic exiles | Notices of the prices that churches could charge for burials
+Which Pope issued the bull against Elizabeth in 1570? | Pius V | Paul IV | Clement VII | Gregory XIII
+Which Cambridge professor called for a Church without bishops in 1570? | Thomas Cartwright | John Whitgift | Matthew Parker | William Cecil
+Where was the English college for priests founded in 1568? | Douai | Geneva | Rome | Dublin
+What was the surplice? | A white robe worn by clergy | A silver cup used at communion | A tax paid by the bishops | A table that replaced the altar
+In which cathedral did the northern rebels hold a Mass in 1569? | Durham | Canterbury | Exeter | Winchester
+Who fled to England from Scotland in May 1568? | Mary, Queen of Scots | James VI of Scotland | John Knox | The Earl of Moray
+What were "church papists"? | Catholics who went to the parish church to obey the law | Protestants who wished to bring back the monasteries | Bishops who had been chosen by the Pope and not the queen | Priests who were trained abroad and came back in secret
+## amber
+@history-ocr-alevel/Y107.1.amber 1,3,5-11,16
+@history-edexcel-alevel/1B.2.amber 18
+Why was Elizabeth called Supreme Governor and not Supreme Head? | Many on both sides disliked the idea of a woman as Head of the Church | Parliament had given the title of Supreme Head to Archbishop Parker | The Pope had agreed to share his power with her if she changed the title | She wished to show that she would leave all Church matters to Philip II
+How did the communion words of 1559 try to include everyone? | They joined the words of the 1549 and 1552 books together | They left out all of the words from the books of 1549 and 1552 | They were spoken in Latin, so that nobody could object to them | They were chosen freely by the people of each separate parish
+Why did Elizabeth quarrel with some Protestants over the cross in her chapel? | They saw it as an idol, but she would not remove it for long | They wanted it to be larger, but she thought the cost too high | They had stolen it, but she refused to have them put on trial | They had bought it in Rome, but she would not have it in her palace
+Why was the convocation of 1563 important? | It agreed the articles of belief, and rejected further reform by a single vote | It agreed to return to Rome, and sent a message to the Pope by a single vote | It chose the queen's husband, and rejected the Archduke Charles by a single vote | It chose the first archbishop, and rejected Matthew Parker by a single vote
+Why did the return of the Marian exiles matter? | Some became bishops, and many wanted a Church more like that of Geneva | Some became monks, and many wanted the abbeys to be opened once again | Some led an army, and many wanted John Knox to rule England as its king | Some were burned, and many wanted to leave the country as soon as possible
+Why did the northern earls rebel in 1569? | They had lost power in the region and wanted the old religion back | They had lost their faith and wanted a Church without any bishops | They had been promised the throne by the Pope and the King of France | They had been refused permission to sail to the New World for trade
+Why did Philip II not act against Elizabeth in the 1560s? | He needed English friendship against France and feared Mary, Queen of Scots | He had become a Protestant and wished to marry her for the second time | He had no ships or soldiers and depended on her for loans of money | He had been ordered by the Pope to treat her as a loyal Catholic ruler
+Why was the settlement enforced slowly in many places? | It relied on local gentry and clergy, some of whom kept to the old ways | It relied on Spanish officials, who could not speak English well enough | It relied on the northern earls, who had been given charge of all the bishops | It relied on the Pope's agents, who had been allowed to stay until the year 1570
+Why did the Pope's bull come at a bad time for the northern rebels? | It was issued in February 1570, after the rebellion had been crushed | It was issued in November 1558, before the queen had been crowned | It told them to obey the queen, just as they were about to march | It named the Earl of Leicester as king, and the rebels hated him
+## red
+@history-ocr-alevel/Y107.1.red 3-6,10
+Was the Church of 1559 really a "middle way"? | Its beliefs were Protestant, but its bishops and its look were traditional | Its beliefs were Catholic, but its bishops had all been chosen by Geneva | It was fully Catholic, since the Pope was still named in all of its prayers | It was fully Puritan, since it had no bishops, robes, music or set prayers
+How secure was the Church of England by 1570? | It had outlasted its first tests, but it had critics on both of its sides | It had been destroyed by the northern earls and had to be built again | It had won over every Catholic and Puritan, and no critics were left | It had returned to Rome in all but name, though the queen denied it
+Which best explains the survival of the settlement in its first ten years? | The queen's refusal to change it, and the lack of foreign attack | The strong support of the Pope, and the help of the King of Spain | The burning of all of its critics, and the closing of the universities | The use of a large army, and the arrest of all of the Catholic gentry
+What does the Northern Rebellion suggest about Catholic opinion? | Old loyalties were strong in the north, but few would fight the queen for them | Old loyalties had vanished in the north, and the rebels were all Protestants | All Catholics in England were ready to fight, but they lacked any weapons | All Catholics in England had welcomed the settlement, except the two earls
+How far had the Church changed between 1529 and 1570? | Rome, monasteries and the Mass had gone, but bishops and parishes remained | Bishops and parishes had gone, but Rome, monasteries and the Mass remained | Nothing had changed, since each ruler had undone the work of the one before | Everything had changed, and there was no link at all with the Church of 1529
+## w-green
+@history-aqa-alevel/1C.3.practice 4
+O4 | reasons why Puritans were unhappy with the settlement. | Robes; Bishops; Kneeling; Signs of the cross; Lack of preaching
+O4 | events that made the Catholic question more serious between 1568 and 1570. | Mary's flight; Douai; Northern Rebellion; Papal bull
+O6 | people who helped to shape the Elizabethan Church. | Elizabeth; Cecil; Parker; Jewel; Grindal; Foxe
+## w-amber
+@history-aqa-alevel/1C.3.w-amber 4
+P10 | Explain why there was so little Catholic resistance before 1568. | Low fines; Church papists; Pope silent; Philip; No leader
+P10 | Explain why the dress of the clergy caused such a bitter quarrel. | Symbol of Rome; Queen's order; Parker; London ministers; Who decides?
+P10 | Explain why the Northern Rebellion broke out in 1569. | Religion; Loss of power; Mary; Norfolk marriage plan; Durham changes
+## w-red
+E25 | The Elizabethan religious settlement was firmly established by 1570. | For: articles, bishops, outward obedience, rebellion crushed; Against: Puritans, church papists, bull, few preachers; Judgement: safe in law and habit, but not yet in the hearts of many of its people
+V30 | the religious settlement of 1559. ~ From the Act of Uniformity, 1559 (adapted). "All persons shall diligently and faithfully resort to their parish church upon every Sunday and holy day, upon pain that every person so offending shall forfeit for every such offence twelve pence." ~ From a letter by John Jewel to a friend in Zurich, 1559 (adapted). "The slow-paced horses hold back the chariot. That little silver cross, of ill-omened origin, still has its place in the queen's chapel." ~ From a speech by a bishop in the House of Lords, March 1559. "She may feed her flock with bread, my lords, but not with doctrine. No woman was ever given the keys of heaven, and no Parliament can give them." | A: law; shows aims and penalty; not proof that it was enforced; B: private letter from a future bishop; shows Protestant impatience; hopes still high; C: Catholic view with courage; shows where opposition was strongest; Judge each
+## practice
+O4 | terms of the Act of Supremacy of 1559. | Supreme Governor; Oath for clergy and officials; Papal power ended; Commissions to enforce
+O4 | rules set out in the Royal Injunctions of 1559. | Licensed preachers; Clergy marriage approved; Dress; English Bible; No pilgrimages
+O4 | results of the Northern Rebellion. | Hundreds hanged; Earls fled; Council of the North rebuilt; Percy power broken
+O4 | actions taken by Archbishop Parker. | Bishops' Bible; Advertisements; Articles; Visits; Search for old books
+O6 | stages in the making of the settlement. | Early proclamation; First bills fail; Easter debate; Supremacy; Uniformity, three votes; Injunctions; Visitation
+O6 | difficulties in enforcing the settlement in the parishes. | Few good clergy; Hidden images; Slow gentry; Low pay; Distance; Weak fines
+O6 | reasons why foreign powers mattered to the English Church. | Philip's friendship; France and Scotland; Geneva; Council of Trent; Pope's bull; Netherlands revolt
+P10 | Explain why the Catholic bishops opposed the settlement. | Papal power; Mass; Woman as governor; Oaths under Mary
+P10 | Explain why Elizabeth refused to make further changes after 1559. | Unity; Foreign powers; Own taste; Authority; Fear of disorder
+P10 | Explain why the flight of Mary, Queen of Scots to England worried the government. | Catholic heir; Plots; France; Norfolk; Pope
+P10 | Explain why the Northern Rebellion failed. | Few recruits; No foreign help; Mary moved south; Loyal nobles; Winter
+E25 | The settlement of 1559 was what Elizabeth had wanted. | For: Lords were the obstacle, later refusals; Against: early bill failed, exiles, delay; Judgement
+E25 | Puritans were a greater problem than Catholics for the Church in the years 1559 to 1570. | Puritans: dress, 1563, Cartwright; Catholics: 1569, bull; Judgement
+E25 | The Northern Rebellion was mainly about religion. | For: Mass at Durham, banner; Against: loss of office, Norfolk, Mary; Judgement
+E25 | Elizabeth's government treated Catholics gently until 1570. | For: fines low, no executions for faith; Against: bishops in prison, act of 1563, 1569 hangings; Judgement
+E25 | By 1570 England was a Protestant country. | For: law, services, universities, London; Against: north, church papists, few preachers; Judgement
+E25 | Of all the Tudor rulers, Elizabeth did most to shape the Church of England by 1570. | Elizabeth: lasting settlement; Henry: supremacy; Edward: Prayer Book; Judgement
+E25 | The English Reformation in the years 1529 to 1570 was imposed on an unwilling people. | For: 1536, 1549, 1569, return of Mass; Against: London, martyrs, gains, obedience; Judgement
+V30 | the threat from Catholics by 1570. ~ From the Pope's bull, February 1570 (adapted). "Elizabeth, the pretended queen of England and the servant of crime. We command all her nobles and subjects that they do not dare obey her orders and laws." ~ From the proclamation of the northern earls, November 1569 (adapted). "Evil disposed persons about the Queen's Majesty have overthrown in this realm the true and Catholic religion. We are forced to redress it ourselves." ~ From a letter by a Catholic gentleman in Hampshire, summer 1570. "They have nailed a paper to the bishop's gate that makes me choose between my soul and my neck. I have served her well, and nobody in Rome asked me." | A: official papal view; shows what Rome wanted, but poor grasp of English conditions; B: public appeal, blames advisers and hides own grievances; C: private; shows divided loyalty of most; one man; Judge each
+V30 | the quarrel over clergy dress. ~ From Archbishop Parker's letter to Cecil, 1566 (adapted). "I have the queen's order, and yet I am left to stand alone. Some of the best preachers are the most stubborn." ~ From a pamphlet by London ministers, 1566. "These are the clothes of the Mass priest. If the wolf has worn a coat, will the lamb trust the man who puts it on?" ~ From the notebook of a London churchwarden, Palm Sunday 1566. "No sermon again. The minister would not wear the white robe, so we had no communion. The women shouted at the officer, and the old men went home content." | A: private complaint by the man in charge; shows lack of open support from the queen; B: printed to persuade; clear on why symbols mattered; London only; C: close to events; shows effects and a mixed reaction; Judge each

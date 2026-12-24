@@ -1,0 +1,62 @@
+# The restoration of papal authority, 1553-58
+## green
+@history-ocr-alevel/EQ.2.green 6-8,13,14,17,19,20
+@history-ocr-alevel/EQ.1.green 5,6,15-19
+In which year did England return to the authority of the Pope? | 1554 | 1550 | 1557 | 1559
+Who was the first Protestant to be burned under Mary, in February 1555? | John Rogers | Thomas Cranmer | Nicholas Ridley | John Foxe
+Which Bishop of London was hated for his part in the burnings? | Edmund Bonner | Nicholas Ridley | Matthew Parker | John Hooper
+Which great abbey in London was opened again in 1556? | Westminster | Glastonbury | Fountains | Whitby
+Which Pope quarrelled with Philip II and with Pole after 1555? | Paul IV | Clement VII | Pius V | Leo X
+## amber
+@history-ocr-alevel/EQ.2.amber 2,3,15-20
+@history-ocr-alevel/EQ.1.amber 7-9,15
+@history-ocr-alevel/EQ.3.amber 13
+How did many parishes respond to the return of the Mass in 1553? | They restored it quickly, in some places before the law allowed it | They refused it, and rose in rebellion in nearly every county | They ignored it, since no orders reached them until the year 1558 | They held it in secret, since the Council had threatened to fine them
+What happened to priests who had married under Edward VI? | They lost their posts, though some could work elsewhere if they left their wives | They kept their posts, as the queen had promised never to separate a family | They were all burned as heretics during the first few months of the new reign | They were all sent to Rome to be trained again before returning to their homes
+Why did Cranmer's death harm the government? | He took back his earlier surrender and put his hand first into the fire | He escaped from his guards and preached to the people of London for a day | He accepted the Pope at the stake, and the crowd then turned against Pole | He named the queen as a heretic, and the Emperor then ended his support
+Why did Protestants go abroad under Mary? | They could worship freely in cities such as Geneva and Frankfurt | They had been ordered to leave by Cardinal Pole as soon as he landed | They hoped to join the armies of Philip and to fight against France | They had been offered land there by the Pope if they gave up their beliefs
+Why did Pole turn down help from the Jesuits? | He thought that order and good bishops had to come before preaching missions | He thought that the Jesuits were secret Protestants who had been sent by Geneva | He thought that England was already so Catholic that no more work was needed | He thought that the queen would dislike any priest who had been born in Spain
+How did Mary try to rebuild religious life? | She restored a few monasteries and gave back Church lands held by the Crown | She restored every monastery and forced the gentry to return all their lands | She closed the cathedrals and used their income to build new parish churches | She sent the bishops to live abroad and ruled the parishes through her Council
+Why was the death of Pole on the same day as Mary so important? | It removed both leaders of the Catholic Church at once | It proved that both had been poisoned by Protestants | It meant that Philip became Archbishop of Canterbury | It led the Pope to give up his claim to rule England
+## red
+@history-ocr-alevel/EQ.2.red 1,3,8,9
+@history-ocr-alevel/EQ.1.red 6
+@history-ocr-alevel/EQ.3.red 6
+Was Mary's Church backward-looking? | Partly, but its plans for training priests were ahead of much of Catholic Europe | Entirely, since it wished to end printing, preaching and schools in every town | Not at all, since it kept the Prayer Book and the wooden tables of Edward VI | Not at all, since it had given up the Mass and every one of the old ceremonies
+Which was the greatest obstacle to a lasting Catholic restoration? | Lack of time and of a Catholic heir | Lack of support from the Pope in 1554 | Lack of any Catholics in the north | Lack of a Latin version of the Mass
+Why did Parliament accept the return to Rome in 1554? | Owners of monastic land had been promised that they could keep it | Members had all been chosen by the Pope from lists drawn up by Pole | Members had been told that the queen would give up her own title | Owners of monastic land had already handed it back to the monks
+What does the geography of the burnings suggest? | Protestant belief and strict officials were found above all in the south-east | Protestant belief was equally strong in each of the counties of England | Catholic belief was strongest in London, Kent, Essex and parts of Sussex | Officials in the north were stricter than any of those near the capital
+## w-green
+@history-aqa-alevel/1C.3.w-green 3
+O4 | reasons why Protestants were burned under Mary. | Heresy laws; Queen's belief; Example to others; Danger to souls; Link with treason
+O4 | leading churchmen of Mary's reign. | Pole; Gardiner; Bonner; Tunstall
+O6 | problems that faced the restored Catholic Church. | Few priests; Lost land; Money; Paul IV; Protestants; Short time; No heir
+## w-amber
+P10 | Explain why Mary was able to restore the Mass so quickly. | Popular support; Legal claim; Parliament; Old priests; Hidden goods
+P10 | Explain why the return of monastic land was impossible. | Sold to powerful families; Parliament; Need for support; Pope's agreement
+P10 | Explain why the burnings failed to end Protestantism. | Courage; Secret groups; Exiles; Books; Short reign
+P10 | Explain why Pole's work had only limited results. | Money; Paul IV; Few priests; Time; Caution
+## w-red
+E25 | Mary I's attempt to restore Catholicism was a failure. | For: burnings, land, 1559 reversal; Against: popular Mass, better bishops, plans of 1555, early death; Judgement: it failed in the end because it was cut short, and not because it was rejected
+V30 | the burning of Protestants under Mary I. ~ From a letter by the Spanish ambassador to Philip, February 1555 (adapted). "Some of the onlookers wept, others prayed God to give him strength. I do not think it well that your Majesty should allow further executions unless the reasons are very strong." ~ From John Foxe's account of the deaths of Latimer and Ridley, 1563 (adapted). "Be of good comfort, Master Ridley, and play the man. We shall this day light such a candle, by God's grace, in England, as I trust shall never be put out." ~ From a letter by the Council to a bishop, 1555. "Their Majesties marvel that so many stubborn persons sent to you have been let go. You are to proceed, that God's glory may be better advanced." | A: Catholic ally, private and practical; strong on danger to the regime; one London crowd; B: Protestant, written to inspire, later than the event; words may be shaped; shows lasting effect; C: official pressure from the centre; shows that some bishops held back; Judge each
+## practice
+O4 | steps by which England returned to Rome. | Act of Repeal, 1553; Injunctions, 1554; Pole's arrival; Pardon, November 1554; Second repeal, 1555
+O4 | reasons why Wyatt rebelled in 1554. | Spanish marriage; Fear of foreigners; Protestant belief; Loss of office
+O4 | positive steps taken by the Church under Mary. | London Synod; Training colleges; Catechism; Visits by bishops; New monasteries
+O4 | actions of Protestants who opposed Mary's religious policy. | Exile; Secret meetings; Banned books; Martyrdom; Plots
+O6 | groups who were affected by the return of Catholicism. | Married priests; Protestants; Landowners; Churchwardens; Monks; Foreign refugees
+O6 | results of the burnings. | About 280 dead; Foxe's book; Sympathy; Leaders lost; Hatred of Bonner; Link with Spain
+O6 | reasons why Mary's marriage affected religion. | Hope of heir; Spanish influence; Wyatt; Pole delayed; Quarrel with Paul IV
+P10 | Explain why the return to Rome was delayed until November 1554. | Land; Marriage first; Emperor's advice; Pole kept away; Parliament
+P10 | Explain why ordinary people made up most of those who were burned. | Leaders fled; Informers; Strong beliefs; South-east; Local officials
+P10 | Explain why the quarrel with Paul IV was so damaging. | Pole's powers; Empty bishoprics; Queen's grief; War with Spain
+P10 | Explain why the lack of an heir mattered to the Catholic cause. | Elizabeth; False pregnancy; Time; Fear among officials
+E25 | The burnings were the main reason for the failure of Mary's religious policy. | For: sympathy, Foxe; Against: early death, land, Pope; Judgement
+E25 | Most English people welcomed the return of the Catholic Church in 1553 to 1554. | For: Mass restored early, 1553 rising; Against: London, Wyatt, land; Judgement
+E25 | Cardinal Pole was the right man to rebuild the English Church. | For: Synod, order, vision; Against: refused Jesuits, slow, quarrel with Pope; Judgement
+E25 | Wyatt's rebellion was caused by religion. | For: Kent, Protestant leaders; Against: stated aims, Spain, few demands on religion; Judgement
+E25 | Protestantism was a weak force in England by 1558. | For: leaders dead or abroad, few areas; Against: martyrs, exiles, secret churches, Elizabeth; Judgement
+E25 | Mary's Church would have succeeded if she had lived longer. | For: Synod, new bishops, parish support; Against: money, land, no heir; Judgement
+E25 | The Spanish marriage did great harm to the Catholic cause in England. | For: Wyatt, war, Calais; Against: Philip's help with Rome, wise advice; Judgement
+V30 | the return to Rome in 1554. ~ From Cardinal Pole's speech to Parliament, November 1554 (adapted). "My commission is not to pull down but to build, to reconcile and not to censure, to invite but without compulsion." ~ From the diary of a London undertaker, November 1554 (adapted). "The bells rang in every church, and there was singing of Te Deum, for the good news that this realm was joined again to the Church of Rome." ~ From a letter by a Norfolk landowner to his son, December 1554. "We knelt and were forgiven. I looked along the bench and saw no man there without an abbey field. We gave thanks for the pardon, and for the clause that followed it." | A: public promise, contrast with 1555; shows how careful Pole was about land; B: eyewitness, Catholic in sympathy; ordered celebrations; C: private and ironic; shows price paid for consent; Judge each
+V30 | the state of the parishes under Mary I. ~ From the accounts of churchwardens in Somerset, 1554. "Paid for a cross and two candlesticks. Received from Thomas, the image of our Lady that he had kept in his barn since King Edward's time." ~ From a report on visits to the parishes of Kent, 1557 (adapted). "There is no rood here. The altar is not yet of stone. Six persons do not come to church, and two will not look up at the raising of the bread." ~ From a letter by an English exile in Geneva, 1556. "I hear that the people run back to the Mass like dogs. Yet there are some in Essex who meet in a ship, and they are never without a preacher." | A: practical, suggests hidden loyalty; one parish; B: official and detailed; looks for faults in a Protestant county; C: second-hand and Protestant, but admits the Mass was popular; shows secret groups; Judge each

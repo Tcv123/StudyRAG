@@ -1,0 +1,65 @@
+# Change and reaction, 1536-47
+## green
+@history-aqa-alevel/1C.2.green 9,11,12
+@history-ocr-alevel/Y106.4.green 15-18
+@history-ocr-alevel/Y306.5.green 1,4,7,8,15,16
+Which statement of belief was issued in July 1536? | The Ten Articles | The Six Articles | The Forty-Two Articles | The Thirty-Nine Articles
+What was placed in every parish church after 1539? | The Great Bible | The Book of Common Prayer | A copy of Foxe's book | A portrait of the Pope
+Whose shrine at Canterbury was destroyed in 1538? | Thomas Becket's | Saint Cuthbert's | Edward the Confessor's | Saint Alban's
+Which reformer was burned with two others in July 1540? | Robert Barnes | Nicholas Ridley | Hugh Latimer | Miles Coverdale
+Which Protestant woman was burned in July 1546 after being tortured? | Anne Askew | Elizabeth Barton | Joan Bocher | Margaret Pole
+Which book of 1543 set out what people should believe? | The King's Book | The Bishops' Book | The Book of Homilies | The Black Book
+Who translated the first complete printed Bible in English, in 1535? | Miles Coverdale | Thomas More | John Foxe | Reginald Pole
+## amber
+@history-aqa-alevel/1C.2.amber 10-12,14
+@history-ocr-alevel/Y306.5.amber 3,4,8-11,17
+@history-ocr-alevel/Y106.4.amber 17
+What did the royal injunctions of 1538 order? | Parishes had to get an English Bible, and shrines were to be taken down | Parishes had to buy new images, and pilgrims were to be given free food | Priests had to marry within a year, and monks were to become soldiers | Priests had to teach in Latin, and English Bibles were to be handed in
+What did the Act of Six Articles do for conservatives? | It protected the Mass, private Masses, confession and unmarried clergy | It restored the Pope, the monasteries, pilgrimages and payments to Rome | It allowed Protestant preachers, married clergy and services in English | It removed Cranmer, Cromwell and all of the reformers from the Council
+Why did the king turn against further reform after 1538? | He disliked radical ideas and feared an attack by the Catholic powers | He had been persuaded by Cromwell that the Pope should be brought back | He had lost all interest in religion after the birth of Prince Edward | He wished to please the monks, whose houses he now planned to reopen
+What did the act of 1543 say about reading the Bible? | Most women and people of low rank could not read it | Every man, woman and child had to read it each day | Only monks and friars were allowed to own a copy | It could be read in Latin but not in any English version
+What was the Prebendaries' Plot of 1543? | An attempt by conservatives to have Cranmer charged with heresy | An attempt by reformers to have the Duke of Norfolk put to death | A plan by monks to take back their lands with the help of France | A plan by nobles to put Princess Mary on the throne of England
+What happened to monks and nuns after the dissolution? | Most got pensions or new posts, though nuns received very little | Most were executed, though the nuns were allowed to go abroad | All were sent to Rome at the king's expense and lived there | All were given farms of their own from the lands of their abbeys
+How did the Court of Augmentations use the Church's land? | It managed the land and sold much of it to nobles, gentry and merchants | It gave the land back to the families of those who had first granted it | It shared the land out equally between the poor people of each parish | It kept all of the land for the king and refused every offer to buy it
+Why does the education of Prince Edward matter? | He was taught by reformers, and this pointed to change after 1547 | He was taught by monks, and this pointed to a return to Rome | He was taught abroad, and he never learned to read any English | He was given no teacher, and he depended on what his sisters knew
+## red
+@history-aqa-alevel/1C.2.red 5
+@history-ocr-alevel/Y306.5.red 1,4,6,8
+@history-ocr-alevel/Y106.4.red 8,10
+How should religious policy in the years 1539 to 1547 be described? | A mixture, Catholic in most beliefs but without Pope or monasteries | A full return to Rome, with the Pope's power and the abbeys restored | A steady move towards Calvinism, with the Mass ended by the year 1543 | A period without any policy, since the king had left it all to Parliament
+What does the burning of three reformers and the hanging of three papal supporters on one day in 1540 suggest? | Henry meant to punish both sides and to define belief himself | Henry had become a Protestant and wished to destroy all Catholics | Henry had lost control of the courts to a group of foreign judges | Henry meant to show that people could now believe what they liked
+Which change of 1536 to 1547 was the hardest to reverse? | The sale of monastic land, which gave powerful families a stake in it | The Act of Six Articles, which had been written into every Bible | The loss of the shrine at Canterbury, which no builder could copy | The King's Book, which each new monarch had to swear to keep
+## w-green
+@history-aqa-alevel/1C.2.w-green 3
+O4 | Protestant changes made between 1536 and 1540. | English Bible; Fewer saints' days; Shrines destroyed; Ten Articles; Attack on images
+O4 | Catholic beliefs or customs protected by law in 1539. | Real presence; Unmarried clergy; Private Masses; Confession
+O6 | events of the Pilgrimage of Grace. | Louth; York taken; Pontefract; Doncaster talks; December agreement; Bigod's rising
+## w-amber
+@history-aqa-alevel/1C.2.w-amber 2
+P10 | Explain why the smaller monasteries were closed first. | Valor; Reports; Less powerful; Test of reaction; Money
+P10 | Explain why the Act of Six Articles was passed. | King's beliefs; Fear of invasion; Radicals; Norfolk and Gardiner; Unity
+P10 | Explain why the Protestant cause survived the 1540s. | Cranmer; Katherine Parr; Bible; Edward's tutors; Fall of Norfolk
+## w-red
+E25 | The Pilgrimage of Grace was a serious threat to Henry VIII and his religious changes. | For: 30,000 or more, nobles, York and Pontefract; Against: loyal to king, no march south, truce; Judgement: dangerous for two months, but the pilgrims' trust in the king disarmed them
+V30 | the dissolution of the monasteries. ~ From a letter by one of Cromwell's visitors, 1535 (adapted). "The abbot delights much in playing at dice and cards, and there was here such keeping of women that I marvel at it. The house is in decay." ~ From the examination of Robert Aske in the Tower, 1537 (adapted). "The abbeys in the north gave great alms to poor men and served God well. They were one of the beauties of this realm to all men and strangers passing through." ~ From a letter by a Yorkshire gentleman to his cousin, 1540. "I am sorry for the monks, who were good neighbours. I have bought the grange and the lower meadow. If I had not, another would have." | A: written to give Cromwell what he wanted; detail doubtful, but shows the method; B: prisoner facing death, but honest and informed; northern view; C: private and frank; shows how gain overcame regret; one buyer; Judge each
+## practice
+@history-aqa-alevel/1C.2.practice 3
+O4 | demands made in the Pontefract Articles. | Abbeys; Pope's spiritual power; Cromwell removed; Mary legitimate; Parliament in the north
+O4 | reasons why the king needed money from the Church. | War; Defences; Household; Fewer taxes; Rewards for supporters
+O4 | reformers who had influence between 1536 and 1547. | Cranmer; Cromwell; Latimer; Katherine Parr; Seymour
+O6 | official statements or books about belief between 1536 and 1547. | Ten Articles; Injunctions; Bishops' Book; Great Bible; Six Articles; King's Book
+O6 | effects of the end of the monasteries. | Land to gentry; Loss of alms; New dioceses; Books and buildings lost; Monks pensioned; Crown income
+O6 | reasons why religious policy changed direction so often. | King's mind; Factions; Foreign threat; Marriages; Fear of disorder; Cromwell's fall
+P10 | Explain why the Duke of Norfolk made promises to the pilgrims. | Too few men; Time; King's permission; Winter; Plan to divide them
+P10 | Explain why the English Bible was so important. | Reading; Preaching; Reformers' aim; King's image; Limits of 1543
+P10 | Explain why the larger monasteries were closed by 1540. | Rebellion; Pressure to surrender; War fears; Money; Loyalty to Rome
+P10 | Explain why Cranmer survived the attacks of his enemies. | King's trust; Loyalty; Caution; Useful skills
+E25 | The Pilgrimage of Grace was mainly a protest against the closing of monasteries. | For: Aske, articles, oath; Against: taxes, Uses, Cromwell, local quarrels; Judgement
+E25 | Money was the main reason for the dissolution of the monasteries. | For: Valor, sales, war; Against: reform, loyalty to Rome, reports; Judgement
+E25 | The Church of England was still Catholic in belief when Henry VIII died. | For: Six Articles, King's Book, Mass; Against: supremacy, Bible, no abbeys, shrines gone; Judgement
+E25 | Faction shaped religious policy in the years 1539 to 1547. | For: Cromwell's fall, plots against Cranmer and Parr; Against: king decided, foreign policy; Judgement
+E25 | Ordinary people had good reason to regret the changes of 1536 to 1547. | For: alms, shrines, holidays; Against: Mass stayed, English Bible, some land; Judgement
+E25 | Henry VIII never had a clear religious policy after 1534. | For: shifts, both sides burned; Against: supremacy, Mass, middle way; Judgement
+E25 | The dissolution changed England more than the break with Rome. | Dissolution: land, society, landscape; Break: law, sovereignty, opened the way; Judgement
+V30 | the Pilgrimage of Grace. ~ From the oath of the pilgrims, October 1536 (adapted). "You shall not enter into this our Pilgrimage of Grace for worldly gain, but only for the love that you bear to God's faith and the Church, and to the preservation of the king's person." ~ From the king's answer to the Lincolnshire rebels, October 1536 (adapted). "How presumptuous are you, the rude commons of one of the most brute and beastly shires of the whole realm, to find fault with your prince." ~ From the confession of a Cumberland farmer, 1537. "I was told that we should pay for every wedding and every christening, and for white bread. I know nothing of the Pope. I went because my neighbours went." | A: official aims by Aske; meant to unite and to look loyal; B: royal anger and propaganda; tells of attitude, not causes; C: ordinary voice with rumours; prisoner playing down guilt; Judge each
+V30 | religion in the last years of Henry VIII. ~ From Henry VIII's last speech to Parliament, December 1545 (adapted). "The most precious jewel, the word of God, is disputed, rhymed, sung and jangled in every alehouse and tavern." ~ From a note by a shepherd inside the cover of a book, 1546 (adapted). "I bought this book when the Testament was forbidden, that shepherds might not read it. I pray God amend that blindness." ~ From the accounts of the churchwardens of a parish in Devon, 1546. "Paid for a new cord for the bell, 5 pence. Paid for mending the silver cross, 14 pence. Paid for oil for the lamp." | A: the king's own view and wish for unity; public performance; B: rare voice of a poor reader; shows effect of 1543; one man; C: shows that old worship went on; says nothing of belief; Judge each
