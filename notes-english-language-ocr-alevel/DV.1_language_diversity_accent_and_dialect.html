@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR DV.1 — Language Diversity: Accent and Dialect</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>DV.1 Language Diversity: Accent and Dialect</h1>
+<p class="spec-ref">OCR A-level English Language (H470) &mdash; Component 01, Section B: a topical language issue</p>
+
+<p>Say <em>bath</em>, <em>scone</em> and <em>book</em> aloud. Somebody a hundred miles away would say at least one of them differently, and might smile. This page covers how English varies by <strong>region</strong>, why people <strong>change</strong> the way they speak, and why listeners <strong>judge</strong> them for it.</p>
+
+<h2>1. Accent and dialect</h2>
+
+<ul>
+    <li><strong>Accent</strong>: only <strong>pronunciation</strong>.</li>
+    <li><strong>Dialect</strong>: <strong>words</strong> and <strong>grammar</strong> too.</li>
+    <li><strong>Idiolect</strong>: one person's own mix.</li>
+    <li><strong>Sociolect</strong>: the variety of a social group.</li>
+</ul>
+
+<p><strong>Standard English</strong> is a dialect, the one with social power. <strong>RP</strong> is an accent. Everybody has an accent, including the people who think they don't.</p>
+
+<h2>2. Features to spot</h2>
+
+<table>
+    <tr><th>Level</th><th>Feature</th><th>Example</th></tr>
+    <tr><td>Sounds</td><td><strong>glottal stop</strong></td><td><em>bu'er</em></td></tr>
+    <tr><td>Sounds</td><td><strong>h-dropping</strong></td><td><em>'ouse</em></td></tr>
+    <tr><td>Sounds</td><td><strong>th-fronting</strong></td><td><em>fink, bruvver</em></td></tr>
+    <tr><td>Sounds</td><td>short vowel in <em>bath</em></td><td>much of the north and Midlands</td></tr>
+    <tr><td>Sounds</td><td><strong>rhotic</strong> /r/</td><td>much of Scotland and Ireland, parts of the south-west</td></tr>
+    <tr><td>Words</td><td>local terms</td><td><em>ginnel, bairn, cwtch, scran</em></td></tr>
+    <tr><td>Grammar</td><td>non-standard verbs</td><td><em>we was, I were, I done it</em></td></tr>
+    <tr><td>Grammar</td><td><strong>multiple negation</strong></td><td><em>I never did nothing</em></td></tr>
+    <tr><td>Grammar</td><td>plural <em>you</em></td><td><em>youse</em></td></tr>
+</table>
+
+<p>These patterns have <strong>rules</strong>. They are not failed attempts at standard English.</p>
+
+<h2>3. Key studies</h2>
+
+<ul>
+    <li><strong>Labov, Martha's Vineyard</strong> (1963): some islanders, above all fishermen, moved their vowels <strong>away</strong> from the mainland's. Those who felt most loyal to the island did it most. Accent can say <em>I belong here</em>.</li>
+    <li><strong>Labov, New York</strong> (1966): staff in a more expensive shop pronounced more /r/ in <em>fourth floor</em>. Accent follows <strong>prestige</strong>.</li>
+    <li><strong>Giles, matched guise</strong> (1970s): one actor, several accents. RP was rated higher for intelligence. Regional accents often scored better for warmth and could be more <strong>persuasive</strong>.</li>
+    <li><strong>Kerswill, Milton Keynes</strong> (1990s): children in a new town made a new shared accent, different from their parents' accents.</li>
+</ul>
+
+<h2>4. Changing how we speak</h2>
+
+<p><strong>Giles's accommodation theory</strong>:</p>
+
+<ul>
+    <li><strong>Convergence</strong>: moving closer. <strong>Upward</strong> is towards prestige, <strong>downward</strong> away from it.</li>
+    <li><strong>Divergence</strong>: moving apart, to stress a difference.</li>
+</ul>
+
+<h2>5. Levelling and new varieties</h2>
+
+<p><strong>Dialect levelling</strong> means that local differences shrink as people travel, move house and mix. But new varieties also grow. <strong>Multicultural London English</strong> took shape in diverse parts of London, and features such as <em>man</em> as a pronoun have now been heard in other cities.</p>
+
+<div class="exam-tip">Do not guess a speaker's town from one feature. Glottal stops are everywhere. Say what the feature <strong>does</strong> in this conversation.</div>
+
+<div class="answer">
+    <p>Nobody in the Liverpool conversation is trying to sound like anything, and that is the point of it. "Youse" does a job that standard English cannot do since it lost <em>thou</em>: it separates one <em>you</em> from many. "Me mam's made a scran" packs three local features into five words, and none of them needs explaining to the listener, which is a small proof of <strong>solidarity</strong>. The most Liverpool thing in the extract may be a matter of syntax. "She'd love that her" puts the pronoun at the end, where it works like a finger pointing with affection. An outsider with a word list would catch "la" and "scran" and miss that. The dialect here is not decoration on top of the message. A says "bring her", B laughs, and the plan has grown to include somebody's mother. The variety is the sound that friendship makes when it is not thinking about itself.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between accent and dialect with an example of each?</li>
+    <li>Can you say what Labov found on Martha's Vineyard and why it matters?</li>
+    <li>Can you describe an example of upward convergence from your own life?</li>
+    <li>Can you give evidence for and against the view that dialects are dying?</li>
+</ul>
+
+</div>
+</body>
+</html>

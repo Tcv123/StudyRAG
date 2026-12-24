@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel CH.3 — Language Change: Why Language Changes</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CH.3 Language Change: Why Language Changes</h1>
+<p class="spec-ref">Edexcel A-level English Language (9EN0) &mdash; Paper 1, Section B: variation over time</p>
+
+<p>You know <strong>what</strong> has changed. This page is about <strong>why</strong> it changed, and how a change gets from one person's mouth to everybody's.</p>
+
+<h2>1. Two kinds of cause</h2>
+
+<ul>
+    <li><strong>Internal</strong> (inside the language): <strong>ease of articulation</strong> (<em>gonna</em>), <strong>analogy</strong> (<em>holp</em> became <em>helped</em>), chains of sounds that push and pull each other.</li>
+    <li><strong>External</strong> (outside): technology, migration, trade, war, fashion, social values, education.</li>
+</ul>
+
+<p>Most changes need both. The language makes a change <strong>possible</strong>. People make it <strong>happen</strong>.</p>
+
+<h2>2. Theories</h2>
+
+<table>
+    <tr><th>Theory</th><th>Name</th><th>Idea</th><th>A limit</th></tr>
+    <tr><td><strong>Functional</strong></td><td>Halliday</td><td>language changes as our <strong>needs</strong> change</td><td>weak on sounds and grammar</td></tr>
+    <tr><td><strong>Random fluctuation</strong></td><td>Hockett (1958)</td><td><strong>chance</strong> errors spread</td><td>many changes have clear patterns</td></tr>
+    <tr><td><strong>Substratum</strong></td><td>contact studies</td><td>people carry features of one language into another</td><td>needs a history of contact</td></tr>
+    <tr><td><strong>Lexical gap</strong></td><td>several linguists</td><td>a word appears where one is <strong>missing</strong></td><td>many new words had rivals</td></tr>
+</table>
+
+<h2>3. How change spreads</h2>
+
+<ul>
+    <li><strong>Wave model</strong> (Bailey, 1973): like ripples from a stone. The further you are from the centre, in miles or in social distance, the weaker the effect.</li>
+    <li><strong>S-curve</strong> (Chen, 1968 and 1972): slow, then fast, then slow again.</li>
+    <li><strong>Aitchison</strong>: <strong>potential</strong>, <strong>implementation</strong>, <strong>diffusion</strong>. A form becomes possible, somebody uses it, it spreads.</li>
+    <li><strong>Labov</strong>: <strong>change from above</strong> is conscious and aims at prestige. <strong>Change from below</strong> happens without people noticing.</li>
+</ul>
+
+<p>The internet can make the wave <strong>jump</strong>. A word can go from one bedroom to five continents by lunchtime.</p>
+
+<h2>4. How do we know that it is changing?</h2>
+
+<ul>
+    <li><strong>Real time</strong>: compare data from different <strong>dates</strong>.</li>
+    <li><strong>Apparent time</strong>: compare people of different <strong>ages</strong> today. Watch out for <strong>age-grading</strong>: some forms are dropped as people grow up.</li>
+    <li><strong>Corpora</strong>: huge searchable collections of real language.</li>
+</ul>
+
+<h2>5. Progress or decay?</h2>
+
+<p>Neither. <strong>Aitchison</strong> argues that languages keep meeting their users' needs. <strong>Crystal</strong> compares change with the tide: it is not better or worse, it simply moves.</p>
+
+<div class="exam-tip">Do not drop theories into an essay like stickers. Start from a feature in the <strong>text</strong>, then use a theory to explain it.</div>
+
+<div class="answer">
+    <p>A pizza, a fish and three dates: the writer of this small history has drawn an <strong>S-curve</strong> without mentioning one. In 1974 the change is at the bottom of the curve, where a new word is so rare that it is taken for a mistake or for the name of something in batter. "There were three pizza restaurants" is the steep part. By 2014 the word has arrived so completely that children do not know it ever came from anywhere. That is how a <strong>borrowing</strong> ends, not with acceptance but with forgetting. The causes are all <strong>external</strong>. People travelled, tastes changed, someone opened a restaurant. Nobody in the town decided to adopt an Italian noun. They wanted their tea. <strong>Functional theory</strong> would say that the word came because the thing did, and here that is enough. But the telling detail belongs to the mother. She used the word twenty years too early and got a fish. Every change needs a person like that, who is wrong until everybody else catches up.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give an internal and an external cause of change?</li>
+    <li>Can you draw the S-curve and label its three parts with an example?</li>
+    <li>Can you explain the wave model and say what the internet does to it?</li>
+    <li>Can you explain why age-grading makes apparent-time evidence risky?</li>
+</ul>
+
+</div>
+</body>
+</html>

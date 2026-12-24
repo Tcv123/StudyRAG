@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel DV.3 — Language Diversity: Language and Gender</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>DV.3 Language Diversity: Language and Gender</h1>
+<p class="spec-ref">Edexcel A-level English Language (9EN0) &mdash; Paper 3: language and gender identity</p>
+
+<p>People have strong opinions about how <strong>women</strong> and <strong>men</strong> talk. Research has been more careful than the opinions, and has changed its mind more than once. This page follows the main approaches, the studies, and the way that language <strong>represents</strong> gender.</p>
+
+<h2>1. Four approaches</h2>
+
+<table>
+    <tr><th>Approach</th><th>Key name</th><th>Main claim</th><th>A problem</th></tr>
+    <tr><td><strong>Deficit</strong></td><td>Lakoff (1975)</td><td>women's language is weaker and shows less confidence</td><td>treats men's talk as the norm</td></tr>
+    <tr><td><strong>Dominance</strong></td><td>Zimmerman and West, Fishman, Spender</td><td>men control talk because they have <strong>power</strong></td><td>not all men have power in all settings</td></tr>
+    <tr><td><strong>Difference</strong></td><td>Tannen (1990)</td><td>girls and boys grow up in different <strong>subcultures</strong></td><td>can turn inequality into a misunderstanding</td></tr>
+    <tr><td><strong>Diversity / dynamic</strong></td><td>Cameron, Butler, Eckert</td><td>gender is varied and <strong>performed</strong> in context</td><td>harder to sum up in a headline</td></tr>
+</table>
+
+<h2>2. Lakoff's features</h2>
+
+<p><strong>Hedges</strong> (<em>sort of</em>), <strong>tag questions</strong> (<em>isn't it?</em>), <strong>empty adjectives</strong> (<em>divine</em>), <strong>super-polite forms</strong>, <strong>intensifiers</strong> (<em>so</em>), apologies, precise colour words.</p>
+
+<p>Lakoff relied mainly on her own <strong>observation</strong>. But she started a debate that is still going.</p>
+
+<p><strong>O'Barr and Atkins</strong> (1980) studied American courts. The same features appeared in witnesses with <strong>low status</strong>, of any gender. They renamed them <strong>powerless language</strong>.</p>
+
+<h2>3. Who interrupts, who keeps talk going?</h2>
+
+<ul>
+    <li><strong>Zimmerman and West</strong> (1975): in a small set of mixed conversations, men made nearly all the interruptions (46 out of 48).</li>
+    <li><strong>Beattie</strong> replied that one chatty man could change the figures, and that interrupting may show <strong>interest</strong>.</li>
+    <li><strong>Fishman</strong> (1978 to 1983): in recordings of three couples, women asked more questions and did more of the work.</li>
+    <li><strong>Holmes</strong>: tag questions often <strong>support</strong> others.</li>
+    <li><strong>Coates</strong>: women friends <strong>overlap</strong> to build talk together.</li>
+</ul>
+
+<h2>4. Tannen's contrasts</h2>
+
+<p><strong>Status</strong> and support, <strong>independence</strong> and intimacy, <strong>advice</strong> and understanding, information and feelings, orders and proposals, conflict and compromise. In short: <strong>report talk</strong> and <strong>rapport talk</strong>.</p>
+
+<h2>5. Similar after all?</h2>
+
+<ul>
+    <li><strong>Cameron</strong> (2007): the "Mars and Venus" story is a <strong>myth</strong>. Variation inside each group is large.</li>
+    <li><strong>Hyde</strong> (2005): the <strong>gender similarities hypothesis</strong>.</li>
+    <li><strong>Mehl</strong> (2007): both groups averaged about 16,000 words a day.</li>
+</ul>
+
+<h2>6. How language represents gender</h2>
+
+<ul>
+    <li><strong>Marked terms</strong>: <em>lady doctor, male nurse</em></li>
+    <li><strong>Unequal pairs</strong>: <em>master/mistress, bachelor/spinster</em></li>
+    <li><strong>Semantic derogation</strong>: words for women tend to slide downhill</li>
+    <li><strong>Generic he</strong> and the rise of singular <strong>they</strong></li>
+    <li><strong>Neutral terms</strong>: <em>firefighter, chair, Ms, Mx</em></li>
+</ul>
+
+<div class="exam-tip">A transcript does not come with a theory attached. Before you write "because she is a woman", ask what else is true: her job, the topic, the relationship.</div>
+
+<div class="answer">
+    <p>It is tempting to read Pat and Lee as an illustration from a textbook. Pat raises the topic, supplies the reasons, adds a <strong>tag</strong> to pull Lee in, and gets "mm" and "right" in return. <strong>Fishman</strong> would recognise this at once as one person doing the work while the other lets it be done. When Lee finally produces more than a syllable it is an <strong>overlap</strong>, "he won't", that closes the subject. So Pat is the woman and Lee is the man. Except that the transcript does not say so. I have supplied it, and that tells me something about how these theories get used. What the data does show is <strong>unequal effort</strong>. Pat wants the fence mended and Lee does not want the phone call. The hedges, "I was thinking we might", may come less from gender than from thirty years of knowing how Lee takes a direct suggestion. And the last line, "ask him then", sounds like surrender but is a delegation. Pat has won the argument and also the job.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you match Lakoff, Tannen, Fishman and Cameron to an approach?</li>
+    <li>Can you explain why O'Barr and Atkins matter?</li>
+    <li>Can you give two functions of a tag question?</li>
+    <li>Can you find a marked term in today's news?</li>
+</ul>
+
+</div>
+</body>
+</html>

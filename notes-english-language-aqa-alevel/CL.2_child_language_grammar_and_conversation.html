@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA CL.2 — Child Language: Grammar and Conversation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CL.2 Child Language: Grammar and Conversation</h1>
+<p class="spec-ref">AQA A-level English Language (7702) &mdash; Paper 1, Section B: children’s language development</p>
+
+<p>At eighteen months: <em>daddy gone</em>. At three: <em>I goed to the shop and I didn't cry</em>. At four: <em>Teddy is a bit tired, I think</em>. This page follows children as they put words <strong>together</strong>, find the <strong>rules</strong>, and learn how to use talk to get on with other people.</p>
+
+<h2>1. Stages of grammar</h2>
+
+<table>
+    <tr><th>Stage</th><th>About when</th><th>Example</th></tr>
+    <tr><td><strong>Two-word</strong></td><td>18 to 24 months</td><td><em>mummy shoe, want ball</em></td></tr>
+    <tr><td><strong>Telegraphic</strong></td><td>2 to 3 years</td><td><em>me want biscuit, daddy going work</em></td></tr>
+    <tr><td><strong>Post-telegraphic</strong></td><td>from about 3</td><td><em>I want that one because it's bigger</em></td></tr>
+</table>
+
+<p>Two-word utterances usually keep adult <strong>word order</strong>. They show relations of meaning:</p>
+
+<ul>
+    <li><strong>agent + action</strong>: <em>daddy kick</em></li>
+    <li><strong>action + object</strong>: <em>want milk</em></li>
+    <li><strong>possessor + possession</strong>: <em>mummy shoe</em></li>
+    <li><strong>object + location</strong>: <em>ball table</em></li>
+</ul>
+
+<p>In the telegraphic stage the <strong>content words</strong> come first. Articles, auxiliaries and prepositions arrive later.</p>
+
+<h2>2. Endings: Brown and Berko</h2>
+
+<ul>
+    <li><strong>Roger Brown</strong> (1973) found that children pick up grammatical morphemes in a similar <strong>order</strong>. <em>-ing</em> comes early, then plural <em>-s</em>. The <em>-s</em> in <em>she runs</em> comes later.</li>
+    <li><strong>Jean Berko</strong> (1958) showed children a made-up creature, a <strong>wug</strong>. "Now there are two…" About three-quarters of the four- and five-year-olds said <em>wugs</em>. They had never heard the word. They had the <strong>rule</strong>.</li>
+</ul>
+
+<h2>3. Overgeneralisation</h2>
+
+<p><em>Goed, runned, mouses, foots.</em> The child has found a rule and is using it everywhere. These are <strong>virtuous errors</strong>.</p>
+
+<p>Often the line of learning is <strong>U-shaped</strong>: first <em>went</em> (learned whole), then <em>goed</em> (the rule), then <em>went</em> again (the exception).</p>
+
+<div class="exam-tip">Do not mix up <strong>overextension</strong> (one <em>word</em> for too many things) and <strong>overgeneralisation</strong> (one <em>rule</em> for too many words).</div>
+
+<h2>4. Negatives and questions</h2>
+
+<p><strong>Bellugi</strong> described steps in making negatives:</p>
+
+<ul>
+    <li><em>No</em> at the edge: <em>No sit.</em></li>
+    <li><em>No</em> or <em>don't</em> inside: <em>I no want it. He don't bite.</em></li>
+    <li>Adult-like forms: <em>He didn't. I won't.</em></li>
+</ul>
+
+<p>Questions begin with <strong>intonation</strong> (<em>Sit me?</em>). Then come question words without the auxiliary (<em>Where daddy going?</em>), and later the full form, with <strong>inversion</strong> (<em>Where is daddy going?</em>). <em>Why it's raining?</em> is a halfway house.</p>
+
+<h2>5. Talk with adults</h2>
+
+<p><strong>Child-directed speech</strong> often has a higher pitch, a slower pace, more repetition, lots of questions and simpler sentences.</p>
+
+<ul>
+    <li><strong>Expansion</strong>: <em>Egg gone.</em> "The egg's <strong>all</strong> gone."</li>
+    <li><strong>Recast</strong>: <em>He drawed it.</em> "He <strong>drew</strong> it, did he?"</li>
+    <li><strong>Scaffolding</strong> (Bruner): support that is taken away bit by bit.</li>
+</ul>
+
+<p>It seems to help. But in some communities adults do little of it, and the children still talk.</p>
+
+<h2>6. Learning to be a speaker</h2>
+
+<ul>
+    <li><strong>Turn-taking</strong> begins with peek-a-boo.</li>
+    <li><strong>Politeness</strong> is taught by routines: <em>What's the magic word?</em></li>
+    <li><strong>Play</strong> lets children try out voices and rules. <strong>Garvey</strong> studied how they say <em>let's pretend</em> and share out the roles.</li>
+    <li>By four, many children can <strong>hint</strong>, bargain and tease.</li>
+</ul>
+
+<div class="answer">
+    <p>Zac's grammar is nearly grown up, and his pragmatics may be ahead of his father's. He starts a request, stops, and goes back to put the condition first: "if I eat all my peas". That <strong>repair</strong> is not a stumble. He has seen that the offer should come before the demand. There is one small gap, "a ice cream", where the article has not yet learned to notice a vowel. His father answers with "we'll see", which in its words promises an open mind. Zac translates it: "that means <strong>no</strong>." A child who can say this has understood that meaning does not live in words alone, and he has <strong>evidence</strong>, an earlier <em>we'll see</em> from another speaker, reported exactly. The father repeats himself, pauses, and falls back on an <strong>imperative</strong>. When adults run out of argument, they still have power. Zac is four, and he has just explained <strong>implicature</strong>.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give the semantic relation in <em>daddy car</em>, <em>want juice</em> and <em>baby cry</em>?</li>
+    <li>Can you explain why <em>goed</em> is good news?</li>
+    <li>Can you put three negatives in order of development?</li>
+    <li>Can you name two ways in which adults help without correcting?</li>
+</ul>
+
+</div>
+</body>
+</html>

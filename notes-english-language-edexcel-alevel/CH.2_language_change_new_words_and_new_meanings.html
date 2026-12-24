@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel CH.2 — Language Change: New Words and New Meanings</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CH.2 Language Change: New Words and New Meanings</h1>
+<p class="spec-ref">Edexcel A-level English Language (9EN0) &mdash; Paper 1, Section B: variation over time</p>
+
+<p><em>Selfie</em> did not exist. Then it did, and your grandparents knew it. This page explains how English gets <strong>new words</strong>, how old words change their <strong>meanings</strong>, and what that tells us about the people who use them.</p>
+
+<h2>1. Making new words</h2>
+
+<table>
+    <tr><th>Process</th><th>How</th><th>Examples</th></tr>
+    <tr><td><strong>Compounding</strong></td><td>two whole words</td><td><em>laptop, food bank</em></td></tr>
+    <tr><td><strong>Blending</strong></td><td>parts of two words</td><td><em>brunch, hangry</em></td></tr>
+    <tr><td><strong>Affixation</strong></td><td>add a prefix or suffix</td><td><em>unfriend, rewrite</em></td></tr>
+    <tr><td><strong>Clipping</strong></td><td>cut it down</td><td><em>gym, flu, phone</em></td></tr>
+    <tr><td><strong>Acronym</strong></td><td>initials said as a word</td><td><em>NASA, laser</em></td></tr>
+    <tr><td><strong>Initialism</strong></td><td>initials said one by one</td><td><em>BBC, DIY</em></td></tr>
+    <tr><td><strong>Conversion</strong></td><td>change of word class</td><td><em>to text, a big ask</em></td></tr>
+    <tr><td><strong>Back-formation</strong></td><td>remove a supposed ending</td><td><em>edit</em> from <em>editor</em></td></tr>
+    <tr><td><strong>Eponym</strong></td><td>from a name</td><td><em>sandwich, cardigan</em></td></tr>
+    <tr><td><strong>Proprietary name</strong></td><td>from a brand</td><td><em>hoover, google</em></td></tr>
+    <tr><td><strong>Borrowing</strong></td><td>from another language</td><td><em>shampoo, emoji</em></td></tr>
+</table>
+
+<h2>2. Where borrowed words came from</h2>
+
+<ul>
+    <li><strong>Old Norse</strong>: <em>sky, egg, window</em></li>
+    <li><strong>French</strong> after 1066: <em>court, prince, beef</em></li>
+    <li><strong>Latin and Greek</strong> in the Renaissance: <em>species, crisis</em></li>
+    <li><strong>Trade and empire</strong>: <em>bungalow, pyjamas, ketchup</em></li>
+</ul>
+
+<p>Borrowings are <strong>evidence</strong> of contact, and of who had the power.</p>
+
+<h2>3. Changing meanings</h2>
+
+<table>
+    <tr><th>Change</th><th>What happens</th><th>Example</th></tr>
+    <tr><td><strong>Broadening</strong></td><td>wider</td><td><em>holiday</em>: holy day, then any day off</td></tr>
+    <tr><td><strong>Narrowing</strong></td><td>tighter</td><td><em>meat</em>: food, then flesh</td></tr>
+    <tr><td><strong>Amelioration</strong></td><td>better</td><td><em>nice</em>: foolish, then pleasant</td></tr>
+    <tr><td><strong>Pejoration</strong></td><td>worse</td><td><em>villain</em>: farm worker, then criminal</td></tr>
+    <tr><td><strong>Weakening</strong></td><td>loses force</td><td><em>awesome, terrible, literally</em></td></tr>
+    <tr><td><strong>Metaphor</strong></td><td>applied to something similar</td><td><em>mouse, cloud, ghost</em></td></tr>
+</table>
+
+<p>One word can go through several of these.</p>
+
+<h2>4. Is the first meaning the real one?</h2>
+
+<p>No. The idea that a word's oldest meaning is its true meaning is the <strong>etymological fallacy</strong>. If it were true, <em>nice</em> people would be ignorant, and <em>silly</em> people would be blessed.</p>
+
+<div class="exam-tip">Name the <strong>process</strong>, then go further: what does the new word say about the <strong>society</strong> that wanted it?</div>
+
+<div class="answer">
+    <p>The article does not define "situationship". It treats the word as if it were the person you have been warned about. It has "a clear parent" and "an unreliable one", and this little family tree is a tidy account of a <strong>blend</strong>, or of a stem that has borrowed the second half of its rival. Then the word itself starts to misbehave: "It will not commit to a definition." The verb "commit" is chosen with care, because it belongs to the very relationship that the word is refusing to describe. "That is the definition" closes the trap in four words. What the writer sees is that a <strong>neologism</strong> can fill a gap by naming the gap. Earlier generations no doubt had relationships that nobody could describe. They did not have a noun for it, so each person thought that it was happening only to them. "Everyone claims to hate" the word, the writer says, and yet it stays. People do not keep words because they like them. They keep them because the thing keeps happening.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name the process behind <em>vlog</em>, <em>to email</em>, <em>exam</em> and <em>cardigan</em>?</li>
+    <li>Can you give an example of each kind of semantic change?</li>
+    <li>Can you explain the etymological fallacy?</li>
+    <li>Can you choose one new word and say what it shows about its time?</li>
+</ul>
+
+</div>
+</body>
+</html>

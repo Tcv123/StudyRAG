@@ -91,9 +91,7 @@
 
   // Subjects that are visible at A-Level / AS but not yet ready — render
   // as locked "Coming soon" cards on the picker and on subject pages.
-  const comingSoonAlevel = [
-    'English Language',
-  ];
+  const comingSoonAlevel = [];
 
   // GCSE subjects that are listed but have no notes or diagnostics yet.
   // Live at GCSE: Maths, Physics, Biology, Chemistry, Combined Science, Geography,

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas LT.4 — Language Toolkit: Pragmatics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>LT.4 Language Toolkit: Pragmatics</h1>
+<p class="spec-ref">Eduqas A-level English Language (A700) &mdash; Components 1 and 2: language levels</p>
+
+<p>"It's cold in here," she said, looking at the window. Nobody in the room took that for a weather report. <strong>Pragmatics</strong> is the study of what people <strong>mean</strong> by what they say, in a real situation, with real people listening.</p>
+
+<p>It is the level that separates a good answer from a very good one, because it explains why the words alone are never the whole story.</p>
+
+<h2>1. Saying one thing, meaning another</h2>
+
+<ul>
+    <li>An <strong>implicature</strong> is a meaning that is suggested and not stated.</li>
+    <li>An <strong>inference</strong> is the listener's work in getting there.</li>
+    <li>A <strong>presupposition</strong> is something slipped in as already agreed. <em>When did you stop smoking?</em></li>
+    <li><strong>Deixis</strong> points at the situation: <em>here, now, this, you, tomorrow</em>.</li>
+    <li><strong>Shared knowledge</strong> is what a text trusts you to bring.</li>
+</ul>
+
+<h2>2. Speech acts: Austin and Searle</h2>
+
+<p>Words <strong>do</strong> things. We promise, warn, name, sack and marry with them.</p>
+
+<ul>
+    <li><strong>Locution</strong>: the words. <em>Is that my coat?</em></li>
+    <li><strong>Illocution</strong>: the intention. Take it off.</li>
+    <li><strong>Perlocution</strong>: the effect. The coat comes off.</li>
+</ul>
+
+<p>A <strong>performative</strong> does what it says: <em>I apologise. I name this ship.</em> An <strong>indirect</strong> speech act has the form of one act and the job of another: <em>Can you shut the door?</em></p>
+
+<h2>3. Grice's Cooperative Principle</h2>
+
+<p><strong>Paul Grice</strong> (1975) said that we expect each other to be helpful in conversation. He described four <strong>maxims</strong>.</p>
+
+<table>
+    <tr><th>Maxim</th><th>Give…</th><th>Flouted in…</th></tr>
+    <tr><td><strong>Quantity</strong></td><td>enough, and not too much</td><td><em>Is he nice?</em> "He's tall."</td></tr>
+    <tr><td><strong>Quality</strong></td><td>what you believe to be true</td><td>"Oh, <em>lovely</em> weather." (It is hailing)</td></tr>
+    <tr><td><strong>Relation</strong></td><td>what is relevant</td><td><em>Do you like it?</em> "What time is it?"</td></tr>
+    <tr><td><strong>Manner</strong></td><td>it clearly and in order</td><td>"Shall we get some I-C-E C-R-E-A-M?"</td></tr>
+</table>
+
+<ul>
+    <li><strong>Flouting</strong> is open. The listener is meant to notice and look for another meaning.</li>
+    <li><strong>Violating</strong> is secret. That is how lies work.</li>
+</ul>
+
+<h2>4. Politeness: Brown and Levinson</h2>
+
+<p>Everyone has <strong>face</strong>, a public self-image.</p>
+
+<ul>
+    <li><strong>Positive face</strong>: the wish to be liked.</li>
+    <li><strong>Negative face</strong>: the wish to be left free.</li>
+</ul>
+
+<p>Asking, refusing, correcting and complaining can all be <strong>face-threatening acts</strong>. We manage them in different ways:</p>
+
+<ul>
+    <li><strong>Bald, on record</strong>: "Move."</li>
+    <li><strong>Positive politeness</strong>: "Budge up, love, there's room for two."</li>
+    <li><strong>Negative politeness</strong>: "I'm so sorry, would you mind?"</li>
+    <li><strong>Off record</strong>: "Goodness, it's crowded."</li>
+</ul>
+
+<p><strong>Robin Lakoff</strong> put politeness into three rules: don't impose, give options, make the other person feel good. <strong>Leech</strong> added maxims such as tact and modesty, and pointed out that <strong>banter</strong> is rudeness that proves friendship.</p>
+
+<h2>5. Where the theories creak</h2>
+
+<ul>
+    <li>Grice describes what we <strong>expect</strong>. He never said that people always do it.</li>
+    <li>Politeness is not the same everywhere. In some cultures group harmony matters more than personal freedom, and a direct request may be warm.</li>
+    <li><strong>Power</strong> decides who has to be polite.</li>
+</ul>
+
+<div class="exam-tip">Never just label: "This breaks the maxim of relation." Finish the thought: <strong>what</strong> is the listener meant to understand, and <strong>why</strong> was it not said out loud?</div>
+
+<div class="answer">
+    <p>The patient at the dentist's never asks for an earlier appointment. She says that it "does hurt quite a bit", and the hedges <em>just</em>, <em>quite</em> and <em>a bit</em> make her pain sound almost like bad manners. The receptionist answers the words and not the request. "It's awful, isn't it" offers <strong>positive politeness</strong>, a tag question with sympathy in it and no dentist. When the patient tries again she cannot finish: "would there be anyone who". The gap is an <strong>off-record</strong> hint, and this time it works, but look at the grammar of the reply. "If you were to ring at eight" is a favour in the subjunctive. The patient's "lovely, thank you ever so much" thanks her for the right to make another phone call. Nobody has been rude. One of them has all the <strong>power</strong>.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give a new example of each flouted maxim?</li>
+    <li>Can you ask to borrow a pen in four different politeness styles?</li>
+    <li>Can you find a presupposition in an advert?</li>
+    <li>Can you give one criticism of Grice and one of Brown and Levinson?</li>
+</ul>
+
+</div>
+</body>
+</html>

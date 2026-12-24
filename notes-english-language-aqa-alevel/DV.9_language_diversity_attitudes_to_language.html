@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA DV.9 — Language Diversity: Attitudes to Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>DV.9 Language Diversity: Attitudes to Language</h1>
+<p class="spec-ref">AQA A-level English Language (7702) &mdash; Paper 2, Section B: language discourses</p>
+
+<p>Almost everyone has a word that they can't stand. This page is about <strong>attitudes</strong>: why people argue over language, how they do it, and what linguists say in reply. You will need it to analyse opinion articles about language, and to write one yourself.</p>
+
+<h2>1. Two positions</h2>
+
+<ul>
+    <li><strong>Prescriptivism</strong>: there is a correct way, and people should use it.</li>
+    <li><strong>Descriptivism</strong>: the job is to record and explain what people do.</li>
+</ul>
+
+<p>Most people are a bit of both. A linguist can <strong>describe</strong> dialect grammar with respect and still teach pupils <strong>standard English</strong> because it opens doors.</p>
+
+<h2>2. Aitchison's three metaphors</h2>
+
+<p>In her 1996 Reith Lectures, <strong>Jean Aitchison</strong> sorted worries about change into three pictures, and argued with all of them.</p>
+
+<table>
+    <tr><th>Metaphor</th><th>The worry</th><th>The reply</th></tr>
+    <tr><td><strong>Damp spoon</strong></td><td>people are <strong>lazy</strong></td><td><em>bu'er</em> takes as much effort as <em>butter</em></td></tr>
+    <tr><td><strong>Crumbling castle</strong></td><td>English was once <strong>perfect</strong></td><td>when, exactly?</td></tr>
+    <tr><td><strong>Infectious disease</strong></td><td>we <strong>catch</strong> bad habits</td><td>people copy because they <strong>want</strong> to belong</td></tr>
+</table>
+
+<h2>3. Other names to use</h2>
+
+<ul>
+    <li><strong>Swift</strong> (1712) wanted an academy to <strong>fix</strong> the language.</li>
+    <li><strong>Lowth</strong> (1762) wrote a grammar that helped to spread many "rules".</li>
+    <li><strong>Honey</strong> (1997): schools must teach <strong>standard English</strong>, or they let poorer pupils down.</li>
+    <li><strong>Truss</strong> (2003): zero tolerance on <strong>punctuation</strong>.</li>
+    <li><strong>Cameron</strong> (1995): <strong>verbal hygiene</strong>, the urge to tidy language up. It is often really about people.</li>
+    <li><strong>Hitchings</strong> (2011): these quarrels are very <strong>old</strong>.</li>
+</ul>
+
+<h2>4. Does language shape thought?</h2>
+
+<ul>
+    <li><strong>Determinism</strong> (strong): your language decides what you <strong>can</strong> think. Few linguists accept this.</li>
+    <li><strong>Relativity</strong> (weak): your language <strong>nudges</strong> what you notice.</li>
+</ul>
+
+<p>This matters for <strong>inclusive language</strong>. If words nudge thought, then changing <em>chairman</em> to <em>chair</em> may help. But <strong>Pinker's euphemism treadmill</strong> gives a warning: if attitudes stay the same, the new word soon picks up the old smell.</p>
+
+<h2>5. Reading an opinion text</h2>
+
+<p>Look for:</p>
+
+<ul>
+    <li><strong>metaphors</strong>: war, disease, pollution, decay</li>
+    <li><strong>pronouns</strong>: <em>we</em> who know, <em>they</em> who don't</li>
+    <li><strong>generalisation</strong>: <em>nobody, everyone, young people today</em></li>
+    <li>a <strong>golden age</strong></li>
+    <li><strong>humour</strong>, which makes disagreement feel rude</li>
+</ul>
+
+<div class="exam-tip">Do not just agree or disagree with the writer. Explain how the text <strong>builds</strong> its view and where it puts the <strong>reader</strong>.</div>
+
+<div class="answer">
+    <p>The columnist is seventy-one and wants us to think that he is grumpier than he is. He starts with a complaint that belongs to a familiar type: a young person has used a phrase, and it was the wrong phrase. He takes "all good" <strong>literally</strong>, which is a favourite trick of the prescriptivist, and proves it false with one short sentence, "I have a knee". So far the text is laughing at the waiter. Then it turns to "my youth", the <strong>golden age</strong>, where waiters say "satisfactory" and the pronoun puts on a tie and becomes "one". We expect a sigh. What we get is "one would have lied". That verb brings down the <strong>crumbling castle</strong> in a moment. The past was more formal, and it was no more honest. The phrase he claims to dislike has at least got him talking about his knee. The attitude that the writer is really mocking is the one he began with, and he has done it from the inside, so that readers who share it will laugh before they notice.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain Aitchison's three metaphors and one answer to each?</li>
+    <li>Can you give a fair case for prescriptivism?</li>
+    <li>Can you explain the euphemism treadmill with an example?</li>
+    <li>Can you find a metaphor for language in a real comment or article?</li>
+</ul>
+
+</div>
+</body>
+</html>

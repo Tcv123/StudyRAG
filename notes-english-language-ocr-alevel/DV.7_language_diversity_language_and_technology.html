@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR DV.7 — Language Diversity: Language and Technology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>DV.7 Language Diversity: Language and Technology</h1>
+<p class="spec-ref">OCR A-level English Language (H470) &mdash; Component 02, Section B: language in the media</p>
+
+<p>People worried about the printing press, the telegram and the telephone. Now they worry about the <strong>phone in your hand</strong>. This page covers what digital language looks like, what it does, and how to judge the claim that it is ruining English.</p>
+
+<h2>1. Speech, writing or something else?</h2>
+
+<p>Digital language is a <strong>blended mode</strong>. It borrows from speech and from writing, and adds things that neither can do.</p>
+
+<ul>
+    <li><strong>Synchronous</strong>: at the same time (a video call).</li>
+    <li><strong>Asynchronous</strong>: with a delay (email, comments).</li>
+    <li><strong>Affordances</strong>: what a platform lets you do (edit, tag, reply, delete, react).</li>
+</ul>
+
+<h2>2. Features to know</h2>
+
+<table>
+    <tr><th>Feature</th><th>Example</th><th>What it can do</th></tr>
+    <tr><td><strong>Initialism</strong></td><td><em>tbh, brb</em></td><td>save time, show membership</td></tr>
+    <tr><td><strong>Homophonic spelling</strong></td><td><em>gr8, u</em></td><td>save space, play</td></tr>
+    <tr><td><strong>Emoji, capitals, repeated letters</strong></td><td><em>sooo GOOD</em></td><td>replace <strong>voice and gesture</strong></td></tr>
+    <tr><td><strong>Ellipsis</strong></td><td><em>running late</em></td><td>speed, intimacy</td></tr>
+    <tr><td><strong>Split messages</strong></td><td>three lines, one sentence</td><td>hold the floor</td></tr>
+    <tr><td><strong>Full stop</strong></td><td><em>Fine.</em></td><td>may sound <strong>cold</strong></td></tr>
+    <tr><td><strong>Hashtag, tag</strong></td><td><em>#mood</em></td><td>group posts, comment, joke</td></tr>
+</table>
+
+<p><strong>Thurlow</strong> (2003) saw three forces at work: <strong>brevity and speed</strong>, <strong>paralinguistic restitution</strong> (putting the voice back in), and <strong>phonological approximation</strong> (<em>nufin</em>).</p>
+
+<h2>3. Is it harming English?</h2>
+
+<ul>
+    <li><strong>John Humphrys</strong> (2007) wrote that texters were <em>vandals</em>.</li>
+    <li><strong>David Crystal</strong> (2008) replied that abbreviations are old, rare in real texts, and often clever.</li>
+    <li><strong>Plester and Wood</strong> (from 2006) found that children who used more textisms tended to be <strong>good</strong> readers. A <em>link</em> is not a <em>cause</em>, but it is hard to square with the panic.</li>
+    <li><strong>Thurlow</strong> found that newspapers exaggerated.</li>
+</ul>
+
+<p>Users <strong>switch</strong>. Someone who writes <em>soz</em> to a friend writes <em>I apologise</em> to a landlord.</p>
+
+<h2>4. Identity and power online</h2>
+
+<ul>
+    <li>We <strong>perform</strong> for an audience, and we may not know who is in it. When friends, parents and employers all read the same post, that is <strong>context collapse</strong>.</li>
+    <li><strong>Anonymity</strong> can free people. It can also free <strong>trolls</strong>.</li>
+    <li><strong>Algorithms</strong> choose what we see.</li>
+    <li>Companies speak like friends (<strong>synthetic personalisation</strong>).</li>
+</ul>
+
+<h2>5. Machines that talk</h2>
+
+<p>Predictive text finishes our words. Chatbots write whole paragraphs. That raises new questions: who is the <strong>author</strong>, and who is responsible?</p>
+
+<div class="exam-tip">Be careful with <strong>technological determinism</strong>, the idea that machines simply <em>make</em> us talk in a certain way. People choose, adapt and play.</div>
+
+<div class="answer">
+    <p>The easy reading of this chat is that Mum does not know how a phone works. She writes in full sentences, asks one question at a time and signs her name on a message that already has her name at the top. These are the habits of the <strong>letter</strong>, carried into a medium that has no use for them. Her children, by contrast, are at home. Zoe sends one thought in three pieces and holds the floor by doing so. Ben turns his sister's insult into a single adjective. Then Ben makes the rule plain: "mum you dont have to sign it". It is kindly meant, and it is a correction. And the easy reading falls over, because she answers "I know. Love Mum x". She does know. She has probably known for years. What looked like a mistake was a <strong>signature</strong> in the fuller sense, a joke and a hug that arrives at the foot of every message whether it is needed or not. The best user of the medium in this conversation is the one who breaks its rules on purpose.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain paralinguistic restitution with two examples?</li>
+    <li>Can you sum up Crystal's argument in two sentences?</li>
+    <li>Can you say what context collapse means?</li>
+    <li>Can you give one worry about digital language that you think is fair?</li>
+</ul>
+
+</div>
+</body>
+</html>

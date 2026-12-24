@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA CL.4 — Child Language: Learning to Read and Write</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CL.4 Child Language: Learning to Read and Write</h1>
+<p class="spec-ref">AQA A-level English Language (7702) &mdash; Paper 1, Section B: children’s language development</p>
+
+<p>Children <strong>acquire</strong> speech with little teaching. Reading and writing are different: they have to be <strong>taught</strong>. This page covers how children crack the code of print, how their own writing grows, and what their mistakes tell us.</p>
+
+<h2>1. Before letters</h2>
+
+<p>Children learn a lot from being read to:</p>
+
+<ul>
+    <li>books have a front, and pages turn</li>
+    <li>print runs from <strong>left to right</strong></li>
+    <li>stories start in a special way (<em>Once upon a…</em>)</li>
+    <li>marks <strong>mean</strong> something</li>
+</ul>
+
+<p>A four-year-old who fills a page with wavy lines and says "It's my shopping list" already knows about <strong>genre</strong>, <strong>layout</strong> and <strong>purpose</strong>. This is <strong>emergent writing</strong>.</p>
+
+<h2>2. Ways of teaching reading</h2>
+
+<table>
+    <tr><th>Method</th><th>How it works</th><th>For</th><th>Against</th></tr>
+    <tr><td><strong>Synthetic phonics</strong></td><td>learn sounds, then <strong>blend</strong>: <em>sh-i-p</em></td><td>gives a tool for new words</td><td><em>said</em>, <em>one</em>, <em>the</em></td></tr>
+    <tr><td><strong>Analytic phonics</strong></td><td>compare whole words: <em>pig, pen, pat</em></td><td>starts from real words</td><td>slower for some</td></tr>
+    <tr><td><strong>Look and say</strong></td><td>know whole words by sight</td><td>quick for common words</td><td>no help with new ones</td></tr>
+    <tr><td><strong>Whole language</strong></td><td>use meaning, context and real books</td><td>reading makes sense</td><td>weak decoders may guess</td></tr>
+</table>
+
+<p>The <strong>Rose Review</strong> (2006) backed synthetic phonics for schools in England, and all six-year-olds there now take a check with real and <strong>made-up</strong> words. Many teachers mix methods. Good readers need to <strong>decode</strong> and to <strong>understand</strong>.</p>
+
+<h2>3. Miscues</h2>
+
+<p>A <strong>miscue</strong> is a reading that differs from the page. <strong>Goodman</strong> saw miscues as a window on what the reader is doing.</p>
+
+<ul>
+    <li><em>horse</em> read as <em>pony</em>: using <strong>meaning</strong></li>
+    <li><em>horse</em> read as <em>house</em>: using the <strong>look</strong> of the word</li>
+    <li><em>blew</em> read as <em>blowed</em>: using the child's own <strong>grammar</strong></li>
+</ul>
+
+<h2>4. Stages in writing: Kroll</h2>
+
+<ol>
+    <li><strong>Preparation</strong>: forming letters.</li>
+    <li><strong>Consolidation</strong> (about 7 to 8): writing like speech, with <em>and… and… and</em>.</li>
+    <li><strong>Differentiation</strong> (about 9 to 10): writing is not speech, so new structures appear.</li>
+    <li><strong>Integration</strong> (mid-teens): a voice of one's own.</li>
+</ol>
+
+<h2>5. Stages in spelling: Gentry</h2>
+
+<table>
+    <tr><th>Stage</th><th>Example</th></tr>
+    <tr><td><strong>Precommunicative</strong></td><td>random letters or marks</td></tr>
+    <tr><td><strong>Semi-phonetic</strong></td><td><em>U</em> for <em>you</em>, <em>bg</em> for <em>big</em></td></tr>
+    <tr><td><strong>Phonetic</strong></td><td><em>wuz, sed, becos</em></td></tr>
+    <tr><td><strong>Transitional</strong></td><td><em>highked, riteing</em></td></tr>
+    <tr><td><strong>Conventional</strong></td><td><em>hiked, writing</em></td></tr>
+</table>
+
+<p>Other labels for errors: <strong>omission</strong> (<em>frend</em>), <strong>insertion</strong> (<em>untill</em>), <strong>transposition</strong> (<em>gril</em>), <strong>substitution</strong> (<em>sircle</em>), <strong>homophones</strong> (<em>to/too</em>).</p>
+
+<h2>6. Kinds of writing</h2>
+
+<p><strong>Rothery</strong> looked at school writing: <strong>observation or comment</strong>, <strong>recount</strong>, <strong>report</strong> and <strong>narrative</strong>. Ask what the child knows about each <strong>genre</strong>.</p>
+
+<div class="exam-tip">Praise what the child <strong>can</strong> do, with evidence. Group the errors into patterns, then explain the <strong>strategy</strong> behind each one.</div>
+
+<div class="answer">
+    <p>Aisha has learned that a complaint is a kind of costume, and she wears nearly all of it. "Dear Mr Baker, I am riteing to complane" announces its <strong>purpose</strong> in the first line, as adults' letters do. Then she builds a case: a fact, a comparison ("even colder"), a witness, a consequence. "If you do not fix it" is a proper <strong>conditional</strong> threat, even if a sandwich is not much to be afraid of. This is well into <strong>Kroll's</strong> differentiation stage, since nobody talks like this at lunch. Her spelling is on the move as well. "Riteing" and "cryed" are not wild guesses. She has the root, she has the ending, and she has not yet met the rule about what happens at the join. "Sandwitch" is better still, because she has gone looking for a word she knows. And then the costume slips. "Lots of love, Aisha" is how letters end at home, and so the angriest letter in the school finishes with a kiss.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you explain the difference between <em>blending</em> and <em>segmenting</em>?</li>
+    <li>Can you name the stage of <em>wuz</em>, <em>highked</em> and <em>u</em>?</li>
+    <li>Can you find three things that a child gets right in a text full of errors?</li>
+    <li>Can you give one point for and one against synthetic phonics?</li>
+</ul>
+
+</div>
+</body>
+</html>

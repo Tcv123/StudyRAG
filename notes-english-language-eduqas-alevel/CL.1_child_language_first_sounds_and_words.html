@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas CL.1 — Child Language: First Sounds and Words</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>CL.1 Child Language: First Sounds and Words</h1>
+<p class="spec-ref">Eduqas A-level English Language (A700) &mdash; Component 1, Section B: language issues</p>
+
+<p>A baby who cannot yet lift a spoon is already sorting out the sounds of a language. This page follows a child from the first cry to about fifty <strong>words</strong>: how sounds develop, how words begin, and how meanings stretch and shrink.</p>
+
+<h2>1. Before words</h2>
+
+<table>
+    <tr><th>Stage</th><th>About when</th><th>What you hear</th></tr>
+    <tr><td><strong>Vegetative</strong></td><td>0 to 4 months</td><td>crying, burping, coughing</td></tr>
+    <tr><td><strong>Cooing</strong></td><td>4 to 6 months</td><td><em>ooh, aah, goo</em></td></tr>
+    <tr><td><strong>Babbling</strong></td><td>from 6 months</td><td><strong>reduplicated</strong> <em>bababa</em>, then <strong>variegated</strong> <em>dabagu</em></td></tr>
+    <tr><td><strong>Proto-words</strong></td><td>9 to 12 months</td><td>a steady sound with a steady meaning, such as <em>guh</em> for blanket</td></tr>
+    <tr><td><strong>Holophrastic</strong></td><td>12 to 18 months</td><td>one word doing the work of a sentence</td></tr>
+</table>
+
+<p>The ages are averages. Children differ a great deal. The <strong>order</strong> differs much less.</p>
+
+<p>During babbling the range of sounds first grows (<strong>phonemic expansion</strong>). Then, around nine or ten months, it shrinks towards the language of the home (<strong>phonemic contraction</strong>).</p>
+
+<h2>2. How children simplify sounds</h2>
+
+<p>These changes are <strong>regular</strong>. That is why they are interesting.</p>
+
+<ul>
+    <li><strong>Deletion</strong>: <em>ca</em> for <em>cat</em></li>
+    <li><strong>Substitution</strong>: <em>wabbit</em> for <em>rabbit</em>, <em>dat</em> for <em>that</em></li>
+    <li><strong>Consonant cluster reduction</strong>: <em>poon</em> for <em>spoon</em>, <em>geen</em> for <em>green</em></li>
+    <li><strong>Reduplication</strong>: <em>baba</em> for <em>bottle</em></li>
+    <li><strong>Assimilation</strong> (or harmony): <em>gog</em> for <em>dog</em></li>
+    <li><strong>Weak syllable deletion</strong>: <em>nana</em> for <em>banana</em></li>
+</ul>
+
+<p>Lip sounds such as /p b m/ tend to come early. Sounds such as /θ ð r/ tend to come late.</p>
+
+<h2>3. The <em>fis</em> phenomenon</h2>
+
+<p><strong>Berko and Brown</strong> (1960) spoke to a child who called his plastic fish a <em>fis</em>. When an adult said "your <em>fis</em>", he objected: not <em>fis</em>, <strong>fis</strong>! He could <strong>hear</strong> the difference and could not yet <strong>make</strong> it. <strong>Comprehension</strong> runs ahead of <strong>production</strong>.</p>
+
+<h2>4. First words</h2>
+
+<p><strong>Katherine Nelson</strong> (1973) looked at children's first fifty words. The biggest group, about 60%, were <strong>naming</strong> words. Then came words for actions, then modifiers such as <em>nice</em> and <em>mine</em>, then social words such as <em>bye-bye</em>.</p>
+
+<h2>5. How meanings grow</h2>
+
+<ul>
+    <li><strong>Underextension</strong>: too narrow. <em>Duck</em> is only the one in the bath.</li>
+    <li><strong>Overextension</strong>: too wide.</li>
+</ul>
+
+<table>
+    <tr><th>Type</th><th>Example</th></tr>
+    <tr><td><strong>Categorical</strong></td><td><em>apple</em> for all fruit</td></tr>
+    <tr><td><strong>Analogical</strong></td><td><em>ball</em> for the moon</td></tr>
+    <tr><td><strong>Relational</strong></td><td><em>cat</em> for the cat's empty basket</td></tr>
+</table>
+
+<p>These types come from <strong>Rescorla</strong> (1980). <strong>Aitchison</strong> described three steps:</p>
+
+<ul>
+    <li><strong>Labelling</strong>: this sound goes with that thing.</li>
+    <li><strong>Packaging</strong>: how far does the label reach?</li>
+    <li><strong>Network-building</strong>: how is it linked with other words?</li>
+</ul>
+
+<h2>6. What is it for? Halliday's functions</h2>
+
+<p><strong>Instrumental</strong> (I want), <strong>regulatory</strong> (do this), <strong>interactional</strong> (you and me), <strong>personal</strong> (this is me), <strong>heuristic</strong> (tell me why), <strong>imaginative</strong> (let's pretend), <strong>representational</strong> (I'll tell you something).</p>
+
+<div class="exam-tip">Give the child's age as <strong>years and months</strong>, and compare the child's form with the <strong>adult</strong> form before you explain it. Do not write "the child gets it wrong".</div>
+
+<div class="answer">
+    <p>Leo has one word for two animals, and a good reason for it. "Gog" is a neat piece of engineering: the /d/ at the front of <em>dog</em> has been pulled back to match the /g/ at the end, a case of <strong>assimilation</strong> that saves the tongue a journey. When he uses it for a sheep he is <strong>overextending</strong> by category, but look at what he does next. His mother supplies "sheep" and "baa". Leo takes the second and not the first. The sound is easier, and it is the part that a sheep really says. Then he builds something nobody has said to him: "baa gog". It may be the first time that anyone has called a sheep a baa-dog, and it is beautifully logical. He has kept his category and added the feature that divides it. In <strong>Aitchison's</strong> terms the package is being repacked while we watch. An adult's correction gave him the materials. The solution was his own.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you put the early stages in order, with rough ages?</li>
+    <li>Can you name the process in <em>top</em> for <em>stop</em>, <em>tat</em> for <em>cat</em> and <em>mato</em> for <em>tomato</em>?</li>
+    <li>Can you give your own example of each kind of overextension?</li>
+    <li>Can you explain what the <em>fis</em> child knew?</li>
+</ul>
+
+</div>
+</body>
+</html>

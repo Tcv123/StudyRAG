@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel TX.1 — Analysing Texts: Audience, Purpose and Representation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>TX.1 Analysing Texts: Audience, Purpose and Representation</h1>
+<p class="spec-ref">Edexcel A-level English Language (9EN0) &mdash; Paper 1: Language Variation</p>
+
+<p>A box of chocolates says, "You've earned this." How does it know? This page shows you how to take any short text you have never seen and explain <strong>who</strong> it is talking to, <strong>what</strong> it wants, and <strong>what picture of the world</strong> it asks you to accept.</p>
+
+<p>It turns the language toolkit into an exam answer.</p>
+
+<h2>1. Before you name a single feature</h2>
+
+<ul>
+    <li><strong>Producer</strong>: who made this, and what do they gain?</li>
+    <li><strong>Audience</strong>: who is it aimed at? Who else will see it?</li>
+    <li><strong>Purpose</strong>: to inform, persuade, instruct, entertain, advise, or two of these at once?</li>
+    <li><strong>Genre</strong>: what do we expect from this kind of text? Does it obey?</li>
+    <li><strong>Mode</strong> and <strong>context</strong>: when, where and how is it met?</li>
+</ul>
+
+<p>Some linguists use three words for this: <strong>field</strong> (the subject), <strong>tenor</strong> (the relationship) and <strong>mode</strong> (the channel).</p>
+
+<h2>2. Audience: the reader in the text</h2>
+
+<p>Every text imagines somebody. This <strong>ideal reader</strong> may be flattered, warned or invented.</p>
+
+<div class="definition">
+    "Tired of cooking?"
+</div>
+
+<p>You are now a person who cooks, and who is tired. The question has <strong>positioned</strong> you. Look for the pronouns, the presuppositions and the jokes that you are expected to get.</p>
+
+<p><strong>Norman Fairclough</strong> called the friendly <em>you</em> of mass communication <strong>synthetic personalisation</strong>. The company says it to everyone, as if to you alone.</p>
+
+<h2>3. Purpose: look for the second one</h2>
+
+<p>A "guide to better sleep" from a mattress company guides you to a mattress. A ghost train's warning is its advertisement. Ask what the text wants to <strong>happen</strong> when it has been read.</p>
+
+<h2>4. Representation</h2>
+
+<p>Texts do not copy the world. They choose.</p>
+
+<table>
+    <tr><th>Ask</th><th>Because</th></tr>
+    <tr><td>How are people <strong>named</strong>?</td><td><em>Youth, lad, suspect, Daniel</em></td></tr>
+    <tr><td>Who <strong>acts</strong> in the verbs?</td><td><em>Police clashed</em> or <em>a man was struck</em></td></tr>
+    <tr><td>Who gets to <strong>speak</strong>?</td><td>Quotations give power</td></tr>
+    <tr><td>What is <strong>left out</strong>?</td><td>Silence is a choice</td></tr>
+    <tr><td>Which <strong>metaphors</strong> frame it?</td><td>Illness as war, a town as a time machine</td></tr>
+</table>
+
+<h2>5. Building a paragraph</h2>
+
+<ul>
+    <li><strong>Idea</strong>: what meaning is being made?</li>
+    <li><strong>Evidence</strong>: short quotations, with exact terms.</li>
+    <li><strong>Effect here</strong>: why these words, for this audience, now?</li>
+    <li><strong>Second look</strong>: does another level (sound, layout, grammar) support it or push against it?</li>
+</ul>
+
+<p>Order your answer by <strong>meanings</strong> (<em>authority, closeness, urgency</em>) and not by features (<em>nouns, then verbs, then pictures</em>).</p>
+
+<div class="exam-tip">Test each point. If it would be true of any advert in the world, it is not about this one yet.</div>
+
+<h2>6. Weak and strong</h2>
+
+<ul>
+    <li><strong>Weak:</strong> "The writer uses direct address to make it personal."</li>
+    <li><strong>Better:</strong> "The pronoun in <em>you've earned this</em> flatters the buyer."</li>
+    <li><strong>Strong:</strong> "The present perfect in <em>you've earned this</em> invents a past in which the buyer has already worked. The treat becomes a debt being paid, and the guilt has been removed before it can be felt."</li>
+</ul>
+
+<div class="answer">
+    <p>The charity's poster is kind to Amina, and it does not let her do anything. "This is Amina" introduces her as one might a pet or a product, with the <strong>demonstrative</strong> pointing at a photograph. The verbs belong to other things: the village <em>shares</em>, three pounds <em>could change</em>. She herself is only the owner of a cup. In the report she takes hold of the grammar. "People always <strong>photograph</strong> me" makes her the object once more, but now she is the one saying so, and <em>always</em> carries a tired joke. Then she becomes a subject: "I <strong>run</strong> the school." It is the shortest sentence in either text and the only one that the poster's readers would not have guessed. Both texts are true, and both want money. The difference lies in who is allowed to be <strong>interesting</strong>.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe the ideal reader of the last advert that you saw?</li>
+    <li>Can you find a second purpose behind a text's obvious one?</li>
+    <li>Can you explain how a headline represents a person in four words?</li>
+    <li>Can you turn a weak point about <em>you</em> into a strong one?</li>
+</ul>
+
+</div>
+</body>
+</html>

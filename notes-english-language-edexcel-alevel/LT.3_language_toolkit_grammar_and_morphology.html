@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel LT.3 — Language Toolkit: Grammar and Morphology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>LT.3 Language Toolkit: Grammar and Morphology</h1>
+<p class="spec-ref">Edexcel A-level English Language (9EN0) &mdash; Papers 1, 2 and 3: language frameworks</p>
+
+<p>"I broke the window." "The window was broken." "The window got broken, Mum." Nothing about the glass has changed. <strong>Grammar</strong> has moved the blame. This page covers how <strong>words</strong> are built (morphology) and how <strong>sentences</strong> are built (syntax), and what those choices do.</p>
+
+<h2>1. Building words</h2>
+
+<ul>
+    <li>A <strong>morpheme</strong> is the smallest piece of a word that has meaning or does a grammatical job.</li>
+    <li><strong>Free</strong> morphemes can stand alone: <em>help</em>, <em>cat</em>, <em>green</em>.</li>
+    <li><strong>Bound</strong> morphemes cannot: <em>un-</em>, <em>-ful</em>, <em>-s</em>, <em>-ed</em>.</li>
+    <li><strong>Inflectional</strong> endings show grammar: <em>walked</em>, <em>cats</em>, <em>taller</em>.</li>
+    <li><strong>Derivational</strong> ones make a new word: <em>teacher</em>, <em>unfair</em>, <em>kindness</em>.</li>
+</ul>
+
+<p><em>Unhelpfully</em> has four morphemes: un, help, ful, ly.</p>
+
+<h2>2. Word classes that earn their place</h2>
+
+<table>
+    <tr><th>Class</th><th>Look for</th><th>Why it matters</th></tr>
+    <tr><td><strong>Nouns</strong></td><td>proper, concrete, abstract</td><td>What is this text about: things or ideas?</td></tr>
+    <tr><td><strong>Verbs</strong></td><td>dynamic, stative, modal</td><td>Who acts? Who merely is? How certain are they?</td></tr>
+    <tr><td><strong>Adjectives</strong></td><td>comparative, superlative, evaluative</td><td>What are we being told to feel?</td></tr>
+    <tr><td><strong>Pronouns</strong></td><td><em>I</em>, <em>you</em>, <em>we</em>, <em>they</em></td><td>Who is inside and who is outside?</td></tr>
+    <tr><td><strong>Determiners</strong></td><td><em>the</em>, <em>this</em>, <em>some</em>, <em>every</em></td><td>What does the writer assume we know?</td></tr>
+</table>
+
+<h2>3. Modality</h2>
+
+<ul>
+    <li><strong>Deontic</strong>: duty and permission. <em>You <strong>must</strong> leave. You <strong>may</strong> enter.</em></li>
+    <li><strong>Epistemic</strong>: how sure somebody is. <em>It <strong>might</strong> rain. That <strong>must</strong> be Sam.</em></li>
+</ul>
+
+<p>Strong modals build authority. Weak ones build politeness, or doubt.</p>
+
+<h2>4. Voice</h2>
+
+<div class="definition">
+    "The protesters were <strong>removed</strong>."
+</div>
+
+<p>The subject receives the action, and the <strong>agent</strong> has gone. This may be fair (we do not know, or it does not matter) or very useful to somebody. Ask who is missing.</p>
+
+<p><strong>Nominalisation</strong> does something similar. <em>They closed the library</em> becomes <em>the closure of the library</em>.</p>
+
+<h2>5. Clauses and sentences</h2>
+
+<ul>
+    <li><strong>Simple</strong>: one main clause.</li>
+    <li><strong>Compound</strong>: main clauses joined by <em>and</em>, <em>but</em>, <em>or</em>, <em>so</em>.</li>
+    <li><strong>Complex</strong>: a main clause with one or more <strong>subordinate</strong> clauses.</li>
+    <li><strong>Minor</strong>: no full clause. <em>No exit. Lovely. Two teas.</em></li>
+</ul>
+
+<p><strong>Moods</strong>: declarative (states), interrogative (asks), imperative (tells), exclamative (exclaims).</p>
+
+<p>Watch what comes <strong>first</strong> in a sentence and what is kept until <strong>last</strong>. Fronting sets the scene. <strong>End-focus</strong> delivers the surprise.</p>
+
+<h2>6. Noun phrases</h2>
+
+<p><em>That | small, dented, much-loved | car | with the green door</em></p>
+
+<p>determiner, <strong>pre-modifiers</strong>, <strong>head noun</strong>, <strong>post-modifier</strong>. Adverts and novels both build heavily in front of the noun. The reader gets the qualities before the thing.</p>
+
+<h2>7. Standard and non-standard</h2>
+
+<p><em>We was</em>, <em>I done it</em>, <em>them books</em> and <em>I don't know nothing</em> follow rules. They are not the rules of <strong>Standard English</strong>, but they are regular, old and shared. Call them <strong>non-standard</strong>. Do not call them wrong.</p>
+
+<div class="exam-tip">Never write "the writer uses a complex sentence" and stop. Say what the subordinate clause <strong>holds back, explains or excuses</strong>.</div>
+
+<div class="answer">
+    <p>The path in the travel blog has a harder afternoon than the writer. It is given a <strong>relative clause</strong> of its own, "which had been a perfectly good path until about four o'clock", and this delays the main verb long enough for us to worry. When the verb arrives it is "had stopped being a path", as though the path had resigned. The three minor sentences before this, "No map. No signal. One banana", have already taught us the rhythm: two losses and a joke. The final clause does the same again on a larger scale. "I was wearing" is interrupted by "for reasons I'll come to", and only then, in the position of greatest weight, do we get "one shoe". The comedy is not in the words. It is in the <strong>waiting</strong>.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you split <em>disagreements</em> into morphemes and label them?</li>
+    <li>Can you explain two reasons for using the passive, one innocent and one not?</li>
+    <li>Can you find the head noun in a long noun phrase?</li>
+    <li>Can you say what end-focus does in a sentence you have read today?</li>
+</ul>
+
+</div>
+</body>
+</html>

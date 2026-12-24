@@ -116,11 +116,13 @@
     'English Literature_OCR|alevel': ['questions/english-literature-ocr-alevel/english-literature-ocr-alevel-practice.js'],
     'English Literature_Eduqas|alevel': ['questions/english-literature-eduqas-alevel/english-literature-eduqas-alevel-practice.js'],
     'Mathematics_Edexcel IGCSE|gcse': ['questions/maths-edexcel-igcse/maths-edexcel-igcse-practice.js'],
+    'English Language_AQA|alevel': ['questions/english-language-aqa-alevel/english-language-aqa-alevel-practice.js'],
+    'English Language_OCR|alevel': ['questions/english-language-ocr-alevel/english-language-ocr-alevel-practice.js'],
+    'English Language_Edexcel|alevel': ['questions/english-language-edexcel-alevel/english-language-edexcel-alevel-practice.js'],
+    'English Language_Eduqas|alevel': ['questions/english-language-eduqas-alevel/english-language-eduqas-alevel-practice.js'],
     'Politics_AQA|alevel':          ['questions/politics/politics-aqa-alevel-practice.js'],
     'Politics_Edexcel|alevel':      ['questions/politics/politics-edexcel-alevel-practice.js'],
     'Business Studies_Edexcel|alevel': ['questions/business/business-edexcel-alevel-practice.js'],
-    'English Language_AQA':         ['questions/english-aqa/english-aqa-practice.js'],
-    'English Language_Edexcel':     ['questions/english-edexcel/english-edexcel-practice.js'],
   };
 
   const PRACTICE_MAP = {
@@ -220,11 +222,13 @@
     'English Literature_OCR|alevel': () => typeof ENGLISH_LITERATURE_OCR_ALEVEL_PRACTICE !== 'undefined' ? ENGLISH_LITERATURE_OCR_ALEVEL_PRACTICE : null,
     'English Literature_Eduqas|alevel': () => typeof ENGLISH_LITERATURE_EDUQAS_ALEVEL_PRACTICE !== 'undefined' ? ENGLISH_LITERATURE_EDUQAS_ALEVEL_PRACTICE : null,
     'Mathematics_Edexcel IGCSE|gcse': () => typeof MATHS_EDEXCEL_IGCSE_PRACTICE !== 'undefined' ? MATHS_EDEXCEL_IGCSE_PRACTICE : null,
+    'English Language_AQA|alevel': () => typeof ENGLISH_LANGUAGE_AQA_ALEVEL_PRACTICE !== 'undefined' ? ENGLISH_LANGUAGE_AQA_ALEVEL_PRACTICE : null,
+    'English Language_OCR|alevel': () => typeof ENGLISH_LANGUAGE_OCR_ALEVEL_PRACTICE !== 'undefined' ? ENGLISH_LANGUAGE_OCR_ALEVEL_PRACTICE : null,
+    'English Language_Edexcel|alevel': () => typeof ENGLISH_LANGUAGE_EDEXCEL_ALEVEL_PRACTICE !== 'undefined' ? ENGLISH_LANGUAGE_EDEXCEL_ALEVEL_PRACTICE : null,
+    'English Language_Eduqas|alevel': () => typeof ENGLISH_LANGUAGE_EDUQAS_ALEVEL_PRACTICE !== 'undefined' ? ENGLISH_LANGUAGE_EDUQAS_ALEVEL_PRACTICE : null,
     'Politics_AQA|alevel': () => typeof POLITICS_AQA_PRACTICE !== 'undefined' ? POLITICS_AQA_PRACTICE : null,
     'Politics_Edexcel|alevel': () => typeof POLITICS_EDEXCEL_PRACTICE !== 'undefined' ? POLITICS_EDEXCEL_PRACTICE : null,
     'Business Studies_Edexcel|alevel': () => typeof BUSINESS_EDEXCEL_PRACTICE !== 'undefined' ? BUSINESS_EDEXCEL_PRACTICE : null,
-    'English Language_AQA': () => typeof ENGLISH_AQA_PRACTICE !== 'undefined' ? ENGLISH_AQA_PRACTICE : null,
-    'English Language_Edexcel': () => typeof ENGLISH_EDEXCEL_PRACTICE !== 'undefined' ? ENGLISH_EDEXCEL_PRACTICE : null,
   };
 
   // ── AI feedback question banks ───────────────────────────────────
@@ -317,6 +321,10 @@
     'English Literature_OCR|alevel': ['questions/english-literature-ocr-alevel/english-literature-ocr-alevel-written.js'],
     'English Literature_Eduqas|alevel': ['questions/english-literature-eduqas-alevel/english-literature-eduqas-alevel-written.js'],
     'Mathematics_Edexcel IGCSE|gcse': ['questions/maths-edexcel-igcse/maths-edexcel-igcse-written.js'],
+    'English Language_AQA|alevel': ['questions/english-language-aqa-alevel/english-language-aqa-alevel-written.js'],
+    'English Language_OCR|alevel': ['questions/english-language-ocr-alevel/english-language-ocr-alevel-written.js'],
+    'English Language_Edexcel|alevel': ['questions/english-language-edexcel-alevel/english-language-edexcel-alevel-written.js'],
+    'English Language_Eduqas|alevel': ['questions/english-language-eduqas-alevel/english-language-eduqas-alevel-written.js'],
     'Politics_AQA|alevel':         ['questions/politics/politics-aqa-alevel-ai-feedback.js'],
     'Politics_Edexcel|alevel':     ['questions/politics/politics-edexcel-alevel-ai-feedback.js'],
     'Business Studies_Edexcel|alevel': ['questions/business/business-edexcel-alevel-ai-feedback.js'],
@@ -409,6 +417,10 @@
     'English Literature_OCR|alevel': () => typeof ENGLISH_LITERATURE_OCR_ALEVEL_WRITTEN !== 'undefined' ? ENGLISH_LITERATURE_OCR_ALEVEL_WRITTEN : null,
     'English Literature_Eduqas|alevel': () => typeof ENGLISH_LITERATURE_EDUQAS_ALEVEL_WRITTEN !== 'undefined' ? ENGLISH_LITERATURE_EDUQAS_ALEVEL_WRITTEN : null,
     'Mathematics_Edexcel IGCSE|gcse': () => typeof MATHS_EDEXCEL_IGCSE_WRITTEN !== 'undefined' ? MATHS_EDEXCEL_IGCSE_WRITTEN : null,
+    'English Language_AQA|alevel': () => typeof ENGLISH_LANGUAGE_AQA_ALEVEL_WRITTEN !== 'undefined' ? ENGLISH_LANGUAGE_AQA_ALEVEL_WRITTEN : null,
+    'English Language_OCR|alevel': () => typeof ENGLISH_LANGUAGE_OCR_ALEVEL_WRITTEN !== 'undefined' ? ENGLISH_LANGUAGE_OCR_ALEVEL_WRITTEN : null,
+    'English Language_Edexcel|alevel': () => typeof ENGLISH_LANGUAGE_EDEXCEL_ALEVEL_WRITTEN !== 'undefined' ? ENGLISH_LANGUAGE_EDEXCEL_ALEVEL_WRITTEN : null,
+    'English Language_Eduqas|alevel': () => typeof ENGLISH_LANGUAGE_EDUQAS_ALEVEL_WRITTEN !== 'undefined' ? ENGLISH_LANGUAGE_EDUQAS_ALEVEL_WRITTEN : null,
     'Politics_AQA|alevel':      () => typeof POLITICS_AQA_AI_FEEDBACK !== 'undefined' ? POLITICS_AQA_AI_FEEDBACK : null,
     'Politics_Edexcel|alevel':  () => typeof POLITICS_EDEXCEL_AI_FEEDBACK !== 'undefined' ? POLITICS_EDEXCEL_AI_FEEDBACK : null,
     'Business Studies_Edexcel|alevel': () => typeof BUSINESS_EDEXCEL_AI_FEEDBACK !== 'undefined' ? BUSINESS_EDEXCEL_AI_FEEDBACK : null,

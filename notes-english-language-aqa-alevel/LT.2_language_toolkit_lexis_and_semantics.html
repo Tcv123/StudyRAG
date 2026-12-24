@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA LT.2 — Language Toolkit: Lexis and Semantics</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>LT.2 Language Toolkit: Lexis and Semantics</h1>
+<p class="spec-ref">AQA A-level English Language (7702) &mdash; Paper 1 and Paper 2: methods of language analysis</p>
+
+<p><em>Home</em>, <em>house</em>, <em>property</em>, <em>gaff</em>. One building, four words, and each word knows a different person. <strong>Lexis</strong> is vocabulary. <strong>Semantics</strong> is meaning. This page helps you to say why a writer or speaker chose <strong>this</strong> word when others were available.</p>
+
+<h2>1. Denotation and connotation</h2>
+
+<ul>
+    <li><strong>Denotation</strong> is what a word points to.</li>
+    <li><strong>Connotation</strong> is what it brings with it: feelings, judgements, a kind of speaker.</li>
+</ul>
+
+<p><em>Slim</em>, <em>thin</em> and <em>scrawny</em> point to the same body. Only one of them is a compliment.</p>
+
+<h2>2. How words are related</h2>
+
+<table>
+    <tr><th>Term</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Synonym</strong></td><td>Nearly the same meaning</td><td><em>begin</em>, <em>commence</em></td></tr>
+    <tr><td><strong>Antonym</strong></td><td>Opposite meaning</td><td><em>safe</em>, <em>dangerous</em></td></tr>
+    <tr><td><strong>Hypernym</strong></td><td>The general word</td><td><em>vehicle</em></td></tr>
+    <tr><td><strong>Hyponym</strong></td><td>A particular kind</td><td><em>van</em>, <em>tram</em></td></tr>
+    <tr><td><strong>Polysemy</strong></td><td>One word, several linked meanings</td><td><em>mouth</em> of a person, <em>mouth</em> of a river</td></tr>
+    <tr><td><strong>Collocation</strong></td><td>Words that keep company</td><td><em>heavy rain</em>, <em>strong tea</em></td></tr>
+    <tr><td><strong>Semantic field</strong></td><td>Words from one area of meaning</td><td><em>serve</em>, <em>rally</em>, <em>love</em>, <em>deuce</em></td></tr>
+</table>
+
+<h2>3. Register and formality</h2>
+
+<p><strong>Register</strong> is language that suits a situation. Look at:</p>
+
+<ul>
+    <li><strong>Latinate</strong> words (<em>commence</em>, <em>terminate</em>, <em>residence</em>) against older <strong>Germanic</strong> ones (<em>start</em>, <em>end</em>, <em>home</em>).</li>
+    <li><strong>Jargon</strong>, or field-specific lexis. It is quick and exact inside a group, and a locked door outside it.</li>
+    <li><strong>Slang</strong> and <strong>colloquial</strong> words. They show closeness, age and attitude, and they date quickly.</li>
+    <li><strong>Taboo</strong> words. They can insult, shock, release pain or show trust.</li>
+</ul>
+
+<p>Formality is a <strong>scale</strong>. Many good texts slide along it on purpose.</p>
+
+<h2>4. Meaning that hides</h2>
+
+<ul>
+    <li><strong>Euphemism</strong> softens: <em>passed away</em>, <em>let go</em>, <em>pre-owned</em>.</li>
+    <li><strong>Dysphemism</strong> sharpens: <em>croaked</em>, <em>sacked</em>, <em>junk</em>.</li>
+    <li><strong>Vague quantity</strong> protects: <em>a number of</em>, <em>up to</em>, <em>some</em>.</li>
+    <li><strong>Evaluative</strong> words judge while they seem to describe: <em>claims</em>, <em>admits</em>, <em>mob</em>, <em>so-called</em>.</li>
+</ul>
+
+<div class="definition">
+    "Officers were <strong>pelted</strong> with <strong>missiles</strong>."
+</div>
+
+<p>They may have been plastic cups. The words have already decided who is dangerous.</p>
+
+<h2>5. Figurative language</h2>
+
+<ul>
+    <li><strong>Metaphor, simile, personification</strong> and <strong>hyperbole</strong> are found in weather forecasts as well as in poems.</li>
+    <li><strong>Lakoff and Johnson</strong> (1980) showed that ordinary talk runs on hidden metaphors. We <em>spend</em>, <em>save</em> and <em>waste</em> time, because <strong>time is money</strong>.</li>
+    <li>Always ask what a metaphor <strong>leaves out</strong>. A <em>flood</em> of people has no names.</li>
+</ul>
+
+<h2>6. From spotting to analysing</h2>
+
+<ul>
+    <li><strong>Spotting:</strong> "The writer uses adjectives."</li>
+    <li><strong>Explaining:</strong> "The adjective <em>gentle</em> makes the product sound safe."</li>
+    <li><strong>Analysing:</strong> "<em>Gentle giant</em> gives a chemical a character. We are invited to like it on the front of the bottle, and told to wear gloves on the back."</li>
+</ul>
+
+<div class="exam-tip">Name the <strong>word class</strong> and the <strong>effect</strong> together: "the evaluative verb <em>claims</em>", "the abstract noun <em>adjustment</em>". It is shorter, and it scores for terms and meaning at once.</div>
+
+<h2>7. Ideas worth using</h2>
+
+<ul>
+    <li><strong>Sapir and Whorf</strong>: the language that we have may influence how we think. Most linguists accept a weak form of this idea, and reject the strong one.</li>
+    <li><strong>Pinker's euphemism treadmill</strong>: when attitudes stay the same, each polite new word is soon spoiled, and another is needed.</li>
+    <li><strong>Semantic prosody</strong>: <em>cause</em> usually keeps bad company (<em>cause problems</em>), so it sounds worrying even before its object arrives.</li>
+</ul>
+
+<div class="answer">
+    <p>"An exciting <strong>change</strong> to your account" is a sentence with a price rise inside it. The noun phrase does two jobs. <em>Exciting</em> belongs to the semantic field of news and gifts, and <em>change</em> refuses to say in which direction. In the next sentence the abstract noun <em>adjustment</em> is modified by <em>small</em>, and it "will be applied", a passive with nobody holding the pen. Only the monthly <strong>payment</strong> gives the game away, and it is quickly wrapped in <em>help</em>, <em>deserve</em> and <em>take care</em>, the lexis of friendship. The company has not lied. It has chosen, at each point where a plain word was waiting, the word next to it. This is how power often speaks to customers: warmly, and past them.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you give three words with one denotation and three connotations?</li>
+    <li>Can you trace a semantic field through a short text?</li>
+    <li>Can you rewrite a euphemism plainly and say what is lost?</li>
+    <li>Can you explain one everyday metaphor and what it hides?</li>
+</ul>
+
+</div>
+</body>
+</html>

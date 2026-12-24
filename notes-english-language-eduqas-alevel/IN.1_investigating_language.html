@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Eduqas IN.1 — Investigating Language</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>IN.1 Investigating Language</h1>
+<p class="spec-ref">Eduqas A-level English Language (A700) &mdash; Component 4: language and identity (coursework)</p>
+
+<p>Your own <strong>investigation</strong> is the part of the course where nobody knows the answer yet, including your teacher. This page takes you from an idea to a question, from a question to data, and from data to a conclusion you can defend.</p>
+
+<h2>1. Start small</h2>
+
+<p>The best topics are close to you and <strong>narrow</strong>.</p>
+
+<ul>
+    <li><em>Too big</em>: "How do people text?"</li>
+    <li><em>Better</em>: "How do four friends end their messages to each other and to their parents?"</li>
+</ul>
+
+<p>A good research question names the <strong>data</strong>, the <strong>feature</strong> and the <strong>comparison</strong>.</p>
+
+<p>A <strong>hypothesis</strong> is a prediction that could turn out to be wrong. If it can't be wrong, it isn't one.</p>
+
+<h2>2. Choosing data</h2>
+
+<table>
+    <tr><th>Kind</th><th>Good for</th><th>Watch out for</th></tr>
+    <tr><td><strong>Recorded talk</strong></td><td>conversation, dialect, power</td><td>the <strong>observer's paradox</strong></td></tr>
+    <tr><td><strong>Published texts</strong></td><td>representation, change over time</td><td>too much data</td></tr>
+    <tr><td><strong>Interviews</strong></td><td>attitudes, life stories</td><td><strong>leading questions</strong></td></tr>
+    <tr><td><strong>Questionnaires</strong></td><td>opinions from many people</td><td>people are bad at reporting their own speech</td></tr>
+    <tr><td><strong>Corpora</strong></td><td>frequency over time</td><td>losing the <strong>context</strong></td></tr>
+</table>
+
+<p><strong>Control your variables.</strong> If you compare two letters from different centuries, keep the genre, the relationship and the purpose the same. Then the difference you find is more likely to be about <strong>time</strong>.</p>
+
+<h2>3. Doing it properly</h2>
+
+<ul>
+    <li>Get <strong>informed consent</strong>. For children, ask a parent or carer, and the child too.</li>
+    <li>Change <strong>names</strong> and anything that could identify a person.</li>
+    <li>Let people <strong>withdraw</strong>.</li>
+    <li>Store recordings safely and delete them when you have finished.</li>
+    <li>Give your <strong>sources</strong>.</li>
+</ul>
+
+<h2>4. Numbers and close reading</h2>
+
+<ul>
+    <li><strong>Quantitative</strong>: count. Turn counts into <strong>rates</strong> (per 100 words) so that you can compare.</li>
+    <li><strong>Qualitative</strong>: look closely at what the feature <strong>does</strong>.</li>
+</ul>
+
+<p>You will usually need both. A table tells you <em>how many</em> tag questions. Only close reading tells you that one of them was a threat.</p>
+
+<h2>5. The shape of a report</h2>
+
+<ol>
+    <li><strong>Introduction</strong>: your question and why it matters</li>
+    <li><strong>What others have found</strong></li>
+    <li><strong>Methodology</strong>: what you did and why</li>
+    <li><strong>Analysis</strong>: the longest part, by feature or by theme</li>
+    <li><strong>Conclusion</strong>: what the data <strong>suggests</strong></li>
+    <li><strong>Evaluation</strong>: limits, and what they changed</li>
+    <li><strong>References</strong> and <strong>appendices</strong></li>
+</ol>
+
+<p>An <strong>academic poster</strong> does the same in a small space: a clear title, headings, a few key findings, an image or chart, references.</p>
+
+<div class="exam-tip">Be careful with verbs. Your data <strong>suggests</strong>. It does not <strong>prove</strong>. And never throw away results that disagree with you. They are often the interesting part.</div>
+
+<div class="answer">
+    <p>The most honest sentence in this student's method is about gravy. She has read about the <strong>observer's paradox</strong>, and she does not simply name it and move on. She shows us the moment at which it stopped mattering. For five minutes her brother is performing "in the voice of a sports commentator", which is lovely data for some other study, about how people play to a microphone. She cuts it, and tells us that she has. That gives the rest of her transcript more <strong>validity</strong>, not less. Then something falls over, everybody shouts, and the phone on the table is forgotten. "I think that they forgot about me" is rightly <strong>hedged</strong>, because she cannot know. What I would ask her next is how the gravy affects her findings. A family in a small emergency will use more <strong>imperatives</strong> and more overlaps than a family passing the peas. The accident that made the talk natural also made it unusual. If she says that in her <strong>evaluation</strong>, she has understood something about research that takes some people a whole career.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you turn a topic you like into a question with data, a feature and a comparison?</li>
+    <li>Can you explain the observer's paradox and two ways of reducing it?</li>
+    <li>Can you say why 12 imperatives might be more than 15?</li>
+    <li>Can you rewrite "This proves that…" in a way you could defend?</li>
+</ul>
+
+</div>
+</body>
+</html>

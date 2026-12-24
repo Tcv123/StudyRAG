@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — OCR LT.5 — Language Toolkit: Discourse, Mode and Graphology</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #0f766e; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #115e59; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #ccfbf1; }
+        h3 { font-size: 1.15rem; color: #134e4a; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #f0fdfa; color: #115e59; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #f0fdfa; border-left: 4px solid #0f766e; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>LT.5 Language Toolkit: Discourse, Mode and Graphology</h1>
+<p class="spec-ref">OCR A-level English Language (H470) &mdash; Component 01, Section A: language under the microscope</p>
+
+<p>Step back from the words. How does this whole thing <strong>hang together</strong>? Who speaks next? What has been made big, and what has been hidden at the bottom? <strong>Discourse</strong> is structure above the sentence. <strong>Mode</strong> is the channel. <strong>Graphology</strong> is what the page looks like.</p>
+
+<h2>1. Holding a text together</h2>
+
+<p><strong>Cohesion</strong> is the glue.</p>
+
+<ul>
+    <li><strong>Reference back</strong> (anaphoric): <em>Kit dropped the cake. <strong>She</strong> cried.</em></li>
+    <li><strong>Reference forward</strong> (cataphoric): <em><strong>This</strong> is what we want: peace.</em></li>
+    <li><strong>Lexical</strong> links: repetition, synonyms, a semantic field.</li>
+    <li><strong>Connectives</strong> and <strong>discourse markers</strong>: <em>however, then, so, anyway, right</em>.</li>
+    <li><strong>Ellipsis</strong>: a gap that the last sentence fills.</li>
+</ul>
+
+<h2>2. How conversation works</h2>
+
+<p><strong>Sacks, Schegloff and Jefferson</strong> (1974) showed that ordinary talk is highly organised.</p>
+
+<ul>
+    <li><strong>Turn-taking</strong>: usually one person at a time, with very small gaps.</li>
+    <li><strong>Adjacency pairs</strong>: greeting and greeting, question and answer, offer and reply.</li>
+    <li><strong>Insertion sequences</strong>: <em>A coffee, please. / Milk? / Yes. / There you go.</em></li>
+    <li><strong>Preferred</strong> replies come quickly. <strong>Dispreferred</strong> ones come late, with <em>well</em>, <em>it's just</em> and a reason.</li>
+    <li><strong>Back-channelling</strong>: <em>mm, yeah, no way</em>.</li>
+    <li><strong>Repair</strong>: fixing trouble. <em>Tuesday, no, Thursday.</em></li>
+    <li><strong>Topic management</strong>: who starts a subject, who changes it, who ends it.</li>
+</ul>
+
+<p>In a classroom look for <strong>initiation, response, feedback</strong> (Sinclair and Coulthard). The teacher asks, the pupil answers, the teacher judges.</p>
+
+<h2>3. How stories work: Labov</h2>
+
+<table>
+    <tr><th>Part</th><th>What it does</th></tr>
+    <tr><td><strong>Abstract</strong></td><td>"Did I tell you about the geese?"</td></tr>
+    <tr><td><strong>Orientation</strong></td><td>Who, where, when</td></tr>
+    <tr><td><strong>Complicating action</strong></td><td>What went wrong</td></tr>
+    <tr><td><strong>Evaluation</strong></td><td>Why it matters</td></tr>
+    <tr><td><strong>Resolution</strong></td><td>How it ended</td></tr>
+    <tr><td><strong>Coda</strong></td><td>Back to now</td></tr>
+</table>
+
+<h2>4. Mode: a line, not two boxes</h2>
+
+<table>
+    <tr><th>Typical speech</th><th>Typical writing</th></tr>
+    <tr><td>Happens now, with the other person there</td><td>Read later, somewhere else</td></tr>
+    <tr><td>Unplanned: fillers, repairs</td><td>Planned and edited</td></tr>
+    <tr><td>Prosody, face, gesture</td><td>Punctuation, layout</td></tr>
+    <tr><td>Disappears</td><td>Lasts</td></tr>
+</table>
+
+<p>Most interesting texts sit <strong>between</strong> the two. A speech is written to be heard. A message is typed as if it were spoken. A podcast is planned to sound unplanned. Ask what the medium makes easy (its <strong>affordances</strong>) and what it makes hard (its <strong>constraints</strong>).</p>
+
+<h2>5. Graphology</h2>
+
+<ul>
+    <li><strong>Font, size, capitals</strong>: a voice for the eye.</li>
+    <li><strong>Colour and image</strong>: ask what the picture adds or contradicts.</li>
+    <li><strong>Space and position</strong>: what is seen first, and what is meant to be missed.</li>
+    <li><strong>Navigation</strong>: headings, bullets, links, buttons.</li>
+</ul>
+
+<div class="exam-tip">Graphology is the easiest level to spot and the hardest to make worthwhile. Mention it when it <strong>changes the meaning</strong>, and link it to the words.</div>
+
+<h2>6. Genre</h2>
+
+<p>Every genre has <strong>conventions</strong>, and readers know them without being told. That is why breaking one works. <em>Once upon a time there was a mortgage.</em></p>
+
+<div class="answer">
+    <p>The goose story has a shape that its teller could probably not name. "I've got to tell you what happened with the geese" is the <strong>abstract</strong>, and it gives away more than we notice: <em>geese</em>, plural. The <strong>orientation</strong> sets up a time, a bridge and an empty street, in the present tense, so that the friends are standing there too. Then the teller plays a trick with number. There is "this goose, just the one", and he repeats it, "one goose", with the calm of a man about to be wrong. The <strong>complicating action</strong> is hidden in a single stressed word, "BEHIND", and the laughter shows that the listeners have finished the story for him. He never describes the attack. The <strong>coda</strong>, "so that's why I now go to work by bus", is all the evidence we need. This is unplanned speech, and there is not much in it that an editor would change.</p>
+</div>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you label the parts of a story that a friend has told you?</li>
+    <li>Can you explain three signs of a dispreferred response?</li>
+    <li>Can you place a podcast, a text message and a law on the line from speech to writing?</li>
+    <li>Can you say one thing about layout that also says something about meaning?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -252,6 +252,28 @@ const EXAM_DATES = {
     { paper: 'Paper 1 (1F or 1H)', date: '2027-05-14', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 (2F or 2H)', date: '2027-05-27', time: 'AM', duration: '2h' },
   ],
+  // AQA 7702, from AQA's June 2027 key dates.
+  'English Language_AQA|alevel': [
+    { paper: 'Paper 1 — Language, the Individual and Society', date: '2027-05-10', time: 'AM', duration: '2h 30m' },
+    { paper: 'Paper 2 — Language Diversity and Change', date: '2027-05-17', time: 'AM', duration: '2h 30m' },
+  ],
+  // OCR H470, from OCR's final June 2027 timetable.
+  'English Language_OCR|alevel': [
+    { paper: 'Paper 1 — Exploring Language', date: '2027-05-10', time: 'AM', duration: '2h 30m' },
+    { paper: 'Paper 2 — Dimensions of Linguistic Variation', date: '2027-05-17', time: 'AM', duration: '2h 30m' },
+  ],
+  // Edexcel 9EN0, from Pearson's final June 2027 GCE timetable.
+  'English Language_Edexcel|alevel': [
+    { paper: 'Paper 1 — Language Variation', date: '2027-05-10', time: 'AM', duration: '2h 15m' },
+    { paper: 'Paper 2 — Child Language', date: '2027-05-17', time: 'AM', duration: '1h 15m' },
+    { paper: 'Paper 3 — Investigating Language', date: '2027-05-26', time: 'PM', duration: '1h 45m' },
+  ],
+  // Eduqas A700, from Eduqas's final summer 2027 timetable.
+  'English Language_Eduqas|alevel': [
+    { paper: 'Component 1 — Language Concepts and Issues', date: '2027-05-10', time: 'AM', duration: '2h' },
+    { paper: 'Component 2 — Language Change Over Time', date: '2027-05-18', time: 'AM', duration: '2h 15m' },
+    { paper: 'Component 3 — Creative and Critical Use of Language', date: '2027-05-26', time: 'PM', duration: '1h 45m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },
@@ -497,14 +519,5 @@ const EXAM_DATES = {
   'English Language_AQA|gcse': [
     { paper: 'Paper 1 — Explorations in Creative Reading and Writing', date: '2027-05-24', time: 'AM', duration: '1h 45m' },
     { paper: 'Paper 2 — Writers\' Viewpoints and Perspectives', date: '2027-06-08', time: 'AM', duration: '1h 45m' },
-  ],
-  'English Language_AQA': [
-    { paper: 'Paper 1 — Language, the Individual and Society', date: '2026-06-02', time: 'AM', duration: '2h 30m' },
-    { paper: 'Paper 2 — Language Diversity and Change', date: '2026-06-11', time: 'AM', duration: '2h 30m' },
-  ],
-  'English Language_Edexcel': [
-    { paper: 'Paper 1 — Language Variation', date: '2026-06-02', time: 'AM', duration: '2h 15m' },
-    { paper: 'Paper 2 — Child Language', date: '2026-06-09', time: 'AM', duration: '1h 45m' },
-    { paper: 'Paper 3 — Investigating Language', date: '2026-06-16', time: 'AM', duration: '2h 15m' },
   ],
 };
