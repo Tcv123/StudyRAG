@@ -4880,7 +4880,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 138 topics are examined.
+      /* One option from each of three papers, so 16 of these 145 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -4927,6 +4927,7 @@
           choices: [
             { value: '30', label: '30 Lancastrians, Yorkists and Henry VII 1399–1509', prefix: '30.' },
             { value: '31', label: '31 Rebellion and Disorder under the Tudors 1485–1603', prefix: '31.' },
+            { value: '33', label: '33 The Witch Craze of the Sixteenth to Eighteenth Centuries c1580–c1750', prefix: '33.' },
             { value: '34.2', label: '34.2 Poverty, Public Health and the State in Britain c1780–1939', prefix: '34.2.' },
             { value: '35.1', label: '35.1 Britain: Losing and Gaining an Empire 1763–1914', prefix: '35.1.' },
             { value: '36.1', label: '36.1 Protest, Agitation and Parliamentary Reform in Britain c1780–1928', prefix: '36.1.' },
@@ -5045,6 +5046,13 @@
         { id: '31.5', name: 'Tudor Rebellion: Kett’s Rebellion, 1549', sub: 'Enclosure, Norwich, Dussindale' },
         { id: '31.6', name: 'Tudor Rebellion: The Northern Earls, 1569–70', sub: 'Mary Stuart and the North' },
         { id: '31.7', name: 'Tudor Rebellion: Tyrone’s Rebellion, 1594–1603', sub: 'Tyrone, the Nine Years’ War, Ireland' },
+        { id: '33.1', name: 'The Witch Craze: Changing Attitudes in Britain', sub: 'Boy of Burton, Pendle 1634, Tedworth, Jane Wenham and the sceptics' },
+        { id: '33.2', name: 'The Witch Craze: Science, Reason and Witchcraft', sub: 'Kepler, Galileo, Newton, Bacon, Hobbes, Locke and the Royal Society' },
+        { id: '33.3', name: 'The Witch Craze: North Berwick, 1590–97', sub: 'James VI, Agnes Sampson, Bothwell and Daemonologie' },
+        { id: '33.4', name: 'The Witch Craze: The Lancashire Witches, 1604–13', sub: 'Demdike, Chattox, Alice Nutter, Samlesbury and Thomas Potts' },
+        { id: '33.5', name: 'The Witch Craze: The Bamberg Hunt, 1623–32', sub: 'The prince-bishop, the Drudenhaus, Junius and the Swedes' },
+        { id: '33.6', name: 'The Witch Craze: Matthew Hopkins, 1645–47', sub: 'East Anglia, John Stearne, John Gaule and the methods used' },
+        { id: '33.7', name: 'The Witch Craze: Cotton Mather and Salem, 1692–93', sub: 'Samuel Parris, Tituba, Increase Mather and Governor Phips' },
         { id: '34.2.1', name: 'Poverty and Health: The Impetus for Public Health', sub: 'Towns, cholera, reports, technology and attitudes' },
         { id: '34.2.2', name: 'Poverty and Health: Changes in Public Health', sub: 'Vaccination, sewers, housing, children and the Acts' },
         { id: '34.2.3', name: 'Poverty and Health: Paupers and Pauperism, 1780–1832', sub: 'Speenhamland, Gilbert’s Act, Malthus and Swing' },
