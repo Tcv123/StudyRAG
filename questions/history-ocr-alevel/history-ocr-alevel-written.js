@@ -10456,6 +10456,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y307.1": {
+  "green": [
+   {
+    "q": "Outline two aims of Henry VII's foreign policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Recognition of the dynasty\n• End of help for pretenders\n• Peace\n• Trade\n• Prestige",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two instruments of Tudor foreign policy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Marriage\n• Alliance\n• War\n• Trade embargo\n• Subsidies\n• Privateers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why England could not match France or Spain.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Population\n• Income\n• Army\n• Few allies\n• Debt",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three marriages that affected Tudor foreign policy.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Arthur and Catherine\n• Margaret and James IV\n• Mary and Louis XII\n• Henry and Anne of Cleves\n• Mary I and Philip\n• Elizabeth's courtships",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why royal marriages were important in Tudor foreign policy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Recognition\n• Alliance\n• Heirs\n• Claims\n• Peace",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why religion became more important in foreign policy after 1534.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rome\n• Isolation\n• Mary\n• Papal bull\n• Dutch",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why England avoided long wars on land.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Army\n• Parliament\n• Allies\n• Scotland",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why trade was used as a weapon.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cloth\n• Antwerp\n• 1493\n• 1563\n• 1568\n• Cheap",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Dynastic interests were the most important influence on Tudor foreign policy in the period from 1485 to 1603.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Henry VII, Henry VIII, Mary\n• Against: religion, trade, security under Elizabeth\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"War achieved less than diplomacy for the Tudors in the period from 1485 to 1603.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• War: 1513, 1540s, 1558, 1588\n• Diplomacy: 1489, 1502, 1518, 1560\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y307.2": {
+  "green": [
+   {
+    "q": "Outline two terms of the Treaty of Etaples.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• French pension\n• No help for rebels\n• English army leaves\n• France keeps Brittany",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the Battle of Flodden.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• James IV dead\n• Infant king\n• Safe border\n• Catherine's credit\n• No conquest",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the Treaty of Edinburgh of 1560.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• French leave\n• English leave\n• Fortifications\n• Arms of England\n• Council of nobles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three English invasions of France or Scotland between 1485 and 1603.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1492\n• 1513\n• 1522 to 1523\n• 1542\n• 1544\n• 1547\n• 1560\n• 1562",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Henry VII went to war with France in 1492.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Brittany\n• Warbeck at the French court\n• Honour\n• Money from Parliament and a pension",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Henry VII made peace with Scotland.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost of war in 1497\n• Warbeck\n• Safe northern border\n• Marriage",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why England lost Calais in 1558.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poor defences\n• Winter attack\n• War for Spain\n• Lack of money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Elizabeth sent help to the Scottish Protestants in 1560.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• French garrison\n• Mary's claim\n• Cecil\n• Religion\n• Border",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Treaty of Edinburgh was the most important turning point in relations with Scotland in the period from 1485 to 1603.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: French leave, Protestant\n• Against: 1502, 1513, 1568, 1586\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Relations with France were more important to the Tudors than relations with Scotland in the period from 1485 to 1603.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• France: wars, cost\n• Scotland: border, succession\n• Links\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y307.3": {
+  "green": [
+   {
+    "q": "Outline two results of the Treaty of Medina del Campo.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Marriage of Arthur and Catherine\n• No shelter for rebels\n• Allies against France\n• Lower customs duties",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons why the Netherlands mattered to England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Cloth\n• Antwerp\n• Invasion coast\n• Religion\n• Rivers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three reasons for tension with Spain.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Religion\n• Genoese loan, 1568\n• Netherlands\n• Drake\n• Ridolfi and Throckmorton plots\n• Mary's death",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events that harmed relations with Spain between 1568 and 1585.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Pay ships\n• San Juan\n• Bull\n• Ridolfi\n• Drake\n• Throckmorton\n• Nonsuch",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Henry VII's relations with Burgundy were difficult.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Margaret\n• Warbeck\n• Cloth trade\n• Suffolk",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why England went to war with Spain in 1585.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Netherlands\n• Religion\n• Drake\n• Plots\n• Alliance of Spain with French Catholics",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Philip II was important to England in the 1550s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Marriage\n• War with France\n• Trade\n• Protected Elizabeth\n• Offer to marry her",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Dutch Revolt was a problem for Elizabeth.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rebels\n• Alva\n• Trade\n• France\n• Religion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religion was the main reason why relations between England and Spain changed in the period from 1485 to 1603.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: annulment, 1570, plots\n• Against: Netherlands, trade, decline of France\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Trade was the most important factor in relations with Burgundy and the Netherlands in the period from 1485 to 1603.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1493, 1496, embargoes\n• Against: Margaret, Dutch Revolt, strategy\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y307.4": {
+  "green": [
+   {
+    "q": "Outline two ways in which war was paid for.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Subsidies\n• Loans\n• Debasement\n• Land sales\n• Monopolies\n• Pension",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of foreign war on ordinary people.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tax\n• Service\n• Prices\n• Lost trade\n• Billeting",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three effects of the war on England.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• High taxes\n• Sale of Crown land\n• Fall of Essex\n• Troops pressed from the counties\n• Debts left to James I",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three rebellions or protests linked to foreign policy.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Yorkshire 1489\n• Cornish 1497\n• Amicable Grant 1525\n• Wyatt 1554\n• Northern Earls 1569\n• Tyrone 1594",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Amicable Grant was a failure.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• No consent from Parliament\n• Earlier taxes\n• Unemployment in cloth towns\n• Risings in Suffolk",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Spain became involved in Ireland.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War since 1585\n• Catholic cause\n• Revenge for Cadiz\n• Tyrone's letters",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the wars of the 1540s damaged the economy.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cost\n• Debasement\n• Land\n• Debt\n• Prices",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the war with Spain led to harsher treatment of Catholics.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bull\n• Plots\n• Priests\n• Armada\n• Laws",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The most important effect of foreign policy on England in the period from 1485 to 1603 was financial.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1525, 1540s, 1590s\n• Against: religion, succession, Ireland\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Foreign policy did more to weaken than to strengthen the Tudor monarchy in the period from 1485 to 1603.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Weaken: debt, revolt\n• Strengthen: recognition, navy, 1588\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y307.5": {
+  "green": [
+   {
+    "q": "Outline two aims of Henry VIII in foreign affairs in 1509.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Glory\n• French crown\n• Honour\n• Alliance with Spain\n• Equal of other kings",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two results of the war of 1512 to 1514.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tournai\n• Pension\n• Flodden\n• Marriage\n• Cost",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the Field of the Cloth of Gold.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Tents\n• Jousts\n• Palace\n• Feasts\n• Two kings",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three rulers or ministers who mattered in the years 1509 to 1520.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Ferdinand\n• Maximilian\n• Louis XII\n• Francis I\n• James IV\n• Wolsey\n• Charles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Wolsey rose to power so quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War of 1513\n• Hard work\n• Henry's dislike of business\n• Church posts\n• Older councillors stepped back",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the early foreign policy of Henry VIII brought few gains.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Unreliable allies\n• Cost\n• France's strength\n• Changing alliances\n• Wolsey's aims",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the victory at Flodden mattered.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Death of James IV\n• Safer border\n• Won while Henry was abroad\n• Catherine's part",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Treaty of London was important in 1518.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Status\n• Peace\n• Wolsey\n• Pope\n• Collective",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The King of England wished to be thought the maker of his own policy, and the Cardinal was too clever to disagree. But who found the shoes, the beer and the biscuits for thirty thousand men in 1513? Who took a papal plan for a truce in 1518 and turned it into a festival in honour of London? Henry hunted while Wolsey wrote. The ambassadors understood this well. When they wanted an answer they went to York Place, and they went to court only for the music.\nPassage B: Wolsey was a servant, though a splendid one. It was Henry who chose war in 1512, when Wolsey was still a mere almoner and most of the Council wanted peace. It was Henry who insisted on leading his army to France, and Henry who dreamed of the French crown. The Cardinal's skill lay in finding ways to give his master what he wanted, whether that was war in 1513 or glory without war in 1518. A minister who had tried to do anything else would not have lasted a year.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Wolsey and Henry in foreign policy, 1509 to 1520",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Wolsey dominant\n• Support: supply of 1513, Treaty of London\n• Passage B: Henry's aims\n• Support: war of 1512, personal leadership\n• Partnership view\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Henry VIII gained little of value from his foreign policy in the years 1509 to 1520.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: cost, Tournai, allies' betrayal\n• Against: Flodden, pension, 1518, status\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y307.6": {
+  "green": [
+   {
+    "q": "Outline two reasons why Calais mattered to England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Last land in France\n• Wool\n• Channel\n• Pride\n• Bridgehead",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two weaknesses in the defence of Calais in 1558.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Small garrison\n• Old walls\n• Few supplies\n• Outer forts\n• Late warning",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reactions in England to the loss of Calais.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Shock\n• Blame of Philip\n• Anger at Wentworth\n• Tax\n• Low morale",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three events from the Spanish marriage to the Treaty of Cateau-Cambrésis.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• 1554\n• Philip's visit\n• Stafford\n• June 1557\n• Saint-Quentin\n• January 1558\n• Mary's death\n• 1559",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why England lost Calais in 1558.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poor defences\n• Winter attack\n• War for Spain\n• Lack of money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why England declared war on France in June 1557.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Philip\n• Mary\n• Stafford\n• Exiles\n• Scotland",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Calais was expensive to hold.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Garrison\n• Walls\n• Supplies\n• Less wool\n• Threat",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Elizabeth I did not recover Calais.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Treaty\n• Money\n• Philip\n• Le Havre\n• France's will",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: England lost Calais because it had a Spanish king. There was no quarrel with France in 1557 that could not have been settled by a letter. The Council said so and was told to change its mind. Philip came to London in March, stayed for as long as it took to get his declaration of war, and left for good in July. Six months later the French, who could not beat him, took their revenge on his wife. Never did a country pay so much for a wedding.\nPassage B: Philip has been made to carry a burden that belongs to others. For ten years no money had been spent on the walls of Calais that could be saved. In the autumn of 1557 the garrison was reduced because winter was thought to be a sufficient guard. Philip sent word that an attack was coming, and offered men. Lord Wentworth replied that all was well until he could see the enemy from his window. The town fell to an accountant before it fell to Guise.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the responsibility for the loss of Calais",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Philip and the marriage\n• Support: council's doubts, Stafford as only trigger\n• Passage B: neglect and local failure\n• Support: garrison, winter, forts lost\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The loss of Calais did more good than harm to England.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Good: savings, fewer wars, sea\n• Harm: pride, Channel, Mary's authority, morale\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y307.7": {
+  "green": [
+   {
+    "q": "Outline two reasons why the Armada was defeated.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Fireships\n• Better guns\n• Parma not ready\n• Storms\n• Poor supplies",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two motives of Philip II for sending the Armada.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Religion\n• Netherlands\n• Drake\n• Mary Stuart\n• Prestige",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two preparations made in England against invasion.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Ships\n• Beacons\n• Trained bands\n• Tilbury\n• Forts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages of the Armada campaign.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Cadiz\n• Lisbon\n• Plymouth\n• Channel\n• Calais\n• Gravelines\n• Scotland and Ireland",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Philip II decided to invade England.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Leicester\n• Drake\n• Mary\n• Pope\n• Dutch",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Armada was delayed until 1588.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Cadiz\n• Santa Cruz\n• Supplies\n• Money\n• Storm",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the plan to join Parma failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Communication\n• Dutch\n• Deep harbour\n• Fireships\n• Wind",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the English navy was ready for war by 1588.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hawkins\n• Design\n• Guns\n• Drake\n• Private ships",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The Armada was defeated in Madrid. A king who had never fought at sea drew up a plan that no sailor would have signed. His fleet was to meet his army at a place where there was no harbour deep enough for the ships, and where the Dutch held all the shallow water. When his admiral asked what would happen if Parma was not ready, he was told to trust in God. The English had only to follow the great ships up the Channel and wait for the plan to break.\nPassage B: The English won because they had better ships and knew what to do with them. Hawkins had given the Queen low, fast galleons with heavy guns that could be loaded again and again. The Spaniards had soldiers waiting to board an enemy who would not come near. At Gravelines the English closed the range at last and tore the hulls of the finest ships in Spain. Medina Sidonia did not turn north because of a flaw in the plan. He turned north because he was being beaten.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the reasons for the defeat of the Armada",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Philip's plan\n• Support: no deep port, Parma's delay\n• Passage B: English ships and gunnery\n• Support: Hawkins, Gravelines, few ships sunk\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The defeat of the Armada was a turning point in English foreign policy.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: survival, prestige, Protestant cause\n• Against: 1589, new fleets, caution, 1604\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y313.1": {
   "green": [
    {

@@ -1,0 +1,74 @@
+# Scotland and France 1485-1603
+## green
+@Y106.2.green 2,7,10,11,13
+@Y106.3.green 6,10,11
+@history-aqa-alevel/1C.2.green 18
+@history-aqa-alevel/1C.3.green 16,17,20
+Which truce with Scotland did Henry VII sign in 1497? | Ayton | Etaples | Greenwich | Berwick
+At which battle of 1542 were the Scots badly beaten? | Solway Moss | Flodden | Pinkie | Langside
+What was the "rough wooing"? | English attacks to force a marriage between Edward and Mary Stuart | Scottish raids to win back the town of Berwick from Henry VII | French attempts to marry Elizabeth to the Duke of Anjou | A tournament held by Henry VIII to impress the French
+What was the friendship between Scotland and France called? | The Auld Alliance | The Holy League | The Lordly Union | The Grand Contract
+Which French prince did Mary, Queen of Scots marry in 1558? | Francis, the Dauphin | Henry of Navarre | The Duke of Anjou | Charles of Angoulême
+Which French port did Elizabeth's troops hold for a time in 1562 to 1563? | Le Havre | Calais | Boulogne | Brest
+Which Anglo-French treaty was signed in April 1572? | Blois | Troyes | Etaples | Cambrai
+Which massacre shook relations with France in August 1572? | St Bartholomew's Day | Vassy | Glencoe | Antwerp
+## amber
+@Y106.2.amber 6,7
+@Y106.3.amber 8
+@history-aqa-alevel/1C.2.amber 15
+@history-aqa-alevel/1C.3.amber 3,17,20
+What was the "Auld Alliance" in practice? | Scotland attacked England when England was at war with France | Scotland sent its taxes to France when the harvest had failed | France let the Scots choose its king when the old one died | England and Scotland joined together against the French king
+Why did peace with Scotland break down under Henry VIII? | He attacked France, and James IV honoured the French alliance | He attacked Spain, and James IV claimed the English throne | He refused to pay a pension that his father had promised to James | He supported a Scottish rebel who had taken over Edinburgh Castle
+Why did the Treaty of Greenwich of 1543 fail? | The Scots Parliament rejected it, as many feared English control | The Pope rejected it, as the two children were close relations | The French king had signed it, as he hoped to win back Boulogne | The English Parliament rejected it, as it would cost too much
+What was the effect of the "rough wooing"? | It drove the Scots towards France, and Mary was sent there in 1548 | It won over the Scots, and Mary was married to Edward VI in 1548 | It ended the French alliance, and Scotland was joined to England | It had no effect, as English troops never crossed the Scottish border
+Why did Henry VIII's capture of Boulogne bring little gain? | It cost a fortune to take and hold, and was sold back in 1550 | It was given to Charles V, who used it to attack English ships | It was lost within a week, and Henry had to pay for its repair | It was too far inland, and no supplies could be brought to it
+Why were French troops in Scotland a danger in 1559? | France ruled there through Mary of Guise, and Mary Stuart claimed the English throne | France had been invited there by Elizabeth, and the troops had refused to leave the country | They were there to join the Spanish, and Philip had promised them the county of Kent | They were there to protect the Protestants, and Elizabeth wanted a Catholic Scotland
+What was agreed in the Treaty of Edinburgh? | French and English troops would leave, and Elizabeth's right to her throne was accepted | French troops would stay, and Mary Stuart would become Queen of England within a year | Scotland would become part of England, and its Parliament would be closed for good | England would pay a yearly sum to Scotland, and Calais would be returned to Elizabeth
+Why did Elizabeth's help to the French Protestants in 1562 fail? | The Huguenots made peace and joined in driving the English from Le Havre | The Huguenots were too strong and refused to accept any help from abroad | The Spanish fleet sank her ships before they had reached the French coast | The Scots attacked in the north, and the whole army had to return home
+Why did England and France draw together after 1570? | Both feared the growing power of Spain in the Netherlands | Both wished to divide the kingdom of Scotland between them | Both had become Protestant and wanted to attack the Pope | Both had lost their colonies in America to the Portuguese
+Why did France stop being a serious threat after 1562? | It was weakened by decades of civil war over religion | It was conquered by Spain and lost its own king | It had lost all its ports and could not build ships | It had signed a marriage treaty with Mary I
+How did relations with Scotland improve after 1567? | A Protestant government ruled for the young James VI | A Catholic government asked Elizabeth to be its queen | The French garrison was doubled and kept the peace | Mary Stuart returned to rule with English soldiers
+What did the Treaty of Berwick of 1586 give James VI? | A pension and a hope of the English throne | A French bride and a hope of Calais | An English army and the town of Berwick | A seat in Parliament and lands in Kent
+Why did Elizabeth support Henry IV of France in the 1590s? | To keep Spain from controlling France and the Channel ports | To make herself Queen of France after his death | To help the Catholic League to take over Paris | To win back Boulogne and the province of Normandy
+## red
+@Y106.2.red 9
+When did Scotland cease to be a traditional enemy of England? | 1560, because the French left and a Protestant party was in power, though Mary still caused worry | 1513, because Flodden had destroyed the country and there was no more fighting on the border | 1547, because Pinkie had made all Scots accept a union with Edward VI and with his Council | 1603, because the two countries had been at war without a break for the whole of the period
+When did France cease to be the main enemy? | In stages: 1559 to 1564 ended the fight over Calais, and fear of Spain brought friendship by 1572 | At once in 1492, because Henry VII's treaty was never broken by him or by any later Tudor ruler | In 1520, because the kings had agreed at the Field of the Cloth of Gold to share the French crown | Never, because Elizabeth had been at war with every king of France from 1558 until her death
+Which was the greater mistake: war with France or war with Scotland in the 1540s? | Scotland, because force pushed it into French hands, though the French war cost far more money | France, because the war there had led to the marriage of Mary Stuart and Philip II of Spain | Neither, because both of the wars had brought in more money than the Crown had spent on them | Scotland, because the English lost all of the battles and also had to give up Berwick in 1547
+Which monarch handled Scotland best? | Henry VII or Elizabeth, because both won security at low cost by treaties | Henry VIII or Somerset, because both won security at low cost by battles | Mary I, because she married the Scottish king and moved her court north | Edward VI, because he led the army himself and had won over the Scots
+How should Flodden be judged? | A great victory in battle that brought little lasting change in policy | A great defeat in battle that lost England the whole of the north | A small raid that is important only because Henry VIII was present | A turning point that led at once to the union of the two crowns
+What explains the end of the Auld Alliance? | The Scottish Reformation, resentment of French troops and English help in 1560 | The death of James IV, the loss of Berwick and Spanish help in the year 1513 | The marriage of Mary to Philip, who had made the Scots promise to leave France | The Field of the Cloth of Gold, where Francis I had given up Scotland to Henry
+How significant was the loss of Calais for relations with France? | It hurt pride, but it removed a costly foothold and one cause of further war | It hurt trade so badly that England had to join France against the Spanish | It had no effect on opinion, because few in England had ever heard of Calais | It made war certain, and each later Tudor army was sent to win back the town
+Which overall judgement on Scotland and France is best supported? | They were linked problems, and peace with one was hard while the other was hostile | They were separate problems, and events in one had no influence upon the other | They were minor problems, and Tudor rulers gave little time or money to either | They were solved in 1492 and in 1497, and later rulers had no need to act again
+Did English policy or outside events do more to end the old hostility? | Outside events such as the Scottish Reformation and French civil war gave the chance, and English policy took it | English policy alone, because Elizabeth had caused the Scottish Reformation and had started the French civil war | Outside events alone, because no English ruler had ever sent money, troops or ambassadors to either country | Neither, because both of the old enemies were still at war with England on the day that Elizabeth had died
+## w-green
+@Y106.2.w-green 2
+O4 | results of the Battle of Flodden. | James IV dead; Infant king; Safe border; Catherine's credit; No conquest
+O4 | terms of the Treaty of Edinburgh of 1560. | French leave; English leave; Fortifications; Arms of England; Council of nobles
+O6 | English invasions of France or Scotland between 1485 and 1603. | 1492; 1513; 1522 to 1523; 1542; 1544; 1547; 1560; 1562
+## w-amber
+@Y106.2.w-amber 2,4
+@history-aqa-alevel/1C.3.practice 10
+P10 | Explain why Elizabeth sent help to the Scottish Protestants in 1560. | French garrison; Mary's claim; Cecil; Religion; Border
+## w-red
+E25 | The Treaty of Edinburgh was the most important turning point in relations with Scotland in the period from 1485 to 1603. | For: French leave, Protestant; Against: 1502, 1513, 1568, 1586; Judgement
+E25 | Relations with France were more important to the Tudors than relations with Scotland in the period from 1485 to 1603. | France: wars, cost; Scotland: border, succession; links; Judgement
+## practice
+@Y106.2.practice 7,13,17
+@Y106.3.practice 9
+O4 | reasons why Henry VIII invaded France in 1544. | Glory; Alliance with Charles; Scotland; Pension; Boulogne
+O4 | mistakes made by Somerset in Scotland. | Garrisons; Cost; Mary escapes; French land; Neglect of home
+O6 | treaties with France between 1485 and 1603. | Etaples; London; Ardres 1546; Boulogne 1550; Cateau-Cambrésis; Troyes; Blois
+P10 | Explain why the marriage of Edward and Mary Stuart never took place. | Greenwich; Scots Parliament; Rough wooing; France; Religion
+P10 | Explain why England and France signed the Treaty of Blois in 1572. | Spain; Alva; Huguenots; Scotland; Defence
+P10 | Explain why Mary, Queen of Scots affected relations with both Scotland and France. | Guise; Claim; Exile; Plots; Execution
+E25 | Henry VIII failed in his policy towards Scotland. | For: Greenwich, France; Against: Flodden, Solway Moss; Judgement
+E25 | Religion did more than anything else to end the old hostility between England and Scotland. | For: 1560, 1567; Against: French troops, marriage, money; Judgement
+E25 | France was a greater threat than Scotland throughout the Tudor period. | For: size, Calais; Against: civil wars, border; Judgement
+E25 | War with France brought the Tudors nothing but debt. | For: 1513, 1544, 1557; Against: pensions, status; Judgement
+E25 | The Scottish border was more secure in 1603 than in 1485 because of English skill. | For: Henry VII, Cecil; Against: Scottish Reformation, French weakness; Judgement
+E25 | Somerset's policy in Scotland was the worst failure of Tudor foreign policy. | For: cost, French; Against: Calais, 1520s; Judgement
+E25 | The loss of Calais was the main turning point in relations with France. | For: last foothold; Against: 1492, 1562, 1572; Judgement
+E25 | Tudor claims to the French throne were never serious. | For: Etaples; Against: 1513, 1520s; Judgement
+E25 | Marriage was more effective than war in dealing with Scotland. | For: 1503; Against: 1513, 1560; Judgement
+E25 | By 1572 England had no traditional enemies left. | For: Edinburgh, Blois; Against: massacre, Mary, Spain; Judgement
