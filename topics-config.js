@@ -4358,7 +4358,7 @@
       emoji: '📜',
       page: 'diagnostics/history-aqa-alevel-diagnostic.html',
       examinedTotal: 10,
-      /* One breadth study and one depth study, so 10 of these 128 topics are examined.
+      /* One breadth study and one depth study, so 10 of these 140 topics are examined.
          AQA has more options than these; they are added when their content is built. */
       optionGroups: [
         {
@@ -4382,8 +4382,10 @@
           prompt: 'Which depth study are you taking for Component 2?',
           choices: [
             { value: '2B', label: '2B The Wars of the Roses, 1450–1499', prefix: '2B.' },
+            { value: '2C', label: '2C The Reformation in Europe, c1500–1564', prefix: '2C.' },
             { value: '2D', label: '2D Religious Conflict and the Church in England, c1529–c1570', prefix: '2D.' },
             { value: '2E', label: '2E The English Revolution, 1625–1660', prefix: '2E.' },
+            { value: '2F', label: '2F The Sun King: Louis XIV, France and Europe, 1643–1715', prefix: '2F.' },
             { value: '2G', label: '2G The Birth of the USA, 1760–1801', prefix: '2G.' },
             { value: '2H', label: '2H France in Revolution, 1774–1815', prefix: '2H.' },
             { value: '2J', label: '2J America: A Nation Divided, c1845–1877', prefix: '2J.' },
@@ -4439,6 +4441,12 @@
         { id: '2B.4', name: 'Wars of the Roses: Edward IV, 1471–83', sub: 'Finance, France, Clarence, the regions' },
         { id: '2B.5', name: 'Wars of the Roses: Downfall of the Yorkist Monarchy, 1483–86', sub: 'Richard III, the princes, Bosworth' },
         { id: '2B.6', name: 'Wars of the Roses: End of the Yorkist Dynasty, 1486–99', sub: 'Simnel, Stoke, Warbeck, Warwick' },
+        { id: '2C.1', name: 'Reformation in Europe: The Condition of the Church, c1500–17', sub: 'Abuses, humanism, popular piety' },
+        { id: '2C.2', name: 'Reformation in Europe: The Challenge of Luther, 1517–21', sub: '95 Theses, Leipzig, Diet of Worms' },
+        { id: '2C.3', name: 'Reformation in Europe: The Protestant Challenge, 1521–31', sub: 'Peasants’ War, Zwingli, Augsburg Confession' },
+        { id: '2C.4', name: 'Reformation in Europe: The Expansion of the Reformation, 1531–41', sub: 'Schmalkaldic League, Münster, Regensburg' },
+        { id: '2C.5', name: 'Reformation in Europe: The Second Wave of Protestant Reform, 1541–64', sub: 'Calvin, Geneva, Peace of Augsburg' },
+        { id: '2C.6', name: 'Reformation in Europe: The Catholic Reformation, 1531–64', sub: 'Jesuits, Paul III, Council of Trent' },
         { id: '2D.1', name: 'Religious Conflict: The Church in c1529', sub: 'Parishes, Wolsey, humanists, critics' },
         { id: '2D.2', name: 'Religious Conflict: The Break from Rome, c1529–36', sub: 'Annulment, Cromwell, supremacy, More' },
         { id: '2D.3', name: 'Religious Conflict: Change and Reaction, 1536–47', sub: 'Monasteries, Pilgrimage of Grace, Six Articles' },
@@ -4451,6 +4459,12 @@
         { id: '2E.4', name: 'English Revolution: War and Radicalism, 1642–46', sub: 'Battles, New Model Army, sects' },
         { id: '2E.5', name: 'English Revolution: Disintegration, 1646–49', sub: 'Putney, Levellers, purge, execution' },
         { id: '2E.6', name: 'English Revolution: Experiments in Government, 1648–60', sub: 'Rump, Cromwell, radicals, Restoration' },
+        { id: '2F.1', name: 'The Sun King: The Regency, 1643–61', sub: 'Mazarin, the Frondes, Westphalia' },
+        { id: '2F.2', name: 'The Sun King: Absolutism at Home, 1661–85', sub: 'Versailles, Colbert, Huguenots' },
+        { id: '2F.3', name: 'The Sun King: Louis XIV and Europe, 1661–85', sub: 'Dutch War, Louvois, Reunions' },
+        { id: '2F.4', name: 'The Sun King: Challenges at Home, 1685–1715', sub: 'Taxes, famine, Camisards, Jansenists' },
+        { id: '2F.5', name: 'The Sun King: Challenges in Europe, 1685–97', sub: 'William III, Grand Alliance, Ryswick' },
+        { id: '2F.6', name: 'The Sun King: France Defeated, 1697–1715', sub: 'Spanish succession, Blenheim, Utrecht' },
         { id: '2G.1', name: 'Birth of the USA: Britain and the Colonies, 1760–63', sub: 'Mercantilism, assemblies, peace of 1763' },
         { id: '2G.2', name: 'Birth of the USA: Enforcing the Colonial Relationship, 1763–74', sub: 'Stamp Act, Townshend, Tea Party' },
         { id: '2G.3', name: 'Birth of the USA: Ending the Colonial Relationship, 1774–76', sub: 'Congress, Paine, Declaration, loyalists' },
