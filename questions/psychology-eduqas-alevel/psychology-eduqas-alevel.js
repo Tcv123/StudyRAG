@@ -3671,22 +3671,22 @@ const PSYCHOLOGY_EDUQAS_ALEVEL_QUESTIONS = {
     "answer": 2
    },
    {
-    "q": "What is aversion therapy based on?",
+    "q": "Which addiction is a behavioural addiction and does not involve a substance?",
     "options": [
-     "Social learning",
-     "Classical conditioning",
-     "Cognitive bias",
-     "Free will"
+     "Smoking",
+     "Gambling",
+     "Alcohol",
+     "Heroin"
     ],
     "answer": 1
    },
    {
-    "q": "Which addiction is a behavioural addiction and does not involve a substance?",
+    "q": "What is relapse?",
     "options": [
-     "Gambling",
-     "Smoking",
-     "Alcohol",
-     "Heroin"
+     "Going back to an addiction after a time without it",
+     "Needing more of a substance to feel the same effect",
+     "Feeling ill in the first few days after giving it up",
+     "Trying a substance for the first time with friends"
     ],
     "answer": 0
    },
@@ -3883,12 +3883,12 @@ const PSYCHOLOGY_EDUQAS_ALEVEL_QUESTIONS = {
     "answer": 1
    },
    {
-    "q": "Disulfiram makes a person feel very sick if they drink alcohol. Which treatment uses it?",
+    "q": "After several sessions of aversion therapy, Dan feels sick at the smell of beer alone. What is the smell of beer now?",
     "options": [
-     "Aversion therapy",
-     "Covert sensitisation",
-     "Cognitive behaviour therapy",
-     "Nicotine replacement therapy"
+     "A conditioned stimulus",
+     "An unconditioned stimulus",
+     "An unconditioned response",
+     "A neutral stimulus"
     ],
     "answer": 0
    },
@@ -5390,22 +5390,22 @@ const PSYCHOLOGY_EDUQAS_ALEVEL_QUESTIONS = {
     "answer": 2
    },
    {
-    "q": "What does an adoption study compare?",
+    "q": "An adopted boy offends. His biological father has a conviction, but his adoptive father does not. Which explanation does this fit best?",
     "options": [
-     "Identical twins with non-identical twins raised at home",
-     "Children with their biological parents and their adoptive parents",
-     "Children before they are adopted with children who are older",
-     "Adoptive parents with parents who have no children of their own"
+     "Differential association",
+     "Inherited criminality",
+     "Gender socialisation",
+     "Normalisation of crime"
     ],
     "answer": 1
    },
    {
-    "q": "In a twin study, what does a higher concordance rate in MZ than in DZ twins suggest?",
+    "q": "What concordance rate would we expect in MZ twins if genes alone caused crime?",
     "options": [
-     "Genes play a part",
-     "Only the environment matters",
-     "The twins were raised apart",
-     "The sample was too small"
+     "100%",
+     "50%",
+     "25%",
+     "0%"
     ],
     "answer": 0
    },
@@ -5532,12 +5532,12 @@ const PSYCHOLOGY_EDUQAS_ALEVEL_QUESTIONS = {
     "answer": 0
    },
    {
-    "q": "Raine et al. measured brain activity after the murders took place. Why does this matter?",
+    "q": "Raine et al. (1997) studied murderers who had pleaded not guilty by reason of insanity. What does this limit?",
     "options": [
-     "We can't tell if the people in the control group were telling the truth",
-     "The scanner could not show which part of the brain was the most active",
-     "The people charged with murder were not allowed to use any medication",
-     "We can't tell if the brain difference came before or after the violence"
+     "Whether brain scans can show activity in the cortex",
+     "Whether the murderers had really been convicted of a crime",
+     "Whether the control group had been matched for age and sex",
+     "Whether the findings apply to other violent offenders"
     ],
     "answer": 3
    },

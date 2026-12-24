@@ -1,12 +1,25 @@
 # Topic 9.1 Research methods
 ## green
-@7.green 1-13,15-17
+@7.green 1-8,10-12,15,17
+What is a closed question? | One with a fixed set of answers to choose from | One that people may refuse to answer at all | One that is asked after the study has ended | One that people answer in their own words
+What is qualitative data? | Data in words that describe thoughts or behaviour | Data in numbers that can be put into a graph | Data that have been checked by a second person | Data that come only from a laboratory study
+What is a confounding variable? | One that changes with the independent variable and affects the result | One that the researcher measures at the end of the experiment | One that is kept exactly the same for all of the participants | One that has only two categories, such as yes and no
 What are primary data? | Data that the researcher collects first-hand | Data that have been published before | Data that are made up only of numbers | Data from the first participant
 What does a matched pairs design do? | Pairs different people who are alike on key features | Uses the same people in each condition | Puts people into groups by chance alone | Pairs each person with their own twin
 What is nominal data? | Data in categories, such as yes or no | Data that are put in order, such as race places | Data on a scale with equal gaps | Data made up of long written answers
 What does the standard deviation show? | How spread out scores are around the mean | The middle score in a set of data | The most common score in a set of data | The gap between two conditions
 ## amber
-@7.amber 1,4-20
+@7.amber 1,6,11,12,16,17,19,20
+A researcher takes every 8th name from a school register. Which sampling method is this? | Systematic | Stratified | Volunteer | Opportunity
+A poster asks people who are interested in sleep to email the researcher. What is the main weakness of the sample? | Volunteers may be more motivated than most people | Every person in the town has an equal chance to be picked | The researcher picks only people who are nearby | It needs a full list of names in the target population
+Participants do the same memory task twice and score higher the second time. What may have caused this? | A practice effect | A fatigue effect | An investigator effect | A floor effect
+Which technique stops both the participants and the person testing them from knowing who is in which condition? | A double-blind procedure | A single-blind procedure | A matched pairs design | A pilot study
+Two observers watch the same children and agree on 90% of their records. What does this show? | Good inter-rater reliability | Good ecological validity | Poor test-retest reliability | Poor inter-rater reliability
+In a negatively skewed distribution, which is usually the correct order from lowest to highest? | Mean, median, mode | Mode, median, mean | Median, mode, mean | Mode, mean, median
+A correlation of +0.75 is found between hours of sleep and mood scores. What can be concluded? | People who sleep more tend to have higher mood scores | Sleeping for longer causes a person's mood to improve | People who sleep more tend to have lower mood scores | There is no link between sleep and a person's mood
+What is a Type II error? | Keeping the null hypothesis when there is a real effect | Rejecting the null hypothesis when there is no real effect | Choosing a test that does not suit the level of data | Reporting a probability that is higher than 1.0
+Which change makes a Type I error less likely? | Using p ≤ .01 in place of p ≤ .05 | Using p ≤ .10 in place of p ≤ .05 | Using a one-tailed test in place of a two-tailed test | Using nominal data in place of interval data
+What is the range of 4, 9, 11, 15 and 21? | 17 | 11 | 12 | 21
 What is a histogram used for? | Continuous data in intervals, with bars that touch | Data in separate categories, with gaps between bars | Two co-variables, with a point for each person | The themes that were found in an interview
 In a normal distribution, about what share of scores is within one standard deviation of the mean? | 68% | 50% | 95% | 99%
 ## red

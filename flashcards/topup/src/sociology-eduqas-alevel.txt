@@ -547,13 +547,13 @@ What does "getting in, staying in and getting out" describe? ~~ The stages of pa
 What do interactionists say about crime statistics? ~~ They are socially constructed by police decisions.
 
 ## 2.3
-What is a "pilot study"? ~~ A small trial run before the main research.
-What is a "random sample"? ~~ One in which every person has an equal chance of being picked.
-What is a "hypothesis"? ~~ A statement that research sets out to test.
-What does "operationalise" mean? ~~ Turn a concept into something that can be measured.
-What is "informed consent"? ~~ Agreeing to take part after being told what is involved.
-What is a "sampling frame"? ~~ A list from which a sample is chosen.
-What is a "gatekeeper" in research? ~~ Someone who can allow or refuse access to a group.
+What is an "aim" in research? ~~ What the researcher hopes to find out.
+What is a "literature review"? ~~ A summary of earlier research on the topic.
+What is a "sample"? ~~ The smaller group of people who are studied.
+What is "non-response"? ~~ When people who were chosen do not take part.
+What is an "interview schedule"? ~~ The list of questions an interviewer will ask.
+What is a "closed question"? ~~ One with set answers to choose from.
+What is a "longitudinal" study? ~~ One that returns to the same people over time.
 Who is a likely gatekeeper for research in a school? ~~ The head teacher.
 What is a DBS check for? ~~ To see if someone is suitable to work with children.
 Who usually has to give consent for research with young children, besides the child? ~~ A parent or guardian.
@@ -567,16 +567,16 @@ What is the "right to withdraw"? ~~ People may leave a study at any time.
 What does "debriefing" mean? ~~ Explaining the study to people afterwards.
 What does "access" mean in research? ~~ Getting to the people or data you need.
 What is a "representative" sample? ~~ One that is a small copy of the target population.
-What is "quota sampling"? ~~ Filling set numbers of people from each group.
-What is "systematic sampling"? ~~ Choosing every nth person from a list.
-What is "purposive sampling"? ~~ Picking people because they fit the aim of the study.
-Why do researchers review earlier studies first? ~~ To learn what is known and find gaps to explore.
-What is "attrition" in a longitudinal study? ~~ People drop out as time goes on.
+Which is the best way to operationalise "religiosity"? ~~ How often a person prays and goes to worship.
 Why might parents of truants be hard to survey by questionnaire? ~~ They may not return forms sent out by the school.
 What can a researcher do to reduce the power gap with pupils? ~~ Use an informal style and meet somewhere relaxed.
 Why should you choose a method before writing a sampling plan? ~~ The size and type of sample depend on how data will be collected.
 Why is an opportunity sample often used by students? ~~ It is quick and needs no list of names.
 Which step best protects people's identity? ~~ Changing names and removing details of places.
+What is a good reason for a pilot study in a student project? ~~ It shows which questions are unclear before it is too late.
+How can researchers lower the risk of socially desirable answers? ~~ Let people answer without giving a name.
+What is the problem with the question "Don't you agree that housework is unfair?" ~~ It leads people towards one answer.
+What is the problem with the question "Do you cook and clean?" ~~ It asks two things in one question.
 
 ## 3.1
 What are "life chances"? ~~ Opportunities for things that society values, such as health.

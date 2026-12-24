@@ -1,6 +1,7 @@
 # Component 3 Addictive behaviours
 ## green
-@17.green 1-5,8,10-14,20
+@17.green 1-5,8,10-13,20
+What is relapse? | Going back to an addiction after a time without it | Needing more of a substance to feel the same effect | Feeling ill in the first few days after giving it up | Trying a substance for the first time with friends
 @edexcel/8.green 13
 What does "co-morbidity" mean? | Having two or more disorders at once | Having the same disorder for many years | Passing a disorder on to your children | Being addicted to only one substance
 What are the three groups of explanations in Component 3? | Biological, individual differences and social psychological | Cognitive, behaviourist and psychodynamic | Genetic, chemical and electrical | Personal, family and medical
@@ -10,7 +11,8 @@ What does an antagonist do? | It blocks a receptor so that the drug has no effec
 In aversion therapy for alcohol, what is alcohol paired with? | A drug that causes sickness | A picture of a happy family | A calm and quiet place | A small reward of money
 What does it mean to call addiction a "brain disease"? | Drugs change the brain, so choice becomes harder | A virus in the brain makes people take drugs | People are born with part of the brain missing | Only people with brain injuries become addicted
 ## amber
-@17.amber 1,2,4,6-8,12,15,16,18-20
+@17.amber 1,2,4,6-8,12,15,16,18,19
+After several sessions of aversion therapy, Dan feels sick at the smell of beer alone. What is the smell of beer now? | A conditioned stimulus | An unconditioned stimulus | An unconditioned response | A neutral stimulus
 A field-dependent person finds it hard to do what? | Pick out detail from its background | Feel happy in a crowd of people | Remember what happened as a child | Tell the time of day without a clock
 Why might field dependence be linked with addiction? | The person relies more on cues around them than on their own signals | The person has more dopamine receptors in the reward part of the brain | The person inherited a gene that breaks down alcohol very slowly | The person has never seen anyone else drink alcohol or take a drug
 Which of these is part of Lang's (1983) addictive personality? | Impulsive and sensation-seeking behaviour | A strong need for order and tidiness | A fear of new people and new places | A calm mood that rarely changes

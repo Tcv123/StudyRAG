@@ -2583,12 +2583,12 @@ const PSYCHOLOGY_EDEXCEL_ALEVEL_QUESTIONS = {
     "answer": 2
    },
    {
-    "q": "Which hormone is most often linked to aggression?",
+    "q": "What does \"antisocial behaviour\" mean?",
     "options": [
-     "Oestrogen",
-     "Testosterone",
-     "Melatonin",
-     "Leptin"
+     "Behaviour of a person who prefers to spend time alone",
+     "Behaviour that causes harm, alarm or distress to others",
+     "Behaviour that is always punished with time in prison",
+     "Behaviour that a person has inherited from a parent"
     ],
     "answer": 1
    },
@@ -4160,82 +4160,82 @@ const PSYCHOLOGY_EDEXCEL_ALEVEL_QUESTIONS = {
     "answer": 0
    },
    {
-    "q": "What is an opportunity sample?",
-    "options": [
-     "People who reply to an advert",
-     "Every tenth person on a list",
-     "People chosen by drawing names from a hat",
-     "People who are available at the time"
-    ],
-    "answer": 3
-   },
-   {
     "q": "In an independent groups design, what happens?",
     "options": [
      "Each participant takes part in every condition",
      "Each participant is matched with another person",
-     "Each participant takes part in one condition only",
-     "Each participant chooses a condition"
+     "Each participant chooses a condition",
+     "Each participant takes part in one condition only"
     ],
-    "answer": 2
+    "answer": 3
    },
    {
     "q": "In a repeated measures design, what happens?",
     "options": [
      "Different people take part in each condition",
-     "The same people take part in every condition",
      "People are put into matched pairs",
+     "The same people take part in every condition",
      "People are tested once and then replaced"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "What is a covert observation?",
-    "options": [
-     "People do not know that they are being watched",
-     "People know that they are being watched",
-     "The observer joins in with the group",
-     "The observer controls the setting"
-    ],
-    "answer": 0
-   },
-   {
-    "q": "What is an open question?",
-    "options": [
-     "One that gives people a fixed set of answers",
-     "One that everybody is asked at the same time",
-     "One that has only one correct answer",
-     "One that people can answer in their own words"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "What is the mode?",
-    "options": [
-     "The middle score",
-     "The highest score minus the lowest",
-     "The most common score",
-     "The total divided by the number of scores"
     ],
     "answer": 2
    },
    {
-    "q": "What is quantitative data?",
+    "q": "What is a covert observation?",
     "options": [
-     "Data in the form of words",
-     "Data in the form of numbers",
-     "Data from another person's study",
-     "Data from a single person"
+     "People know that they are being watched",
+     "People do not know that they are being watched",
+     "The observer joins in with the group",
+     "The observer controls the setting"
     ],
     "answer": 1
    },
    {
+    "q": "What is the mode?",
+    "options": [
+     "The most common score",
+     "The middle score",
+     "The highest score minus the lowest",
+     "The total divided by the number of scores"
+    ],
+    "answer": 0
+   },
+   {
     "q": "What is a pilot study?",
     "options": [
-     "A small trial run before the main study",
      "A repeat of the study by another researcher",
      "A study that uses only one participant",
-     "A summary of the results of many studies"
+     "A summary of the results of many studies",
+     "A small trial run before the main study"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is a closed question?",
+    "options": [
+     "One that people may refuse to answer at all",
+     "One that is asked after the study has ended",
+     "One with a fixed set of answers to choose from",
+     "One that people answer in their own words"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is qualitative data?",
+    "options": [
+     "Data in numbers that can be put into a graph",
+     "Data in words that describe thoughts or behaviour",
+     "Data that have been checked by a second person",
+     "Data that come only from a laboratory study"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a confounding variable?",
+    "options": [
+     "One that changes with the independent variable and affects the result",
+     "One that the researcher measures at the end of the experiment",
+     "One that is kept exactly the same for all of the participants",
+     "One that has only two categories, such as yes and no"
     ],
     "answer": 0
    },
@@ -4292,172 +4292,172 @@ const PSYCHOLOGY_EDEXCEL_ALEVEL_QUESTIONS = {
     "answer": 3
    },
    {
-    "q": "A school has 60% girls and 40% boys. A sample of 20 has 12 girls and 8 boys chosen at random from each group. Which method is this?",
-    "options": [
-     "Systematic",
-     "Opportunity",
-     "Stratified",
-     "Volunteer"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "What is counterbalancing used for?",
-    "options": [
-     "To deal with participant variables in independent groups",
-     "To deal with order effects in repeated measures",
-     "To deal with bias in a volunteer sample",
-     "To deal with leading questions in an interview"
-    ],
-    "answer": 1
-   },
-   {
     "q": "Half the participants do condition A then B, and half do B then A. What is this?",
     "options": [
-     "Counterbalancing",
      "Random allocation",
      "Standardisation",
+     "Counterbalancing",
      "Matched pairs"
     ],
-    "answer": 0
-   },
-   {
-    "q": "What are demand characteristics?",
-    "options": [
-     "Instructions that are read out in the same way to each participant",
-     "Features of a sample that make it different from the population",
-     "Rules that a researcher must follow to protect participants",
-     "Clues that lead participants to guess the aim and change their behaviour"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "A researcher smiles more at people in one condition. What is this?",
-    "options": [
-     "A demand characteristic",
-     "An order effect",
-     "An investigator effect",
-     "A sampling bias"
-    ],
     "answer": 2
-   },
-   {
-    "q": "Every 30 seconds an observer writes down what a child is doing. What is this?",
-    "options": [
-     "Event sampling",
-     "Time sampling",
-     "Systematic sampling",
-     "Content analysis"
-    ],
-    "answer": 1
-   },
-   {
-    "q": "An observer makes a mark each time a child shares a toy. What is this?",
-    "options": [
-     "Event sampling",
-     "Time sampling",
-     "Stratified sampling",
-     "Structured interviewing"
-    ],
-    "answer": 0
    },
    {
     "q": "What is the median of 3, 8, 4, 10, 7 and 6?",
     "options": [
      "6",
+     "6.5",
      "7",
-     "6.33",
-     "6.5"
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which measure of central tendency is most affected by an extreme score?",
-    "options": [
-     "The median",
-     "The mode",
-     "The mean",
-     "The range"
-    ],
-    "answer": 2
-   },
-   {
-    "q": "In a positively skewed distribution, where is the mean?",
-    "options": [
-     "Below the median",
-     "Above the median",
-     "Equal to the median",
-     "Equal to the mode"
+     "6.33"
     ],
     "answer": 1
    },
    {
-    "q": "Which graph should be used for two co-variables?",
+    "q": "Which measure of central tendency is most affected by an extreme score?",
     "options": [
-     "A scattergram",
-     "A histogram",
-     "A bar chart",
-     "A pie chart"
+     "The mean",
+     "The median",
+     "The mode",
+     "The range"
     ],
     "answer": 0
-   },
-   {
-    "q": "Which correlation coefficient shows the strongest relationship?",
-    "options": [
-     "+0.60",
-     "+0.05",
-     "−0.40",
-     "−0.85"
-    ],
-    "answer": 3
    },
    {
     "q": "People are placed first, second and third in a race. What level of measurement is this?",
     "options": [
      "Nominal",
      "Interval",
-     "Ordinal",
-     "Ratio"
+     "Ratio",
+     "Ordinal"
     ],
-    "answer": 2
+    "answer": 3
    },
    {
     "q": "What does p ≤ 0.05 mean?",
     "options": [
      "There is a 95% or greater chance that the hypothesis is completely true",
-     "There is a 5% or smaller chance of getting the results if there is no real effect",
      "There is a 5% difference between the average scores in the two conditions",
+     "There is a 5% or smaller chance of getting the results if there is no real effect",
      "There is a 5% chance that the study was carried out in the wrong way"
     ],
-    "answer": 1
-   },
-   {
-    "q": "What is a Type I error?",
-    "options": [
-     "Saying that there is an effect when there is not",
-     "Saying that there is no effect when there is",
-     "Using the wrong graph to show the results",
-     "Using a biased sample to test a hypothesis"
-    ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is test-retest reliability?",
     "options": [
      "Giving the same people two different tests on one occasion",
+     "Giving the same people the same test on two occasions",
      "Comparing the records of two observers of the same event",
-     "Comparing a new test with one that is well established",
-     "Giving the same people the same test on two occasions"
+     "Comparing a new test with one that is well established"
     ],
-    "answer": 3
+    "answer": 1
    },
    {
     "q": "What is face validity?",
     "options": [
+     "A test appears to measure what it is supposed to measure",
      "A test gives the same results as an established test",
      "A test gives results that hold true at other times",
-     "A test appears to measure what it is supposed to measure",
      "A test gives results that hold true in other settings"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A researcher takes every 8th name from a school register. Which sampling method is this?",
+    "options": [
+     "Stratified",
+     "Volunteer",
+     "Opportunity",
+     "Systematic"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "A poster asks people who are interested in sleep to email the researcher. What is the main weakness of the sample?",
+    "options": [
+     "Every person in the town has an equal chance to be picked",
+     "The researcher picks only people who are nearby",
+     "Volunteers may be more motivated than most people",
+     "It needs a full list of names in the target population"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Participants do the same memory task twice and score higher the second time. What may have caused this?",
+    "options": [
+     "A fatigue effect",
+     "A practice effect",
+     "An investigator effect",
+     "A floor effect"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which technique stops both the participants and the person testing them from knowing who is in which condition?",
+    "options": [
+     "A double-blind procedure",
+     "A single-blind procedure",
+     "A matched pairs design",
+     "A pilot study"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Two observers watch the same children and agree on 90% of their records. What does this show?",
+    "options": [
+     "Good ecological validity",
+     "Poor test-retest reliability",
+     "Poor inter-rater reliability",
+     "Good inter-rater reliability"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In a negatively skewed distribution, which is usually the correct order from lowest to highest?",
+    "options": [
+     "Mode, median, mean",
+     "Median, mode, mean",
+     "Mean, median, mode",
+     "Mode, mean, median"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "A correlation of +0.75 is found between hours of sleep and mood scores. What can be concluded?",
+    "options": [
+     "Sleeping for longer causes a person's mood to improve",
+     "People who sleep more tend to have higher mood scores",
+     "People who sleep more tend to have lower mood scores",
+     "There is no link between sleep and a person's mood"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is a Type II error?",
+    "options": [
+     "Keeping the null hypothesis when there is a real effect",
+     "Rejecting the null hypothesis when there is no real effect",
+     "Choosing a test that does not suit the level of data",
+     "Reporting a probability that is higher than 1.0"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which change makes a Type I error less likely?",
+    "options": [
+     "Using p ≤ .10 in place of p ≤ .05",
+     "Using a one-tailed test in place of a two-tailed test",
+     "Using nominal data in place of interval data",
+     "Using p ≤ .01 in place of p ≤ .05"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the range of 4, 9, 11, 15 and 21?",
+    "options": [
+     "11",
+     "12",
+     "17",
+     "21"
     ],
     "answer": 2
    },

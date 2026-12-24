@@ -8661,72 +8661,72 @@ const SOCIOLOGY_EDUQAS_ALEVEL_QUESTIONS = {
   "name": "Research: Designing a Study",
   "green": [
    {
-    "q": "What is a \"pilot study\"?",
+    "q": "What is an \"aim\" in research?",
     "options": [
-     "The last stage of a long research project",
-     "A small trial run before the main research",
-     "A study of people who work in aircraft",
-     "A study that is led by two researchers"
+     "What the researcher proves at the end",
+     "What the researcher hopes to find out",
+     "What the people studied are paid to do",
+     "What other sociologists found before"
     ],
     "answer": 1
    },
    {
-    "q": "What is a \"random sample\"?",
+    "q": "What is a \"literature review\"?",
     "options": [
-     "One in which every person has an equal chance of being picked",
-     "One made up of the first people that the researcher meets",
-     "One in which every tenth person on a list is picked",
-     "One made up of people who offer to take part"
+     "A summary of earlier research on the topic",
+     "A list of the novels that a group has read",
+     "A check of the spelling in the final report",
+     "A record of what people said in interviews"
     ],
     "answer": 0
    },
    {
-    "q": "What is a \"hypothesis\"?",
+    "q": "What is a \"sample\"?",
     "options": [
-     "A summary of results at the end of a report",
-     "A list of people who may take part in a study",
-     "A rule that protects those who are studied",
-     "A statement that research sets out to test"
+     "The full list of everybody in a population",
+     "The set of questions that people are asked",
+     "The first draft of the researcher's report",
+     "The smaller group of people who are studied"
     ],
     "answer": 3
    },
    {
-    "q": "What does \"operationalise\" mean?",
+    "q": "What is \"non-response\"?",
     "options": [
-     "Turn a set of numbers into a written report",
-     "Turn a small study into a much larger one",
-     "Turn a concept into something that can be measured",
-     "Turn a covert study into an overt one"
+     "When people give answers that are not true",
+     "When a researcher does not publish findings",
+     "When people who were chosen do not take part",
+     "When a question has more than one meaning"
     ],
     "answer": 2
    },
    {
-    "q": "What is \"informed consent\"?",
+    "q": "What is an \"interview schedule\"?",
     "options": [
-     "Agreeing to publish the results in a journal",
-     "Agreeing to take part after being told what is involved",
-     "Agreeing to pay people for taking part in a study",
-     "Agreeing to let the police read the notes"
+     "The time at which an interviewer goes home",
+     "The list of questions an interviewer will ask",
+     "The list of people who refused an interview",
+     "The payment that is made for each interview"
     ],
     "answer": 1
    },
    {
-    "q": "What is a \"sampling frame\"?",
+    "q": "What is a \"closed question\"?",
     "options": [
-     "A list from which a sample is chosen",
-     "A box in which completed forms are kept",
-     "A limit on how long a study can last",
-     "A chart that shows the final results"
+     "One with set answers to choose from",
+     "One that people answer at any length",
+     "One that is asked only in private",
+     "One that must be kept secret from others"
     ],
     "answer": 0
    },
    {
-    "q": "What is a \"gatekeeper\" in research?",
+    "q": "What is a \"longitudinal\" study?",
     "options": [
-     "Someone who guards the data after a study has ended",
-     "Someone who writes the questions for an interview",
-     "Someone who takes part in more than one study",
-     "Someone who can allow or refuse access to a group"
+     "One that compares many countries on one day",
+     "One that uses only very long questionnaires",
+     "One that is finished in a single afternoon",
+     "One that returns to the same people over time"
     ],
     "answer": 3
    },
@@ -8863,52 +8863,52 @@ const SOCIOLOGY_EDUQAS_ALEVEL_QUESTIONS = {
   ],
   "amber": [
    {
-    "q": "What is \"quota sampling\"?",
+    "q": "An interviewer must find 20 men and 20 women under 25. Which sampling technique is this?",
     "options": [
-     "Asking each person to suggest another person",
-     "Filling set numbers of people from each group",
-     "Choosing every tenth name from a printed list",
-     "Drawing names at random from a computer list"
+     "Snowball sampling",
+     "Quota sampling",
+     "Systematic sampling",
+     "Simple random sampling"
     ],
     "answer": 1
    },
    {
-    "q": "What is \"systematic sampling\"?",
+    "q": "You want to study homeless young people, but no list of them exists. Which way of finding a sample is most practical?",
     "options": [
-     "Choosing every nth person from a list",
-     "Choosing anyone who is passing at the time",
-     "Choosing people who offer to take part",
-     "Choosing friends of people already chosen"
+     "Ask one contact to introduce you to others",
+     "Pick every tenth name from the electoral roll",
+     "Post a questionnaire to homes in the area",
+     "Pick names at random from a school register"
     ],
     "answer": 0
    },
    {
-    "q": "What is \"purposive sampling\"?",
+    "q": "A question asks, \"How often do you go out? Rarely, sometimes or often.\" What is the main problem?",
     "options": [
-     "Picking people because their names come first on a list",
-     "Picking people because they happen to be in the street",
-     "Picking people because they have been in earlier studies",
-     "Picking people because they fit the aim of the study"
+     "People have to write a long answer in full",
+     "People are pushed towards a single answer",
+     "People are asked about two things at once",
+     "People may read the words in different ways"
     ],
     "answer": 3
    },
    {
-    "q": "Why do researchers review earlier studies first?",
+    "q": "You plan to follow a group of school leavers for five years. What should you allow for in the design?",
     "options": [
-     "To copy the conclusions so as to save some time",
-     "To avoid having to collect any data of their own",
-     "To learn what is known and find gaps to explore",
-     "To make sure that no one else reads those studies"
+     "Some will agree, so there is no need for consent",
+     "Some will be alike, so a single interview is enough",
+     "Some will drop out, so start with a larger sample",
+     "Some will be older, so the aim must be dropped"
     ],
     "answer": 2
    },
    {
-    "q": "What is \"attrition\" in a longitudinal study?",
+    "q": "Which is the best way to operationalise \"religiosity\"?",
     "options": [
-     "People are added as time goes on",
-     "People drop out as time goes on",
-     "People change their names over time",
-     "People give longer answers over time"
+     "How kind a person seems to be to neighbours",
+     "How often a person prays and goes to worship",
+     "How many people live in the same household",
+     "How strongly a person supports the government"
     ],
     "answer": 1
    },

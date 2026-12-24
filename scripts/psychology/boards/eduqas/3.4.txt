@@ -16,7 +16,8 @@ Which three-part programme did Novaco develop? | Anger management | Restorative 
 What are the two methods of modifying criminal behaviour on the Eduqas course? | Anger management and restorative justice | Drug therapy and dream analysis | Prison and community service | Fines and electronic tagging
 ## amber
 @16.amber 7-9,11,12,16,17,19,20
-@edexcel/3.amber 17,18
+An adopted boy offends. His biological father has a conviction, but his adoptive father does not. Which explanation does this fit best? | Inherited criminality | Differential association | Gender socialisation | Normalisation of crime
+What concordance rate would we expect in MZ twins if genes alone caused crime? | 100% | 50% | 25% | 0%
 How might alcohol lead to violent crime? | It weakens the prefrontal cortex's control over impulses | It raises the level of guilt that a person feels | It makes the amygdala stop working for some time | It makes people plan their actions with more care
 On average, how did the IQ scores of delinquents compare in Hirschi and Hindelang's (1977) review? | About 8 points lower than others | About 40 points lower than others | About 8 points higher than others | Exactly the same as others
 Which statement about psychopaths and prison is best supported? | About 1% of people, but many more of those in prison, are psychopaths | About half of all people are psychopaths, and so are half of prisoners | There are no psychopaths in prison, because they are never caught | All people in prison for a violent crime are psychopaths
@@ -28,7 +29,7 @@ In anger management, what happens in "application practice"? | The person tries 
 In 2023, about 96% of prisoners in England and Wales were men. Which explanation tries to account for this? | Gender socialisation | Cognitive biases | Dopamine | Co-morbidity
 ## red
 @16.red 4,5,8
-@edexcel/3.red 3
+Raine et al. (1997) studied murderers who had pleaded not guilty by reason of insanity. What does this limit? | Whether the findings apply to other violent offenders | Whether brain scans can show activity in the cortex | Whether the murderers had really been convicted of a crime | Whether the control group had been matched for age and sex
 Most people with a low IQ never commit a crime. What does this suggest? | Intelligence alone can't explain crime | Intelligence has no link with anything | Crime is always caused by genes | IQ tests measure how honest we are
 Restorative justice studies often use offenders who chose to take part. Why is this a problem? | They may already have wanted to change | They have all been found not guilty | They are too few to be counted | They must have met the victim before
 Twins who are both criminals usually grew up together. What does this mean for the claim that crime is inherited? | Their shared home may explain part of the match | It proves that crime is caused only by genes | It shows that the home has no effect on crime | It means that twin studies can't find a match

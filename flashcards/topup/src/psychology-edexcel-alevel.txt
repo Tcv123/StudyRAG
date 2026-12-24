@@ -177,7 +177,7 @@ What did Jahoda (1954) find about Ashanti names? ~~ Boys born on Wednesday were 
 What do genetic explanations say about offending? ~~ People may inherit genes that make crime more likely.
 Which part of the brain is linked with poor control of impulses in offenders? ~~ The prefrontal cortex.
 What does recidivism mean? ~~ Offending again.
-Which hormone is most often linked to aggression? ~~ Testosterone.
+What does "antisocial behaviour" mean? ~~ Behaviour that causes harm, alarm or distress to others.
 What is the MAOA gene involved in? ~~ Breaking down neurotransmitters such as serotonin.
 What is a leading question? ~~ One whose wording suggests a certain answer.
 What is post-event discussion? ~~ Witnesses talking to each other about what they saw.
@@ -279,12 +279,12 @@ What is operationalisation? ~~ Defining variables so that they can be measured.
 What is a directional hypothesis? ~~ It says which way the results will go.
 What is a laboratory experiment? ~~ An experiment carried out under controlled conditions.
 What is a field experiment? ~~ One in a natural setting where the researcher changes the variable.
-What is an opportunity sample? ~~ People who are available at the time.
 What is a covert observation? ~~ People do not know that they are being watched.
-What is an open question? ~~ One that people can answer in their own words.
 What is the mode? ~~ The most common score.
-What is quantitative data? ~~ Data in the form of numbers.
 What is a pilot study? ~~ A small trial run before the main study.
+What is a closed question? ~~ One with a fixed set of answers to choose from.
+What is qualitative data? ~~ Data in words that describe thoughts or behaviour.
+What is a confounding variable? ~~ One that changes with the independent variable and affects the result.
 What are primary data? ~~ Data that the researcher collects first-hand.
 What does a matched pairs design do? ~~ Pairs different people who are alike on key features.
 What is nominal data? ~~ Data in categories, such as yes or no.

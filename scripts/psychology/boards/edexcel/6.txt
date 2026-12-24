@@ -1,7 +1,8 @@
 # Topic 6 Criminological psychology (option)
 ## green
 @16.green 9,10,18
-@15.green 4,5
+What does "antisocial behaviour" mean? | Behaviour that causes harm, alarm or distress to others | Behaviour of a person who prefers to spend time alone | Behaviour that is always punished with time in prison | Behaviour that a person has inherited from a parent
+@15.green 5
 @2.green 16-18
 What is the XYY pattern? | A man has an extra Y chromosome | A man has an extra X chromosome | A woman has only one X chromosome | A man has no Y chromosome
 What is labelling? | Giving someone a name or category that changes how others treat them | Putting a crime into a category so that the police can record it and count it | Telling a jury about the evidence before the trial starts | Giving a witness a number in an identity parade

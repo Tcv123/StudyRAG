@@ -5490,17 +5490,7 @@ const MATHS_AQA_GCSE_QUESTIONS = {
         "answer": 1,
         "higher": false
       },
-      {
-        "q": "How many cm² are there in 1 m²?",
-        "options": [
-          "100",
-          "1000",
-          "10 000",
-          "1 000 000"
-        ],
-        "answer": 2,
-        "higher": false
-      },
+      { "q": "How many cm³ are there in 1 m³?", "options": ["1 000 000", "100 000", "10 000", "1000"], "answer": 0, "higher": false },
       {
         "q": "How many cm³ are there in 1 litre?",
         "options": [
