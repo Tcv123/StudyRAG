@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 5.3 — The Binomial Distribution</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.3 The Binomial Distribution</h1>
+<p class="spec-ref">Edexcel GCSE Statistics (1ST0) &mdash; Papers 1 and 2: Probability and estimation</p>
+
+<h2>What this topic covers</h2>
+
+<p>You guess all 5 questions in a multiple-choice test. How likely is it that you get at least one right? The <strong>binomial distribution</strong> answers questions like this. It counts how often something happens in a <strong>fixed number</strong> of trials. <strong>This topic is only for the Higher tier.</strong></p>
+
+<h2>1. When can you use it?</h2>
+
+<div class="definition">
+    <strong>B(n, p)</strong> is a <strong>binomial distribution</strong> with <strong>n</strong> trials and a probability of success <strong>p</strong> in each trial.
+</div>
+
+<p>Four conditions must be true:</p>
+
+<table>
+    <tr><th>Condition</th><th>Example: 10 throws of a dice, counting sixes</th></tr>
+    <tr><td>A <strong>fixed number</strong> of trials</td><td>n = 10</td></tr>
+    <tr><td>Only <strong>two outcomes</strong></td><td>"Six" or "not six"</td></tr>
+    <tr><td>The trials are <strong>independent</strong></td><td>One throw doesn't affect the next</td></tr>
+    <tr><td>The probability is <strong>constant</strong></td><td>p = 1/6 every time</td></tr>
+</table>
+
+<p>"<strong>Success</strong>" is simply the outcome that you're counting. It can be something bad, such as a faulty bulb. The probability of failure is <strong>q = 1 − p</strong>.</p>
+
+<h3>When doesn't it fit?</h3>
+
+<table>
+    <tr><th>Situation</th><th>Reason</th></tr>
+    <tr><td>Cards taken <strong>without</strong> putting them back</td><td>p <strong>changes</strong>, the draws aren't independent</td></tr>
+    <tr><td>Throwing a dice <strong>until</strong> a six comes</td><td>The number of trials <strong>isn't fixed</strong></td></tr>
+    <tr><td>How many of 10 <strong>friends</strong> catch a cold</td><td>They infect each other: <strong>not independent</strong></td></tr>
+    <tr><td>The total <strong>score</strong> of ten throws</td><td>More than two outcomes</td></tr>
+</table>
+
+<div class="exam-tip">Always give the reason in <strong>context</strong>: "The friends may infect each other, so the trials aren't independent."</div>
+
+<h2>2. Working out probabilities</h2>
+
+<p><em>A coin is thrown four times. What's the probability of exactly three heads?</em></p>
+
+<p>Each single result, such as HHHT, has the probability (1/2)⁴ = 1/16. There are <strong>4</strong> such results: HHHT, HHTH, HTHH, THHH.</p>
+
+<div class="answer">
+    <p>P(X = 3) = 4 × 1/16 = <strong>0.25</strong>.</p>
+</div>
+
+<p>In general:</p>
+
+<p><strong>P(X = x) = number of ways × pˣ × q⁽ⁿ⁻ˣ⁾</strong></p>
+
+<h3>The number of ways</h3>
+
+<p>You can read it from <strong>Pascal's triangle</strong> or use the <strong>nCr</strong> button of your calculator.</p>
+
+<table>
+    <tr><th>n</th><th>Number of ways for 0, 1, 2, … successes</th></tr>
+    <tr><td>2</td><td>1, 2, 1</td></tr>
+    <tr><td>3</td><td>1, 3, 3, 1</td></tr>
+    <tr><td>4</td><td>1, 4, 6, 4, 1</td></tr>
+    <tr><td>5</td><td>1, 5, 10, 10, 5, 1</td></tr>
+    <tr><td>6</td><td>1, 6, 15, 20, 15, 6, 1</td></tr>
+</table>
+
+<p>Each number is the sum of the two above it.</p>
+
+<p><em>15% of parcels arrive late. What's the probability that exactly 1 of 5 is late?</em></p>
+
+<div class="answer">
+    <p>n = 5, p = 0.15, q = 0.85. There are 5 ways.</p>
+</div>
+
+<div class="answer">
+    <p>P(X = 1) = 5 × 0.15 × 0.85⁴ = <strong>0.392</strong>.</p>
+</div>
+
+<div class="exam-tip">The two powers must add up to n. Here: 1 + 4 = 5.</div>
+
+<h3>At least, at most, more than</h3>
+
+<p><em>A spinner lands on green with probability 0.4. It's spun three times. P(at least two greens)?</em></p>
+
+<div class="answer">
+    <p>P(2) + P(3) = 3 × 0.4² × 0.6 + 0.4³ = 0.288 + 0.064 = <strong>0.352</strong>.</p>
+</div>
+
+<p>"<strong>At least one</strong>" is quickest with the opposite: <strong>1 − P(0) = 1 − qⁿ</strong>.</p>
+
+<p><em>5 questions with 4 options each: P(at least one right by guessing)?</em></p>
+
+<div class="answer">
+    <p>1 − 0.75⁵ = 1 − 0.237 = <strong>0.763</strong>.</p>
+</div>
+
+<table>
+    <tr><th>Words</th><th>Meaning for n = 5</th></tr>
+    <tr><td>At least 3</td><td>3, 4, 5</td></tr>
+    <tr><td>More than 3</td><td>4, 5</td></tr>
+    <tr><td>At most 3</td><td>0, 1, 2, 3</td></tr>
+    <tr><td>Fewer than 3</td><td>0, 1, 2</td></tr>
+</table>
+
+<h2>3. Mean and shape</h2>
+
+<p><strong>Mean = np</strong></p>
+
+<p><em>B(10, 0.4):</em> 10 × 0.4 = <strong>4</strong>. If you repeated the ten trials many times, you'd have 4 successes on average.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 520 255" style="width:100%;max-width:520px;height:auto" role="img" aria-label="The binomial distribution for 10 throws of a fair coin" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="200" x2="480" y2="200" stroke="#e5e7eb" stroke-width="1"/><text x="53" y="204" text-anchor="end" font-size="11" font-weight="400" fill="#1f2937">0</text><line x1="60" y1="143.33333333333331" x2="480" y2="143.33333333333331" stroke="#e5e7eb" stroke-width="1"/><text x="53" y="147.33333333333331" text-anchor="end" font-size="11" font-weight="400" fill="#1f2937">0.1</text><line x1="60" y1="86.66666666666666" x2="480" y2="86.66666666666666" stroke="#e5e7eb" stroke-width="1"/><text x="53" y="90.66666666666666" text-anchor="end" font-size="11" font-weight="400" fill="#1f2937">0.2</text><line x1="60" y1="30" x2="480" y2="30" stroke="#e5e7eb" stroke-width="1"/><text x="53" y="34" text-anchor="end" font-size="11" font-weight="400" fill="#1f2937">0.3</text><line x1="60" y1="200" x2="60" y2="204" stroke="#1f2937" stroke-width="1.6"/><line x1="60" y1="30" x2="60" y2="200" stroke="#1f2937" stroke-width="1.6"/><line x1="60" y1="200" x2="480" y2="200" stroke="#1f2937" stroke-width="1.6"/><text x="270" y="236" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Number of heads in 10 throws</text><text x="30" y="18" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">Probability</text><rect x="65.72727272727272" y="199.44661458333334" width="26.72727272727272" height="0.5533854166666572" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="79.0909090909091" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">0</text><rect x="103.9090909090909" y="194.46614583333334" width="26.72727272727272" height="5.533854166666657" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="117.27272727272727" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">1</text><rect x="142.09090909090907" y="175.09765625" width="26.72727272727272" height="24.90234375" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="155.45454545454544" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">2</text><rect x="180.27272727272728" y="133.59375" width="26.72727272727272" height="66.40625" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="193.63636363636363" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">3</text><rect x="218.45454545454547" y="83.7890625" width="26.72727272727272" height="116.2109375" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="231.81818181818184" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">4</text><rect x="256.6363636363636" y="60.546875" width="26.72727272727272" height="139.453125" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="270" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">5</text><rect x="294.8181818181818" y="83.7890625" width="26.72727272727272" height="116.2109375" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="308.1818181818182" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">6</text><rect x="333" y="133.59375" width="26.72727272727272" height="66.40625" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="346.3636363636363" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">7</text><rect x="371.1818181818182" y="175.09765625" width="26.72727272727272" height="24.90234375" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="384.54545454545456" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">8</text><rect x="409.3636363636364" y="194.46614583333334" width="26.72727272727272" height="5.533854166666657" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="422.72727272727275" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">9</text><rect x="447.54545454545456" y="199.44661458333334" width="26.72727272727272" height="0.5533854166666572" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><text x="460.90909090909093" y="217" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">10</text>
+</svg></div>
+
+<table>
+    <tr><th>p</th><th>Shape</th></tr>
+    <tr><td><strong>p = 0.5</strong></td><td><strong>Symmetrical</strong></td></tr>
+    <tr><td><strong>p &lt; 0.5</strong></td><td><strong>Positive</strong> skew: small numbers are more likely</td></tr>
+    <tr><td><strong>p &gt; 0.5</strong></td><td><strong>Negative</strong> skew: large numbers are more likely</td></tr>
+</table>
+
+<p>The larger n is, the more B(n, 0.5) looks like the bell curve of the <strong>normal distribution</strong>, the next topic.</p>
+
+<h2>4. Testing a claim</h2>
+
+<p><em>A company says that 80% of its customers are satisfied. In a random sample of 6 customers, only 2 are. Is the claim believable?</em></p>
+
+<p>Work out how likely such a poor result is <strong>if the claim is true</strong>. Use B(6, 0.8).</p>
+
+<div class="answer">
+    <p>P(0) = 0.2⁶ = 0.0001. P(1) = 6 × 0.8 × 0.2⁵ = 0.0015. P(2) = 15 × 0.8² × 0.2⁴ = 0.0154.</p>
+</div>
+
+<div class="answer">
+    <p>P(2 or fewer) ≈ <strong>0.017</strong>. That's less than 2%, so the claim is <strong>doubtful</strong>. But the sample is small, so the company should ask more people.</p>
+</div>
+
+<p>A small probability is evidence <strong>against</strong> a claim, but it's not a <strong>proof</strong>. And if the probability isn't small, for example 0.26, the result could easily be chance.</p>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>A bag has 5 red and 5 blue balls. Someone takes out 4 without putting any back and counts the red ones. Explain why the binomial distribution doesn't fit. (2 marks)</em></p>
+
+<div class="answer">
+    <p>The balls aren't put back, so the probability of red changes after each draw. This means that the trials aren't independent.</p>
+</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Forgetting the <strong>number of ways</strong>.</li>
+    <li>Forgetting the <strong>failures</strong>: 0.15 × 5 isn't enough without 0.85⁴.</li>
+    <li>Mixing up "<strong>more than</strong> 3" and "<strong>at least</strong> 3".</li>
+    <li>Rounding too <strong>early</strong>. Keep all the digits until the end.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you name the four conditions and test them in context?</li>
+    <li>Can you work out P(X = x) with Pascal's triangle?</li>
+    <li>Can you find P(at least one)?</li>
+    <li>Can you give the mean and describe the shape?</li>
+    <li>Can you use a probability to judge a claim?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,104 @@
+# Outliers, skewness, comparing data sets (a e)
+## green
+What is an "outlier"? | A value that doesn't fit the pattern of the rest | A value that's equal to the mean of the data | A value that occurs more often than the others | A value in the middle of the ordered data
+Which value looks like an outlier in 12, 14, 13, 15, 58, 12? | 58 | 12 | 15 | 14
+What's the shape called if the tail is on the right? | Positive skew | Negative skew | Symmetrical | Uniform
+What's the shape called if the tail is on the left? | Negative skew | Positive skew | Symmetrical | Uniform
+What is true about a perfectly symmetrical distribution? | Mean and median are equal | The mean is larger than the median | The median is larger than the mean | Mean and median are both zero
+What should you do first if you find an outlier? | Check whether it's a mistake | Delete it straight away | Change it to the mean | Leave out all the data
+Which two things should you always compare in two data sets? | An average and a measure of spread | The largest value and the smallest value | The number of values and the units | The colours and the scales of the diagrams
+A lorry has the mass 4 kg in a data set. What's the likely reason? | A mistake in the recording | It's a very light lorry | It's the average lorry | A positive skew in the data
+In positive skew, where are most of the values? | At the lower end | At the upper end | In the middle | Spread evenly
+Which average is changed most by an outlier? | Mean | Median | Mode | None of them
+Incomes in a country usually have which shape? | Positive skew | Negative skew | Symmetrical | Uniform
+An easy test gives many high marks and few low ones. What is the shape? | Negative skew | Positive skew | Symmetrical | Uniform
+Which measure of spread should you use if there are outliers? | IQR | Range | The largest value | The mean
+How do you show an outlier on a box plot? | With a cross or a star | With a second box | With a longer box | With a dotted median
+Which statement compares two sets "in context"? | "The girls were faster on average." | "The median of A is smaller." | "12 is less than 15." | "The boxes are different."
+A person's age is given as 230. What should be done with the value? | Remove it or find the correct age, as it's impossible | Keep it, as every value has to be used in the mean | Use it, but only when working out the median | Change it to 100, the largest possible age
+Which of these can be a real outlier and not a mistake? | A very tall basketball player | A height of −1.70 m | An exam mark of 140% | A month with 45 days
+Median 40 in Class A and 52 in Class B. What can you say? | Class B did better on average | Class A did better on average | Class B is more consistent | Class A has more students
+IQR 5 in Team A and 14 in Team B. What can you say? | Team A is more consistent | Team B is more consistent | Team A scores more points | Team B scores more points
+In a box plot, the median is close to the left side of the box, and the right whisker is long. What's the shape? | Positive skew | Negative skew | Symmetrical | No skew at all
+## amber
+LQ = 20 and UQ = 30. Above which value is a value an outlier? (Higher) | 45 | 40 | 50 | 35
+LQ = 20 and UQ = 30. Below which value is a value an outlier? (Higher) | 5 | 10 | 15 | 0
+Mean 50, standard deviation 6. Which value is an outlier with the mean ± 3 SD rule? (Higher) | 70 | 65 | 40 | 33
+Mean 30, median 27, SD 6. What is the skewness, 3(mean − median) ÷ SD? (Higher) | 1.5 | 0.5 | −1.5 | 3
+What does a skewness of −1.8 tell you? (Higher) | A clear negative skew | A clear positive skew | A nearly symmetrical shape | A mistake in the calculation
+Mean 41.2, median 41.1, SD 9. How would you describe the shape? (Higher) | Nearly symmetrical | Strong positive skew | Strong negative skew | Uniform
+Mean > median > mode suggests which shape? | Positive skew | Negative skew | Symmetrical | Uniform
+A set of data has the mean 62 and the median 70. What's the likely shape? | Negative skew | Positive skew | Symmetrical | Uniform
+Why might you keep an outlier in the data? | It may be a real value that matters | It always makes the mean more exact | It makes the range smaller than before | It can never change any of the results
+An outlier at the top is removed. What happens to the mean and the range? | Both get smaller | Both get larger | The mean gets larger, and the range gets smaller | Neither of them changes
+Class A: median 55, IQR 20. Class B: median 55, IQR 8. Which is the best comparison? | The averages are equal, but B's marks are more consistent | The averages are equal, so the two classes have the same marks | Class A is better, because it has the larger value for the IQR | Class B is better, because it has a smaller value for the median
+Two data sets are compared: "mean 12 and IQR 4" for one and "median 11 and range 9" for the other. What's wrong? | Different measures are used for the two sets | The mean of the first set is too large | A range can't be larger than the median | The two sets must have the same average
+Which rule for outliers doesn't depend on the mean? (Higher) | The rule with 1.5 × IQR | The rule with 3 standard deviations | The formula for the skewness | The rule for standardised scores
+Data: 3, 5, 6, 6, 7, 8, 30. What are the LQ and the UQ, and is 30 an outlier? (Higher) | 5 and 8, and yes, as 30 > 12.5 | 5 and 8, and no, as 30 < 32 | 3 and 30, and no, as it's the UQ | 6 and 8, and yes, as 30 > 9
+House prices have a skewness of +2.1. Which average should an estate agent report to be fair? (Higher) | The median | The mean | The highest price | The range
+Why does skewness have no unit? (Higher) | Both parts of the fraction have the same unit | It's always rounded to a whole number | It's worked out only from frequencies | It's multiplied by three
+The waiting times at a doctor's have a long tail on the right. What does this mean? | Most waits are short, but a few are very long | Most waits are long, but a few are very short | All waiting times are about the same length | Nobody has to wait longer than the average time
+A comparison says: "The range is 12 for boys and 9 for girls." What's missing? | What this means for the boys and girls | The number of decimal places used | The formula that was used for the range | The names of all of the boys and girls
+Someone removes all the values that don't support their theory. What's this? | Biased, as only mistakes should be removed | Correct, as outliers are always to be removed | Sensible, as the mean becomes more exact | Useful, as the sample then gets larger
+A distribution of retirement ages has a tail towards young ages. What's the relationship? | The mean is lower than the median | The mean is higher than the median | The mean is equal to the median | The mode is lower than the mean
+## red
+A box plot: smallest 12, LQ 30, median 34, UQ 42, largest 66. Which end values are outliers? (Higher) | 66 only | 12 only | 12 and 66 | Neither of them
+Mean 24, SD 5, skewness 0.9. What is the median? (Higher) | 22.5 | 25.5 | 23.1 | 19.5
+Mean 70, SD 4, n = 200. One value is 84. The other rule gives limits of 58 and 80. What's the best conclusion? (Higher) | It's an outlier by both rules, so check how it arose | It's an outlier by one rule only, so it must be kept | It isn't an outlier, because the sample is very large | It's an outlier by both rules, so it must be a mistake
+A data set of 9 values has a mean of 20. The outlier 60 is removed. What's the new mean? | 15 | 13.3 | 17.8 | 20
+Why can an outlier hide itself when you use the mean ± 3 SD rule? (Higher) | It makes both the mean and the SD larger | It makes the SD smaller but not the mean | It has no effect on the mean and the SD | It's always counted as part of the IQR
+Set A has a skewness of 0.2 and Set B of −1.6. Which statement is right? (Higher) | B is more skewed, with its tail at the lower end | A is more skewed, because its value is positive | B is less skewed, because its value is negative | Both are skewed equally strongly to the left
+Town A: median income £28,000, IQR £6,000. Town B: median £31,000, IQR £24,000. Which claim is supported? | B is richer on average, but its incomes are less equal | B is richer on average, so everyone in B earns more | A is poorer on average, so nobody in A earns £31,000 | A has a larger spread, so its incomes are less equal
+All values of a data set are doubled and 7 is added. What happens to the skewness? (Higher) | It doesn't change | It's doubled | It's doubled, and 7 is added | It goes up by 7
+A histogram has a tail to the right, but the calculated skewness is −1.2. What's the best explanation? (Higher) | There's probably a mistake in the calculation | The histogram has unequal class widths in the tail | The formula always gives the opposite sign | The data have an equal mean and median
+Runner A's times: mean 62 s, SD 0.6 s. Runner B's times: mean 61 s, SD 3.5 s. To qualify, a runner must stay under 63.5 s. Who's the safer choice? (Higher) | A, because 63.5 s is 2.5 SDs above A's mean but under 1 SD above B's | B, because B's mean is lower and that's the only thing that matters | A, because A's mean time is higher and so further from the limit | B, because a larger SD means that more of the times are very short
+## w-green
+W | Give two possible reasons for an outlier in a data set. | A mistake in measuring or recording; A real but unusual value
+K | The box plots of two classes show: Class A: LQ 41, median 56, UQ 64. Class B: LQ 50, median 53, UQ 58. Compare the marks. | Class A has higher marks on average, because its median is 56 and not 53; Class B's marks are more consistent, because its IQR is 8 and not 23
+X | The mean of the waiting times is 19 minutes, and the median is 12 minutes. Explain what this tells you about the shape of the distribution. | It has a positive skew; A few very long waits pull the mean up
+C | (Higher) A set of data has a mean of 48, a median of 51 and a standard deviation of 7.5. Work out the skewness and describe it. | 3 × (48 − 51) ÷ 7.5 = −1.2; Negative skew
+## w-amber
+C | (Higher) 11 delivery times in days are: 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 16. Show whether 16 is an outlier. | LQ 3 and UQ 6; UQ + 1.5 × 3 = 10.5; 16 > 10.5, so it's an outlier
+X | In a survey on journey times, one person has written 450 minutes. The other times are between 5 and 60 minutes. Explain what the researcher should do. | Find out whether it's a mistake, e.g. 45.0 minutes; Correct or remove it if it's wrong; Keep it, or use the median, if it's real
+K | The masses of 100 apples from two farms were measured. Farm P: median 142 g, IQR 12 g, positive skew. Farm Q: median 150 g, IQR 31 g, symmetrical. Compare the farms. | Farm Q's apples are heavier on average; Farm P's apples vary less in mass; P has a few very heavy apples, while Q's are balanced around the median
+C | (Higher) For the heights of 60 plants, the mean is 34.2 cm and the standard deviation is 4.1 cm. Decide whether plants of 45.8 cm and 21.0 cm are outliers. | 34.2 + 12.3 = 46.5; 34.2 − 12.3 = 21.9; Only 21.0 cm is an outlier
+## w-red
+K | (Higher) The table shows results for the time in minutes that customers spend in two shops. Shop A: mean 18, median 14, standard deviation 8. Shop B: mean 23, median 24, standard deviation 5. Work out the skewness for each shop and compare the shops fully. | A: 3 × 4 ÷ 8 = 1.5; B: 3 × (−1) ÷ 5 = −0.6; Customers stay longer in B on average; The times in B vary less; A has a strong positive skew: most stay a short time and a few very long; B has a slight negative skew
+C | (Higher) The smallest value of a set is 8, the LQ is 26, the median is 31, the UQ is 38 and the three largest values are 52, 57 and 71. Find all the outliers, describe a box plot of the data and comment on the skew. | IQR 12, so 1.5 × 12 = 18; Lower limit 8, so 8 isn't an outlier; Upper limit 56; 57 and 71 are outliers; The whisker goes from 8 to 52, with crosses at 57 and 71; The median is nearer to the LQ, so there's a positive skew
+## practice
+W | Write down the outlier in 21, 24, 19, 2, 23, 22 and say how it changes the mean. | 2; It makes the mean lower
+X | A list of the numbers of brothers and sisters contains the value 2.5. Explain why it must be a mistake. | The data are discrete; Nobody can have half a brother or sister
+C | (Higher) LQ = 14.5 and UQ = 20.5. Work out the limits for outliers. | IQR 6 and 1.5 × 6 = 9; 5.5 and 29.5
+C | (Higher) Mean 12.4, median 11.8 and SD 1.5. Work out the skewness. | 3 × 0.6 ÷ 1.5; 1.2
+W | Describe the shape of a distribution in which most people scored nearly full marks. | Negative skew; The tail is at the low marks
+K | Boys: median 7 hours, range 6 hours. Girls: median 8 hours, range 3 hours. Compare the sleep of the two groups. | Girls sleep longer on average; Boys' times vary more
+X | Explain why the median and the IQR are used to compare house prices in two towns. | There are often a few very dear houses; They don't affect the median and the IQR
+C | The ages of 8 people at a party are 15, 16, 16, 17, 15, 16, 17 and 64. Work out the mean with and without 64. | 176 ÷ 8 = 22; 112 ÷ 7 = 16
+X | Look at your means of 22 and 16 for the ages 15, 16, 16, 17, 15, 16, 17 and 64. Explain which describes the party better. | 16; Because nearly everybody is 15 to 17, and 64 is an outlier
+C | (Higher) Mean 80, SD 5. Work out the limits for outliers with three standard deviations and decide if 96 is one. | 65 and 95; Yes, because 96 > 95
+W | Describe the relationship between mean, median and mode when the skew is positive. | Mode lowest, then the median; The mean is the highest
+C | (Higher) The skewness is −0.75, the mean 60 and the standard deviation 8. Work out the median. | 60 − median = −0.75 × 8 ÷ 3 = −2; 62
+K | (Higher) Machine A: mean 250 ml, SD 1.5 ml. Machine B: mean 252 ml, SD 6 ml. Each bottle should hold 250 ml. Which machine is better? | A; Its mean is exactly right; Its bottles vary much less
+X | A student writes, "The box plot of A is further to the right." Explain why this isn't enough as a comparison. | It doesn't say what this means in context; For example, "Group A took longer on average"
+C | (Higher) 15 ordered values have LQ 34 and UQ 42. The five largest are 42, 45, 49, 53 and 58. Find the outliers. | 42 + 12 = 54; 58
+W | Give one reason for removing an outlier and one reason for keeping it. | Remove it if it's a mistake; Keep it if it's a real value
+X | The mean and the median of some exam marks are both 61. Explain what you can say about the shape. | It's likely to be symmetrical; Because no extreme values pull the mean to one side
+K | Two cafés count the customers per hour. Café X: LQ 12, median 25, UQ 31. Café Y: LQ 20, median 22, UQ 27. Compare the cafés. | X has more customers per hour on average; Y's number of customers is steadier, with an IQR of 7 and not 19
+X | A company leaves out its three highest accident figures as "outliers" in a safety report. Explain what's wrong. | The values are real and important; Leaving them out makes the company look safer than it is
+C | (Higher) Data: 1, 9, 10, 11, 12, 13, 14. Decide with the quartiles whether 1 is an outlier. | LQ 9, UQ 13, IQR 4; 9 − 6 = 3; 1 < 3, so it's an outlier
+## cards
+What should you do with an outlier? ~~ Check it. Correct or remove mistakes, but keep real values.
+What are the limits for outliers with the IQR? (Higher) ~~ LQ − 1.5 × IQR and UQ + 1.5 × IQR.
+What are the limits for outliers with the SD? (Higher) ~~ Mean − 3 × SD and mean + 3 × SD.
+How can you recognise positive skew? ~~ Tail on the right, mean > median > mode.
+How can you recognise negative skew? ~~ Tail on the left, mean < median < mode.
+What is the formula for skewness? (Higher) ~~ 3(mean − median) ÷ standard deviation.
+How do you read a skewness value? (Higher) ~~ Positive or negative gives the direction; near 0 means symmetrical.
+How do you compare two data sets? ~~ Compare an average, a measure of spread and the shape, all in context.
+What does skew look like on a box plot? ~~ Median nearer to the LQ: positive. Median nearer to the UQ: negative.
+Which measures do you use for skewed data? ~~ Median and IQR.
+Which measures do you use for symmetrical data? ~~ Mean and standard deviation (or median and IQR).
+What does a larger median tell you in context? ~~ That group is higher, faster, heavier … on average. Name the thing measured.
+What is an outlier? ~~ A value that doesn't fit the pattern of the rest of the data.
+Why can a mean be misleading in skewed data? ~~ It's pulled towards the tail, so few values are near it.
+Which rule for outliers uses the quartiles, and which the mean? (Higher) ~~ 1.5 × IQR uses the quartiles; 3 standard deviations uses the mean.

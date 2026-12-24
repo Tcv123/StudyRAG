@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.3 — Outliers, Skewness and Comparing Data</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.3 Outliers, Skewness and Comparing Data</h1>
+<p class="spec-ref">Edexcel GCSE Statistics (1ST0) &mdash; Papers 1 and 2: Summarising data</p>
+
+<h2>What this topic covers</h2>
+
+<p>You can now work out averages and measures of spread. In this topic, you put them together: you look for <strong>unusual values</strong>, describe the <strong>shape</strong> of the data and <strong>compare</strong> two groups. Comparisons are in nearly every exam paper.</p>
+
+<h2>1. Outliers</h2>
+
+<div class="definition">
+    An <strong>outlier</strong> is a value that doesn't fit the pattern of the rest of the data.
+</div>
+
+<p><em>12, 14, 13, 15, 58, 12:</em> 58 is an outlier.</p>
+
+<h3>Where do they come from?</h3>
+
+<table>
+    <tr><th>Reason</th><th>Example</th><th>What to do</th></tr>
+    <tr><td><strong>Mistake</strong></td><td>A lorry with a mass of 4 kg, an age of 230</td><td><strong>Correct</strong> it if you can. Otherwise, <strong>remove</strong> it</td></tr>
+    <tr><td><strong>Real</strong>, but unusual</td><td>A basketball player who is 2.15 m tall</td><td><strong>Keep</strong> it, and say so. Use the <strong>median</strong> and the <strong>IQR</strong></td></tr>
+</table>
+
+<div class="exam-tip">Never remove a value just because you don't like it. If a company leaves out its worst accident figures, the report is <strong>biased</strong>.</div>
+
+<h3>What do they change?</h3>
+
+<p><em>Ages at a party: 15, 15, 16, 16, 16, 17, 17, 64</em></p>
+
+<div class="answer">
+    <p>Mean with 64: 176 ÷ 8 = <strong>22</strong>. Without it: 112 ÷ 7 = <strong>16</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>The median is <strong>16</strong> both with and without 64.</p>
+</div>
+
+<p>The mean and the range change a lot, but the median and the IQR hardly change.</p>
+
+<h3>Working out the limits (Higher)</h3>
+
+<p>There are two rules. The question normally tells you which one to use.</p>
+
+<table>
+    <tr><th>Rule</th><th>A value is an outlier if it's …</th></tr>
+    <tr><td><strong>Quartiles</strong></td><td>below <strong>LQ − 1.5 × IQR</strong> or above <strong>UQ + 1.5 × IQR</strong></td></tr>
+    <tr><td><strong>Standard deviation</strong></td><td>more than <strong>3 standard deviations</strong> from the mean</td></tr>
+</table>
+
+<p><em>Delivery times in days: 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 16</em></p>
+
+<div class="answer">
+    <p>11 values, so LQ = 3rd value = 3 and UQ = 9th value = 6. IQR = 3.</p>
+</div>
+
+<div class="answer">
+    <p>Upper limit: 6 + 1.5 × 3 = 10.5. Because 16 &gt; 10.5, 16 <strong>is an outlier</strong>.</p>
+</div>
+
+<p><em>Plants: mean 34.2 cm, SD 4.1 cm. Are 45.8 cm and 21.0 cm outliers?</em></p>
+
+<div class="answer">
+    <p>3 × 4.1 = 12.3. Limits: 34.2 − 12.3 = 21.9 and 34.2 + 12.3 = 46.5.</p>
+</div>
+
+<div class="answer">
+    <p>21.0 is below 21.9, so it's an outlier. 45.8 isn't.</p>
+</div>
+
+<p>On a box plot, mark outliers with a <strong>cross</strong>. The whisker ends at the last value that <strong>isn't</strong> an outlier.</p>
+
+<h2>2. Skewness</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 660 170" style="width:100%;max-width:660px;height:auto" role="img" aria-label="Positive skew, symmetrical and negative skew" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="20" y="130" width="20" height="0" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="40" y="70" width="20" height="60" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="60" y="30" width="20" height="100" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="80" y="50" width="20" height="80" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="100" y="78" width="20" height="52" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="120" y="98" width="20" height="32" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="140" y="112" width="20" height="18" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="160" y="122" width="20" height="8" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="180" y="128" width="20" height="2" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><line x1="15" y1="130" x2="205" y2="130" stroke="#1f2937" stroke-width="1.6"/><text x="110" y="155" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Positive skew</text><rect x="240" y="128" width="20" height="2" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="260" y="116" width="20" height="14" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="280" y="85" width="20" height="45" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="300" y="50" width="20" height="80" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="320" y="30" width="20" height="100" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="340" y="50" width="20" height="80" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="360" y="85" width="20" height="45" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="380" y="116" width="20" height="14" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="400" y="128" width="20" height="2" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><line x1="235" y1="130" x2="425" y2="130" stroke="#1f2937" stroke-width="1.6"/><text x="330" y="155" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Symmetrical</text><rect x="460" y="128" width="20" height="2" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="480" y="122" width="20" height="8" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="500" y="112" width="20" height="18" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="520" y="98" width="20" height="32" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="540" y="78" width="20" height="52" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="560" y="50" width="20" height="80" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="580" y="30" width="20" height="100" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="600" y="70" width="20" height="60" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><rect x="620" y="130" width="20" height="0" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><line x1="455" y1="130" x2="645" y2="130" stroke="#1f2937" stroke-width="1.6"/><text x="550" y="155" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Negative skew</text>
+</svg></div>
+
+<table>
+    <tr><th>Shape</th><th>Tail</th><th>Averages</th><th>Example</th></tr>
+    <tr><td><strong>Positive skew</strong></td><td>On the <strong>right</strong></td><td>Mode &lt; median &lt; mean</td><td>Incomes, waiting times</td></tr>
+    <tr><td><strong>Symmetrical</strong></td><td>None</td><td>All about <strong>equal</strong></td><td>Heights of adult women</td></tr>
+    <tr><td><strong>Negative skew</strong></td><td>On the <strong>left</strong></td><td>Mean &lt; median &lt; mode</td><td>Marks in an easy test</td></tr>
+</table>
+
+<div class="exam-tip">The <strong>tail</strong> gives the skew its name, not the hump. A tail towards high values is positive.</div>
+
+<p>In a <strong>box plot</strong>, look at the median inside the box:</p>
+
+<ul>
+    <li>nearer to the <strong>LQ</strong>: positive skew</li>
+    <li>in the <strong>middle</strong>: symmetrical</li>
+    <li>nearer to the <strong>UQ</strong>: negative skew</li>
+</ul>
+
+<h3>Calculating skewness (Higher)</h3>
+
+<p><strong>Skewness = 3(mean − median) ÷ standard deviation</strong></p>
+
+<p><em>Mean 48, median 51, SD 7.5</em></p>
+
+<div class="answer">
+    <p>3 × (48 − 51) ÷ 7.5 = −9 ÷ 7.5 = <strong>−1.2</strong>. This is a negative skew.</p>
+</div>
+
+<p>The <strong>sign</strong> shows the direction, and the <strong>size</strong> shows how strong the skew is. A value close to <strong>0</strong> means that the data are nearly symmetrical. Skewness has no unit.</p>
+
+<p><em>The skewness is 0.9, the mean 24 and the SD 5. What is the median?</em></p>
+
+<div class="answer">
+    <p>mean − median = 0.9 × 5 ÷ 3 = 1.5, so the median is <strong>22.5</strong>.</p>
+</div>
+
+<h2>3. Comparing two data sets</h2>
+
+<p>Make <strong>three</strong> comparisons, and say in <strong>context</strong> what each one means.</p>
+
+<table>
+    <tr><th>Compare</th><th>With</th><th>Say</th></tr>
+    <tr><td><strong>Average</strong></td><td>Median or mean</td><td>Who is higher, faster, heavier on <strong>average</strong>?</td></tr>
+    <tr><td><strong>Spread</strong></td><td>IQR, range or SD</td><td>Who is more <strong>consistent</strong>?</td></tr>
+    <tr><td><strong>Shape</strong></td><td>Skewness</td><td>Where are <strong>most</strong> values, and are there extreme ones?</td></tr>
+</table>
+
+<p>Use the <strong>same</strong> measures for both groups. Choose pairs that belong together: median with IQR, mean with standard deviation. If the data are skewed or have outliers, use the <strong>median</strong> and <strong>IQR</strong>.</p>
+
+<p><em>Shop A: mean 18 minutes, median 14, SD 8. Shop B: mean 23 minutes, median 24, SD 5.</em></p>
+
+<div class="answer">
+    <p>Customers stay longer in Shop B on average: 23 minutes against 18.</p>
+</div>
+
+<div class="answer">
+    <p>The times in B are more consistent, because the standard deviation is smaller.</p>
+</div>
+
+<div class="answer">
+    <p>Skewness of A: 3 × 4 ÷ 8 = 1.5. Most customers stay only a short time, but a few stay very long. Skewness of B: 3 × (−1) ÷ 5 = −0.6, so there is a slight negative skew.</p>
+</div>
+
+<h2>4. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "compare" question.</p>
+
+<p><em>Class A: LQ 41, median 56, UQ 64. Class B: LQ 50, median 53, UQ 58. Compare the marks. (2 marks)</em></p>
+
+<div class="answer">
+    <p>Class A did slightly better on average, because its median is 56 and Class B's is 53. The marks in Class B are more consistent, because its IQR is only 8, while Class A's is 23.</p>
+</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Only listing numbers: "56 and 53". You need a <strong>comparing</strong> word and the <strong>context</strong>.</li>
+    <li>Saying that a large spread is "better".</li>
+    <li>Calling a tail on the right "negative".</li>
+    <li>Removing an outlier without giving a <strong>reason</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you say what to do with an outlier and why?</li>
+    <li>Can you calculate the limits with both rules?</li>
+    <li>Can you recognise skew from a graph, a box plot and the averages?</li>
+    <li>Can you calculate and interpret skewness?</li>
+    <li>Can you write a full comparison in context?</li>
+</ul>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,102 @@
+# Tables, two-way tables, pictograms, bar charts, line charts, stem and leaf (a e)
+## green
+What does "frequency" mean? | How often something occurs | How large something is | How long something takes | How fast something moves
+What does a tally of four lines with one line across them stand for? | 5 | 4 | 6 | 10
+What does every pictogram need? | A key | An x-axis | A line of best fit | A median
+In a pictogram, one circle stands for 8 people. How many people are shown by 2½ circles? | 20 | 16 | 18 | 10
+What does a two-way table show? | Data sorted by two different categories | Data that have been collected in two years | Two tables that have the same total | Data that can be read from right to left
+What must there be between the bars of a bar chart? | Gaps of equal width | No gaps | Numbers | Thick lines
+What does a "multiple bar chart" show? | Bars for two or more groups next to each other | Bars that are all of exactly the same height | One single bar that's divided into many parts | Bars that have a width as large as their height
+What does a "composite bar chart" show? | Bars that are divided into parts | Bars that stand next to each other | Bars without any labels | Bars that are drawn in three dimensions
+What do you call a chart that uses thin lines instead of bars? | Bar-line chart | Pie chart | Box plot | Histogram
+What does a stem-and-leaf diagram show that a bar chart doesn't? | The original values | The frequencies | The title | The units
+In a stem-and-leaf diagram with the key 3|4 = 34, what does 5|0 mean? | 50 | 5 | 5.0 | 500
+In which order should the leaves be? | From smallest to largest | From largest to smallest | In the order collected | In any order
+For which kind of data is a line graph especially useful? | Data that change over time | Favourite colours | Data in words | Data with no order
+A two-way table has 40 students: 18 boys, of whom 7 walk to school. How many boys don't walk? | 11 | 22 | 25 | 33
+How do you find a total from a frequency table? | Add the frequencies | Multiply the frequencies | Count the rows | Take the largest frequency
+What is a "back-to-back" stem-and-leaf diagram used for? | Comparing two sets of data | Showing data from one group | Showing data with no numbers | Finding the correlation
+Which diagram is best for the number of students who chose each sport? | Bar chart | Scatter diagram | Line of best fit | Cumulative frequency graph
+What should the frequency axis of a bar chart start at? | 0 | 1 | 10 | The smallest value
+What does a bar of height 12 in a bar chart mean? | The item occurred 12 times | The item is 12 cm long | There are 12 items in the chart | The item is 12% of the total
+In a tally chart there are frequencies of 6, 9 and 5. How many items are there altogether? | 20 | 3 | 9 | 54
+## amber
+A pictogram uses a square for 12 cars. How would you show 15 cars? | 1¼ squares | 1½ squares | 1⅓ squares | 15 squares
+120 people are asked. 65 are women, 48 of all people cycle, and 21 women cycle. How many men don't cycle? | 28 | 27 | 44 | 55
+Ordered data: 12, 15, 21, 23, 23, 28, 30, 34, 41. How many leaves belong to the stem 2? | 4 | 3 | 5 | 2
+A stem-and-leaf diagram has the key 7|2 = 7.2 kg. What does 8|05 look like? | It's a mistake, as each leaf must be one digit | It's 80.5 kg | It's 8.05 kg | It means that there are 805 values
+A stem-and-leaf diagram shows 11 values. Which value is the median? | The 6th | The 5th | The 5.5th | The 11th
+In a composite bar chart for 2026, the "car" part goes from 30 to 75. How many cars are there? | 45 | 75 | 30 | 105
+What is an advantage of a percentage composite bar chart? | You can compare proportions of groups of different sizes | You can read off the exact number of people in each group | You can see how a single value changes from day to day | You can find the median of each group without calculating
+Which diagram would you use to compare the number of boys and girls in each of five clubs? | A multiple bar chart | A single pie chart | A pictogram without a key | A cumulative frequency graph
+A line graph shows temperatures of 8° at 6 am and 14° at 9 am. What was the temperature at 7:30, roughly? | About 11° | About 8° | About 22° | Exactly 14°
+Leaves for one stem are 7, 2, 9, 2. How should the row look? | 2 2 7 9 | 2 7 9 | 9 7 2 2 | 7 2 9 2
+In a pictogram, the symbol for "bus" is larger than the one for "bike". Why is this a problem? | It makes the frequency for buses look larger than it is | It makes it impossible to draw the symbols by hand | It changes the actual number of people who take the bus | It means that the data for bikes must be wrong
+A frequency table shows the number of children per family: 0 (5), 1 (9), 2 (12), 3 (4). How many children are there altogether? | 45 | 30 | 6 | 12
+In a back-to-back stem-and-leaf diagram, how do the leaves on the left side go? | The smallest leaf is next to the stem | The largest leaf is next to the stem | They're in the order they were collected | They're the same as on the right side
+What does a gap in a stem-and-leaf diagram (a stem without leaves) mean? | There are no values in this range | The stem should be left out | The values are all equal to zero | Some values have been lost
+A bar chart shows sales of 40, 55 and 25. What percentage does the largest bar stand for? | About 45.8% | 55% | About 33.3% | About 68.8%
+Data on 5,000 people's heights are given. Why isn't a stem-and-leaf diagram suitable? | There'd be far too many leaves | Heights can't be put in order | The key would be too difficult | It shows only the median
+Which question can be answered with a bar-line chart of scores in a quiz? | Which score occurred most often? | Who got the highest score? | How long did the quiz take? | Do older people score higher?
+In a two-way table, the row total for "Year 9" is 84 and the whole total is 210. What percentage of the students are in Year 9? | 40% | 84% | 25% | 60%
+A time series graph shows passengers per month. Which axis shows time? | The horizontal axis | The vertical axis | Both axes | Either axis, it makes no difference
+A stem-and-leaf diagram has 24 values. Which values do you need for the median? | The 12th and the 13th | The 12th only | The 24th and the 1st | The 11th and the 12th
+## red
+Of 200 people, 90 are under 30. 40% of the under-30s and 60% of the others use an app. How many people use the app? | 102 | 100 | 120 | 200
+In a composite bar chart, group A has a bar from 0 to 24 and 24 to 60, and group B from 0 to 30 and 30 to 100. In which group is the lower part a larger share? | A, with 40% | B, with 30% | A, with 24% | B, as 30 is more than 24
+A two-way table shows that 36 of 90 boys and 33 of 66 girls play an instrument. Who is more likely to play one? | Girls, with 50% | Boys, because 36 is more than 33 | Boys, with 40% | Both are equally likely
+A back-to-back diagram has a left row "8 6 3|4|" with the key 3|4|1 = 43 (left) and 41 (right). Which values are on the left? | 43, 46, 48 | 34, 64, 84 | 48, 64, 34 | 41, 43, 46
+Stems are 1, 2, 3, 4 with 3, 8, 6 and 2 leaves. In which row is the median? | Stem 2 | Stem 3 | Stem 1 | Between stems 2 and 3
+Why might you split each stem into two rows, 0–4 and 5–9? | There are many leaves in only a few rows, so the shape is hard to see | There are only two values in each row, so the diagram looks too empty | The values are all larger than 100, so the stems have two digits each | The data come from two groups that you want to compare with each other
+A line graph of the number of members at the end of each year joins the points with straight lines. Why is reading a value in the middle of a year only an estimate? | The number may not have changed evenly during the year | The number of members can only be read off at midnight | Lines between points are always drawn too high on a graph | The values at the end of each year aren't known exactly
+In a pictogram, 3 full symbols and a quarter of a symbol stand for 78 people. How many people does one symbol stand for? | 24 | 26 | 19.5 | 20
+A table shows 64% of 125 men and 72% of 75 women agree. What percentage of all agree? | 67% | 68% | 134% | 66%
+A shop sells 150 drinks: tea or coffee, small or large. 90 are coffee, 70 are large, and 25 teas are large. How many small coffees are sold? | 45 | 35 | 20 | 65
+## w-green
+C | A pictogram uses one star for 6 books. Mia has 4½ stars, and Raj has 2⅔ stars. How many more books has Mia read? | Mia 27; Raj 16; 11 more
+W | Write down two things that are missing if a bar chart has only bars and an x-axis with labels. | A frequency axis with a scale; A title or axis labels
+C | Of 80 students, 45 are girls. 30 students have school dinners, and 18 of these are girls. Work out how many boys don't have school dinners. | 80 − 45 = 35 boys; 30 − 18 = 12 boys have school dinners; 35 − 12 = 23
+C | The ordered values in a stem-and-leaf diagram are 21, 24, 28, 30, 33, 35, 35, 42. Work out the median. | Between the 4th and 5th values: 30 and 33; 31.5
+## w-amber
+C | A sports club has 240 members. 40% are children. Three quarters of the children and one third of the adults play tennis. Work out how many members don't play tennis. | 96 children and 144 adults; 72 children play tennis; 48 adults play tennis; 240 − 120 = 120
+W | Describe how to draw a stem-and-leaf diagram for the masses 4.1, 5.6, 4.8, 6.0, 5.2 and 5.6 kg. | Stems 4, 5 and 6; Leaves 1 8, then 2 6 6, then 0, in order; A key, for example 4|1 means 4.1 kg
+K | A back-to-back stem-and-leaf diagram shows the times of two teams. Team A: median 34 s, range 12 s. Team B: median 38 s, range 25 s. Compare the times of the teams. | On average, Team A is faster, as its median is lower; Team A's times are more consistent, as its range is smaller
+X | A head compares how students in Year 7 (90 students) and Year 13 (45 students) travel to school. Explain why a percentage composite bar chart is better than a multiple bar chart with frequencies. | The years have different sizes; Percentages make the proportions easy to compare
+## w-red
+C | In a survey, 300 people from the town and the country were asked if they have a car. 180 live in the town. 75% of all people have a car. 90% of the people in the country have a car. Draw up a two-way table and work out the percentage of people in the town who don't have a car. | 120 live in the country; 225 have a car; 108 in the country have a car; 117 in the town have a car; 63 in the town don't; 63 ÷ 180 × 100 = 35%
+K | The marks of two classes in a test are: Class P: 12, 15, 21, 24, 24, 28, 33, 35, 41. Class Q: 18, 22, 23, 25, 26, 27, 29, 30, 31. Work out the median and range of each class and compare the results. | Median of P is 24; Median of Q is 26; Range of P is 29; Range of Q is 13; Class Q did slightly better on average; Class Q's marks are more consistent
+## practice
+C | In a pictogram, one symbol stands for 20 people. Work out how many symbols are needed for 130 people. | 130 ÷ 20; 6½
+C | A frequency table shows the number of goals per match: 0 (4 matches), 1 (7), 2 (6), 3 (3). Work out the total number of goals. | 0 + 7 + 12 + 9; 28
+C | Of 60 people at a party, 35 are adults. 22 people drink juice, and 9 of them are adults. Work out how many children don't drink juice. | 25 children; 13 children drink juice; 12
+W | Write down two reasons for using a stem-and-leaf diagram instead of a grouped bar chart. | The original values can still be seen; You can find the median exactly
+W | Give one disadvantage of a pictogram. | It's difficult to show or read exact values
+C | The median of the ordered data 8, 11, 14, x, 19, 23 is 15.5. Work out x. | (14 + x) ÷ 2 = 15.5; x = 17
+C | A composite bar for 2026 shows 45 buses, 30 trams and 25 trains. Work out the percentage of trams. | Total 100; 30%
+X | Explain why there are gaps between the bars in a bar chart for favourite fruit. | The categories are separate; There's no continuous scale
+W | Name a suitable diagram for each. (a) The number of visitors to a museum in each month of the year. (b) The number of boys and girls in each year group. | (a) A line graph or time series; (b) A multiple or composite bar chart
+C | In a two-way table, 28 of 70 women and 33 of 60 men are left-handed or use both hands. Work out which group has the higher percentage. | Women 40%; Men 55%, so men
+X | A stem-and-leaf diagram has no key. Explain why this is a problem. | You don't know the size of the values; For example, 3|5 could be 35 or 3.5
+K | A multiple bar chart shows that a café sold 40 teas and 60 coffees in January, and 70 teas and 65 coffees in July. Compare the sales in the two months. | Tea sales rose by 30; Coffee sales rose by only 5
+C | A bar-line chart shows scores of a dice: 1 (8), 2 (11), 3 (9), 4 (12), 5 (7), 6 (13). Work out the percentage of throws that were even. | Total 60; Even: 11 + 12 + 13 = 36; 60%
+C | A stem-and-leaf diagram shows 25 values. The lowest is 14, and the highest is 61. State the position of the median and work out the range. | 13th value; 47
+X | A student draws a line graph for eye colours. Explain why this isn't suitable and suggest a better diagram. | Eye colour is qualitative, so there are no values between the points; Use a bar chart or pie chart
+C | A school of 500 has 260 girls. 45% of the girls and 60% of the boys do a sport. Work out how many students do a sport. | 117 girls; 144 boys; 261
+C | A table shows that a shop sold 48 red, 36 blue and 12 green bikes. It's to be shown as a pictogram with one symbol for 8 bikes. Work out how many symbols are needed for each colour. | Red 6; Blue 4½; Green 1½
+W | A data set has values from 102 to 138. Write down the stems for a stem-and-leaf diagram. | 10, 11, 12, 13; With a key such as 10|2 means 102
+K | A back-to-back diagram shows the ages of people in two choirs. Choir A: median 24, IQR 8. Choir B: median 51, IQR 19. Compare the ages. | People in Choir B are older on average; Ages in Choir B are more spread out
+X | A newspaper shows the number of houses built as pictures of houses. For twice as many houses, both the height and the width of the picture are doubled. Explain why this misleads. | The area is four times as large; So the increase looks larger than it is
+C | A two-way table has 150 people. 60% are adults. 20 children and 54 adults have a pet. Work out the percentage of people without a pet. | 74 have a pet; 76 don't; 50.7%
+## cards
+What does a pictogram need? ~~ A key and symbols of the same size.
+What does a two-way table show? ~~ Data sorted by two categories, with totals for rows and columns.
+What is the difference between a multiple and a composite bar chart? ~~ Multiple: bars next to each other. Composite: one bar divided into parts.
+When should you use a percentage composite bar chart? ~~ When you compare proportions in groups of different sizes.
+What are the three rules for a stem-and-leaf diagram? ~~ One-digit leaves, in order, and a key.
+What is the advantage of a stem-and-leaf diagram? ~~ It keeps the original values and shows the shape.
+How do you find the position of the median? ~~ (n + 1) ÷ 2.
+When do you use a line graph? ~~ For data that change over time.
+What do you compare in two sets of data? ~~ An average and a measure of spread, in context.
+How do you work out the total from a "number of goals" frequency table? ~~ Multiply each number by its frequency and add up.
+Why is a value read between two points on a line graph only an estimate? ~~ You don't know what really happened between the two times.
+How do you order the leaves on the left side of a back-to-back diagram? ~~ Outwards from the stem, with the smallest next to it.

@@ -1,0 +1,101 @@
+# Scatter diagrams, correlation, causation, line of best fit, regression (a e)
+## green
+What does a scatter diagram show? | Whether two variables are related | How often each of the values occurs | How one variable changes over time | What share of the total each group has
+What does "positive correlation" mean? | As one variable goes up, so does the other | As one variable goes up, the other goes down | The two variables have nothing to do with each other | One variable is the cause of the other one
+What does "negative correlation" mean? | As one variable goes up, the other goes down | As one variable goes up, so does the other | All values of the two variables are below zero | There's no relationship between the variables
+Which type of data do you need for a scatter diagram? | Bivariate data | Data in words | Grouped data | Data for one variable
+The points lie close to a straight line. How strong is the correlation? | Strong | Weak | Zero | Negative
+What correlation would you expect between temperature and ice cream sales? | Positive | Negative | None | Weak negative
+What correlation would you expect between a car's age and its value? | Negative | Positive | None | Weak positive
+What correlation would you expect between shoe size and IQ in adults? | None | Strong positive | Strong negative | Weak negative
+Which variable goes on the x-axis? | The explanatory variable | The response variable | The larger variable | The discrete variable
+What is a "line of best fit"? | A straight line that follows the trend of the points | A line that joins up all of the points in order | A line from the origin to the highest point | A line that goes through the first and last point
+Which point should the line of best fit go through? | The double mean point | The origin | The highest point | The first point
+What is "interpolation"? | Estimating within the range of the data | Estimating outside the range of the data | Leaving out the points that don't fit | Drawing a line through all of the points
+What is "extrapolation"? | Estimating outside the range of the data | Estimating within the range of the data | Working out the mean of both variables | Joining the points with a smooth curve
+Which kind of estimate is more reliable? | Interpolation | Extrapolation | Both are the same | Neither can be used
+What does "causation" mean? | A change in one variable makes the other change | Two variables go up and down at the same time | Two variables are measured on the same people | A change in both variables is only by chance
+Does correlation prove causation? | No | Yes, always | Only if it's positive | Only if it's strong
+x values: 2, 4, 9. y values: 10, 20, 30. What is the double mean point? | (5, 20) | (4, 20) | (15, 60) | (9, 30)
+Points on a scatter diagram are spread everywhere. What does this mean? | No correlation | Strong correlation | Perfect correlation | Negative correlation
+What do you call a point that lies far from the pattern of the others? | An outlier | A mean point | A base point | A quartile
+What should you do with the points on a scatter diagram? | Leave them unconnected | Join them in order | Shade the area below | Join them to the origin
+## amber
+A line of best fit is y = 3x + 8. What is the estimate for x = 7? | 29 | 18 | 45 | 21
+Marks (y) and revision hours (x): y = 3x + 8. What does the 3 mean? (Higher) | Each extra hour goes with about 3 more marks | Each extra mark goes with about 3 more hours | A student with no revision gets about 3 marks | The marks of all the students differ by about 3
+Marks (y) and revision hours (x): y = 3x + 8. What does the 8 mean? (Higher) | The estimated mark with no revision | The estimated mark after 8 hours | The increase in the mark per hour | The number of students in the data
+Value of a car in £1,000s (y) and age in years (x): y = 18 − 1.5x. What does the −1.5 mean? (Higher) | It loses about £1,500 a year | It was worth £1,500 when new | It's worth nothing after 1.5 years | It gains about £1,500 a year
+Data for ages 1 to 10 give y = 18 − 1.5x. Why is an estimate for 14 years unsuitable? | It's extrapolation and gives a negative value | It's interpolation and so it can't be reliable | The line has a negative gradient for all ages | The correlation is negative, so it's always wrong
+Ice cream sales and sunburn cases are positively correlated. What's the best explanation? | Hot weather makes both of them go up | Ice cream makes the skin more sensitive | People with sunburn buy more ice cream | The data must have been collected wrongly
+What does it mean if a correlation is "spurious"? | There's no direct link between the variables | The points lie exactly on a straight line | The correlation is positive and very strong | One variable is the direct cause of the other
+Which pair is most likely to show causation? | Mass hung on a spring and its length | Shoe size and reading age of children | Number of storks and number of babies | Umbrella sales and road accidents
+Towns with more doctors have more deaths. Which variable may explain this? | The size of the population | The number of hospitals' cars | The doctors' ages | The names of the towns
+A line of best fit goes through (2, 10) and (6, 30). What is its gradient? | 5 | 20 | 0.2 | 4
+A line has the gradient 4 and goes through the double mean point (5, 26). What is its equation? (Higher) | y = 4x + 6 | y = 4x + 26 | y = 5x + 1 | y = 4x − 6
+Sales are studied for prices from £5 to £12. For which price is the estimate most reliable? | £9 | £15 | £2 | £13
+Which is the best description? "Children with bigger feet read better." | Correlation, as both increase with age | Causation, as big feet help with reading | No correlation, as feet and reading aren't linked | Causation, as reading makes the feet grow
+What makes an estimate from a line of best fit more reliable? | A strong correlation and many points | A weak correlation and many points | A value far away from the data | A line that goes through the origin
+In y = a + bx, what does b stand for? (Higher) | The gradient | The y-intercept | The double mean point | The number of points
+A line of best fit was drawn through (0, 0), although the points don't suggest this. Why is that wrong? | It doesn't follow the trend of the points | It must never touch either of the axes | A line has to go through every point | It should always start at the first point
+The correlation between hours of TV and marks is weak and negative. Which statement is right? | More TV tends to go with slightly lower marks | More TV always leads to clearly lower marks | Less TV tends to go with slightly lower marks | TV and marks have nothing at all to do with each other
+Which question can't be answered with a scatter diagram? | How many people prefer tea to coffee? | Do taller people have larger feet? | Do older cars use more petrol? | Do warmer days have fewer visitors?
+A point in a scatter diagram is (3, 41), while the others follow y ≈ 3x + 8. What might it show? | A student who did well with little revision | A student who did badly with much revision | The mean of all of the students' marks | A student who fits the trend very well
+A regression line is y = 25 − 0.8x for temperatures x from 0 to 25. What is y for x = 10? | 17 | 33 | 24.2 | 242
+## red
+The regression line of heating cost y (£) on temperature x (°C) is y = 90 − 4x, for 2 ≤ x ≤ 18. Which interpretation is right? (Higher) | The cost falls by about £4 for each extra degree | The cost falls by about £90 for each extra degree | The temperature falls by about 4° for each extra pound | The cost is £4 on a day with a temperature of 0 °C
+A regression line goes through (4, 30) and the double mean point (10, 48). What is y for x = 7? (Higher) | 39 | 36 | 42 | 21
+A study finds that people who drink more water are fitter. Which study would test causation best? | An experiment with random groups that drink different amounts | A larger survey that asks more people the same two questions | A scatter diagram with a more exact line of best fit | A census of all the people who drink a lot of water
+Data for x from 20 to 50 give y = 12 + 0.5x. Why might the intercept 12 have no real meaning? (Higher) | x = 0 is far outside the range of the data | 12 is smaller than all of the values of x | An intercept can only be read from a graph | The gradient is smaller than the intercept
+All y-values in a data set are in metres. They're changed to centimetres. The line was y = 0.02x + 1.1. What is it now? (Higher) | y = 2x + 110 | y = 0.02x + 110 | y = 2x + 1.1 | y = 0.0002x + 0.011
+Points show a clear curve: y rises and then falls. A student says, "No correlation, so no relationship." What's wrong? | There's a relationship, but it isn't linear | There's a strong positive linear correlation | There's a strong negative linear correlation | A curve always means that data are missing
+One point far from the others is removed, and the line's gradient changes from 0.3 to 2.1. What does this show? | One outlier can change the line a lot | The other points have no correlation | The line must have been drawn correctly before | The removed point was the double mean point
+Two regression lines: Shop A: y = 200 + 15x, Shop B: y = 260 + 5x, where x is advertising in £100s and y the sales. What's right? (Higher) | More advertising seems to help Shop A more | More advertising seems to help Shop B more | Shop A sells more when there's no advertising | Both shops sell the same for each £100 spent
+Ten cities show a strong correlation between the number of police officers and crimes. A politician says, "Fewer police means less crime." What's the best criticism? | Bigger cities have more of both, so population is a third variable | Ten cities are far too many for a correlation to be worked out | The correlation must be negative if the police are working well | Crime and the police can't be shown on the same scatter diagram
+Which value is the most reliable estimate from the line y = 3x + 8, based on data from x = 2 to 10? | y at x = 6, because it's near the middle of the data | y at x = 10, because it's the largest value in the data | y at x = 12, because it's just outside of the data | y at x = 0, because it can be read off as the intercept
+## w-green
+W | A scatter diagram shows that older laptops have a lower price. Describe the correlation and interpret it in context. | Negative correlation; The older the laptop, the lower its price
+C | The hours of sunshine on five days were 3, 5, 6, 8 and 8, and the numbers of visitors 110, 150, 190, 240 and 260. Work out the double mean point. | 30 ÷ 5 = 6; 950 ÷ 5 = 190, so (6, 190)
+X | A line of best fit is based on children aged 5 to 12. Explain why it shouldn't be used to estimate the height of a 25-year-old. | It's extrapolation, far outside the data; Adults no longer grow, so the trend doesn't continue
+X | The number of TV sets per person and life expectancy in different countries have a positive correlation. Explain why TV sets don't make people live longer. | Correlation doesn't prove causation; Both are higher in richer countries
+## w-amber
+C | (Higher) A regression line for the mass y in kg of puppies that are x weeks old is y = 0.6 + 0.45x, for x from 2 to 16. Work out the mass at 10 weeks and interpret 0.45. | 0.6 + 4.5 = 5.1 kg; A puppy gains about 0.45 kg each week
+C | A line of best fit goes through the double mean point (12, 54) and the point (20, 78). Work out its gradient and use it to estimate y for x = 15. | 24 ÷ 8 = 3; 54 + 3 × 3; 63
+X | A scatter diagram for 30 students shows the time spent on social media and hours of sleep. The correlation is strong and negative. A head teacher says, "Social media stops students from sleeping." Discuss this claim. | The data show that more social media goes with less sleep; Correlation doesn't prove causation; There may be a third variable, or students may be online because they can't sleep
+P | A café owner wants to know whether temperature affects the sales of hot soup. Describe how she could investigate this with a scatter diagram. | Record the temperature and the number of soups sold for many days; Put temperature on the x-axis and sales on the y-axis; Describe the correlation and draw a line of best fit
+## w-red
+C | (Higher) The number of hours x that eight students revised and their marks y have the means 6 and 58. The regression line has the gradient 3.5. The hours were between 2 and 11. Find the equation of the line, interpret both numbers, estimate the marks for 9 and 20 hours, and comment on the reliability. | 58 − 3.5 × 6 = 37, so y = 37 + 3.5x; About 3.5 more marks for each extra hour; About 37 marks without revision; 9 hours: 68.5 marks; 20 hours: 107 marks; 9 hours is reliable, because it's interpolation; 20 hours is extrapolation and may even be impossible
+K | (Higher) A garage studied the ages x in years and values y in £1,000s of two makes of car, from 1 to 8 years old. Make A: y = 22 − 2.4x. Make B: y = 17 − 1.1x. Compare the makes, and work out which is worth more after 5 years. A customer wants to use the lines for a 12-year-old car. Advise the customer. | A is worth more when new: £22,000 against £17,000; A loses value faster: £2,400 a year against £1,100; A after 5 years: £10,000; B after 5 years: £11,500, so B is worth more; 12 years is extrapolation; For A, the line would give a negative value, so it can't be used
+## practice
+W | Describe the correlation you'd expect between the outside temperature and heating costs. | Negative correlation; The warmer it is, the lower the costs
+C | Work out the double mean point of (1, 4), (3, 9), (5, 11), (7, 16). | (4, 10)
+W | Name the explanatory and the response variable: "Does the amount of fertiliser affect the height of plants?" | Explanatory: amount of fertiliser; Response: height
+C | A line of best fit is y = 5x − 12. Estimate y for x = 9. | 45 − 12; 33
+X | Explain the difference between correlation and causation. | Correlation: two variables are related; Causation: one variable makes the other change
+X | A line of best fit passes through every point. Explain what this tells you about the correlation. | It's perfect; So the variables have an exact linear relationship
+C | (Higher) y = 120 − 6x gives the number of coats sold at x °C. Work out the sales at 7 °C and interpret −6. | 78; Six fewer coats are sold for each extra degree
+X | Shoe size and spelling scores of children aged 5 to 11 have a positive correlation. Explain why. | Both go up with age; Age is a third variable
+W | Give two reasons why an estimate from a line of best fit may not be reliable. | It may be extrapolation; The correlation may be weak, or there may be few points
+C | A line of best fit goes through (0, 14) and (10, 39). Work out the gradient. | 25 ÷ 10; 2.5
+C | (Higher) A line goes through (0, 14) with the gradient 2.5. Write down its equation and work out x for y = 34. | y = 14 + 2.5x; 20 ÷ 2.5 = 8
+X | Explain why a line of best fit isn't useful if the points show no correlation. | There's no trend for the line to follow; So estimates would be meaningless
+X | A scatter diagram shows one point far below the others. Give two possible explanations. | A mistake in the data; An unusual but real case
+C | (Higher) The double mean point is (8, 31), and the gradient is −2. Work out the equation of the regression line. | a = 31 + 16 = 47; y = 47 − 2x
+W | A student studied trees between 10 and 40 years old. Write down for which of the ages 25, 38 and 60 an estimate would be extrapolation, and why. | 60; It's outside the range from 10 to 40
+X | (Higher) In y = 5.2 + 0.3x, y is the taxi fare in £ and x the distance in km. Interpret both numbers. | £5.20 is the basic charge for 0 km; Each extra km costs about 30p
+X | Studies found a strong correlation between smoking and lung cancer. Explain why further experiments and data were needed before people accepted causation. | Correlation alone doesn't prove it; Other factors had to be ruled out and the mechanism found
+P | A student wants to find out whether taller people can jump further. Plan how to collect and present the data. | Measure the height and jump of at least 20 people with the same method; Draw a scatter diagram with height on the x-axis; Describe the correlation
+C | The means of x are 15 and of y 200. A line of best fit goes through this point and (25, 260). Estimate y for x = 20. | Gradient 60 ÷ 10 = 6; 200 + 5 × 6; 230
+X | "The more firefighters there are at a fire, the greater the damage." Explain this correlation. | Bigger fires need more firefighters and cause more damage; The firefighters don't cause the damage
+## cards
+What is the difference between strong and weak correlation? ~~ Strong: points close to a straight line. Weak: points more spread out.
+What is a line of best fit? ~~ A straight line that follows the trend and goes through the double mean point.
+What is the double mean point? ~~ (mean of the x-values, mean of the y-values).
+What is the difference between interpolation and extrapolation? ~~ Interpolation: within the data, reliable. Extrapolation: outside the data, unreliable.
+Why doesn't correlation prove causation? ~~ A third variable or chance may explain it.
+What is a spurious correlation? ~~ Two variables are related, but one doesn't affect the other.
+What does b mean in y = a + bx? (Higher) ~~ The gradient: how much y changes when x goes up by 1.
+What does a mean in y = a + bx? (Higher) ~~ The intercept: the estimate for y when x = 0. It may have no real meaning.
+How do you find a if you know b and the double mean point? (Higher) ~~ a = mean of y − b × mean of x.
+How do you interpret a correlation in context? ~~ "The more …, the more/less …", using the names of the variables.
+Which axis is for the response variable? ~~ The y-axis. The explanatory variable goes on the x-axis.
+What makes an estimate from a line reliable? ~~ Interpolation, strong correlation and many points.

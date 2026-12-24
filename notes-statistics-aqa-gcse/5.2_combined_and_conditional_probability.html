@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.2 — Combined and Conditional Probability</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.2 Combined and Conditional Probability</h1>
+<p class="spec-ref">AQA GCSE Statistics (8382) &mdash; Papers 1 and 2: Probability and estimation</p>
+
+<h2>What this topic covers</h2>
+
+<p>What's the chance that <strong>both</strong> buses are late? What's the chance that you're ill if a test is positive? Such questions combine <strong>two or more</strong> events. You need two pictures, the <strong>Venn diagram</strong> and the <strong>tree diagram</strong>, and a few rules.</p>
+
+<h2>1. Venn diagrams</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 420 220" style="width:100%;max-width:420px;height:auto" role="img" aria-label="A Venn diagram for tea and coffee" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<rect x="10" y="10" width="400" height="200" fill="#fff" stroke="#1f2937" stroke-width="1.5"/><circle cx="160" cy="110" r="75" fill="#e9d5ff" fill-opacity=".7" stroke="#7e22ce" stroke-width="2"/><circle cx="255" cy="110" r="75" fill="#a5f3fc" fill-opacity=".6" stroke="#0e7490" stroke-width="2"/><text x="110" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">Tea</text><text x="312" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="#1f2937">Coffee</text><text x="125" y="116" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">18</text><text x="207" y="116" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">12</text><text x="292" y="116" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">15</text><text x="385" y="198" text-anchor="middle" font-size="18" font-weight="700" fill="#1f2937">5</text>
+</svg></div>
+
+<p><em>50 people were asked whether they drink tea or coffee. 30 drink tea, 27 drink coffee, and 12 drink both.</em></p>
+
+<p>Always start with the <strong>overlap</strong>:</p>
+
+<ol>
+    <li>Both: <strong>12</strong></li>
+    <li>Only tea: 30 − 12 = <strong>18</strong></li>
+    <li>Only coffee: 27 − 12 = <strong>15</strong></li>
+    <li>Neither: 50 − 18 − 12 − 15 = <strong>5</strong></li>
+</ol>
+
+<table>
+    <tr><th>Question</th><th>Symbol</th><th>Answer</th></tr>
+    <tr><td>Tea <strong>and</strong> coffee</td><td>P(T ∩ C)</td><td>12/50</td></tr>
+    <tr><td>Tea <strong>or</strong> coffee (or both)</td><td>P(T ∪ C)</td><td>45/50</td></tr>
+    <tr><td><strong>Not</strong> tea</td><td>P(T′)</td><td>20/50</td></tr>
+</table>
+
+<p>With <strong>three</strong> circles, start in the middle with "all three" and work outwards.</p>
+
+<h2>2. The "or" rules</h2>
+
+<p>If two events are <strong>mutually exclusive</strong> (they can't both happen):</p>
+
+<p><strong>P(A or B) = P(A) + P(B)</strong></p>
+
+<p>If they <strong>can</strong> both happen, you would count the overlap twice. So subtract it once:</p>
+
+<p><strong>P(A or B) = P(A) + P(B) − P(A and B)</strong></p>
+
+<p><em>P(tea or coffee)</em> = 30/50 + 27/50 − 12/50 = <strong>45/50</strong>, as in the diagram. This is called the <strong>general addition law</strong> (Higher).</p>
+
+<h2>3. The "and" rule</h2>
+
+<div class="definition">
+    Two events are <strong>independent</strong> if one <strong>doesn't affect</strong> the probability of the other.
+</div>
+
+<p><strong>P(A and B) = P(A) × P(B)</strong>, but <strong>only</strong> if A and B are independent.</p>
+
+<p><em>A coin and a dice: P(heads and a 6)</em> = 1/2 × 1/6 = <strong>1/12</strong>.</p>
+
+<p>You can also use the rule as a <strong>test</strong>. If P(A) = 0.4, P(B) = 0.5 and P(A and B) = 0.3, then 0.4 × 0.5 = 0.2 isn't 0.3. So A and B <strong>aren't</strong> independent.</p>
+
+<div class="exam-tip">"Independent" and "mutually exclusive" are <strong>not</strong> the same. Two throws of a dice are independent. A 2 and a 5 in <strong>one</strong> throw are mutually exclusive.</div>
+
+<h2>4. Tree diagrams</h2>
+
+<p><em>Each of two buses is late with probability 0.2, independently.</em></p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 520 230" style="width:100%;max-width:520px;height:auto" role="img" aria-label="A tree diagram for two buses that may be late" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="40" y1="115" x2="170" y2="60" stroke="#1f2937" stroke-width="1.6"/><line x1="40" y1="115" x2="170" y2="170" stroke="#1f2937" stroke-width="1.6"/><line x1="215" y1="60" x2="340" y2="35" stroke="#1f2937" stroke-width="1.6"/><line x1="215" y1="60" x2="340" y2="85" stroke="#1f2937" stroke-width="1.6"/><line x1="215" y1="170" x2="340" y2="145" stroke="#1f2937" stroke-width="1.6"/><line x1="215" y1="170" x2="340" y2="195" stroke="#1f2937" stroke-width="1.6"/><text x="95" y="74" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">0.2</text><text x="95" y="162" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">0.8</text><text x="192" y="64" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Late</text><text x="196" y="174" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Not late</text><text x="347" y="39" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">Late</text><text x="405" y="39" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">0.2 × 0.2 = 0.04</text><text x="280" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">0.2</text><text x="347" y="89" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">Not late</text><text x="405" y="89" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">0.2 × 0.8 = 0.16</text><text x="280" y="90" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">0.8</text><text x="347" y="149" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">Late</text><text x="405" y="149" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">0.8 × 0.2 = 0.16</text><text x="280" y="148" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">0.2</text><text x="347" y="199" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">Not late</text><text x="405" y="199" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">0.8 × 0.8 = 0.64</text><text x="280" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">0.8</text>
+</svg></div>
+
+<ul>
+    <li>The branches from one point add up to <strong>1</strong>.</li>
+    <li><strong>Multiply</strong> along the branches.</li>
+    <li><strong>Add</strong> the results if there's more than one path.</li>
+</ul>
+
+<div class="answer">
+    <p>P(both late) = 0.2 × 0.2 = <strong>0.04</strong>. P(exactly one late) = 0.16 + 0.16 = <strong>0.32</strong>.</p>
+</div>
+
+<h3>"At least one"</h3>
+
+<p><strong>P(at least one) = 1 − P(none)</strong></p>
+
+<div class="answer">
+    <p>P(at least one bus late) = 1 − 0.64 = <strong>0.36</strong>.</p>
+</div>
+
+<h3>Without replacement</h3>
+
+<p><em>A box has 7 milk chocolates and 5 dark ones. Tom eats two.</em></p>
+
+<p>After the first chocolate, there are only <strong>11</strong> left. So the second fractions change.</p>
+
+<div class="answer">
+    <p>P(both milk) = 7/12 × 6/11 = 42/132 = <strong>0.318</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>P(one of each) = 7/12 × 5/11 + 5/12 × 7/11 = 70/132 = <strong>0.530</strong>.</p>
+</div>
+
+<h2>5. Conditional probability</h2>
+
+<div class="definition">
+    A <strong>conditional probability</strong> is the probability of one event when you <strong>know</strong> that another has happened. <strong>P(A | B)</strong> means "the probability of A <strong>given</strong> B".
+</div>
+
+<p>You look only at the cases in which B happened:</p>
+
+<p><strong>P(A given B) = P(A and B) ÷ P(B)</strong></p>
+
+<p><em>How likely is it that a tea drinker also drinks coffee?</em></p>
+
+<div class="answer">
+    <p>30 people drink tea, and 12 of them drink coffee: 12/30 = <strong>0.4</strong>.</p>
+</div>
+
+<p><em>And that a coffee drinker also drinks tea?</em></p>
+
+<div class="answer">
+    <p>12/27 = <strong>0.44</strong>. A different group, so a different answer!</p>
+</div>
+
+<h3>From a tree diagram</h3>
+
+<p><em>Rain falls on 40% of days. Max cycles on 20% of wet days and 90% of dry days. He's cycling today. How likely is it that it's wet?</em></p>
+
+<div class="answer">
+    <p>P(wet and cycles) = 0.4 × 0.2 = 0.08. P(cycles) = 0.08 + 0.6 × 0.9 = 0.62.</p>
+</div>
+
+<div class="answer">
+    <p>P(wet, given cycles) = 0.08 ÷ 0.62 = <strong>0.129</strong>. Without the information, it would be 0.4.</p>
+</div>
+
+<h3>Are they independent?</h3>
+
+<p>If A and B are independent, then P(A given B) is the <strong>same</strong> as P(A).</p>
+
+<p><em>Of 90 customers under 30, 63 paid by phone. Of 110 customers aged 30 or over, 33 did.</em></p>
+
+<div class="answer">
+    <p>63/90 = 0.7, but 33/110 = 0.3. The probability depends on age, so the events <strong>aren't</strong> independent.</p>
+</div>
+
+<h3>A medical test</h3>
+
+<p><em>2% of 10,000 people are ill. A test is positive for 95% of the ill and 4% of the healthy people.</em></p>
+
+<table>
+    <tr><th></th><th>Ill</th><th>Healthy</th><th>Total</th></tr>
+    <tr><td><strong>Positive</strong></td><td>190</td><td>392</td><td><strong>582</strong></td></tr>
+    <tr><td><strong>Negative</strong></td><td>10</td><td>9,408</td><td>9,418</td></tr>
+    <tr><td><strong>Total</strong></td><td>200</td><td>9,800</td><td>10,000</td></tr>
+</table>
+
+<div class="answer">
+    <p>P(ill, given positive) = 190/582 = <strong>0.33</strong>. Only a third of the people with a positive test are really ill!</p>
+</div>
+
+<p>The reason: there are so many more healthy people that even 4% of them are more than all the ill ones together. A table with <strong>real numbers</strong> makes such questions much easier.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> calculation.</p>
+
+<p><em>Rain falls on 40% of days. Max cycles on 20% of wet days and 90% of dry days. Work out the probability that he cycles on a random day. (3 marks)</em></p>
+
+<div class="answer">
+    <p>Wet and cycles: 0.4 × 0.2 = 0.08. Dry and cycles: 0.6 × 0.9 = 0.54. Total: 0.08 + 0.54 = <strong>0.62</strong>.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Writing the total for tea (30) into the <strong>"only tea"</strong> region.</li>
+    <li>Forgetting that the numbers change <strong>without</strong> replacement.</li>
+    <li>Dividing by <strong>everyone</strong> in a "given that" question.</li>
+    <li><strong>Adding</strong> along the branches.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you fill in a Venn diagram and use ∩, ∪ and ′?</li>
+    <li>Can you test whether events are independent?</li>
+    <li>Can you use a tree diagram with and without replacement?</li>
+    <li>Can you find a conditional probability from a table, a Venn diagram or a tree?</li>
+</ul>
+
+</div>
+</body>
+</html>

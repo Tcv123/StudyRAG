@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 4.1 — Scatter Diagrams and Correlation</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>4.1 Scatter Diagrams and Correlation</h1>
+<p class="spec-ref">AQA GCSE Statistics (8382) &mdash; Papers 1 and 2: Relationships and time</p>
+
+<h2>What this topic covers</h2>
+
+<p>Do students who revise more get better marks? Do older cars cost less? These questions are about <strong>two</strong> variables measured for the same people or things: <strong>bivariate</strong> data. A <strong>scatter diagram</strong> shows whether they're related.</p>
+
+<h2>1. Scatter diagrams and correlation</h2>
+
+<p>Each person or thing gets <strong>one</strong> point. The <strong>explanatory</strong> variable (the possible cause) goes on the <strong>x-axis</strong> and the <strong>response</strong> variable on the <strong>y-axis</strong>. Don't join up the points.</p>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 660 170" style="width:100%;max-width:660px;height:auto" role="img" aria-label="Three kinds of correlation" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="25" y1="15" x2="25" y2="130" stroke="#1f2937" stroke-width="1.6"/><line x1="25" y1="130" x2="210" y2="130" stroke="#1f2937" stroke-width="1.6"/><circle cx="39" cy="118" r="4" fill="#7e22ce"/><circle cx="59" cy="115" r="4" fill="#7e22ce"/><circle cx="79" cy="96" r="4" fill="#7e22ce"/><circle cx="99" cy="93" r="4" fill="#7e22ce"/><circle cx="119" cy="74" r="4" fill="#7e22ce"/><circle cx="139" cy="71" r="4" fill="#7e22ce"/><circle cx="159" cy="52" r="4" fill="#7e22ce"/><circle cx="179" cy="49" r="4" fill="#7e22ce"/><circle cx="199" cy="30" r="4" fill="#7e22ce"/><text x="115" y="157" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Strong positive</text><line x1="245" y1="15" x2="245" y2="130" stroke="#1f2937" stroke-width="1.6"/><line x1="245" y1="130" x2="430" y2="130" stroke="#1f2937" stroke-width="1.6"/><circle cx="259" cy="35" r="4" fill="#7e22ce"/><circle cx="279" cy="70" r="4" fill="#7e22ce"/><circle cx="299" cy="43" r="4" fill="#7e22ce"/><circle cx="319" cy="86" r="4" fill="#7e22ce"/><circle cx="339" cy="53" r="4" fill="#7e22ce"/><circle cx="359" cy="94" r="4" fill="#7e22ce"/><circle cx="379" cy="73" r="4" fill="#7e22ce"/><circle cx="399" cy="118" r="4" fill="#7e22ce"/><circle cx="419" cy="101" r="4" fill="#7e22ce"/><text x="335" y="157" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Weak negative</text><line x1="465" y1="15" x2="465" y2="130" stroke="#1f2937" stroke-width="1.6"/><line x1="465" y1="130" x2="650" y2="130" stroke="#1f2937" stroke-width="1.6"/><circle cx="479" cy="60" r="4" fill="#7e22ce"/><circle cx="499" cy="110" r="4" fill="#7e22ce"/><circle cx="519" cy="40" r="4" fill="#7e22ce"/><circle cx="539" cy="90" r="4" fill="#7e22ce"/><circle cx="559" cy="120" r="4" fill="#7e22ce"/><circle cx="579" cy="50" r="4" fill="#7e22ce"/><circle cx="599" cy="100" r="4" fill="#7e22ce"/><circle cx="619" cy="35" r="4" fill="#7e22ce"/><circle cx="639" cy="80" r="4" fill="#7e22ce"/><text x="555" y="157" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">No correlation</text>
+</svg></div>
+
+<table>
+    <tr><th>Correlation</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Positive</strong></td><td>The more x, the <strong>more</strong> y</td><td>Temperature and ice cream sales</td></tr>
+    <tr><td><strong>Negative</strong></td><td>The more x, the <strong>less</strong> y</td><td>Age and value of a car</td></tr>
+    <tr><td><strong>None</strong></td><td>No pattern</td><td>Shoe size and IQ in adults</td></tr>
+</table>
+
+<p>It's <strong>strong</strong> if the points lie close to a straight line, and <strong>weak</strong> if they're more spread out.</p>
+
+<div class="exam-tip">Describe correlation in two steps: the <strong>type</strong> ("strong negative correlation") and the <strong>context</strong> ("the older the laptop, the lower its price"). There's usually a mark for each.</div>
+
+<p>Sometimes the points follow a <strong>curve</strong>. Then there's a relationship, but it isn't <strong>linear</strong>.</p>
+
+<h2>2. Correlation and causation</h2>
+
+<div class="definition">
+    <strong>Causation</strong> means that a change in one variable <strong>makes</strong> the other one change.
+</div>
+
+<p><strong>Correlation doesn't prove causation.</strong> There are other explanations:</p>
+
+<ul>
+    <li>a <strong>third variable</strong> affects both: hot weather increases ice cream sales <strong>and</strong> sunburn</li>
+    <li>the direction is the <strong>other way round</strong>: do students sleep badly because they're online, or are they online because they can't sleep?</li>
+    <li>pure <strong>chance</strong></li>
+</ul>
+
+<p>A correlation without a direct link is called <strong>spurious</strong>. "The more firefighters, the greater the damage": in reality, bigger fires need more firefighters.</p>
+
+<p>To test causation, you need an <strong>experiment</strong> in which you change only one variable.</p>
+
+<h2>3. The line of best fit</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 500 275" style="width:100%;max-width:500px;height:auto" role="img" aria-label="A scatter diagram with a line of best fit through the double mean point" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="60" y1="220" x2="460" y2="220" stroke="#e5e7eb" stroke-width="1"/><text x="53" y="224" text-anchor="end" font-size="11" font-weight="400" fill="#1f2937">0</text><line x1="60" y1="172.5" x2="460" y2="172.5" stroke="#e5e7eb" stroke-width="1"/><text x="53" y="176.5" text-anchor="end" font-size="11" font-weight="400" fill="#1f2937">10</text><line x1="60" y1="125" x2="460" y2="125" stroke="#e5e7eb" stroke-width="1"/><text x="53" y="129" text-anchor="end" font-size="11" font-weight="400" fill="#1f2937">20</text><line x1="60" y1="77.5" x2="460" y2="77.5" stroke="#e5e7eb" stroke-width="1"/><text x="53" y="81.5" text-anchor="end" font-size="11" font-weight="400" fill="#1f2937">30</text><line x1="60" y1="30" x2="460" y2="30" stroke="#e5e7eb" stroke-width="1"/><text x="53" y="34" text-anchor="end" font-size="11" font-weight="400" fill="#1f2937">40</text><line x1="60" y1="220" x2="60" y2="224" stroke="#1f2937" stroke-width="1.6"/><text x="60" y="237" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">0</text><line x1="126.66666666666666" y1="220" x2="126.66666666666666" y2="224" stroke="#1f2937" stroke-width="1.6"/><text x="126.66666666666666" y="237" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">2</text><line x1="193.33333333333331" y1="220" x2="193.33333333333331" y2="224" stroke="#1f2937" stroke-width="1.6"/><text x="193.33333333333331" y="237" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">4</text><line x1="260" y1="220" x2="260" y2="224" stroke="#1f2937" stroke-width="1.6"/><text x="260" y="237" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">6</text><line x1="326.66666666666663" y1="220" x2="326.66666666666663" y2="224" stroke="#1f2937" stroke-width="1.6"/><text x="326.66666666666663" y="237" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">8</text><line x1="393.33333333333337" y1="220" x2="393.33333333333337" y2="224" stroke="#1f2937" stroke-width="1.6"/><text x="393.33333333333337" y="237" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">10</text><line x1="460" y1="220" x2="460" y2="224" stroke="#1f2937" stroke-width="1.6"/><text x="460" y="237" text-anchor="middle" font-size="11" font-weight="400" fill="#1f2937">12</text><line x1="60" y1="30" x2="60" y2="220" stroke="#1f2937" stroke-width="1.6"/><line x1="60" y1="220" x2="460" y2="220" stroke="#1f2937" stroke-width="1.6"/><text x="260" y="256" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Hours of revision</text><text x="30" y="18" text-anchor="start" font-size="12" font-weight="400" fill="#1f2937">Mark</text><circle cx="126.66666666666666" cy="153.5" r="4" fill="#7e22ce"/><circle cx="160" cy="129.75" r="4" fill="#7e22ce"/><circle cx="193.33333333333331" cy="134.5" r="4" fill="#7e22ce"/><circle cx="226.66666666666669" cy="101.25" r="4" fill="#7e22ce"/><circle cx="260" cy="91.75" r="4" fill="#7e22ce"/><circle cx="293.33333333333337" cy="96.5" r="4" fill="#7e22ce"/><circle cx="326.66666666666663" cy="58.5" r="4" fill="#7e22ce"/><circle cx="360" cy="63.25" r="4" fill="#7e22ce"/><circle cx="393.33333333333337" cy="39.5" r="4" fill="#7e22ce"/><line x1="93.33333333333333" y1="167.75" x2="426.66666666666663" y2="25.25000000000003" stroke="#b91c1c" stroke-width="2"/><circle cx="260" cy="96.5" r="7" fill="none" stroke="#0e7490" stroke-width="2.5"/><text x="270" y="114.5" text-anchor="start" font-size="12" font-weight="700" fill="#0e7490">Double mean point</text>
+</svg></div>
+
+<div class="definition">
+    A <strong>line of best fit</strong> is a straight line that follows the trend. It goes through the <strong>double mean point</strong> (mean of x, mean of y).
+</div>
+
+<p><em>x: 2, 3, 4, 5, 6, 7, 8, 9, 10 and y: 14, 19, 18, 25, 27, 26, 34, 33, 38</em></p>
+
+<div class="answer">
+    <p>Mean of x: 54 ÷ 9 = 6. Mean of y: 234 ÷ 9 = 26. The double mean point is <strong>(6, 26)</strong>.</p>
+</div>
+
+<ul>
+    <li>About as many points should be <strong>above</strong> the line as below it.</li>
+    <li>The line <strong>doesn't</strong> have to go through the origin or the first point.</li>
+    <li>Leave out <strong>outliers</strong> when you judge the trend.</li>
+</ul>
+
+<h3>Making estimates</h3>
+
+<p>For 7 hours, the line in the diagram gives about 29 marks. How far can you trust an estimate?</p>
+
+<table>
+    <tr><th></th><th>Interpolation</th><th>Extrapolation</th></tr>
+    <tr><td><strong>Where?</strong></td><td><strong>Within</strong> the range of the data</td><td><strong>Outside</strong> the range</td></tr>
+    <tr><td><strong>Reliable?</strong></td><td>Yes, if the correlation is strong</td><td><strong>No</strong>: the trend may not continue</td></tr>
+</table>
+
+<p><em>Children's heights were measured from age 5 to 12. Can you estimate the height at 25?</em></p>
+
+<div class="answer">
+    <p>No. This is extrapolation. Adults no longer grow, so the trend doesn't continue.</p>
+</div>
+
+<h2>4. The regression line (Higher)</h2>
+
+<p>The best possible line has the equation <strong>y = a + bx</strong>. A calculator or computer works out a and b.</p>
+
+<table>
+    <tr><th></th><th>Name</th><th>Meaning</th></tr>
+    <tr><td><strong>b</strong></td><td>Gradient</td><td>How much y <strong>changes</strong> when x goes up by <strong>1</strong></td></tr>
+    <tr><td><strong>a</strong></td><td>Intercept</td><td>The estimate for y when x = <strong>0</strong></td></tr>
+</table>
+
+<p><em>The line in the diagram goes through (1, 11) and (11, 41).</em></p>
+
+<div class="answer">
+    <p>b = (41 − 11) ÷ (11 − 1) = 3. a = 11 − 3 × 1 = 8. So <strong>y = 8 + 3x</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>Each extra hour of revision goes with about <strong>3 more marks</strong>. Without any revision, the estimate is <strong>8 marks</strong>.</p>
+</div>
+
+<div class="exam-tip">Interpret with the names and <strong>units</strong> in the question: "The car loses about £1,500 in value each year", not "the gradient is −1.5".</div>
+
+<p>The intercept sometimes has <strong>no</strong> real meaning. If the data are for x from 20 to 50, then x = 0 is extrapolation.</p>
+
+<h3>Finding the equation from the double mean point</h3>
+
+<p><em>Means: x = 6 hours, y = 58 marks. Gradient 3.5.</em></p>
+
+<div class="answer">
+    <p>The line goes through (6, 58), so 58 = a + 3.5 × 6 and a = 37. <strong>y = 37 + 3.5x</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>For 9 hours: 37 + 31.5 = <strong>68.5 marks</strong>. For 20 hours: 107 marks. That's extrapolation and, in a test out of 100, impossible.</p>
+</div>
+
+<h2>5. Choosing the right data</h2>
+
+<p>A good investigation needs <strong>enough</strong> points: 30 pairs are far better than 5. The values of x should also cover the <strong>whole range</strong> you're interested in. If a café owner measures soup sales only on cold days, the diagram can't say anything about summer. And both values in a pair must belong to the <strong>same</strong> person, day or thing.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>The number of TV sets per person and life expectancy in different countries have a positive correlation. Explain why TV sets don't make people live longer. (2 marks)</em></p>
+
+<div class="answer">
+    <p>Correlation doesn't prove causation. In richer countries, people have more TV sets and also better food and health care, so wealth is a third variable that affects both.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Writing "positive" without the <strong>context</strong>.</li>
+    <li><strong>Joining</strong> the points, or forcing the line through the origin.</li>
+    <li>Claiming that one variable <strong>causes</strong> the other.</li>
+    <li>Trusting <strong>extrapolation</strong>.</li>
+    <li>Mixing up a and b: b is the number <strong>with</strong> x.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you describe and interpret correlation?</li>
+    <li>Can you explain why correlation doesn't prove causation?</li>
+    <li>Can you plot the double mean point and draw the line?</li>
+    <li>Can you say whether an estimate is reliable?</li>
+    <li>Can you find and interpret y = a + bx?</li>
+</ul>
+
+</div>
+</body>
+</html>

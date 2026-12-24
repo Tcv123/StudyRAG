@@ -1,0 +1,102 @@
+# Range, IQR, percentiles, interdecile range, standard deviation (a e)
+## green
+How do you work out the range? | Largest value − smallest value | Upper quartile − lower quartile | Largest value + smallest value | Total ÷ number of values
+What is the range of 12, 5, 19, 8? | 14 | 19 | 7 | 11
+What does a measure of spread tell you? | How much the data vary | What the typical value is | How many values there are | Which value is the most common
+What does a small range mean? | The values are close together | The values are small | There are few values | The mean is small
+What's the disadvantage of the range? | One extreme value can change it a lot | It takes a long time to work out | It uses all of the values | It can't be used for numbers
+LQ = 18 and UQ = 25. What is the IQR? | 7 | 43 | 21.5 | 25
+What does the IQR measure? | The spread of the middle 50% | The spread of all the data | The middle value | The lowest 25%
+Which measure of spread isn't affected by extreme values? | IQR | Range | Standard deviation | None of them
+What does "consistent" mean when you compare data? | Having a small spread | Having a high mean | Having many values | Having no mode
+What does "percentile" refer to? | Dividing ordered data into 100 equal parts | Dividing ordered data into 4 equal parts | A value given as a fraction of the mean | A frequency given as a per cent of the total
+What is the 25th percentile called? | Lower quartile | Median | Upper quartile | Decile
+What does the standard deviation measure? (Higher) | How far values typically are from the mean | How far the largest value is from the smallest | How many values are larger than the mean | How far the median is from the mean
+Which symbol is used for the standard deviation of a population? (Higher) | σ | Σ | x̄ | n
+All values in a data set are the same. What is the standard deviation? (Higher) | 0 | 1 | The same as the mean | 100
+What is a "decile"? (Higher) | One of the values that divide the data into ten equal parts | One of the values that divide the data into two equal parts | A value with ten digits after the decimal point | A value that occurs ten times in the data
+How do you find the interdecile range? (Higher) | 90th percentile − 10th percentile | 75th percentile − 25th percentile | 100th percentile − 0th percentile | 10th percentile + 90th percentile
+Two archers have the same mean score. A has a range of 3, and B has a range of 9. Who is more consistent? | A | B | Both | It can't be said
+What is the range of −3, 0, 4, 7? | 10 | 4 | 7 | 11
+What unit does the standard deviation of heights in cm have? (Higher) | cm | cm² | No unit | %
+What happens to the range if 5 is added to every value? | It stays the same | It goes up by 5 | It goes up by 10 | It's multiplied by 5
+## amber
+Ordered data: 4, 7, 9, 12, 15, 18, 22. What is the IQR? | 11 | 18 | 12 | 9
+Which measure of spread goes best with the median? | IQR | Standard deviation | Mean | Frequency
+Which measure of spread goes best with the mean? (Higher) | Standard deviation | IQR | Median | Interdecile range
+Every value is multiplied by 4. What happens to the IQR? | It's multiplied by 4 | It stays the same | It goes up by 4 | It's multiplied by 16
+Every value is multiplied by 3 and then 10 is added. The standard deviation was 5. What is it now? (Higher) | 15 | 25 | 5 | 45
+What is the standard deviation of 2, 4, 6? (Higher) | About 1.63 | 2 | About 2.67 | 4
+Σx = 60, Σx² = 480 and n = 10. What is the standard deviation? (Higher) | About 3.46 | 12 | About 6.93 | 6
+A machine fills bags with a mean of 500 g and a standard deviation of 2 g. Another has 500 g and 8 g. Which is better? (Higher) | The first, because its bags vary less | The second, because its bags vary more | Both are equally good, as the means are the same | The second, because 8 g is more than 2 g
+In a set of 200 values, how many lie between the 30th and the 80th percentile? | 100 | 50 | 80 | 60
+Set A: 5, 5, 5, 15, 15, 15. Set B: 5, 9, 10, 10, 11, 15. Which is true? | They have the same range, but A is more spread out | They have the same range and the same spread | A has a larger range than B | B is more spread out than A
+What does a standard deviation of 12 minutes tell you about waiting times? (Higher) | Times typically differ from the mean by about 12 minutes | Nobody has to wait for more than 12 minutes | The average waiting time is 12 minutes | The longest time is 12 minutes more than the shortest
+Why does the formula for the standard deviation square the differences from the mean? (Higher) | Otherwise, positive and negative differences would cancel out | Otherwise, the differences would all be larger than the mean | So that the result has square units such as cm² | So that small differences count more than large ones
+Which measure changes most if the largest value is typed as 900 instead of 90? | Range | IQR | Median | Mode
+Daily temperatures in Town A have a mean of 14° and a standard deviation of 9°. Town B has 14° and 3°. What does this suggest? (Higher) | Town A has larger differences between hot and cold days | Town A is warmer than Town B on nearly all of the days | Town B has larger differences between hot and cold days | The two towns have the same weather on each single day
+Data: LQ 32, UQ 50, 10th percentile 25, 90th percentile 66. What is the interdecile range? (Higher) | 41 | 18 | 16 | 91
+Frequencies: 1 (2), 2 (4), 3 (2). What is the standard deviation? (Higher) | About 0.71 | 0.5 | 2 | About 1.41
+Which statement about the range is correct? | It uses only two of the values | It uses the middle half of the values | It uses all of the values equally | It uses the mean and the median
+Player A's scores have an IQR of 4 and player B's of 11. Both have a median of 30. Whom should a coach choose for a reliable score? | A, because the scores vary less | B, because the scores vary more | A, because the average is higher | B, because the average is higher
+A new value equal to the mean is added to a data set. What happens to the standard deviation? (Higher) | It gets slightly smaller | It gets slightly larger | It stays exactly the same | It becomes zero
+Why can the IQR be the same for two very different data sets? | It ignores the lowest and the highest quarter | It ignores the middle half of all the values | It's always equal to half of the range | It depends only on the number of values
+## red
+Data set: mean 20, SD 4. Each value x is changed to y = 2x − 5. What are the new mean and SD? (Higher) | 35 and 8 | 35 and 3 | 40 and 8 | 35 and 4
+Ten values have Σ(x − x̄)² = 90. What is the standard deviation? (Higher) | 3 | 9 | 81 | 0.95
+The values 3, 5, 7, 9 have a standard deviation of about 2.24. What's the SD of 1003, 1005, 1007, 1009? (Higher) | About 2.24 | About 1002.24 | About 2,240 | About 4.47
+A grouped table has midpoints 10, 20, 30 with frequencies 5, 10, 5. What is the standard deviation? (Higher) | About 7.07 | 10 | 50 | 20
+Which data set has the largest standard deviation? (Higher) | 0, 0, 10, 10 | 0, 5, 5, 10 | 4, 5, 5, 6 | 5, 5, 5, 5
+A company says that its delivery time is "3 days on average, and the range is only 2 days" based on 5 deliveries. Why is the range a poor measure here? | With so few deliveries, extreme times may simply not have occurred | With five deliveries, the range is always larger than the mean | The range can be used only when the data have a normal shape | The range must be given in per cent when it's used for times
+The SD of a set of 5 values is 0. One value is 17. What is the total of all values? (Higher) | 85 | 17 | 0 | It can't be known
+Why can estimates of the standard deviation from grouped data be too small or too large? (Higher) | All values in a class are treated as if they were at the midpoint | The mean can't be worked out when the data are in classes | The classes at both ends have to be left out | The frequencies have to be squared before they're added up
+Player A: scores with mean 50 and SD 15. Player B: mean 48 and SD 2. A team needs at least 45 points to win. Whom would you choose? (Higher) | B, because nearly all of B's scores are above 45 | A, because A's scores are always above 45 points | A, because a high SD means that the player is reliable | B, because B's average score is higher than A's
+Why might you use the 5th to 95th percentile range to describe incomes in a country? (Higher) | It covers most people but leaves out the extreme incomes | It covers everyone, including those with the highest incomes | It shows exactly what a person in the middle earns | It's always smaller than the interquartile range
+## w-green
+C | Work out the range and the IQR of 6, 8, 11, 13, 14, 19, 27. | Range 21; LQ 8 and UQ 19; IQR 11
+X | A student works out the range of 2, 4, 5, 6 and 48. Explain why it isn't a good measure of the spread here. | The range is 46; It's affected by the extreme value 48, although the other values are close together
+K | The times that two trains are late in minutes: Train A has a median of 6 and an IQR of 3. Train B has a median of 4 and an IQR of 12. Compare the trains. | Train B is less late on average; Train A is more consistent
+C | (Higher) Work out the standard deviation of 4, 6, 8, 10 and 12. | Mean 8; Squared differences 16, 4, 0, 4, 16 add up to 40; √(40 ÷ 5) = 2.83
+## w-amber
+C | (Higher) For 20 students, Σx = 340 and Σx² = 6,080, where x is the time in minutes to get to school. Work out the mean and the standard deviation. | Mean 17; 6,080 ÷ 20 − 17² = 304 − 289; √15 = 3.87 minutes
+K | (Higher) Two brands of battery were tested. Brand X: mean 24.5 hours, standard deviation 0.8 hours. Brand Y: mean 25.1 hours, standard deviation 4.6 hours. Compare the brands and say which you'd buy for a smoke alarm. | Y lasts slightly longer on average; X is far more consistent, as its standard deviation is smaller; X for a smoke alarm, because a battery that fails early would be dangerous
+C | (Higher) 150 values are in order. Write down the positions of the 10th and 90th percentiles. The values there are 31 and 78. Work out the interdecile range and say what percentage of the values it covers. | 15th and 135th values; 78 − 31 = 47; 80%
+X | A teacher adds 5 marks to every student's result. Explain what happens to the mean, the range and the IQR. | The mean goes up by 5; The range and the IQR don't change, because the differences between the marks stay the same
+## w-red
+C | (Higher) The table shows the number of books that 40 students read in a year: 0–4: 10; 4–8: 14; 8–12: 12; 12–20: 4. Estimate the mean and the standard deviation. | Midpoints 2, 6, 10 and 16; Σfx = 20 + 84 + 120 + 64 = 288; Mean 7.2; Σfx² = 40 + 504 + 1,200 + 1,024 = 2,768; √(2,768 ÷ 40 − 7.2²) = √17.36; SD about 4.17
+K | (Higher) A bakery tests two machines that should fill 400 g bags. Machine P: 402, 399, 401, 400, 398. Machine Q: 407, 395, 404, 391, 403. Work out the mean and standard deviation for each machine and recommend one. | Mean of P 400 g; Mean of Q 400 g; SD of P: √(10 ÷ 5) = 1.41 g; Q: squared differences 49, 25, 16, 81, 9 add up to 180; SD of Q: √36 = 6 g; P, because both have the same mean, but P is much more consistent
+## practice
+C | Work out the range of 3.4, 1.9, 5.2, 4.7 and 2.8. | 5.2 − 1.9; 3.3
+C | The range of five numbers is 13, and the largest is 21. Work out the smallest number. | 21 − 13; 8
+C | Work out the IQR of 15 ordered values if the 4th is 23 and the 12th is 41. | These are the LQ and the UQ; 18
+X | Explain why the IQR is used with the median. | Both aren't affected by extreme values; And both are based on the position in ordered data
+C | (Higher) Work out the standard deviation of 1, 3, 3, 5. | Mean 3; Squared differences 4, 0, 0, 4 add up to 8; √2 = 1.41
+C | (Higher) Σx = 96, Σx² = 1,240 and n = 8. Work out the standard deviation. | Mean 12; 155 − 144 = 11; √11 = 3.32
+C | (Higher) The heights of a class have a mean of 1.62 m and a standard deviation of 0.09 m. Write both in centimetres. | 162 cm; 9 cm
+X | (Higher) Explain what a larger standard deviation tells you about two sets of marks with the same mean. | The marks are more spread out from the mean; So the students' results are less consistent
+K | Two machines cut rods. Machine 1: mean 10.0 cm, range 0.2 cm. Machine 2: mean 10.0 cm, range 1.1 cm. Compare the machines. | Both cut the right length on average; Machine 1 is more accurate, because its lengths vary less
+C | A data set has a range of 30 and an IQR of 12. All values are halved. Work out the new range and IQR. | 15; 6
+W | Name three measures of spread. | Range; Interquartile range; Standard deviation or interdecile range
+C | (Higher) Ten values have a mean of 7 and a standard deviation of 0. Write down the ten values and their total. | All of them are 7; 70
+X | (Higher) Give one advantage and one disadvantage of the standard deviation compared with the IQR. | It uses all the values; It's affected by extreme values, or it takes longer to work out
+C | From a cumulative frequency graph, the 20th percentile is 34 and the 80th percentile is 61. Work out the difference and say how much of the data it covers. | 27; The middle 60%
+C | (Higher) Scores: 2 (3 people), 3 (4), 4 (3). Work out the standard deviation. | Mean 3; Σf(x − 3)² = 3 + 0 + 3 = 6; √(6 ÷ 10) = 0.77
+X | A student says, "The range of Class A is larger, so Class A did better." Explain the mistake. | The range measures the spread, not the level; You need an average to say who did better
+C | (Higher) The temperature in °C has a mean of 20 and a standard deviation of 5. In °F, F = 1.8C + 32. Work out the mean and standard deviation in °F. | 68; 1.8 × 5 = 9
+K | (Higher) Hospital A: mean waiting time 41 minutes, SD 5 minutes. Hospital B: mean 35 minutes, SD 22 minutes. Compare the waiting times. | Waiting times are shorter on average in B; They vary much more in B, so some patients may wait very long
+W | Write down which average and which measure of spread you'd use for (a) house prices with some very dear houses and (b) (Higher) symmetrical data on heights. | (a) Median and IQR; (b) Mean and standard deviation
+C | Ordered data: 10, 12, x, 17, 20, 23, 30. The IQR is 11, and the UQ is 23. Work out the LQ and explain what you know about x. | The LQ is 12; x is between 12 and 17
+X | Two sets of data have the same range. Explain why one may still be more spread out than the other. | The range uses only the largest and the smallest value; The values in between may be close to the middle or far from it
+## cards
+What is the formula for the range? ~~ Largest value − smallest value.
+What is the formula for the interquartile range? ~~ UQ − LQ. It shows the spread of the middle 50%.
+What are the pros and cons of the range? ~~ Easy to work out, but affected by a single extreme value.
+What are the pros and cons of the IQR? ~~ Not affected by extreme values, but ignores half of the data.
+What does the standard deviation show? (Higher) ~~ How far the values typically are from the mean.
+How do you work out the standard deviation? (Higher) ~~ √(Σx² ÷ n − mean²), or √(Σ(x − mean)² ÷ n).
+What does a small spread mean in context? ~~ The values are more consistent or reliable.
+Which average goes with which spread? ~~ Median with IQR, mean with standard deviation.
+What happens to the spread if you add the same number to all values? ~~ Nothing, it stays the same.
+What happens to the spread if you multiply all values by k? ~~ Range, IQR and standard deviation are multiplied by k.
+What is the interdecile range? (Higher) ~~ 90th percentile − 10th percentile: the middle 80%.
+How do you find the standard deviation of a frequency table? (Higher) ~~ √(Σfx² ÷ Σf − mean²), with midpoints for grouped data.

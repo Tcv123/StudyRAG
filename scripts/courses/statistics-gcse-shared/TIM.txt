@@ -1,0 +1,101 @@
+# Time series, moving averages, trend, seasonal variation, prediction (a e)
+## green
+What is a "time series"? | Values measured at regular intervals over time | Values sorted from smallest to largest | Values that were measured on one day only | Values that show how long something takes
+What goes on the x-axis of a time series graph? | Time | Frequency | The mean | The values measured
+How are the points on a time series graph joined? | With straight lines from point to point | With one straight line of best fit | They aren't joined at all | With bars of equal width
+What is a "trend"? | The general direction of the data over a long time | The highest value that was reached in the data | The difference between summer and winter values | A sudden change that happens only once
+Sales go up every December and down every January. What's this called? | Seasonal variation | Falling trend | Random sampling | Positive skew
+What does a "moving average" do? | It smooths out the ups and downs | It shows the largest value of each year | It makes the seasonal changes larger | It counts how often values change
+How many points do you use in a moving average for quarterly data? | 4 | 3 | 7 | 12
+How many points do you use in a moving average for daily data with a weekly pattern? | 7 | 4 | 12 | 5
+What is the first 4-point moving average of 20, 35, 48, 25, 24? | 32 | 33 | 25.6 | 30.4
+What does a rising trend line show? | Values go up in the long run | Values go up in every quarter | Values are the same each year | Values go down in the long run
+How many quarters are there in a year? | 4 | 3 | 12 | 2
+What is a "trend line"? | A line of best fit through the moving averages | A line that joins the first and the last value | A line that joins up all of the original points | A line through the highest value of each year
+Which is an example of a time series? | A shop's monthly sales for three years | The heights of the students in a class | The favourite sports of 50 adults | The prices of ten different cars today
+Which data are likely to have seasonal variation? | Sales of ice cream | The number of days in a week | A person's date of birth | The distance to the Moon
+How do you work out a seasonal variation? | Actual value − trend value | Trend value − actual value | Actual value + trend value | Actual value ÷ number of values
+The actual value is 48, and the trend value is 32.5. What is the seasonal variation? | 15.5 | −15.5 | 80.5 | 40.25
+What does a negative seasonal variation mean? | The value is below the trend | The value is below zero | The trend is falling | The value is wrong
+How do you make a prediction from a time series? | Trend value + mean seasonal variation | Trend value × number of quarters | Last value + first value | Mean of all the values − trend value
+Where do you plot a 4-point moving average? | In the middle of the four points | At the first of the four points | At the last of the four points | At the start of the year
+How do you describe a level trend? | The values stay about the same in the long run | The values go up by the same amount each year | The values go up and down more and more each year | The values are zero for the whole period
+## amber
+What is the second 4-point moving average of 20, 35, 48, 25, 24? | 33 | 32 | 32.5 | 38
+Visitors on five weekdays (Mon–Fri) are recorded for several weeks. Which moving average should you use? | 5-point | 4-point | 7-point | 3-point
+The trend values for three first quarters are 30, 34 and 38, and the actual values 20, 22 and 30. What is the mean seasonal variation? (Higher) | −10 | 10 | −30 | −8
+The trend line gives 46 for the next summer, and the mean seasonal variation for summer is +9. What is the prediction? | 55 | 37 | 46 | 414
+The trend line gives 46 for the next winter, and the mean seasonal variation for winter is −12. What is the prediction? | 34 | 58 | 46 | 12
+Between which two points is the first 4-point moving average plotted? | Between the 2nd and the 3rd | Between the 1st and the 2nd | Between the 3rd and the 4th | Between the 4th and the 5th
+Why does a 4-point moving average remove seasonal variation in quarterly data? | Every average contains one value from each quarter | Every average contains only the values above the trend | Every average leaves out the highest and lowest quarter | Every average uses the values of four different years
+Data for 12 quarters are given. How many 4-point moving averages can you work out? | 9 | 12 | 8 | 3
+A 4-point moving average is 50. The first of the four values, 44, is replaced by 60. What's the next one? | 54 | 66 | 52 | 50
+Why should a prediction for ten years ahead not be trusted? | The trend may change, as it's extrapolation | The seasonal variation is always too large | A trend line can be used only for the past | Moving averages can be worked out only for summer
+What are "cyclical" changes? | Ups and downs over a longer time, such as several years | Ups and downs that repeat within each single year | One sudden change because of a special event | A steady increase in one direction over many years
+Sales dropped sharply in one month because of a fire. What kind of variation is this? | Random variation | Seasonal variation | Cyclical variation | Long-term trend
+Trend line: from 32 at the first moving average to 40 at the ninth, eight quarters later. By how much does it rise each quarter? | 1 | 8 | 4 | 0.5
+Heating costs: Q1 £300, Q2 £120, Q3 £60, Q4 £240. What's the moving average? | £180 | £720 | £240 | £150
+A shop says, "Sales rose by 40% from November to December, so we're growing fast." What's the best criticism? | The rise is probably seasonal, so compare with last December | The rise is too small, so it must be random variation | The rise shows a rising trend, but only for this shop | A percentage can't be used to describe a time series
+Which comparison shows best whether a business has grown? | Q2 of this year with Q2 of last year | Q2 of this year with Q1 of this year | Q4 of this year with Q3 of this year | The largest with the smallest quarter
+Moving averages are 210, 204, 197, 191. What's the trend? | Falling | Rising | Level | Seasonal
+The seasonal variations for Q1 are −8, −11 and −11. What's the mean seasonal variation? (Higher) | −10 | −30 | −11 | 10
+Data are collected for morning, afternoon and evening each day. Which moving average fits? (Higher) | 3-point | 4-point | 7-point | 24-point
+What's needed before you can draw a trend line on a time series graph? | The moving averages have to be plotted | The bars have to be drawn with equal widths | The largest value has to be left out | The seasonal variations have to be added up
+## red
+Trend line T = 29.5 + t, where t is the number of the quarter (Q1 2024 = 1). The mean seasonal variation for Q1 is −10.5. What's the prediction for Q1 2027? (Higher) | 32 | 42.5 | 31 | 53
+Three values in a 4-point moving average of 85 are 70, 92 and 101. What's the fourth value? | 77 | 85 | 87 | 340
+A 4-point moving average goes from 60 to 63. The new value is 74. Which value was dropped? | 62 | 71 | 77 | 86
+Mean seasonal variations: Q1 −14, Q2 +3, Q3 +20. What should Q4 be if they add up to about zero? (Higher) | −9 | 9 | 0 | −37
+An analyst uses a 3-point moving average for quarterly data. What's the problem? (Higher) | Seasonal effects remain, as not all quarters are in each average | The averages can't be plotted, as three is an odd number | There will be fewer averages than with a 4-point moving average | The averages will all be higher than the actual values
+Actual sales are 90 with a trend value of 100 in Q2 2025, and 118 with a trend value of 108 in Q2 2026. What's odd? | Q2 was below the trend once and above it once, so it isn't a stable pattern | Q2 was above the trend in both years, so the trend line must be too low | Q2 was below the trend in both years, so the sales must be falling fast | Q2 had the same seasonal variation, so the prediction is very reliable
+A prediction of 32 for Q1 2027 turns out to be 19. What's the most likely cause? | A special event or a change in the trend | The normal seasonal fall in every first quarter | A rounding error in the moving averages | The trend line was drawn through the averages
+Which statement about seasonal variation is correct? (Higher) | It's measured from the trend line, not from the mean of all the data | It's measured from the mean of all the data, not from the trend line | It's always positive in summer and always negative in winter | It has to be exactly the same in each of the years
+A company's 12-month moving average rises while this month's sales are lower than last month's. How is that possible? | This month's sales are higher than in the same month last year | This month's sales are lower than in the same month last year | Moving averages always rise when the monthly sales go down | The moving average uses only the month with the highest sales
+Trend values rise by 6 per quarter. The trend at Q4 2026 is 150. Mean seasonal variation for Q3 is +25. What's the prediction for Q3 2027? (Higher) | 193 | 175 | 199 | 168
+## w-green
+C | The number of customers in a café in four quarters was 420, 560, 710 and 390. Work out the 4-point moving average and say where to plot it. | 2,080 ÷ 4 = 520; In the middle, between the 2nd and 3rd quarters
+W | Describe the trend and the seasonal variation: A hotel's guests rise slightly every year, with a peak each July and a low each January. | The trend is rising; Highest in summer and lowest in winter each year
+X | Explain why a 7-point moving average is used for daily sales in a supermarket. | The pattern repeats every week; So each average has one value for every day of the week
+C | A trend line gives 84 for the spring of 2027. The seasonal variations for spring were +7, +10 and +7. Work out a prediction. | Mean seasonal variation 24 ÷ 3 = +8; 84 + 8 = 92
+## w-amber
+C | A shop sold 31, 44, 60, 37, 35, 48 bikes in six quarters. Work out all of the 4-point moving averages and describe the trend. | 172 ÷ 4 = 43; 176 ÷ 4 = 44; 180 ÷ 4 = 45; Rising trend
+C | (Higher) The trend values for Q3 in three years are 52, 58 and 64, and the actual sales were 70, 79 and 82. Work out the mean seasonal variation for Q3 and predict Q3 of the next year. | 18, 21 and 18; Mean +19; Trend 70; 70 + 19 = 89
+X | An ice cream company used its data from 2022 to 2025 to predict its sales for the summer of 2026 and of 2040. Explain how reliable both predictions are. | 2026 is quite reliable, because it's close to the data; 2040 is extrapolation far beyond the data; The trend and the seasonal pattern may change by then
+X | A headline says, "Unemployment is up by 3% since last month: the economy is failing!" Explain why this may be misleading. | The rise may be seasonal, e.g. after Christmas; One month doesn't show a trend; Compare with the same month last year, or use moving averages
+## w-red
+C | (Higher) The quarterly gas bills of a family in £ were: 2025: 310, 150, 70, 250; 2026: 330, 170, 90, 270. Work out the moving averages. The trend line gives £228 for Q1 of 2027. The seasonal variations for Q1 were +123 in 2025 and +121 in 2026. Predict the bill and comment on the result. | 195, 200, 205, 210, 215; Rising trend of about £5 a quarter; Mean seasonal variation +122; 228 + 122 = £350; Quite reliable, because it's only one quarter ahead; But a cold winter or a price change could make it wrong
+K | (Higher) A museum and a swimming pool count their visitors in each quarter. The trend for the museum rises by 200 visitors a quarter, with mean seasonal variations of −300, +100, +400 and −200. The trend for the pool falls by 50 a quarter, with −1,900, +700, +2,600 and −1,400. Compare the two and advise the city, which wants to plan its staff. | The museum's visitor numbers are growing; The pool's are falling slowly; Both are busiest in Q3 and quietest in Q1; The pool's seasonal variation is much larger; The pool needs extra staff for the summer only; The museum needs a few more permanent staff over time
+## practice
+C | Work out the first two 4-point moving averages of 12, 18, 25, 9, 16. | 64 ÷ 4 = 16; 68 ÷ 4 = 17
+W | Write down which moving average suits monthly data with a yearly pattern. | 12-point
+C | The trend value is 74, and the actual value is 61. Work out the seasonal variation. | 61 − 74; −13
+C | A trend line gives 230 for next autumn. The mean seasonal variation for autumn is −35. Work out the prediction. | 230 − 35; 195
+X | Explain why moving averages are plotted in the middle of the time they cover. | They stand for the whole period; Plotting them at the end would shift the trend line
+C | Eight quarters of data are given. Work out how many 4-point moving averages you get. | 8 − 3; 5
+W | Name three kinds of variation in a time series besides the trend. | Seasonal; Cyclical; Random
+C | A 4-point moving average is 36. The first value was 28, and the next new value is 40. Work out the next moving average. | 36 + 12 ÷ 4; 39
+X | Sales of sun cream are lower in December than in July. Explain why this doesn't show a falling trend. | It's seasonal variation; To see the trend, you need moving averages or the same month in several years
+C | (Higher) The seasonal variations for Q2 are 14, 17, 11 and 18. Work out the mean seasonal variation. | 60 ÷ 4; +15
+C | (Higher) A trend line goes through 80 in quarter 3 and 104 in quarter 11. Work out its rise per quarter and the trend value for quarter 14. | 24 ÷ 8 = 3; 104 + 9 = 113
+C | (Higher) Look at a trend line that reaches 113 in quarter 14, a second quarter, where the mean seasonal variation is +15. Work out the prediction. | 113 + 15; 128
+X | Give two reasons why a prediction from a time series may be wrong. | The trend may change; A random event, such as bad weather, may occur
+W | Describe a time series graph with a falling trend and a peak every winter, and give an example. | Values fall in the long run but are highest each winter; For example, sales of coal
+X | (Higher) A café is closed on Mondays. Explain which moving average fits its daily data. | A 6-point moving average; Because the pattern repeats after six open days
+C | Quarterly sales are 40, 52, x and 36, with the moving average 47. Work out x. | 188 − 128; 60
+X | Explain the difference between seasonal and cyclical variation. | Seasonal variation repeats within a year or a week; Cyclical variation repeats over a longer time, such as booms and recessions
+K | Sales in Q4 of 2025 were 500 and in Q1 of 2026 380. In Q1 of 2025, they were 350. Compare them and decide whether the business is growing. | Lower than in the quarter before, which may be seasonal; Higher than in Q1 of the previous year, which suggests growth
+X | A student draws the trend line through the original points and not through the moving averages. Explain the disadvantage. | The original points contain the seasonal ups and downs; So it's hard to see where the line should go
+C | (Higher) Trend values are 200 and 208 in Q4 of two years, and the actual values 188 and 192. The trend value for the next Q4 is 216. Work out a prediction. | −12 and −16; Mean −14; 216 − 14 = 202
+## cards
+What is a time series graph? ~~ A line graph with time on the x-axis and the points joined with straight lines.
+What is the trend? ~~ The general long-term direction: rising, falling or level.
+What is seasonal variation? ~~ A pattern that repeats regularly, for example each year or week.
+Why do you use moving averages? ~~ They smooth out the seasonal ups and downs, so you can see the trend.
+How do you choose the number of points for a moving average? ~~ The number of points in one full pattern: 4 for quarters, 7 for days, 12 for months.
+Where do you plot a moving average? ~~ In the middle of the period it covers.
+What is the formula for a seasonal variation? ~~ Actual value − trend value.
+What is the mean seasonal variation? (Higher) ~~ The mean of the seasonal variations for the same season.
+How do you predict a value? ~~ Trend value + mean seasonal variation.
+Why can predictions be wrong? ~~ They're extrapolation: the trend may change or a random event may happen.
+What is random variation? ~~ A change that can't be predicted, such as a strike or a storm.
+How many 4-point moving averages do n values give? ~~ n − 3.

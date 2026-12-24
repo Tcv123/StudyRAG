@@ -1,0 +1,102 @@
+# The normal distribution and standardised scores (Higher tier, a e)
+## green
+What shape does a normal distribution have? | A symmetrical bell | A long tail on the right | A flat rectangle | A straight falling line
+Where is the peak of a normal distribution? | At the mean | At the lower quartile | One SD above the mean | At zero
+About what percentage of normal data lies within one standard deviation of the mean? | 68% | 95% | 50% | 99.7%
+About what percentage of normal data lies within two standard deviations of the mean? | 95% | 68% | 75% | 50%
+What percentage of normal data lies within three standard deviations of the mean? | 99.7% | 95% | 68% | 90%
+What percentage of a normal distribution is above the mean? | 50% | 68% | 34% | 100%
+What is true about the averages in a normal distribution? | Mean, median and mode are equal | The mean is larger than the median | The mode is larger than the mean | The median is always zero
+Which data are likely to be normally distributed? | Heights of adult men | Incomes in a country | Scores on one dice | Colours of cars
+What type of data does the normal distribution describe? | Continuous | Qualitative | Discrete only | Ranked
+How do you work out a standardised score (z)? | (value − mean) ÷ SD | (mean − value) × SD | value ÷ mean | (value + mean) ÷ SD
+What does a standardised score of 0 mean? | The value is equal to the mean | The value is the smallest one | The value itself is zero | The value is an outlier
+What does a negative standardised score mean? | The value is below the mean | The value is above the mean | The value is negative | There's a mistake
+Mean 50, SD 10. What is the standardised score of 70? | 2 | 20 | 7 | −2
+Mean 100, SD 15. What is the standardised score of 85? | −1 | 1 | −15 | 15
+What does a larger standard deviation do to the bell curve? | It makes it wider and flatter | It makes it narrower and taller | It moves it to the right | It moves it to the left
+What does a larger mean do to the bell curve? | It moves it to the right | It moves it to the left | It makes it wider and flatter | It makes it narrower and taller
+Mean 30, SD 4. Between which values do about 95% of the data lie? | 22 and 38 | 26 and 34 | 18 and 42 | 30 and 38
+Mean 30, SD 4. Between which values do about 68% of the data lie? | 26 and 34 | 22 and 38 | 18 and 42 | 28 and 32
+How are the tails of a normal distribution? | They get closer and closer to zero | They end exactly at 1 SD | They rise again after 2 SDs | They're longer on the right
+What is N(50, 10²)? | A normal distribution with mean 50 and SD 10 | A normal distribution with mean 10 and SD 50 | A binomial distribution with 50 trials | A normal distribution with mean 50 and SD 100
+## amber
+Mean 500, SD 20. What percentage of values is above 520? | About 16% | About 32% | About 34% | About 5%
+Mean 500, SD 20. What percentage of values is below 460? | About 2.5% | About 5% | About 16% | About 95%
+Mean 60, SD 8. What percentage of values lies between 60 and 68? | About 34% | About 68% | About 16% | About 47.5%
+Masses are normal with mean 80 g and SD 5 g. How many of 400 lie between 70 g and 90 g? | About 380 | About 272 | About 95 | About 400
+Mean 24, standardised score 1.5, SD 6. What is the value? | 33 | 25.5 | 15 | 30
+Kim got 64 in maths (mean 55, SD 6) and 70 in art (mean 62, SD 8). Which result was better compared with the class? | Maths, as 1.5 is more than 1 | Art, as 70 is more than 64 | Both, as they're above the mean | Art, as its SD is larger
+Two normal distributions have means of 40 and 65 and SDs of 6 and 13. Which statement is right? | The second is further right and more spread out | The second is further right and less spread out | The first is further right and more spread out | Both have the same width but different peaks
+95% of values lie between 34 and 58. What are the mean and SD? | 46 and 6 | 46 and 12 | 34 and 24 | 58 and 6
+Nearly all values lie between 12 and 48. What's a good estimate of the SD? | 6 | 12 | 36 | 18
+Data have a mean of 41 and a median of 30. Why isn't the normal distribution suitable? | The data are skewed | The data are symmetrical | The mean is too large | The median isn't zero
+What percentage of normal data lies more than two SDs from the mean, counting both sides? | About 5% | About 2.5% | About 32% | About 0.3%
+A baby's standardised mass is −2.3. What does this mean? | It's much lighter than most babies | It has lost 2.3 kg since it was born | It's a little heavier than the average | It has a mass of 2.3 kg less than the mean
+What percentage of normal data lies between the mean − 1 SD and the mean + 2 SD? | About 81.5% | About 95% | About 68% | About 163%
+When does B(n, p) look like a normal distribution? | When n is large and p is close to 0.5 | When n is small and p is close to 0 | When n is small and p is close to 1 | It never looks like a normal distribution
+Runner A has the standardised time −1.2, runner B +0.4. Who did better in their race? | A, as a lower time is better | B, as a positive score is better | B, as 0.4 is closer to 0 | A, as 1.2 is larger than 0.4
+A histogram has two peaks. Can the data be normal? | No, a normal distribution has one peak | Yes, if both peaks are equally high | Yes, if the mean is between the peaks | No, a normal distribution has no peak
+IQ scores are normal with mean 100 and SD 15. What percentage of people has an IQ over 130? | About 2.5% | About 5% | About 16% | About 30%
+What's the area under the whole normal curve? | 1, or 100% | The mean | The SD | 0.68
+Values are normal with an SD of 3. 16% are below 21. What is the mean? | 24 | 18 | 21 | 27
+Tim's standardised score is 0.8 in French and 0.8 in Spanish. What can you say? | He did equally well compared with the others | He got the same mark in French and Spanish | He got 80% of the marks in both tests | He did better than 80 students in both tests
+## red
+Bags are normal with mean 1,006 g and SD 3 g. How many of 2,000 bags have less than 1,000 g? | About 50 | About 100 | About 320 | About 5
+Bottles are normal with SD 4 ml. Only 2.5% may contain less than 500 ml. What mean should the machine be set to? | 508 ml | 504 ml | 512 ml | 492 ml
+2.5% of values are above 74, and 16% are below 50. What are the mean and SD? | 58 and 8 | 62 and 12 | 62 and 6 | 60 and 10
+A score of 72 has the standardised value 1.5, and a score of 48 has −0.5. What are the mean and SD? | 54 and 12 | 60 and 8 | 54 and 24 | 60 and 12
+Waiting times have a mean of 5 minutes and an SD of 6 minutes. Why can't they be normal? | A normal model would give many negative times | The SD must always be larger than the mean | Times are never continuous data | The mean must always be larger than zero
+A distribution is normal with mean 200 and SD 25. Which interval contains about 13.5% of the values? | 225 to 250 | 200 to 225 | 175 to 200 | 250 to 275
+Girls: mean 162 cm, SD 6 cm. Boys: mean 174 cm, SD 8 cm. Who is taller compared with their own group: a girl of 171 cm or a boy of 184 cm? | The girl, as 1.5 is more than 1.25 | The boy, as 184 cm is more than 171 cm | The boy, as 10 cm above the mean is more than 9 | Both are equally tall for their own group
+A sample of 500 has 68% within 1 SD, 95% within 2 SDs, mean 40.1 and median 40.0. What's the best conclusion? | The normal distribution is a good model | The normal distribution is certainly wrong | The data have a strong positive skew | The data must be discrete values only
+A swimmer's three standardised times are −0.5, −1.1 and −1.8 in three races. What does this show? | She's getting better compared with the others | She's getting worse compared with the others | Her times are getting longer in each race | She's always slower than the average swimmer
+The standardised scores of a whole class are worked out. What are their mean and SD? | 0 and 1 | 1 and 0 | 100 and 15 | The same as before
+## w-green
+W | Give three features of a normal distribution. | Bell-shaped and symmetrical; Mean, median and mode are equal, or 95% within two standard deviations
+C | The lifetimes of bulbs are normally distributed with a mean of 1,200 hours and a standard deviation of 80 hours. Work out the values between which about 95% of the lifetimes lie. | 1,200 − 160 = 1,040; 1,200 + 160 = 1,360
+C | A test had a mean of 48 and a standard deviation of 8. Work out the standardised scores of 60 and 42. | 12 ÷ 8 = 1.5; −6 ÷ 8 = −0.75
+X | Explain why the incomes in a town can't be modelled well with a normal distribution. | Incomes have a positive skew; A few people earn very much, so the curve isn't symmetrical
+## w-amber
+C | The masses of 800 pears are normally distributed with a mean of 180 g and a standard deviation of 15 g. Pears under 165 g are used for juice. Work out how many pears this is. | 165 g is 1 SD below the mean; 16% are below; 0.16 × 800 = 128
+K | Jade scored 71 in biology (mean 62, SD 6) and 78 in history (mean 70, SD 10). Use standardised scores to decide in which subject she did better compared with the others. | Biology: 9 ÷ 6 = 1.5; History: 8 ÷ 10 = 0.8; Better in biology
+C | Almost all the lengths of a type of screw lie between 38.8 mm and 41.2 mm, and they're normally distributed. Estimate the mean and the standard deviation and say what percentage is longer than 40.8 mm. | Mean 40 mm; 2.4 ÷ 6 = 0.4 mm; 2 SDs above the mean, so 2.5%
+X | For 300 students, the mean time for a puzzle is 14 minutes, the median is 9 minutes and the standard deviation is 10 minutes. A teacher wants to use a normal distribution. Explain why this isn't sensible. | The mean and the median differ a lot, so the data are skewed; Two SDs below the mean would be −6 minutes; Times can't be negative
+## w-red
+C | A machine fills packets of rice. The masses are normally distributed with a standard deviation of 4 g. The packets should hold at least 500 g. At first, the mean is 504 g. Work out how many of 6,000 packets are too light. The company wants only 2.5% to be too light. Work out two different ways to reach this, and give one advantage of each. | 500 g is 1 SD below the mean, so 16%; 960 packets; Set the mean to 508 g; Or reduce the SD to 2 g; The first is quick and cheap to do; The second uses less rice
+K | Two schools took the same test. School A: 200 students, normally distributed, mean 60, SD 5. School B: 200 students, normally distributed, mean 56, SD 12. Work out for each school how many students scored more than 70 or 68, using a suitable whole number of standard deviations, and compare the schools. | A: 70 is 2 SDs above the mean, so 2.5% or 5 students; B: 68 is 1 SD above the mean, so 16% or 32 students; A is better on average; A's results are more consistent; B has more students with very high marks; But B also has more with very low marks
+## practice
+C | Heights: mean 165 cm, SD 7 cm. Work out the interval for the middle 68%. | 158 cm to 172 cm
+C | Heights: mean 165 cm, SD 7 cm. Work out the percentage of people taller than 179 cm. | 2 SDs above the mean; 2.5%
+C | Mean 250, SD 20. Work out the standardised score of 215. | −35 ÷ 20; −1.75
+C | A standardised score is −1.2, the mean is 40 and the SD 5. Work out the value. | 40 − 6; 34
+W | Write down the percentages of normal data within 1, 2 and 3 standard deviations. | 68% and 95%; 99.7%
+X | Explain what a standardised score of 2.6 tells you. | The value is 2.6 standard deviations above the mean; It's unusually high
+C | 1,000 eggs have a mean mass of 58 g and an SD of 5 g and are normally distributed. Work out how many are between 53 g and 63 g. | Within 1 SD; 680
+W | Describe the differences between the curves of N(20, 2²) and N(30, 6²). | The second is further to the right; It's wider and lower
+C | 95% of the times of a normal distribution lie between 21 and 37 minutes. Work out the mean and the SD. | 29; 16 ÷ 4 = 4
+C | Mean 75, SD 10. Work out the percentage between 65 and 95. | 34% + 47.5%; 81.5%
+X | Explain why standardised scores are useful for comparing marks in two different tests. | The tests may have different means and spreads; Standardised scores show the position compared with the other students
+K | Leo ran 100 m in 13.0 s (mean 14.2, SD 0.8) and jumped 5.10 m (mean 4.80, SD 0.25). In which event was he better compared with the others? | Run: −1.5, so 1.5 SDs faster than the mean; Jump: 1.2; The run
+W | A histogram is roughly bell-shaped. Write down two further checks for a normal distribution. | Mean and median are about equal; About 68% within 1 SD, or 95% within 2 SDs
+C | The marks in a test are normal with mean 52 and SD 9. The best 16% get a prize. Work out the mark needed. | 1 SD above the mean; 61
+C | Bolts are normal with mean 12.00 mm and SD 0.05 mm. Those outside 11.90 mm to 12.10 mm are thrown away. Work out how many of 4,000 this is. | 2 SDs on each side, so 5%; 200
+X | Explain why the scores on one fair dice aren't normally distributed. | All six scores are equally likely, so there's no peak; The scores are discrete
+C | A value of 87 has the standardised score 1.5. The SD is 14. Work out the mean. | 87 − 21; 66
+C | A value of 30 has the standardised score −2. The mean is 48. Work out the SD. | 18 ÷ 2; 9
+C | Phone batteries last 10 hours on average with an SD of 1.5 hours (normal). Work out the percentage that lasts less than 8.5 hours, and more than 13 hours. | 16%; 2.5%
+X | A report says, "The times are normal with mean 8 days and SD 2 days, so nobody waits more than 12 days." Explain the mistake. | 12 days is 2 SDs above the mean; About 2.5% of people wait longer
+## cards
+What are the features of a normal distribution? (Higher) ~~ Bell-shaped, symmetrical, mean = median = mode, continuous.
+What percentages lie within 1, 2 and 3 SDs? (Higher) ~~ 68%, 95%, 99.7%.
+What percentage lies above mean + 1 SD? (Higher) ~~ About 16%.
+What percentage lies above mean + 2 SD? (Higher) ~~ About 2.5%.
+What is the formula for a standardised score? (Higher) ~~ (value − mean) ÷ standard deviation.
+What does a standardised score tell you? (Higher) ~~ How many standard deviations a value is above or below the mean.
+Why do you use standardised scores? (Higher) ~~ To compare values from different data sets.
+How does the SD change the curve? (Higher) ~~ Larger SD: wider and flatter. Smaller SD: narrower and taller.
+How does the mean change the curve? (Higher) ~~ It moves the curve to the left or right.
+When is a normal distribution not suitable? (Higher) ~~ If the data are skewed, have several peaks or could only be positive but the SD is large.
+How do you estimate the SD from "nearly all the data"? (Higher) ~~ Range of nearly all values ÷ 6.
+How do you find a value from its standardised score? (Higher) ~~ Mean + z × SD.
+Which normal data are typical examples? (Higher) ~~ Heights, masses from a machine, measurement errors.

@@ -1,0 +1,98 @@
+# Types of data, variables, primary and secondary (a e)
+## green
+What is "qualitative" data? | Data in words, such as colours | Data in numbers, such as heights | Data of very good quality | Data collected twice
+What is "quantitative" data? | Data in numbers | Data in words | A very large set of data | Data from a website
+What is "discrete" data? | Numbers that can take only certain values | Numbers that can take any value in a range | Words that describe a person or an object | Data that must be kept secret
+What is "continuous" data? | Numbers that can take any value in a range | Numbers that can take only certain values | Data that are collected without a break | Words that are put into groups
+Which of these is discrete? | The number of goals in a match | The height of a tree | The time taken to run 100 m | The mass of an apple
+Which of these is continuous? | The length of a leaf | The number of pets in a family | The score on a dice | The number of cars in a car park
+Which of these is qualitative? | Eye colour | Shoe size | Age | Temperature
+What is "primary" data? | Data you collect yourself for your own purpose | Data that somebody else has already collected | Data about pupils in a primary school | The first number in a list of data
+What is "secondary" data? | Data that somebody else has collected | Data that you collect yourself | Data from a secondary school | The second number in a list of data
+Which of these is a source of secondary data? | A government website | Your own experiment | Your own questionnaire | Your own observation
+What does "bivariate" data mean? | Two variables are recorded for each person or item | Data are recorded in two different years | There are two people in the sample | Data can take only two values
+What is "raw" data? | Data that haven't been processed yet | Data that contain only mistakes | Data that have been put into groups | Data about uncooked food
+What is "ordinal" data? | Data that can be put in order, such as grades | Data that can't be put in any order | Data that are ordered from a shop | Data that are always whole numbers
+What does "categorical" data mean? | Data sorted into groups without overlap | Data measured with a ruler or scale | Data that are certainly correct | Data that contain only decimals
+What is the "explanatory variable"? | The variable that you think causes a change | The variable that you think is changed | The variable that never changes | The variable that is explained in words
+What is another name for the "response variable"? | Dependent variable | Independent variable | Extraneous variable | Random variable
+On which axis does the explanatory variable go? | The x-axis | The y-axis | Both axes | Neither axis
+What is "grouped" data? | Data put into class intervals | Data collected by a group of people | Data that all have the same value | Data about groups of friends
+Which is an advantage of primary data? | You know exactly how they were collected | They're always free and quick to get | You don't need to plan anything | There's always a very large amount of them
+Which is an advantage of secondary data? | They're quick and often cheap to get | They always fit your question exactly | You know for certain that they're correct | You collect them all by yourself
+## amber
+Shoe sizes can be 4, 4½, 5, … What kind of data are they? | Discrete | Continuous | Qualitative | Bivariate
+Ages are usually given in whole years. What kind of variable is age really? | Continuous | Discrete | Qualitative | Categorical
+A plant's height is measured after it has been given different amounts of water. Which is the explanatory variable? | The amount of water | The height of the plant | The type of plant | The number of plants
+Which pair of variables would give bivariate data? | The height and mass of each of 30 students | The heights of 30 boys and 40 other girls | The mean height of all of the students in a class | The favourite colour of each of 30 students
+What do you lose when you group data? | The exact values | The number of values | The type of data | The title of the table
+What is an advantage of grouping data? | It's easier to see a pattern in a large set of data | The mean can be worked out more accurately | You can still read off each of the exact values | You need to collect fewer pieces of data
+Height, h cm, is put into classes. Which set of classes is correct? | 150 ≤ h < 160, 160 ≤ h < 170 | 150 ≤ h ≤ 160, 160 ≤ h ≤ 170 | 150 < h < 160, 160 < h < 170 | 150 to 159, 161 to 170
+What is wrong with the classes 0–10, 10–20 and 20–30 for marks in a test? | They overlap, so 10 and 20 fit into two classes | There are gaps, so some marks fit into no class | They're too narrow to be useful for anything | They have different widths, which isn't allowed
+Temperature in °C is given as "cold", "warm" or "hot". What kind of data are these categories? | Ordinal | Continuous | Discrete | Bivariate
+You use a table from a newspaper. What should you always do? | Say where the data come from | Change the figures slightly | Say that you collected them | Write them down twice
+Why might data from a company's own website be unreliable? | It may show only data that make it look good | It's always updated too often to be useful | It never contains any numbers or diagrams | It's a source of primary data for everyone
+You need today's opinions of students at your school about lunch. What is the best source? | Primary data from a survey at your school | Secondary data from a national report | Secondary data from a different school | Primary data from people in another town
+Which data would you almost certainly get from a secondary source? | Population of the UK in 1901 | Your classmates' favourite music | The mass of the apples in your bag | The number of cars passing your house
+A table shows the number of people aged 0–19, 20–39, 40–59 and 60+. What is a problem with "60+"? | It has no upper limit, so its width isn't known | It overlaps with the class of people aged 40–59 | It leaves out all of the people who are over 60 | It turns the ages into qualitative data
+Students are asked to rate a film from 1 (poor) to 5 (excellent). What is true of these data? | They're ordinal, as the numbers show an order | They're continuous, as any value is possible | They're bivariate, as there are two variables | They're raw, as they can't be put in order
+Exact times of 12.3 s, 12.8 s and 13.1 s are recorded as 12 s, 13 s and 13 s. What has happened? | Accuracy has been lost by rounding | The data have become qualitative | The data have become bivariate | The times are now primary data
+Someone records a person's age, height, mass and shoe size. What is this called? (Higher) | Multivariate data | Bivariate data | Ordinal data | Categorical data
+Does revision time affect test marks? Which variable is the response variable? | The test mark | The revision time | The number of students | The subject of the test
+Marks are grouped as 0–9, 10–19 and so on. A teacher changes this to 0–49 and 50–100. What is the effect? | The table is simpler, but the pattern is harder to see | The table is longer, but the exact values can be seen | There's no effect, because the marks are the same | The marks change from discrete to continuous data
+Which variable is categorical although it's written with numbers? | A bus route number | The number of passengers | The length of a bus | The time of a journey
+## red
+A sports website lists finishing times for 5,000 runners. Jo picks 50 of them for a project. What kind of data has Jo got? | Secondary and continuous | Primary and continuous | Secondary and discrete | Primary and discrete
+Money in pounds and pence is usually treated as which kind of data? | Discrete, because it goes up in steps of 1p | Continuous, because it can take any value | Qualitative, because it describes how rich you are | Ordinal, because it can't be added up
+The classes for time, t minutes, are 0 < t ≤ 5, 5 < t ≤ 10 and 10 < t ≤ 30. In which class is a time of exactly 10 minutes? | 5 < t ≤ 10 | 10 < t ≤ 30 | Both of them | Neither of them
+Why can merging the categories "walk", "bike", "bus" and "car" into "active" and "not active" be misleading? | Differences inside each new group can no longer be seen | The total number of people becomes smaller than it was | The new groups overlap, so people are counted twice | The data are changed from qualitative to quantitative
+A researcher uses data from 1998 on mobile phones for a study of teenagers today. What is the main weakness? | The data are out of date, so they may not apply now | The data are primary, so they can't be trusted | The data are quantitative, so they can't be compared | The data are bivariate, so they need two axes
+Two official websites give different figures for the number of cyclists in a town. What is the most likely reason? | They define "cyclist" or collect data in different ways | One of them must have invented all of its figures | The number of cyclists is a qualitative variable | Official websites always contain primary data
+Speed and stopping distance are measured for 40 cars. Which statement is correct? | The data are bivariate, and stopping distance is the response variable | The data are bivariate, and speed is the response variable | The data are ordinal, and stopping distance is the explanatory variable | The data are discrete, and speed is the explanatory variable
+A table rounds each figure to the nearest thousand, and the figures don't add up to the total. Why is this? | Rounding each figure can change the sum a little | Rounded figures are always larger than exact ones | The table must contain figures from two years | Thousands can't be added without a calculator
+Age is recorded as 15 for anyone from their 15th birthday to the day before their 16th. Which class shows this? | 15 ≤ age < 16 | 14.5 ≤ age < 15.5 | 15 < age ≤ 16 | 14 ≤ age < 15
+Which is the best reason for collecting your own data although good secondary data exist? | You need them for a special group that isn't in the published data | You want to spend less time on the investigation than planned | Published data are always wrong or have been changed by someone | Your own data don't need to be cleaned, sorted or checked
+## w-green
+W | State whether each variable is discrete or continuous. (a) The number of books on a shelf. (b) The mass of a book. | (a) Discrete; (b) Continuous
+X | Explain the difference between primary and secondary data. | Primary data are collected by you for your purpose; Secondary data have been collected by someone else
+W | Write down one advantage and one disadvantage of secondary data. | Quick or cheap to get; You don't know how they were collected, or they may be out of date
+W | A scientist measures how fast sugar dissolves at different temperatures. Write down (a) the explanatory variable and (b) the response variable. | (a) The temperature; (b) The time taken to dissolve, or the speed
+## w-amber
+X | The time, t seconds, that 60 students can hold their breath is grouped as 0–20, 20–40 and 40–60. Explain two problems with these classes. | They overlap, so 20 and 40 could go into two classes; There's no class for times over 60 seconds
+X | A teacher groups marks out of 100 into only two classes. Give one advantage and two disadvantages. | Quick and easy to read; The exact marks are lost; Patterns in the data can't be seen
+X | Mo wants to compare the prices of used cars. He can use a website or visit 30 garages. Give one advantage of each and say which you would recommend. | The website is quick and has many cars; Visiting garages lets him check the condition himself; The website, as a large sample is more useful here
+W | A nurse records each patient's blood group, temperature, number of visits and height. For each variable, write down the type of data. | Blood group is qualitative; Temperature is continuous; Number of visits is discrete; Height is continuous
+## w-red
+X | A student uses data from a gym's website to show that "exercise makes people happier". The site says: "94% of our members feel great!" Discuss how suitable these data are. | They're secondary data, so it isn't known how they were collected; The gym may show only good results, as it wants customers; Only members were asked, so there's nobody to compare them with; "Feel great" isn't clearly defined; The size of the sample isn't given; The student should collect primary data or use an independent source
+P | You want to investigate how the time teenagers spend on their phones affects how long they sleep. Describe the data you'd collect, including types of variable. | Phone time per day as the explanatory variable; Hours of sleep as the response variable; Both are continuous; Both recorded for the same person, so the data are bivariate; Primary data, such as a diary kept for a week; From a random sample of teenagers
+## practice
+W | Write down whether each is qualitative or quantitative. (a) Favourite subject. (b) Number of brothers. (c) Time to get to school. | (a) Qualitative; (b) Quantitative; (c) Quantitative
+W | Give an example of (a) discrete data and (b) continuous data about a football match. | (a) For example, the number of goals; (b) For example, the time of the first goal
+W | Write down what is meant by bivariate data and give an example. | Two variables for each person or item; For example, height and mass
+X | Explain why the number of students in a class is discrete. | It can only be a whole number; Values in between aren't possible
+W | Write down two disadvantages of primary data. | Take a lot of time; Can be expensive
+W | Write down one way in which secondary data might not be reliable. | They could be out of date, biased or contain mistakes
+W | A farmer studies how rainfall affects the amount of wheat that grows. Which variable goes on the y-axis and why? | The amount of wheat; It's the response variable
+X | Explain why grouped data are less accurate than raw data. | The exact values aren't known; So the mean can only be estimated
+W | Write three classes of equal width for heights, h cm, from 140 cm up to 170 cm. | 140 ≤ h < 150; 150 ≤ h < 160; 160 ≤ h < 170
+X | The table of a school has the classes 0–5, 6–10 and 11–15 for distance in km. Explain why these classes aren't suitable. | Distance is continuous; There are gaps, for example 5.5 km doesn't fit in any class
+X | Give two reasons why a student may choose data from the Office for National Statistics. | It's a reliable source; It has very large samples
+W | T-shirts come in the sizes S, M, L and XL. What type of data is this? Give a reason. | Ordinal; The sizes can be put in order
+X | Two students measure the same table: 1.52 m and 1.5 m. Explain why the figures are different. | They've rounded differently; One measurement is more accurate than the other
+W | (Higher) Write down what is meant by multivariate data and give an example. | More than two variables for each item; For example, age, height and mass of each person
+X | A newspaper says that 8 out of 10 people like a new law. Give two questions you should ask about these data. | How many people were asked; Who was asked, or who collected the data
+P | Ana wants to know the most popular ice cream flavour at her school. State the type of data, whether it's primary or secondary, and how she could collect it. | Qualitative; Primary; With a tally chart or a short questionnaire
+X | A hospital changes the age groups 0–4, 5–9, 10–14 and 15–19 to one group, 0–19. Explain one reason for and one reason against this. | The table is simpler and shorter; Babies and teenagers have different illnesses, which can no longer be seen
+C | 25 of 60 people in a study chose "yes", 20 chose "no" and the rest "don't know". The categories "no" and "don't know" are merged. What percentage is in the new category? | 35 people; 35 ÷ 60 × 100; 58.3%
+X | Speed cameras record the speed and type of 500 vehicles. Explain which variable is quantitative and which one is categorical. | Speed is quantitative, as it's a measurement; The type of vehicle is categorical, as it puts vehicles into groups
+P | A bakery wants to test whether customers prefer less salt in its bread. Describe the explanatory and the response variable and how the response could be measured. | Explanatory: amount of salt; Response: how much customers like it; Measured with a score from 1 to 10
+X | Data on rainfall from a weather station are used by a farmer 50 km away. Give one advantage and one disadvantage. | Accurate and collected over many years; Rainfall may be different 50 km away
+## cards
+What is the difference between qualitative and quantitative data? ~~ Qualitative: words. Quantitative: numbers.
+What is the difference between discrete and continuous data? ~~ Discrete: only certain values (counting). Continuous: any value (measuring).
+What is the difference between primary and secondary data? ~~ Primary: you collect them. Secondary: someone else has collected them.
+What is the difference between explanatory and response variables? ~~ The explanatory one may cause the change (x-axis). The response one is affected (y-axis).
+What are the pros and cons of grouping data? ~~ Easier to see patterns, but the exact values are lost.
+What must class intervals not have? ~~ Gaps or overlaps.
+What is multivariate data? (Higher) ~~ More than two variables are recorded for each item.
+Why should you say where secondary data come from? ~~ So that others can check how reliable the source is.

@@ -570,6 +570,16 @@ const EXAM_DATES = {
     { paper: 'Component 01 — Introduction to Economics', date: '2027-05-13', time: 'PM', duration: '1h 30m' },
     { paper: 'Component 02 — National and International Economics', date: '2027-05-25', time: 'PM', duration: '1h 30m' },
   ],
+  // AQA 8382, from the final summer 2027 timetable.
+  'Statistics_AQA|gcse': [
+    { paper: 'Paper 1', date: '2027-06-07', time: 'PM', duration: '1h 45m' },
+    { paper: 'Paper 2', date: '2027-06-16', time: 'AM', duration: '1h 45m' },
+  ],
+  // Edexcel 1ST0, from the final summer 2027 timetable.
+  'Statistics_Edexcel|gcse': [
+    { paper: 'Paper 1', date: '2027-06-07', time: 'PM', duration: '1h 30m' },
+    { paper: 'Paper 2', date: '2027-06-16', time: 'AM', duration: '1h 30m' },
+  ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
     { paper: 'Paper 2 — Government and Politics of the USA & Comparative', date: '2027-05-24', time: 'PM', duration: '2h' },

@@ -1,0 +1,101 @@
+# Choosing a diagram; misleading diagrams (a e)
+## green
+Which diagram shows how two variables are related? | Scatter diagram | Pie chart | Pictogram | Stem-and-leaf diagram
+Which diagram is best for showing sales in each month of a year? | Time series graph | Venn diagram | Box plot | Population pyramid
+Which diagram is best for comparing the spread of two sets of data? | Two box plots | Two pictograms | Two pie charts | A choropleth map
+Which diagram is best for unemployment in the regions of a country? | Choropleth map | Scatter diagram | Histogram | Pie chart
+Which diagram shows grouped continuous data? | Histogram | Pie chart | Pictogram | Venn diagram
+What is a "truncated" axis? | An axis that doesn't start at zero | An axis without a name | An axis that's too long | An axis with only even numbers
+What does a truncated frequency axis do to differences between bars? | It makes them look larger | It makes them look smaller | It removes them | It turns them upside down
+What should the numbers on a scale do? | Go up in equal steps | Go up in larger and larger steps | Start with the largest number | Be only odd numbers
+Why are 3D bar charts often misleading? | It's hard to read off the heights | They can't show more than two bars | They always have the wrong colours | They need three sets of data
+Why is a pie chart drawn at an angle in 3D misleading? | The sectors in front look larger | The sectors in front look smaller | The angles add up to 180° | The total isn't 100%
+Which of these must every graph have? | Labels on the axes | At least three colours | A picture | A line of best fit
+A graph shows profits but doesn't give a scale. What's the problem? | You can't tell how large the changes are | You can't see whether profits have gone up | You can't see the colour of the line | You can't tell which line is the longest
+Which diagram would you use for the parts of a whole? | Pie chart | Scatter diagram | Box plot | Time series graph
+Which diagram keeps the original values of 20 test marks? | Stem-and-leaf diagram | Pie chart | Histogram | Box plot
+What is a "spreadsheet"? | Software for storing and processing data in rows and columns | Software for drawing pictures of people and animals | A large sheet of paper for drawing graphs by hand | A list of websites that contain secondary data
+What does a formula in a spreadsheet do? | It calculates a value automatically | It draws a frame around the cells | It checks the spelling | It sends the data to a website
+Which diagram can show two groups on one set of axes most clearly? | Frequency polygons | Pictograms | Pie charts | Choropleth maps
+What should bars in a simple bar chart have? | The same width | The same height | Different widths | No labels
+Two pictures in a pictogram have different sizes. What's wrong? | The larger one looks as if it stood for more | The smaller one can't be printed | The key can't be read | The pictures must be photos
+Who might choose a misleading graph on purpose? | A company that wants its product to look better | A teacher who wants to explain honest graphs | A student who checks all of the scales | A scientist who publishes all of the data
+## amber
+A bar chart starts at 80 and shows 82 and 84. How do the bars look? | The second looks twice as tall as the first | The second looks a little taller than the first | Both of them look the same | The second looks half as tall as the first
+A scale reads 0, 10, 20, 50, 100 with equal gaps. What is wrong? | The steps aren't equal | The numbers are too large | It should start at 10 | There are too few numbers
+Which diagram is best for the ages of 5,000 visitors to a museum? | Histogram | Stem-and-leaf diagram | Pictogram | Venn diagram
+You want to compare how 60 girls and 45 boys spend their pocket money. What is best? | Percentage composite bar charts | Two box plots | A scatter diagram | One pie chart for all 105 of them
+A company shows profits for only the last three months, which are rising. What might it be hiding? | Falling profits in the months before | Rising profits in the last three months | The names of its competitors | The number of people it employs
+A graph shows the price of bread from £1.20 to £1.30 with a very steep line. How could you make a fairer graph? | Start the axis at £0 | Leave out the title | Use a thicker line | Start the axis at £1.19
+A bag of money is drawn twice as tall and twice as wide to show that income has doubled. What impression does it give? | That income is four times as large | That income is twice as large | That income is half as large | That income hasn't changed
+Which diagram best shows the relationship between age and value of cars? | Scatter diagram with age on the x-axis | Scatter diagram with value on the x-axis | Pie chart with a sector for each car | Bar chart with a bar for each age group
+A pie chart has the sectors 45%, 38% and 27%. What is wrong? | They add up to more than 100% | They're too similar to compare | There must be at least four sectors | The largest sector is less than 50%
+A line graph connects the numbers of people who chose apple, pear and plum. Why isn't this suitable? | There's nothing between the categories | There are only three kinds of fruit | A line graph needs two lines | The numbers aren't percentages
+A bar chart has bars of different widths for each country. What impression does this give? | Wider bars look more important | Wider bars look shorter | All bars look the same | Narrow bars look more important
+Why might an outlier on a graph make the other values hard to compare? | The scale has to be so large that all other bars look alike | The scale has to be so small that all other bars don't fit in | The other values change when the outlier is added to the graph | The other bars have to be left out to make room for the outlier
+A newspaper graph has the title "Crime explodes!" and goes from 1,010 to 1,030 crimes. What should you check first? | The scale on the vertical axis | The name of the newspaper | The number of colours used | The size of the letters
+A choropleth map uses a dark shade for low and a light shade for high values. What is the risk? | Readers may understand it the wrong way round | Readers may not be able to find their own region | The values may be too high for a light shade | The map can't be printed in black and white
+Which chart would best show that a company's sales are the same each quarter? | A line graph with an axis that starts at zero | A line graph with an axis from 99 to 101 | A 3D pie chart without any percentages | A pictogram with symbols of different sizes
+The class 18–25 is compared with 26–65 in a bar chart of drivers' accidents. What is misleading? | The second group covers many more ages | The first group covers many more ages | The groups should overlap at 26 | The ages should be given in months
+You have the exact times of 12 swimmers. Which diagram shows them all and their median? | Stem-and-leaf diagram | Pie chart | Choropleth map | Grouped bar chart
+In a spreadsheet, a cell shows "####". What is the most likely reason? | The column is too narrow for the number | The number is smaller than zero | The number has been stolen | The number is qualitative
+Which would be the best diagram to show the audience of a children's TV programme that most children like ice cream? | A pictogram with a clear key | A cumulative frequency graph | A table with 200 numbers | A scatter diagram with a trend line
+Which is a good reason for starting a time series axis at 95 and not at 0, if it's clearly marked? | Small but important changes can be seen | Readers will think that the changes are huge | The paper is too small for zero | Time series must never start at zero
+## red
+A bar for 2025 is 2 cm high (£52,000), and the bar for 2026 is 6 cm high (£56,000). At what value does the axis start? | £50,000 | £48,000 | £0 | £51,000
+A phone company compares its "largest price cut ever" in £ with rivals' cuts in %. What is misleading? | Different units are compared | Price cuts can't be measured | The rivals have different names | The cuts are discrete data
+A graph for a slimming tablet shows the mean mass of users falling from 81.2 kg to 80.9 kg on an axis from 80.8 to 81.3. Which conclusion is best? | The effect is very small and may be due to chance | The effect is very large, as the line is so steep | The tablet makes everyone lose half of their mass | The tablet has no effect, because the axis is wrong
+Two graphs with different vertical scales are placed next to each other. The left one looks steeper. What can you conclude? | Nothing, until you've read both scales | The left one has the higher rate of change | The right one has the lower rate of change | Both have exactly the same rate of change
+In a 3D picture, a barrel with twice the height, width and depth shows that oil production has doubled. By what factor has the volume really changed? (Higher) | 8 | 2 | 4 | 6
+A histogram has a wide last class, drawn with its frequency as height. Which correction is needed? (Higher) | Divide the frequency by the class width | Multiply the frequency by the class width | Make the bar as wide as all the others | Leave a gap before the last class
+A town claims that accidents fell by 50% after a speed camera was installed: from 4 to 2. What is the best criticism? | The numbers are so small that this could be chance | A fall from 4 to 2 is not a fall of 50% | Accidents can't be counted | Speed cameras are always bad for safety
+Two time series are drawn on one graph with two vertical axes and seem to move together. What should you check? | Whether the scales have been chosen to make them match | Whether both lines have the same colour | Whether the time axis starts at zero | Whether there are fewer than ten points
+Which is the best graph to decide whether a new teaching method makes results more consistent? | Box plots of the marks with the old and with the new method | Pie charts of the number of students in the two groups | A time series of the number of lessons in each week of the year | A pictogram of the best student's mark with each method
+A government shows rising spending on schools in pounds from 2010 to 2025. What should a critical reader ask? | Has it been adjusted for inflation and the number of pupils? | Has it been drawn with a ruler and a sharp pencil? | Has the government asked the pupils for their opinion? | Has spending on hospitals been left out of the title?
+## w-green
+W | Write down two things that can make a bar chart misleading. | A frequency axis that doesn't start at zero; Bars of different widths, or a scale with unequal steps, or no labels
+W | Name the most suitable diagram for each. (a) The number of births in a town each year from 2010 to 2025. (b) The heights and arm lengths of 30 people. | (a) Time series graph; (b) Scatter diagram
+X | A graph of a charity's income has no numbers on the vertical axis. Explain why this is misleading. | You can see that income has changed; But you can't tell by how much
+X | Explain why a 3D pie chart is harder to read than a flat one. | Sectors at the front look larger; So proportions are hard to compare
+## w-amber
+X | A bar chart shows that Shop A has 520 customers a day and Shop B 540. The axis goes from 510 to 550. Shop B's bar looks three times as tall. Explain why the graph is misleading and work out by what percentage B really has more. | The axis doesn't start at zero; So the difference looks much larger than it is; 20 ÷ 520 × 100 = 3.8%
+X | You have the masses of 200 newborn babies to the nearest gram. Explain why a stem-and-leaf diagram isn't suitable and suggest a better diagram. | There are far too many values, or too many stems; A histogram or cumulative frequency graph, as the data are continuous and can be grouped
+X | (Higher) A magazine shows the number of electric cars by cubes. The number has risen from 1 million to 3 million, and the side of the cube has been multiplied by 3. Explain why this is misleading. | The volume is 3³ = 27 times as large; But the number is only 3 times as large
+K | A manager wants to show how the time spent on phone calls differs between two teams. She can use two pie charts or two box plots. Explain which is better. | Box plots; They show the median and the spread of the times, but pie charts show only proportions
+## w-red
+X | An advert for a school shows a line graph of exam results: 2023: 71%, 2024: 73%, 2025: 76%. The vertical axis goes from 70% to 77%, and there's no title. The text says "Results have rocketed! We're the best school in town." Discuss how the advert misleads readers. | The axis doesn't start at zero, so the rise looks very steep; Results have really risen by only 5 percentage points; It isn't clear which exams or grades are meant; Only three years are shown, so results may have been higher before; There are no figures for other schools, so "best in town" isn't supported; The change could be due to a different group of students
+P | You've collected the ages, gender, monthly spending and favourite shop of 150 customers in a town centre. Suggest suitable diagrams for four different questions and justify each choice. | A scatter diagram for age and spending, as they're two quantitative variables; Two box plots for the spending of men and women, to compare average and spread; A bar chart for the favourite shop, as it's qualitative; A histogram for the ages, as they're continuous and can be grouped
+## practice
+W | Write down two reasons why someone might draw a misleading graph on purpose. | To make a product or result look better; To make people believe something, or to sell more
+X | A graph's horizontal axis shows the years 2000, 2010, 2015, 2018, 2019 with equal distances. Explain what is wrong. | The years aren't equally far apart; So the changes in the last years look slower or faster than they are
+W | Suggest a suitable diagram for each. (a) The proportion of a day that a student spends on different activities. (b) The blood groups of 500 people. | (a) Pie chart; (b) Bar chart or pie chart
+C | A bar chart has an axis that starts at £200. One bar goes to £240 and another to £280. Work out how many times as tall the second bar looks and how many times as large the value really is. | 80 ÷ 40 = 2 times as tall; 280 ÷ 240 = 1.17 times as large
+X | A pictogram shows cats with a small picture and horses with a large one. Each picture stands for 10 animals. Explain why this is misleading. | A row of horses looks longer; So it seems as if there were more horses than there are
+X | Explain when it can be acceptable for an axis not to start at zero. | When small changes in large values are important, such as body temperature; And the break in the axis is clearly shown
+X | (Higher) A circle with a radius of 2 cm stands for 100 people and one with a radius of 4 cm for 200 people. Explain the mistake. | The area is four times as large; It should be only twice as large
+W | Give two advantages of using a spreadsheet to process data. | Fast and accurate calculations; Diagrams can be drawn and changed easily
+W | Give one disadvantage of diagrams made by software. | It may choose an unsuitable diagram, scale or 3D effect; So you have to check the result
+X | A company says "Sales up 100%!" for a new drink. It sold 5 bottles in May and 10 in June. Explain why this is misleading. | The percentage is correct; But the numbers are so small that the rise means very little
+K | Which is better for showing the marks of 25 students to the class: a stem-and-leaf diagram or a grouped frequency table? Give a reason. | A stem-and-leaf diagram; It shows every mark as well as the shape
+X | A choropleth map shows the number of sheep in each county. A large county is dark. Explain why this doesn't mean that there are more sheep per km² there. | The county is larger, so it can have more sheep altogether; You'd need the number per km²
+C | A graph shows a fall in unemployment from 5.2% to 5.0%. The axis goes from 4.9% to 5.3%. Work out what fraction of the axis the fall takes up. | 0.2 ÷ 0.4; Half
+X | A politician's graph shows the number of police officers from 2018 to 2021 only. Explain what else you'd want to see. | Data for earlier and later years; Or the number per 1,000 people
+W | Name a diagram that shows each of these. (a) The median and quartiles. (b) The number in two overlapping groups. | (a) Box plot; (b) Venn diagram
+X | A graph compares the number of accidents of cars and motorbikes. Cars have ten times as many. Explain why you can't conclude that cars are more dangerous. | There are many more cars on the road; You need the number of accidents per vehicle or per mile
+C | A sector for "satisfied" is labelled 60%, but its angle is 240°. Work out what the angle should be. | 0.6 × 360; 216°
+P | You want to show whether students who sleep longer get better marks. Describe a suitable diagram. | A scatter diagram; Hours of sleep on the x-axis; Marks on the y-axis
+X | A bar chart of test results doesn't show the sample size. Explain why you'd like to know it. | A small sample could give this result by chance; A larger one would be more reliable
+K | A line graph and a table both show the temperature of a patient every hour. Give one advantage of each. | The graph shows the trend at a glance; The table shows exact values
+X | An advert says "9 out of 10 cats prefer our food" and shows a full pie chart with one thin slice missing. Give two questions you should ask. | How many cats were tested; What was it compared with, or who did the test
+## cards
+Which diagram shows a relationship between two variables? ~~ A scatter diagram.
+Which diagram shows change over time? ~~ A line graph or time series.
+Which diagram is best for comparing average and spread? ~~ Box plots.
+Which diagram suits grouped continuous data? ~~ A histogram.
+Which diagram suits qualitative data? ~~ A bar chart, pie chart or pictogram.
+What makes a graph misleading? ~~ An axis that doesn't start at zero, unequal steps, no labels, 3D effects, wrong areas or unequal widths.
+What does an axis that doesn't start at zero do? ~~ It makes small differences look large.
+What happens if height and width of a picture are both doubled? ~~ Its area is four times as large, so the increase looks too large.
+What should you check when you see a percentage in an advert? ~~ How many people were asked, who they were and what it's compared with.
+Why shouldn't you use 3D charts? ~~ Heights and sectors are hard to compare, because the front looks larger.
+What is wrong with connecting categories in a line graph? ~~ There's nothing between the categories.

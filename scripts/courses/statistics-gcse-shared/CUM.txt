@@ -1,0 +1,102 @@
+# Cumulative frequency, quartiles, percentiles, box plots (a e)
+## green
+What is "cumulative frequency"? | A running total of the frequencies | The largest of the frequencies | The mean of all the frequencies | The difference of two frequencies
+Where do you plot the points of a cumulative frequency graph for grouped data? | At the upper end of each class | At the lower end of each class | In the middle of each class | At the centre of the graph
+Frequencies are 4, 9 and 12. What is the last cumulative frequency? | 25 | 12 | 21 | 13
+What does the last cumulative frequency equal? | The total number of values | The largest value | The median | 100
+Where do you read off the median for 80 values on a cumulative frequency graph? | At 40 | At 80 | At 20 | At 60
+Where do you read off the lower quartile for 80 values? | At 20 | At 40 | At 60 | At 8
+Where do you read off the upper quartile for 200 values? | At 150 | At 100 | At 50 | At 175
+What does IQR stand for? | Interquartile range | Internal quality rating | Interval quota rule | Intermediate quarter rate
+How do you work out the IQR? | Upper quartile − lower quartile | Highest value − lowest value | Upper quartile + lower quartile | Median − lower quartile
+Which five values do you need for a box plot? | Lowest, LQ, median, UQ, highest | Mean, mode, median, range, IQR | 0, 25, 50, 75 and 100 | The five largest values
+What does the line inside the box of a box plot show? | The median | The mean | The mode | The range
+What percentage of the data lies in the box of a box plot? | 50% | 25% | 75% | 100%
+What percentage of the data is below the lower quartile? | 25% | 50% | 75% | 10%
+What does a cumulative frequency graph never do? | Go down | Go up | Start at zero | Get steeper
+What is another name for the 50th percentile? | The median | The mean | The lower quartile | The mode
+What is another name for the 75th percentile? | The upper quartile | The lower quartile | The median | The maximum
+A box plot has LQ 12 and UQ 30. What is the IQR? | 18 | 42 | 21 | 30
+A box plot goes from 5 to 47. What is the range? | 42 | 52 | 26 | 47
+What shape does a typical cumulative frequency curve have? | A stretched S | A straight line down | A circle | A U
+What is an advantage of box plots? | Two sets of data are easy to compare | All the original values can be read off | They show the exact mean | They need no scale
+## amber
+Times t: 0 < t ≤ 10 (6), 10 < t ≤ 20 (16), 20 < t ≤ 30 (18). Which points do you plot? | (10, 6), (20, 22), (30, 40) | (10, 6), (20, 16), (30, 18) | (5, 6), (15, 22), (25, 40) | (0, 6), (10, 22), (20, 40)
+A cumulative frequency graph for 120 people shows 90 at 45 minutes. How many people needed more than 45 minutes? | 30 | 90 | 45 | 75
+Which value of the cumulative frequency gives the 90th percentile of 60 values? | 54 | 90 | 6 | 45
+What is the median of 3, 5, 6, 8, 11, 14, 15? | 8 | 6 | 11 | 7
+What is the lower quartile of 3, 5, 6, 8, 11, 14, 15? | 5 | 6 | 3 | 5.5
+Box plot A has a median of 40 and an IQR of 8. Box plot B has a median of 35 and an IQR of 15. Which is true? | A has the higher average and is more consistent | B has the higher average and is more consistent | A has the higher average but is less consistent | B has the lower average but is more consistent
+The steepest part of a cumulative frequency graph is between 20 and 30. What does this mean? | Most values lie between 20 and 30 | No values lie between 20 and 30 | The median must be larger than 30 | The values increase by 10 each time
+The graph is flat between 50 and 60. What does this mean? | There are no values between 50 and 60 | All values are between 50 and 60 | The median lies between 50 and 60 | The total is between 50 and 60
+In a box plot, the median is much closer to the LQ than to the UQ. What does this show? | Positive skew | Negative skew | A symmetrical distribution | A mistake in the plot
+How is an outlier shown on a box plot? | With a cross outside the whiskers | With a second line in the box | With a wider box | With a dotted whisker
+A test has 50 marks. The 80th percentile is 41. What does this mean? | 80% of students scored 41 or less | 80% of students scored more than 41 | The best student scored 41 marks | Each student scored 80% of 41 marks
+Why are the median and quartiles from a cumulative frequency graph only estimates? | The exact values in each class aren't known | The scale of the graph always starts at zero | The total number of values isn't known | The graph has been drawn as a smooth curve by mistake
+Two box plots have the same range, but A's box is much shorter. What does this tell you? | The middle half of A's values is less spread out | A has fewer values than the other box plot | A's median is lower than the other median | A's highest value is lower than the other one
+200 students sat a test, and 35% failed. Where on the cumulative frequency axis do you find the pass mark? | At 70 | At 35 | At 130 | At 65
+Data: LQ 24, median 31, UQ 40. What percentage of the values is larger than 40? | 25% | 40% | 75% | 50%
+A box plot has values 10, 18, 25, 29, 44. Which quarter of the data is the most spread out? | The top quarter | The bottom quarter | The second quarter | The third quarter
+Which values are the "whiskers" of a box plot between? | Lowest value and LQ, UQ and highest value | LQ and median, median and UQ | Zero and LQ, UQ and one hundred | Median and mean, mean and mode
+In a cumulative frequency table, the values are 5, 17, 38, 46, 50. What's the frequency of the third class? | 21 | 38 | 17 | 8
+Which class contains the median if the cumulative frequencies are 5, 17, 38, 46, 50? | The third | The second | The fourth | The first
+Which comparison would you make with two cumulative frequency curves on the same axes, where A is to the right of B? | A's values are generally larger | A's values are generally smaller | A has more values than B | A is more consistent than B
+## red
+For 100 values, the cumulative frequency is 30 at 20 and 65 at 30. Estimate the median by linear interpolation. | About 25.7 | About 25.0 | About 27.1 | About 23.5
+The 10th percentile is 14, and the 90th percentile is 52. What is the interdecile range? (Higher) | 38 | 66 | 33 | 40
+Which cumulative frequencies do you need for the 20th to 80th interpercentile range of 150 values? (Higher) | 30 and 120 | 20 and 80 | 15 and 135 | 37.5 and 112.5
+LQ = 30 and UQ = 46. Which of these values is an outlier? (Higher) | 72 | 68 | 10 | 8
+Why is the interdecile range sometimes better than the range? (Higher) | It leaves out the lowest and highest 10%, so extreme values don't matter | It includes all of the values, so nothing in the data is left out | It uses only the middle 50%, so it's always the smallest measure | It's the only measure of spread that can be found from raw data
+Box plot A: 4, 10, 16, 22, 28. Box plot B: 4, 5, 7, 12, 28. Which statement is correct? | The ranges are equal, but B is positively skewed | The ranges differ, but both are symmetrical | The ranges are equal, but A is positively skewed | The medians are equal, but B is negatively skewed
+A cumulative frequency graph for 160 people gives a median of £24, LQ £18 and UQ £33. How many people are between £18 and £33? | 80 | 40 | 120 | 15
+A cumulative "greater than" graph would look like which of these? | It goes down from the total to zero | It goes up from zero to the total | It stays at the total all the time | It goes up and then down again
+Two classes take the same test. A: median 54, IQR 10. B: median 54, IQR 24. A teacher can prepare one lesson for the whole class more easily in which class, and why? | A, because the results of the middle half are closer together | B, because the results of the middle half are closer together | A, because the average is higher than in the other class | B, because more students have reached the full marks
+With 11 ordered values, the LQ is the 3rd value. Which position rule gives this? | (n + 1) ÷ 4 | n ÷ 2 | (n − 1) ÷ 4 | 3 × n ÷ 4
+## w-green
+C | The frequencies of five classes are 3, 8, 14, 10 and 5. Work out the cumulative frequencies and the total. | 3, 11, 25, 35, 40; The total is 40
+W | From a cumulative frequency graph for 60 values, write down the cumulative frequencies at which you read off the LQ, the median and the UQ. | LQ at 15; Median at 30; UQ at 45
+C | A box plot shows: lowest 7, LQ 15, median 21, UQ 28, highest 40. Work out the range and the IQR. | Range 33; IQR 13
+X | Explain why the points of a cumulative frequency graph are plotted at the upper end of each class. | The cumulative frequency counts all values up to this point; Only at the end of the class have all of its values been included
+## w-amber
+K | Waiting times at two doctors in minutes. Dr Shah: lowest 2, LQ 8, median 14, UQ 19, highest 30. Dr Ross: lowest 5, LQ 15, median 18, UQ 21, highest 28. Compare the waiting times. | Dr Shah's patients wait less on average, as the median is lower: 14 against 18 minutes; The IQR is 11 for Dr Shah and 6 for Dr Ross; So waiting times at Dr Ross are more consistent
+C | The ordered times of 11 runners in minutes are 21, 23, 24, 26, 27, 29, 30, 33, 36, 38, 45. Work out the median and the IQR. | Median 29, the 6th value; LQ 24, the 3rd value; UQ 36, the 9th value; IQR 12
+X | The cumulative frequencies for the masses of 200 parcels are: up to 2 kg: 64, up to 4 kg: 130, up to 6 kg: 178, up to 10 kg: 200. Work out how many parcels are heavier than 4 kg, and explain why you can't say how many are heavier than 5 kg exactly. | 200 − 130 = 70; The exact masses within the class from 4 to 6 kg aren't known
+C | (Higher) For 80 values, the cumulative frequency is 24 at 30 cm and 52 at 40 cm. Use linear interpolation to estimate the median. | The median is the 40th value; 16 of the 28 values in the class; 30 + 16 ÷ 28 × 10 = 35.7 cm
+## w-red
+K | The table shows the times two groups needed for a puzzle in seconds. Adults: lowest 20, LQ 34, median 41, UQ 52, highest 95. Teenagers: lowest 18, LQ 25, median 29, UQ 47, highest 70. Compare the distributions fully. | Teenagers were faster on average, as their median is 29 s against 41 s; IQR of adults 18 s; IQR of teenagers 22 s, so the middle half of the teenagers is less consistent; The range of the adults is larger: 75 s against 52 s; Both are positively skewed, as the median is closer to the LQ
+C | (Higher) The table shows the cumulative frequencies of the salaries of 400 workers: up to £20,000: 60; up to £25,000: 180; up to £30,000: 290; up to £40,000: 370; up to £60,000: 400. Estimate the median and the 10th to 90th interpercentile range with linear interpolation. (The lowest salary is £15,000.) | Median is the 200th value: 25,000 + 20 ÷ 110 × 5,000; About £25,900; 10th percentile is the 40th value: 15,000 + 40 ÷ 60 × 5,000 = £18,333; 90th percentile is the 360th value: 30,000 + 70 ÷ 80 × 10,000 = £38,750; About £20,400
+## practice
+C | A cumulative frequency table shows 6, 19, 37, 46, 50. Work out the frequencies of the five classes. | 6, 13, 18, 9, 4; Check: the total is 50
+C | A cumulative frequency graph for 240 people shows 150 people at 30 minutes. Work out the percentage who needed longer than 30 minutes. | 90 people; 37.5%
+W | Write down the five values you need to draw a box plot. | Lowest value and highest value; LQ and UQ; Median
+C | Work out the median and the LQ of 6, 9, 9, 13, 17, 20, 24. | Median 13; LQ 9
+X | A box plot has a long right whisker. Explain what this tells you about the data. | The highest quarter of the values is very spread out; There may be an unusually high value
+K | Box plot of City A temperatures: median 18 °C, IQR 4 °C. City B: median 18 °C, IQR 13 °C. Compare the temperatures. | The average temperatures are the same; Temperatures in City B vary more
+C | The ages of 9 people are 14, 16, 17, 21, 25, 28, 34, 40, 61. Work out the IQR. | LQ 16.5; UQ 37; 20.5
+C | (Higher) A box plot has LQ 40 and UQ 52. Work out the limits for outliers. | IQR 12; 1.5 × 12 = 18; 22 and 70
+W | A test was taken by 320 students. Write down the cumulative frequency at which you'd find the 60th percentile. | 0.6 × 320; 192
+X | Explain why the IQR is often better than the range. | It isn't affected by extreme values; It shows the spread of the middle half of the data
+C | (Higher) The 10th percentile of masses is 48 kg, and the 90th percentile is 91 kg. Work out the interdecile range and say what it means. | 43 kg; It's the spread of the middle 80% of the masses
+X | A student joins the points of a cumulative frequency graph from (0, 0), although the first class is 10 < x ≤ 20. Explain the mistake. | There are no values below 10; So the graph should start at (10, 0)
+C | A cumulative frequency curve for 40 plants gives a median of 32 cm, LQ 27 cm and UQ 36 cm. Work out how many plants are taller than 36 cm and the IQR. | 10 plants; 9 cm
+K | Two box plots show the prices of flats. Leeds: median £160,000, IQR £70,000. York: median £235,000, IQR £110,000. Compare the prices. | Flats in York are dearer on average; Prices in York vary more
+C | (Higher) For 60 values, the cumulative frequency is 12 at 50 and 36 at 60. Estimate the median with linear interpolation. | 30th value: 50 + 18 ÷ 24 × 10; 57.5
+W | Describe how to compare two box plots. | Compare the medians as an average; Compare the IQRs or ranges as a measure of spread; Write about the context
+C | Of 500 lamps, 20% last less than 900 hours, and 85% last less than 1,600 hours. Work out how many last between 900 and 1,600 hours. | 65%; 325
+X | A box plot shows lowest 2, LQ 9, median 10, UQ 11, highest 40. Explain what is unusual about the data. | Half of the values lie between 9 and 11, so they're very close together; But a few values are far away
+X | A company says: "Half of our customers wait less than 5 minutes." Which measure is this, and what doesn't it tell you? | The median; It doesn't show how long the other half has to wait, or how spread out the times are
+C | The cumulative frequencies of heights are 10 at 150 cm, 46 at 160 cm, 88 at 170 cm and 100 at 180 cm. Work out the class with the most people and the percentage of people taller than 160 cm. | 160 cm to 170 cm, with 42 people; 54%
+K | (Higher) The 5th to 95th interpercentile range of journey times is 24 minutes for trains and 51 minutes for buses, and both medians are 35 minutes. Compare the two. | They take the same time on average; Bus times vary much more, so trains are more reliable
+## cards
+What is cumulative frequency? ~~ A running total of the frequencies.
+Where do you plot points on a cumulative frequency graph? ~~ At the upper end of each class.
+How do you find the median and quartiles on a cumulative frequency graph? ~~ Read across at a half, a quarter and three quarters of the total.
+What is the formula for the IQR? ~~ UQ − LQ.
+Which five values are shown in a box plot? ~~ Lowest, LQ, median, UQ and highest.
+How much of the data is in each section of a box plot? ~~ A quarter (25%).
+What does a steep section of a cumulative frequency graph mean? ~~ Many values lie in this class.
+What does the 80th percentile mean? ~~ 80% of the values are at or below it.
+What is the interdecile range? (Higher) ~~ 90th percentile − 10th percentile.
+What is linear interpolation? ~~ Estimating a value by assuming that the data are spread evenly within the class.
+How do you see skew in a box plot? ~~ Positive: the median is closer to the LQ. Negative: it's closer to the UQ.
+What are the positions of quartiles for a small set of data? ~~ (n + 1) ÷ 4 and 3(n + 1) ÷ 4.

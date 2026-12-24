@@ -1,0 +1,104 @@
+# Histograms, frequency density, frequency polygons (a e)
+## green
+What kind of data is shown in a histogram? | Grouped continuous data | Data in words | Discrete categories | Pairs of values
+What's the main difference between a histogram and a bar chart? | There are no gaps between the bars | There's no scale on the axes | The bars are always horizontal | The bars all have the same height
+Where do you plot the points of a frequency polygon? | At the midpoint of each class | At the upper end of each class | At the lower end of each class | At the start and end of each class
+How do you join the points of a frequency polygon? | With straight lines | With a smooth curve | With a line of best fit | With vertical bars
+What is the midpoint of the class 20 < x ≤ 30? | 25 | 20 | 30 | 10
+What is the class width of 15 < t ≤ 40? | 25 | 15 | 40 | 27.5
+What is the formula for frequency density? (Higher) | Frequency ÷ class width | Frequency × class width | Class width ÷ frequency | Frequency ÷ total
+What does the area of a bar in a histogram show? (Higher) | The frequency | The class width | The median | The range
+What is on the vertical axis of a histogram with unequal classes? (Higher) | Frequency density | Cumulative frequency | Percentage | Time
+A class has a width of 5 and a frequency of 20. What is its frequency density? (Higher) | 4 | 100 | 0.25 | 15
+A bar has a width of 10 and a frequency density of 1.8. What is the frequency? (Higher) | 18 | 1.8 | 5.6 | 11.8
+What is the "modal class" when all classes have the same width? | The class with the highest frequency | The class in the middle of the table | The class with the largest values | The class that contains the mean
+What may be on the vertical axis of a histogram with equal class widths? | Frequency | Time | Age | Median
+What is an advantage of frequency polygons? | Two distributions can be compared on one graph | You can read off each original value | They don't need any scale | They show the exact median
+Which data suit a histogram? | The masses of 200 apples | The colours of 200 cars | The favourite sports of 200 people | The names of 200 streets
+In a histogram of heights, the tallest bars are in the middle and it looks the same on both sides. What is it? | Symmetrical | Positively skewed | Negatively skewed | Biased
+What do you call the points at the ends of a class? | Class boundaries | Midpoints | Quartiles | Outliers
+What does a histogram's horizontal axis need? | A continuous scale | Names of categories | A key | Gaps between the classes
+The bars of a histogram have the frequencies 5, 12, 9 and 4. How many values are there? | 30 | 12 | 4 | 21
+The class 0 ≤ x < 8 has which midpoint? | 4 | 8 | 0 | 3.5
+## amber
+Class 10 < x ≤ 25 has a frequency of 36. What is the frequency density? (Higher) | 2.4 | 36 | 540 | 1.44
+Class A: width 5, frequency 15. Class B: width 20, frequency 30. Which bar is taller? (Higher) | A, with a density of 3 | B, with a density of 1.5 | B, because its frequency is higher | Both have the same height
+A bar from 30 to 50 has a frequency density of 0.7. How many values are in this class? (Higher) | 14 | 35 | 0.7 | 20
+Why do we use frequency density instead of frequency when classes have different widths? (Higher) | Otherwise, wide classes would look too important | Otherwise, narrow classes would look too important | Otherwise, the bars would have gaps between them | Otherwise, the total frequency would be too small
+A bar from 0 to 10 has a density of 1.2. How many values are roughly between 0 and 5? (Higher) | 6 | 12 | 1.2 | 5
+Frequency polygon A peaks at 25, and B peaks at 40. What does this suggest? | Values in B are generally higher | Values in A are generally higher | B has more values than A | A and B have the same average
+In a frequency polygon, the point (35, 8) belongs to a class of width 10. Which class is it? | 30 to 40 | 35 to 45 | 25 to 35 | 8 to 18
+Ages are given as "10–14", "15–19". What are the class boundaries of 15–19, as age is counted in completed years? | 15 and 20 | 14.5 and 19.5 | 15 and 19 | 14 and 20
+Lengths are measured to the nearest cm. What are the boundaries of the class "10–19 cm"? | 9.5 and 19.5 | 10 and 19 | 10 and 20 | 9 and 20
+What does a histogram with a long tail to the right show? | Positive skew | Negative skew | No skew at all | A mistake in the scale
+The first bar has a width of 10 and a height of 3 cm and stands for 60 people. The second has a width of 20 and a height of 2 cm. How many people is this? (Higher) | 80 | 40 | 60 | 120
+How can you find the total frequency from a histogram with frequency density? (Higher) | Add up the areas of all the bars | Add up the heights of all the bars | Multiply the tallest bar by the number of bars | Read off the highest value on the vertical axis
+Why does a frequency polygon show less detail than raw data? | It treats all values in a class as if they were at the midpoint | It uses only the highest and the lowest values of each class | It leaves out all classes with a low frequency | It can show only values that are whole numbers
+Two frequency polygons show the times of boys and girls. The one for girls is taller and narrower. What does this suggest if both groups have the same size? | The girls' times are less spread out | The girls' times are more spread out | The girls were slower than the boys | There are more girls than boys
+Frequencies are 8, 20, 12 for the classes 0–10, 10–20, 20–40. Which class has the highest density? (Higher) | 10–20 | 20–40 | 0–10 | All have the same density
+Someone draws a histogram with gaps for the ages of visitors. What is wrong? | Age is continuous, so there should be no gaps | Age is qualitative, so a pie chart must be used | Ages can't be put into groups of the same width | The gaps should be wider than the bars
+Someone uses a histogram for shoe sizes. Why isn't this ideal? | Shoe sizes are discrete, so a bar-line chart is better | Shoe sizes are continuous, so a line graph is better | Shoe sizes can't be put into order from small to large | Shoe sizes always have the same frequency
+In which case can the vertical axis be labelled "frequency"? | All classes have the same width | All frequencies are the same | The data are qualitative | There are more than five classes
+A frequency polygon is drawn by joining (5, 3), (15, 9), (25, 6). What is the total frequency? | 18 | 45 | 9 | 25
+A bar from 60 to 65 has a frequency of 9, and one from 65 to 80 also has 9. How do their heights compare? (Higher) | The first is three times as tall | They have the same height | The second is three times as tall | The first is nine times as tall
+## red
+A histogram has bars: 0–20 density 0.5, 20–30 density 2.2, 30–60 density 0.6. What percentage of the values is above 30? (Higher) | 36% | 18% | 60% | 27%
+In a histogram, 48 people are in the class 10–16 with a bar 4 cm high. What is the height of the bar for 30 people in the class 16–26? (Higher) | 1.5 cm | 2.5 cm | 3 cm | 4.2 cm
+Bars: 0–10 density 1.4; 10–30 density 2.1; 30–50 density 0.7. Estimate the median. (Higher) | 20.0 | 23.3 | 25.0 | 30.0
+A bar from 40 to 60 stands for 30 people. Estimate how many of them are between 45 and 52. (Higher) | 10.5 | 7 | 15 | 21
+A student draws a histogram with frequencies instead of densities. Classes are 0–5 (10) and 5–25 (20). What does the graph wrongly suggest? (Higher) | That values between 5 and 25 are much more common than those below 5 | That values between 0 and 5 are much more common than those above 5 | That there are the same number of values in both of the classes | That there are fewer values in the second class than in the first
+The class "over 60 minutes" has 6 values. What must you do before you can draw it in a histogram? (Higher) | Decide on a sensible upper limit | Leave the class out completely | Draw a bar with a width of zero | Use the same density as in the class before
+The shape of a histogram has two clear peaks. What is a likely reason? | The data come from two different groups | The mean and the median are the same | The class widths are not equal | The sample is too large to be useful
+In a histogram of waiting times, the bar from 0 to 2 minutes is the tallest, but the class from 5 to 15 minutes contains more people. How is this possible? (Higher) | The second class is much wider, so its density is lower | The first class is much wider, so its density is lower | The person who drew it must have mixed up the two bars | The vertical axis must show the cumulative frequency
+The areas of the bars of a histogram are 12, 30, 24 and 14 small squares. The second bar stands for 45 people. How many people are there altogether? (Higher) | 120 | 80 | 105 | 90
+Why might you choose narrower classes in the middle of the data than at the ends? (Higher) | Many values lie there, so more detail can be shown | Few values lie there, so fewer bars are needed | The bars in the middle must always be the widest | The total frequency becomes larger in this way
+## w-green
+W | Write down two differences between a histogram and a bar chart. | A histogram has no gaps between the bars; It's used for continuous data, or its horizontal axis has a continuous scale
+C | The classes are 0 < m ≤ 10, 10 < m ≤ 20 and 20 < m ≤ 30 with the frequencies 7, 15 and 4. Write down the coordinates of the points of a frequency polygon. | (5, 7); (15, 15); (25, 4)
+C | (Higher) Work out the frequency density for each class. (a) 0 < t ≤ 5, frequency 12. (b) 5 < t ≤ 20, frequency 27. | (a) 2.4; (b) 1.8
+W | A histogram with equal class widths has the frequencies 2, 5, 11, 18 and 9. Write down the total frequency and describe the skew. | 45; Negative skew
+## w-amber
+K | Two frequency polygons on the same axes show the marks of 60 boys and 60 girls. The boys' polygon has its peak at 45 marks and goes from 15 to 95. The girls' polygon has its peak at 65 marks and goes from 35 to 85. Compare the marks. | The girls did better on average, as their peak is at a higher mark; The boys' marks are more spread out, or the girls' marks are more consistent
+C | (Higher) In a histogram, the bar for 0–15 minutes has a frequency density of 0.8 and the one for 15–25 minutes has 2.6. Work out how many more people are in the second class. | 15 × 0.8 = 12; 10 × 2.6 = 26; 14 more
+X | (Higher) Classes are 0–10, 10–20 and 20–50. A student draws a bar chart with the frequencies 8, 14 and 15 and says "20–50 is the most common class". Explain why this is misleading. | The last class is three times as wide; Its density is only 0.5 against 1.4 for 10–20, so values between 10 and 20 are more common
+C | (Higher) Class 20 < h ≤ 24 has 18 plants and is drawn 9 cm high. Work out the height of the bar for the class 24 < h ≤ 34 with 25 plants. | 18 ÷ 4 = 4.5, drawn as 9 cm, so 2 cm for a density of 1; 25 ÷ 10 = 2.5; 5 cm
+## w-red
+C | (Higher) A histogram shows the times of 120 runners. Densities: 20–30 min 1.2; 30–35 min 5.6; 35–40 min 7.2; 40–60 min 2.2. Check the total and estimate how many runners needed more than 50 minutes and the percentage who needed less than 35 minutes. | 12, 28, 36 and 44; Total 120; 50–60 minutes: 10 × 2.2 = 22; 12 + 28 = 40; 40 ÷ 120 × 100 = 33.3%
+C | (Higher) The table shows the distance, d km, that 100 people travel to work: 0 < d ≤ 5: 30; 5 < d ≤ 10: 26; 10 < d ≤ 20: 24; 20 < d ≤ 40: 20. Work out the frequency densities, describe the skew of the histogram and estimate the median distance. | 6 and 5.2; 2.4 and 1; Positive skew, as there's a long tail to the right; The median is the 50th value, in the class 5 to 10; 5 + 20 ÷ 26 × 5; 8.8 km
+## practice
+W | Write down the midpoints of the classes 0 < x ≤ 6, 6 < x ≤ 12 and 12 < x ≤ 20. | 3; 9; 16
+C | A histogram with equal class widths has the frequencies 6, 14, 17, 8 and 5. Work out the percentage of values in the modal class. | Total 50; 34%
+C | (Higher) Work out the frequency of a class from 12 to 18 with a frequency density of 3.5. | 6 × 3.5; 21
+C | (Higher) A class from 50 to 75 has a frequency of 40. Work out its frequency density. | 40 ÷ 25; 1.6
+X | Explain why a frequency polygon is better than two histograms for comparing the marks of two classes. | Both can be drawn on the same axes; Bars would cover each other
+W | Masses are measured to the nearest gram. Write down the class boundaries of the class 50–59 g. | 49.5 g; 59.5 g
+X | (Higher) Explain what the area of a bar in a histogram stands for. | The frequency, or it's proportional to the frequency; Because area = density × width
+C | (Higher) The bar for 0–4 hours has a frequency density of 5.5, and the bar for 4–12 hours has 2.25. Work out the total number of people. | 22 and 18; 40
+C | (Higher) A histogram has a bar from 100 to 120 with a density of 2.5. Estimate how many values are above 112. | 8 × 2.5; 20
+X | (Higher) Give one reason why the estimate of the number of values above 112 in a class from 100 to 120 may be wrong. | It assumes that the values are spread evenly; But most of them may be near one end of the class
+W | Describe the shape of a histogram with the frequencies 21, 15, 8, 4 and 1 and equal classes. | Positive skew; Most values are low, and there are few high ones
+C | A frequency polygon has the points (10, 4), (30, 11), (50, 7) and (70, 3). Write down the class width and the class with the most values. | 20; 20 to 40
+X | A student draws the points of a frequency polygon at the upper end of each class. Explain what is wrong and its effect. | They should be at the midpoints; The whole polygon is too far to the right, so the values look too large
+C | (Higher) In a histogram, 1 cm² stands for 4 people. A bar is 2.5 cm wide and 3.2 cm high. Work out how many people it stands for. | 8 cm²; 32
+K | Two frequency polygons show the ages of visitors to two cinemas on a Friday. Cinema A has a peak at 20 years. Cinema B has two peaks, at 10 and 40 years. Suggest what kind of films were shown. | A: films for young adults; B: a family film, with children and their parents
+C | (Higher) The class widths are 5, 10 and 25, and the frequency densities are 3, 2.8 and 0.4. Work out which class has the most values. | 15, 28 and 10; The second class
+X | A bar chart shows ages in the classes 0–9, 10–19 and 20–59. Explain why the last bar may be misleading. | The class is four times as wide; So more people are in it, even if they aren't more common
+C | (Higher) A bar of width 1.5 cm and height 6 cm stands for 45 people. Another bar is 4 cm wide and 2 cm high. Work out how many people this is. | 9 cm² = 45, so 5 people for each cm²; 8 cm²; 40
+W | Give one advantage and one disadvantage of using only four wide classes for 500 values. | Quick and clear; Details of the shape are lost
+C | (Higher) Bars: 0–10 with density 0.6; 10–15 with 3.2; 15–20 with 2.4; 20–40 with 0.8. Work out the percentage of values below 15. | 6, 16, 12 and 16, total 50; 22 are below 15; 44%
+X | (Higher) A newspaper draws a histogram of incomes with "number of people" on the vertical axis, although the class "£50,000 to £200,000" is very wide. Explain what readers will wrongly believe. | The large bar covers a large area; So it looks as if there were many more rich people than there really are
+## cards
+When do you use a histogram? ~~ For grouped continuous data.
+What is the difference between a histogram and a bar chart? ~~ A histogram has no gaps, a continuous scale, and the area shows the frequency.
+How do you draw a frequency polygon? ~~ Plot the frequencies at the midpoints of the classes and join them with straight lines.
+What is the formula for frequency density? (Higher) ~~ Frequency density = frequency ÷ class width.
+How do you get the frequency from a histogram? (Higher) ~~ Frequency = frequency density × class width, which is the area.
+When may the vertical axis be labelled "frequency"? ~~ Only when all classes have the same width.
+How do you find part of a bar's frequency? (Higher) ~~ Multiply the density by the width of the part. You assume that values are spread evenly.
+What are the class boundaries of "10–19 cm", measured to the nearest cm? ~~ 9.5 cm and 19.5 cm.
+What do frequency polygons do well? ~~ They compare two or more distributions on the same axes.
+What do two peaks in a histogram suggest? ~~ The data may come from two different groups.
+Why is it wrong to plot frequencies when the classes have different widths? (Higher) ~~ Wide classes look more important than they are.
+How do you find the midpoint of a class? ~~ Add the two boundaries and divide by 2.
+What does a tail on the right of a histogram mean? ~~ Positive skew: most values are low, with a few high ones.
+What does the modal class mean? ~~ The class with the highest frequency (or the highest frequency density if the widths differ).

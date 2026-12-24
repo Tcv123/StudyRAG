@@ -1,0 +1,101 @@
+# Spearman's rank and Pearson's correlation coefficient (a e)
+## green
+Between which two numbers does a correlation coefficient always lie? | −1 and 1 | 0 and 1 | 0 and 100 | −10 and 10
+What does a correlation coefficient of 1 mean? | Perfect positive correlation | No correlation at all | Perfect negative correlation | Weak positive correlation
+What does a correlation coefficient of −1 mean? | Perfect negative correlation | No correlation at all | Perfect positive correlation | Weak negative correlation
+What does a correlation coefficient close to 0 mean? | Little or no correlation | Strong correlation | Perfect correlation | A mistake in the data
+What does a coefficient of 0.92 show? | Strong positive correlation | Weak positive correlation | Strong negative correlation | No correlation
+What does a coefficient of −0.25 show? | Weak negative correlation | Strong negative correlation | Weak positive correlation | Perfect negative correlation
+What does Spearman's coefficient use? | The ranks of the values | The totals of the values | The means of the values | The squares of the values
+What does it mean to "rank" data? | To number the values in order of size | To add up all the values in the list | To put the values into equal classes | To find out how often a value occurs
+Which value shows the strongest correlation? | −0.95 | 0.80 | 0.10 | −0.40
+A student gets a coefficient of 1.4. What does this mean? | There's a mistake in the calculation | The correlation is extremely strong | The correlation is only quite weak | The two variables are measured in cm
+What does d stand for in Spearman's formula? (Higher) | The difference between the ranks | The number of pairs | The degree of accuracy | The distance from the mean
+What does n stand for in Spearman's formula? (Higher) | The number of pairs | The number of ranks that differ | The largest of the values | The sum of the ranks
+Two judges put all the skaters in exactly the same order. What is Spearman's coefficient? | 1 | 0 | −1 | 100
+Two judges put the skaters in exactly the opposite order. What is Spearman's coefficient? | −1 | 1 | 0 | −100
+What does Pearson's coefficient (PMCC) measure? (Higher) | How close the points are to a straight line | How well the ranks of two lists agree | How steep the line of best fit is | How far apart the two means are
+Which coefficient would suit two judges' orders in a dance contest? | Spearman's | Pearson's | The chain-base index | The skewness
+Which letter is used for Pearson's coefficient? (Higher) | r | b | σ | z
+A coefficient for exercise and pulse is −0.88. What does it show? | The more exercise, the lower the pulse tends to be | The more exercise, the higher the pulse tends to be | Exercise and pulse have nothing to do with each other | Exercise is certain to make everybody's pulse drop
+Does a coefficient of 0.95 prove that one variable causes the other? | No, it shows only a strong relationship | Yes, because it's very close to one | Yes, because the value is positive | No, because it isn't above one
+Which coefficient shows no correlation? | 0.02 | 0.98 | −0.97 | −1
+## amber
+Σd² = 10 and n = 5. What is Spearman's coefficient? (Higher) | 0.5 | 0.4 | 0.92 | −0.5
+Σd² = 4 and n = 6. What is Spearman's coefficient, to 2 decimal places? (Higher) | 0.89 | 0.11 | 0.33 | 0.98
+Two equal values share the ranks 3 and 4. Which rank does each get? (Higher) | 3.5 | 3 | 4 | 7
+Three equal values share the ranks 5, 6 and 7. Which rank does each get? (Higher) | 6 | 5 | 7 | 5.5
+What should Σd always be, which is a useful check? (Higher) | 0 | 1 | n | 100
+Two students compute 0.7 and −0.8. Who found the stronger correlation? | The one with −0.8 | The one with 0.7 | Both are equally strong | It can't be compared
+Two judges' coefficient is 0.12. What does this tell you? | The judges hardly agree | The judges agree almost completely | The judges have opposite opinions | One of the judges must have cheated
+Points lie exactly on a curve that always rises. What are the coefficients? (Higher) | Spearman's is 1, and Pearson's is less than 1 | Pearson's is 1, and Spearman's is less than 1 | Both of the coefficients are exactly 1 | Both of the coefficients are close to 0
+Why might you choose Spearman's rather than Pearson's coefficient? (Higher) | The relationship isn't linear, or you have only ranks | The relationship is linear, and you know all the values | You want to find the equation of the line of best fit | You want to show that one variable causes the other
+One extreme point is in the data. Which coefficient does it affect more? (Higher) | Pearson's, as it uses the actual values | Spearman's, as it uses the ranks only | Both of them are affected equally | Neither of them is affected at all
+What happens to Spearman's coefficient if both lists are ranked from smallest to largest instead of largest to smallest? | Nothing changes | The sign changes | It becomes 0 | It's doubled
+What happens if one list is ranked from largest to smallest, and the other from smallest to largest? | The sign is wrong | Nothing changes | The result is above 1 | The result is always 0
+Ranks by judge A: 1, 2, 3, 4. Ranks by judge B: 2, 1, 4, 3. What is Σd²? (Higher) | 4 | 0 | 8 | 2
+Coefficient for age and price of cars: −0.93. For mileage and price: −0.61. What follows? | Age is more closely related to price than mileage | Mileage is more closely related to price than age | Neither age nor mileage has a link with the price | Older cars cost more than cars with a high mileage
+Pearson's r is 0.98 for height in cm and mass in kg. What is it for height in m and mass in g? (Higher) | 0.98 | 9.8 | 0.098 | It can't be known
+The coefficient for two variables is 0.03, but the points form a clear U-shape. What follows? (Higher) | There's a relationship, but it isn't linear | There's no relationship of any kind | The coefficient has been worked out wrongly | There's a strong positive correlation
+A teacher finds r = 0.9 for five students. Why should she be careful? | The sample is very small | The value is too close to one | The value should be negative | The marks have to be ranked first
+Which scatter diagram fits Spearman's coefficient of −1? | The points always go down from left to right | The points always go up from left to right | The points form a circle around the middle | The points lie on a horizontal straight line
+What is n(n² − 1) for n = 8? (Higher) | 504 | 512 | 63 | 448
+For which description would a coefficient of 0.55 fit best? | Moderate positive correlation | Perfect positive correlation | Strong negative correlation | No correlation at all
+## red
+For n = 7, Spearman's coefficient is 0.75. What was Σd²? (Higher) | 14 | 42 | 84 | 7
+Ranks x: 1, 2, 3, 4, 5. Ranks y: 5, 4, 3, 2, 1. What is Σd²? (Higher) | 40 | 20 | 0 | 12
+Σd² = 90 and n = 8. What does Spearman's coefficient show? (Higher) | −0.07, so almost no agreement | 0.93, so very strong agreement | −0.93, so almost opposite orders | 0.07, so perfect agreement
+Spearman's is 0.96, and Pearson's is 0.71 for the same data. What is likely? (Higher) | The points rise steadily but along a curve | The points lie nearly on a straight line | The points show no kind of relationship | The ranks have been given in the wrong order
+Two judges' ranks give a coefficient of −0.9. What is the best explanation? | They may value very different things, or one ranked the wrong way round | They agree almost completely about the order of all the competitors | They've both given their marks without looking at the competitors | They've both given the same number of points to every competitor
+A student ranks values with two equal numbers in 2nd place as 1, 2, 2, 3. What should the ranks be? (Higher) | 1, 2.5, 2.5, 4 | 1, 2, 2, 4 | 1, 2, 3, 4 | 1, 2.5, 2.5, 3
+A student writes: "r = −0.2 is a stronger correlation than r = −0.7, because −0.2 is larger." What's right? | −0.7 is stronger, because it's further from 0 | −0.2 is stronger, because it's closer to 0 | Both are equally weak, as both are negative | They can't be compared, as both are negative
+Which question can only Spearman's coefficient answer? (Higher) | Do two food critics agree about their order of ten cafés? | Is there a linear link between height and arm length? | How much does the price fall for each year of age? | Is the average mark of the girls higher than the boys'?
+For which data would Pearson's coefficient be misleading? (Higher) | A cloud of points without a pattern and one far away in the corner | Many points that lie close to a straight line with a steep gradient | Many points that lie close to a straight line with a small gradient | Forty points measured in metres and in kilograms with no outliers
+A coefficient of 0.4 changes to 0.85 when the data for adults and children are looked at separately. What does this suggest? | The two groups follow different patterns | The first of the two values must be a mistake | The adults' and children's data are identical | Correlation always rises with a larger sample
+## w-green
+X | Spearman's rank correlation coefficient for the prices and customer ratings of ten kettles is 0.15. Interpret this value. | There's a very weak positive correlation; So dearer kettles don't get clearly better ratings
+W | Write down the values that a correlation coefficient can have, and say what −1 means. | From −1 to 1; −1 is perfect negative correlation
+C | (Higher) Work out the ranks of 23, 31, 31, 18 and 40, with 1 for the largest value. | 40 is 1, and 18 is 5; Both 31s get 2.5; 23 gets 4
+X | (Higher) Explain the difference between Spearman's and Pearson's correlation coefficients. | Spearman's uses ranks and shows whether two orders agree; Pearson's uses the actual values and shows how close the points are to a straight line
+## w-amber
+C | (Higher) Two judges rank six cakes A to F. Judge 1: 1, 2, 3, 4, 5, 6. Judge 2: 2, 1, 3, 6, 4, 5. Work out Spearman's rank correlation coefficient. | d: 1, 1, 0, 2, 1, 1; Σd² = 8; 1 − 6 × 8 ÷ (6 × 35); 0.771
+C | (Higher) For eight towns, the ranks for rainfall and for umbrella sales give Σd² = 14. Work out Spearman's coefficient and interpret it. | 1 − 84 ÷ 504; 0.833; Strong positive correlation: towns with more rain tend to have higher umbrella sales
+K | For Year 11 students, Spearman's coefficient is 0.87 between maths and physics marks and 0.21 between maths and art marks. Compare the two results in context. | Both are positive; Maths and physics are strongly related: good mathematicians are usually good at physics; Maths and art marks are hardly related
+X | A newspaper reports a correlation coefficient of −0.9 between the number of books at home and children's screen time and writes, "Buying books cuts screen time." Evaluate this. | There's a strong negative correlation; But correlation doesn't prove causation; Another factor, such as the parents' attitudes, may affect both
+## w-red
+C | (Higher) The table shows the ages in years and the prices in £ of seven motorbikes. Ages: 1, 2, 3, 4, 6, 8, 10. Prices: 6,200, 5,400, 5,900, 4,100, 3,300, 3,500, 1,200. Work out Spearman's rank correlation coefficient, with rank 1 for the smallest value in both lists, and interpret it. | Age ranks 1 to 7; Price ranks 7, 5, 6, 4, 2, 3, 1; d: 6, 3, 3, 0, 3, 3, 6; Σd² = 108; 1 − 648 ÷ 336 = −0.929; Strong negative correlation: the older the motorbike, the lower its price
+K | (Higher) For the time in weeks and the number of bacteria in a culture, Spearman's coefficient is 1 and Pearson's is 0.78. For the time and the temperature in the room, Spearman's is 0.09 and Pearson's is 0.62, but one day had an extreme temperature. Explain all four values and what the scientist should do next. | Spearman's 1: the number of bacteria rises every time; Pearson's is lower, because the growth isn't linear but a curve; Spearman's 0.09: time and temperature hardly related; Pearson's 0.62 is caused by the extreme value; Check that value, and leave it out if it's a mistake; Work out Pearson's coefficient again or use Spearman's
+## practice
+W | Describe the correlation shown by a coefficient of −0.81. | Strong; Negative
+X | Explain why a coefficient of −1.2 must be wrong. | A coefficient lies between −1 and 1
+C | (Higher) n = 9 and Σd² = 36. Work out Spearman's coefficient. | 1 − 216 ÷ 720; 0.7
+C | (Higher) n = 10 and Σd² = 280. Work out Spearman's coefficient. | 1 − 1,680 ÷ 990; −0.697
+W | Put these coefficients in order from the weakest to the strongest correlation: 0.6, −0.9, 0.05, −0.3. | 0.05, −0.3; 0.6, −0.9
+C | (Higher) Rank these times with 1 for the fastest: 12.4 s, 11.9 s, 13.0 s, 12.4 s, 12.8 s. | 11.9 is 1; Both 12.4 get 2.5; 12.8 is 4 and 13.0 is 5
+C | (Higher) Judge 1: 1, 2, 3, 4, 5. Judge 2: 3, 1, 2, 5, 4. Work out Σd² and Spearman's coefficient. | 4 + 1 + 1 + 1 + 1 = 8; 1 − 48 ÷ 120 = 0.6
+X | Interpret a coefficient of 0.94 between the daily temperature and the number of visitors to a pool. | Strong positive correlation; The warmer it is, the more visitors come
+X | Two wine tasters have a coefficient of −0.05. Explain what this says about their opinions. | There's no correlation; The tasters don't agree, but they aren't opposite either
+X | (Higher) Explain why Spearman's coefficient is suitable for data such as "poor, fair, good, excellent". | The data can be put in order; But there are no numbers to use for Pearson's coefficient
+X | (Higher) All points lie on the line y = 4 − 2x. Write down Pearson's coefficient and explain it. | −1; All points lie exactly on a falling straight line
+W | (Higher) Write down two reasons for using Pearson's rather than Spearman's coefficient. | It uses the actual values, so no information is lost; It tests for a linear relationship
+X | A student ranked the heights from tallest to shortest and the masses from lightest to heaviest and got −0.9. Explain the mistake and what the correct result shows. | Both must be ranked in the same direction; It should be 0.9: taller people tend to be heavier
+C | (Higher) For n = 5, Spearman's coefficient is 0.9. Work out Σd². | 0.1 × 120 ÷ 6; 2
+C | (Higher) Six films are ranked by income and by critics. The differences are 0, −1, 1, 3, −2 and −1. Check the sum of the differences and work out the coefficient. | Sum 0; Σd² = 16; 1 − 96 ÷ 210 = 0.543
+X | A study of 6 people gives a coefficient of 0.8 and a study of 600 people 0.7. Explain which study is stronger evidence for a relationship. | The study with 600 people; In a small sample, a high value can easily occur by chance
+K | The coefficient between revision time and marks is 0.45 for boys and 0.82 for girls. Compare the groups. | Both are positive: more revision goes with higher marks; The relationship is much stronger for girls
+X | (Higher) One runner's time was typed as 125 s instead of 12.5 s. Explain how this affects the two coefficients. | Pearson's can change a lot, because it uses the value; Spearman's changes less, because the runner's rank can only become the last one
+W | Give one example each of two variables that could have a coefficient close to 0.9 and close to 0. | 0.9: height and arm length; 0: house number and height
+X | "The coefficient is 0.5, so half of the points are on the line." Explain why this is wrong. | The coefficient isn't a percentage of points; It shows how strong the relationship is, and 0.5 is moderate
+## cards
+What does the sign of a correlation coefficient tell you? ~~ Positive or negative correlation.
+What does the size of a correlation coefficient tell you? ~~ The strength. The closer to 1 or −1, the stronger.
+What is the formula for Spearman's coefficient? (Higher) ~~ 1 − 6Σd² ÷ (n(n² − 1)).
+How do you calculate Spearman's coefficient? (Higher) ~~ Rank both lists the same way, find d, square, add up and use the formula.
+How do you rank equal values? (Higher) ~~ Give each one the mean of the ranks they share.
+What does Pearson's coefficient measure? (Higher) ~~ How close the points are to a straight line.
+When is Spearman's better than Pearson's? (Higher) ~~ For ranks, curved relationships and data with outliers.
+What does it mean if Spearman's is 1 but Pearson's isn't? (Higher) ~~ The points always rise, but along a curve.
+How do you interpret a coefficient for full marks? ~~ Say strength and type, then what it means in context.
+What does a coefficient of 0 mean? ~~ No correlation (for Pearson's: no linear correlation).
+How can you check your differences d? (Higher) ~~ Σd must be 0.
+What does a coefficient of 0.9 not prove? ~~ Causation.

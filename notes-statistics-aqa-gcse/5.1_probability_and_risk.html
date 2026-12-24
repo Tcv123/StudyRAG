@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 5.1 — Probability and Risk</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>5.1 Probability and Risk</h1>
+<p class="spec-ref">AQA GCSE Statistics (8382) &mdash; Papers 1 and 2: Probability and estimation</p>
+
+<h2>What this topic covers</h2>
+
+<p>Will it rain tomorrow? Is this medicine safe? How much should car insurance cost? Nobody knows for sure, but <strong>probability</strong> lets you put a number on it. This topic covers the basics, and <strong>risk</strong>, which is typical of GCSE Statistics.</p>
+
+<h2>1. The probability scale</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 600 80" style="width:100%;max-width:600px;height:auto" role="img" aria-label="The probability scale" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<line x1="40" y1="35" x2="560" y2="35" stroke="#1f2937" stroke-width="2"/><line x1="40" y1="27" x2="40" y2="43" stroke="#1f2937" stroke-width="1.6"/><text x="40" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">0</text><text x="40" y="63" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Impossible</text><line x1="170" y1="27" x2="170" y2="43" stroke="#1f2937" stroke-width="1.6"/><text x="170" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">0.25</text><text x="170" y="63" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Unlikely</text><line x1="300" y1="27" x2="300" y2="43" stroke="#1f2937" stroke-width="1.6"/><text x="300" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">0.5</text><text x="300" y="63" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Evens</text><line x1="430" y1="27" x2="430" y2="43" stroke="#1f2937" stroke-width="1.6"/><text x="430" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">0.75</text><text x="430" y="63" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Likely</text><line x1="560" y1="27" x2="560" y2="43" stroke="#1f2937" stroke-width="1.6"/><text x="560" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#1f2937">1</text><text x="560" y="63" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Certain</text>
+</svg></div>
+
+<div class="definition">
+    A <strong>probability</strong> is a number from <strong>0</strong> (impossible) to <strong>1</strong> (certain).
+</div>
+
+<p>Write it as a <strong>fraction</strong>, a <strong>decimal</strong> or a <strong>percentage</strong>. "1 in 5" and "1 : 4" don't get the marks.</p>
+
+<p><strong>P(event) = number of outcomes you want ÷ number of all outcomes</strong>, if all outcomes are <strong>equally likely</strong>.</p>
+
+<p><em>A bag has 4 red, 7 blue and 9 white counters.</em></p>
+
+<div class="answer">
+    <p>P(red) = 4/20 = <strong>0.2</strong>. P(not white) = 11/20 = <strong>0.55</strong>.</p>
+</div>
+
+<h3>Adding up to 1</h3>
+
+<p>The probabilities of all possible outcomes add up to <strong>1</strong>. So:</p>
+
+<p><strong>P(not A) = 1 − P(A)</strong></p>
+
+<p>You can also write P(A′) for "not A".</p>
+
+<div class="definition">
+    Events are <strong>mutually exclusive</strong> if they <strong>can't</strong> happen at the same time. They're <strong>exhaustive</strong> if at least one of them <strong>must</strong> happen.
+</div>
+
+<p>"King" and "queen" are mutually exclusive for one card. "King" and "heart" aren't, because there's a king of hearts.</p>
+
+<h2>2. Sample spaces and two-way tables</h2>
+
+<div class="definition">
+    A <strong>sample space</strong> is a list or table of <strong>all</strong> possible outcomes.
+</div>
+
+<p><em>Two dice are thrown, and the scores are added up.</em></p>
+
+<table>
+    <tr><th>+</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+    <tr><td><strong>1</strong></td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td><strong>7</strong></td></tr>
+    <tr><td><strong>2</strong></td><td>3</td><td>4</td><td>5</td><td>6</td><td><strong>7</strong></td><td>8</td></tr>
+    <tr><td><strong>3</strong></td><td>4</td><td>5</td><td>6</td><td><strong>7</strong></td><td>8</td><td>9</td></tr>
+    <tr><td><strong>4</strong></td><td>5</td><td>6</td><td><strong>7</strong></td><td>8</td><td>9</td><td>10</td></tr>
+    <tr><td><strong>5</strong></td><td>6</td><td><strong>7</strong></td><td>8</td><td>9</td><td>10</td><td>11</td></tr>
+    <tr><td><strong>6</strong></td><td><strong>7</strong></td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+</table>
+
+<div class="answer">
+    <p>36 outcomes. P(total 7) = 6/36 = <strong>1/6</strong>. P(10 or more) = 6/36 = <strong>1/6</strong>.</p>
+</div>
+
+<p><em>Two-way table: 45 women, 27 of them passed a test. 35 men, 14 of them passed.</em></p>
+
+<div class="answer">
+    <p>P(a random person passed) = 41/80. P(a random <strong>man</strong> failed) = 21/<strong>35</strong> = 0.6.</p>
+</div>
+
+<div class="exam-tip">Look carefully at which <strong>group</strong> you choose from. "A random man" means that you divide by the number of men, not by 80.</div>
+
+<h2>3. Relative frequency</h2>
+
+<p>You can't work out from theory how a drawing pin will land. You have to <strong>try it out</strong>.</p>
+
+<div class="definition">
+    <strong>Relative frequency = number of times it happened ÷ number of trials</strong>
+</div>
+
+<p><em>A pin lands point up 132 times in 300 throws.</em></p>
+
+<div class="answer">
+    <p>132 ÷ 300 = <strong>0.44</strong>. This is an <strong>estimate</strong> of the probability.</p>
+</div>
+
+<p><strong>The more trials, the better the estimate.</strong> After 10 throws of a coin, 0.7 for heads is nothing unusual. After 10,000 throws, it would be.</p>
+
+<h2>4. Expected frequency</h2>
+
+<p><strong>Expected frequency = probability × number of trials</strong></p>
+
+<p><em>A fair dice is thrown 150 times. How many sixes do you expect?</em></p>
+
+<div class="answer">
+    <p>1/6 × 150 = <strong>25</strong>.</p>
+</div>
+
+<p>If there are really 45 sixes, the dice is probably <strong>biased</strong>: some scores are more likely than others. But a small difference, such as 27 instead of 25, is just <strong>chance</strong>.</p>
+
+<p><em>A game costs £2. You win £10 with a total of 10 or more on two dice. What profit does the organiser expect from 540 games?</em></p>
+
+<div class="answer">
+    <p>Winners: 1/6 × 540 = 90. Income: £1,080. Prizes: £900. Profit: <strong>£180</strong>.</p>
+</div>
+
+<h2>5. Risk</h2>
+
+<p><strong>Risk</strong> is the probability that something <strong>bad</strong> happens. Doctors and insurance companies work with it every day.</p>
+
+<div class="definition">
+    <strong>Absolute risk = number of people affected ÷ number of people in the group</strong>
+</div>
+
+<div class="definition">
+    <strong>Relative risk = risk for one group ÷ risk for the other group</strong>
+</div>
+
+<p><em>24 of 300 people who ate at a restaurant fell ill, and 5 of 250 people who didn't.</em></p>
+
+<div class="answer">
+    <p>Absolute risks: 24 ÷ 300 = <strong>0.08</strong> and 5 ÷ 250 = <strong>0.02</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>Relative risk: 0.08 ÷ 0.02 = <strong>4</strong>. People who ate there were <strong>four times</strong> as likely to fall ill.</p>
+</div>
+
+<table>
+    <tr><th>Relative risk</th><th>Meaning</th></tr>
+    <tr><td><strong>More than 1</strong></td><td>The first group has a <strong>higher</strong> risk</td></tr>
+    <tr><td><strong>1</strong></td><td>The <strong>same</strong> risk</td></tr>
+    <tr><td><strong>Less than 1</strong></td><td>The first group has a <strong>lower</strong> risk. 0.7 means 30% lower</td></tr>
+</table>
+
+<h3>Headlines about risk</h3>
+
+<p><em>"Snack doubles your risk of illness!"</em> If the risk rises from 1 in 10,000 to 2 in 10,000, the relative risk is 2. But the absolute risk is <strong>still tiny</strong>. A fair report gives <strong>both</strong> numbers.</p>
+
+<h3>Insurance</h3>
+
+<p><em>The risk that a car is stolen is 0.005 a year. The company pays £8,000.</em></p>
+
+<div class="answer">
+    <p>Expected cost for each customer: 0.005 × 8,000 = <strong>£40</strong> a year. The company must charge more than this to cover its other costs and make a profit.</p>
+</div>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>Mia throws a dice 12 times and gets four sixes. She says that the dice is biased. Explain whether she's right. (2 marks)</em></p>
+
+<div class="answer">
+    <p>You'd expect two sixes, so four is more than expected. But 12 throws are far too few to be sure. She should throw it several hundred times.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Giving a probability <strong>above 1</strong>.</li>
+    <li>Believing that a coin "remembers": after five heads, P(tails) is still <strong>0.5</strong>.</li>
+    <li>Mixing up absolute and <strong>relative</strong> risk.</li>
+    <li>Expecting <strong>exactly</strong> the expected frequency.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you use a sample space and a two-way table?</li>
+    <li>Can you estimate a probability from trials?</li>
+    <li>Can you judge whether a dice is biased?</li>
+    <li>Can you work out and interpret absolute and relative risk?</li>
+</ul>
+
+</div>
+</body>
+</html>

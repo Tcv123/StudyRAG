@@ -7,6 +7,7 @@
  *   topics:  { id: [unit, name, paper line, tile text] }   the tile text can come from subs[unit]
  *   rows:    { code: { marks, command, ask, note | level } }   ask(a, b, c) gets the parts of the question split by " ~ "
  *            card(text, points) can turn a row into a flashcard, [question, answer].
+ *            marks: 'points' gives one mark for each point in the row.
  *            A code may end in a number (C3): that is the marks. level is a key of `levels`.
  *   call:    { X: 'words' }   what <<X>> becomes in the notes
  *
@@ -52,7 +53,7 @@ module.exports = (dir, S) => letter => {
     if (c.length !== 3 || !R) throw new Error(`${c.at || ''} bad row: ${c.join(' | ')}`);
     const parts = text.split(' ~ ');
     if (R.ask.length > parts.length) throw new Error(`${c.at || ''} needs ${R.ask.length} parts: ${text}`);
-    return { marks: String(num || R.marks), command: R.command, q: R.ask(...parts), points, note: R.note, level: R.level };
+    return { marks: String(num || (R.marks === 'points' ? points.split(/;\s+/).length : R.marks)), command: R.command, q: R.ask(...parts), points, note: R.note, level: R.level };
   };
   return {
     subject: S.subject, board: C.board, boardKey: C.boardKey || C.board, level: S.level, levelName: S.levelName, code: C.code,
@@ -61,7 +62,7 @@ module.exports = (dir, S) => letter => {
     practiceCount: S.practiceCount || 20, levels: C.levels, source, diagrams: S.diagrams || {}, passage: S.passage,
     paper: id => C.topics[id][2],
     written: c => { const r = row(c); return [r.marks, r.q, r.points, r.level || r.note]; },
-    practice: c => { const r = row(c); return [r.marks, r.command, r.q, r.level ? `${r.points} @@ ${r.level}` : `${r.points}; ${r.note}`]; },
+    practice: c => { const r = row(c); return [r.marks, r.command, r.q, r.level ? `${r.points} @@ ${r.level}` : r.note ? `${r.points}; ${r.note}` : r.points]; },
     noteSource: id => {
       const drop = [];
       const kept = fs.readFileSync(path.join(dir, 'notes', `${C.topics[id][0]}.md`), 'utf8').split('\n').filter(l => {

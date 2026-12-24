@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.2 — Measures of Spread</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.2 Measures of Spread</h1>
+<p class="spec-ref">Edexcel GCSE Statistics (1ST0) &mdash; Papers 1 and 2: Summarising data</p>
+
+<h2>What this topic covers</h2>
+
+<p>Two bus lines are both 5 minutes late <strong>on average</strong>. But one is always 5 minutes late, and the other is sometimes on time and sometimes 30 minutes late. An average alone isn't enough. You also need to know how much the values <strong>vary</strong>.</p>
+
+<h2>1. Range</h2>
+
+<div class="definition">
+    <strong>Range = largest value − smallest value</strong>
+</div>
+
+<p><em>6, 8, 11, 13, 14, 19, 27:</em> 27 − 6 = <strong>21</strong>.</p>
+
+<p>The range is easy to work out, but it uses only <strong>two</strong> values. In 2, 4, 5, 6, 48, it's 46, although four of the five values are close together.</p>
+
+<div class="exam-tip">The range is <strong>one</strong> number. Don't write "6 to 27".</div>
+
+<h2>2. Quartiles and the IQR</h2>
+
+<div class="definition">
+    The <strong>interquartile range (IQR)</strong> = upper quartile − lower quartile. It shows the spread of the <strong>middle 50%</strong>.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 560 150" style="width:100%;max-width:560px;height:auto" role="img" aria-label="Range and interquartile range on a box plot" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="72" y="64" text-anchor="end" font-size="12" font-weight="700" fill="#1f2937"></text><line x1="80" y1="60" x2="200" y2="60" stroke="#1f2937" stroke-width="1.6"/><line x1="376" y1="60" x2="520" y2="60" stroke="#1f2937" stroke-width="1.6"/><line x1="80" y1="52" x2="80" y2="68" stroke="#1f2937" stroke-width="1.6"/><line x1="520" y1="52" x2="520" y2="68" stroke="#1f2937" stroke-width="1.6"/><rect x="200" y="46" width="176" height="28" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1.5"/><line x1="280" y1="46" x2="280" y2="74" stroke="#7e22ce" stroke-width="3"/><line x1="200" y1="95" x2="376" y2="95" stroke="#b91c1c" stroke-width="2"/><text x="288" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">IQR: middle 50%</text><line x1="80" y1="24" x2="520" y2="24" stroke="#0e7490" stroke-width="2"/><text x="296" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#0e7490">Range: all the data</text><text x="80" y="138" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Lowest</text><text x="200" y="138" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">LQ</text><text x="280" y="138" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Median</text><text x="376" y="138" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">UQ</text><text x="520" y="138" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Highest</text>
+</svg></div>
+
+<p><em>6, 8, 11, 13, 14, 19, 27</em></p>
+
+<div class="answer">
+    <p>7 values. LQ: (7 + 1) ÷ 4 = 2nd value = 8. UQ: 6th value = 19. IQR = 19 − 8 = <strong>11</strong>.</p>
+</div>
+
+<p>If the position isn't a whole number, take the value <strong>between</strong> its two neighbours. For 9 values, the LQ is at position 2.5, halfway between the 2nd and 3rd values.</p>
+
+<h3>Percentiles</h3>
+
+<p><strong>Percentiles</strong> divide ordered data into <strong>100</strong> equal parts. The LQ is the 25th percentile, the median the 50th and the UQ the 75th.</p>
+
+<p><em>How many of 200 values lie between the 30th and 80th percentile?</em></p>
+
+<div class="answer">
+    <p>50% of 200 = <strong>100</strong>.</p>
+</div>
+
+<h3>Interpercentile and interdecile range (Higher)</h3>
+
+<p><strong>Interdecile range = 90th percentile − 10th percentile.</strong> It covers the middle <strong>80%</strong>. So it uses more data than the IQR, but it still ignores extreme values.</p>
+
+<p><em>150 values: the 15th is 31, and the 135th is 78.</em></p>
+
+<div class="answer">
+    <p>Interdecile range: 78 − 31 = <strong>47</strong>.</p>
+</div>
+
+<h2>3. Standard deviation (Higher)</h2>
+
+<div class="definition">
+    The <strong>standard deviation</strong> (SD, symbol <strong>σ</strong>) shows how far the values typically are from the <strong>mean</strong>.
+</div>
+
+<p>A <strong>small</strong> SD means that the values are close to the mean. If all values are the same, it's <strong>0</strong>.</p>
+
+<h3>Method 1: differences</h3>
+
+<p><strong>σ = √( Σ(x − x̄)² ÷ n )</strong></p>
+
+<p><em>4, 6, 8, 10, 12</em></p>
+
+<table>
+    <tr><th>x</th><th>x − x̄</th><th>(x − x̄)²</th></tr>
+    <tr><td>4</td><td>−4</td><td>16</td></tr>
+    <tr><td>6</td><td>−2</td><td>4</td></tr>
+    <tr><td>8</td><td>0</td><td>0</td></tr>
+    <tr><td>10</td><td>2</td><td>4</td></tr>
+    <tr><td>12</td><td>4</td><td>16</td></tr>
+    <tr><td><strong>Σ = 40</strong></td><td><strong>0</strong></td><td><strong>40</strong></td></tr>
+</table>
+
+<div class="answer">
+    <p>Mean: 40 ÷ 5 = 8. σ = √(40 ÷ 5) = √8 = <strong>2.83</strong>.</p>
+</div>
+
+<p>Why are the differences <strong>squared</strong>? Otherwise, the positive and negative ones would cancel out: their sum is always 0.</p>
+
+<h3>Method 2: the quick formula</h3>
+
+<p><strong>σ = √( Σx² ÷ n − x̄² )</strong></p>
+
+<p><em>20 students, Σx = 340, Σx² = 6,080</em></p>
+
+<div class="answer">
+    <p>Mean: 340 ÷ 20 = 17. σ = √(6,080 ÷ 20 − 17²) = √(304 − 289) = √15 = <strong>3.87</strong>.</p>
+</div>
+
+<p>In words: the <strong>mean of the squares minus the square of the mean</strong>.</p>
+
+<h3>From a table</h3>
+
+<p>For a frequency table, use <strong>Σfx²</strong> and <strong>Σfx</strong>. For grouped data, use <strong>midpoints</strong>, so the result is an estimate.</p>
+
+<p><em>Books read: 0–4 (10), 4–8 (14), 8–12 (12), 12–20 (4)</em></p>
+
+<div class="answer">
+    <p>Midpoints: 2, 6, 10, 16. Σfx = 288, so the mean is 288 ÷ 40 = 7.2. Σfx² = 2,768.</p>
+</div>
+
+<div class="answer">
+    <p>σ = √(2,768 ÷ 40 − 7.2²) = √17.36 = <strong>4.17</strong>.</p>
+</div>
+
+<div class="exam-tip">Both formulas are on the Higher formula sheet. Your calculator can also work out σ in <strong>statistics mode</strong>. Learn how to use it.</div>
+
+<h3>What the value tells you</h3>
+
+<p><em>The waiting times in a surgery have a mean of 20 minutes and a standard deviation of 12 minutes.</em></p>
+
+<div class="answer">
+    <p>Times typically differ from the mean by about 12 minutes. So waits of 8 or 32 minutes are nothing unusual. The unit of the standard deviation is the <strong>same</strong> as the unit of the data. In another surgery with a standard deviation of 3 minutes, patients would know much better how long they have to wait.</p>
+</div>
+
+<h2>4. Changing all the data</h2>
+
+<table>
+    <tr><th></th><th>Averages</th><th>Spread</th></tr>
+    <tr><td><strong>Add</strong> 10 to all values</td><td>Go <strong>up</strong> by 10</td><td><strong>Doesn't</strong> change</td></tr>
+    <tr><td><strong>Multiply</strong> all values by 3</td><td>× 3</td><td>× 3</td></tr>
+</table>
+
+<p><em>Temperatures have a mean of 20 °C and an SD of 5 °C. F = 1.8C + 32.</em></p>
+
+<div class="answer">
+    <p>Mean: 1.8 × 20 + 32 = 68 °F. SD: 1.8 × 5 = <strong>9 °F</strong>. The 32 doesn't affect the spread.</p>
+</div>
+
+<h2>5. Which measure should you choose?</h2>
+
+<table>
+    <tr><th>Measure</th><th>Strength</th><th>Weakness</th><th>Goes with</th></tr>
+    <tr><td><strong>Range</strong></td><td>Quick</td><td>Affected by one <strong>extreme</strong> value</td><td>Any average, small data sets</td></tr>
+    <tr><td><strong>IQR</strong></td><td><strong>Not</strong> affected by extreme values</td><td>Ignores <strong>half</strong> of the data</td><td><strong>Median</strong></td></tr>
+    <tr><td><strong>Standard deviation</strong></td><td>Uses <strong>all</strong> values</td><td>Affected by extreme values, takes longer</td><td><strong>Mean</strong></td></tr>
+</table>
+
+<p>Don't mix them: the <strong>mean</strong> and the <strong>IQR</strong> don't belong together.</p>
+
+<h2>6. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "compare" question.</p>
+
+<p><em>Batteries. Brand X: mean 24.5 hours, SD 0.8 hours. Brand Y: mean 25.1 hours, SD 4.6 hours. Compare them. Which would you buy for a smoke alarm? (3 marks)</em></p>
+
+<div class="answer">
+    <p>Brand Y lasts slightly longer on average. But Brand X is much more consistent, because its standard deviation is smaller: 0.8 against 4.6 hours. For a smoke alarm, I'd buy Brand X, because some batteries of Brand Y may run out very early.</p>
+</div>
+
+<h2>7. Common mistakes</h2>
+
+<ul>
+    <li>Saying "a larger range is <strong>better</strong>". The range says nothing about the level.</li>
+    <li>Forgetting the <strong>square root</strong> at the end.</li>
+    <li>Mixing up <strong>Σx²</strong> (square first, then add) and <strong>(Σx)²</strong>.</li>
+    <li>Writing "it's smaller" without saying what that <strong>means</strong>: more consistent.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you find the range and IQR of a list?</li>
+    <li>Can you work out the interdecile range?</li>
+    <li>Can you calculate the standard deviation in two ways?</li>
+    <li>Can you say what happens if all the values change?</li>
+    <li>Can you compare two sets of data in context?</li>
+</ul>
+
+</div>
+</body>
+</html>

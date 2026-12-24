@@ -1,0 +1,102 @@
+# Index numbers, RPI, CPI, GDP, weighted and chain-base index, rates (a e)
+## green
+What is the index number of the base year? | 100 | 0 | 1 | 10
+What does an index number show? | How a value has changed since a base year | How many people took part in a survey | How far a value is from the mean | How often a value occurs in the data
+A price index is 112. What has happened to the price since the base year? | It has gone up by 12% | It has gone up by 112% | It has gone down by 12% | It has gone up by £112
+A price index is 93. What has happened to the price since the base year? | It has gone down by 7% | It has gone up by 93% | It has gone down by 93% | It has gone up by 7%
+How do you work out a simple index number? | Value ÷ base value × 100 | Base value ÷ value × 100 | Value − base value | Value × base value ÷ 100
+A bike cost £200 in 2020 (base year) and £250 in 2026. What is the index for 2026? | 125 | 50 | 80 | 150
+What does "CPI" stand for? | Consumer Price Index | Common Product Index | Cost per Item | Consumer Profit Income
+What does "RPI" stand for? | Retail Price Index | Real Product Income | Regional Price Index | Rate per Item
+What does "GDP" measure? | The value of goods and services a country produces | The average price of the goods that families buy | The number of people who live and work in a country | The money that a country has borrowed from others
+What is "inflation"? | A general rise in prices | A fall in the population | A rise in one person's pay | A fall in all of the prices
+What does a crude birth rate give? | Births per 1,000 people in a year | Births per 100 women in a year | Total births in a country in a year | Births per day in one hospital
+A town of 20,000 people has 240 births in a year. What is the crude birth rate? | 12 per 1,000 | 240 per 1,000 | 1.2 per 1,000 | 83 per 1,000
+Why are rates per 1,000 used rather than total numbers? | To compare places with different populations | To make the numbers of people look smaller | To leave out the people who have moved away | To show the exact number of births or deaths
+Milk cost 80p in the base year, and now it costs 80p. What is the index? | 100 | 0 | 80 | 1
+Which index number means that a price has doubled? | 200 | 2 | 50 | 102
+What does "base year" mean? | The year with which the others are compared | The year in which prices were at their lowest | The first year in which a product was sold | The most recent year for which there are data
+How is unemployment usually given? | As a percentage of the workforce | As a number per million children | As an index with the base 1,000 | As a total number of companies
+The index for petrol fell from 120 to 114. What happened to the price? | It fell, but it's still above the base year | It fell, and it's now below the base year | It rose more slowly than in the base year | It stayed the same as in the base year
+Which goods are used for the CPI? | A typical "basket" of goods and services | Only food that's made in the UK | The ten most expensive goods | Goods that have the same price everywhere
+A town of 50,000 people had 450 deaths in a year. What is the crude death rate? | 9 per 1,000 | 4.5 per 1,000 | 90 per 1,000 | 111 per 1,000
+## amber
+A ticket's index is 135 with 2019 = 100. In 2019 it cost £24. What does it cost now? | £32.40 | £59.00 | £17.78 | £25.35
+A phone costs £340, and its index is 85. What did it cost in the base year? | £400 | £289 | £425 | £391
+An index rises from 120 to 126. What is the percentage increase? | 5% | 6% | 26% | 4.8%
+2024: £50, 2025: £55, 2026: £66. What is the chain-base index for 2026? (Higher) | 120 | 132 | 110 | 111
+What does a chain-base index compare a value with? (Higher) | The value of the year before | The value of a fixed base year | The mean of all the years | The highest value so far
+Food has the index 110 (weight 3) and travel 125 (weight 1). What is the weighted index? (Higher) | 113.75 | 117.5 | 121.25 | 235
+Why are the items in the CPI weighted? (Higher) | People spend more on some items than on others | Some items weigh more than others when they're sold | Some of the prices change only once in a year | The most expensive items have to be left out
+A country's CPI goes from 125 to 130. What is the rate of inflation? | 4% | 5% | 30% | 25%
+Pay rises by 3%, and the CPI rises by 5%. What happens to what people can buy? | They can buy less | They can buy more | They can buy the same | It can't be said without the base year
+A country's GDP falls for two quarters in a row. What is this called? | Recession | Inflation | Base period | Census
+What is the main difference between the RPI and the CPI? | The RPI includes housing costs such as mortgage interest | The RPI leaves out the food that people buy in shops | The CPI includes the prices of shares and gold | The CPI is worked out only once in every ten years
+Town A: 300 births, 25,000 people. Town B: 360 births, 36,000 people. Which has the higher birth rate? | Town A, with 12 per 1,000 | Town B, with 12 per 1,000 | Town B, with 10 per 1,000 | Both have the same rate
+Why may a seaside town have a high crude death rate? | Many older people have moved there | The town has too many young families | The rate counts deaths of tourists only | The population of the town is very large
+What is a "standard population" used for? (Higher) | To allow for different age structures | To find the average height of people | To choose a sample for a census | To set the base year of an index
+The chain-base indices are 105 and 110. By how much has the price risen in total over the two years? (Higher) | 15.5% | 15% | 115% | 7.5%
+The index of house prices is 140 in Town A and 120 in Town B (same base year). What can you say? | Prices have risen faster in Town A | Houses are more expensive in Town A | Houses are 20% cheaper in Town B | Prices in Town B have gone down
+Prices with base year 2015 have the index 90 in 2016 and 99 in 2017. What was the change from 2016 to 2017? | An increase of 10% | An increase of 9% | A decrease of 1% | An increase of 99%
+A town's crude birth rate is 11 per 1,000, and its population is 64,000. How many births were there? | 704 | 5,818 | 7,040 | 582
+An index with the base year 2010 is used in 2026. What's a disadvantage? | What people buy has changed a lot since then | An index can't be used for more than ten years | The index number has to be below 200 in all years | The base year can never be changed again later
+Weights: food 5, rent 12, clothes 3. What is the total by which you divide? (Higher) | 20 | 3 | 300 | 100
+## red
+Indices: materials 120 (weight 60), wages 105 (weight 30), energy 150 (weight 10). What is the weighted index? (Higher) | 118.5 | 125 | 121.5 | 119
+Chain-base indices are 104, 98 and 110. What's the overall index for the third year if the starting year is 100? (Higher) | About 112.1 | 112 | About 104.0 | 312
+The weighted index is 116. Food is 110 with the weight 2, and fuel has the weight 3. What is the index of fuel? (Higher) | 120 | 122 | 126 | 118
+Pay index: 115 in 2020 and 138 in 2026. Price index: 110 in 2020 and 143 in 2026. How has buying power changed? | It has fallen, as prices rose by 30% and pay by 20% | It has risen, as pay went up by 23 and is now higher | It has fallen, as prices rose by 33% and pay by 23% | It hasn't changed, as both of the indices have risen
+Town: under 60: 16,000 people, 32 deaths. 60 and over: 4,000 people, 128 deaths. What is the crude death rate? | 8 per 1,000 | 17 per 1,000 | 34 per 1,000 | 16 per 1,000
+Group rates: 2 per 1,000 (standard population 750) and 32 per 1,000 (standard population 250). What is the standardised rate? (Higher) | 9.5 per 1,000 | 17 per 1,000 | 34 per 1,000 | 24.5 per 1,000
+A resort has a crude death rate of 15 and a standardised rate of 9. For the country, both are 10. What follows? (Higher) | The resort has many old people, but it's healthy for its age | The resort is a much less healthy place than the rest of the country | The resort has many young people, who have a low death rate | The resort's crude rate must have been worked out incorrectly
+Prices: base year 2018 = 100, 2022 = 125. The base year is changed to 2022 = 100. What's the new index for 2018? | 80 | 75 | 125 | 120
+Inflation falls from 6% to 2%. What happens to prices? | They still rise, but more slowly | They fall by 4% in that year | They stay exactly the same | They fall back to the old level
+Why can one person's cost of living rise faster than the CPI? (Higher) | They may spend more on things whose prices rise fast | The CPI contains only the prices that have gone down | The CPI is worked out with the prices of the base year only | They may live in a town with a smaller population
+## w-green
+C | A cinema ticket cost £8 in 2018 and £10.40 in 2026. Work out the index number for 2026 with 2018 as the base year and explain what it means. | 10.40 ÷ 8 × 100 = 130; The price has gone up by 30% since 2018
+C | A town has 48,000 inhabitants. In one year, there were 528 births and 432 deaths. Work out the crude birth rate and the crude death rate. | 528 ÷ 48,000 × 1,000 = 11 per 1,000; 432 ÷ 48,000 × 1,000 = 9 per 1,000
+X | The price index of computers is 74, with 2015 as the base year. Explain what this means. | Prices are 26% lower; Compared with 2015
+W | Write down what the CPI measures and how often it's published. | The change in the prices of a basket of goods and services; Every month
+## w-amber
+C | (Higher) The price of a coffee was £2.50 in 2023, £2.80 in 2024 and £3.22 in 2025. Work out the chain-base index numbers for 2024 and 2025 and say in which year the price rose faster. | 2.80 ÷ 2.50 × 100 = 112; 3.22 ÷ 2.80 × 100 = 115; It rose faster in 2025
+C | (Higher) A baker uses flour (weight 5, index 118), butter (weight 3, index 130) and sugar (weight 2, index 95). Work out the weighted index and explain it. | 590 + 390 + 190 = 1,170; 1,170 ÷ 10 = 117; The cost of the ingredients has gone up by 17% overall
+C | A worker earned £24,000 when the CPI was 120. Now it's 132, and she earns £25,800. Work out whether her pay has kept up with prices. | Prices rose by 12 ÷ 120 = 10%; Pay needed: £26,400; Her pay rose by only 7.5%, so it hasn't kept up
+X | Town A has a crude death rate of 14 per 1,000, and Town B has 8 per 1,000. A newspaper says, "Town A is unhealthy." Explain why this may be wrong. | The crude rate doesn't take account of people's ages; Town A may have more old people; Standardised rates should be compared
+## w-red
+C | (Higher) The table shows two towns. Town A: aged 0–39: 10,000 people, 10 deaths; 40–64: 6,000 people, 30 deaths; 65 and over: 4,000 people, 160 deaths. The standard population is 500, 300 and 200 for the three groups. The standardised death rate of Town B is 12.4 per 1,000. Work out the crude and the standardised death rate of Town A and compare the towns. | Crude rate: 200 ÷ 20,000 × 1,000 = 10; Group rates 1, 5 and 40 per 1,000; 0.5 × 1 + 0.3 × 5 + 0.2 × 40; Standardised rate 10 per 1,000; Town A has a lower death rate than Town B when their ages are taken into account
+C | (Higher) A company's costs are wages (weight 50), rent (weight 30) and energy (weight 20). With 2022 = 100, the indices for 2026 are 112, 108 and 160. In 2022, its costs were £240,000. The manager says, "The three indices have a mean of 126.7, so our costs have gone up by about 27%." Correct the manager and estimate the costs in 2026. | The mean ignores the weights; 50 × 112 + 30 × 108 + 20 × 160 = 12,040; Weighted index 120.4; Costs have gone up by 20.4%; 240,000 × 1.204 = £288,960
+## practice
+C | A loaf cost £1.20 in the base year and £1.50 now. Work out the index. | 1.50 ÷ 1.20 × 100; 125
+C | A car cost £16,000 when it was new. Its index is now 45. Work out its value. | 16,000 × 0.45; £7,200
+C | A rent of £780 has the index 130. Work out the rent in the base year. | 780 ÷ 1.30; £600
+W | Write down what GDP stands for and what it measures. | Gross domestic product; The value of all goods and services produced in a country
+C | A village of 3,500 people had 42 births. Work out the crude birth rate. | 42 ÷ 3,500 × 1,000; 12 per 1,000
+C | The crude death rate in a city of 250,000 people is 8.4 per 1,000. Work out the number of deaths. | 8.4 × 250; 2,100
+C | An index rises from 150 to 162. Work out the percentage increase. | 12 ÷ 150 × 100; 8%
+X | Explain why an index is often easier to compare than prices. | Every item starts at 100; So you can see percentage changes at once, even for very different prices
+C | (Higher) The sales of a shop were 400, 460 and 437 in three years. Work out the chain-base index numbers for the second and third year. | 115; 95
+X | (Higher) A chain-base index is 103 in one year and 101 in the next. Explain what happened to the price. | It rose in both years; It rose by 3% and then by only 1%
+C | (Higher) Rent has the index 120 and the weight 7, and food has the index 110 and the weight 3. Work out the weighted index. | 840 + 330 = 1,170; 117
+X | (Higher) Explain why food has a larger weight than stamps in the CPI. | People spend much more of their money on food; So its price affects them more
+C | With 2020 = 100, the index of gas is 180 in 2023 and 153 in 2026. Work out the percentage change from 2023 to 2026. | −27 ÷ 180; A fall of 15%
+X | The RPI was 3.8%, and the CPI was 3.0% in the same month. Give a reason for the difference. | They use different baskets or formulas; The RPI includes mortgage interest payments
+C | Pay rises by 4% to £31,200. The CPI rises by 6%. Work out the old pay and the pay needed to keep up with prices. | £30,000; £31,800
+C | (Higher) Chain-base indices are 110 and 120. Work out the index of the last year with the first year as the base. | 1.10 × 1.20 × 100; 132
+C | (Higher) Death rates per 1,000 are 3 (young) and 30 (old). The standard population is 700 young and 300 old. Work out the standardised rate. | 0.7 × 3 + 0.3 × 30 = 2.1 + 9; 11.1 per 1,000
+X | Explain why the basket of goods for the CPI is changed every year. | People's buying habits change; New products appear, and others are no longer bought
+C | A country has 5.4 million births in a year and a crude birth rate of 13.5 per 1,000. Work out the population. | 5,400,000 ÷ 13.5 × 1,000; 400 million
+X | House prices in Leeds have the index 145 and in London 130 (2015 = 100). Kim says, "Houses are dearer in Leeds." Explain the mistake. | The index shows the change since 2015, not the price; Prices have risen faster in Leeds, but houses in London may still be dearer
+W | The unemployment rate falls from 5% to 4%. Write down what the rate measures and what the change means. | The percentage of the workforce without a job; A smaller share of people is looking for work
+## cards
+What is the formula for a simple index number? ~~ Value ÷ value in the base year × 100.
+What does an index below 100 mean? ~~ The value is lower than in the base year.
+What does the CPI measure? ~~ The change in the prices of a typical basket of goods and services. It's used for inflation.
+How does the RPI differ from the CPI? ~~ It includes housing costs such as mortgage interest.
+What is GDP? ~~ Gross domestic product: the value of all goods and services produced in a country.
+How do you work out a price from an index? ~~ Base price × index ÷ 100.
+What is a chain-base index? (Higher) ~~ Value ÷ value of the year before × 100.
+What is a weighted index? (Higher) ~~ Σ(index × weight) ÷ Σ weights.
+How do you work out a crude birth or death rate? ~~ Number of births or deaths ÷ total population × 1,000.
+What is a standardised rate? (Higher) ~~ A rate worked out for a standard population, so that places with different ages can be compared.
+How do you work out a standardised rate? (Higher) ~~ Σ(group rate × group's standard population) ÷ total standard population.
+How do you combine chain-base indices? (Higher) ~~ Multiply them as decimals: 1.05 × 1.10 = 1.155, so up 15.5%.

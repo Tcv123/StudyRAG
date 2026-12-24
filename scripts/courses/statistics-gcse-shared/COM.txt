@@ -1,0 +1,103 @@
+# Venn diagrams, tree diagrams, independent events, conditional probability (a e)
+## green
+What does a Venn diagram show? | How groups overlap | How data change over time | The order of the values | The spread of the data
+Where in a Venn diagram are the items that belong to both groups? | In the overlap | Outside the circles | In the left circle only | In the right circle only
+What does P(A ∩ B) mean? | The probability of A and B | The probability of A or B | The probability of not A | The probability of A given B
+What does P(A ∪ B) mean? | The probability of A or B or both | The probability of A and B together | The probability of neither A nor B | The probability of B given A
+What does "independent" mean for two events? | One doesn't affect the probability of the other | They can't both happen at the same time | One of them always makes the other one happen | They have exactly the same probability
+How do you find P(A and B) for independent events? | P(A) × P(B) | P(A) + P(B) | P(A) − P(B) | P(A) ÷ P(B)
+How do you find P(A or B) for mutually exclusive events? | P(A) + P(B) | P(A) × P(B) | P(A) − P(B) | 1 − P(A)
+What is the probability of two heads with two fair coins? | 1/4 | 1/2 | 1/3 | 1
+What do the probabilities on the branches from one point of a tree diagram add up to? | 1 | 0 | 2 | It depends on the events
+What do you do along the branches of a tree diagram? | Multiply | Add | Subtract | Divide
+P(A) = 0.5 and P(B) = 0.4, and the events are independent. What is P(A and B)? | 0.2 | 0.9 | 0.1 | 0.45
+What does "the probability of A given B" mean? | The probability of A if B has happened | The probability of A or B | The probability of A and B | The probability of A divided by 2
+A card is taken and not put back. What about the second card? | Its probabilities change | Its probabilities stay the same | It's always of a different colour | It can't be the same suit
+A bag has 3 red and 2 blue balls. A red one is taken and kept. What's the probability of red now? | 2/4 | 3/5 | 2/5 | 3/4
+Of 30 people, 12 have a cat, 10 a dog and 4 both. How many have only a cat? | 8 | 12 | 16 | 4
+Of 30 people, 12 have a cat, 10 a dog and 4 both. How many have neither? | 12 | 8 | 4 | 26
+Which events are independent? | Throwing a dice and tossing a coin | Taking two cards without putting any back | Rain and the number of umbrellas in use | A person's age and their height as a child
+P(rain) = 0.2 each day, and the days are independent. What's P(rain on both days)? | 0.04 | 0.4 | 0.2 | 0.1
+What is a "conditional probability"? | A probability when you know that something has happened | A probability that's always larger than one half | A probability that's found only by experiments | A probability for events that can never happen
+P(A) = 0.3 and P(B) = 0.5, and the events are mutually exclusive. What's P(A or B)? | 0.8 | 0.15 | 0.2 | 0.65
+## amber
+P(late) = 0.2 for each of two buses, independently. What's the probability that exactly one is late? | 0.32 | 0.16 | 0.04 | 0.36
+P(late) = 0.2 for each of two buses, independently. What's the probability that at least one is late? | 0.36 | 0.4 | 0.32 | 0.04
+What's the quickest way to find P(at least one six) in three throws? | 1 − P(no six) | 3 × P(six) | P(six)³ | 1 − P(three sixes)
+A bag has 5 red and 3 green sweets. Two are eaten. What's P(both red)? | 5/14 | 25/64 | 5/8 | 10/56
+In a class of 50, 30 drink tea, 27 coffee and 12 both. What's P(coffee, given tea)? | 12/30 | 12/50 | 27/50 | 12/27
+In a class of 50, 30 drink tea, 27 coffee and 12 both. What's P(tea or coffee)? | 45/50 | 57/50 | 12/50 | 33/50
+P(A) = 0.6, P(B) = 0.5 and P(A and B) = 0.2. What's P(A or B)? | 0.9 | 1.1 | 0.3 | 0.7
+P(A) = 0.4, P(B) = 0.5 and P(A and B) = 0.2. What can you say? | A and B are independent | A and B are mutually exclusive | A and B are exhaustive | A and B can't both happen
+P(A) = 0.4, P(B) = 0.5 and P(A and B) = 0.3. What can you say? | A and B aren't independent | A and B are independent | A and B are mutually exclusive | One of the values must be wrong
+Of 80 men, 20 wear glasses. Of 120 women, 48 do. What's P(glasses, given a woman)? | 0.4 | 0.24 | 0.34 | 0.71
+Of 80 men, 20 wear glasses. Of 120 women, 48 do. What's P(woman, given glasses)? | About 0.71 | 0.4 | 0.6 | 0.24
+P(A and B) = 0.12 and P(B) = 0.3. What's P(A given B)? | 0.4 | 0.036 | 0.42 | 0.18
+A tree diagram has 0.7 for "pass" in the first test. Of those who fail, 0.6 pass the second one. What's P(fail, then pass)? | 0.18 | 0.42 | 0.9 | 0.12
+P(pass) = 0.7 in the first test, and P(pass) = 0.6 in a second try. What's P(pass within two tries)? | 0.88 | 0.42 | 1.3 | 0.82
+Two cards are drawn from a pack of 52 without putting any back. What's P(two aces)? | 1/221 | 1/169 | 1/13 | 2/52
+What's the difference between P(A given B) and P(B given A)? | You divide by a different group | They're always equal to each other | They always add up to one | One is for women, one is for men
+A coin and a dice are thrown. What's P(heads and a number above 4)? | 1/6 | 5/6 | 1/3 | 1/4
+Can two events with probabilities above 0 be both independent and mutually exclusive? | No, as one then rules out the other | Yes, as both words mean the same thing | Yes, if the two probabilities are equal | No, as their sum would be above one
+In a three-circle Venn diagram, the middle region has 5 people. What do they belong to? | All three groups | None of the groups | Exactly two groups | Exactly one group
+Which formula is always true for two events? | P(A or B) = P(A) + P(B) − P(A and B) | P(A or B) = P(A) + P(B) | P(A or B) = P(A) × P(B) | P(A or B) = 1 − P(A and B)
+## red
+1% of people have a disease. A test is positive for 90% of the ill and 5% of the healthy. What's P(ill, given positive)? | About 0.15 | 0.90 | About 0.05 | 0.009
+P(A) = 0.5, P(A or B) = 0.7, and A and B are independent. What's P(B)? | 0.4 | 0.2 | 0.35 | 0.6
+A bag has 4 red and 6 blue balls. Two are taken without putting any back. What's P(different colours)? | 8/15 | 12/25 | 4/15 | 6/25
+P(late) = 0.1 on wet days and 0.04 on dry days. 30% of the days are wet. What's P(late)? | 0.058 | 0.07 | 0.14 | 0.03
+P(late) = 0.1 on wet days and 0.04 on dry days. 30% of the days are wet. A bus is late. What's P(it's a wet day)? | About 0.52 | 0.3 | 0.1 | 0.03
+How many times must you throw a fair dice so that P(at least one six) is more than 0.5? | 4 | 3 | 6 | 2
+100 students: 40 French, 35 German, 30 Spanish, 12 French and German, 10 French and Spanish, 8 German and Spanish, 3 all three. How many learn none? | 22 | 25 | 19 | 5
+In a survey, P(gym) = 0.3, P(healthy diet) = 0.4 and P(both) = 0.21. What does this suggest? | People at a gym are more likely to have a healthy diet | People at a gym are less likely to have a healthy diet | Going to a gym and a healthy diet are independent | Going to a gym and a healthy diet are mutually exclusive
+P(faulty) = 0.02 for each of three independent parts. A machine works only if all three do. What's P(it works)? | About 0.941 | 0.94 | 0.98 | About 0.999992
+P(B given A) = 0.7, P(B given not A) = 0.7. What follows? | A and B are independent | A and B are mutually exclusive | A is more likely than B | P(A) must be 0.7
+## w-green
+C | In a group of 40 students, 22 play football, 15 play tennis and 8 play both. Work out how many play neither and the probability that a random student plays only tennis. | 22 + 15 − 8 = 29, so 11 play neither; 7/40 = 0.175
+C | The probability that Zoe wins a game is 0.6. She plays two independent games. Work out the probability that she wins both and that she loses both. | 0.6 × 0.6 = 0.36; 0.4 × 0.4 = 0.16
+X | Explain the difference between independent and mutually exclusive events with an example of each. | Independent: one doesn't affect the other, e.g. two throws of a dice; Mutually exclusive: they can't both happen, e.g. a 2 and a 5 in one throw
+C | Of 60 people on a bus, 24 are students. Of these, 18 have a phone in their hand. Work out the probability that a randomly chosen student has a phone in their hand. | 18/24; 0.75
+## w-amber
+C | A box has 7 milk chocolates and 5 dark ones. Tom eats two at random. Work out the probability that both are milk and that he gets one of each kind. | 7/12 × 6/11 = 42/132 = 0.318; 7/12 × 5/11 + 5/12 × 7/11; 70/132 = 0.530
+C | A Venn diagram shows 120 people: 48 only read newspapers, 30 only listen to podcasts, 18 do both and the rest neither. Work out the probability of neither, and of "podcasts, given newspapers". | 24/120 = 0.2; 66 read newspapers; 18/66 = 0.273
+X | The table shows 200 customers. Of 90 under 30, 63 paid by phone. Of 110 aged 30 or over, 33 paid by phone. Decide whether paying by phone and age are independent. | P(phone, given under 30) = 0.7; P(phone, given 30 or over) = 0.3; They aren't equal, so the events aren't independent
+C | On her way to work, Ida passes two sets of traffic lights. The first is red with probability 0.4. If it's red, the second is red with probability 0.7, and otherwise with 0.2. Work out the probability that exactly one is red. | 0.4 × 0.3 = 0.12; 0.6 × 0.2 = 0.12; 0.24
+## w-red
+C | A factory has two machines. A makes 60% of the parts, and 3% of these are faulty. B makes 40%, and 8% of these are faulty. Work out the probability that a random part is faulty, and that a faulty part comes from B. The manager wants to replace B. In a day, 5,000 parts are made. Say how many faulty parts would be avoided if B were as good as A. | 0.6 × 0.03 = 0.018; 0.4 × 0.08 = 0.032; P(faulty) = 0.05; 0.032 ÷ 0.05 = 0.64; B now makes 160 faulty parts a day; It would be 60, so 100 a day would be avoided
+C | A medical test is used for 10,000 people. 2% have the illness. The test is positive for 95% of the ill people and for 4% of the healthy people. Work out the number of positive tests and the probability that a person with a positive test is ill. Explain what a doctor should tell a patient whose test is positive. | 200 ill people, 190 of them positive; 9,800 healthy people; 392 of them positive; 582 positive tests; 190 ÷ 582 = 0.326; Only about a third of those with a positive test are ill, so more tests are needed before anyone worries
+## practice
+C | P(A) = 0.7 and P(B) = 0.2. A and B are independent. Work out P(A and B). | 0.7 × 0.2; 0.14
+C | P(A) = 0.7, P(B) = 0.2 and P(A and B) = 0.14. Work out P(A or B). | 0.9 − 0.14; 0.76
+C | A dice is thrown three times. Work out the probability of no six. | (5/6)³; 0.579
+C | Work out the probability of at least one six in three throws, if P(no six) is 0.579. | 1 − 0.579; 0.421
+C | 25 people: 14 like jazz, 9 like rock, 5 like both. Work out how many like neither. | 14 + 9 − 5 = 18; 7
+C | A pack has 6 working and 2 flat batteries. Two are taken at random. Work out the probability that both work. | 6/8 × 5/7; 15/28 = 0.536
+X | Explain why the fractions change on the second branches of a tree diagram "without replacement". | There's one item fewer in total; And one fewer of the kind that was taken
+C | Of 150 people with a car, 45 have a garage. Work out P(garage, given a car). | 45 ÷ 150; 0.3
+C | P(A and B) = 0.18 and P(A) = 0.45. Work out P(B, given A). | 0.18 ÷ 0.45; 0.4
+X | P(A) = 0.3, P(B) = 0.6 and P(A and B) = 0.18. Explain whether A and B are independent. | 0.3 × 0.6 = 0.18; This equals P(A and B), so they are
+C | A student guesses three questions with four options each. Work out the probability that all three are right. | (1/4)³; 1/64 = 0.0156
+W | Draw up the regions of a Venn diagram with two circles A and B in words. | Only A, only B; Both A and B, neither
+C | Rain falls on 40% of days. Max cycles on 20% of the wet days and 90% of the dry days. Work out the probability that he cycles on a random day. | 0.4 × 0.2 + 0.6 × 0.9 = 0.08 + 0.54; 0.62
+C | Max cycles on 62% of all days. The probability of "wet and cycles" is 0.08. Work out the probability that it's wet, given that he cycles. | 0.08 ÷ 0.62; 0.129
+X | A gambler says, "Black has come up six times, so red is due." Explain why this is wrong. | The spins are independent; The probability of red is the same every time
+C | In a school of 800, 320 have school lunch, and 480 don't. 25% of those with school lunch and 40% of the others are vegetarian. Work out the probability that a random student is vegetarian. | 80 + 192 = 272; 0.34
+C | A two-way table: 36 of 60 adults and 18 of 40 children chose tea. Work out P(child, given tea). | 18 ÷ 54; 1/3
+C | 60 people: 25 have been to France, 20 to Spain, 15 to Italy, 8 to France and Spain, 6 to France and Italy, 5 to Spain and Italy, 2 to all three. Work out how many have been to none of them. | 25 + 20 + 15 − 8 − 6 − 5 + 2 = 43; 17
+X | A lawyer says, "The chance of an innocent person having this DNA is one in a million, so the chance that he's innocent is one in a million." Explain the mistake. | P(DNA fits, given innocent) isn't P(innocent, given DNA fits); In a large population, several innocent people could have the same DNA
+C | Two independent alarms work with the probabilities 0.9 and 0.95. Work out the probability that at least one works. | 1 − 0.1 × 0.05; 0.995
+## cards
+What is the rule for P(A and B) if A and B are independent? ~~ P(A) × P(B).
+What is the rule for P(A or B) if A and B are mutually exclusive? ~~ P(A) + P(B).
+What is the general addition law? (Higher) ~~ P(A ∪ B) = P(A) + P(B) − P(A ∩ B).
+What is P(A given B)? ~~ P(A and B) ÷ P(B). You look only at the cases in which B happened.
+How do you use a tree diagram? ~~ Multiply along the branches and add the results of different paths.
+How do you find P(at least one)? ~~ 1 − P(none).
+How can you test whether A and B are independent? ~~ Check whether P(A) × P(B) = P(A and B).
+What changes without replacement? ~~ The total and one of the numbers go down by 1, so the events aren't independent.
+In what order do you fill in a Venn diagram? ~~ Start with the overlap, then "only A" and "only B", and then "neither".
+What do ∩ and ∪ mean? ~~ ∩ is "and" (the overlap); ∪ is "or" (everything in A or B).
+What does independent mean? ~~ One event doesn't change the probability of the other.
+Which group do you divide by for "given that"? ~~ The group after the word "given".
+What do the branches from one point of a tree diagram add up to? ~~ 1.
+Why can P(ill given a positive test) be small? ~~ If few people are ill, even a small share of false positives outnumbers them.

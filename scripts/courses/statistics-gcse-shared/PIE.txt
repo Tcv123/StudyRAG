@@ -1,0 +1,102 @@
+# Pie charts, comparative pie charts, population pyramids, choropleth maps, Venn (a e)
+## green
+How many degrees are there in a full pie chart? | 360 | 100 | 180 | 90
+What does a pie chart show best? | Proportions of a whole | Changes over time | Exact values | Correlation
+A quarter of people chose "tea". What is the angle for tea? | 90° | 25° | 45° | 75°
+What is the formula for the angle of a sector? | Frequency ÷ total × 360 | Total ÷ frequency × 360 | Frequency × total ÷ 360 | Frequency ÷ 360 × total
+30 people are shown in a pie chart. How many degrees stand for one person? | 12° | 30° | 10° | 3°
+A sector has an angle of 180°. What fraction is this? | Half | A quarter | A third | Three quarters
+A sector of 72° stands for which percentage? | 20% | 72% | 25% | 36%
+What does a "population pyramid" show? | The age groups of males and females | The height of a country's mountains | The number of people in ancient Egypt | The income of rich and poor people
+Where are the youngest people in a population pyramid? | At the bottom | At the top | On the left | On the right
+What does a "choropleth map" use to show data? | Shading in different strengths | Bars of different heights | Circles of the same size | Lines that join places
+What does a darker area on a choropleth map usually mean? | A higher value | A lower value | A larger area | No data
+What do both a choropleth map and a pictogram need? | A key | An x-axis | A median | A compass
+A pie chart shows that 25% of 80 people walk to work. How many people walk? | 20 | 25 | 40 | 60
+What do you use to measure the angles of a pie chart? | A protractor | A calculator | A thermometer | A set square
+What is a disadvantage of a pie chart? | It doesn't show the total number unless it's written down | It can't show more than two categories in one chart | It has to be drawn with a line of best fit | It can be used only for continuous data
+What does the overlap of two circles in a Venn diagram show? | Members of both groups | Members of neither group | Members of only one group | All of the members
+The angles of three sectors are 100°, 140° and x. What is x? | 120° | 100° | 60° | 240°
+Which is a good use of a pie chart? | How a family spends its income | How a plant grows over six weeks | How height and mass are related | The median of a set of times
+In a population pyramid, which side usually shows males? | The left side | The right side | The top | The bottom
+Two pie charts with the same angles stand for 50 and 500 people. What is the same in both? | The proportions | The frequencies | The number of people | The totals
+## amber
+A pie chart shows 240 people. The angle for "bus" is 105°. How many people take the bus? | 70 | 105 | 84 | 35
+Frequencies are 14, 22, 18 and 6. What is the angle for 22? | 132° | 22° | 110° | 79.2°
+A sector of 48° stands for 16 students. How many students are there altogether? | 120 | 48 | 768 | 160
+In a population pyramid, the bars at the bottom are very wide and those at the top very narrow. What does this suggest? | A high birth rate and few old people | A low birth rate and many old people | Equal numbers of people of all ages | More men than women in every group
+A country's pyramid is widest at ages 50 to 69. What is likely to happen in 20 years? | There'll be many old people | There'll be many more babies | There'll be fewer pensioners | The population will be younger
+A choropleth map shows people per km². One region is shaded for "200 to 300". What do you know? | Its density is between 200 and 300, but not the exact value | Exactly 250 people live in each square kilometre of the region | Between 200 and 300 people live in the whole of the region | Every village in the region has exactly the same density
+What is a disadvantage of a choropleth map? | It hides differences within each region | It can't show which region has the highest value | It can be used only for the size of a region | It can't have more than two shades
+Pie A shows 60 girls and Pie B 90 boys. "Football" has 120° in both. How many more boys than girls chose football? | 10 | 30 | 0 | 50
+Two pie charts represent 100 and 400 people. The radius of the first is 3 cm. What is the radius of the second? (Higher) | 6 cm | 12 cm | 9 cm | 4.5 cm
+What must be in proportion to the frequencies in comparative pie charts? (Higher) | The areas | The radii | The angles | The diameters
+Pie A has a radius of 4 cm and stands for 80 people. Pie B has a radius of 6 cm. How many people does it stand for? (Higher) | 180 | 120 | 100 | 160
+In a Venn diagram, 18 people like only tea, 12 like both, 15 like only coffee and 5 like neither. How many like tea? | 30 | 18 | 12 | 45
+In a Venn diagram, 18 people like only tea, 12 like both, 15 like only coffee and 5 like neither. How many were asked? | 50 | 45 | 33 | 62
+40 students: 25 have a cat, 20 a dog, and 3 neither. How many have both? | 8 | 5 | 45 | 12
+A pyramid shows 12% of males and 8% of females aged 0–9. Can you say that there are more boys than girls? | Only if the percentages are of the same total | Yes, because 12% is always more than 8% | No, because pyramids never show young children | Yes, because boys are on the left side
+Which angle belongs to 35%? | 126° | 35° | 70° | 97.2°
+Why does a pie chart with 14 categories not work well? | The sectors are too small to compare | The angles add up to more than 360° | The total can't be larger than 14 | Each category needs its own circle
+A choropleth map uses classes of 0–10, 10–50 and 50–1,000. What is the problem? | The last class is so wide that very different regions look the same | The first class is so wide that all regions belong to it | A map can't have fewer than ten different classes of shading | Values of more than 100 can't be shown on a map of regions
+Which feature would show that women live longer in a population pyramid? | Longer bars for females in the oldest groups | Longer bars for males in the oldest groups | Equal bars for the youngest age groups | A narrow bar for females at the bottom
+A sector shows 27 of 72 people. What's its angle? | 135° | 27° | 97.2° | 37.5°
+## red
+Two comparative pie charts have radii of 5 cm and 6 cm. The first stands for £2,000. How much does the second stand for? (Higher) | £2,880 | £2,400 | £3,456 | £2,200
+A pie chart for 450 people has a radius of 3 cm. What radius is needed for 800 people? (Higher) | 4 cm | 5.3 cm | 9.5 cm | 3.5 cm
+In Town A, "car" has 150° in a pie chart of 600 people. In Town B, it has 120° in a pie chart of 900 people. Which statement is correct? | A higher proportion goes by car in A, but more people do so in B | A higher proportion and more people go by car in A | A higher proportion and more people go by car in B | A higher proportion goes by car in B, but more people do so in A
+The number of cars is shown as cubes. 8 times as many cars are to be shown. By what should the side of the cube be multiplied so that the volume is right? (Higher) | 2 | 8 | 4 | 2.83
+A country's pyramid has a dent at ages 30 to 34. Which is the most likely explanation? | Few babies were born 30 to 34 years ago | Many babies were born 30 to 34 years ago | People aged 30 to 34 refused to be counted | People aged 30 to 34 live longer than others
+A sector for "other" has 28°, and it stands for 21 people. "Tea" has 104°. How many people chose tea? | 78 | 104 | 97 | 83
+A choropleth map shows the number of doctors in each county. Why would doctors per 1,000 people be better? | Counties with more people naturally have more doctors | Counties with more people naturally have fewer doctors | Doctors can be counted only in groups of 1,000 people | The number of doctors is a qualitative variable
+Of 100 people, 60 read the paper, 55 watch the news and 20 do neither. What percentage of those who read the paper also watch the news? | About 58% | 35% | About 64% | 55%
+In a pie chart, frequencies of 7, 11 and 13 give angles that round to 81°, 128° and 151°. What should you check? | That the angles add up to 360° after rounding | That the angles add up to 31°, the total frequency | That each angle is a multiple of the frequency | That each of the angles is less than 90°
+The areas of two circles are in the ratio 9 : 25. What is the ratio of the radii? (Higher) | 3 : 5 | 9 : 25 | 81 : 625 | 4.5 : 12.5
+## w-green
+C | 60 people choose a drink: 25 tea, 20 coffee, 15 juice. Work out the angle for each in a pie chart. | 6° for each person; Tea 150°; Coffee 120°; Juice 90°
+C | A pie chart shows 180 students. The angle for "bike" is 40°. Work out how many students come by bike. | 40 ÷ 360 × 180; 20
+X | A population pyramid has a narrow base and a wide top. Describe what this tells you about the country. | Few young children, so a low birth rate; Many old people
+W | Write down two things you need in order to read a choropleth map. | A key with the shades; The classes or units, such as people per km²
+## w-amber
+C | (Higher) Shop A sold 500 items, and its pie chart has a radius of 4 cm. Shop B sold 1,280 items. Work out the radius of a comparative pie chart for Shop B. | Areas are in the ratio 1,280 ÷ 500 = 2.56; √2.56 = 1.6; 4 × 1.6 = 6.4 cm
+C | Of 90 tourists, 52 visited a museum, 47 visited the castle and 11 visited neither. Work out how many visited both and how many visited only the castle. | 90 − 11 = 79 visited at least one; 52 + 47 − 79 = 20 visited both; 47 − 20 = 27 visited only the castle
+K | A pie chart for School A (900 students) has 80° for "vegetarian". One for School B (400 students) has 135°. Compare the schools. | School B has the higher proportion of vegetarians; School A: 80 ÷ 360 × 900 = 200; School B: 150, so A has more vegetarians in number
+X | A choropleth map of unemployment has the classes "under 3%", "3% to 6%" and "over 6%". Region P is shaded "over 6%". A student says, "Everyone in Region P is poor." Give two reasons why this is wrong. | Most people there may still have a job, as the rate could be just over 6%; There may be large differences within the region
+## w-red
+K | The population pyramids of two countries show these percentages. Country X: 0–14 years 41%, 15–64 years 55%, 65+ years 4%. Country Y: 0–14 years 15%, 15–64 years 62%, 65+ years 23%. Compare the countries and explain what this means for their governments. | X has a much larger proportion of children; Y has a much larger proportion of older people; X probably has a high birth rate; Life expectancy is probably higher in Y; X needs more schools; Y needs more pensions and health care
+C | (Higher) Two towns are shown with comparative pie charts. Town A has 2,700 people and a radius of 4.5 cm. Town B has a radius of 6 cm. "Retired" has an angle of 60° in A and 75° in B. Work out how many more retired people live in Town B. | (6 ÷ 4.5)² = 1.778; Town B has 2,700 × 1.778 = 4,800 people; A: 60 ÷ 360 × 2,700 = 450; B: 75 ÷ 360 × 4,800 = 1,000; 550 more
+## practice
+C | A pie chart is drawn for 45 people. Work out the angle for a category with 17 people. | 360 ÷ 45 = 8° for each person; 136°
+C | A sector has an angle of 54°. Work out the percentage it represents. | 54 ÷ 360 × 100; 15%
+C | In a pie chart, 63° stands for 14 people. Work out the total number of people. | 14 × 360 ÷ 63; 80
+W | Write down one advantage and one disadvantage of a pie chart. | Shows proportions clearly; You can't read off exact numbers
+X | Two pie charts of the same size show how 50 teachers and 700 students travel to school. Explain why you can't compare the numbers of people directly. | The totals are different; So the same angle stands for different numbers of people
+W | A population pyramid shows 6% males and 9% females in the group 75+. Write down one conclusion and one possible reason. | There are more women than men in this group; Women live longer on average
+X | Explain why it's better to show "crimes per 1,000 people" than "number of crimes" on a choropleth map. | Regions have different populations; A rate makes the comparison fair
+C | In a Venn diagram of 70 people, 24 have only a laptop, 19 have only a tablet and 6 have neither. Work out how many have both. | 70 − 24 − 19 − 6; 21
+C | (Higher) Two pie charts have radii of 3 cm and 7.5 cm. Work out how many times as many people the larger one stands for. | (7.5 ÷ 3)²; 6.25
+C | (Higher) A pie chart for 320 people has a radius of 5 cm. Work out the number of people for a radius of 7 cm, to the nearest whole number. | 320 × (7 ÷ 5)²; 320 × 1.96; 627
+X | (Higher) A newspaper shows that sales have doubled by drawing a circle with twice the radius. Explain why this is misleading. | The area is four times as large; So sales look as if they'd grown fourfold
+C | Of 35 students, 19 learn French, 15 learn Spanish and 7 learn neither. Work out how many learn only French. | 28 learn at least one; 19 + 15 − 28 = 6 learn both; 13
+W | A choropleth map shows rainfall. The west is dark, and the east is light. Describe what the map shows. | More rain falls in the west; Rainfall decreases towards the east
+X | Give two reasons why a bar chart may be better than a pie chart for comparing five similar frequencies. | It's easier to compare heights than angles; Exact frequencies can be read off
+C | A family's budget of £2,400 is shown in a pie chart. Rent has 135° and food 81°. Work out how much more is spent on rent than on food. | Difference 54°; 54 ÷ 360 × 2,400; £360
+K | A country's pyramid had a wide base in 1960 and has a narrow base in 2020. Describe how the birth rate and the age of the population have changed. | The birth rate has fallen; The population is older on average
+C | A pie chart has the angles 95°, 110°, 87° and x. Work out x and the number of people it stands for if 720 people were asked. | x = 68°; 136 people
+X | On a map of 10 regions, 9 have the same shade. Explain how the choice of classes may have caused this and how to improve it. | The class is too wide; Use more or narrower classes
+C | A pyramid shows a population of 5 million. 7% are males aged 0–14 and 6.5% are females aged 0–14. Work out how many children aged 0–14 there are. | 13.5%; 675,000
+W | Describe how to draw a pie chart for frequencies 8, 12 and 20. | Total 40, so 9° each; Angles 72°, 108° and 180°; Label the sectors or add a key
+## cards
+How do you work out an angle in a pie chart? ~~ Frequency ÷ total × 360.
+How do you work out a frequency from an angle? ~~ Angle ÷ 360 × total.
+What does a pie chart show, and what doesn't it show? ~~ It shows proportions, but not the numbers unless the total is given.
+What does a wide base in a population pyramid mean? ~~ A high birth rate and many young people.
+What does a wide top in a population pyramid mean? ~~ Many old people and a high life expectancy.
+What is a choropleth map? ~~ A map with regions in different shades. Darker usually means a higher value.
+What is a weakness of choropleth maps? ~~ They hide differences within regions, and you can't see exact values.
+What is proportional to the totals in comparative pie charts? (Higher) ~~ The areas, not the radii.
+How do you find the second radius in comparative pie charts? (Higher) ~~ r₂ = r₁ × √(total 2 ÷ total 1).
+How do you find the overlap in a Venn diagram? ~~ Add both groups and subtract the number in at least one group.
+Why should choropleth maps show rates rather than totals? ~~ Regions have different populations, so totals aren't a fair comparison.
+By what does the area change if the radius is doubled? ~~ It becomes four times as large.
+What does the region outside the circles of a Venn diagram show? ~~ People or things that belong to neither group.

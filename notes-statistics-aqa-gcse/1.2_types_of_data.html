@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — AQA 1.2 — Types of Data</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.2 Types of Data</h1>
+<p class="spec-ref">AQA GCSE Statistics (8382) &mdash; Papers 1 and 2: Collecting data</p>
+
+<h2>What this topic covers</h2>
+
+<p>Eye colour, shoe size and height are all data, but you can't treat them in the same way. The <strong>type</strong> of data decides which diagram and which average you can use. This topic explains the types and the sources of data.</p>
+
+<h2>1. Types of data</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Types of data" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="st_typ" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Qualitative</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">words: eye colour,</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">favourite sport</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Discrete</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">exact values: goals,</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">shoe size</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Continuous</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">measured: height,</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">time, mass</text>
+</svg></div>
+
+<div class="definition">
+    <strong>Qualitative</strong> data are <strong>words</strong>. <strong>Quantitative</strong> data are <strong>numbers</strong>.
+</div>
+
+<div class="definition">
+    <strong>Discrete</strong> data can take only <strong>certain</strong> values. <strong>Continuous</strong> data can take <strong>any</strong> value in a range.
+</div>
+
+<p>A quick test: do you <strong>count</strong> it or <strong>measure</strong> it?</p>
+
+<table>
+    <tr><th></th><th>Discrete: count</th><th>Continuous: measure</th></tr>
+    <tr><td><strong>Examples</strong></td><td>Goals, pets, cars, dice scores</td><td>Height, mass, time, temperature</td></tr>
+    <tr><td><strong>Values between?</strong></td><td>No: 2.5 goals aren't possible</td><td>Yes: 1.734 m is possible</td></tr>
+</table>
+
+<div class="exam-tip">Shoe sizes such as 4½ are <strong>discrete</strong>, although they aren't whole numbers, because there's nothing between 4 and 4½. <strong>Age</strong> is continuous, even though we usually say "15".</div>
+
+<h3>More words you need</h3>
+
+<table>
+    <tr><th>Word</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><strong>Raw</strong> data</td><td>Not processed yet</td><td>A list of answers</td></tr>
+    <tr><td><strong>Categorical</strong></td><td>Sorted into groups that don't overlap</td><td>Car, bus, bike</td></tr>
+    <tr><td><strong>Ordinal</strong></td><td>Categories with an <strong>order</strong></td><td>Poor, good, excellent</td></tr>
+    <tr><td><strong>Bivariate</strong></td><td><strong>Two</strong> variables for each item</td><td>Height and mass of each student</td></tr>
+    <tr><td><strong>Multivariate</strong> (Higher)</td><td><strong>More than two</strong> variables for each item</td><td>Age, height, mass</td></tr>
+</table>
+
+<p>Bus route <strong>numbers</strong> are categorical. They're only names, and it makes no sense to add them up.</p>
+
+<h2>2. Explanatory and response variables</h2>
+
+<div class="definition">
+    The <strong>explanatory</strong> (or <strong>independent</strong>) variable is the one that may <strong>cause</strong> a change. The <strong>response</strong> (or <strong>dependent</strong>) variable is the one that's <strong>affected</strong>.
+</div>
+
+<p>On a graph, the explanatory variable goes on the <strong>x-axis</strong>, and the response variable goes on the <strong>y-axis</strong>.</p>
+
+<table>
+    <tr><th>Investigation</th><th>Explanatory</th><th>Response</th></tr>
+    <tr><td>Does water help plants grow?</td><td>Amount of <strong>water</strong></td><td><strong>Height</strong> of the plant</td></tr>
+    <tr><td>Does revision raise marks?</td><td><strong>Time</strong> spent revising</td><td><strong>Mark</strong></td></tr>
+    <tr><td>Does speed affect stopping?</td><td><strong>Speed</strong></td><td>Stopping <strong>distance</strong></td></tr>
+</table>
+
+<h2>3. Grouping data</h2>
+
+<p>With large sets of data, it helps to use <strong>class intervals</strong>.</p>
+
+<table>
+    <tr><th>Time, t minutes</th><th>Frequency</th></tr>
+    <tr><td>0 &lt; t ≤ 10</td><td>12</td></tr>
+    <tr><td>10 &lt; t ≤ 20</td><td>25</td></tr>
+    <tr><td>20 &lt; t ≤ 30</td><td>8</td></tr>
+</table>
+
+<p>A time of exactly <strong>10</strong> minutes goes into the <strong>first</strong> class, because of the sign ≤.</p>
+
+<p>Classes must not have <strong>gaps</strong> or <strong>overlaps</strong>. "0–10, 10–20" is wrong, because 10 fits into both. "0–5, 6–10" is fine for goals, but not for distances: where would 5.5 km go?</p>
+
+<table>
+    <tr><th>Advantages of grouping</th><th>Disadvantages</th></tr>
+    <tr><td>Easier to <strong>read</strong></td><td><strong>Exact</strong> values are lost</td></tr>
+    <tr><td><strong>Patterns</strong> can be seen</td><td>The mean can only be <strong>estimated</strong></td></tr>
+</table>
+
+<p>If the classes are too <strong>wide</strong>, the pattern disappears. If they're too <strong>narrow</strong>, the table is long, and many classes are nearly empty.</p>
+
+<p><strong>Merging</strong> categories has the same effect. If "walk" and "bike" become "active", the table is simpler, but you no longer know how many people cycle.</p>
+
+<h2>4. Primary and secondary data</h2>
+
+<div class="definition">
+    <strong>Primary</strong> data are collected by <strong>you</strong> for your own purpose. <strong>Secondary</strong> data have been collected by <strong>somebody else</strong>.
+</div>
+
+<table>
+    <tr><th></th><th>Primary</th><th>Secondary</th></tr>
+    <tr><td><strong>Sources</strong></td><td>Own survey, experiment, observation</td><td>Websites, newspapers, books, the census</td></tr>
+    <tr><td><strong>Advantages</strong></td><td><strong>Fits</strong> your question; you know how it was collected</td><td><strong>Quick</strong>, often cheap, large amounts, data from the past</td></tr>
+    <tr><td><strong>Disadvantages</strong></td><td>Takes <strong>time</strong> and money</td><td>May be <strong>out of date</strong>, biased or not exactly what you need</td></tr>
+</table>
+
+<h3>Can you trust secondary data?</h3>
+
+<p>Ask:</p>
+
+<ul>
+    <li><strong>Who</strong> collected them, and why? A gym that writes "94% of our members feel great!" wants new customers.</li>
+    <li><strong>When</strong> were they collected?</li>
+    <li><strong>How many</strong> people were asked, and how were they chosen?</li>
+    <li>Have the figures been <strong>rounded</strong>?</li>
+</ul>
+
+<p>Always say where secondary data come <strong>from</strong>. The Office for National Statistics is a reliable source for the UK.</p>
+
+<h2>5. Accuracy</h2>
+
+<p>If figures are rounded to the nearest thousand, they may not add up exactly to the total. This isn't a mistake. It's an effect of <strong>rounding</strong>.</p>
+
+<p><em>1,400 + 1,400 = 2,800. Rounded to the nearest thousand: 1,000 + 1,000, but the total is shown as 3,000.</em></p>
+
+<h2>6. Which source is best?</h2>
+
+<table>
+    <tr><th>You want to know</th><th>Best source</th><th>Why?</th></tr>
+    <tr><td>What students at your school think of lunch</td><td><strong>Primary</strong>: your own survey</td><td>Nobody else has these data</td></tr>
+    <tr><td>The UK's population in 1901</td><td><strong>Secondary</strong>: the census</td><td>You can't collect data from the past</td></tr>
+    <tr><td>Whether a coin is fair</td><td><strong>Primary</strong>: an experiment</td><td>Quick and free</td></tr>
+</table>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>The time, t seconds, that 60 students can hold their breath is grouped as 0–20, 20–40 and 40–60. Explain two problems with these classes. (2 marks)</em></p>
+
+<div class="answer">
+    <p>The classes overlap: a time of exactly 20 seconds fits into two of them. Also, there's no class for students who can hold their breath for more than 60 seconds.</p>
+</div>
+
+<p>Use the <strong>data</strong> from the question. "The classes are wrong" doesn't earn a mark.</p>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Calling data continuous because they contain a <strong>decimal</strong>. Think about counting or measuring.</li>
+    <li>Mixing up <strong>primary</strong> and secondary: data from a website are secondary, even if you look them up yourself.</li>
+    <li>Putting the response variable on the <strong>x-axis</strong>.</li>
+    <li>Writing "quantative". It's <strong>quantitative</strong>, from "quantity".</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you sort any variable into qualitative, discrete or continuous?</li>
+    <li>Can you explain ordinal, categorical and bivariate data?</li>
+    <li>Can you pick the explanatory and response variable?</li>
+    <li>Can you write class intervals without gaps or overlaps?</li>
+    <li>Can you give two advantages and two disadvantages of secondary data?</li>
+</ul>
+
+</div>
+</body>
+</html>

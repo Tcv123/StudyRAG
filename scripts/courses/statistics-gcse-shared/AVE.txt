@@ -1,0 +1,102 @@
+# Mean, median, mode, grouped mean, weighted mean, geometric mean (a e)
+## green
+What is the "mode"? | The value that occurs most often | The middle value in order | The total divided by the number of values | The largest minus the smallest value
+What is the "median"? | The middle value when the data are in order | The value that occurs most often | The total divided by the number of values | The largest value in the data
+How do you work out the mean? | Total of the values ÷ number of values | Largest value − smallest value | Number of values ÷ total of the values | The middle of the ordered values
+What is the mean of 4, 7, 7, 10? | 7 | 28 | 6 | 8
+What is the median of 9, 2, 5? | 5 | 2 | 9 | 16
+What is the mode of 3, 5, 5, 8, 9? | 5 | 6 | 8 | 3
+Which average can be used for colours? | Mode | Mean | Median | Geometric mean
+Which average is affected most by one very large value? | Mean | Median | Mode | None of them
+What must you do before you find the median? | Put the values in order | Add up the values | Multiply the values | Leave out equal values
+What is the median of 2, 6, 8, 12? | 7 | 6 | 8 | 28
+What can you say about the mode of 1, 2, 3, 4, 5? | There's no mode | It's 3 | It's 5 | It's 15
+What do you use for each class when you estimate a mean from grouped data? | The midpoint | The upper end | The lower end | The class width
+Why is a mean from grouped data only an estimate? | The exact values aren't known | The total isn't known | The classes have no midpoints | The frequencies are rounded
+The mean of 5 numbers is 6. What is their total? | 30 | 11 | 1.2 | 6
+What is the "modal class"? | The class with the highest frequency | The class in the middle | The class with the highest values | The first class
+What does Σ mean? | The sum of | The mean of | The square of | The number of
+What does x̄ stand for? | The mean of a sample | The sum of a sample | The largest value | The median
+Which average uses all of the values? | Mean | Median | Mode | None of them
+Which average would a shoe shop find most useful when ordering shoes? | Mode | Mean | Median | Range
+Every value in a data set goes up by 3. What happens to the mean? | It goes up by 3 | It stays the same | It's multiplied by 3 | It goes up by 1
+## amber
+Goals: 0 (3 matches), 1 (5), 2 (8), 3 (4). What is the mean? | 1.65 | 1.5 | 6 | 5
+The mean height of 4 boys is 170 cm and of 6 girls 160 cm. What is the mean height of all ten? | 164 cm | 165 cm | 166 cm | 330 cm
+The mean of 6 numbers is 12. A seventh number is added, and the mean becomes 13. What is the seventh number? | 19 | 13 | 1 | 25
+Salaries: £18,000, £19,000, £20,000, £21,000, £150,000. Which average is the most suitable? | The median, because of the very high salary | The mean, because it uses all of the salaries | The mode, because one salary is the highest | The mean, because it's lower than the median
+0 < t ≤ 10 (4), 10 < t ≤ 20 (10), 20 < t ≤ 30 (6). What is the estimated mean? | 16 | 15 | 20 | 10
+A mean of 8.4 for the number of letters in a word is given. Can a word have 8.4 letters? | No, but a mean doesn't have to be a possible value | No, so there must be a mistake in the calculation | Yes, because the number of letters is continuous | Yes, if the word is written in another language
+Each value is multiplied by 10. What happens to the median? | It's multiplied by 10 | It goes up by 10 | It stays the same | It's divided by 10
+The frequencies of the scores 1 to 6 are 2, 3, 5, 5, 6, 4. What is the median score? | 4 | 3.5 | 3 | 5
+A test has 40% for coursework and 60% for the exam. Sue has 80 and 65. What is her weighted mean? (Higher) | 71 | 72.5 | 74 | 145
+What is the geometric mean of 4 and 9? (Higher) | 6 | 6.5 | 36 | 13
+What is the geometric mean of 2, 4 and 27? (Higher) | 6 | 11 | 72 | 14.7
+Someone removes the highest value from a data set. What happens to the mean? | It goes down | It goes up | It stays the same | It becomes the median
+A class has a mean mark of 60 and a median of 68. What does this suggest? | A few very low marks pull the mean down | A few very high marks pull the mean up | All students have between 60 and 68 marks | More than half of the students are below 60
+Ages: 20, 22, 23, 25, 25, 29. What are the mean and median? | 24 and 24 | 24 and 23 | 24 and 25 | 25 and 24
+A company says: "Our average salary is £45,000." Most workers earn £22,000. Which average has it probably used? | The mean | The median | The mode | The lower quartile
+Which average is best for the T-shirt size that a shop should order most of? | The mode, as the sizes are categories | The mean, as it uses all of the sizes | The median, as the sizes are continuous | The geometric mean, as the sizes grow
+The mean of a, 7, 12 and 15 is 10. What is a? | 6 | 10 | 34 | 11
+Which class contains the median if the frequencies are 7, 12, 15, 6? | The third | The second | The first | The fourth
+In a weighted mean, a weight is twice as large as the others. What does this mean? (Higher) | The value counts twice as much as the others | The value is twice as large as the others | The value is left out of the calculation | The value is counted only half as much
+When is the geometric mean more suitable than the arithmetic mean? (Higher) | For average growth rates over several years | For the average height of a group of people | For the most common colour in a car park | For the middle value of an ordered list
+## red
+A price rises by 10% in one year and by 30% in the next. What is the average yearly increase? (Higher) | About 19.6% | 20% | 40% | About 17.3%
+A sum of money is multiplied by 1.2, 0.9 and 1.1 in three years. What is the average yearly multiplier? (Higher) | About 1.059 | About 1.067 | About 1.188 | About 1.022
+The mean of 20 values is 35. One value was wrongly entered as 81 instead of 18. What is the correct mean? | 31.85 | 32.00 | 35.63 | 38.15
+0 < x ≤ 10 (8), 10 < x ≤ 20 (15), 20 < x ≤ 40 (17). Estimate the median with linear interpolation. | 18 | 15 | 20 | 23
+A student needs an overall mark of 70%. Paper 1 (weight 45%) gave 62%. What must she get in Paper 2 (55%)? (Higher) | About 76.5% | 78% | About 73.3% | 70%
+Temperatures y = x ÷ 10 + 5 have been coded. The mean of y is 7.3. What is the mean of x? | 23 | 73 | 5.73 | 123
+A data set has the mode 4, the median 6 and the mean 9. A value of 30 is replaced by 12. Which of these must change? | The mean only | The median only | The mode only | All three of them
+A factory's mean daily output for 5 days is 420. For the first 3 days, it's 390. What is it for the last 2 days? | 465 | 450 | 435 | 480
+The mean of a grouped table was worked out with the upper ends of the classes instead of the midpoints. The class width is 10. What is the effect? | The estimate is 5 too high | The estimate is 5 too low | The estimate is 10 too high | There's no effect at all
+Why is the geometric mean of the yearly growth factors always at most as large as their arithmetic mean? (Higher) | Growth is multiplied, and a low factor pulls the result down more | Growth is added up, and the largest factor counts most of all | The geometric mean leaves out the highest of the factors | The arithmetic mean can be used only for negative factors
+## w-green
+C | Work out the mean, median and mode of 5, 8, 8, 11, 13, 15. | Mean 60 ÷ 6 = 10; Median (8 + 11) ÷ 2 = 9.5; Mode 8
+C | A dice is thrown 25 times: 1 (3), 2 (5), 3 (4), 4 (6), 5 (2), 6 (5). Work out the mean score. | 3 + 10 + 12 + 24 + 10 + 30 = 89; 89 ÷ 25 = 3.56
+X | House prices in a street are £180,000, £190,000, £195,000, £205,000 and £980,000. Explain which average describes the prices best. | The median, £195,000; The mean is pulled up by the very expensive house
+W | Write down one advantage of the mean and one of the mode. | The mean uses all the values; The mode can be used for qualitative data, or isn't affected by extreme values
+## w-amber
+C | The table shows the masses of 50 apples in grams: 100 < m ≤ 120 (8), 120 < m ≤ 140 (17), 140 < m ≤ 160 (15), 160 < m ≤ 200 (10). Work out an estimate for the mean mass. | Midpoints 110, 130, 150 and 180; 880 + 2,210 + 2,250 + 1,800; 7,140 ÷ 50 = 142.8 g
+C | The mean age of 12 people on a bus is 34. At a stop, 3 people with a mean age of 20 get on, and a 70-year-old gets off. Work out the new mean age. | 12 × 34 = 408; 408 + 60 − 70 = 398; 398 ÷ 14 = 28.4
+C | (Higher) An A-level grade is made up of Paper 1 (weight 3), Paper 2 (weight 3) and coursework (weight 2). Ali has 58, 66 and 81. Work out his weighted mean. | 3 × 58 + 3 × 66 + 2 × 81 = 534; 534 ÷ 8; 66.75
+C | (Higher) The number of members of a club grew by 20%, then by 5% and then fell by 10%. Work out the average yearly growth rate. | 1.2 × 1.05 × 0.9 = 1.134; ∛1.134 = 1.043; 4.3% a year
+## w-red
+C | The waiting times of 80 patients are: 0 < t ≤ 10: 12; 10 < t ≤ 20: 26; 20 < t ≤ 30: 24; 30 < t ≤ 60: 18. Estimate the mean and the median. A clinic says, "On average, patients wait less than 22 minutes." Comment on this. | 12 × 5 + 26 × 15 + 24 × 25 + 18 × 45 = 1,860; Mean 23.25 minutes; Median is the 40th value: 20 + 2 ÷ 24 × 10; Median 20.8 minutes; The claim is true for the median but not for the mean
+K | (Higher) An investor compares two funds over three years. Fund A: +12%, +8%, +4%. Fund B: +40%, −20%, +10%. A salesman says, "Fund B is better, because its mean growth is 10% and Fund A's is only 8%." Discuss this with calculations. | The arithmetic mean isn't suitable, because growth is multiplied; A: 1.12 × 1.08 × 1.04 = 1.258; The cube root is 1.0795, so about 8.0% a year; B: 1.4 × 0.8 × 1.1 = 1.232; The cube root is 1.072, so about 7.2% a year; Fund A has grown more and with less risk
+## practice
+C | Work out the median of 14, 3, 9, 22, 17, 9, 11. | In order: 3, 9, 9, 11, 14, 17, 22; 11
+C | The mean of 8 values is 13.5. Work out their total. | 8 × 13.5; 108
+C | Five friends have a mean of £12. Four of them have £9, £11, £14 and £10. Work out how much the fifth friend has. | 60 − 44; £16
+X | Explain why you can't work out the mean favourite sport of a class. | Sports are qualitative data; They can't be added up
+C | A table shows the number of people in cars: 1 (24 cars), 2 (15), 3 (7), 4 (4). Work out the mean number of people in a car. | 24 + 30 + 21 + 16 = 91; 91 ÷ 50 = 1.82
+W | From this table, write down the modal class and the class that contains the median. 0–5 (6), 5–10 (9), 10–15 (14), 15–20 (4) | Modal class 10–15; The 17th value is also in the class 10–15
+C | Estimate the mean of 0 < d ≤ 4 (10), 4 < d ≤ 8 (6), 8 < d ≤ 16 (4). | 10 × 2 + 6 × 6 + 4 × 12 = 104; 5.2
+X | A company has 9 workers who earn £20,000 and a boss who earns £220,000. Explain why the mean of £40,000 is misleading. | Nobody earns anything near this; 9 out of 10 people earn only half of it
+C | (Higher) Work out the geometric mean of 5, 8 and 25. | 5 × 8 × 25 = 1,000; ∛1,000 = 10
+C | (Higher) A course has three tests with the weights 1, 2 and 5. Eva gets 40, 60 and 72. Work out her weighted mean. | 40 + 120 + 360 = 520; 520 ÷ 8 = 65
+C | (Higher) The value of a flat rose by 6%, 2% and 9% in three years. Work out the average yearly increase to 1 decimal place. | 1.06 × 1.02 × 1.09 = 1.1785; ∛1.1785 = 1.0563; 5.6%
+C | The mean of 15 girls' marks is 64, and of 10 boys' marks 59. Work out the mean of all the marks. | 960 + 590 = 1,550; 1,550 ÷ 25 = 62
+X | All prices in a shop go up by 5%. Explain what happens to the mean and the median price. | Both go up by 5%; Because every price is multiplied by 1.05
+C | (Higher) Ice cream is made of 3 kg of milk at £1.20 per kg and 0.5 kg of fruit at £6.40 per kg. Work out the mean price per kg. | 3.60 + 3.20 = 6.80; 6.80 ÷ 3.5; £1.94
+W | Give one advantage and one disadvantage of the median. | It isn't affected by extreme values; It doesn't use all of the values
+C | Seven numbers have the median 10, the mode 8 and the mean 11. Six of them are 8, 8, 9, 10, 12 and 13. Work out the seventh number. | 77 − 60; 17
+X | A teacher says, "Half of the class scored below average." Explain for which average this is always roughly true. | The median; It's the middle value, so half of the values are below it
+C | A mean of 24.6 was calculated for 50 values. It turned out that one value of 93 should be 39. Work out the correct mean. | 1,230 − 54 = 1,176; 23.52
+C | The ages of 40 people are: 10–19 (6), 20–29 (13), 30–39 (12), 40–59 (9). Estimate the mean age. (Use the midpoints 15, 25, 35 and 50.) | 90 + 325 + 420 + 450 = 1,285; 32.1
+X | (Higher) Explain why the geometric mean is used for growth rates. | Growth in each year is multiplied, not added; The geometric mean gives the same end value as the real growth
+X | A charity says, "The average gift is £50." Most gifts are £5. Explain how both can be true. | The mean is £50, because a few people gave very large sums; The mode or the median is £5
+## cards
+What are the mean, median and mode? ~~ Mean: total ÷ number. Median: middle value in order. Mode: most common value.
+What are the pros and cons of the mean? ~~ Uses all values, but is affected by extreme values.
+What are the pros and cons of the median? ~~ Not affected by extreme values, but doesn't use all the data.
+What are the pros and cons of the mode? ~~ Works with words and is easy to find, but there may be none or several.
+How do you estimate the mean of grouped data? ~~ Σ(frequency × midpoint) ÷ Σ frequency.
+How do you find the total from a mean? ~~ Mean × number of values.
+What is the formula for a weighted mean? (Higher) ~~ Σ(weight × value) ÷ Σ weights.
+What is the geometric mean of n values? (Higher) ~~ The nth root of their product.
+When do you use the geometric mean? (Higher) ~~ For average growth rates or multipliers.
+What happens to the averages if you add 5 to all values? ~~ Mean, median and mode all go up by 5.
+What happens to the averages if you double all values? ~~ Mean, median and mode all double.
+Which average is best if there are extreme values? ~~ The median.

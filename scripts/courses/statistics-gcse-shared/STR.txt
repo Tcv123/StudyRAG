@@ -1,0 +1,104 @@
+# Random selection and stratified samples: working them out (a e)
+## green
+Which button on a calculator can help you choose a random sample? | Ran# or RanInt | log | sin | √
+You number 60 people from 01 to 60. Which random number can't be used? | 74 | 07 | 60 | 32
+What do you do if a random number comes up twice? | Ignore it the second time and take the next one | Count the same person twice in the sample | Start the whole selection again from zero | Stop and use a smaller sample
+What is a "stratum"? | A group within the population | A random number | A list of names | A type of diagram
+What must the strata of a population not do? | Overlap | Have names | Differ in size | Contain people
+A school has 600 girls and 400 boys. How many girls are in a stratified sample of 50? | 30 | 20 | 25 | 60
+A firm has 80 office workers and 20 drivers. How many drivers are in a stratified sample of 10? | 2 | 8 | 5 | 1
+What is the formula for the number from a stratum? | Stratum size ÷ population × sample size | Population ÷ stratum size × sample size | Sample size ÷ stratum size × population | Stratum size × population ÷ sample size
+A club has 30 children and 70 adults. What fraction of a stratified sample should be children? | 3/10 | 3/7 | 7/10 | 1/2
+How are people chosen within each stratum? | At random | By age | By the interviewer | In the order they arrive
+What is a random number table? | A list of digits in no pattern | A list of the largest numbers | A table of the 12 times table | A table that shows frequencies
+You use a six-sided dice to choose one of six people. What is each person's chance? | 1/6 | 1/2 | 6 | 1/36
+Why must you mix the names in a hat? | So that each has the same chance | So that they look tidy | So that nobody is chosen | So that the paper isn't lost
+A sample is 5% of a population of 400. How large is it? | 20 | 5 | 80 | 40
+A stratified sample has 12 people from Year 7, 10 from Year 8 and 18 from Year 9. What is the sample size? | 40 | 30 | 22 | 18
+What is the total of the numbers from all strata? | The sample size | The population size | 100 | The number of strata
+What does a stratified sample make sure of? | Every group is represented fairly | Every person is asked | Only one group is asked | The sample is as small as possible
+You want random numbers from 1 to 250. How many digits do you read at a time from a table? | 3 | 1 | 2 | 4
+You calculate that a stratum should have 7.6 people. How many do you choose? | 8 | 7 | 7.6 | 76
+Which of these could be strata in a survey of a town? | Age groups | Random numbers | Questions | Bar charts
+## amber
+A school has 180 students in Year 10, 150 in Year 11 and 120 in Year 12. How many Year 11 students are in a stratified sample of 60? | 20 | 24 | 16 | 25
+A company has 240 men and 360 women. A stratified sample contains 18 women. How many men does it contain? | 12 | 18 | 27 | 10
+Random digits are 48 07 93 15 48 26 60 02. You need four different people from 01 to 50. Who's chosen? | 48, 07, 15, 26 | 48, 07, 93, 15 | 48, 07, 15, 48 | 07, 15, 26, 02
+A calculator shows Ran# = 0.376. How can you change this into a number from 1 to 40? | Multiply by 40 and round up: 16 | Multiply by 40 and round up: 15 | Divide by 40 and round up: 1 | Add 40 and round up: 41
+There are 1,250 people in a population, and 90 are in one stratum. How many should be in a stratified sample of 100? | 7 | 9 | 14 | 1
+In a stratified sample of 80, there are 28 people under 18. The population is 2,000. How many people under 18 are in the population? | 700 | 560 | 350 | 57
+Why is a stratified sample better than a simple random sample for a school with 900 pupils and 60 teachers? | A simple random sample might include too few teachers | A simple random sample would include too many teachers | A stratified sample would leave out all of the pupils | A stratified sample needs no information about the school
+The numbers for three strata work out as 10.4, 14.4 and 25.2 for a sample of 50. After rounding, you have 10 + 14 + 25 = 49. What should you do? | Add one to the stratum with a value closest to rounding up | Leave one place empty and write that one person was ill | Add one to all three of the strata so that you have 52 | Start again with completely different strata for the sample
+Which information do you need for a stratified sample but not for a simple random sample? | The size of each group | A list of the population | The size of the sample | Random numbers
+Eggs are packed in boxes of 6. You throw a dice to choose one egg from each box. What does this make sure of? | Each egg in a box has the same chance | The largest egg is always chosen | The same egg is chosen in each box | Every egg in the box is chosen
+A population of 5,000 has 35% in stratum A. How many people from A are in a stratified sample of 200? | 70 | 35 | 175 | 57
+Strata: 0–17 years 500 people, 18–64 years 1,200, 65+ years 300. How many people aged 65+ are in a stratified sample of 40? | 6 | 10 | 3 | 24
+A student wants 10 random numbers from 1 to 6 and writes them down from memory. Why isn't this random? | People tend to avoid repeats and prefer certain numbers | People can't remember numbers that are smaller than ten | A dice gives larger numbers than a person would write | The numbers from 1 to 6 are too small for a sample
+Which numbers should be given to 365 days in order to use a random number table? | 001 to 365 | 1 to 365 | 01 to 36 | 000 to 999
+A stratified sample of 90 is taken from Town A with 24,000 people and Town B with 36,000. How many are from Town B? | 54 | 36 | 45 | 60
+A farm has 45 cows, 105 sheep and 50 pigs. The vet tests 40 animals as a stratified sample. How many sheep are tested? | 21 | 9 | 10 | 14
+What happens if a stratified sample uses equal numbers from groups of very different size? | Small groups are over-represented | Large groups are over-represented | Every group is represented fairly | The sample is still in proportion
+Why are three-digit random numbers over 480 ignored for a list of 480 people? | Nobody on the list has these numbers | They're less random than the others | They would make the sample too large | They come up more often than others
+You need every person to have the same chance, and you use Ran# × 25. What do you do with the result 12.0004? | Round up to 13 | Round down to 12 | Ignore it | Use 12.0004
+A gym has 320 members: 200 women, 120 men. A sample contains 25 women and 15 men. Is it in proportion? | Yes, 62.5% are women in both | No, there should be 20 of each | No, there should be 30 women | Yes, as there are more women
+## red
+A stratified sample by year and gender is taken. Year 10 has 84 boys and 96 girls, and Year 11 has 78 boys and 102 girls. How many Year 11 girls are in a sample of 60? (Higher) | 17 | 15 | 34 | 28
+In a stratified sample, 14 out of 70 people come from group C. Group C has 260 members. How large is the population? | 1,300 | 910 | 3,640 | 1,040
+A company has 8 managers and 792 other workers. A stratified sample of 50 contains 0.5 managers. What is the best thing to do? | Include one manager so that the group is represented | Leave the managers out, because half a person can't be asked | Include all eight of the managers, because they're important | Make the sample exactly 100 times larger than before
+Ran# gives numbers from 0.000 to 0.999. Which method gives each whole number from 1 to 20 the same chance? | Multiply by 20, cut off the decimals and add 1 | Multiply by 20 and round to the nearest whole number | Multiply by 19, cut off the decimals and add 2 | Add 20 and cut off all of the decimals
+Why is rounding Ran# × 20 to the nearest whole number a bad method? | 0 and 20 come up only half as often as other numbers | 0 and 20 come up twice as often as all other numbers | All the numbers that come up are larger than 20 | It gives only even numbers between 0 and 20
+In a town, 55% are women. A stratified sample has 88 women. How many men are in the sample? | 72 | 88 | 160 | 45
+A stratified sample is taken with 12 from 180, 20 from 300 and x from 420. What is x? | 28 | 32 | 40 | 25
+Pupils from a school's strata are chosen at random, but 30% of Year 11 refuse. Which problem does this cause? | Year 11 is now under-represented | Year 11 is now over-represented | All years are now represented fairly | The other years have to be asked again
+Which question would stratifying by shoe size help least with? | How do people travel to work? | How well do sports shoes fit? | How much do people spend on boots? | How often do people get sore feet?
+In a sample, strata A, B and C are in the ratio 5 : 8 : 7. The population is 4,600. How many are in B? | 1,840 | 1,150 | 1,610 | 800
+## w-green
+C | A college has 350 students in Year 12 and 250 in Year 13. Work out how many students from each year should be in a stratified sample of 48. | 350 ÷ 600 × 48; 28 from Year 12; 20 from Year 13
+C | Use the random digits 63 08 41 77 19 41 30 05 to choose four different people from a list numbered 01 to 45. | Ignore 63 and 77; Ignore the second 41; 08, 41, 19, 30
+X | Explain why a stratified sample may be better than a simple random sample. | Each group is represented in the right proportion; A simple random sample might by chance leave out a small group
+W | Describe how to use a calculator to choose one of 30 people at random. | Number the people from 1 to 30; Use RanInt(1, 30), or Ran# × 30 rounded up
+## w-amber
+C | A village has 126 children, 414 adults under 65 and 180 older people. A stratified sample of 40 is taken. Work out the number from each group. | Total 720; 126 ÷ 720 × 40 = 7 children; 414 ÷ 720 × 40 = 23 adults; 180 ÷ 720 × 40 = 10 older people
+P | A hospital has 1,200 staff: 700 nurses, 200 doctors and 300 others. Describe how to take a stratified sample of 60. | 60 ÷ 1,200 = 5% of each group; 35 nurses, 10 doctors and 15 others; Number the staff in each group; Use random numbers to choose the people in each group
+X | A theatre has 90 staff on a list numbered 1 to 90. Nia throws two ordinary dice and adds the scores in order to choose a person. Give two reasons why this isn't a random sample. | Only the numbers 2 to 12 are possible; These numbers don't have the same chance, for example 7 is most likely
+C | In a stratified sample of 75 from a population of 3,000, 18 people are from the north. Work out how many people in the population are from the north. | 18 ÷ 75 = 0.24; 0.24 × 3,000; 720
+## w-red
+C | (Higher) A school has the following numbers of students. Year 9: 88 boys, 92 girls. Year 10: 76 boys, 84 girls. Year 11: 81 boys, 79 girls. A sample of 50 is stratified by year and gender. Work out the number of boys and girls from Year 9 and explain what you'd do if the rounded numbers of all groups don't add up to 50. | Total 500; 88 ÷ 500 × 50 = 8.8; 9 boys; 92 ÷ 500 × 50 = 9.2; 9 girls; Change the group whose value was closest to being rounded the other way
+P | A bus company has 4,000 customers with a monthly ticket: 2,400 students, 1,000 workers and 600 pensioners. It wants to find out how satisfied they are and plans to phone 100 customers. Its assistant suggests taking the first 100 names on the list. Explain the weakness of this and describe in detail how to take a better sample. | The first 100 names may all be the same kind of customer, for example the newest ones; Not everyone has a chance of being chosen; Stratify by type of customer; 60 students, 25 workers and 15 pensioners; Number the customers in each group; Choose them with random numbers and ignore repeats
+## practice
+C | A sports club has 45 swimmers, 60 runners and 75 cyclists. Work out how many of each should be in a stratified sample of 24. | Total 180; 6 swimmers; 8 runners; 10 cyclists
+C | A stratified sample of 30 is taken from 210 boys and 240 girls. Work out how many boys are chosen. | 210 ÷ 450 × 30; 14
+W | Use the random numbers 512 087 334 902 087 155 to choose three different people from a list numbered 001 to 400. | 087; 334; 155
+X | Explain why numbers that are repeated are ignored when you choose a random sample. | The same person can't be asked twice; So another person must be chosen
+C | Ran# gives 0.614. Change this into a random whole number from 1 to 50. | 0.614 × 50 = 30.7; Round up to 31
+W | Describe how to use a pack of 52 playing cards to choose one of four people at random. | Give each person a suit; Mix the cards and draw one without looking
+C | A stratum has 260 of 1,300 members. Work out how many are in a stratified sample of 65. | 260 ÷ 1,300 = 0.2; 13
+C | A sample of 120 has 45 people from Leeds. The population is 9,600. Work out how many people are from Leeds if the sample is in proportion. | 45 ÷ 120 = 0.375; 3,600
+X | A shop has 95% female customers. Explain why it'd be useful to stratify by gender. | A small random sample might contain no men; Their opinions may be different
+X | Write down two pieces of information that you need before you can take a stratified sample. | The number of members in each stratum; A list of the members of each stratum
+C | A town has 12,000 people in the north and 18,000 in the south. A sample has 40 from the north and 40 from the south. Work out what the numbers should be for a stratified sample of 80. | 12 ÷ 30 × 80 = 32 from the north; 48 from the south
+X | A stratified sample of 80 is taken from 12,000 people in the north and 18,000 in the south of a town, and somebody suggests 40 from each. Explain why this isn't in proportion. | More people live in the south; So the south would be under-represented
+P | Describe how to choose a random sample of 5 days from the year 2027. | Number the days from 1 to 365; Use a random number generator for numbers from 1 to 365; Ignore repeats until you have 5 days
+C | A zoo has 36 birds, 54 mammals and 30 reptiles. A stratified sample contains 9 mammals. Work out the total sample size. | 9 ÷ 54 = 1/6; 120 ÷ 6 = 20
+C | A stratified sample of 50 is needed from groups of 133, 217 and 150. Work out the number from each group. | 13.3, 21.7 and 15; 13, 22 and 15; Check: the total is 50
+X | Leo chooses people by closing his eyes and pointing at a list. Explain why this may not be random. | He's more likely to point at the middle of the page; So people don't have an equal chance
+C | (Higher) A firm has 64 full-time men, 48 full-time women, 16 part-time men and 72 part-time women. Work out how many part-time women are in a sample of 25 stratified by gender and type of job. | Total 200; 72 ÷ 200 × 25; 9
+X | A headteacher wants a sample of 40 from 400 students and takes the 10 oldest from each of the four years. Give one strength and one weakness. | Each year is represented; The oldest aren't chosen at random, so they may not be typical
+C | A stratified sample has 21 people under 30, 27 aged 30 to 59 and 12 aged 60 or over. There are 1,400 people under 30 in the population. Work out the number of people aged 60 or over in the population. | 1,400 ÷ 21 = 66.67, or 12 ÷ 21; 800
+X | Explain one situation in which a simple random sample is good enough and there's no need to stratify. | The population has no groups that are likely to give different answers; For example, bottles that all come from the same machine
+## cards
+How do you work out the number for each stratum? ~~ Stratum size ÷ population × sample size.
+How do you choose people within a stratum? ~~ At random, for example with random numbers.
+What do you do with random numbers that are too large or repeated? ~~ Ignore them and take the next one.
+How can you turn Ran# into a whole number from 1 to n? ~~ Multiply by n and round up.
+What do you do if rounded strata don't add up to the sample size? ~~ Adjust the group whose value was closest to rounding the other way.
+What are ways of choosing at random? ~~ Names in a hat, dice, cards, random number tables, calculator or computer.
+Why are strata useful? ~~ Groups with different views are represented in the right proportion.
+What is a stratum? ~~ One of the groups that a population is divided into.
+What do you need to know to take a stratified sample? ~~ The size of each group and a list of its members.
+Why is pointing at a list with your eyes closed not random? ~~ You're more likely to hit the middle, so the chances aren't equal.
+How do you work back from a stratified sample to the population? ~~ Number in the sample ÷ sample size × population.
+Why aren't equal numbers from each group fair if the groups differ in size? ~~ Small groups would be over-represented.
+When is a simple random sample good enough? ~~ When there are no groups that are likely to give different answers.
+How many digits do you use for a list of 480 names? ~~ Three: 001 to 480.
+How do you stratify by two categories? (Higher) ~~ Use each small group, such as Year 9 boys: group size ÷ whole population × sample size.

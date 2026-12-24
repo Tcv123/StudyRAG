@@ -1,0 +1,97 @@
+# Population, sample frame, sampling methods, bias (a e)
+## green
+What is a "population" in statistics? | Everyone or everything that you want to study | The people who answer your questions | The number of people in the world | The people who live in a large city
+What is a "sample"? | A part of the population that you collect data from | The whole population that you want to study | A list of everyone in the population | A mistake that's made when collecting data
+What is a "sample frame"? | A list of all members of the population | A border that's drawn round a table | The people who are chosen for the sample | The questions that are used in a survey
+What is a "census"? | A survey of the whole population | A survey of ten people | A list of questions | A test for bias
+What is a "random" sample? | Every member has an equal chance of being chosen | The first people you meet are chosen | People who want to take part are chosen | The tallest and the smallest are chosen
+What is "convenience" sampling? | Asking the people who are easiest to reach | Asking every tenth person on a list | Asking the same percentage from each group | Asking the whole population
+What is "systematic" sampling? | Choosing every nth item from a list | Choosing people you know well | Choosing whole groups at random | Choosing only people who volunteer
+What is "quota" sampling? | An interviewer asks a fixed number of people from each group | A computer chooses names from a list of the whole population | Every tenth item from a factory is taken and tested | The whole population is asked the same set of questions
+What is "cluster" sampling? | Whole groups are chosen at random | One person is chosen from each group | People are chosen in alphabetical order | The nearest people are chosen
+What does "stratified" mean? | Divided into groups that are sampled in proportion | Chosen from the start of an alphabetical list | Asked in the street at different times of day | Collected at the same time from everybody
+What does "bias" mean? | The sample doesn't represent the population fairly | The sample is exactly like the population | The sample has been chosen by a computer | The sample is larger than it needs to be
+What is an advantage of a sample over a census? | It's cheaper and quicker | It includes everybody | It's always correct | It needs a larger team
+What is an advantage of a census? | It includes the whole population | It takes very little time | It costs almost nothing | It tests only a few people
+Which could be a sample frame for the students of a school? | The school register | The school rules | The school building | The school website address
+How could you choose 5 names from 20 at random? | Put all the names in a hat and draw five | Take the first five names on the list | Take the five friends you like best | Ask who would like to take part
+How often is the UK census usually carried out? | Every 10 years | Every year | Every 50 years | Every month
+What is "judgement" sampling? | The researcher decides who seems suitable | A computer decides who's chosen | A court decides who's chosen | A dice decides who's chosen
+A factory tests how long its light bulbs last. Why does it use a sample? | Testing a bulb until it fails destroys it | Each light bulb lasts exactly as long as the others | It has made only one light bulb so far | The law forbids testing more than ten bulbs
+Which sample is likely to be the most reliable? | 500 people chosen at random | 5 people chosen at random | 50 of your own friends | 10 people at a bus stop
+In systematic sampling with every 10th name, where should you start? | At a random name among the first ten | Always at the very last name on the list | At the name of the person you know best | At the name in the middle of the list
+## amber
+You ask people outside a gym about how fit people in your town are. Why is this biased? | People at a gym are probably fitter than average | People at a gym don't live in your town | People outside a gym never tell the truth | People at a gym are asked at random
+A list has 800 names. You want a systematic sample of 40. Which interval do you use? | Every 20th name | Every 40th name | Every 8th name | Every 80th name
+What is an advantage of quota sampling? | You don't need a sample frame | Every person has the same chance | The interviewer has no influence | It can't be biased in any way
+What is a disadvantage of quota sampling? | The interviewer chooses whom to ask, so there may be bias | It needs a complete list of the whole population in advance | It takes much longer than asking every person in a country | It never includes people from different age groups
+A machine puts a sweet into a box, and every 5th sweet is broken. Why could a systematic sample of every 5th sweet be misleading? | It could contain only broken sweets or none at all | It'd contain exactly one broken sweet in five | It'd be too large to be tested in the time | It'd contain sweets from only one single box
+A council wants to know what residents think of the bus service and asks passengers on a bus. Who is missing? | People who don't use the bus at present | People who use the bus every morning | People who like the bus service a lot | People who complain about late buses
+What is the population if you want to find out how much homework Year 9 students at your school do? | All Year 9 students at your school | All students in the whole country | The Year 9 students you've asked | All teachers of Year 9 at your school
+Why might a phone survey using a list of landline numbers be biased? | Many young people have only a mobile phone | Many older people have only a mobile phone | Phone numbers can't be chosen at random | People can't answer questions on the phone
+What is an advantage of cluster sampling for a country-wide survey of schools? | Interviewers travel to only a few places | Every school in the country has to be visited | It's always more accurate than a random sample | The clusters are certain to be all the same
+What is a disadvantage of cluster sampling? | People in one cluster may be very similar | It needs more travel than any other method | You always have to ask the whole population | There's no way to choose the clusters
+When is a stratified sample especially useful? | When a population has groups that may give different answers | When a population is so small that you can ask everyone | When you don't know anything about the population | When all of the people in a population are the same
+Why is a larger random sample usually better? | It's more likely to represent the population | It always gives exactly the true answer | It takes less time and costs less money | It never includes any unusual values
+Two students each take a random sample from the same school and get different means. Why? | Different samples contain different people | One of them must have made a mistake | Random samples always have the same mean | The population changed between the samples
+A magazine asks its readers to post their opinions on a new tax. Which problem does this sample have? | Mostly people with strong opinions take part | Everyone in the country has to take part | The readers are chosen by random numbers | Only people without an opinion take part
+Which method is random? | Numbering all members and using a random number generator | Asking the first 30 people who come through the door | Asking an interviewer to pick a mixture of people | Taking every item that looks typical of the population
+Why is it sometimes impossible to use a sample frame? | There's no list of the population, such as all fish in a lake | There's a complete list, such as the register of a school | The population is too small, such as a family of three | The population is made up of people, such as voters
+A teacher chooses "typical" students for a survey. What is this method called? | Judgement sampling | Random sampling | Systematic sampling | Cluster sampling
+Electoral rolls list people who can vote. Why aren't they a good sample frame for everyone in a town? | Children and some adults aren't on the list | People on the list have died or never existed | They contain each person at least twice | They list only people who've just moved in
+What does it mean that a sample is "representative"? | It has the same characteristics as the population | It has been chosen by a member of parliament | It contains only people with unusual opinions | It includes every member of the population
+A shop asks its customers on a Monday morning. How could it make the sample less biased? | Ask at different times on different days | Ask twice as many people on a Monday morning | Ask only the customers who spend the most | Ask the same customers again an hour later
+## red
+A sample of 60 has a mean of 41, and a census later gives a mean of 44. What does this suggest? | The sample was slightly different from the population | The census must have been carried out wrongly | The sample was larger than the population | The mean of a sample always has to be lower
+A company employs 900 people in 30 offices of about the same size. It chooses 3 offices at random and asks everyone there. What is the sample size, and which method is it? | About 90, cluster sampling | About 30, systematic sampling | About 90, quota sampling | About 270, stratified sampling
+In a street, every 6th house is on a corner and larger than the others. You take every 6th house. What is the danger? | The sample may contain only corner houses, so it isn't representative | The sample contains no corner houses, because they're too large to visit | The sample contains each house twice, as a street has two sides | The sample is random, so it always gives the wrong result
+Why isn't a systematic sample truly random, even if the starting point is random? | After the first item, all the others are fixed | Each item in the list may be chosen twice | The items at the end can never be chosen | The person who chooses knows all the items
+Before an election, 10,000 people answer an online poll on a website for car fans. Another poll asks 1,000 randomly chosen voters. Which is more reliable? | The second one, because it's random although it's smaller | The first one, because a larger sample is always better | Both of them, because they've each asked over 500 people | Neither of them, because a poll can't be used for voters
+A biologist can't list all insects in a field. She throws 20 square frames at random places and counts the insects inside. What are the frames like? | Randomly chosen clusters | Quotas for each insect | Strata of the field | A sample frame of all insects
+Why does a quota sample for "50 men and 50 women" differ from a stratified one? | In a stratified sample, people within each group are chosen at random | In a stratified sample, the interviewer picks any people they like | In a quota sample, there are more people than in a stratified one | In a quota sample, only one of the two groups is asked
+A survey about bedtimes is sent to parents by email at 11 pm and closes at midnight. What is the main source of bias? | Mainly people who go to bed late can answer | Mainly people who go to bed early can answer | Parents don't know when they go to bed | Emails can't be sent to a random sample
+Which change would reduce bias rather than just make the sample larger? | Choosing people from the whole population at random | Asking twice as many people at the same gym | Repeating the survey with the same people | Asking each person ten more questions
+A hospital uses a sample of 25 patients from 500 to check waiting times. What fraction of the population is this? | 5% | 20% | 25% | 2.5%
+## w-green
+X | Explain the difference between a population and a sample. | The population is everyone or everything you want to study; The sample is the part that you collect data from
+W | Write down one advantage and one disadvantage of a census. | It includes everyone, so the results are accurate; It takes a lot of time or money
+X | Ben wants to know what students at his school think about uniforms. He asks ten of his friends. Give two reasons why this isn't a good sample. | It's too small; His friends may be the same age or think alike, so it's biased
+W | Describe how to take a random sample of 10 from a class of 30. | Number the students from 1 to 30; Use a random number generator to get 10 different numbers; Choose the students with these numbers
+## w-amber
+P | A factory makes 2,400 bottles a day. Describe how to take a systematic sample of 60. | 2,400 ÷ 60 = 40; Choose a random starting number from 1 to 40; Then take every 40th bottle
+K | Compare quota sampling with random sampling. Give one advantage of each. | Quota sampling doesn't need a sample frame, or is quick; Random sampling isn't biased by the interviewer, or gives everyone the same chance
+X | A researcher asks 200 people in a shopping centre at 11 am on a Wednesday about their jobs. Identify the sampling method and explain why the results may be biased. | Convenience sampling; Many people with a job are at work at that time; So unemployed and retired people are over-represented
+X | A town has 40 schools. An inspector chooses 4 of them at random and tests all of their pupils. Name the method and give one advantage and one disadvantage. | Cluster sampling; Less travel and cheaper; The four schools may not be typical of all schools
+## w-red
+P | A leisure centre has 6,000 members on a database. The manager wants to know how satisfied they are and plans to ask the first 100 people who come in on Saturday. Explain what is wrong with this plan and describe a better one. | Only people who come on a Saturday can be asked, so it isn't representative; Members who have stopped coming, perhaps because they're unhappy, are left out; Use the database as a sample frame; Number the members from 1 to 6,000; Use a random number generator to choose 100 different members; Contact them and remind those who don't answer
+X | A national newspaper wants to find out how adults in the UK will vote. It can use an online poll on its own website, a quota sample in 20 cities or a random sample from the electoral roll. Assess the three methods. | The online poll is quick and cheap; But only readers of the paper take part, so it's biased; The quota sample includes different groups in the right numbers; But people in villages are missing, and the interviewer chooses whom to ask; The random sample gives each voter an equal chance; But it's expensive, and some people won't answer
+## practice
+W | Write down what is meant by a sample frame and give an example. | A list of all members of a population; For example, a school register
+X | Explain why a car company that tests how safe cars are in a crash uses a sample. | The cars are destroyed in the test; So it couldn't sell any if it tested them all
+W | Identify the population for each. (a) The mean height of 16-year-olds in Wales. (b) How long the batteries of a certain brand last. | (a) All 16-year-olds in Wales; (b) All batteries of this brand
+W | Name each sampling method. (a) Every 12th name on a list. (b) All the pupils of three randomly chosen classes. (c) The first 20 people in a queue. | (a) Systematic; (b) Cluster; (c) Convenience
+C | A systematic sample of 25 is taken from a list of 450 customers. Work out the interval. | 450 ÷ 25; Every 18th customer
+X | Explain why it isn't good to start a systematic sample always with number 1. | Not every member has a chance of being chosen; The start should be random
+W | Give one advantage and one disadvantage of convenience sampling. | Quick and easy; It's likely to be biased
+X | A dentist wants to know how often people in a town clean their teeth and asks the next 50 patients. Explain why this may be biased. | People who go to the dentist may take more care of their teeth; So the results may be too high
+P | Describe how to choose a random sample of 8 from 50 people without using a computer. | Write all the names on equal pieces of paper; Put them in a hat and mix them; Draw 8 without looking
+W | Write down two reasons for taking a sample rather than a census. | Cheaper; Quicker, or the items would be destroyed
+X | Zoe wants to know how much pocket money children get and asks children at a private school. Explain why her results may be misleading. | Families at a private school may have higher incomes; So the pocket money may be more than average
+K | Compare a sample of 20 people chosen at random with one of 200 chosen at random from the same population. | The larger one is more reliable; But it takes more time or money
+X | An interviewer has to ask 30 men and 30 women in a street. State the method and explain how the interviewer could cause bias. | Quota sampling; They may choose people who look friendly or have time
+C | A cluster sample uses 6 of 48 villages. The villages have 120 people each. Work out the size of the sample and what percentage of the population it is. | 6 × 120 = 720; 12.5%
+X | A train company gives a questionnaire to passengers on the 7 am train. Give two groups whose opinions will be missing. | People who travel later in the day; People who don't use trains at all
+X | Explain why two random samples from the same population may have different means. | They contain different members by chance; So their values differ
+P | A librarian wants a sample of 40 books from shelves with 10,000 books listed in a catalogue. Describe a suitable method. | Use the catalogue as the sample frame; Choose a random start from 1 to 250; Take every 250th book
+X | A TV show asks viewers to call if they want the death penalty back. 85% of the callers say yes. Explain why this doesn't show the opinion of the country. | The callers chose themselves; People with strong opinions are more likely to call; Only viewers of this show are included
+X | Give one reason for and one reason against using judgement sampling to find typical trees in a forest. | An expert knows the forest, and it's quick; The expert's choice may be biased
+P | A school has 1,000 students in 40 classes. The head wants to ask 100 of them. Describe (a) a random sample and (b) a cluster sample. | (a) Number all the students and use random numbers to choose 100; (b) Number the classes; Choose 4 at random and ask everyone in them
+C | A sample of 80 people includes 52 who own a car. The population is 14,000. Estimate how many people own a car. | 52 ÷ 80 = 0.65; 0.65 × 14,000; 9,100
+## cards
+What is the difference between a population and a sample? ~~ Population: everyone or everything you want to study. Sample: the part you collect data from.
+What is a sample frame? ~~ A list of all members of the population.
+How does systematic sampling work? ~~ Choose a random start, then take every nth item.
+What is the difference between quota and stratified sampling? ~~ Both use groups, but in a stratified sample people are chosen at random within each group.
+What is cluster sampling? ~~ Whole groups are chosen at random, and everyone or many people in them are asked.
+What are the pros and cons of a census? ~~ Includes everyone, but takes a long time and is expensive.
+What makes a sample biased? ~~ Some members of the population are more likely to be chosen than others.

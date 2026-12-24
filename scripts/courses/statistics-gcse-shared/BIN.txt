@@ -1,0 +1,101 @@
+# The binomial distribution B(n, p) (Higher tier, a e)
+## green
+How many possible outcomes does each trial have in a binomial distribution? | Two | One | Six | Any number
+In B(8, 0.3), what is n = 8? | The number of trials | The number of successes | The probability of success | The mean
+In B(8, 0.3), what is p = 0.3? | The probability of success in one trial | The probability of failure in one trial | The number of trials that will succeed | The mean number of successes
+p = 0.3. What is q, the probability of failure? | 0.7 | 0.3 | 1.3 | 3
+What is the mean of B(n, p)? | np | n + p | n ÷ p | p ÷ n
+What is the mean of B(10, 0.4)? | 4 | 0.4 | 10.4 | 25
+Which of these can be modelled by a binomial distribution? | The number of heads in 10 throws of a coin | The heights of ten students in a class | The time until the next bus comes along | The total score of ten throws of a dice
+What must be true about the trials? | They're independent | They affect each other | They're all successes | They get more likely
+What does "success" mean in a binomial distribution? | The outcome you're counting | An outcome that's good for people | The outcome that's more likely | The outcome that occurs first
+What do the probabilities of all possible values add up to? | 1 | n | p | 0.5
+Which values can the number of successes in B(5, 0.2) take? | 0, 1, 2, 3, 4, 5 | 1, 2, 3, 4, 5 | 0 to 1 | 0, 0.2, 0.4, 0.6, 0.8, 1
+What shape does B(10, 0.5) have? | Symmetrical | Positive skew | Negative skew | All bars equally high
+In four throws of a coin, what's the probability of four heads? | 1/16 | 1/4 | 1/8 | 4/16
+How many ways are there to get exactly one head in four throws? | 4 | 1 | 6 | 16
+What happens to p from trial to trial in a binomial distribution? | It stays the same | It gets larger | It gets smaller | It becomes 0.5
+How do you write "a binomial distribution with 6 trials and probability 0.25"? | B(6, 0.25) | B(0.25, 6) | N(6, 0.25) | B(6 × 0.25)
+P(success) = 0.9 and n = 2. What's the probability of two successes? | 0.81 | 1.8 | 0.18 | 0.9
+What's the most likely number of heads in ten throws of a fair coin? | 5 | 10 | 1 | 0
+A fair dice is thrown 6 times. You count the sixes. What is p? | 1/6 | 6 | 1/2 | 5/6
+What is Pascal's triangle used for in this topic? | To find the number of ways to get x successes | To find the probability of success in a trial | To find the mean of all of the trials | To find the angle for each of the sectors
+## amber
+X is B(4, 0.5). What's P(X = 2)? | 0.375 | 0.5 | 0.25 | 0.0625
+X is B(3, 0.3). What's P(X = 0)? | 0.343 | 0.027 | 0.7 | 0.441
+X is B(3, 0.3). What's P(X = 1)? | 0.441 | 0.147 | 0.3 | 0.189
+X is B(5, 0.2). What's P(X = 1)? | 0.4096 | 0.08192 | 0.2 | 0.3277
+X is B(5, 0.2). What's P(at least one success)? | About 0.672 | About 0.328 | 1 | About 0.410
+What's the row of Pascal's triangle for n = 4? | 1, 4, 6, 4, 1 | 1, 3, 3, 1 | 1, 5, 10, 10, 5, 1 | 1, 4, 8, 4, 1
+How many ways are there to get exactly 2 successes in 5 trials? | 10 | 5 | 20 | 2
+Cards are taken from a pack without putting them back. Why isn't the number of aces binomial? | The probability changes each time | There are more than two outcomes | The number of cards isn't fixed | Aces are too rare in a pack
+A student throws a dice until she gets a six. Why isn't the number of throws binomial? | The number of trials isn't fixed | The throws aren't independent | There are six possible outcomes | The probability changes each time
+Which assumption is doubtful if you count how many of 10 friends catch a cold? | The trials are independent | There are only two outcomes | The number of trials is fixed | The mean is np
+B(9, p) has the mean 6. What is p? | 2/3 | 54 | 0.15 | 1/3
+What shape does B(10, 0.1) have? | Positive skew | Negative skew | Symmetrical | Uniform
+What shape does B(10, 0.85) have? | Negative skew | Positive skew | Symmetrical | Uniform
+10% of plugs are faulty. In a box of 10, what's the probability that none is faulty? | About 0.349 | 0.9 | 0.1 | About 0.387
+A test has 6 questions with 4 options each. Someone guesses. What is the mean number right? | 1.5 | 6 | 0.25 | 3
+X is B(6, 0.5). What's P(X = 6)? | 1/64 | 1/12 | 6/64 | 1/2
+P(X = 0) = 0.2 and P(X = 1) = 0.35. What's P(X ≥ 2)? | 0.45 | 0.55 | 0.65 | 0.07
+P(X ≤ 3) = 0.82. What's P(X > 3)? | 0.18 | 0.82 | 0.97 | 1.82
+Someone throws a coin 10 times and gets 9 heads. P(X ≥ 9) is about 0.011. What does this suggest? | The coin may be biased | The coin is certainly biased | The coin is certainly fair | The next throw will be tails
+A basketball player scores 70% of her free throws. What's the probability that she scores all of 4? | About 0.240 | 0.7 | 2.8 | About 0.412
+## red
+X is B(8, 0.25). What's P(X = 2)? | About 0.311 | About 0.011 | About 0.267 | 0.0625
+X is B(10, 0.1). What's P(X ≥ 2)? | About 0.264 | About 0.736 | About 0.194 | About 0.651
+How many trials do you need so that P(at least one success) is over 0.9 when p = 0.5? | 4 | 3 | 5 | 2
+X is B(n, 0.2), and P(X = 0) is 0.4096. What is n? | 4 | 5 | 2 | 8
+X is B(3, p), and P(X = 3) = 0.064. What is p? | 0.4 | 0.192 | 0.021 | 0.6
+Boxes hold 5 eggs from a farm where 20% are brown. In 1,000 boxes, how many have exactly two brown eggs? | About 205 | About 400 | About 40 | About 410
+20% of a drug's users have a side effect. In a sample of 6, nobody has. P(X = 0) is about 0.26. What follows? | This isn't unusual, so there's no evidence against 20% | This proves that fewer than 20% have the side effect | This proves that exactly 20% have the side effect | This is very unusual, so the sample must be biased
+For B(7, 0.6), which value is the most likely? | 4 | 7 | 6 | 3
+A pack contains 3 bulbs, and each works with probability 0.95. What's the probability that at least two work? | About 0.993 | About 0.857 | About 0.135 | 0.9025
+Someone says, "I get 0 to 10 heads, so each of the 11 results has the probability 1/11." What's wrong? | There are many more ways to get 5 heads than 0 | There are only ten possible results, not eleven | The probabilities don't have to add up to one | The coin has to be thrown at least eleven times
+## w-green
+W | Write down the four conditions for a binomial distribution. | A fixed number of trials and two outcomes in each; Independent trials with a constant probability of success
+C | A coin is thrown four times. Work out the probability of exactly three heads. | 4 ways, each with 1/16; 4/16 = 0.25
+C | X is B(9, 0.3). Work out the mean and P(X = 0). | 9 × 0.3 = 2.7; 0.7⁹ = 0.0404
+X | A bag has 5 red and 5 blue balls. Someone takes out 4 without putting any back and counts the red ones. Explain why the binomial distribution doesn't fit. | The probability of red changes each time; Because the draws aren't independent
+## w-amber
+C | 15% of parcels arrive late. Work out the probability that exactly 1 of 5 parcels is late. | 5 ways; 5 × 0.15 × 0.85⁴; 0.392
+C | A multiple-choice test has 5 questions with 4 options each. Work out the probability that a student who guesses gets at least one right. | P(none) = 0.75⁵; 0.2373; 1 − 0.2373 = 0.763
+C | A spinner lands on green with probability 0.4. It's spun 3 times. Work out the probability of at least two greens. | 3 × 0.4² × 0.6 = 0.288; 0.4³ = 0.064; 0.352
+X | A headteacher wants to use B(10, 0.05) for the number of students absent from a group of 10 friends. Discuss whether the model is suitable. | The number is fixed, and there are two outcomes; Friends may infect each other or stay away together, so they aren't independent; The probability may differ from student to student, so the model isn't really suitable
+## w-red
+C | A company says that 80% of its customers are satisfied. In a random sample of 6 customers, only 2 are satisfied. Work out the probability of 2 or fewer satisfied customers if the claim is true, and comment on the claim. | B(6, 0.8); P(0) = 0.2⁶ = 0.000064; P(1) = 6 × 0.8 × 0.2⁵ = 0.001536; P(2) = 15 × 0.8² × 0.2⁴ = 0.01536; Total 0.017; Very unlikely, so the claim is doubtful; But the sample is small, so more customers should be asked
+C | Seeds of a plant grow with probability 0.9. A gardener buys packs of 4. Work out the probability that all 4 grow and that at least 3 grow. A shop sells 500 packs and gives the money back if fewer than 3 grow. Work out how many packs this should affect, and give one reason why the real number may be different. | 0.9⁴ = 0.6561; 4 × 0.9³ × 0.1 = 0.2916; At least 3: 0.9477; Fewer than 3: 0.0523; About 26 packs; Seeds in a pack aren't independent: they share the same soil, water and age
+## practice
+C | X is B(6, 0.5). Work out P(X = 3). | 20 ways; 20/64 = 0.3125
+C | X is B(10, 0.35). Work out the mean. | 10 × 0.35; 3.5
+C | X is B(2, 0.6). Work out P(X = 1). | 2 × 0.6 × 0.4; 0.48
+W | Write down the row of Pascal's triangle for n = 5 and its sum. | 1, 5, 10, 10, 5, 1; 32
+C | 5% of eggs are cracked. Work out the probability that none of 6 eggs is cracked. | 0.95⁶; 0.735
+C | If P(no egg in a box is cracked) = 0.735, work out how many of 400 boxes you'd expect to contain at least one cracked egg. | 0.265 × 400; 106
+X | Explain why the number of sixes in 10 throws of a dice is binomial, although a dice has six sides. | There are only two outcomes that matter: "six" and "not six"; The throws are independent, and p is always 1/6
+C | X is B(4, 0.1). Work out P(X = 1). | 4 × 0.1 × 0.9³; 0.2916
+C | X is B(7, 0.5). Work out P(X ≤ 1). | (1 + 7) ÷ 128; 0.0625
+C | A binomial distribution has n = 10 and the mean 2.5. Work out p and P(X = 0). | p = 0.25; 0.75¹⁰ = 0.0563
+X | Describe how the shape of B(10, p) changes if p goes from 0.1 to 0.5 to 0.9. | Positive skew, then symmetrical; Then negative skew
+C | A quiz has 4 true-or-false questions. Work out the probability that somebody who guesses gets more than half of them right. | (4 + 1) ÷ 16; 0.3125
+C | 30% of drivers go too fast on a road. Work out the probability that 2 of 3 drivers do so. | 3 × 0.3² × 0.7; 0.189
+X | A footballer scores 80% of penalties. Explain one assumption that you make if you use B(5, 0.8) for the next five and why it may not be true. | The kicks are independent with a constant probability; After a miss, the player may be more nervous
+C | X is B(5, 0.4). P(0) = 0.078, P(1) = 0.259 and P(2) = 0.346. Work out P(X ≥ 3). | 1 − 0.683; 0.317
+C | The probability of a win is 1/3. Work out the probability of at least one win in 4 games. | 1 − (2/3)⁴; 0.802
+C | A machine makes 2% faulty screws. A box contains 10. Work out the probability of exactly one faulty screw. | 10 × 0.02 × 0.98⁹; 0.167
+X | A dice is thrown 10 times without a single six. P(X = 0) = 0.16. Explain whether this shows that the dice is biased. | No; Results like this happen by chance about once in six tries
+W | Write down n and p: "A family has 3 children. The number of girls is counted. Boys and girls are equally likely." | n = 3; p = 0.5
+C | A darts player hits the target with probability 0.6. Work out the probability that she hits it for the first time with the third dart, and say whether this is a binomial probability. | 0.4 × 0.4 × 0.6 = 0.096; No, because the number of trials isn't fixed
+## cards
+What does B(n, p) mean? (Higher) ~~ Binomial distribution with n trials and the probability p of success.
+What are the conditions for a binomial distribution? (Higher) ~~ Fixed number of trials, two outcomes, independent trials, constant p.
+What is the mean of B(n, p)? (Higher) ~~ np.
+How do you work out P(X = x)? (Higher) ~~ Number of ways × pˣ × q to the power (n − x), where q = 1 − p.
+How do you find the number of ways? (Higher) ~~ With Pascal's triangle or the nCr button.
+How do you find P(at least one success)? (Higher) ~~ 1 − qⁿ.
+What shape does B(n, 0.5) have? (Higher) ~~ Symmetrical.
+What shape does B(n, p) have for a small p? (Higher) ~~ Positive skew, because most results are small.
+Why isn't drawing without replacement binomial? (Higher) ~~ p changes, and the draws aren't independent.
+What is the row for n = 3 in Pascal's triangle? (Higher) ~~ 1, 3, 3, 1.
+How can the binomial distribution test a claim? (Higher) ~~ Work out how likely the result is if the claim is true. If it's very unlikely, doubt the claim.
+What is q? (Higher) ~~ The probability of failure: 1 − p.

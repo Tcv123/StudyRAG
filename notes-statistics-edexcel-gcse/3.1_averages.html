@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.1 — Averages</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.1 Averages</h1>
+<p class="spec-ref">Edexcel GCSE Statistics (1ST0) &mdash; Papers 1 and 2: Summarising data</p>
+
+<h2>What this topic covers</h2>
+
+<p>"The average person sleeps 7 hours." But which <strong>average</strong> is meant? There are several, and they can be very different. This topic shows you how to work them out and, just as important, how to <strong>choose</strong> the right one.</p>
+
+<h2>1. Mode, median and mean</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 109" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Three averages" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="st_ave" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Mode</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the most common</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">value</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Median</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the middle value</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">in order</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Mean</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">total ÷ number</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">of values</text>
+</svg></div>
+
+<p><em>5, 8, 8, 11, 13, 15</em></p>
+
+<div class="answer">
+    <p>Mode: <strong>8</strong> (it occurs twice).</p>
+</div>
+
+<div class="answer">
+    <p>Median: halfway between the 3rd and 4th values: (8 + 11) ÷ 2 = <strong>9.5</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>Mean: 60 ÷ 6 = <strong>10</strong>.</p>
+</div>
+
+<div class="definition">
+    <strong>x̄ = Σx ÷ n</strong>. Σ means "the sum of", and n is the number of values.
+</div>
+
+<h3>Which average is best?</h3>
+
+<table>
+    <tr><th>Average</th><th>Advantages</th><th>Disadvantages</th><th>Good for</th></tr>
+    <tr><td><strong>Mode</strong></td><td>Works with <strong>words</strong>; it's a real value</td><td>There may be <strong>none</strong> or several; ignores most data</td><td>Clothes sizes, favourite colours</td></tr>
+    <tr><td><strong>Median</strong></td><td><strong>Not</strong> affected by extreme values</td><td>Doesn't use <strong>all</strong> the values</td><td>Incomes, house prices, skewed data</td></tr>
+    <tr><td><strong>Mean</strong></td><td>Uses <strong>every</strong> value</td><td>Pulled up or down by <strong>extreme</strong> values</td><td>Symmetrical data; needed for the standard deviation</td></tr>
+</table>
+
+<p><em>House prices: £180,000, £190,000, £195,000, £205,000, £980,000</em></p>
+
+<div class="answer">
+    <p>Mean: £350,000. Median: <strong>£195,000</strong>. The median describes the street much better, because the mean is pulled up by one very dear house.</p>
+</div>
+
+<div class="exam-tip">A company might say "Our average salary is £45,000" and use the <strong>mean</strong>, although most people earn half of that. Always ask which average is meant.</div>
+
+<h2>2. Averages from a table</h2>
+
+<p><em>Dice scores: 1 (3), 2 (5), 3 (4), 4 (6), 5 (2), 6 (5). The frequencies are in brackets.</em></p>
+
+<table>
+    <tr><th>Score x</th><th>Frequency f</th><th>f × x</th></tr>
+    <tr><td>1</td><td>3</td><td>3</td></tr>
+    <tr><td>2</td><td>5</td><td>10</td></tr>
+    <tr><td>3</td><td>4</td><td>12</td></tr>
+    <tr><td>4</td><td>6</td><td>24</td></tr>
+    <tr><td>5</td><td>2</td><td>10</td></tr>
+    <tr><td>6</td><td>5</td><td>30</td></tr>
+    <tr><td><strong>Total</strong></td><td><strong>25</strong></td><td><strong>89</strong></td></tr>
+</table>
+
+<div class="answer">
+    <p>Mean: 89 ÷ 25 = <strong>3.56</strong>. Median: 13th value. 3 + 5 + 4 = 12, so the 13th value is a <strong>4</strong>. Mode: <strong>4</strong>.</p>
+</div>
+
+<h2>3. Averages from grouped data</h2>
+
+<p>You don't know the exact values, so you use the <strong>midpoint</strong> of each class. The result is an <strong>estimate</strong>.</p>
+
+<table>
+    <tr><th>Mass, m grams</th><th>f</th><th>Midpoint x</th><th>f × x</th></tr>
+    <tr><td>100 &lt; m ≤ 120</td><td>8</td><td>110</td><td>880</td></tr>
+    <tr><td>120 &lt; m ≤ 140</td><td>17</td><td>130</td><td>2,210</td></tr>
+    <tr><td>140 &lt; m ≤ 160</td><td>15</td><td>150</td><td>2,250</td></tr>
+    <tr><td>160 &lt; m ≤ 200</td><td>10</td><td>180</td><td>1,800</td></tr>
+    <tr><td><strong>Total</strong></td><td><strong>50</strong></td><td></td><td><strong>7,140</strong></td></tr>
+</table>
+
+<div class="answer">
+    <p>Mean ≈ 7,140 ÷ 50 = <strong>142.8 g</strong>. Modal class: 120 &lt; m ≤ 140.</p>
+</div>
+
+<div class="answer">
+    <p>The median is the 25th value: 8 + 17 = 25, so it's right at the end of the second class: about <strong>140 g</strong>. For other values, use linear <strong>interpolation</strong>, as in the topic on cumulative frequency.</p>
+</div>
+
+<h2>4. Working with means</h2>
+
+<p><strong>Total = mean × number of values.</strong> This solves most problems.</p>
+
+<p><em>The mean of 6 numbers is 12. With a seventh number, the mean is 13. What is the seventh number?</em></p>
+
+<div class="answer">
+    <p>6 × 12 = 72. 7 × 13 = 91. 91 − 72 = <strong>19</strong>.</p>
+</div>
+
+<p><em>4 boys have a mean height of 170 cm and 6 girls 160 cm. What is the mean of all ten?</em></p>
+
+<div class="answer">
+    <p>(4 × 170 + 6 × 160) ÷ 10 = 1,640 ÷ 10 = <strong>164 cm</strong>. Not 165 cm, because there are more girls.</p>
+</div>
+
+<h3>Changing all the data</h3>
+
+<p>If you <strong>add</strong> 5 to all values, the mean, median and mode all go up by 5. If you <strong>multiply</strong> all values by 3, they're multiplied by 3.</p>
+
+<h2>5. Weighted mean (Higher)</h2>
+
+<p>Sometimes certain values are more <strong>important</strong>.</p>
+
+<p><strong>Weighted mean = Σ(weight × value) ÷ Σ weights</strong></p>
+
+<p><em>Paper 1 (weight 3): 58, Paper 2 (weight 3): 66, coursework (weight 2): 81</em></p>
+
+<div class="answer">
+    <p>(3 × 58 + 3 × 66 + 2 × 81) ÷ 8 = 534 ÷ 8 = <strong>66.75</strong>.</p>
+</div>
+
+<div class="exam-tip">Divide by the sum of the <strong>weights</strong>, not by the number of values.</div>
+
+<h2>6. Geometric mean (Higher)</h2>
+
+<p><strong>Geometric mean of n values = nth root of their product</strong></p>
+
+<p><em>4 and 9:</em> √(4 × 9) = √36 = <strong>6</strong>. <em>5, 8 and 25:</em> ∛1,000 = <strong>10</strong>.</p>
+
+<p>It's used for <strong>growth rates</strong>, because growth is multiplied and not added.</p>
+
+<p><em>A price rises by 10% and then by 30%. What is the average yearly rise?</em></p>
+
+<div class="answer">
+    <p>Multipliers: 1.1 and 1.3. √(1.1 × 1.3) = √1.43 = 1.196, so <strong>19.6%</strong>. The ordinary mean (20%) is slightly too high.</p>
+</div>
+
+<p><em>A club grew by 20% and 5% and then fell by 10%.</em></p>
+
+<div class="answer">
+    <p>1.2 × 1.05 × 0.9 = 1.134. ∛1.134 = 1.043, so <strong>4.3%</strong> a year.</p>
+</div>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>A company has 9 workers who earn £20,000 and a boss who earns £220,000. Explain why the mean of £40,000 is misleading. (2 marks)</em></p>
+
+<div class="answer">
+    <p>Nobody earns about £40,000. Nine out of ten people earn only half of this, because the boss's salary pulls the mean up. The median of £20,000 would describe the salaries better.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Forgetting to put the values in <strong>order</strong> before finding the median.</li>
+    <li>Dividing by the number of <strong>rows</strong> in a table instead of the total frequency.</li>
+    <li>Using the <strong>ends</strong> of classes instead of the midpoints.</li>
+    <li>Averaging two means without looking at the <strong>size</strong> of the groups.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you find all three averages from a list and from a table?</li>
+    <li>Can you estimate a mean from grouped data and explain why it's an estimate?</li>
+    <li>Can you choose and justify an average?</li>
+    <li>Can you work backwards from a mean?</li>
+    <li>Can you use the weighted and the geometric mean?</li>
+</ul>
+
+</div>
+</body>
+</html>

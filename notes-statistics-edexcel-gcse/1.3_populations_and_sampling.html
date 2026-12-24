@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.3 — Populations and Sampling</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.3 Populations and Sampling</h1>
+<p class="spec-ref">Edexcel GCSE Statistics (1ST0) &mdash; Papers 1 and 2: Collecting data</p>
+
+<h2>What this topic covers</h2>
+
+<p>You can't ask 67 million people what they had for breakfast. So you ask <strong>some</strong> of them and hope that they're typical. This topic explains how to choose these people so that the results can be <strong>trusted</strong>.</p>
+
+<h2>1. Important terms</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="From population to sample" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="st_pop" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="209.33333333333334" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="114.66666666666667" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Population</text><text x="114.66666666666667" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">everyone you</text><text x="114.66666666666667" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">want to know about</text><rect x="245.33333333333334" y="10" width="209.33333333333334" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sample frame</text><text x="350" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">a list of the</text><text x="350" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">population</text><line x1="221.33333333333334" y1="55.5" x2="242.33333333333334" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#st_pop)"/><rect x="480.6666666666667" y="10" width="209.33333333333334" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="585.3333333333334" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Sample</text><text x="585.3333333333334" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">the people</text><text x="585.3333333333334" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">you ask</text><line x1="456.6666666666667" y1="55.5" x2="477.6666666666667" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#st_pop)"/>
+</svg></div>
+
+<div class="definition">
+    The <strong>population</strong> is everyone or everything that you want to study.
+</div>
+
+<div class="definition">
+    A <strong>sample frame</strong> is a <strong>list</strong> of all members of the population.
+</div>
+
+<div class="definition">
+    A <strong>sample</strong> is the part of the population that you collect data from.
+</div>
+
+<p>"Population" doesn't have to mean <strong>people</strong>. It can be all bottles that a factory makes in a day or all oak trees in a forest. It depends on the <strong>question</strong>.</p>
+
+<p><em>You want to find out how much homework Year 9 students at your school do.</em></p>
+
+<div class="answer">
+    <p>Population: all Year 9 students at your school. Sample frame: the register of Year 9. Sample: for example, 30 of these students.</p>
+</div>
+
+<p>Sometimes there's <strong>no</strong> sample frame. Nobody has a list of all the fish in a lake.</p>
+
+<h2>2. Census or sample?</h2>
+
+<div class="definition">
+    A <strong>census</strong> collects data from the <strong>whole</strong> population.
+</div>
+
+<table>
+    <tr><th></th><th>Census</th><th>Sample</th></tr>
+    <tr><td><strong>Advantages</strong></td><td><strong>Everyone</strong> is included, so the result is accurate</td><td><strong>Cheaper</strong>, quicker, less data to process</td></tr>
+    <tr><td><strong>Disadvantages</strong></td><td><strong>Expensive</strong>, slow, hard to reach everybody</td><td>May not be <strong>typical</strong>; different samples give different results</td></tr>
+</table>
+
+<p>You <strong>must</strong> use a sample if testing destroys the item, such as light bulbs or cars in crash tests.</p>
+
+<h2>3. Sampling methods</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 208" style="width:100%;max-width:700px;height:auto" role="img" aria-label="Sampling methods" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="st_sam" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="118.66666666666667" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Random</text><text x="118.66666666666667" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Everyone has an</text><text x="118.66666666666667" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">equal chance</text><rect x="241.33333333333334" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Systematic</text><text x="350" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Every nth item</text><text x="350" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">from a list</text><rect x="472.6666666666667" y="10" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="581.3333333333334" y="40.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Stratified</text><text x="581.3333333333334" y="57.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Same proportions</text><text x="581.3333333333334" y="74.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">as the population</text><rect x="10" y="109" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="118.66666666666667" y="139.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Quota</text><text x="118.66666666666667" y="156.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Fixed numbers</text><text x="118.66666666666667" y="173.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">from each group</text><rect x="241.33333333333334" y="109" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="350" y="139.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Cluster</text><text x="350" y="156.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Whole groups</text><text x="350" y="173.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">chosen at random</text><rect x="472.6666666666667" y="109" width="217.33333333333334" height="85" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="581.3333333333334" y="139.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Convenience</text><text x="581.3333333333334" y="156.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Whoever is</text><text x="581.3333333333334" y="173.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">easy to reach</text>
+</svg></div>
+
+<table>
+    <tr><th>Method</th><th>How?</th><th>Advantage</th><th>Disadvantage</th></tr>
+    <tr><td><strong>Random</strong></td><td>Number everyone, use <strong>random numbers</strong></td><td>Everyone has an <strong>equal</strong> chance, no bias</td><td>Needs a sample <strong>frame</strong></td></tr>
+    <tr><td><strong>Systematic</strong></td><td>Random start, then every <strong>nth</strong> item</td><td><strong>Easy</strong> with a long list</td><td>A <strong>pattern</strong> in the list may cause bias</td></tr>
+    <tr><td><strong>Stratified</strong></td><td>Groups in the same <strong>proportion</strong> as in the population, chosen at random within each</td><td>All groups are <strong>represented</strong></td><td>You need to know the <strong>size</strong> of each group</td></tr>
+    <tr><td><strong>Quota</strong></td><td>An interviewer asks a <strong>fixed number</strong> from each group</td><td><strong>No</strong> sample frame needed</td><td>The interviewer <strong>chooses</strong>, so bias is possible</td></tr>
+    <tr><td><strong>Cluster</strong></td><td>Choose whole <strong>groups</strong> at random</td><td>Cheap, little <strong>travel</strong></td><td>People in one cluster may be <strong>alike</strong></td></tr>
+    <tr><td><strong>Convenience</strong> (opportunity)</td><td>Ask whoever is <strong>easy</strong> to reach</td><td>Very <strong>quick</strong></td><td>Probably <strong>biased</strong></td></tr>
+    <tr><td><strong>Judgement</strong></td><td>The researcher picks <strong>typical</strong> members</td><td>Uses an <strong>expert's</strong> knowledge</td><td>Depends on <strong>opinion</strong></td></tr>
+</table>
+
+<p>Convenience, judgement and quota sampling aren't <strong>random</strong>. Systematic sampling isn't fully random either: after the first item, all the others are <strong>fixed</strong>.</p>
+
+<h3>A systematic sample step by step</h3>
+
+<p><em>A factory makes 2,400 bottles a day. Take a systematic sample of 60.</em></p>
+
+<div class="answer">
+    <p>Interval: 2,400 ÷ 60 = <strong>40</strong>.</p>
+</div>
+
+<div class="answer">
+    <p>Choose a <strong>random</strong> number from 1 to 40, for example 17.</p>
+</div>
+
+<div class="answer">
+    <p>Take bottles 17, 57, 97, 137 and so on.</p>
+</div>
+
+<p><strong>Danger:</strong> if the machine makes a mistake with every 40th bottle, the sample contains either <strong>only</strong> bad bottles or <strong>none</strong>.</p>
+
+<h3>Quota or stratified?</h3>
+
+<p>Both use groups. The difference is <strong>who chooses</strong>. In a stratified sample, people in each group are chosen by <strong>random</strong> numbers. In a quota sample, the interviewer walks up to people until the quota is full.</p>
+
+<h2>4. Bias</h2>
+
+<div class="definition">
+    A sample is <strong>biased</strong> if it doesn't represent the population fairly.
+</div>
+
+<table>
+    <tr><th>Situation</th><th>Who is missing or over-represented?</th></tr>
+    <tr><td>Asking about fitness <strong>outside a gym</strong></td><td>Fit people are over-represented</td></tr>
+    <tr><td>Asking about jobs at <strong>11 am</strong> in a shopping centre</td><td>People at work are missing</td></tr>
+    <tr><td>Asking bus <strong>passengers</strong> about the bus service</td><td>People who don't use the bus are missing</td></tr>
+    <tr><td>A TV show asks viewers to <strong>call</strong></td><td>People with strong opinions choose <strong>themselves</strong></td></tr>
+</table>
+
+<h3>How large should a sample be?</h3>
+
+<p>A <strong>larger</strong> random sample is more reliable. But size doesn't remove <strong>bias</strong>. 10,000 answers on a website for car fans tell you less about all voters than 1,000 voters who were chosen at random.</p>
+
+<p>Two random samples from the same population usually give slightly <strong>different</strong> results. That isn't a mistake. They contain different people.</p>
+
+<h3>Estimating from a sample</h3>
+
+<p><em>In a sample of 80 people, 52 own a car. The population is 14,000. Estimate how many own a car.</em></p>
+
+<div class="answer">
+    <p>52 ÷ 80 = 0.65. 0.65 × 14,000 = <strong>9,100</strong>. This is good only if the sample is <strong>representative</strong>.</p>
+</div>
+
+<h2>5. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> investigation question.</p>
+
+<p><em>A leisure centre has 6,000 members on a database. The manager plans to ask the first 100 people who come in on Saturday. What's wrong, and what would be better?</em></p>
+
+<div class="answer">
+    <p>Only members who come on Saturdays can be chosen, so people who use the centre during the week are missing. Members who are unhappy may have stopped coming, so the results would probably be too positive. The manager should use the database as a sample frame, number the members from 1 to 6,000 and use a random number generator to choose 100 different numbers. Then every member has the same chance of being asked.</p>
+</div>
+
+<div class="exam-tip">Always write in the <strong>context</strong> of the question: members, Saturday, database. General sentences such as "It's biased" get few marks.</div>
+
+<h2>6. Common mistakes</h2>
+
+<ul>
+    <li>Mixing up <strong>sample</strong> and <strong>sample frame</strong>. The frame is a <strong>list</strong>.</li>
+    <li>Saying that "random" means "just anybody". In statistics, it means an <strong>equal chance</strong>.</li>
+    <li>Forgetting the <strong>random start</strong> in systematic sampling.</li>
+    <li>Thinking that a large sample can't be <strong>biased</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you identify the population, sample frame and sample?</li>
+    <li>Can you describe seven sampling methods?</li>
+    <li>Can you give an advantage and a disadvantage of each?</li>
+    <li>Can you explain how a sample can be biased?</li>
+    <li>Can you work out the interval for a systematic sample?</li>
+</ul>
+
+</div>
+</body>
+</html>

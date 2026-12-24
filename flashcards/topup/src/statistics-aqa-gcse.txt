@@ -1,0 +1,707 @@
+deck: Statistics|AQA|gcse
+# AQA GCSE Statistics (8382).
+# Made by scripts/build-course.js from scripts/courses/statistics-aqa-gcse/.
+
+## 1.1
+What are the five stages of the statistical enquiry cycle? ~~ Plan, collect, process and present, interpret, evaluate.
+What makes a good hypothesis? ~~ It's a clear statement that can be tested with data.
+What constraints can an investigation have? ~~ Time, cost, ethics, confidentiality and convenience.
+How can you deal with non-response? ~~ Follow up, send reminders, keep it short, offer anonymity, or ask more people than you need.
+Why do you carry out a pilot survey? ~~ To find problems with the questions or the method before the main survey.
+What do you do if the data don't support the hypothesis? ~~ Report it honestly and perhaps write a new hypothesis.
+How do you work out a response rate? ~~ Answers received ÷ forms sent out × 100.
+What is a "hypothesis"? ~~ A statement that can be tested with data.
+What is the first stage of the statistical enquiry cycle? ~~ Planning.
+Which stage comes directly after planning? ~~ Collecting data.
+What do you do in the "processing" stage? ~~ Draw diagrams and do calculations.
+What do you do when you "interpret" results? ~~ Explain what they show about the hypothesis.
+What happens in the "evaluation" stage? ~~ You say what went well and what could be improved.
+What is a "constraint" on an investigation? ~~ Something that limits what you can do.
+What does "confidential" mean? ~~ Personal details are kept private.
+What is "non-response"? ~~ People who are asked don't answer.
+Why is it called a "cycle"? ~~ The results can lead to a new hypothesis.
+What is a "pilot survey"? ~~ A small trial run before the main survey.
+What does a hypothesis need to be? ~~ Testable.
+Which is an ethical issue? ~~ Asking children about family problems.
+What must you do before you ask young children questions for a study? ~~ Get permission from their parents.
+Which data would be hardest to collect? ~~ How often people have stolen something.
+What is a "variable"? ~~ Something that can change or differ.
+What should you decide in the planning stage? ~~ Which data you need and how to get them.
+Which word describes a study that costs little time and effort? ~~ Convenient.
+Which is the best way to improve "Older cars are worse"? ~~ The older a car is, the lower its value.
+Which problem is most likely if you ask adults how much they earn? ~~ Many won't answer or won't tell the truth.
+How could you reduce the number of people who don't answer a postal survey? ~~ Send a reminder and keep it short.
+Why should you write the hypothesis before collecting data? ~~ So that you collect the data that you really need.
+Which plan avoids asking people directly about a private topic? ~~ Using published data from a reliable source.
+
+## 1.2
+What is the difference between qualitative and quantitative data? ~~ Qualitative: words. Quantitative: numbers.
+What is the difference between discrete and continuous data? ~~ Discrete: only certain values (counting). Continuous: any value (measuring).
+What is the difference between primary and secondary data? ~~ Primary: you collect them. Secondary: someone else has collected them.
+What is the difference between explanatory and response variables? ~~ The explanatory one may cause the change (x-axis). The response one is affected (y-axis).
+What are the pros and cons of grouping data? ~~ Easier to see patterns, but the exact values are lost.
+What must class intervals not have? ~~ Gaps or overlaps.
+What is multivariate data? (Higher) ~~ More than two variables are recorded for each item.
+Why should you say where secondary data come from? ~~ So that others can check how reliable the source is.
+What is "qualitative" data? ~~ Data in words, such as colours.
+What is "quantitative" data? ~~ Data in numbers.
+What is "discrete" data? ~~ Numbers that can take only certain values.
+What is "continuous" data? ~~ Numbers that can take any value in a range.
+What is "primary" data? ~~ Data you collect yourself for your own purpose.
+What is "secondary" data? ~~ Data that somebody else has collected.
+What does "bivariate" data mean? ~~ Two variables are recorded for each person or item.
+What is "raw" data? ~~ Data that haven't been processed yet.
+What is "ordinal" data? ~~ Data that can be put in order, such as grades.
+What does "categorical" data mean? ~~ Data sorted into groups without overlap.
+What is the "explanatory variable"? ~~ The variable that you think causes a change.
+What is another name for the "response variable"? ~~ Dependent variable.
+What is "grouped" data? ~~ Data put into class intervals.
+Which is an advantage of primary data? ~~ You know exactly how they were collected.
+Which is an advantage of secondary data? ~~ They're quick and often cheap to get.
+Which pair of variables would give bivariate data? ~~ The height and mass of each of 30 students.
+What do you lose when you group data? ~~ The exact values.
+What is an advantage of grouping data? ~~ It's easier to see a pattern in a large set of data.
+What is wrong with the classes 0–10, 10–20 and 20–30 for marks in a test? ~~ They overlap, so 10 and 20 fit into two classes.
+Why might data from a company's own website be unreliable? ~~ It may show only data that make it look good.
+Which data would you almost certainly get from a secondary source? ~~ Population of the UK in 1901.
+Which variable is categorical although it's written with numbers? ~~ A bus route number.
+
+## 1.3
+What is the difference between a population and a sample? ~~ Population: everyone or everything you want to study. Sample: the part you collect data from.
+What is a sample frame? ~~ A list of all members of the population.
+How does systematic sampling work? ~~ Choose a random start, then take every nth item.
+What is the difference between quota and stratified sampling? ~~ Both use groups, but in a stratified sample people are chosen at random within each group.
+What is cluster sampling? ~~ Whole groups are chosen at random, and everyone or many people in them are asked.
+What are the pros and cons of a census? ~~ Includes everyone, but takes a long time and is expensive.
+What makes a sample biased? ~~ Some members of the population are more likely to be chosen than others.
+What is a "population" in statistics? ~~ Everyone or everything that you want to study.
+What is a "sample"? ~~ A part of the population that you collect data from.
+What is a "sample frame"? ~~ A list of all members of the population.
+What is a "census"? ~~ A survey of the whole population.
+What is a "random" sample? ~~ Every member has an equal chance of being chosen.
+What is "convenience" sampling? ~~ Asking the people who are easiest to reach.
+What is "systematic" sampling? ~~ Choosing every nth item from a list.
+What is "quota" sampling? ~~ An interviewer asks a fixed number of people from each group.
+What is "cluster" sampling? ~~ Whole groups are chosen at random.
+What does "stratified" mean? ~~ Divided into groups that are sampled in proportion.
+What does "bias" mean? ~~ The sample doesn't represent the population fairly.
+What is an advantage of a sample over a census? ~~ It's cheaper and quicker.
+What is an advantage of a census? ~~ It includes the whole population.
+Which could be a sample frame for the students of a school? ~~ The school register.
+How could you choose 5 names from 20 at random? ~~ Put all the names in a hat and draw five.
+How often is the UK census usually carried out? ~~ Every 10 years.
+What is "judgement" sampling? ~~ The researcher decides who seems suitable.
+Which sample is likely to be the most reliable? ~~ 500 people chosen at random.
+What is an advantage of quota sampling? ~~ You don't need a sample frame.
+What is a disadvantage of quota sampling? ~~ The interviewer chooses whom to ask, so there may be bias.
+What is the population if you want to find out how much homework Year 9 students at your school do? ~~ All Year 9 students at your school.
+Why might a phone survey using a list of landline numbers be biased? ~~ Many young people have only a mobile phone.
+What is an advantage of cluster sampling for a country-wide survey of schools? ~~ Interviewers travel to only a few places.
+
+## 1.4
+How do you work out the number for each stratum? ~~ Stratum size ÷ population × sample size.
+How do you choose people within a stratum? ~~ At random, for example with random numbers.
+What do you do with random numbers that are too large or repeated? ~~ Ignore them and take the next one.
+How can you turn Ran# into a whole number from 1 to n? ~~ Multiply by n and round up.
+What do you do if rounded strata don't add up to the sample size? ~~ Adjust the group whose value was closest to rounding the other way.
+What are ways of choosing at random? ~~ Names in a hat, dice, cards, random number tables, calculator or computer.
+Why are strata useful? ~~ Groups with different views are represented in the right proportion.
+What is a stratum? ~~ One of the groups that a population is divided into.
+What do you need to know to take a stratified sample? ~~ The size of each group and a list of its members.
+Why is pointing at a list with your eyes closed not random? ~~ You're more likely to hit the middle, so the chances aren't equal.
+How do you work back from a stratified sample to the population? ~~ Number in the sample ÷ sample size × population.
+Why aren't equal numbers from each group fair if the groups differ in size? ~~ Small groups would be over-represented.
+When is a simple random sample good enough? ~~ When there are no groups that are likely to give different answers.
+How many digits do you use for a list of 480 names? ~~ Three: 001 to 480.
+How do you stratify by two categories? (Higher) ~~ Use each small group, such as Year 9 boys: group size ÷ whole population × sample size.
+Which button on a calculator can help you choose a random sample? ~~ Ran# or RanInt.
+What do you do if a random number comes up twice? ~~ Ignore it the second time and take the next one.
+What is a "stratum"? ~~ A group within the population.
+What must the strata of a population not do? ~~ Overlap.
+What is the formula for the number from a stratum? ~~ Stratum size ÷ population × sample size.
+How are people chosen within each stratum? ~~ At random.
+What is a random number table? ~~ A list of digits in no pattern.
+Why must you mix the names in a hat? ~~ So that each has the same chance.
+What is the total of the numbers from all strata? ~~ The sample size.
+What does a stratified sample make sure of? ~~ Every group is represented fairly.
+Why is a stratified sample better than a simple random sample for a school with 900 pupils and 60 teachers? ~~ A simple random sample might include too few teachers.
+Which information do you need for a stratified sample but not for a simple random sample? ~~ The size of each group.
+Which numbers should be given to 365 days in order to use a random number table? ~~ 001 to 365.
+What happens if a stratified sample uses equal numbers from groups of very different size? ~~ Small groups are over-represented.
+Why are three-digit random numbers over 480 ignored for a list of 480 people? ~~ Nobody on the list has these numbers.
+
+## 1.5
+What makes a good survey question? ~~ Neutral, clear, one topic, a time period, and boxes without gaps or overlaps.
+What is a leading question? ~~ One that pushes people towards a certain answer.
+What is the difference between reliable and valid? ~~ Reliable: similar results if repeated. Valid: measures what it should.
+What are the three types of experiment? ~~ Laboratory, field and natural.
+What does cleaning data mean? ~~ Finding and dealing with errors, missing values and wrong formats.
+What is an extraneous variable? ~~ Something you're not studying that could affect the results.
+What are a control group and matched pairs? (Higher) ~~ Control group: gets no treatment. Matched pairs: similar people, one of whom gets the treatment.
+What is a "closed" question? ~~ A question with a fixed set of answers.
+What is an "open" question? ~~ A question that allows any answer.
+What is a "leading" question? ~~ A question that pushes people towards one answer.
+What does "reliable" mean? ~~ Repeating the measurement gives similar results.
+What does "valid" mean? ~~ It measures what it's supposed to measure.
+What is a "respondent"? ~~ A person who answers the questions.
+Where does a "laboratory experiment" take place? ~~ In a place where conditions are controlled.
+What is a "field experiment"? ~~ An experiment in normal, everyday surroundings.
+What is a "simulation"? ~~ A model that imitates a real situation.
+What is an advantage of an interview? ~~ The interviewer can explain the questions.
+What is an advantage of an online questionnaire? ~~ It reaches many people cheaply.
+What does "cleaning" data mean? ~~ Correcting or removing errors before processing.
+Which entry in a list of students' ages must be wrong? ~~ 142.
+What is an "anomaly"? ~~ A value that doesn't fit the pattern.
+What is a problem with the answer boxes "0–5", "5–10" and "10–15"? ~~ They overlap.
+What is missing from the question "How much TV do you watch?" with the boxes "a little" and "a lot"? ~~ A time period and exact amounts.
+What should you do with units such as "cm" typed into a spreadsheet cell with a number? ~~ Remove them so that the numbers can be used.
+What does "observation" mean as a way of collecting data? ~~ Watching and recording what happens.
+What is a "data collection sheet"? ~~ A table for recording results.
+What is wrong with the question "How often do you eat junk food? Never / Sometimes / Often"? ~~ "Sometimes" and "often" mean different things to different people.
+Which question about the time spent on homework is best? ~~ How many hours did you spend on homework last week? 0–2, more than 2 to 5, more than 5 to 10, more than 10.
+What is an advantage of a laboratory experiment over a field experiment? ~~ Extraneous variables can be controlled more easily.
+What is a disadvantage of a laboratory experiment? ~~ People may behave differently from normal.
+
+## 2.1
+What does a pictogram need? ~~ A key and symbols of the same size.
+What does a two-way table show? ~~ Data sorted by two categories, with totals for rows and columns.
+What is the difference between a multiple and a composite bar chart? ~~ Multiple: bars next to each other. Composite: one bar divided into parts.
+When should you use a percentage composite bar chart? ~~ When you compare proportions in groups of different sizes.
+What are the three rules for a stem-and-leaf diagram? ~~ One-digit leaves, in order, and a key.
+What is the advantage of a stem-and-leaf diagram? ~~ It keeps the original values and shows the shape.
+How do you find the position of the median? ~~ (n + 1) ÷ 2.
+When do you use a line graph? ~~ For data that change over time.
+What do you compare in two sets of data? ~~ An average and a measure of spread, in context.
+How do you work out the total from a "number of goals" frequency table? ~~ Multiply each number by its frequency and add up.
+Why is a value read between two points on a line graph only an estimate? ~~ You don't know what really happened between the two times.
+How do you order the leaves on the left side of a back-to-back diagram? ~~ Outwards from the stem, with the smallest next to it.
+What does "frequency" mean? ~~ How often something occurs.
+What does a tally of four lines with one line across them stand for? ~~ 5.
+What does every pictogram need? ~~ A key.
+What must there be between the bars of a bar chart? ~~ Gaps of equal width.
+What does a "multiple bar chart" show? ~~ Bars for two or more groups next to each other.
+What does a "composite bar chart" show? ~~ Bars that are divided into parts.
+What do you call a chart that uses thin lines instead of bars? ~~ Bar-line chart.
+What does a stem-and-leaf diagram show that a bar chart doesn't? ~~ The original values.
+How do you find a total from a frequency table? ~~ Add the frequencies.
+What is a "back-to-back" stem-and-leaf diagram used for? ~~ Comparing two sets of data.
+Which diagram is best for the number of students who chose each sport? ~~ Bar chart.
+What should the frequency axis of a bar chart start at? ~~ 0.
+What does a bar of height 12 in a bar chart mean? ~~ The item occurred 12 times.
+What is an advantage of a percentage composite bar chart? ~~ You can compare proportions of groups of different sizes.
+Which diagram would you use to compare the number of boys and girls in each of five clubs? ~~ A multiple bar chart.
+What does a gap in a stem-and-leaf diagram (a stem without leaves) mean? ~~ There are no values in this range.
+Which question can be answered with a bar-line chart of scores in a quiz? ~~ Which score occurred most often?.
+In a stem-and-leaf diagram with the key 3|4 = 34, what does 5|0 mean? ~~ 50.
+
+## 2.2
+How do you work out an angle in a pie chart? ~~ Frequency ÷ total × 360.
+How do you work out a frequency from an angle? ~~ Angle ÷ 360 × total.
+What does a pie chart show, and what doesn't it show? ~~ It shows proportions, but not the numbers unless the total is given.
+What does a wide base in a population pyramid mean? ~~ A high birth rate and many young people.
+What does a wide top in a population pyramid mean? ~~ Many old people and a high life expectancy.
+What is a choropleth map? ~~ A map with regions in different shades. Darker usually means a higher value.
+What is a weakness of choropleth maps? ~~ They hide differences within regions, and you can't see exact values.
+What is proportional to the totals in comparative pie charts? (Higher) ~~ The areas, not the radii.
+How do you find the second radius in comparative pie charts? (Higher) ~~ r₂ = r₁ × √(total 2 ÷ total 1).
+How do you find the overlap in a Venn diagram? ~~ Add both groups and subtract the number in at least one group.
+Why should choropleth maps show rates rather than totals? ~~ Regions have different populations, so totals aren't a fair comparison.
+By what does the area change if the radius is doubled? ~~ It becomes four times as large.
+What does the region outside the circles of a Venn diagram show? ~~ People or things that belong to neither group.
+How many degrees are there in a full pie chart? ~~ 360.
+What does a pie chart show best? ~~ Proportions of a whole.
+What is the formula for the angle of a sector? ~~ Frequency ÷ total × 360.
+What does a "population pyramid" show? ~~ The age groups of males and females.
+Where are the youngest people in a population pyramid? ~~ At the bottom.
+What does a "choropleth map" use to show data? ~~ Shading in different strengths.
+What does a darker area on a choropleth map usually mean? ~~ A higher value.
+What do both a choropleth map and a pictogram need? ~~ A key.
+What do you use to measure the angles of a pie chart? ~~ A protractor.
+What is a disadvantage of a pie chart? ~~ It doesn't show the total number unless it's written down.
+What does the overlap of two circles in a Venn diagram show? ~~ Members of both groups.
+Which is a good use of a pie chart? ~~ How a family spends its income.
+What is a disadvantage of a choropleth map? ~~ It hides differences within each region.
+What must be in proportion to the frequencies in comparative pie charts? (Higher) ~~ The areas.
+Which angle belongs to 35%? ~~ 126°.
+Why does a pie chart with 14 categories not work well? ~~ The sectors are too small to compare.
+Which feature would show that women live longer in a population pyramid? ~~ Longer bars for females in the oldest groups.
+
+## 2.3
+What is cumulative frequency? ~~ A running total of the frequencies.
+Where do you plot points on a cumulative frequency graph? ~~ At the upper end of each class.
+How do you find the median and quartiles on a cumulative frequency graph? ~~ Read across at a half, a quarter and three quarters of the total.
+What is the formula for the IQR? ~~ UQ − LQ.
+Which five values are shown in a box plot? ~~ Lowest, LQ, median, UQ and highest.
+How much of the data is in each section of a box plot? ~~ A quarter (25%).
+What does a steep section of a cumulative frequency graph mean? ~~ Many values lie in this class.
+What does the 80th percentile mean? ~~ 80% of the values are at or below it.
+What is the interdecile range? (Higher) ~~ 90th percentile − 10th percentile.
+What is linear interpolation? ~~ Estimating a value by assuming that the data are spread evenly within the class.
+How do you see skew in a box plot? ~~ Positive: the median is closer to the LQ. Negative: it's closer to the UQ.
+What are the positions of quartiles for a small set of data? ~~ (n + 1) ÷ 4 and 3(n + 1) ÷ 4.
+What is "cumulative frequency"? ~~ A running total of the frequencies.
+Where do you plot the points of a cumulative frequency graph for grouped data? ~~ At the upper end of each class.
+What does the last cumulative frequency equal? ~~ The total number of values.
+Where do you read off the median for 80 values on a cumulative frequency graph? ~~ At 40.
+Where do you read off the lower quartile for 80 values? ~~ At 20.
+Where do you read off the upper quartile for 200 values? ~~ At 150.
+What does IQR stand for? ~~ Interquartile range.
+How do you work out the IQR? ~~ Upper quartile − lower quartile.
+Which five values do you need for a box plot? ~~ Lowest, LQ, median, UQ, highest.
+What does the line inside the box of a box plot show? ~~ The median.
+What percentage of the data lies in the box of a box plot? ~~ 50%.
+What percentage of the data is below the lower quartile? ~~ 25%.
+What does a cumulative frequency graph never do? ~~ Go down.
+What is another name for the 50th percentile? ~~ The median.
+What is another name for the 75th percentile? ~~ The upper quartile.
+What shape does a typical cumulative frequency curve have? ~~ A stretched S.
+What is an advantage of box plots? ~~ Two sets of data are easy to compare.
+Which value of the cumulative frequency gives the 90th percentile of 60 values? ~~ 54.
+
+## 2.4
+When do you use a histogram? ~~ For grouped continuous data.
+What is the difference between a histogram and a bar chart? ~~ A histogram has no gaps, a continuous scale, and the area shows the frequency.
+How do you draw a frequency polygon? ~~ Plot the frequencies at the midpoints of the classes and join them with straight lines.
+What is the formula for frequency density? (Higher) ~~ Frequency density = frequency ÷ class width.
+How do you get the frequency from a histogram? (Higher) ~~ Frequency = frequency density × class width, which is the area.
+When may the vertical axis be labelled "frequency"? ~~ Only when all classes have the same width.
+How do you find part of a bar's frequency? (Higher) ~~ Multiply the density by the width of the part. You assume that values are spread evenly.
+What are the class boundaries of "10–19 cm", measured to the nearest cm? ~~ 9.5 cm and 19.5 cm.
+What do frequency polygons do well? ~~ They compare two or more distributions on the same axes.
+What do two peaks in a histogram suggest? ~~ The data may come from two different groups.
+Why is it wrong to plot frequencies when the classes have different widths? (Higher) ~~ Wide classes look more important than they are.
+How do you find the midpoint of a class? ~~ Add the two boundaries and divide by 2.
+What does a tail on the right of a histogram mean? ~~ Positive skew: most values are low, with a few high ones.
+What does the modal class mean? ~~ The class with the highest frequency (or the highest frequency density if the widths differ).
+What kind of data is shown in a histogram? ~~ Grouped continuous data.
+What's the main difference between a histogram and a bar chart? ~~ There are no gaps between the bars.
+Where do you plot the points of a frequency polygon? ~~ At the midpoint of each class.
+How do you join the points of a frequency polygon? ~~ With straight lines.
+What is the midpoint of the class 20 < x ≤ 30? ~~ 25.
+What is the class width of 15 < t ≤ 40? ~~ 25.
+What does the area of a bar in a histogram show? (Higher) ~~ The frequency.
+What is on the vertical axis of a histogram with unequal classes? (Higher) ~~ Frequency density.
+What is the "modal class" when all classes have the same width? ~~ The class with the highest frequency.
+What may be on the vertical axis of a histogram with equal class widths? ~~ Frequency.
+What is an advantage of frequency polygons? ~~ Two distributions can be compared on one graph.
+Which data suit a histogram? ~~ The masses of 200 apples.
+What do you call the points at the ends of a class? ~~ Class boundaries.
+What does a histogram's horizontal axis need? ~~ A continuous scale.
+Why do we use frequency density instead of frequency when classes have different widths? (Higher) ~~ Otherwise, wide classes would look too important.
+What does a histogram with a long tail to the right show? ~~ Positive skew.
+
+## 2.5
+Which diagram shows a relationship between two variables? ~~ A scatter diagram.
+Which diagram shows change over time? ~~ A line graph or time series.
+Which diagram is best for comparing average and spread? ~~ Box plots.
+Which diagram suits grouped continuous data? ~~ A histogram.
+Which diagram suits qualitative data? ~~ A bar chart, pie chart or pictogram.
+What makes a graph misleading? ~~ An axis that doesn't start at zero, unequal steps, no labels, 3D effects, wrong areas or unequal widths.
+What does an axis that doesn't start at zero do? ~~ It makes small differences look large.
+What happens if height and width of a picture are both doubled? ~~ Its area is four times as large, so the increase looks too large.
+What should you check when you see a percentage in an advert? ~~ How many people were asked, who they were and what it's compared with.
+Why shouldn't you use 3D charts? ~~ Heights and sectors are hard to compare, because the front looks larger.
+What is wrong with connecting categories in a line graph? ~~ There's nothing between the categories.
+Which diagram shows how two variables are related? ~~ Scatter diagram.
+Which diagram is best for showing sales in each month of a year? ~~ Time series graph.
+Which diagram is best for comparing the spread of two sets of data? ~~ Two box plots.
+Which diagram is best for unemployment in the regions of a country? ~~ Choropleth map.
+Which diagram shows grouped continuous data? ~~ Histogram.
+What is a "truncated" axis? ~~ An axis that doesn't start at zero.
+What does a truncated frequency axis do to differences between bars? ~~ It makes them look larger.
+What should the numbers on a scale do? ~~ Go up in equal steps.
+Why are 3D bar charts often misleading? ~~ It's hard to read off the heights.
+Why is a pie chart drawn at an angle in 3D misleading? ~~ The sectors in front look larger.
+Which diagram would you use for the parts of a whole? ~~ Pie chart.
+Which diagram keeps the original values of 20 test marks? ~~ Stem-and-leaf diagram.
+What is a "spreadsheet"? ~~ Software for storing and processing data in rows and columns.
+What does a formula in a spreadsheet do? ~~ It calculates a value automatically.
+Which diagram can show two groups on one set of axes most clearly? ~~ Frequency polygons.
+What should bars in a simple bar chart have? ~~ The same width.
+Who might choose a misleading graph on purpose? ~~ A company that wants its product to look better.
+Which diagram is best for the ages of 5,000 visitors to a museum? ~~ Histogram.
+Which diagram best shows the relationship between age and value of cars? ~~ Scatter diagram with age on the x-axis.
+
+## 3.1
+What are the mean, median and mode? ~~ Mean: total ÷ number. Median: middle value in order. Mode: most common value.
+What are the pros and cons of the mean? ~~ Uses all values, but is affected by extreme values.
+What are the pros and cons of the median? ~~ Not affected by extreme values, but doesn't use all the data.
+What are the pros and cons of the mode? ~~ Works with words and is easy to find, but there may be none or several.
+How do you estimate the mean of grouped data? ~~ Σ(frequency × midpoint) ÷ Σ frequency.
+How do you find the total from a mean? ~~ Mean × number of values.
+What is the formula for a weighted mean? (Higher) ~~ Σ(weight × value) ÷ Σ weights.
+What is the geometric mean of n values? (Higher) ~~ The nth root of their product.
+When do you use the geometric mean? (Higher) ~~ For average growth rates or multipliers.
+What happens to the averages if you add 5 to all values? ~~ Mean, median and mode all go up by 5.
+What happens to the averages if you double all values? ~~ Mean, median and mode all double.
+Which average is best if there are extreme values? ~~ The median.
+What is the "mode"? ~~ The value that occurs most often.
+What is the "median"? ~~ The middle value when the data are in order.
+How do you work out the mean? ~~ Total of the values ÷ number of values.
+What is the mean of 4, 7, 7, 10? ~~ 7.
+What is the median of 9, 2, 5? ~~ 5.
+What is the mode of 3, 5, 5, 8, 9? ~~ 5.
+Which average can be used for colours? ~~ Mode.
+Which average is affected most by one very large value? ~~ Mean.
+What must you do before you find the median? ~~ Put the values in order.
+What is the median of 2, 6, 8, 12? ~~ 7.
+What can you say about the mode of 1, 2, 3, 4, 5? ~~ There's no mode.
+What do you use for each class when you estimate a mean from grouped data? ~~ The midpoint.
+Why is a mean from grouped data only an estimate? ~~ The exact values aren't known.
+What is the "modal class"? ~~ The class with the highest frequency.
+What does Σ mean? ~~ The sum of.
+What does x̄ stand for? ~~ The mean of a sample.
+Which average uses all of the values? ~~ Mean.
+Which average would a shoe shop find most useful when ordering shoes? ~~ Mode.
+
+## 3.2
+What is the formula for the range? ~~ Largest value − smallest value.
+What is the formula for the interquartile range? ~~ UQ − LQ. It shows the spread of the middle 50%.
+What are the pros and cons of the range? ~~ Easy to work out, but affected by a single extreme value.
+What are the pros and cons of the IQR? ~~ Not affected by extreme values, but ignores half of the data.
+What does the standard deviation show? (Higher) ~~ How far the values typically are from the mean.
+How do you work out the standard deviation? (Higher) ~~ √(Σx² ÷ n − mean²), or √(Σ(x − mean)² ÷ n).
+What does a small spread mean in context? ~~ The values are more consistent or reliable.
+Which average goes with which spread? ~~ Median with IQR, mean with standard deviation.
+What happens to the spread if you add the same number to all values? ~~ Nothing, it stays the same.
+What happens to the spread if you multiply all values by k? ~~ Range, IQR and standard deviation are multiplied by k.
+What is the interdecile range? (Higher) ~~ 90th percentile − 10th percentile: the middle 80%.
+How do you find the standard deviation of a frequency table? (Higher) ~~ √(Σfx² ÷ Σf − mean²), with midpoints for grouped data.
+How do you work out the range? ~~ Largest value − smallest value.
+What is the range of 12, 5, 19, 8? ~~ 14.
+What does a measure of spread tell you? ~~ How much the data vary.
+What does a small range mean? ~~ The values are close together.
+What's the disadvantage of the range? ~~ One extreme value can change it a lot.
+What does the IQR measure? ~~ The spread of the middle 50%.
+Which measure of spread isn't affected by extreme values? ~~ IQR.
+What does "consistent" mean when you compare data? ~~ Having a small spread.
+What does "percentile" refer to? ~~ Dividing ordered data into 100 equal parts.
+What is the 25th percentile called? ~~ Lower quartile.
+What does the standard deviation measure? (Higher) ~~ How far values typically are from the mean.
+Which symbol is used for the standard deviation of a population? (Higher) ~~ σ.
+What is a "decile"? (Higher) ~~ One of the values that divide the data into ten equal parts.
+How do you find the interdecile range? (Higher) ~~ 90th percentile − 10th percentile.
+What is the range of −3, 0, 4, 7? ~~ 10.
+What unit does the standard deviation of heights in cm have? (Higher) ~~ cm.
+What happens to the range if 5 is added to every value? ~~ It stays the same.
+Which measure of spread goes best with the median? ~~ IQR.
+
+## 3.3
+What should you do with an outlier? ~~ Check it. Correct or remove mistakes, but keep real values.
+What are the limits for outliers with the IQR? (Higher) ~~ LQ − 1.5 × IQR and UQ + 1.5 × IQR.
+What are the limits for outliers with the SD? (Higher) ~~ Mean − 3 × SD and mean + 3 × SD.
+How can you recognise positive skew? ~~ Tail on the right, mean > median > mode.
+How can you recognise negative skew? ~~ Tail on the left, mean < median < mode.
+What is the formula for skewness? (Higher) ~~ 3(mean − median) ÷ standard deviation.
+How do you read a skewness value? (Higher) ~~ Positive or negative gives the direction; near 0 means symmetrical.
+How do you compare two data sets? ~~ Compare an average, a measure of spread and the shape, all in context.
+What does skew look like on a box plot? ~~ Median nearer to the LQ: positive. Median nearer to the UQ: negative.
+Which measures do you use for skewed data? ~~ Median and IQR.
+Which measures do you use for symmetrical data? ~~ Mean and standard deviation (or median and IQR).
+What does a larger median tell you in context? ~~ That group is higher, faster, heavier … on average. Name the thing measured.
+What is an outlier? ~~ A value that doesn't fit the pattern of the rest of the data.
+Why can a mean be misleading in skewed data? ~~ It's pulled towards the tail, so few values are near it.
+Which rule for outliers uses the quartiles, and which the mean? (Higher) ~~ 1.5 × IQR uses the quartiles; 3 standard deviations uses the mean.
+What is an "outlier"? ~~ A value that doesn't fit the pattern of the rest.
+Which value looks like an outlier in 12, 14, 13, 15, 58, 12? ~~ 58.
+What's the shape called if the tail is on the right? ~~ Positive skew.
+What's the shape called if the tail is on the left? ~~ Negative skew.
+What is true about a perfectly symmetrical distribution? ~~ Mean and median are equal.
+What should you do first if you find an outlier? ~~ Check whether it's a mistake.
+Which two things should you always compare in two data sets? ~~ An average and a measure of spread.
+Which average is changed most by an outlier? ~~ Mean.
+Which measure of spread should you use if there are outliers? ~~ IQR.
+How do you show an outlier on a box plot? ~~ With a cross or a star.
+Which statement compares two sets "in context"? ~~ "The girls were faster on average.".
+What does a skewness of −1.8 tell you? (Higher) ~~ A clear negative skew.
+Why might you keep an outlier in the data? ~~ It may be a real value that matters.
+Which rule for outliers doesn't depend on the mean? (Higher) ~~ The rule with 1.5 × IQR.
+Why does skewness have no unit? (Higher) ~~ Both parts of the fraction have the same unit.
+
+## 3.4
+What is the formula for a simple index number? ~~ Value ÷ value in the base year × 100.
+What does an index below 100 mean? ~~ The value is lower than in the base year.
+What does the CPI measure? ~~ The change in the prices of a typical basket of goods and services. It's used for inflation.
+How does the RPI differ from the CPI? ~~ It includes housing costs such as mortgage interest.
+What is GDP? ~~ Gross domestic product: the value of all goods and services produced in a country.
+How do you work out a price from an index? ~~ Base price × index ÷ 100.
+What is a chain-base index? (Higher) ~~ Value ÷ value of the year before × 100.
+What is a weighted index? (Higher) ~~ Σ(index × weight) ÷ Σ weights.
+How do you work out a crude birth or death rate? ~~ Number of births or deaths ÷ total population × 1,000.
+What is a standardised rate? (Higher) ~~ A rate worked out for a standard population, so that places with different ages can be compared.
+How do you work out a standardised rate? (Higher) ~~ Σ(group rate × group's standard population) ÷ total standard population.
+How do you combine chain-base indices? (Higher) ~~ Multiply them as decimals: 1.05 × 1.10 = 1.155, so up 15.5%.
+What is the index number of the base year? ~~ 100.
+What does an index number show? ~~ How a value has changed since a base year.
+How do you work out a simple index number? ~~ Value ÷ base value × 100.
+What does "CPI" stand for? ~~ Consumer Price Index.
+What does "RPI" stand for? ~~ Retail Price Index.
+What does "GDP" measure? ~~ The value of goods and services a country produces.
+What is "inflation"? ~~ A general rise in prices.
+What does a crude birth rate give? ~~ Births per 1,000 people in a year.
+Why are rates per 1,000 used rather than total numbers? ~~ To compare places with different populations.
+Which index number means that a price has doubled? ~~ 200.
+What does "base year" mean? ~~ The year with which the others are compared.
+How is unemployment usually given? ~~ As a percentage of the workforce.
+Which goods are used for the CPI? ~~ A typical "basket" of goods and services.
+What does a chain-base index compare a value with? (Higher) ~~ The value of the year before.
+Why are the items in the CPI weighted? (Higher) ~~ People spend more on some items than on others.
+What is the main difference between the RPI and the CPI? ~~ The RPI includes housing costs such as mortgage interest.
+Why may a seaside town have a high crude death rate? ~~ Many older people have moved there.
+What is a "standard population" used for? (Higher) ~~ To allow for different age structures.
+
+## 4.1
+What is the difference between strong and weak correlation? ~~ Strong: points close to a straight line. Weak: points more spread out.
+What is a line of best fit? ~~ A straight line that follows the trend and goes through the double mean point.
+What is the double mean point? ~~ (mean of the x-values, mean of the y-values).
+What is the difference between interpolation and extrapolation? ~~ Interpolation: within the data, reliable. Extrapolation: outside the data, unreliable.
+Why doesn't correlation prove causation? ~~ A third variable or chance may explain it.
+What is a spurious correlation? ~~ Two variables are related, but one doesn't affect the other.
+What does b mean in y = a + bx? (Higher) ~~ The gradient: how much y changes when x goes up by 1.
+What does a mean in y = a + bx? (Higher) ~~ The intercept: the estimate for y when x = 0. It may have no real meaning.
+How do you find a if you know b and the double mean point? (Higher) ~~ a = mean of y − b × mean of x.
+How do you interpret a correlation in context? ~~ "The more …, the more/less …", using the names of the variables.
+Which axis is for the response variable? ~~ The y-axis. The explanatory variable goes on the x-axis.
+What makes an estimate from a line reliable? ~~ Interpolation, strong correlation and many points.
+What does a scatter diagram show? ~~ Whether two variables are related.
+What does "positive correlation" mean? ~~ As one variable goes up, so does the other.
+What does "negative correlation" mean? ~~ As one variable goes up, the other goes down.
+Which type of data do you need for a scatter diagram? ~~ Bivariate data.
+What correlation would you expect between temperature and ice cream sales? ~~ Positive.
+What correlation would you expect between a car's age and its value? ~~ Negative.
+What correlation would you expect between shoe size and IQ in adults? ~~ None.
+Which variable goes on the x-axis? ~~ The explanatory variable.
+What is a "line of best fit"? ~~ A straight line that follows the trend of the points.
+Which point should the line of best fit go through? ~~ The double mean point.
+What is "interpolation"? ~~ Estimating within the range of the data.
+What is "extrapolation"? ~~ Estimating outside the range of the data.
+Which kind of estimate is more reliable? ~~ Interpolation.
+What does "causation" mean? ~~ A change in one variable makes the other change.
+What do you call a point that lies far from the pattern of the others? ~~ An outlier.
+What should you do with the points on a scatter diagram? ~~ Leave them unconnected.
+What does it mean if a correlation is "spurious"? ~~ There's no direct link between the variables.
+Which pair is most likely to show causation? ~~ Mass hung on a spring and its length.
+
+## 4.2
+What does the sign of a correlation coefficient tell you? ~~ Positive or negative correlation.
+What does the size of a correlation coefficient tell you? ~~ The strength. The closer to 1 or −1, the stronger.
+What is the formula for Spearman's coefficient? (Higher) ~~ 1 − 6Σd² ÷ (n(n² − 1)).
+How do you calculate Spearman's coefficient? (Higher) ~~ Rank both lists the same way, find d, square, add up and use the formula.
+How do you rank equal values? (Higher) ~~ Give each one the mean of the ranks they share.
+What does Pearson's coefficient measure? (Higher) ~~ How close the points are to a straight line.
+When is Spearman's better than Pearson's? (Higher) ~~ For ranks, curved relationships and data with outliers.
+What does it mean if Spearman's is 1 but Pearson's isn't? (Higher) ~~ The points always rise, but along a curve.
+How do you interpret a coefficient for full marks? ~~ Say strength and type, then what it means in context.
+What does a coefficient of 0 mean? ~~ No correlation (for Pearson's: no linear correlation).
+How can you check your differences d? (Higher) ~~ Σd must be 0.
+What does a coefficient of 0.9 not prove? ~~ Causation.
+What does a correlation coefficient of 1 mean? ~~ Perfect positive correlation.
+What does a correlation coefficient of −1 mean? ~~ Perfect negative correlation.
+What does a correlation coefficient close to 0 mean? ~~ Little or no correlation.
+What does a coefficient of 0.92 show? ~~ Strong positive correlation.
+What does a coefficient of −0.25 show? ~~ Weak negative correlation.
+What does Spearman's coefficient use? ~~ The ranks of the values.
+What does it mean to "rank" data? ~~ To number the values in order of size.
+Which value shows the strongest correlation? ~~ −0.95.
+What does d stand for in Spearman's formula? (Higher) ~~ The difference between the ranks.
+What does n stand for in Spearman's formula? (Higher) ~~ The number of pairs.
+What does Pearson's coefficient (PMCC) measure? (Higher) ~~ How close the points are to a straight line.
+Which coefficient would suit two judges' orders in a dance contest? ~~ Spearman's.
+Which letter is used for Pearson's coefficient? (Higher) ~~ r.
+Which coefficient shows no correlation? ~~ 0.02.
+What should Σd always be, which is a useful check? (Higher) ~~ 0.
+Why might you choose Spearman's rather than Pearson's coefficient? (Higher) ~~ The relationship isn't linear, or you have only ranks.
+What happens to Spearman's coefficient if both lists are ranked from smallest to largest instead of largest to smallest? ~~ Nothing changes.
+What happens if one list is ranked from largest to smallest, and the other from smallest to largest? ~~ The sign is wrong.
+
+## 4.3
+What is a time series graph? ~~ A line graph with time on the x-axis and the points joined with straight lines.
+What is the trend? ~~ The general long-term direction: rising, falling or level.
+What is seasonal variation? ~~ A pattern that repeats regularly, for example each year or week.
+Why do you use moving averages? ~~ They smooth out the seasonal ups and downs, so you can see the trend.
+How do you choose the number of points for a moving average? ~~ The number of points in one full pattern: 4 for quarters, 7 for days, 12 for months.
+Where do you plot a moving average? ~~ In the middle of the period it covers.
+What is the formula for a seasonal variation? ~~ Actual value − trend value.
+What is the mean seasonal variation? (Higher) ~~ The mean of the seasonal variations for the same season.
+How do you predict a value? ~~ Trend value + mean seasonal variation.
+Why can predictions be wrong? ~~ They're extrapolation: the trend may change or a random event may happen.
+What is random variation? ~~ A change that can't be predicted, such as a strike or a storm.
+How many 4-point moving averages do n values give? ~~ n − 3.
+What is a "time series"? ~~ Values measured at regular intervals over time.
+What goes on the x-axis of a time series graph? ~~ Time.
+How are the points on a time series graph joined? ~~ With straight lines from point to point.
+What is a "trend"? ~~ The general direction of the data over a long time.
+What does a "moving average" do? ~~ It smooths out the ups and downs.
+How many points do you use in a moving average for quarterly data? ~~ 4.
+How many points do you use in a moving average for daily data with a weekly pattern? ~~ 7.
+What is the first 4-point moving average of 20, 35, 48, 25, 24? ~~ 32.
+What does a rising trend line show? ~~ Values go up in the long run.
+How many quarters are there in a year? ~~ 4.
+What is a "trend line"? ~~ A line of best fit through the moving averages.
+Which is an example of a time series? ~~ A shop's monthly sales for three years.
+Which data are likely to have seasonal variation? ~~ Sales of ice cream.
+How do you work out a seasonal variation? ~~ Actual value − trend value.
+What does a negative seasonal variation mean? ~~ The value is below the trend.
+How do you make a prediction from a time series? ~~ Trend value + mean seasonal variation.
+Where do you plot a 4-point moving average? ~~ In the middle of the four points.
+How do you describe a level trend? ~~ The values stay about the same in the long run.
+
+## 5.1
+What is the formula for probability with equally likely outcomes? ~~ Number of outcomes you want ÷ number of all outcomes.
+What is the formula for relative frequency? ~~ Number of times the event happened ÷ number of trials.
+What is the formula for expected frequency? ~~ Probability × number of trials.
+What is absolute risk? ~~ The probability that something bad happens: number affected ÷ number in the group.
+What is relative risk? ~~ Risk for one group ÷ risk for the other group.
+What does a relative risk of 3 mean? ~~ The first group is three times as likely to be affected.
+What do the probabilities of all outcomes add up to? ~~ 1.
+How do you find P(not A)? ~~ 1 − P(A).
+Why are more trials better? ~~ The relative frequency gets closer to the true probability.
+How can you tell whether a dice may be biased? ~~ Compare the results with the expected frequencies after many throws.
+What does mutually exclusive mean? ~~ The events can't happen together.
+What does exhaustive mean? ~~ The events cover all possible outcomes.
+What is a sample space? ~~ A list or table of all possible outcomes.
+Why should news about risk give the absolute risk too? ~~ A doubled risk can still be tiny.
+What's the probability of something impossible? ~~ 0.
+What's the probability of something certain? ~~ 1.
+Which number can't be a probability? ~~ 1.2.
+What is "relative frequency"? ~~ Number of times it happened ÷ number of trials.
+How do you work out an expected frequency? ~~ Probability × number of trials.
+What is a "sample space"? ~~ A list of all possible outcomes.
+How many outcomes are there when two coins are thrown? ~~ 4.
+What does "biased" mean for a dice? ~~ Some scores are more likely than others.
+What does "mutually exclusive" mean? ~~ The events can't happen at the same time.
+What's the absolute risk if 12 out of 400 people get ill? ~~ 0.03.
+What happens to the relative frequency with more and more trials? ~~ It gets closer to the true probability.
+How many outcomes are there when two ordinary dice are thrown? ~~ 36.
+What is an "event"? ~~ One or more outcomes of an experiment.
+What's P(even or a multiple of 3) for one throw of a fair dice? ~~ 2/3.
+What's the difference between theoretical and experimental probability? ~~ One is worked out, the other comes from trials.
+What does "exhaustive" mean for a set of events? ~~ At least one of them must happen.
+
+## 5.2
+What is the rule for P(A and B) if A and B are independent? ~~ P(A) × P(B).
+What is the rule for P(A or B) if A and B are mutually exclusive? ~~ P(A) + P(B).
+What is the general addition law? (Higher) ~~ P(A ∪ B) = P(A) + P(B) − P(A ∩ B).
+What is P(A given B)? ~~ P(A and B) ÷ P(B). You look only at the cases in which B happened.
+How do you use a tree diagram? ~~ Multiply along the branches and add the results of different paths.
+How do you find P(at least one)? ~~ 1 − P(none).
+How can you test whether A and B are independent? ~~ Check whether P(A) × P(B) = P(A and B).
+What changes without replacement? ~~ The total and one of the numbers go down by 1, so the events aren't independent.
+In what order do you fill in a Venn diagram? ~~ Start with the overlap, then "only A" and "only B", and then "neither".
+What do ∩ and ∪ mean? ~~ ∩ is "and" (the overlap); ∪ is "or" (everything in A or B).
+What does independent mean? ~~ One event doesn't change the probability of the other.
+Which group do you divide by for "given that"? ~~ The group after the word "given".
+What do the branches from one point of a tree diagram add up to? ~~ 1.
+Why can P(ill given a positive test) be small? ~~ If few people are ill, even a small share of false positives outnumbers them.
+What does a Venn diagram show? ~~ How groups overlap.
+Where in a Venn diagram are the items that belong to both groups? ~~ In the overlap.
+What does P(A ∩ B) mean? ~~ The probability of A and B.
+What does P(A ∪ B) mean? ~~ The probability of A or B or both.
+What does "independent" mean for two events? ~~ One doesn't affect the probability of the other.
+How do you find P(A and B) for independent events? ~~ P(A) × P(B).
+How do you find P(A or B) for mutually exclusive events? ~~ P(A) + P(B).
+What is the probability of two heads with two fair coins? ~~ 1/4.
+What do the probabilities on the branches from one point of a tree diagram add up to? ~~ 1.
+What do you do along the branches of a tree diagram? ~~ Multiply.
+What does "the probability of A given B" mean? ~~ The probability of A if B has happened.
+Which events are independent? ~~ Throwing a dice and tossing a coin.
+What is a "conditional probability"? ~~ A probability when you know that something has happened.
+What's the quickest way to find P(at least one six) in three throws? ~~ 1 − P(no six).
+What's the difference between P(A given B) and P(B given A)? ~~ You divide by a different group.
+Which formula is always true for two events? ~~ P(A or B) = P(A) + P(B) − P(A and B).
+
+## 5.3
+What does B(n, p) mean? (Higher) ~~ Binomial distribution with n trials and the probability p of success.
+What are the conditions for a binomial distribution? (Higher) ~~ Fixed number of trials, two outcomes, independent trials, constant p.
+What is the mean of B(n, p)? (Higher) ~~ np.
+How do you work out P(X = x)? (Higher) ~~ Number of ways × pˣ × q to the power (n − x), where q = 1 − p.
+How do you find the number of ways? (Higher) ~~ With Pascal's triangle or the nCr button.
+How do you find P(at least one success)? (Higher) ~~ 1 − qⁿ.
+What shape does B(n, 0.5) have? (Higher) ~~ Symmetrical.
+What shape does B(n, p) have for a small p? (Higher) ~~ Positive skew, because most results are small.
+Why isn't drawing without replacement binomial? (Higher) ~~ p changes, and the draws aren't independent.
+What is the row for n = 3 in Pascal's triangle? (Higher) ~~ 1, 3, 3, 1.
+How can the binomial distribution test a claim? (Higher) ~~ Work out how likely the result is if the claim is true. If it's very unlikely, doubt the claim.
+What is q? (Higher) ~~ The probability of failure: 1 − p.
+How many possible outcomes does each trial have in a binomial distribution? ~~ Two.
+What is the mean of B(n, p)? ~~ np.
+What is the mean of B(10, 0.4)? ~~ 4.
+What must be true about the trials? ~~ They're independent.
+What does "success" mean in a binomial distribution? ~~ The outcome you're counting.
+What do the probabilities of all possible values add up to? ~~ 1.
+Which values can the number of successes in B(5, 0.2) take? ~~ 0, 1, 2, 3, 4, 5.
+What shape does B(10, 0.5) have? ~~ Symmetrical.
+How many ways are there to get exactly one head in four throws? ~~ 4.
+What happens to p from trial to trial in a binomial distribution? ~~ It stays the same.
+How do you write "a binomial distribution with 6 trials and probability 0.25"? ~~ B(6, 0.25).
+What's the most likely number of heads in ten throws of a fair coin? ~~ 5.
+What is Pascal's triangle used for in this topic? ~~ To find the number of ways to get x successes.
+What's the row of Pascal's triangle for n = 4? ~~ 1, 4, 6, 4, 1.
+How many ways are there to get exactly 2 successes in 5 trials? ~~ 10.
+Which assumption is doubtful if you count how many of 10 friends catch a cold? ~~ The trials are independent.
+What shape does B(10, 0.1) have? ~~ Positive skew.
+What shape does B(10, 0.85) have? ~~ Negative skew.
+
+## 5.4
+What are the features of a normal distribution? (Higher) ~~ Bell-shaped, symmetrical, mean = median = mode, continuous.
+What percentages lie within 1, 2 and 3 SDs? (Higher) ~~ 68%, 95%, 99.7%.
+What percentage lies above mean + 1 SD? (Higher) ~~ About 16%.
+What percentage lies above mean + 2 SD? (Higher) ~~ About 2.5%.
+What is the formula for a standardised score? (Higher) ~~ (value − mean) ÷ standard deviation.
+What does a standardised score tell you? (Higher) ~~ How many standard deviations a value is above or below the mean.
+Why do you use standardised scores? (Higher) ~~ To compare values from different data sets.
+How does the SD change the curve? (Higher) ~~ Larger SD: wider and flatter. Smaller SD: narrower and taller.
+How does the mean change the curve? (Higher) ~~ It moves the curve to the left or right.
+When is a normal distribution not suitable? (Higher) ~~ If the data are skewed, have several peaks or could only be positive but the SD is large.
+How do you estimate the SD from "nearly all the data"? (Higher) ~~ Range of nearly all values ÷ 6.
+How do you find a value from its standardised score? (Higher) ~~ Mean + z × SD.
+Which normal data are typical examples? (Higher) ~~ Heights, masses from a machine, measurement errors.
+What shape does a normal distribution have? ~~ A symmetrical bell.
+Where is the peak of a normal distribution? ~~ At the mean.
+What percentage of normal data lies within three standard deviations of the mean? ~~ 99.7%.
+What percentage of a normal distribution is above the mean? ~~ 50%.
+What is true about the averages in a normal distribution? ~~ Mean, median and mode are equal.
+Which data are likely to be normally distributed? ~~ Heights of adult men.
+What type of data does the normal distribution describe? ~~ Continuous.
+How do you work out a standardised score (z)? ~~ (value − mean) ÷ SD.
+What does a standardised score of 0 mean? ~~ The value is equal to the mean.
+What does a negative standardised score mean? ~~ The value is below the mean.
+What does a larger standard deviation do to the bell curve? ~~ It makes it wider and flatter.
+What does a larger mean do to the bell curve? ~~ It moves it to the right.
+How are the tails of a normal distribution? ~~ They get closer and closer to zero.
+What is N(50, 10²)? ~~ A normal distribution with mean 50 and SD 10.
+What percentage of normal data lies more than two SDs from the mean, counting both sides? ~~ About 5%.
+What percentage of normal data lies between the mean − 1 SD and the mean + 2 SD? ~~ About 81.5%.
+When does B(n, p) look like a normal distribution? ~~ When n is large and p is close to 0.5.
+
+## 5.5
+How do you estimate a number in a population from a sample? ~~ Proportion in the sample × size of the population.
+What makes an estimate reliable? ~~ A large, random, representative sample.
+Why do two samples give different results? ~~ They contain different members of the population, by chance.
+Where are the lines on a control chart? (Higher) ~~ Target in the middle, warning lines at ±2 SD, action lines at ±3 SD.
+What do you do outside a warning line? (Higher) ~~ Take another sample straight away.
+What do you do outside an action line? (Higher) ~~ Stop the process and put it right.
+How many sample means lie outside the warning lines by chance? (Higher) ~~ About 5%, or 1 in 20.
+What does a chart for ranges show? (Higher) ~~ Whether the products are consistent.
+What is the capture-recapture formula? (Higher) ~~ N = M × n ÷ m: marked × second catch ÷ marked in the second catch.
+What are the assumptions of capture-recapture? (Higher) ~~ Population doesn't change, marks stay on, marked animals mix, all are equally likely to be caught.
+What if marks are lost? (Higher) ~~ m is too small, so the estimate is too large.
+How do sample means behave? (Higher) ~~ They're closer together than single values, and even closer for larger samples.
+What does a factory check with "quality assurance"? ~~ Whether its products stay as they should be.
+Why are samples used in quality assurance? ~~ Testing every item would take too long.
+What makes an estimate from a sample more reliable? ~~ A larger random sample.
+What is on the x-axis of a control chart? (Higher) ~~ Time or the number of the sample.
+What does the line in the middle of a control chart show? (Higher) ~~ The target value.
+Where are the warning lines on a control chart? (Higher) ~~ 2 SDs from the target.
+Where are the action lines on a control chart? (Higher) ~~ 3 SDs from the target.
+What should you do if a sample is outside the action lines? (Higher) ~~ Stop the machine and find the problem.
+What should you do if a sample is between a warning and an action line? (Higher) ~~ Take another sample straight away.
+What is "capture-recapture" used for? (Higher) ~~ Estimating the size of an animal population.
+What is done to the animals caught first in capture-recapture? (Higher) ~~ They're marked and released.
+How do the means of samples vary compared with single values? (Higher) ~~ They vary less.
+What is a "population" in statistics? ~~ The whole group you want to know about.
+Which sample gives the best estimate for a town of 40,000 people? ~~ 500 people chosen at random.
+What is measured from the samples in a control chart for the mean? (Higher) ~~ The mean of each sample.
+What can a control chart for the range show? (Higher) ~~ Whether the products vary too much.
+How often do you expect a sample mean outside the warning lines if all is well? (Higher) ~~ About 1 in 20 samples.
+How often do you expect a sample mean outside the action lines if all is well? (Higher) ~~ About 3 in 1,000 samples.

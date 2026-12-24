@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 3.4 — Index Numbers and Rates of Change</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>3.4 Index Numbers and Rates of Change</h1>
+<p class="spec-ref">Edexcel GCSE Statistics (1ST0) &mdash; Papers 1 and 2: Summarising data</p>
+
+<h2>What this topic covers</h2>
+
+<p>Bread has gone up by 30p, and a car by £2,000. Which has risen more? You can't tell from the amounts. <strong>Index numbers</strong> show every change as a percentage, so you can compare very different things. <strong>Rates</strong> do the same job for towns of different sizes.</p>
+
+<h2>1. Simple index numbers</h2>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 700 111" style="width:100%;max-width:700px;height:auto" role="img" aria-label="How to work out an index number" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<defs><marker id="st_ind" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#115e59"/></marker></defs>
+<rect x="10" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="85.25" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Base year</text><text x="85.25" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">counts as</text><text x="85.25" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">100</text><rect x="186.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="261.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Divide</text><text x="261.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">new value ÷</text><text x="261.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">base value</text><line x1="162.5" y1="55.5" x2="183.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#st_ind)"/><rect x="363" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="438.25" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Multiply</text><text x="438.25" y="69" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">by 100</text><line x1="339" y1="55.5" x2="360" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#st_ind)"/><rect x="539.5" y="10" width="150.5" height="91" rx="8" fill="#ccfbf1" stroke="#115e59" stroke-width="1.5"/><text x="614.75" y="43.5" text-anchor="middle" font-size="13" font-weight="700" fill="#1f2937">Read it</text><text x="614.75" y="60.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">112 means</text><text x="614.75" y="77.5" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">up by 12%</text><line x1="515.5" y1="55.5" x2="536.5" y2="55.5" stroke="#115e59" stroke-width="2" marker-end="url(#st_ind)"/>
+</svg></div>
+
+<div class="definition">
+    <strong>Index number = value ÷ value in the base year × 100</strong>
+</div>
+
+<p>The <strong>base year</strong> always has the index <strong>100</strong>.</p>
+
+<p><em>A cinema ticket cost £8 in 2018 and £10.40 in 2026.</em></p>
+
+<div class="answer">
+    <p>10.40 ÷ 8 × 100 = <strong>130</strong>. The price has gone up by 30% since 2018.</p>
+</div>
+
+<table>
+    <tr><th>Index</th><th>Meaning</th></tr>
+    <tr><td><strong>130</strong></td><td>30% <strong>higher</strong> than in the base year</td></tr>
+    <tr><td><strong>100</strong></td><td>The <strong>same</strong> as in the base year</td></tr>
+    <tr><td><strong>74</strong></td><td>26% <strong>lower</strong> than in the base year</td></tr>
+</table>
+
+<h3>Working backwards</h3>
+
+<p><em>A ticket cost £24 in the base year, and the index is 135. What does it cost now?</em></p>
+
+<div class="answer">
+    <p>24 × 135 ÷ 100 = <strong>£32.40</strong>.</p>
+</div>
+
+<p><em>A phone costs £340, and its index is 85. What did it cost in the base year?</em></p>
+
+<div class="answer">
+    <p>340 ÷ 0.85 = <strong>£400</strong>.</p>
+</div>
+
+<div class="exam-tip">From 120 to 126 isn't a rise of 6%. You compare with <strong>120</strong>: 6 ÷ 120 × 100 = <strong>5%</strong>. "Points" and per cent are the same only when you start from 100.</div>
+
+<div class="exam-tip">An index shows how a price has <strong>changed</strong>, not how high it is. If the index is 145 in Leeds and 130 in London, prices have risen <strong>faster</strong> in Leeds. Houses may still be dearer in London.</div>
+
+<h2>2. Index numbers in the news</h2>
+
+<table>
+    <tr><th>Name</th><th>What it measures</th></tr>
+    <tr><td><strong>CPI</strong> (Consumer Price Index)</td><td>The change in the prices of a typical <strong>basket</strong> of goods and services. It's used for the rate of <strong>inflation</strong></td></tr>
+    <tr><td><strong>RPI</strong> (Retail Price Index)</td><td>Like the CPI, but with <strong>housing costs</strong> such as mortgage interest</td></tr>
+    <tr><td><strong>GDP</strong> (gross domestic product)</td><td>The value of all <strong>goods and services</strong> a country produces. If it falls for two quarters in a row, there's a <strong>recession</strong></td></tr>
+</table>
+
+<p>The basket is changed every year, because people's buying habits change.</p>
+
+<p><em>A worker earned £24,000 when the CPI was 120. Now it's 132, and she earns £25,800. Has her pay kept up?</em></p>
+
+<div class="answer">
+    <p>Prices: 12 ÷ 120 = 10% higher. She would need 24,000 × 1.10 = £26,400. So her pay <strong>hasn't</strong> kept up, and she can buy less than before.</p>
+</div>
+
+<p>If inflation falls from 6% to 2%, prices still <strong>rise</strong>, only more slowly.</p>
+
+<h2>3. Weighted index numbers (Higher)</h2>
+
+<p>Some items are more important than others. Families spend much more on food than on stamps, so food gets a larger <strong>weight</strong>.</p>
+
+<p><strong>Weighted index = Σ(index × weight) ÷ Σ weights</strong></p>
+
+<table>
+    <tr><th>Ingredient</th><th>Index</th><th>Weight</th><th>Index × weight</th></tr>
+    <tr><td>Flour</td><td>118</td><td>5</td><td>590</td></tr>
+    <tr><td>Butter</td><td>130</td><td>3</td><td>390</td></tr>
+    <tr><td>Sugar</td><td>95</td><td>2</td><td>190</td></tr>
+    <tr><td><strong>Total</strong></td><td></td><td><strong>10</strong></td><td><strong>1,170</strong></td></tr>
+</table>
+
+<div class="answer">
+    <p>1,170 ÷ 10 = <strong>117</strong>. The ingredients have gone up by 17% overall.</p>
+</div>
+
+<h2>4. Chain-base index numbers (Higher)</h2>
+
+<p>A <strong>chain-base</strong> index compares each year with the year <strong>before</strong>, not with a fixed base year.</p>
+
+<p><em>Coffee: £2.50 in 2023, £2.80 in 2024, £3.22 in 2025</em></p>
+
+<table>
+    <tr><th>Year</th><th>Chain-base index</th><th>Meaning</th></tr>
+    <tr><td>2024</td><td>2.80 ÷ 2.50 × 100 = <strong>112</strong></td><td>Up 12% on 2023</td></tr>
+    <tr><td>2025</td><td>3.22 ÷ 2.80 × 100 = <strong>115</strong></td><td>Up 15% on 2024</td></tr>
+</table>
+
+<p>It shows in which year the change was <strong>fastest</strong>. To find the total change, <strong>multiply</strong>: 1.12 × 1.15 = 1.288, so the price went up by 28.8% in two years.</p>
+
+<h2>5. Crude birth and death rates</h2>
+
+<div class="definition">
+    <strong>Crude rate = number of births (or deaths) ÷ total population × 1,000</strong>
+</div>
+
+<p><em>A town has 48,000 people, 528 births and 432 deaths in a year.</em></p>
+
+<div class="answer">
+    <p>Birth rate: 528 ÷ 48,000 × 1,000 = <strong>11 per 1,000</strong>. Death rate: <strong>9 per 1,000</strong>.</p>
+</div>
+
+<p>"Crude" means that the rate doesn't look at people's <strong>ages</strong>. A seaside town where many people retire has a high crude death rate, although it may be a very healthy place.</p>
+
+<h2>6. Standardised rates (Higher)</h2>
+
+<p>To compare places fairly, you use a <strong>standard population</strong>: 1,000 people with the age structure of the whole country.</p>
+
+<p><em>Town A</em></p>
+
+<table>
+    <tr><th>Age</th><th>People</th><th>Deaths</th><th>Rate per 1,000</th><th>Standard population</th><th>Expected deaths</th></tr>
+    <tr><td>0–39</td><td>10,000</td><td>10</td><td>1</td><td>500</td><td>0.5</td></tr>
+    <tr><td>40–64</td><td>6,000</td><td>30</td><td>5</td><td>300</td><td>1.5</td></tr>
+    <tr><td>65+</td><td>4,000</td><td>160</td><td>40</td><td>200</td><td>8</td></tr>
+    <tr><td><strong>Total</strong></td><td><strong>20,000</strong></td><td><strong>200</strong></td><td></td><td><strong>1,000</strong></td><td><strong>10</strong></td></tr>
+</table>
+
+<div class="answer">
+    <p>Expected deaths = rate × standard population ÷ 1,000. The standardised rate is <strong>10 per 1,000</strong>.</p>
+</div>
+
+<p>If Town B has a standardised rate of 12.4, then Town A is healthier, whatever the ages of its people are.</p>
+
+<h2>7. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> "explain" question.</p>
+
+<p><em>The price index of computers is 74, with 2015 as the base year. Explain what this means. (2 marks)</em></p>
+
+<div class="answer">
+    <p>Computers now cost 26% less than they did in 2015.</p>
+</div>
+
+<p><em>Town A has a crude death rate of 14 and Town B of 8 per 1,000. Explain why Town A isn't necessarily less healthy. (2 marks)</em></p>
+
+<div class="answer">
+    <p>The crude rate ignores the ages of the people. Town A may have many more old people, so you should compare the standardised rates.</p>
+</div>
+
+<h2>8. Common mistakes</h2>
+
+<ul>
+    <li>Reading 112 as "up by <strong>112%</strong>". It's 12%.</li>
+    <li>Dividing by the <strong>new</strong> value instead of the base value.</li>
+    <li>Mixing up chain-base (year <strong>before</strong>) and simple index (<strong>base</strong> year).</li>
+    <li>Dividing a weighted index by the number of items and not by the sum of the <strong>weights</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you work out an index and find a price from an index?</li>
+    <li>Can you explain CPI, RPI and GDP?</li>
+    <li>Can you calculate a weighted and a chain-base index?</li>
+    <li>Can you work out crude and standardised rates and say why both are used?</li>
+</ul>
+
+</div>
+</body>
+</html>

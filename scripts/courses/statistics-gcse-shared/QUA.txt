@@ -1,0 +1,101 @@
+# Quality assurance, control charts, estimating populations, capture-recapture (a e)
+## green
+What does a factory check with "quality assurance"? | Whether its products stay as they should be | Whether its workers arrive on time | Whether its customers have enough money | Whether its prices are lower than others'
+Why are samples used in quality assurance? | Testing every item would take too long | Samples never contain any faulty items | Samples are always larger than batches | Testing every item would be too accurate
+In a sample of 50, 6 like a product. How many of 1,000 people would you expect to like it? | 120 | 300 | 60 | 12
+What makes an estimate from a sample more reliable? | A larger random sample | A smaller random sample | A sample of friends | A sample from one place
+Two random samples from the same population are taken. What's likely? | Their means are slightly different | Their means are exactly the same | One of the samples must be wrong | Their means are always very far apart
+What is on the x-axis of a control chart? (Higher) | Time or the number of the sample | The mean of the sample | The number of faulty items | The mass of each product
+What does the line in the middle of a control chart show? (Higher) | The target value | The largest value | The smallest value | The price
+Where are the warning lines on a control chart? (Higher) | 2 SDs from the target | 1 SD from the target | 3 SDs from the target | At the quartiles
+Where are the action lines on a control chart? (Higher) | 3 SDs from the target | 2 SDs from the target | 1 SD from the target | At the quartiles
+What should you do if a sample is outside the action lines? (Higher) | Stop the machine and find the problem | Do nothing until the next day | Take another sample next week | Move the action lines outwards
+What should you do if a sample is between a warning and an action line? (Higher) | Take another sample straight away | Stop the machine for good | Do nothing at all | Throw away all of the products
+What is "capture-recapture" used for? (Higher) | Estimating the size of an animal population | Finding the mean mass of the animals | Checking whether a machine works well | Choosing a stratified sample of people
+What is done to the animals caught first in capture-recapture? (Higher) | They're marked and released | They're kept in a cage | They're weighed and sold | They're moved to a new place
+40 fish are marked. Later, 50 are caught, and 10 of them are marked. How many fish are there? (Higher) | 200 | 80 | 100 | 500
+A sample of 200 bulbs has 4 faulty ones. How many faulty ones do you expect in 5,000? | 100 | 20 | 250 | 40
+How do the means of samples vary compared with single values? (Higher) | They vary less | They vary more | They vary equally | They don't vary at all
+What is a "population" in statistics? | The whole group you want to know about | The people who live in a town | The group that you actually ask | The largest group in a sample
+Which sample gives the best estimate for a town of 40,000 people? | 500 people chosen at random | 20 people chosen at random | 500 people from one street | 1,000 people at a football match
+What is measured from the samples in a control chart for the mean? (Higher) | The mean of each sample | The largest item of each sample | The number of samples in a day | The price of each sample
+What can a control chart for the range show? (Higher) | Whether the products vary too much | Whether the products are too heavy | Whether the target is right | Whether the sample is random
+## amber
+Target 250 g, SD of the sample means 1.5 g. Where are the warning lines? (Higher) | 247 g and 253 g | 248.5 g and 251.5 g | 245.5 g and 254.5 g | 246 g and 254 g
+Target 250 g, SD of the sample means 1.5 g. Where are the action lines? (Higher) | 245.5 g and 254.5 g | 247 g and 253 g | 248.5 g and 251.5 g | 244 g and 256 g
+How often do you expect a sample mean outside the warning lines if all is well? (Higher) | About 1 in 20 samples | About 1 in 3 samples | Never | About 1 in 1,000 samples
+How often do you expect a sample mean outside the action lines if all is well? (Higher) | About 3 in 1,000 samples | About 1 in 20 samples | About 1 in 3 samples | Exactly 3 in each day
+Eight sample means in a row are all slightly above the target. What does this suggest? (Higher) | The machine may be set a little too high | The machine works perfectly well | The products vary far too much | The warning lines are too close together
+60 birds are ringed. Later, 80 are caught, and 12 of them have a ring. What's the estimate? (Higher) | 400 | 140 | 960 | 4,800
+Which assumption is needed for capture-recapture? (Higher) | The population doesn't change between the catches | All of the animals are caught at least one time | The second catch has to be larger than the first | Marked animals stay away from the others
+What happens to the estimate if some marks fall off before the second catch? (Higher) | It's too large | It's too small | It doesn't change | It becomes zero
+In 60 throws, a spinner lands on red 21 times. What's the estimate for P(red)? | 0.35 | 0.21 | 0.65 | 2.86
+A poll of 1,000 voters gives a party 42%, another one 40%. What's the best explanation? | Different random samples give slightly different results | One of the two polls must have been carried out wrongly | The party has lost two per cent of its voters since then | Polls with 1,000 people are always completely exact
+Why are sample means plotted rather than single items? (Higher) | They're less affected by one unusual item | They show the mass of every single item | They're always exactly equal to the target | They make the warning lines unnecessary
+Two students each take 10 samples. Ann's samples have 5 values, Bo's 50. Whose sample means are closer together? | Bo's, as larger samples vary less | Ann's, as smaller samples vary less | Both are equally close together | It depends only on the target value
+The sample means are all near the target, but the ranges are getting larger. What does this show? (Higher) | The machine is getting less consistent | The machine is producing items that are too heavy | The machine is working better than before | The samples are getting larger each time
+A sample of 80 students has a mean travel time of 23 minutes. What's the best estimate for all 1,200 students? | 23 minutes | 345 minutes | 15 minutes | 1.5 minutes
+Why should marked fish have time to mix before the second catch? (Higher) | So that every fish has an equal chance of being caught | So that the marked fish have time to have young ones | So that the marks have time to disappear completely | So that the number of fish in the lake can go up
+How do you set up the equation for capture-recapture? (Higher) | Marked ÷ all = marked in the 2nd catch ÷ 2nd catch | Marked × all = marked in the 2nd catch × 2nd catch | Marked ÷ all = 2nd catch ÷ marked in the 2nd catch | Marked + all = marked in the 2nd catch + 2nd catch
+In a sample of 30 from Class A, the mean is 61. In a sample of 5 from Class B, it's 64. What follows? | The estimate for A is more reliable | The estimate for B is more reliable | Class B is certainly better than A | Both estimates are equally reliable
+A control chart shows sample means of 499, 501, 500 and 500 with action lines at 494 and 506. What should the operator do? (Higher) | Nothing, as the process is under control | Stop the machine and look for a problem | Take another sample straight away | Set the target to a higher value
+The proportion of faulty items in 10 samples of 100 is 2%, 3%, 1%, 2%, 2%, 9%, 2%, 3%, 1%, 2%. What stands out? | The sixth sample, which should be looked into | The first sample, which should be left out | The third sample, as it's the best result | Nothing, as samples always vary like this
+Which is an advantage of control charts? (Higher) | Problems are seen before many bad items are made | No faulty item can ever leave the factory again | Samples don't have to be taken any more | The machine never has to be repaired again
+## red
+Marked fish are easier to catch the second time, as they like the bait. What does this do to the estimate? (Higher) | It makes it too small | It makes it too large | It has no effect | It makes it equal to the second catch
+Warning lines are at 78.4 and 81.6. Where are the action lines? (Higher) | 77.6 and 82.4 | 76.8 and 83.2 | 79.2 and 80.8 | 78.0 and 82.0
+The estimate for a population is 450. 90 animals were marked, and the second catch was 60. How many of them were marked? (Higher) | 12 | 15 | 40 | 30
+The first two samples of a day are both between the upper warning and action lines. What's the best decision? (Higher) | Stop and reset the machine, as this is very unlikely by chance | Carry on, as neither of the samples is beyond an action line | Carry on, as one in twenty samples is outside the warning lines | Throw away all of the products that were made in the last month
+If all is well, how many of 400 sample means would you expect outside the warning lines? (Higher) | About 20 | About 1 | About 128 | None
+Sample 1: 12% of 50 people. Sample 2: 16% of 200 people. What's the best estimate for the population? | 15.2% | 14% | 28% | 12%
+A company tests matches by lighting them. Why must it use a sample? | The test destroys the item | The test is much too cheap | All matches are exactly the same | A census would need fewer matches
+The scale on a chart runs from 0 to 600 g, with the target 500 g and an SD of 2 g. What's the problem? (Higher) | You can't see the small differences that matter | You can't show the target on such a scale | The action lines would be outside the scale | The sample means would all look far too large
+Two catches in a wood give an estimate of 180 deer. A week later, a third catch gives 240. What's the best conclusion? (Higher) | Estimates vary, so take the mean of several | The number of deer has risen by exactly 60 | The first estimate must have been a mistake | The last estimate is always the correct one
+Which change makes the action lines move closer to the target? (Higher) | Larger samples, as their means vary less | Smaller samples, as their means vary less | A higher target, as the SD is then smaller | More samples per day, as the SD is then smaller
+## w-green
+C | In a random sample of 80 students from a school with 1,400 students, 28 cycle to school. Estimate how many students in the school cycle. | 28/80 × 1,400; 490
+C | (Higher) The target mass of a chocolate bar is 100 g. The sample means have a standard deviation of 0.4 g. Work out the warning lines and the action lines. | 99.2 g and 100.8 g; 98.8 g and 101.2 g
+C | (Higher) A scientist marks 45 frogs and lets them go. A week later, she catches 60, and 9 of them are marked. Estimate the number of frogs. | 45 × 60 ÷ 9; 300
+X | A council asked 25 people about a new park, and 60% were for it. Explain why the estimate for the whole town may not be reliable. | The sample is very small; Another sample could give a very different result
+## w-amber
+X | (Higher) Give three assumptions that you make when you use capture-recapture to estimate the number of fish in a lake. | No fish are born, die, arrive or leave; The marks don't come off or affect the fish; The marked fish have mixed, so all fish are equally likely to be caught
+X | (Higher) A control chart has the target 330 ml, warning lines at 326 and 334 ml and action lines at 324 and 336 ml. The means of four samples are 331, 333, 335 and 337 ml. Describe what the operator should do after the third and the fourth sample. | After 335 ml: take another sample straight away, because it's above the warning line; After 337 ml: stop the machine and reset it; Because the means are rising and are now above the action line
+C | (Higher) The number of squirrels in a park is estimated twice. First: 24 marked, 30 caught later, 8 of them marked. Second: 40 marked, 36 caught later, 12 of them marked. Work out both estimates and a combined one. | 24 × 30 ÷ 8 = 90; 40 × 36 ÷ 12 = 120; Mean 105
+X | Two students estimate the mean number of words in the sentences of a book. Lea uses 10 sentences from page 1. Finn uses 60 sentences from random pages. Explain whose estimate is better. | Finn's sample is larger, so its mean varies less; It's random; Page 1 may not be typical of the whole book
+## w-red
+C | (Higher) A machine fills bottles with 750 ml. The standard deviation of the sample means is 1.2 ml. The means of eight samples were 750.4, 749.1, 751.0, 752.1, 752.0, 752.6, 753.0 and 753.9. Work out the warning and action lines. Describe what the chart shows, what should have been done and when. | Warning lines 747.6 and 752.4; Action lines 746.4 and 753.6; A rising trend from the fifth or sixth sample on; The sixth sample, 752.6, is above the warning line, so another sample should have been taken at once; The seventh, 753.0, was also above it, so the machine should have been checked; The eighth, 753.9, is above the action line: stop and reset the machine
+C | (Higher) Biologists marked 120 of the crabs on a beach. Three days later, they caught 150 crabs, and 24 of them had a mark. A colleague points out that about 20% of the marks wash off in three days. Work out the first estimate, an improved estimate, and explain the difference and one other problem with the method. | 120 × 150 ÷ 24 = 750; Only about 96 marked crabs were left; 96 × 150 ÷ 24 = 600; The first estimate was too large, because lost marks make it look as if there were more crabs; Crabs may also have come or gone with the tide
+## practice
+C | A sample of 150 screws contains 3 faulty ones. Estimate the number in a delivery of 20,000. | 2%; 400
+C | 18 of 120 people in a random sample are left-handed. Estimate the number in a town of 30,000. | 15%; 4,500
+C | (Higher) 50 marked, 70 caught later, 14 of them marked. Work out the estimate. | 50 × 70 ÷ 14; 250
+C | (Higher) Target 40.0 mm, SD of the sample means 0.03 mm. Work out the action lines. | 39.91 mm; 40.09 mm
+X | (Higher) Explain the difference between a warning line and an action line. | Between warning and action lines, you take another sample at once; Outside the action lines, you stop the process
+W | Give two reasons why a factory tests a sample and not every item. | It's quicker and cheaper; The test may destroy the item
+X | (Higher) Explain why one sample mean just outside the warning lines doesn't prove that something is wrong. | About 5% of sample means lie outside them by chance; So you take another sample
+C | (Higher) Warning lines are at 496 g and 504 g. Work out the target and the SD of the sample means. | 500 g; 8 ÷ 4 = 2 g
+X | (Higher) Explain what happens to a capture-recapture estimate if many animals leave the area after being marked and others arrive. | Fewer marked ones are caught again; So the estimate is too large
+C | A sample of 40 eggs has a mean mass of 61.5 g. Estimate the total mass of 3,000 eggs in kilograms. | 61.5 × 3,000; 184.5 kg
+C | (Higher) An estimate of 320 rabbits was based on 48 marked ones and 8 marked ones in the second catch. Work out how many were caught the second time. | 320 × 8 ÷ 48; 53.3, so about 53
+X | (Higher) Explain why the means of samples of 30 lie closer to the population mean than single values do. | High and low values in a sample balance out; So extreme means are rare
+W | (Higher) Write down what a control chart for medians or ranges could show in addition to one for means. | Medians aren't affected by one extreme item; Ranges show whether the items vary too much
+C | In three random samples of 100 people, 34, 41 and 36 support a plan. Work out the best estimate of the percentage. | 111 of 300; 37%
+X | A company tests its products only on Monday mornings. Explain why this isn't good quality assurance. | Problems at other times are missed; The sample isn't representative of the whole production
+C | (Higher) 1,000 sample means are taken from a machine that works well. Work out how many you'd expect outside the warning lines and outside the action lines. | 50; 3
+X | (Higher) A sample mean is exactly on the target, but the range of the sample is above its action line. Explain what this means. | The items are right on average; But some are far too heavy and some far too light, so the machine must be checked
+X | An exit poll asks 20,000 voters and predicts 43% for a party. The result is 42.6%. Explain why the poll was so close. | The sample was very large; It was chosen so that it represented all voters
+C | (Higher) 75 newts were marked. In the second catch, 20% were marked. Work out the estimate. | 75 ÷ 0.2; 375
+P | (Higher) A baker wants to check that his loaves have a mass of 800 g. Describe how he could use a control chart. | Weigh a random sample of loaves every hour and work out the mean; Plot the means on a chart with target, warning and action lines; Take another sample or stop if a mean is outside the lines
+## cards
+How do you estimate a number in a population from a sample? ~~ Proportion in the sample × size of the population.
+What makes an estimate reliable? ~~ A large, random, representative sample.
+Why do two samples give different results? ~~ They contain different members of the population, by chance.
+Where are the lines on a control chart? (Higher) ~~ Target in the middle, warning lines at ±2 SD, action lines at ±3 SD.
+What do you do outside a warning line? (Higher) ~~ Take another sample straight away.
+What do you do outside an action line? (Higher) ~~ Stop the process and put it right.
+How many sample means lie outside the warning lines by chance? (Higher) ~~ About 5%, or 1 in 20.
+What does a chart for ranges show? (Higher) ~~ Whether the products are consistent.
+What is the capture-recapture formula? (Higher) ~~ N = M × n ÷ m: marked × second catch ÷ marked in the second catch.
+What are the assumptions of capture-recapture? (Higher) ~~ Population doesn't change, marks stay on, marked animals mix, all are equally likely to be caught.
+What if marks are lost? (Higher) ~~ m is too small, so the estimate is too large.
+How do sample means behave? (Higher) ~~ They're closer together than single values, and even closer for larger samples.

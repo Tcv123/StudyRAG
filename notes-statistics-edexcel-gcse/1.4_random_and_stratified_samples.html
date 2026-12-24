@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Learning — Edexcel 1.4 — Random and Stratified Samples</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; color: #1a1a2e; background: #fff; padding: 40px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { font-size: 2rem; color: #1a1a2e; border-bottom: 3px solid #7e22ce; padding-bottom: 12px; margin-bottom: 8px; }
+        .spec-ref { font-size: 0.95rem; color: #6b7280; margin-bottom: 32px; }
+        h2 { font-size: 1.45rem; color: #6b21a8; margin-top: 40px; margin-bottom: 16px; padding-bottom: 6px; border-bottom: 2px solid #f3e8ff; }
+        h3 { font-size: 1.15rem; color: #581c87; margin-top: 28px; margin-bottom: 10px; }
+        p { margin-bottom: 14px; } ul, ol { margin-bottom: 14px; padding-left: 24px; } li { margin-bottom: 6px; }
+        strong { color: #1a1a2e; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 0.95rem; }
+        th, td { border: 1px solid #d1d5db; padding: 10px 14px; text-align: left; vertical-align: top; }
+        th { background: #faf5ff; color: #6b21a8; font-weight: 600; }
+        tr:nth-child(even) { background: #f9fafb; }
+        .definition { background: #faf5ff; border-left: 4px solid #7e22ce; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 16px 20px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .exam-tip::before { content: "Exam Tip: "; font-weight: 700; color: #b45309; }
+        code { font-family: 'Consolas', monospace; background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+        pre { background: #f3f4f6; padding: 16px 20px; border-radius: 8px; overflow-x: auto; margin-bottom: 16px; font-family: 'Consolas', monospace; font-size: 0.9em; line-height: 1.5; }
+        @media print { body { padding: 20px; font-size: 11pt; } .exam-tip, .definition, table, pre, svg { break-inside: avoid; } h2, h3 { break-after: avoid; } }
+/* rag:mobile-overflow */
+@media screen and (max-width: 700px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  pre, .katex-display { overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+  svg[viewBox], img { max-width: 100%; height: auto; }
+  .katex { position: relative; }
+  p:has(.katex), li:has(.katex), td:has(.katex) { overflow-x: auto; overflow-y: hidden; }
+  div:has(> .katex), div:has(> span > .katex) { overflow-x: auto; overflow-y: hidden; }
+  p, li, td { overflow-wrap: anywhere; }
+}
+    .answer { background: #eff6ff; border-left: 4px solid #2563eb; padding: 16px 20px 4px; margin: 16px 0; border-radius: 0 8px 8px 0; }
+        .answer::before { content: "Model answer"; display: block; font-weight: 700; color: #1d4ed8; margin-bottom: 6px; }
+    </style>
+</head>
+<body>
+<div class="container">
+
+<div style="background:#fff;border-bottom:1px solid #B8D0E8;padding:10px 20px;margin:-40px -20px 30px -20px;display:flex;align-items:center;gap:10px;"><a href="../Dashboard.html" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:#0B1E3F;font-family:system-ui,sans-serif;font-size:14px;font-weight:500;"><span style="width:8px;height:8px;border-radius:50%;background:#16A34A;display:inline-block;"></span> RAG Learning</a></div>
+
+
+<h1>1.4 Random and Stratified Samples</h1>
+<p class="spec-ref">Edexcel GCSE Statistics (1ST0) &mdash; Papers 1 and 2: Collecting data</p>
+
+<h2>What this topic covers</h2>
+
+<p>"Choose a random sample" is easy to say. But how do you really <strong>do</strong> it? And how many people do you take from each group in a <strong>stratified</strong> sample? This topic shows you the method and the calculations.</p>
+
+<h2>1. How to choose at random</h2>
+
+<p>First, give every member of the population a <strong>number</strong>. Then use one of these methods:</p>
+
+<table>
+    <tr><th>Method</th><th>How?</th><th>Good for</th></tr>
+    <tr><td><strong>Names in a hat</strong></td><td>Equal pieces of paper, mix, draw without looking</td><td><strong>Small</strong> groups</td></tr>
+    <tr><td><strong>Dice</strong>, cards, coins</td><td>Each result stands for one person</td><td>Very <strong>small</strong> groups</td></tr>
+    <tr><td><strong>Random number table</strong></td><td>Read off digits in groups</td><td>Any size</td></tr>
+    <tr><td><strong>Calculator</strong> or computer</td><td><strong>RanInt(1, 60)</strong> or Ran#</td><td>Any size</td></tr>
+</table>
+
+<h3>Using a random number table</h3>
+
+<p><em>Choose four different people from a list numbered 01 to 45. The random digits are 63 08 41 77 19 41 30 05.</em></p>
+
+<table>
+    <tr><th>Number</th><th>What do you do?</th></tr>
+    <tr><td><strong>63</strong></td><td>Too large: <strong>ignore</strong> it</td></tr>
+    <tr><td><strong>08</strong></td><td>✓</td></tr>
+    <tr><td><strong>41</strong></td><td>✓</td></tr>
+    <tr><td><strong>77</strong></td><td>Too large: <strong>ignore</strong> it</td></tr>
+    <tr><td><strong>19</strong></td><td>✓</td></tr>
+    <tr><td><strong>41</strong></td><td><strong>Repeat</strong>: ignore it</td></tr>
+    <tr><td><strong>30</strong></td><td>✓ Now you have four</td></tr>
+</table>
+
+<div class="answer">
+    <p>The sample is <strong>08, 41, 19 and 30</strong>.</p>
+</div>
+
+<p>If the list has 480 names, use <strong>three</strong> digits: 001 to 480. All numbers must have the same number of digits, or some people would have no chance.</p>
+
+<h3>Using Ran#</h3>
+
+<p>Ran# gives a decimal between 0 and 1. To get a whole number from 1 to 50, <strong>multiply by 50</strong> and <strong>round up</strong>.</p>
+
+<div class="answer">
+    <p>Ran# = 0.614: 0.614 × 50 = 30.7, so person <strong>31</strong> is chosen.</p>
+</div>
+
+<div class="exam-tip">Pointing at a list with your eyes closed isn't random. You're more likely to hit the <strong>middle</strong> of the page. People also can't make up random numbers in their heads, because they avoid repeats.</div>
+
+<h2>2. Stratified samples</h2>
+
+<div class="definition">
+    A population is divided into groups called <strong>strata</strong> (one group is a <strong>stratum</strong>). A <strong>stratified sample</strong> contains the same <strong>proportion</strong> of each group as the population.
+</div>
+
+<div style="text-align:center;margin:18px 0;break-inside:avoid">
+<svg viewBox="0 0 640 130" style="width:100%;max-width:640px;height:auto" role="img" aria-label="A stratified sample keeps the proportions of the population" font-family="-apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="130" y="41" text-anchor="end" font-size="12" font-weight="700" fill="#1f2937">Population: 800</text><rect x="145" y="14" width="172.5" height="42" fill="#e9d5ff" stroke="#1f2937" stroke-width="1.5"/><text x="231.25" y="40" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Y7: 300</text><rect x="317.5" y="14" width="114.99999999999999" height="42" fill="#cffafe" stroke="#1f2937" stroke-width="1.5"/><text x="375" y="40" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Y8: 200</text><rect x="432.5" y="14" width="172.5" height="42" fill="#fee2e2" stroke="#1f2937" stroke-width="1.5"/><text x="518.75" y="40" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Y9: 300</text><text x="130" y="99" text-anchor="end" font-size="12" font-weight="700" fill="#1f2937">Sample: 40</text><rect x="145" y="72" width="172.5" height="42" fill="#e9d5ff" stroke="#1f2937" stroke-width="1.5"/><text x="231.25" y="98" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Y7: 15</text><rect x="317.5" y="72" width="115" height="42" fill="#cffafe" stroke="#1f2937" stroke-width="1.5"/><text x="375" y="98" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Y8: 10</text><rect x="432.5" y="72" width="172.5" height="42" fill="#fee2e2" stroke="#1f2937" stroke-width="1.5"/><text x="518.75" y="98" text-anchor="middle" font-size="12" font-weight="400" fill="#1f2937">Y9: 15</text>
+</svg></div>
+
+<p>The strata mustn't <strong>overlap</strong>, and everyone must belong to one of them. Typical strata are age groups, year groups, gender or regions.</p>
+
+<p><strong>Number from a stratum = stratum size ÷ population × sample size</strong></p>
+
+<p><em>A village has 126 children, 414 adults under 65 and 180 older people. Take a stratified sample of 40.</em></p>
+
+<div class="answer">
+    <p>Total: 126 + 414 + 180 = <strong>720</strong>.</p>
+</div>
+
+<table>
+    <tr><th>Group</th><th>Calculation</th><th>Number</th></tr>
+    <tr><td>Children</td><td>126 ÷ 720 × 40</td><td><strong>7</strong></td></tr>
+    <tr><td>Adults</td><td>414 ÷ 720 × 40</td><td><strong>23</strong></td></tr>
+    <tr><td>Older people</td><td>180 ÷ 720 × 40</td><td><strong>10</strong></td></tr>
+</table>
+
+<div class="answer">
+    <p>Check: 7 + 23 + 10 = <strong>40</strong> ✓</p>
+</div>
+
+<p>Then choose the people <strong>within</strong> each group at <strong>random</strong>. Many students forget this step.</p>
+
+<h3>Rounding</h3>
+
+<p>You can't ask 21.7 people, so <strong>round</strong> to the nearest whole number. Then check the <strong>total</strong>.</p>
+
+<p><em>133, 217 and 150 people, sample of 50.</em></p>
+
+<div class="answer">
+    <p>13.3, 21.7 and 15 → 13, 22 and 15. Total: <strong>50</strong> ✓</p>
+</div>
+
+<p>If the total is one too small or too large, change the group whose value was <strong>closest</strong> to being rounded the other way.</p>
+
+<p>If a group is so small that it'd get 0 people, you can include <strong>one</strong> person, so that the group is represented.</p>
+
+<h3>Working backwards</h3>
+
+<p><em>In a stratified sample of 75 from 3,000 people, 18 are from the north. How many people in the population are from the north?</em></p>
+
+<div class="answer">
+    <p>18 ÷ 75 = 0.24. 0.24 × 3,000 = <strong>720</strong>.</p>
+</div>
+
+<h3>Stratifying by two categories (Higher)</h3>
+
+<p>Some questions use strata by <strong>two</strong> things, such as year <strong>and</strong> gender.</p>
+
+<table>
+    <tr><th></th><th>Boys</th><th>Girls</th></tr>
+    <tr><td><strong>Year 9</strong></td><td>88</td><td>92</td></tr>
+    <tr><td><strong>Year 10</strong></td><td>76</td><td>84</td></tr>
+    <tr><td><strong>Year 11</strong></td><td>81</td><td>79</td></tr>
+</table>
+
+<p><em>There are 500 students. How many Year 9 boys are in a sample of 50?</em></p>
+
+<div class="answer">
+    <p>88 ÷ 500 × 50 = 8.8, so <strong>9</strong>.</p>
+</div>
+
+<p>Use the size of the <strong>small</strong> group (Year 9 boys) and the <strong>whole</strong> population.</p>
+
+<h2>3. Why stratify?</h2>
+
+<table>
+    <tr><th>Advantages</th><th>Disadvantages</th></tr>
+    <tr><td>Every group is <strong>represented</strong> in the right proportion</td><td>You must know the <strong>size</strong> of each group</td></tr>
+    <tr><td>Results are usually more <strong>accurate</strong> if the groups differ</td><td>It takes more <strong>time</strong></td></tr>
+    <tr><td>You can <strong>compare</strong> the groups</td><td>You need a <strong>list</strong> of each group</td></tr>
+</table>
+
+<p>If there are no groups that would give different answers, for example bottles from one machine, a <strong>simple</strong> random sample is enough.</p>
+
+<p><strong>Equal</strong> numbers from each group aren't fair if the groups have different sizes. If 95% of the customers are women, a sample of 40 women and 40 men gives the men far too much weight.</p>
+
+<h2>4. How to use this in an answer</h2>
+
+<p><strong>Question type:</strong> investigation question.</p>
+
+<p><em>A hospital has 1,200 staff: 700 nurses, 200 doctors and 300 others. Describe how to take a stratified sample of 60. (4 marks)</em></p>
+
+<div class="answer">
+    <p>60 ÷ 1,200 = 5%, so I need 5% of each group: 35 nurses, 10 doctors and 15 others. I number the people in each group, for example the nurses from 1 to 700. Then I use a random number generator to choose 35 different numbers for the nurses. I ignore repeats. I do the same for the other two groups.</p>
+</div>
+
+<h2>5. Common mistakes</h2>
+
+<ul>
+    <li>Dividing by the <strong>sample size</strong> instead of the population.</li>
+    <li>Forgetting to say that people within each group are chosen at <strong>random</strong>.</li>
+    <li>Not checking that the numbers <strong>add up</strong> to the sample size.</li>
+    <li>Counting the same random number <strong>twice</strong>.</li>
+</ul>
+
+<h2>Check yourself</h2>
+
+<ul>
+    <li>Can you use a random number table correctly?</li>
+    <li>Can you change Ran# into a whole number from 1 to n?</li>
+    <li>Can you work out the number for each stratum?</li>
+    <li>Can you work backwards from the sample to the population?</li>
+    <li>Can you explain when a stratified sample is worth the effort?</li>
+</ul>
+
+</div>
+</body>
+</html>
