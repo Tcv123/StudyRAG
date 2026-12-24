@@ -23064,6 +23064,881 @@ const HISTORY_OCR_ALEVEL_PRACTICE = {
    }
   ]
  },
+ "Y301.1": {
+  "name": "The Early Anglo-Saxons c.400–800: Kingship and kingdoms, c.400–800",
+  "questions": [
+   {
+    "q": "Outline two features of an Anglo-Saxon warband.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Lord\nHall\nGifts\nLoyalty\nWeapons\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why the first Saxons came to Britain.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Soldiers\nLand\nRaids\nClimate\nRomans\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two ways in which kings raised income.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Feorm\nTribute\nPlunder\nTolls\nFines\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of the battle at Nechtansmere in 685.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ecgfrith\nPicts\nBorders\nPrestige\nMercia\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three kingdoms or peoples of Britain and Ireland in this period.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Kent\nWessex\nMercia\nNorthumbria\nEast Anglia\nGwynedd\nPicts\nDál Riata\nUí Néill\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the arrival of the Saxons is hard to study.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Gildas\nBede\nLegend\nGraves\nDates\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Penda was a successful king.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War\nAllies\nTribute\nPosition\nFear\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why royal halls were important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Feasts\nGifts\nJustice\nDisplay\nTravel\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Kent was an early leader among the kingdoms.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Francia\nTrade\nMarriage\nChurch\nLaw\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Northumbria lost its leading position after 685.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Ecgfrith\nPicts\nFeuds\nMercia\nLand\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Kings became much more powerful in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: law, coins\nAgainst: succession, nobles\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Church did more than war to strengthen kingship in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: writing\nAgainst: Penda\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Overlordship was more an idea than a reality.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: title\nAgainst: tribute\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Success depended on the ability of individual kings in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Offa\nAgainst: resources\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The year 597 was the main turning point in the development of kingship.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: law\nAgainst: 655, 757\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Geography explains why some kingdoms succeeded and others failed.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Mercia\nAgainst: leaders\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Kingship in Ireland was very different from kingship in England.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: numbers\nAgainst: tribute\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"There was no real unity among the English kingdoms before 800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: wars\nAgainst: Church, Offa\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Britons played little part in the development of kingdoms after 500.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: retreat\nAgainst: Gwynedd\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Wealth was the foundation of royal power in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: gifts, tolls\nAgainst: war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y301.2": {
+  "name": "The Early Anglo-Saxons c.400–800: Religion and the Christian Church, c.400–800",
+  "questions": [
+   {
+    "q": "Outline two features of the Church in Ireland.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Patrick\nAbbots\nLearning\nExile\nIona\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two differences between the Roman and Irish traditions.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Easter\nTonsure\nBishops\nMonks\nRome\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two services provided by minsters.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Preaching\nBaptism\nBurial\nCharity\nTeaching\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two challenges faced by the Church.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Pagans\nKings\nNobles\nDistance\nClergy\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three places important in the history of the early Church.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Canterbury\nIona\nLindisfarne\nWhitby\nJarrow\nYork\nHertford\nBangor\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Christianity survived in the west after the Romans left.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Britons\nMonks\nKings\nDistance\nIreland\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there was a \"golden age of monasteries\".",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Kings\nBooks\nBiscop\nPeace\nBede\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Wilfrid was a controversial figure.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Wealth\nRome\nKings\nTheodore\nExile\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the English sent missionaries abroad.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Kinship\nIreland\nRome\nZeal\nFranks\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Church valued women such as Hilda.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Royal\nWisdom\nDouble houses\nTraining\nLand\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Irish Church had a greater impact than the Roman mission in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: north\nAgainst: structure\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Monasteries were the main strength of the Church in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: learning\nAgainst: abuses\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Paganism offered little resistance to Christianity.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: speed\nAgainst: apostasy\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Theodore was the most important churchman of the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: structure\nAgainst: Augustine, Aidan\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Relations between kings and the Church were always close in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: gifts\nAgainst: Wilfrid\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Church served the rich better than the poor in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: monasteries\nAgainst: minsters\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Christianity changed belief less than it changed politics.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: law\nAgainst: burial\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"English influence on the Church in Europe was considerable in the period c.690-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Boniface\nAgainst: limits\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The conversion of the English was a slow process.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: customs\nAgainst: kings\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The problems of the Church were caused by lay control of monasteries.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bede\nAgainst: distance\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y301.3": {
+  "name": "The Early Anglo-Saxons c.400–800: Economic and social life, c.400–800",
+  "questions": [
+   {
+    "q": "Outline two features of Anglo-Saxon farming.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Corn\nCattle\nHides\nPloughs\nFood rents\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of Offa's Dyke.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Length\nBank\nDitch\nWales\nLabour\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two ways in which disputes could be settled.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Payment\nOath\nOrdeal\nAssembly\nFeud\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of burial in the pagan period.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Goods\nCremation\nMounds\nWeapons\nJewellery\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three features of social life in Britain and Ireland.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Kin\nFeasting\nLordship\nSlavery\nMarriage\nFosterage\nFeud\nHonour\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Roman towns declined after 410.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Army\nCoins\nTrade\nGovernment\nSafety\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why kings issued law codes.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prestige\nChurch\nOrder\nFines\nRome\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Church became a great landowner.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Gifts\nPrayer\nCharters\nKings\nNobles\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why lordship became more important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War\nLand\nProtection\nKings\nKin\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why historians disagree about Offa's Dyke.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Date\nPurpose\nLength\nSources\nFinds\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Kings did more than merchants to develop towns in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: tolls\nAgainst: trade\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The lives of ordinary people changed little in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: farms\nAgainst: Church, lords\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Offa's reign was the most important period of economic change.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: penny\nAgainst: 650-720\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Anglo-Saxon society was based on violence in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: feud\nAgainst: law\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Church had a greater effect on the economy than the kings did.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: land\nAgainst: coins\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Law codes did little to limit feuds.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: custom\nAgainst: payment\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The collapse of Roman Britain was the most important economic event in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: towns\nAgainst: recovery\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Society became more unequal in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: burials, land\nAgainst: earlier slavery\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Foreign trade affected only the rich in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: wine, glass\nAgainst: pottery, coins\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Social life in Ireland and England had much in common in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: kin\nAgainst: towns\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y301.4": {
+  "name": "The Early Anglo-Saxons c.400–800: Cultural change, c.400–800",
+  "questions": [
+   {
+    "q": "Outline two features of heroic poetry such as Beowulf.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Hero\nHall\nLoyalty\nFame\nFate\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of church architecture in this period.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Stone\nGlass\nSmall\nRoman\nTowers\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two ways in which dress showed identity.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Brooches\nRank\nRegion\nGender\nFashion\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two reasons why Gildas wrote about the Britons.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Sin\nKings\nClergy\nWarning\nScripture\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three centres or people important in learning.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Canterbury\nJarrow\nYork\nIona\nWhitby\nAldhelm\nBede\nAlcuin\nBiscop\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why the Lindisfarne Gospels are important to historians.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Style\nContacts\nSkill\nWealth\nFaith\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why old Germanic traditions survived conversion.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Poetry\nKings\nArt\nKin\nChurch\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Benedict Biscop's journeys mattered.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Books\nGlass\nMasons\nRome\nBede\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why few British words entered English.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Status\nNumbers\nSeparation\nBilingual\nDebate\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why learning flourished in Irish monasteries.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Latin\nMonks\nPatrons\nTravel\nScripture\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The most important cultural change in the period c.400-800 was in language.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: English\nAgainst: books, faith\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Northumbria was the only real centre of culture in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bede\nAgainst: Canterbury, Ireland\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Bede was more important than Theodore to English learning.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: writings\nAgainst: school\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The culture of the elite had little effect on ordinary people in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: books\nAgainst: crosses, sermons\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"British culture disappeared from England in the period c.400-600.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: language\nAgainst: west, mixing\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Art is better evidence than literature for the culture of the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: finds\nAgainst: Bede\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The arrival of Christianity destroyed Germanic culture.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: gods\nAgainst: Beowulf\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Learning in England depended on ideas from abroad in the period c.597-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Theodore\nAgainst: Bede\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The achievements of the golden age have been exaggerated.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: few houses\nAgainst: books\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Kings played an important part in cultural change in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: gifts\nAgainst: monks\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y301.5": {
+  "name": "The Early Anglo-Saxons c.400–800: Athelbald, Offa and the Mercian supremacy",
+  "questions": [
+   {
+    "q": "Passage A: The dyke was a military work. The ditch is on the Welsh side, and the bank commands long views to the west. The Welsh had raided deep into Mercia in Offa's day, and such a barrier would stop cattle thieves and slow an army. Kings did not move so much earth for show.\nPassage B: No garrison ever stood on the dyke. There were no forts, and no one could have guarded so long a line. It was a statement written on the hills: this far the king's rule goes. To make thousands of men dig for him was in itself a proof of his power over them.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the purpose of Offa's Dyke",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: defence\nSupport: ditch, Welsh raids\nPassage B: display\nSupport: no garrison, labour\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: Offa treated the Church as a branch of his government. When Canterbury stood in his way, he cut it in half. He had his son oiled like a king of Israel, and he took monasteries for his family. Popes who needed English silver did what he asked.\nPassage B: Offa was a son of the Church as well as its master. He welcomed the first legates to visit England since Augustine and listened to their reforms. He promised a yearly gift to St Peter for the poor and for lights, and he founded houses of monks. The splitting of a huge province could be defended on good grounds.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Offa and the Church",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: control\nSupport: Lichfield, anointing\nPassage B: piety\nSupport: legates, gift\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: Athelbald laid every stone on which Offa built. For forty years he held the lordship of all the south, as Bede himself tells us. He had London and its tolls, he led armies into Wessex and Northumbria, and he made the Church help to build his bridges. Offa inherited a system.\nPassage B: Athelbald's reign ended in blood, and with nothing settled. His own guards killed him in the night, civil war followed and the under-kings went free. Offa had to win it all again with his sword. He owed his predecessor a claim, but he did not owe him a kingdom.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the achievement of Athelbald",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: foundation\nSupport: Bede, London, Gumley\nPassage B: collapse\nSupport: 757, Offa's wars\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Outline two features of Athelbald's rule.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "London\nCharters\nChurch\nWars\nMurder\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two ways in which Offa tried to secure his son's succession.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Anointing\nKillings\nMarriages\nLichfield\nOaths\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of Offa's relations with Charlemagne.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Letters\nTrade\nQuarrel\nMarriage\nGifts\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three events in the history of the Mercian supremacy.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "716\n736\n757\n776\n786\n787\n794\n796\n825\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why London mattered to the kings of Mercia.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Tolls\nTrade\nFrancia\nCoins\nPosition\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Kent resisted Mercian rule.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Kings\nArchbishop\nFrancia\nPride\nDistance\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Offa reformed the coinage.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Francia\nTrade\nPrestige\nQuality\nTolls\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Boniface wrote to Athelbald.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Sin\nMonasteries\nDuty\nExample\nGod\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"The Mercian supremacy was based on military strength.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Otford\nAgainst: trade, Church\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Offa's most important achievement was the reform of the coinage.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: penny\nAgainst: dyke, Kent\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Mercian supremacy was a turning point in the development of English kingship.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: anointing\nAgainst: collapse\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Offa was regarded as an equal by Charlemagne.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: letter\nAgainst: marriage quarrel\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Offa's treatment of the Church was a failure.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: 803\nAgainst: legates\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Mercia dominated England because its rivals were weak.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Northumbria\nAgainst: resources\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Cenwulf deserves more credit than he usually receives.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Kent, Wales\nAgainst: decline\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Mercian kings aimed at the unity of England.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: titles\nAgainst: tribute\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Offa's Dyke tells us more about royal power than about defence.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: labour\nAgainst: Welsh raids\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y301.6": {
+  "name": "The Early Anglo-Saxons c.400–800: Augustine and the process of Christianisation",
+  "questions": [
+   {
+    "q": "Passage A: Kings did not find God, they found an advantage. Baptism brought a Frankish alliance, clerks who could write and a powerful new patron in battle. When the advantage passed, so did the faith. Rædwald, with his two altars side by side, was simply more honest than the rest.\nPassage B: It is too easy to be clever about conversion. Edwin took years to decide, and argued it out with his council. Sigeberht gave up his throne for a monastery, and Oswald gave away his dinner to beggars. Men who feared hell and hoped for heaven had reasons which do not appear in a treaty.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of kings and conversion",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: political\nSupport: Rædwald, Eadbald, Francia\nPassage B: sincere\nSupport: Edwin's council, Sigeberht\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: When Theodore landed, there was hardly a Church in England to rule. When he died, there was one Church, with a proper number of bishops, regular councils and the best school in the west. He was a Greek, he was sixty-six and he had never wanted to come. No one has done more for English Christianity.\nPassage B: Theodore was a great organiser, but he worked with what others had grown. Irish and Roman missions had already converted nearly every kingdom, and Whitby had settled the argument. His division of the dioceses began a quarrel with Wilfrid that outlived him, and the yearly councils that he planned were rarely held.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Theodore and the English Church",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: founder of the united Church\nSupport: Hertford, sees, school\nPassage B: built on others\nSupport: Whitby, Wilfrid\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: The minsters took the faith to every hamlet. From each of them priests rode out to preach at crosses in the fields, to baptise and to bury. By 750 few people in England lived more than a day's walk from one. This quiet work did more than any synod.\nPassage B: Bede tells us of villages in the hills that paid their dues to a bishop and never saw his face. Many minsters were noble households with a chapel. In the fields people went on using charms, blessing the plough and fearing elves. The countryside had been claimed for Christ, but it had not yet been taught.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Christianity in the countryside",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: effective\nSupport: minster system, crosses\nPassage B: shallow\nSupport: Bede's letter 734, charms\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Outline two features of the Irish mission to Northumbria.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Aidan\nLindisfarne\nPoverty\nPreaching\nSchools\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two features of Pope Gregory's advice to the missionaries.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Temples\nFeasts\nPatience\nBishops\nMarriage\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two effects of conversion on English culture.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Writing\nChurches\nBooks\nBurial\nArt\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three events in the Christianisation of England.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "597\n604\n616\n627\n635\n655\n664\n669\n672\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why Penda's death in 655 helped the spread of Christianity.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Mercia\nPeada\nOswiu\nMissions\nKings\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Wilfrid was an important supporter of Rome.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Travel\nEaster\nRule\nChurches\nAppeals\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why kings gave land to monasteries.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Prayer\nBurial\nStatus\nFamily\nLearning\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the British Church did not help to convert the English.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Enmity\nEaster\nPride\nChester\nLanguage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Roman missionaries did more than Irish monks to convert the English.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: structure\nAgainst: north, Midlands\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Pagan reaction was never a serious threat to Christianity in England.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: brief\nAgainst: 616, 633\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Theodore was more important than Augustine to the English Church.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: unity\nAgainst: foundation\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Church depended on kings for its survival in the seventh century.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Oswald\nAgainst: monks\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The growth of monasteries brought more benefits than problems.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: learning\nAgainst: false houses\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Conversion had little effect on the lives of ordinary people before 750.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: customs\nAgainst: minsters\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Church was the main reason for the revival of town life.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: Canterbury\nAgainst: wics\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Conversion changed English culture more than it changed politics.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: books\nAgainst: law, kings\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The differences between the Roman and Irish Churches have been exaggerated.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: shared faith\nAgainst: Easter\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y301.7": {
+  "name": "The Early Anglo-Saxons c.400–800: Communities and kinship",
+  "questions": [
+   {
+    "q": "Passage A: There were two peoples in early England, and everyone knew to which one he belonged. The laws of Ine priced a Welshman at half an Englishman or less. The language of the one died out in the fields of the other. Such things happen when one people conquers and despises another.\nPassage B: Peoples are made, and not born. A farmer in Wiltshire in 550 may have had a British grandfather, a Saxon brooch and no opinion on the matter. When it paid to be English, families became English. By the time that Ine set his prices, most of those whom he called English had British blood.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of ethnicity and identity",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: sharp division\nSupport: Ine's laws, language\nPassage B: flexible identity\nSupport: dress, mixing, DNA\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: The feud was the curse of early societies. One quarrel at a feast could empty two villages. Kings and bishops fought against it for centuries, and the long lists of payments in the laws show how common the wounds were: so much for an eye, so much for a thumb.\nPassage B: The feud kept the peace. When every man knew that his victim's cousins would come for him, he thought twice. The long lists of payments show that people wanted to settle, and that they knew how. In lands without police, the anger of the family was the law.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of feud and order",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: destructive\nSupport: injuries in Kentish law, kings' efforts\nPassage B: a form of order\nSupport: compensation, fear\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Passage A: Kingdoms were made from below. The Tribal Hidage lists dozens of little peoples, such as the Gyrwe and the people of the Wrekin. Each had once had its own chief and its own meeting place. Like teams in a long contest, the weak were knocked out one by one until a handful were left.\nPassage B: The Tribal Hidage is a tax list, and not a family tree. Its little peoples may be districts that a great king had marked out for his collectors. Kent and parts of the north took over British units that were already large. We should not assume that small always came before big.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the origins of kingdoms in local communities",
+    "marks": 30,
+    "command": "Which interpretation is more convincing?",
+    "markScheme": "Passage A: growth from small groups\nSupport: -ingas names, Hidage\nPassage B: other origins\nSupport: Kent, Bernicia, administration\nJudgement\n\nLevel 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "Outline two features of Irish society in this period.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Túath\nKin\nClients\nCattle\nFosterage\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two rights or protections held by women.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Morning-gift\nProperty\nWergild\nDivorce\nMonasteries\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline two ways in which a person could lose freedom.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "War\nDebt\nCrime\nBirth\nSale\nTotal 4\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Outline three sources for the study of local communities.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Laws\nCharters\nPlace names\nGraves\nHouses\nTribal Hidage\nBede\nPoetry\nTotal 6\nThis is a recall check: the real papers set longer questions"
+   },
+   {
+    "q": "Explain why oath-helping depended on community.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Trust\nKin\nRank\nNeighbours\nReputation\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why kings issued laws about injury and killing.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Feud\nFines\nChurch\nPrestige\nOrder\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why marriage was important to families.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Alliance\nLand\nChildren\nPeace\nGifts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Church changed local communities.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Minsters\nMarriage\nBurial\nLand\nSaints\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "\"Kinship was the most important bond in communities in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: feud\nAgainst: lordship\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Royal law had little effect on local disputes.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: kin\nAgainst: fines\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Ethnic differences mattered less than social status in early Anglo-Saxon England.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: rank\nAgainst: Ine\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Local communities were more stable than kingdoms in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: estates\nAgainst: war\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The Church did more than kings to change relationships within communities.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: marriage\nAgainst: law\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Violence was the usual way of settling disputes in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: feud\nAgainst: wergild\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Irish communities were more strongly based on kinship than English ones.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: land\nAgainst: lordship\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"Lordship weakened the freedom of ordinary farmers.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: rents\nAgainst: protection\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   },
+   {
+    "q": "\"The place of women in early communities was one of weakness.\" How far do you agree?",
+    "marks": 25,
+    "command": "How far do you agree?",
+    "markScheme": "For: war, law\nAgainst: property, abbesses\nJudgement\n\nLevel 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y302.1": {
   "name": "The Viking Age c.790–1066: Viking society, administration and livelihood, c.790–1066",
   "questions": [

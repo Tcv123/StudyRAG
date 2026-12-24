@@ -14356,6 +14356,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y301.1": {
+  "green": [
+   {
+    "q": "Outline two reasons for the expansion of early kingdoms.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• War\n• Tribute\n• Leaders\n• Land\n• Alliances",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two duties or powers of an early Anglo-Saxon king.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• War\n• Gifts\n• Law\n• Feorm\n• Church",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the rise of Northumbria.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Kings\n• Land\n• Church\n• Union\n• Victories",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three rulers important in the development of kingship.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Vortigern\n• Æthelberht\n• Rædwald\n• Edwin\n• Penda\n• Oswiu\n• Æthelbald\n• Offa\n• Egbert",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why kings in the seventh century rose and fell so quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Battle\n• Warband\n• Succession\n• Tribute\n• Rivals",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Bretwaldas were important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tribute\n• Alliance\n• Church\n• Prestige\n• Unity",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the conversion to Christianity mattered to kings.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Writing\n• Law\n• Rome\n• Prestige\n• Bishops",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there were fewer kingdoms by 800 than in 600.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Tribute\n• Marriage\n• Size\n• Mercia",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"War was the main reason for changes in kingship in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: expansion, warbands, overlords\n• Against: Church, trade, administration, law\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Mercian supremacy was the most important development in kingship in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Offa, south, coins\n• Against: first settlements, Northumbria, conversion\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y301.2": {
+  "green": [
+   {
+    "q": "Outline two features of Anglo-Saxon paganism.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gods\n• Sacrifice\n• Graves\n• Names\n• Charms",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two achievements of Archbishop Theodore.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Councils\n• Dioceses\n• School\n• Bishops\n• Unity",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the growth of monasteries.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Kings\n• Land\n• Prayer\n• Learning\n• Family",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the history of the early Church.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Patrick\n• Columba\n• Augustine\n• Aidan\n• Hilda\n• Wilfrid\n• Theodore\n• Bede\n• Boniface\n• Alcuin",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Synod of Whitby was held.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Easter\n• Queen\n• Wilfrid\n• Unity\n• Alhfrith",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why kings supported the Church.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prayer\n• Writing\n• Rome\n• Status\n• Advice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why missionaries from Ireland were successful.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Holiness\n• Oswald\n• Monks\n• Preaching\n• Language",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why there were problems with some monasteries by the 730s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Family\n• Land\n• Discipline\n• Kings\n• Bede",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Kings were the most important influence on the spread of Christianity in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Æthelberht, Oswald, Oswiu\n• Against: missionaries, monasteries, Theodore\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Synod of Whitby was the main turning point in the history of the Church in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: unity, Rome\n• Against: 597, 635, 669, golden age\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y301.3": {
+  "green": [
+   {
+    "q": "Outline two features of early Anglo-Saxon settlements.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Halls\n• Huts\n• Farms\n• Timber\n• Shifting",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two social ranks in Anglo-Saxon England.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• King\n• Thegn\n• Ceorl\n• Slave\n• Clergy",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two goods traded in this period.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Slaves\n• Wine\n• Glass\n• Cloth\n• Pottery",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three places or finds that tell us about economy and society.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Hamwic\n• Lundenwic\n• Ipswich\n• York\n• West Stow\n• Sutton Hoo\n• Yeavering\n• Offa's Dyke",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the trading towns grew after about 650.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Kings\n• Francia\n• Church\n• Coins\n• Crafts",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why coinage was reformed in the eighth century.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Francia\n• Prestige\n• Tolls\n• Control",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the payment of wergild was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Feud\n• Rank\n• Kin\n• Kings\n• Order",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why bookland changed society.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Church\n• Inheritance\n• Nobles\n• Kings\n• Writing",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Trade was the most important cause of economic change in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: wics, coins, Francia\n• Against: kings, Church, farming, land\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Kinship was the strongest influence on society in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: feud, wergild, marriage\n• Against: lordship, kings, Church, rank\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y301.4": {
+  "green": [
+   {
+    "q": "Outline two features of Anglo-Saxon jewellery and metalwork.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Garnets\n• Gold\n• Animals\n• Brooches\n• Swords",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of the Lindisfarne Gospels.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Latin\n• Eadfrith\n• Carpet pages\n• Colour\n• Mixed styles",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two achievements of Bede.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• History\n• Dating\n• Scripture\n• Teaching\n• Sources",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three works of art or literature from the period.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Beowulf\n• Durrow\n• Lindisfarne Gospels\n• Amiatinus\n• Ruthwell Cross\n• Franks Casket\n• Gildas\n• Cædmon",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the school at Canterbury was influential.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Theodore\n• Hadrian\n• Greek\n• Pupils\n• Books",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why English became the language of lowland Britain.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Migration\n• Status\n• Mixing\n• Kings\n• Time",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why so many fine books were made around 700.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Worship\n• Kings\n• Monks\n• Models\n• Status",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Bede wrote his Ecclesiastical History.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• Example\n• English\n• Rome\n• King",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Christianity was the most important influence on cultural change in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: books, learning, buildings\n• Against: migration, language, Germanic and Irish traditions\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Contact with Ireland and Europe did more than local tradition to shape culture in the period c.400-800.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Iona, Rome, Gaul\n• Against: metalwork, poetry, language\n• Judgement across the period",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y301.5": {
+  "green": [
+   {
+    "q": "Outline two reasons for the rise of Mercia.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Position\n• Land\n• London\n• Kings\n• Rivals",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Offa's coinage.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Penny\n• Name\n• Portrait\n• Silver\n• Mints",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two areas over which Offa gained influence or control.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Kent\n• Sussex\n• Essex\n• East Anglia\n• London",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three people important in the Mercian supremacy.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Athelbald\n• Offa\n• Cynethryth\n• Ecgfrith\n• Jænberht\n• Charlemagne\n• Cenwulf\n• Beornwulf",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Offa quarrelled with the archbishop of Canterbury.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Kent\n• Loyalty\n• Lichfield\n• Land\n• Anointing",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Offa's Dyke was built.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Welsh\n• Defence\n• Control\n• Prestige\n• Trade",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Charlemagne's letter is important to historians.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Trade\n• Status\n• Pilgrims\n• Exiles\n• Francia",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Mercian power did not last beyond the 820s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Succession\n• Kent\n• Wales\n• Egbert\n• Ellendun",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Offa was the first ruler who can be called a king of the English. He made and unmade kings from Sussex to East Anglia, and a pope created an archbishop to please him. The master of Europe wrote to him as a brother. The long bank that still runs across the Welsh hills was the work of a statesman who could command a nation.\nPassage B: Offa's greatness has been made by his admirers. He beat down his neighbours, but he did not win them, and Kent rose the moment that he was dead. His archbishopric was closed within sixteen years. He murdered to clear the way for his son, and the son reigned for less than five months. It was the power of one hard man, and it was buried with him.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the nature of Offa's power",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: king of the English\n• Support: Charlemagne, Lichfield, dyke, coins\n• Passage B: personal and brutal\n• Support: Kent 796, Ecgfrith, 803\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Offa was more important than Athelbald in the creation of the Mercian supremacy.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: coins, dyke, Kent, Church\n• Against: 716-57, Ismere, common burdens, London\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y301.6": {
+  "green": [
+   {
+    "q": "Outline two achievements of Augustine's mission by 604.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Æthelberht\n• Canterbury\n• Rochester\n• London\n• Law",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reasons for the decision at Whitby in 664.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Peter\n• Rome\n• Easter\n• Queen\n• Wilfrid",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two reforms made by Theodore.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Hertford\n• Dioceses\n• Bishops\n• School\n• Penance",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three missionaries or bishops who helped to convert the English.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Augustine\n• Paulinus\n• Mellitus\n• Felix\n• Birinus\n• Aidan\n• Cedd\n• Chad\n• Wilfrid",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Æthelberht accepted Augustine.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bertha\n• Francia\n• Prestige\n• Rome\n• Caution",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Christianity suffered setbacks after 616.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Eadbald\n• London\n• Edwin\n• Penda\n• Kings",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Aidan's mission succeeded in Northumbria.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Oswald\n• Iona\n• Example\n• Lindisfarne\n• Training",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why monasteries were so important to Christianisation.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Preaching\n• Learning\n• Land\n• Saints\n• Kings",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: Everything goes back to 597. A frightened band of monks landed on Thanet, and within ten years there were three bishops, a written code of law and an archbishop at Canterbury who has had successors ever since. England was joined to Rome, and through Rome to the learning of the ancient world.\nPassage B: By 620 Augustine's work was almost in ruins. Kent had wavered, London had thrown out its bishop and the north had not been touched. When England was truly converted, it was done by barefoot men from Iona who asked nothing of kings but leave to preach. Canterbury had the title, and Lindisfarne had the souls.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the importance of Augustine's mission",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: foundation\n• Support: sees, law, archbishopric\n• Passage B: limited, Irish more important\n• Support: 616, Aidan, Cedd\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The Synod of Whitby was the most important event in the Christianisation of England.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: unity, Rome, king's choice\n• Against: 597, 635, 669-72, monasteries\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y301.7": {
+  "green": [
+   {
+    "q": "Outline two duties of a kindred.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Protection\n• Revenge\n• Payment\n• Oaths\n• Marriage",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two types of local community in this period.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Folk areas\n• Estates\n• Villages\n• Túaths\n• Minsters",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways in which disputes were settled.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Wergild\n• Oath\n• Assembly\n• Lord\n• Feud",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three peoples or groups found in Britain and Ireland.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Hwicce\n• Gyrwe\n• Magonsæte\n• Jutes\n• Picts\n• Dál Riata\n• Uí Néill\n• Britons",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why wergild was important in early societies.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Peace\n• Rank\n• Kin\n• Kings\n• Law",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why lordship became stronger.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Gifts\n• Land\n• Protection\n• Kings",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why small peoples were absorbed into kingdoms.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Tribute\n• War\n• Church\n• Marriage\n• Officials",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the status of Britons was often lower than that of the English.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Conquest\n• Language\n• Law\n• Slavery\n• Land",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: In early England a man without kin was a dead man. His family avenged him, paid for him and swore for him. The laws speak to kindreds before they speak to lords, and even kings could do little more than set the price. Blood came first, and everything else was built around it.\nPassage B: We hear about kin in the laws because kings were trying to replace them. In the poems and in the Chronicle it is the lord who fills the stage. When Cyneheard's enemies were offered their lives by their own relatives, they answered that no kinsman was dearer to them than their lord.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of kin and lord in early England",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: kinship dominant\n• Support: wergild, oath-helping, Kentish laws\n• Passage B: lordship dominant\n• Support: Cynewulf and Cyneheard, Beowulf, warbands\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Changes in local communities in the period c.400-800 were caused mainly by the growth of royal power.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: law, tribute, officials\n• Against: Church, lordship, migration, trade\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y302.1": {
   "green": [
    {
