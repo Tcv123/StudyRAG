@@ -4457,7 +4457,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 183 topics are examined.
+      /* One unit from each of three groups, so 18 of these 190 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4509,6 +4509,7 @@
             { value: 'Y307', label: 'Y307 Tudor Foreign Policy 1485–1603', prefix: 'Y307.' },
             { value: 'Y313', label: 'Y313 The Ascendancy of France 1610–1715', prefix: 'Y313.' },
             { value: 'Y314', label: 'Y314 The Challenge of German Nationalism 1789–1919', prefix: 'Y314.' },
+            { value: 'Y316', label: 'Y316 Britain and Ireland 1791–1921', prefix: 'Y316.' },
             { value: 'Y317', label: 'Y317 China and its Rulers 1839–1989', prefix: 'Y317.' },
             { value: 'Y318', label: 'Y318 Russia and its Rulers 1855–1964', prefix: 'Y318.' },
             { value: 'Y319', label: 'Y319 Civil Rights in the USA 1865–1992', prefix: 'Y319.' },
@@ -4672,6 +4673,13 @@
         { id: 'Y314.5', name: 'German Nationalism: The 1848–49 Revolutions in Germany', sub: 'The March days, Frankfurt, why it failed' },
         { id: 'Y314.6', name: 'German Nationalism: Nationalism and Unification, 1867–71', sub: 'The North, the Ems telegram, war, Empire' },
         { id: 'Y314.7', name: 'German Nationalism: Wilhelmine Germany and the Growth of Nationalism, 1884–1914', sub: 'The Kaiser, the navy, the army, 1914' },
+        { id: 'Y316.1', name: 'Britain and Ireland: Opposition to the Union, 1791–1921', sub: 'Tone, O’Connell, Parnell, Sinn Féin' },
+        { id: 'Y316.2', name: 'Britain and Ireland: Support for the Union, 1791–1921', sub: 'The Ascendancy, Ulster, British parties' },
+        { id: 'Y316.3', name: 'Britain and Ireland: The Union and Reform, 1791–1921', sub: '1800, 1829, land, Home Rule, partition' },
+        { id: 'Y316.4', name: 'Britain and Ireland: The Irish Economy and Nationalism, 1791–1921', sub: 'Population, the Famine, land, Belfast' },
+        { id: 'Y316.5', name: 'Britain and Ireland: Rebellions and British Responses, 1791–1803', sub: 'United Irishmen, 1798, Union, Emmet' },
+        { id: 'Y316.6', name: 'Britain and Ireland: O’Connell and British Governments, 1823–41', sub: 'The penny rent, Clare, tithes, the Whigs' },
+        { id: 'Y316.7', name: 'Britain and Ireland: The Crisis over Home Rule, 1908–14', sub: 'Redmond, Carson, the Covenant, the Curragh' },
         { id: 'Y317.1', name: 'China and its Rulers: Government and Rulers', sub: 'Qing, Republic, Guomindang, Communists' },
         { id: 'Y317.2', name: 'China and its Rulers: The Economy', sub: 'Ports, plans, the Great Leap, Deng' },
         { id: 'Y317.3', name: 'China and its Rulers: Society', sub: 'Confucius, women, peasants, protest' },
