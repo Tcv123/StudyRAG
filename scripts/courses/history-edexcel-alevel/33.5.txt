@@ -1,0 +1,19 @@
+# The great witch hunt in Bamberg, 1623-32
+## green
+@history-ocr-alevel/Y312.5.green 1-20
+## amber
+@history-ocr-alevel/Y312.5.amber 1-20
+## red
+@history-ocr-alevel/Y312.5.red 1-10
+## w-green
+@history-ocr-alevel/Y312.5.w-green 1-4
+## w-amber
+@history-ocr-alevel/Y312.5.w-amber 1-4
+## w-red
+@history-ocr-alevel/Y312.5.w-red 2
+V20 | the methods used against suspects in Bamberg and the reasons why the hunt spread to the rich. ~ From a letter by a town clerk of Bamberg to a cousin in Nuremberg, 1628. "The new house by the wall has cells for thirty, and Bible texts painted over the doors. They use the screws first, and then the ladder. After that they read a list of streets and ask who lives in each. A man who has said nothing about Long Street will have said six names by the end of it. That is how it reached the council. The last mayor is ash. The commissioners are paid for each day and dine well. Burn this." | Methods: special prison, screws, ladder, list of streets; Spread: forced names, no protection for council, pay; Origin: insider, secret letter; Limits: fear and anger, cannot see the bishop's reasons; Knowledge: Drudenhaus 1627, Junius, Haan
+## practice
+@history-ocr-alevel/Y312.5.practice 4-20
+V20 | the reasons why ordinary people demanded trials and the role of the Prince-Bishop. ~ From the diary of a wine grower near Bamberg, summer 1626. "On the night of 27 May the frost turned every vine black. The rye was the same. Such a thing has not been known in living memory, and it cannot be natural. We went forty together to the steward and said that those who had done it must be burned, or we would pay no rent. He told us that His Grace thinks as we do, and that he has a doctor of law who knows how to find them. We came home in better heart than we had gone." | Demands: frost, hunger, belief in weather magic, threat over rent; Bishop: ready to act, legal experts; Origin: farmer at the time; Limits: one village, sees only the loss; Knowledge: Dornheim, prices, war taxes
+V20 | the opposition to the trials and the difficulty of stopping them. ~ From a petition by a refugee family to the Emperor's council, 1630. "Our mother was taken on a Friday, and on the next Thursday she was dead. No accuser was named, and no lawyer was allowed. Our house has been sold to pay for her wood. When my brother carried Your Majesty's letter to the bishop's court he was told that it had been received, and nothing else was done. There are many like us in Nuremberg. We ask only that the law of the Empire be used." | Opposition: refugees, petitions, appeal to imperial law; Difficulty: speed, no lawyers, bishop ignored letters; Origin: victims' relatives who need help; Limits: one-sided, meant to persuade; Knowledge: Dorothea Flock case, 1630 Regensburg, seizure of property forbidden 1631
+V20 | the effects of the hunt on the city and the reasons why it ended. ~ From a letter by a priest who had returned to Bamberg, 1632. "The Swedes came in February, and the bishop left with his treasure. The witch house stands open. I counted ten prisoners who had been let go on their oath to say nothing. They say a great deal. In our street there are nine houses without a master. No one asks now who was guilty. The frost has come again this year, and people blame the soldiers." | Effects: empty houses, fear, silence; End: Swedish army, bishop fled, prisoners freed; Origin: returning priest, soon after; Limits: does not mention the Church's part or the Emperor; Knowledge: imperial orders of 1630 to 1631, Förner died 1630

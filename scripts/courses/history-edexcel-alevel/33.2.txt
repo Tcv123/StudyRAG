@@ -1,0 +1,83 @@
+# Science, reason and the decline of the witch craze, c1580-c1750
+## green
+@1C.3.green 3,5,9,11
+@history-aqa-gcse/2BD.2.green 12
+Which astronomer showed that planets move in ellipses? | Johannes Kepler | Tycho Brahe | Nicolaus Copernicus | Edmond Halley
+Whose mother was tried as a witch in Germany between 1615 and 1621? | Johannes Kepler's | Galileo's | Isaac Newton's | Francis Bacon's
+Which Italian used a telescope to find moons around Jupiter in 1610? | Galileo Galilei | Giordano Bruno | Andreas Vesalius | Marco Polo
+What was Galileo forced to do in 1633? | Deny that the Earth moves around the Sun | Burn his telescopes in front of the Pope | Confess that he had practised witchcraft | Leave Italy and settle in Protestant England
+Which astronomer said in 1543 that the Earth goes around the Sun? | Nicolaus Copernicus | Tycho Brahe | Johannes Kepler | Christiaan Huygens
+Which London college began free public lectures on science in 1597? | Gresham College | Trinity College | Merton College | Sion College
+Who showed in 1628 that the heart pumps blood around the body? | William Harvey | Robert Boyle | Thomas Sydenham | Robert Hooke
+Which book by Robert Hooke in 1665 showed tiny creatures in detail? | Micrographia | Principia | Leviathan | Daemonologie
+Who wrote An Essay Concerning Human Understanding in 1690? | John Locke | Thomas Hobbes | David Hume | Francis Bacon
+What is an "empiricist"? | Someone who believes that knowledge comes from experience | Someone who believes that all knowledge is in the Bible | Someone who believes that planets control human lives | Someone who believes that kings are chosen by God
+What did astrologers claim to do? | Read human affairs in the stars | Turn lead into gold by heating | Heal people by touching them | See living things in a drop of water
+What is alchemy? | The attempt to turn ordinary metals into gold | The study of how the planets move | The practice of driving out evil spirits | The use of herbs to cure disease
+What does "mechanical philosophy" mean? | Seeing nature as a machine that runs by fixed laws | Seeing nature as a battle between good and evil spirits | Seeing nature as a mystery that nobody should study | Seeing nature as something that kings could command
+Which law of motion or force is Newton best known for? | Universal gravitation | The circulation of blood | The pressure of gases | The bending of light by water
+Which member of the Royal Society wrote in defence of belief in witches? | Joseph Glanvill | Robert Hooke | Christopher Wren | William Petty
+## amber
+@1C.3.amber 16,17,19
+How did Francis Bacon say that people should gain knowledge? | By careful observation and experiment, not by trusting old books | By prayer and fasting until God gave them a clear vision | By learning the works of Aristotle and Galen by heart | By asking the oldest and wisest people in each village
+How did the work of Kepler and Galileo change ideas about the heavens? | They followed laws that could be measured, and were not moved by spirits | They were empty, and nothing could be learned from studying them at all | They were made of crystal, and turned around the Earth once a day | They sent signs to warn particular people about coming misfortune
+Why did the Catholic Church act against Galileo? | He taught as fact that the Earth moved, against its view of the Bible | He had joined a Protestant church while he was working in Venice | He had sold his telescope to enemies of the Pope during a war | He had said that witches and demons did not exist in Italy
+What does the trial of Kepler's mother show? | Great science and fear of witches lived side by side | Scientists were the main leaders of the witch-hunts | Witch trials were used to punish new ideas in astronomy | The courts of Germany no longer accepted witchcraft cases
+How did Newton's work affect ideas about nature? | It showed that the same laws applied on Earth and in the sky | It showed that angels pushed the planets along their paths | It showed that the stars decided the health of human beings | It showed that God had stopped taking an interest in the world
+Why should Newton not be called a purely modern thinker? | He spent years on alchemy and on finding secrets in the Bible | He refused to use any mathematics in his most famous book | He believed that the Sun and planets went round the Earth | He gave evidence for the prosecution in several witch trials
+What was new about Gresham College? | It taught useful science to Londoners in English as well as Latin | It gave degrees in witchcraft and in the casting out of demons | It accepted only the sons of nobles who planned to enter the Church | It taught by post, so that students never needed to visit London
+How did members of the Royal Society test claims? | By experiments done in front of witnesses and reported in print | By asking bishops whether the claim agreed with the Bible | By a vote in which the King had the final say on the truth | By looking for a passage on the subject in the works of Aristotle
+What did Hobbes say about witches? | Their magic was not real, but they deserved punishment for wishing harm | Their magic was real, and the state should make use of it in time of war | Their magic was real, but only a priest had the right to punish them for it | Their magic was not real, so they should be paid for the harm done to them
+How did Locke's ideas weaken the case for witchcraft? | Belief should be in proportion to the evidence for it | Belief should follow what the king and bishops say | Belief should be based only on dreams and visions | Belief should be the same in every country of Europe
+Why did new science take so long to reach ordinary people? | It was written for the educated, and few villagers could read it | It was kept secret by law until the middle of the next century | It was taught in every village, but people refused to listen to it | It was available only in Italy, and travel there was forbidden
+How did better medicine and natural explanations affect accusations? | Doctors more often named an illness instead of a curse | Doctors could now cure all of the diseases blamed on witches | Doctors were banned from giving evidence at any witch trial | Doctors began to accuse more people than the clergy had done
+Why did astrology lose respect among the educated? | Its forecasts failed, and planets seemed to follow plain natural laws | Its followers were all hanged under the statute of 1604 | Its books were too expensive for even rich people to buy | Its leaders joined the Royal Society and gave up their work
+How could someone believe in both science and witches? | They might see spirits as a part of nature that could also be studied | They might use science only to build machines that could find witches | They might think that science was itself a gift from the Devil to scholars | They might accept only those experiments that witches had performed
+How did coffee houses and journals help new ideas? | They spread news of discoveries and debate among townspeople | They gave farmers a place in which to accuse their neighbours | They printed only what the government had approved in advance | They were used by the Church to teach the old view of nature
+Why did confidence about controlling life grow after about 1660? | New ideas such as insurance, better farming and banks reduced fear of ruin | New laws made it a crime to be poor or ill in any English parish | New prayers were written which promised good harvests to every farmer | New armies protected each village from the attacks of evil spirits
+What is the main problem with linking science directly to the end of trials? | Trials fell in many places before the new science was widely known | Trials rose sharply in every place where scientists were at work | Scientists refused to write anything down that historians can use | Scientists were in favour of trials until the end of the 1740s
+## red
+@history-ocr-alevel/Y312.2.red 10
+@1C.3.red 6
+Which best explains the link between science and the decline of witch-hunting? | It gave doubts that already existed a new and lasting foundation | It ended trials at once by proving that no witch had ever existed | It increased trials by giving judges better tools to find the guilty | It had no link of any kind, since scientists never mentioned witches
+How far was the new science opposed to religion? | Not very far, since most scientists saw laws of nature as the work of God | Completely, since every member of the Royal Society was an open atheist | Completely, since all the churches banned every kind of experiment | Not at all, since no church ever objected to any scientific idea
+Which thinker did most to change standards of evidence? | A case can be made for Locke or Bacon, since both asked how we know | A case can be made for Glanvill, since he disproved every ghost story | A case can be made for James I, since he set up the Royal Society | A case can be made for Aristotle, since his works were newly found
+Why is "magic gave way to science" too simple a view? | Many scientists practised alchemy or believed in spirits | Magic had already disappeared before the period began | Science was not studied in England until after 1750 | Villagers accepted science long before scholars did
+What was the most important effect of the idea of a mechanical universe? | It left little room for demons to interfere with nature | It made people believe that machines were alive | It persuaded the Church to give up belief in God | It led farmers to stop praying for a good harvest
+How should the influence of Hobbes on the decline be judged? | His reasoning was powerful, but his name for atheism limited his appeal | His reasoning was weak, but the clergy praised him and spread his work | His book was the direct cause of the repeal of the law in his lifetime | His book said nothing at all about spirits, demons or witchcraft
+Which best compares 1580 with 1750? | Nature was explained by spirits in 1580 and by laws in 1750, among the educated | Nature was explained by laws in 1580 and by spirits in 1750, among the educated | Nature was explained by spirits in both years, by scholars and villagers alike | Nature was explained by laws in both years, by scholars and villagers alike
+What role did institutions play in changing ideas? | They gave individuals a place to share, test and publish discoveries | They prevented individuals from meeting, so progress came by chance | They were founded only after the great discoveries had been made | They taught magic and astrology until the end of the period
+## w-green
+O4 | discoveries that changed ideas about the universe. | Copernicus; Kepler; Galileo; Newton
+O4 | features of the Royal Society. | 1660; Royal charter; Experiments; Journal; Motto
+O4 | ideas of Francis Bacon. | Observation; Experiment; Doubt old authority; Shared research
+O6 | steps in the growth of science and reason between 1597 and 1690. | Gresham 1597; Kepler 1609; Galileo 1610; Bacon 1620; Royal Society 1660; Newton 1687; Locke 1690
+## w-amber
+@1C.3.w-amber 4
+P10 | Explain why the Royal Society was important for changing ideas. | Experiment; Witnesses; Print; Royal support; Respect
+P10 | Explain why the new science did not end belief in magic quickly. | Few readers; Alchemy; Glanvill; Religion; Villages
+P10 | Explain why the ideas of Hobbes and Locke affected belief in witches. | Matter; Spirits; Evidence; Reason; Certainty
+## w-red
+E25 | The growth of science was the main reason for the decline of belief in witchcraft in the years c1580 to c1750. | For: natural laws, Royal Society, Newton; Against: legal doubts, frauds, stability, Glanvill; Judgement
+E25 | New ideas about knowledge and evidence were more important than discoveries about the universe in weakening belief in witchcraft in the years c1580 to c1750. | For: Bacon, Locke, courts; Against: Kepler, Galileo, Newton; Judgement
+## practice
+O4 | reasons why astrology lost influence. | Failed forecasts; Natural laws; Mockery; Church; Royal Society
+O4 | work of Galileo that challenged old beliefs. | Telescope; Moons of Jupiter; Mountains on the Moon; Trial
+@1C.3.practice 4
+O4 | ways in which new ideas spread in the seventeenth century. | Books; Journals; Coffee houses; Lectures; Letters
+O6 | thinkers who changed ideas about nature or knowledge. | Bacon; Kepler; Galileo; Harvey; Boyle; Hobbes; Newton; Locke
+O6 | factors besides science that helped to end the witch craze. | Courts; Frauds; Sceptics; Peace; Poor relief; Religious moderation
+P10 | Explain why Gresham College was founded. | Merchants; Navigation; Gresham's will; Useful learning; London
+P10 | Explain why Galileo came into conflict with the Catholic Church. | Bible; Earlier warning; Dialogue; Pope; Trent
+P10 | Explain why Newton's Principia had such influence. | Gravity; Mathematics; One system; Royal Society; Popular lectures
+P10 | Explain why Glanvill and other members of the Royal Society accepted witchcraft. | Fear of atheism; Witnesses; Spirits; Curiosity; Bible
+E25 | The Royal Society did more than any individual to weaken belief in magic. | For: method, prestige, print; Against: Newton, Locke, Glanvill was a member; Judgement
+E25 | Science and magic were closely linked for most of the years c1580 to c1750. | For: alchemy, astrology, Glanvill; Against: mechanical philosophy, Hooke, Halley; Judgement
+E25 | Isaac Newton was the most important figure in the change from magic to reason. | For: one set of laws; Against: alchemy, late date, Bacon, Galileo; Judgement
+E25 | The Scientific Revolution was a change for the few and not for the many. | For: literacy, Tring 1751; Against: almanacs, lectures, medicine; Judgement
+E25 | Philosophers did more than scientists to undermine belief in witches in the years c1580 to c1750. | For: Hobbes, Locke, Bekker; Against: Newton, Boyle, small readership; Judgement
+E25 | The Church was the greatest obstacle to new ideas in the years c1580 to c1750. | For: Galileo, Bible; Against: clergy scientists, courts, custom; Judgement
+E25 | By 1700 most educated people no longer needed witchcraft to explain misfortune. | For: medicine, natural law; Against: Wenham, clergy, Salem; Judgement
+E25 | The work of Galileo and Kepler mattered less in Britain than the work of Bacon. | For: method, Royal Society; Against: Newton built on Kepler; Judgement
+E25 | Greater security and prosperity did more than science to reduce fear of witches after 1660. | For: insurance, poor relief, harvests; Against: natural laws, elite opinion; Judgement
+E25 | New ideas followed the decline of witch trials and did not cause it. | For: Paris and Spain early, 1634; Against: Holt, repeal, lasting change; Judgement

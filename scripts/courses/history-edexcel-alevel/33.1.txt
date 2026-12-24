@@ -1,0 +1,82 @@
+# Changing attitudes to witchcraft in Britain, c1580-c1750
+## green
+@history-ocr-alevel/Y312.2.green 9,11,14
+@history-ocr-alevel/Y312.4.green 5,9,11,12
+Who was known as the "Boy of Burton"? | Thomas Darling | Edmund Robinson | John Mompesson | Richard Hathaway
+Which Puritan preacher claimed to cast out devils in the 1590s? | John Darrell | John Gaule | William Perkins | Samuel Harsnett
+Who exposed fake possessions in a book of 1599? | Samuel Harsnett | Matthew Hopkins | Thomas Potts | Joseph Glanvill
+Whose false story led to the Pendle case of 1634? | Edmund Robinson | Jennet Device | Thomas Darling | John Law
+Which strange case of 1662 was said to involve an unseen drummer? | The Demon Drummer of Tedworth | The Boy of Burton | The Witch of Walkern | The Samlesbury case
+Who was found guilty of witchcraft at Hertford in 1712 but pardoned? | Jane Wenham | Alice Nutter | Elizabeth Clarke | Agnes Sampson
+Which Lord Chief Justice helped to free many accused witches after 1689? | Sir John Holt | Sir Edward Coke | Sir Matthew Hale | Sir Francis Bacon
+Who wrote A Candle in the Dark in 1656? | Thomas Ady | John Webster | Reginald Scot | Balthasar Bekker
+Who wrote The Displaying of Supposed Witchcraft in 1677? | John Webster | Thomas Ady | Joseph Glanvill | John Stearne
+Which Dutch minister attacked belief in the Devil's power in 1691? | Balthasar Bekker | Hugo Grotius | Johann Weyer | Jacob Arminius
+Which writer used the Tedworth case to argue that spirits were real? | Joseph Glanvill | Thomas Hobbes | John Webster | Francis Hutchinson
+Which clergyman wrote An Historical Essay concerning Witchcraft in 1718? | Francis Hutchinson | John Darrell | Increase Mather | Samuel Parris
+Which county was the scene of the Pendle trials? | Lancashire | Essex | Kent | Suffolk
+## amber
+Why did Reginald Scot write his book of 1584? | He was angry that poor old women were being hanged for impossible crimes | He had been paid by the Queen to explain the new law on witchcraft | He had been cured by a cunning man and wished to defend such people | He wanted to teach magistrates how to find more witches in Kent
+How did Scot explain most cases of witchcraft? | As fraud, illness or the false beliefs of simple people | As the work of foreign spies sent by the King of Spain | As proof that the Devil had grown stronger since 1560 | As a sign that God was angry with the new Church
+What happened to the Boy of Burton's story? | He admitted that he had faked his fits | He was hanged with the woman he accused | He became a famous preacher in London | He was proved right by a royal inquiry
+Why did the Church of England dislike John Darrell's exorcisms? | They gave Puritans popular fame outside the bishops' control | They were held in Latin according to the old Catholic rite | They cost each parish large sums that were owed to the bishop | They were a way of hiding weapons for a planned rebellion
+What did the Church's rules of 1604 say about exorcism? | No minister could do it without a bishop's licence | Every minister had to do it once in each year | Only a doctor of medicine was allowed to do it | It was to be done only in the presence of a judge
+What was important about the way the Pendle case of 1634 was handled? | The King's government checked the evidence and exposed the lie | The judge hanged all of the accused on the day of the verdict | The local vicar led a crowd that set the accused people free | The case was sent to Scotland, where the accused were burned
+Why did Edmund Robinson invent his story of 1634? | He had stayed out playing and feared a beating | He wanted a reward promised by the bishop | He had been told to by a rival landowner | He hoped to become an apprentice in London
+What did surgeons and midwives report about the women of 1634? | They found no unnatural marks on them | They found that all had made a pact | They found that each had the plague | They found that some were men in disguise
+What did John Mompesson report at Tedworth in 1662? | Drumming and knocking in his house after he took a man's drum | Voices from a well that named all the witches in the village | The sudden death of his cattle after he refused alms to a widow | A black dog that followed him home from the assizes each night
+Why did some educated people want the Tedworth story to be true? | Proof of spirits seemed to defend belief in God | Proof of spirits would bring visitors to the inn | Proof of spirits would allow them to sell charms | Proof of spirits showed that science was finished
+How did Sir John Holt weaken witchcraft prosecutions? | He led juries to acquit and had a false accuser punished | He asked Parliament to repeal the statute in his first year | He refused to let any case of witchcraft come into court | He sent accused people to America instead of trying them
+What argument did John Webster make in 1677? | Most supposed witchcraft came from fraud, sadness or natural causes | Most supposed witches were secret supporters of the Pope | Most confessions were true, but the punishment was too severe | Most sceptics had never read the Bible and had no right to speak
+Why was Balthasar Bekker's book controversial? | It denied that the Devil could act in the physical world | It said that the Bible had been written by magicians | It told readers to give up all belief in God and heaven | It called for the return of torture in every Dutch court
+Why was Jane Wenham saved in 1712? | The judge did not believe the evidence and won her a pardon | The jury found her not guilty after a debate of three days | The crowd broke into the prison and helped her to escape | The witnesses admitted that they had been paid to lie
+What did the Act of 1736 do? | It ended trials for witchcraft but punished those who pretended to have magic | It made witchcraft a minor crime to be tried by the Church courts | It set up a commission to look again at every old conviction | It allowed witchcraft trials only if two doctors gave evidence
+What does the killing of Ruth Osborne at Tring in 1751 show? | Some villagers still feared witches long after the law had changed | The law against witchcraft was still being used in Hertfordshire | Educated people had gone back to believing in the power of witches | Magistrates now allowed villagers to deal with their own suspects
+Why did judges become more doubtful than villagers? | They saw cases of fraud and wanted a higher standard of proof | They had been ordered by the Pope to end trials for witchcraft | They were paid less for a hanging than for setting someone free | They came from families that had been accused in earlier years
+How did scandals about fraud change attitudes? | Each exposed case made the next accusation harder to believe | Each exposed case led to a new law with harsher punishments | Each exposed case persuaded people that witches were clever | Each exposed case was kept secret, so attitudes did not change
+What was unusual about the sceptics before about 1650? | They were few, and many readers thought them close to atheism | They were many, and they controlled most of the pulpits | They were women, and they wrote under the names of men | They were foreigners, and they could not publish in English
+Why did fear of atheism help belief in witches to last? | To deny witches seemed a step towards denying God and spirits | To deny witches was a crime that carried the death penalty | To deny witches meant accepting the authority of the Pope | To deny witches was to agree with everything that Hopkins did
+## red
+@history-ocr-alevel/Y312.2.red 5,9
+Which was the more important cause of falling prosecutions in England? | Judges' doubts about proof, which were felt well before belief collapsed | The end of all belief in the Devil, which came before the first acquittals | The Witchcraft Act of 1736, which stopped a rising number of executions | The death of James I, after which the law was no longer in force
+How significant was Reginald Scot in his own time? | He was read and attacked, but trials went on and the law grew harsher in 1604 | He was ignored completely, since no copy of his book was sold before 1651 | He won over the Queen, who suspended the law for the rest of her reign | He changed village opinion so much that accusations almost stopped in Kent
+What do the cases of 1597, 1634 and 1712 have in common? | An accuser's claims were tested by people in authority and found wanting | A large group of the accused was hanged before the truth was discovered | A king or queen gave evidence in person against those who were accused | A sceptical book was the only reason why the accused were set free
+Why should the drop in trials not be read as the end of belief? | Popular fear lasted, and even many judges thought witches possible | Trials continued in secret, and records of them have been destroyed | People stopped fearing witches first and only later stopped trials | Belief had already ended by 1580, before the first statute was passed
+How did politics affect the Wenham case? | Tories and Whigs used it to argue about religion and reason | The government used it to raise taxes on country parishes | The Jacobites used it to call people to arms in Hertfordshire | The Scots used it to break the new Union with England
+Which best sums up change in Britain between 1580 and 1750? | Learned opinion moved from general belief to doubt, slowly and unevenly | Learned opinion moved from doubt to general belief as science advanced | Learned and popular opinion abandoned belief together after 1597 | Learned opinion never changed, but Parliament acted against its wishes
+How far did individual writers cause the change in attitudes? | They supplied arguments, but courts and exposed frauds gave them force | They worked alone, since no court took notice of evidence or fraud | They had no effect at all, since only clergymen could read their books | They were the only cause, since each new book led at once to a new law
+Which evidence best shows how much elite attitudes had changed by 1736? | Repeal passed Parliament with very little opposition | Repeal was forced through by the King against both Houses | Repeal followed a year of riots by angry villagers in London | Repeal was passed only after a new trial had failed at York
+## w-green
+O4 | cases that made people doubt witchcraft accusations. | Boy of Burton; Pendle 1634; Hathaway; Jane Wenham
+O4 | writers who questioned belief in witches. | Scot; Harsnett; Ady; Webster; Bekker; Hutchinson
+O4 | features of the Witchcraft Act of 1736. | Repeal; No trials; Pretenders fined or jailed; Little opposition
+O6 | events in the decline of witchcraft trials in Britain. | Scot 1584; Harsnett 1599; Pendle 1634; Bideford 1682; Holt 1690s; Wenham 1712; Repeal 1736
+## w-amber
+P10 | Explain why the Boy of Burton case damaged belief in possession. | Confession; Darrell; Harsnett; Bishops; Print
+P10 | Explain why the accused of 1634 were not hanged. | Judge's doubts; Privy Council; Medical check; Boy confessed; King
+P10 | Explain why Sir John Holt was important in ending trials. | Senior judge; Acquittals; Hathaway; Example to others; Proof
+P10 | Explain why belief in witches lasted among villagers. | Misfortune; Custom; Bible; Cunning folk; Little schooling
+## w-red
+E25 | Exposed frauds did more than sceptical writers to change attitudes to witchcraft in Britain in the years c1580 to c1750. | For: Burton, 1634, Hathaway; Against: Scot, Webster, Hutchinson; judges; Judgement
+E25 | Judges and lawyers were mainly responsible for the end of witchcraft trials in Britain in the years c1580 to c1750. | For: Holt, Powell, standards of proof; Against: writers, science, stability after 1660; Judgement
+## practice
+O4 | arguments used by Reginald Scot. | Miracles have ceased; Fraud; Illness; Bible mistranslated; Poor old women
+O4 | features of the Demon Drummer of Tedworth. | Mompesson; Confiscated drum; Knocking; Glanvill; Visitors
+O4 | reasons why the case of Jane Wenham caused debate. | Guilty verdict; Judge; Clergy; Pamphlets; Pardon
+O4 | signs that belief in witches continued after 1700. | Wenham's jury; Scotland 1727; Swimming; Tring 1751; Cunning folk
+O6 | people who shaped attitudes to witchcraft in Britain. | Scot; James I; Harsnett; Hopkins; Glanvill; Webster; Holt; Hutchinson
+O6 | stages in the case of the Pendle accusations of 1634. | Boy's story; Trial; Judge's doubts; Privy Council; Examination; Confession
+P10 | Explain why John Darrell was condemned by the Church authorities. | Puritan; Fraud; Publicity; Bishops; Harsnett
+P10 | Explain why Joseph Glanvill defended belief in witches. | Atheism; Spirits; Evidence; Tedworth; Royal Society
+P10 | Explain why Bekker's ideas mattered in Britain. | Devil powerless; Translation; Minister; Bible; Debate
+P10 | Explain why Parliament repealed the witchcraft laws in 1736. | No recent executions; Elite doubt; Embarrassment; Scotland included; Order
+E25 | Reginald Scot was the most important critic of the belief in witches in the years c1580 to c1750. | For: early, detailed, used later; Against: Webster, Bekker, Hutchinson, little effect in 1584; Judgement
+E25 | Attitudes to witchcraft changed little before 1660. | For: 1604, Hopkins, Pendle 1612; Against: Harsnett, 1634, Gaule, Ady; Judgement
+E25 | The hunt of 1645 to 1647 was the turning point in attitudes to witchcraft in England. | For: numbers, cost, Gaule; Against: earlier doubts, trials after 1660; Judgement
+E25 | Religious belief did more to keep the fear of witches alive than to end it in the years c1580 to c1750. | For: Bible, Glanvill, Puritans; Against: Scot, Gaule, Hutchinson, Bekker; Judgement
+E25 | The case of Jane Wenham shows how much attitudes had changed since 1580. | For: judge, pardon, pamphlets; Against: jury convicted, clergy believed; Judgement
+E25 | The gap between educated and popular attitudes to witchcraft grew steadily in the years c1580 to c1750. | For: 1712, 1736, Tring; Against: educated believers in 1662, shared fears before 1640; Judgement
+E25 | Political and social stability explains the decline in witchcraft trials better than changing ideas do. | For: after 1660, fewer panics, poor relief; Against: 1634, Holt, new ideas; Judgement
+E25 | The Witchcraft Act of 1736 was of little importance. | For: trials had ended; Against: closed the legal route, view of the state; Judgement
+E25 | Fraud was a greater embarrassment to the authorities than witchcraft in the years 1597 to 1712. | For: Darling, Robinson, Hathaway; Against: 1612, 1645, belief of James I; Judgement
+E25 | Scepticism about witches was mainly the work of clergymen. | For: Harsnett, Gaule, Bekker, Hutchinson; Against: Scot, Ady, Holt, clergy who believed; Judgement

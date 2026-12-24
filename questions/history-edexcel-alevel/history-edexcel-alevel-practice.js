@@ -4,6 +4,881 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_PRACTICE = {
+ "33.1": {
+  "name": "The Witch Craze: Changing Attitudes in Britain",
+  "questions": [
+   {
+    "q": "Outline two arguments used by Reginald Scot.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Miracles have ceased\nFraud\nIllness\nBible mistranslated\nPoor old women\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of the Demon Drummer of Tedworth.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Mompesson\nConfiscated drum\nKnocking\nGlanvill\nVisitors\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why the case of Jane Wenham caused debate.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Guilty verdict\nJudge\nClergy\nPamphlets\nPardon\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two signs that belief in witches continued after 1700.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Wenham's jury\nScotland 1727\nSwimming\nTring 1751\nCunning folk\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three people who shaped attitudes to witchcraft in Britain.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Scot\nJames I\nHarsnett\nHopkins\nGlanvill\nWebster\nHolt\nHutchinson\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three stages in the case of the Pendle accusations of 1634.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Boy's story\nTrial\nJudge's doubts\nPrivy Council\nExamination\nConfession\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why John Darrell was condemned by the Church authorities.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Puritan\nFraud\nPublicity\nBishops\nHarsnett\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Joseph Glanvill defended belief in witches.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Atheism\nSpirits\nEvidence\nTedworth\nRoyal Society\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Bekker's ideas mattered in Britain.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Devil powerless\nTranslation\nMinister\nBible\nDebate\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Parliament repealed the witchcraft laws in 1736.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "No recent executions\nElite doubt\nEmbarrassment\nScotland included\nOrder\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Reginald Scot was the most important critic of the belief in witches in the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: early, detailed, used later\nAgainst: Webster, Bekker, Hutchinson, little effect in 1584\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Attitudes to witchcraft changed little before 1660.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1604, Hopkins, Pendle 1612\nAgainst: Harsnett, 1634, Gaule, Ady\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The hunt of 1645 to 1647 was the turning point in attitudes to witchcraft in England.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: numbers, cost, Gaule\nAgainst: earlier doubts, trials after 1660\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Religious belief did more to keep the fear of witches alive than to end it in the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bible, Glanvill, Puritans\nAgainst: Scot, Gaule, Hutchinson, Bekker\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The case of Jane Wenham shows how much attitudes had changed since 1580.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: judge, pardon, pamphlets\nAgainst: jury convicted, clergy believed\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The gap between educated and popular attitudes to witchcraft grew steadily in the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1712, 1736, Tring\nAgainst: educated believers in 1662, shared fears before 1640\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Political and social stability explains the decline in witchcraft trials better than changing ideas do.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: after 1660, fewer panics, poor relief\nAgainst: 1634, Holt, new ideas\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Witchcraft Act of 1736 was of little importance.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: trials had ended\nAgainst: closed the legal route, view of the state\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Fraud was a greater embarrassment to the authorities than witchcraft in the years 1597 to 1712.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Darling, Robinson, Hathaway\nAgainst: 1612, 1645, belief of James I\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Scepticism about witches was mainly the work of clergymen.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Harsnett, Gaule, Bekker, Hutchinson\nAgainst: Scot, Ady, Holt, clergy who believed\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "33.2": {
+  "name": "The Witch Craze: Science, Reason and Witchcraft",
+  "questions": [
+   {
+    "q": "Outline two reasons why astrology lost influence.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Failed forecasts\nNatural laws\nMockery\nChurch\nRoyal Society\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two work of Galileo that challenged old beliefs.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Telescope\nMoons of Jupiter\nMountains on the Moon\nTrial\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two arguments put forward by Thomas Hobbes.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "People are selfish\nLife without rule is violent\nAgree to obey one ruler\nNo right to rebel\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which new ideas spread in the seventeenth century.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Books\nJournals\nCoffee houses\nLectures\nLetters\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three thinkers who changed ideas about nature or knowledge.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Bacon\nKepler\nGalileo\nHarvey\nBoyle\nHobbes\nNewton\nLocke\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three factors besides science that helped to end the witch craze.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Courts\nFrauds\nSceptics\nPeace\nPoor relief\nReligious moderation\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Gresham College was founded.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Merchants\nNavigation\nGresham's will\nUseful learning\nLondon\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Galileo came into conflict with the Catholic Church.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Bible\nEarlier warning\nDialogue\nPope\nTrent\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Newton's Principia had such influence.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Gravity\nMathematics\nOne system\nRoyal Society\nPopular lectures\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Glanvill and other members of the Royal Society accepted witchcraft.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear of atheism\nWitnesses\nSpirits\nCuriosity\nBible\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The Royal Society did more than any individual to weaken belief in magic.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: method, prestige, print\nAgainst: Newton, Locke, Glanvill was a member\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Science and magic were closely linked for most of the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: alchemy, astrology, Glanvill\nAgainst: mechanical philosophy, Hooke, Halley\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Isaac Newton was the most important figure in the change from magic to reason.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: one set of laws\nAgainst: alchemy, late date, Bacon, Galileo\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Scientific Revolution was a change for the few and not for the many.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: literacy, Tring 1751\nAgainst: almanacs, lectures, medicine\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Philosophers did more than scientists to undermine belief in witches in the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Hobbes, Locke, Bekker\nAgainst: Newton, Boyle, small readership\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The Church was the greatest obstacle to new ideas in the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Galileo, Bible\nAgainst: clergy scientists, courts, custom\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"By 1700 most educated people no longer needed witchcraft to explain misfortune.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: medicine, natural law\nAgainst: Wenham, clergy, Salem\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"The work of Galileo and Kepler mattered less in Britain than the work of Bacon.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: method, Royal Society\nAgainst: Newton built on Kepler\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Greater security and prosperity did more than science to reduce fear of witches after 1660.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: insurance, poor relief, harvests\nAgainst: natural laws, elite opinion\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"New ideas followed the decline of witch trials and did not cause it.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Paris and Spain early, 1634\nAgainst: Holt, repeal, lasting change\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "33.3": {
+  "name": "The Witch Craze: North Berwick, 1590–97",
+  "questions": [
+   {
+    "q": "Outline two results of the North Berwick trials.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Executions\nBothwell\n1591 commission\nDaemonologie\nNew ideas\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two features of Daemonologie.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "1597\nDialogue\nPact\nAgainst Scot and Weyer\nPunishment\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why the Kirk opposed magic.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Bible\nCatholic customs\nDiscipline\nDevil\nHealing charms\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events between 1589 and 1597.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Marriage\nStorms\nCopenhagen trials\nDuncan\nSampson burned\nBothwell cleared\nAtkin\nCommissions recalled\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Agnes Sampson was accused of witchcraft.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Healer\nNamed by Duncan\nReputation\nPrayers\nMidwife\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the storms of 1589 to 1590 were blamed on witches.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Danger to King\nCopenhagen\nBelief\nConfession\nGod's order\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why James was angry at the acquittal of Barbara Napier.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Treason\nExample\nAuthority\nNobles\nBelief\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why there was a second great hunt in 1597.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Harvests\nPlague\nAtkin\nCommissions\nKirk\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The North Berwick trials were more about politics than about religion.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bothwell, treason\nAgainst: Kirk, pact, James's faith\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Torture was the most important factor in the spread of the North Berwick hunt.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Duncan, Sampson, names\nAgainst: King, belief, law\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The visit of James VI to Denmark was the turning point in Scottish witch-hunting.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: storms, Copenhagen, ideas\nAgainst: 1563 Act, Kirk, Seton\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Kirk was more responsible than the King for the persecution of witches in Scotland in the years 1590 to 1597.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: sessions, sermons, 1597\nAgainst: Holyrood, treason, commissions\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The North Berwick hunt changed Scottish beliefs about witches.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: sabbat, pact\nAgainst: old ideas of harm, few poor readers\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The hunt of 1597 was the result of poverty and disease and not of royal policy.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: famine, plague\nAgainst: commissions, Atkin, Kirk\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"James VI used the witch trials to strengthen his authority.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Bothwell, propaganda\nAgainst: real fear, 1597 retreat\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Daemonologie had little effect on witch-hunting in Scotland.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: published as trials were checked\nAgainst: royal support, pact\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The accused of 1590 to 1591 were chosen because they were women.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Sampson, MacCalzean, Duncan\nAgainst: Fian, Graham, Bothwell\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a report by an English agent in Edinburgh, April 1591. \"The Earl of Bothwell lies in the Castle, for one Graham, a wizard, swears that the Earl asked him how long the King would live, and if it might be made shorter. The Earl laughs and says that he asked only for a horoscope, as other men do. The King doubles his guard and has moved his bed. Many lords think that the Earl is guilty of everything except this.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the part played by the Earl of Bothwell and the fears of the King. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Bothwell: accused by Graham, denies, disliked\nFears: guard, bed moved, treason\nOrigin: foreign agent, well informed\nLimits: repeats gossip, England had its own interest\nKnowledge: escape in June 1591, cleared in 1593\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From the notes of an East Lothian minister, 1591. \"Half of my parish has been to the woman of Keith for a sick child or cow, and thought no harm in it. She used a prayer of the old Catholic kind. I told them that a cure from the Devil is worse than a sickness from God. They nodded, and an old man asked me what I would do for his cow. Now that she is burned they say that they always knew.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the beliefs of ordinary people about witches and the attitude of the Kirk. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Beliefs: healer was useful, results matter, opinions change\nKirk: all magic is from the Devil, attack on Catholic prayers\nOrigin: local minister, private notes\nLimits: may exaggerate ignorance\nKnowledge: Sampson, Kirk sessions, 1563 Act\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a Glasgow merchant, September 1597. \"The woman of Balwearie was carried from town to town, and those at whom she pointed were burned. Then someone brought back the same people next day in other clothes, and she let them pass. She has now said that it was all false. Our minister, who had believed her, preached last Sunday on patience. The King has called in the commissions. It is a pity that he did not do so in June.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the course of the hunt of 1597 and the reasons why it was brought to an end. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Course: witch-finder travels, burnings on her word\nEnding: test shows fraud, commissions recalled\nOrigin: townsman, near in time\nLimits: wise after the event, blames the minister\nKnowledge: Margaret Atkin, plague, Daemonologie the same year\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "33.4": {
+  "name": "The Witch Craze: The Lancashire Witches, 1604–13",
+  "questions": [
+   {
+    "q": "Outline two features of the Witchcraft Act of 1604.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Evil spirits\nDeath for injury\nSecond offence\nDead bodies\nCommon-law courts\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two ways in which people accused at Pendle were said to use magic.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Clay images\nFamiliar spirits\nCurses\nCharms\nSpoiled ale\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two results of the trials of 1612.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Ten hanged\nPillory\nPotts's book\nFear\nExample for 1634\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events in the Lancashire trials of 1612.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "John Law\nNowell's inquiry\nMalkin Tower\nJennet Preston at York\nDemdike dies\nTrials\nHangings\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Alizon Device confessed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Belief\nGuilt\nFear\nPedlar\nNowell\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Old Demdike and Old Chattox had been left alone for so long.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Fear\nUseful cures\nRemote\nMilk and meal\nWeak authority\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Samlesbury women were acquitted.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Coached child\nPriest\nJudges\nPropaganda\nNo confession\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Alice Nutter was accused.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Malkin Tower\nJennet\nLand dispute\nReligion\nOld feud\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Poverty was the most important cause of the Lancashire witch trials of 1612.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: begging, rivalry\nAgainst: Nowell, religion, law\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Without the evidence of Jennet Device there would have been no convictions in 1612.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: named the meeting\nAgainst: confessions, Nowell's papers, belief\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The fear of Catholics was the key to the Lancashire trials.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: recusancy, 1605, Samlesbury\nAgainst: Demdike, feud, magic\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"James I bears much of the responsibility for the events of 1612.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Daemonologie, 1604, judges wished to please\nAgainst: growing caution, local origins\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The trials of 1612 were fair by the standards of their own time.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: jury, acquittals, statute\nAgainst: no defence, child, pressure\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Pendle trials show the strength of popular belief in magic.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: charms, fear, confessions\nAgainst: official ideas of meeting and pact\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Lancashire trials had little influence on later attitudes to witchcraft.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: few copies elsewhere, 1634 overturned\nAgainst: guide for magistrates, child witnesses\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Family rivalry explains the Pendle case better than any other factor.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Demdike and Chattox\nAgainst: Nowell, Nutter, Good Friday meeting\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The accused were victims of their own reputations.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: years of fear, cures\nAgainst: Nutter, Hewitt, magistrate\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a law student who attended the assizes, August 1612. \"They set the child upon a table so that the court could see her. Her mother cried out at her so terribly that the judge had her taken away, and then the girl spoke as clear as a bell. She walked along the row and took Mistress Nutter by the hand. That lady said nothing, then or after. There were people behind me who wept, and others who had brought bread and cheese. I looked for the prisoners' counsel, until I remembered that there was none.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing what happened at the trials in Lancaster and how those present reacted. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Happened: child on table, mother removed, Nutter identified\nReactions: tears, curiosity, writer's unease\nOrigin: eyewitness with legal training\nLimits: later reflection, one day only\nKnowledge: no defence lawyers in felony cases, Potts, ten hanged\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a report by a Church official travelling in the north, June 1612. \"In this parish there is one church for forty square miles, and those who live on the hill cross themselves when they think that you are not looking. On Good Friday, when all Christians should fast, twenty of these people met at a poor house and ate stolen mutton. They say that it was to talk of their friends in gaol. The justice says that it was to blow up the castle with powder. Since the late treason we do not laugh at such things.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the fears of the authorities about Lancashire and the importance of the meeting at Malkin Tower. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Fears: Catholic habits, few churches, gunpowder\nMeeting: feast on fast day, family worry or plot\nOrigin: Church official with a duty to find fault\nLimits: hearsay, hostile to local people\nKnowledge: 1605, James Device's confession\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a newsletter sent to a London merchant, September 1612. \"After so many were cast for death, three women of Samlesbury fell on their knees and begged the judge to question the girl again. Two ministers took her apart. She then said that she had never seen a black thing with claws in her life, and that her master, a priest and uncle to one of the women, had taught her all. They had gone to our Church, and this was his revenge. The judge was well pleased, and spoke of it for longer than of all the rest.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons why the Samlesbury women were set free and the attitude of the court to Catholics. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Free: girl admitted that she was coached\nAttitude: priest blamed, judge pleased\nOrigin: news for sale, soon after\nLimits: follows the court's version\nKnowledge: Potts, Christopher Southworth, recusancy\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "33.5": {
+  "name": "The Witch Craze: The Bamberg Hunt, 1623–32",
+  "questions": [
+   {
+    "q": "Outline two features of southern Germany that affected witch-hunting.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Small states\nMixed religion\nWar\nVineyards\nWeak emperor\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two groups who were accused at Würzburg.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Women\nChildren\nPriests\nStudents\nOfficials\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two people who criticised the southern German hunts.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Spee\nTanner\nHaan\nJunius\nImperial councillors\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events in the southern German witchcraze.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "1590 hunts\n1611 Ellwangen\n1616 Bamberg\n1618 war\n1626 frost\n1627 prison\n1631 Swedes\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why the Thirty Years War increased tension in Southern Germany.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Taxes\nTroops\nDisease\nReligion\nCoinage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the emperor intervened in Bamberg.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Appeals\nLaw\nRefugees\nProperty\nPolitics\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Johannes Junius confessed.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Torture\nHopelessness\nExecutioner\nNames\nFamily\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Bavaria became more cautious after 1600.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Council\nDebate\nProof\nDuke\nCosts\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Economic crisis was the main cause of the witch-hunts in Southern Germany.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1590s, 1626\nAgainst: bishops, law\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Catholic Reformation was responsible for the scale of the hunts in Southern Germany.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: bishoprics\nAgainst: Bavaria, crisis\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The hunts in Southern Germany were carried out against the wishes of the people.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: elite victims, flight\nAgainst: petitions\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Torture explains why so many people died in Bamberg and Würzburg.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: names\nAgainst: rulers, belief\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Thirty Years War did more to end the hunts than to cause them.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: 1631\nAgainst: 1618 on, hunger\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The hunts seriously weakened the prince-bishoprics.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: deaths, officials\nAgainst: war damage\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Popular culture was the key to the hunts in Southern Germany.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: weather magic, fear\nAgainst: learned ideas, courts\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The authorities in Southern Germany behaved lawfully by the standards of the time.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Carolina, courts\nAgainst: ignored rules, emperor\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Individuals mattered more than conditions in the southern German hunts.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Dornheim, Förner\nAgainst: frost, war\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From the diary of a wine grower near Bamberg, summer 1626. \"On the night of 27 May the frost turned every vine black. The rye was the same. Such a thing has not been known in living memory, and it cannot be natural. We went forty together to the steward and said that those who had done it must be burned, or we would pay no rent. He told us that His Grace thinks as we do, and that he has a doctor of law who knows how to find them. We came home in better heart than we had gone.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons why ordinary people demanded trials and the role of the Prince-Bishop. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Demands: frost, hunger, belief in weather magic, threat over rent\nBishop: ready to act, legal experts\nOrigin: farmer at the time\nLimits: one village, sees only the loss\nKnowledge: Dornheim, prices, war taxes\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a petition by a refugee family to the Emperor's council, 1630. \"Our mother was taken on a Friday, and on the next Thursday she was dead. No accuser was named, and no lawyer was allowed. Our house has been sold to pay for her wood. When my brother carried Your Majesty's letter to the bishop's court he was told that it had been received, and nothing else was done. There are many like us in Nuremberg. We ask only that the law of the Empire be used.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the opposition to the trials and the difficulty of stopping them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Opposition: refugees, petitions, appeal to imperial law\nDifficulty: speed, no lawyers, bishop ignored letters\nOrigin: victims' relatives who need help\nLimits: one-sided, meant to persuade\nKnowledge: Dorothea Flock case, 1630 Regensburg, seizure of property forbidden 1631\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a priest who had returned to Bamberg, 1632. \"The Swedes came in February, and the bishop left with his treasure. The witch house stands open. I counted ten prisoners who had been let go on their oath to say nothing. They say a great deal. In our street there are nine houses without a master. No one asks now who was guilty. The frost has come again this year, and people blame the soldiers.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effects of the hunt on the city and the reasons why it ended. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Effects: empty houses, fear, silence\nEnd: Swedish army, bishop fled, prisoners freed\nOrigin: returning priest, soon after\nLimits: does not mention the Church's part or the Emperor\nKnowledge: imperial orders of 1630 to 1631, Förner died 1630\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "33.6": {
+  "name": "The Witch Craze: Matthew Hopkins, 1645–47",
+  "questions": [
+   {
+    "q": "Outline two effects of the hunt on local communities.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nCost\nPrisons\nFamilies\nDistrust\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two reasons why East Anglia was affected.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Puritans\nParliament\nEarlier trials\nTrade\nTaxes\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two criticisms made of the witch-finders.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cruelty\nProfit\nLaw\nPride\nOld women\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events in the hunt of 1645 to 1647.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Clarke accused\nChelmsford\nBury\nLowes hanged\nAldeburgh\nGaule's sermons\nPamphlet\nDeath\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Elizabeth Clarke was accused.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Poverty\nDisability\nMother\nTailor's wife\nNeighbours\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the trials at Chelmsford were important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "First\nNumbers\nWarwick\nConfessions\nExample\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Hopkins published a pamphlet in 1647.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Attack\nDefence\nMethods\nMoney\nJudges\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Puritans feared the Devil's power in the 1640s.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "War\nProphecy\nSin\nCatholics\nBible\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"The breakdown of authority was the most important cause of the hunt of 1645 to 1647.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: assizes\nAgainst: belief, Hopkins\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Hopkins was only giving people what they wanted.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: invitations\nAgainst: methods, travel\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic hardship explains the hunt of 1645 to 1647.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: prices, tax\nAgainst: religion, war\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The hunt was an attack on women.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: most victims\nAgainst: Lowes, women witnesses\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The hunt had little lasting impact on England.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: short\nAgainst: deaths, opinion\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The hunt of 1645 to 1647 was more European than English in character.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: pact, scale\nAgainst: juries, hanging\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Challenges to popular culture in the 1640s made the hunt possible.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Puritan reform\nAgainst: courts, Hopkins\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The hunt ended because people stopped trusting the witch-finders.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Gaule, judges\nAgainst: illness, war's end\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Fear of Catholics and Royalists lay behind the hunt.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Lowes, war\nAgainst: old quarrels\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a petition by the people of an Essex parish, May 1645. \"We have paid the weekly tax for two years, and have sent thirty men, of whom nine have come home. The Bays trade is dead. There has been no judge in this county since we can remember, and the gaol at Colchester has fever in it. We pray that the persons now held for witchcraft may be tried quickly, for they cost the parish four pence a day, and those who are to be witnesses are wanted for the hay.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the effect of the Civil War on East Anglia and the state of law and order there. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Effect: tax, losses, trade slump\nLaw: no judges, full gaols, cost\nOrigin: public petition by local people\nLimits: may exaggerate hardship to get help\nKnowledge: Chelmsford July 1645, Earl of Warwick\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a sermon by a Huntingdonshire minister, 1646. \"Every old woman with a wrinkled face, a hairy lip and a scolding tongue is now called a witch. Who gave these men their office? They come to a town only where they are sure of a welcome and of a fee. They keep a poor creature awake until she dreams, and then write down the dream. I believe that there are witches. I do not believe that God has made a trade of finding them.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the arguments against the witch-finders and the reasons why the hunt came to an end. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Arguments: weak proof, profit, no lawful office, false confessions\nEnd: clergy speak out, public doubt\nOrigin: preacher, public\nLimits: hostile, still believes in witches\nKnowledge: Gaule, Norfolk judges 1647, Hopkins's pamphlet\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a lawyer's clerk, August 1645. \"There are above a hundred in the gaol, and I saw but few men among them. Most are poor and past sixty. One is a parson, near eighty, whom his own parish has hated for years. They ran him about until he confessed to sinking a ship. The judges have ordered that no more shall be swum. Eighteen were hanged in one day, and then news came that the King's army was near, and the court went home.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the kind of people who were accused and the behaviour of the court at Bury St Edmunds. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Accused: old, poor, mostly women, one unpopular clergyman\nCourt: stops swimming, many hanged, broken off by war\nOrigin: legal eyewitness\nLimits: numbers are guesses\nKnowledge: John Lowes, Serjeant Godbolt's commission\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "33.7": {
+  "name": "The Witch Craze: Cotton Mather and Salem, 1692–93",
+  "questions": [
+   {
+    "q": "Outline two effects of the Salem trials on the community.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nDebts\nParris leaves\nGuilt\nCompensation\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two groups of people who were accused at Salem.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Poor women\nChurch members\nMen\nAndover families\nChildren\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline two problems that faced Massachusetts by 1692.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Charter\nWar\nRefugees\nSmallpox\nReligious decline\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Outline three events in the Salem witchcraze.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Fits\nTituba\nPhips arrives\nBishop hanged\nNurse hanged\nCorey\nCourt closed\nApology\nTotal 6\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Explain why Bridget Bishop was the first to be tried.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Reputation\nEarlier charge\nTaverns\nQuarrels\nEvidence\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Giles Corey refused to plead.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Protest\nProperty\nCourt\nWife\nAge\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the loss of the charter in 1684 mattered.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Self-rule\nChurch\nLand\nAndros\nInsecurity\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "\"Political uncertainty was the most important cause of the Salem witch trials.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: charter, Phips\nAgainst: war, village\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Salem trials were the result of personal grudges.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Putnams\nAgainst: spread, courts\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Without Samuel Parris there would have been no Salem witch trials.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: sermons\nAgainst: war, judges\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The legal system was the main cause of the deaths at Salem.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: spectral evidence\nAgainst: belief, girls\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Salem was a typical witch hunt.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: neighbours, women\nAgainst: date, confession\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Salem trials damaged the Puritan Church in New England.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: Parris, trust\nAgainst: other causes\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"Economic change explains the divisions of Salem.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: town, farms\nAgainst: war, faith\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The accusers at Salem were victims as well as villains.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: orphans, fear\nAgainst: deaths\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "\"The Salem witch trials show the strength of popular belief in magic.\" How far do you agree with this statement?",
+    "marks": 20,
+    "command": "How far do you agree?",
+    "markScheme": "For: charms, witch cake\nAgainst: law, ministers\nJudgement\n\nLevel 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Outline two parts played by Cotton Mather in the witchcraft crisis.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Goodwin case\nAdvice of ministers\nBurroughs's hanging\nWonders of the Invisible World\nAttacked by Calef\nTotal 4\nThis is a recall check: the real papers set 20 mark questions"
+   },
+   {
+    "q": "Source 1: From notes by a farmer of Salem Village, November 1691. \"We met about Mr Parris's firewood again. He says that he has none, and he has told us from the pulpit that there are devils in the church as there was one among the twelve. My neighbours to the east will not pay his rate. My neighbours to the west say that those who will not pay are the devils he means. The Town laughs at us, and will not let us go. A family from Maine is sleeping in our barn, and the woman does not speak.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the causes of tension in Salem Village and the attitude of the villagers towards their minister. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Tension: rates, east and west, Town, refugees\nAttitude: divided, his sermons raise fear\nOrigin: private notes before the crisis\nLimits: takes no clear side, one meeting\nKnowledge: Putnams and Porters, war, Boyer and Nissenbaum\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a minister near Boston to a friend in England, July 1692. \"We have lost our charter, and have been beaten in Canada, and now the Devil has come down in great anger, knowing that his time is short. I do not doubt that there are witches. But we wrote to the judges last month that a shape is not proof, for Satan may appear as an angel of light. We asked them for care. At the end some of us added that they should go on with speed and vigour. I fear that the judges have read only the end.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the fears of the Puritan ministers and their advice to the court. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Fears: loss of charter, defeat, Devil's attack\nAdvice: spectral evidence is not proof, but go on\nOrigin: insider among the clergy\nLimits: written to explain himself to a friend\nKnowledge: Return of Several Ministers, June 1692, Cotton and Increase Mather\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   },
+   {
+    "q": "Source 1: From a letter by a shopkeeper of Andover, February 1693. \"When they cried out on the Governor's lady it was found all at once that ghosts are poor witnesses. The new court has let nearly everyone go, if they can pay the gaoler. My wife confessed in September to save her life, and now she cannot take the bread at church, for she says that she lied before God. Our neighbour accused her. He has brought us a ham. We ate it, but we have not spoken.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the reasons why the trials ended and the feelings of the community afterwards. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "command": "Assess the value of the source",
+    "markScheme": "Ended: important people accused, spectral evidence dropped, new court\nFeelings: guilt, shame, broken trust\nOrigin: husband of an accused woman\nLimits: bitter, personal\nKnowledge: Phips, October 1692, prison fees, 1697 fast day\n\nLevel 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "30.1": {
   "name": "Lancastrians to Henry VII: The Crown and the Nobility",
   "questions": [

@@ -4,6 +4,552 @@
  */
 
 const HISTORY_EDEXCEL_ALEVEL_WRITTEN = {
+ "33.1": {
+  "green": [
+   {
+    "q": "Outline two cases that made people doubt witchcraft accusations.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Boy of Burton\n• Pendle 1634\n• Hathaway\n• Jane Wenham",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two writers who questioned belief in witches.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Scot\n• Harsnett\n• Ady\n• Webster\n• Bekker\n• Hutchinson",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the Witchcraft Act of 1736.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Repeal\n• No trials\n• Pretenders fined or jailed\n• Little opposition",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three events in the decline of witchcraft trials in Britain.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Scot 1584\n• Harsnett 1599\n• Pendle 1634\n• Bideford 1682\n• Holt 1690s\n• Wenham 1712\n• Repeal 1736",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Boy of Burton case damaged belief in possession.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Confession\n• Darrell\n• Harsnett\n• Bishops\n• Print",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the accused of 1634 were not hanged.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Judge's doubts\n• Privy Council\n• Medical check\n• Boy confessed\n• King",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Sir John Holt was important in ending trials.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Senior judge\n• Acquittals\n• Hathaway\n• Example to others\n• Proof",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why belief in witches lasted among villagers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Misfortune\n• Custom\n• Bible\n• Cunning folk\n• Little schooling",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Exposed frauds did more than sceptical writers to change attitudes to witchcraft in Britain in the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Burton, 1634, Hathaway\n• Against: Scot, Webster, Hutchinson\n• Judges\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"Judges and lawyers were mainly responsible for the end of witchcraft trials in Britain in the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Holt, Powell, standards of proof\n• Against: writers, science, stability after 1660\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "33.2": {
+  "green": [
+   {
+    "q": "Outline two discoveries that changed ideas about the universe.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Copernicus\n• Kepler\n• Galileo\n• Newton",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the Royal Society.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• 1660\n• Royal charter\n• Experiments\n• Journal\n• Motto",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two ideas of Francis Bacon.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Observation\n• Experiment\n• Doubt old authority\n• Shared research",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three steps in the growth of science and reason between 1597 and 1690.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Gresham 1597\n• Kepler 1609\n• Galileo 1610\n• Bacon 1620\n• Royal Society 1660\n• Newton 1687\n• Locke 1690",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Scientific Revolution took place.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Bacon\n• Tools such as the microscope\n• Royal support\n• Print\n• Freedom of debate in the 1650s",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Royal Society was important for changing ideas.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Experiment\n• Witnesses\n• Print\n• Royal support\n• Respect",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the new science did not end belief in magic quickly.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Few readers\n• Alchemy\n• Glanvill\n• Religion\n• Villages",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the ideas of Hobbes and Locke affected belief in witches.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Matter\n• Spirits\n• Evidence\n• Reason\n• Certainty",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The growth of science was the main reason for the decline of belief in witchcraft in the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: natural laws, Royal Society, Newton\n• Against: legal doubts, frauds, stability, Glanvill\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   },
+   {
+    "q": "\"New ideas about knowledge and evidence were more important than discoveries about the universe in weakening belief in witchcraft in the years c1580 to c1750.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Bacon, Locke, courts\n• Against: Kepler, Galileo, Newton\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question across the whole period and shows how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): covers most of the period and explores the main issues with good evidence. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts of the period are missing or only described.\nLevel 2 (4 to 7): some points about the question, with narrow coverage and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1. This is a breadth question, so use examples from the start, middle and end of the period."
+   }
+  ]
+ },
+ "33.3": {
+  "green": [
+   {
+    "q": "Outline two reasons why James VI feared witches.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Storms\n• Denmark\n• Bothwell\n• Earlier kidnapping\n• Sampson's words",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two methods used to get evidence in the North Berwick case.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Thumbscrews\n• Rope\n• Shaving\n• Search for a mark\n• Sleepless nights",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two charges made against the accused.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Storms\n• Wax image\n• Poison\n• Church meeting\n• Service to the Devil",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people linked with the North Berwick trials.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• James VI\n• Seton\n• Gilly Duncan\n• Sampson\n• Fian\n• Napier\n• MacCalzean\n• Bothwell",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why James VI became interested in witchcraft.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Storms\n• North Berwick\n• Kingship\n• Denmark\n• Learning",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the Earl of Bothwell was accused.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Claim\n• Violence\n• Graham\n• King's fear\n• Rivals at court",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the number of accused grew so quickly in 1590 to 1591.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Torture\n• Names\n• King\n• Storms\n• Kirk",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why James VI called back the commissions in 1597.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Atkin\n• Innocent killed\n• Control\n• Doubts about proof\n• Council",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The personal fears of James VI were the main reason for the North Berwick witch-hunt.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: storms, questioning, treason\n• Against: Seton, popular belief, Kirk, torture\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a clerk at Holyrood to his brother, December 1590. \"The healer from Keith was brought before the King today. She denied everything. They shaved her, and found a mark, and tied a rope about her head for the length of an hour, and then she spoke. She said that two hundred had sailed in sieves to the church, and that the Devil preached there and called our King his worst enemy. His Majesty said that she lied. She whispered to him, and he turned white. Since then he will have none of us go home.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the methods used to question suspects and the reasons why the King took the case so seriously. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Methods: shaving, mark, rope\n• Seriousness: Devil's enemy, secret words, danger to himself\n• Origin: court clerk, present\n• Limits: repeats a story that suited the King\n• Knowledge: Newes from Scotland, storms, Bothwell",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "33.4": {
+  "green": [
+   {
+    "q": "Outline two features of the Pendle case of 1612.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Families\n• Begging\n• Child witness\n• Lancaster\n• Ten hanged",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the area around Pendle was seen as a problem.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Poor\n• Remote\n• Catholic\n• Weak Church\n• Lawless",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the Samlesbury case.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Grace Sowerbutts\n• Priest\n• Three women\n• Set free\n• Propaganda",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people linked with the trials of 1612.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Nowell\n• Demdike\n• Chattox\n• Alizon, James and Jennet Device\n• Alice Nutter\n• Potts\n• Bromley",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the collapse of John Law led to a major witch trial.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Curse\n• Confession\n• Nowell\n• Family rivalry\n• Malkin Tower",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Jennet Device was believed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Child\n• Insider\n• Identified people\n• Secret crime\n• Judges' wishes",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why religion mattered in the Lancashire trials.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Recusants\n• Gunpowder Plot\n• Old prayers\n• Samlesbury\n• Weak Church",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Thomas Potts wrote his book.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Judges\n• King\n• Career\n• Warning\n• Justice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The ambition of Roger Nowell and the judges was the main reason for the Pendle trials of 1612.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: questions, Potts, King's favour\n• Against: family feud, confessions, poverty, law of 1604\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Lancashire gentleman, May 1612. \"It is thirty years since anyone has had a good word for those two old women. They beg, and if you say no they look at your cow. My wife always gave them milk. Then the girl Alizon wept before Mr Nowell and said that she had lamed the pedlar, and she told him of her grandmother besides. He is a careful man. He asked the one family about the other, and each was glad to help him. He now has twenty names, and goes no more to his dinner.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the causes of the accusations around Pendle and the way in which the evidence was collected. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Causes: begging, fear, bad name, feud\n• Evidence: confession, families set against each other, more names\n• Origin: local landowner who knows the people\n• Limits: friendly to Nowell, wealthy man's view\n• Knowledge: Malkin Tower, Demdike, 1604 Act",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "33.5": {
+  "green": [
+   {
+    "q": "Outline two reasons for witch-hunting in Bamberg and Würzburg.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Bishops\n• Frost\n• War\n• Torture\n• Popular demand",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the trials at Bamberg.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Commissioners\n• Prison\n• Torture\n• Names\n• Property",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the hunts ended by 1631.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Emperor\n• Refugees\n• Sweden\n• Doubts\n• Deaths of bishops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three places in southern Germany linked with witch-hunting.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Würzburg\n• Bamberg\n• Ellwangen\n• Eichstätt\n• Nördlingen\n• Bavaria\n• Rottenburg",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the prince-bishops supported witch-hunting.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Faith\n• Trent\n• Devil\n• Power\n• Crisis",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why some southern German states avoided large hunts.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Councils\n• Appeals\n• Order\n• Doubts\n• Experience",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why the harvest failure of 1626 mattered.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Frost\n• Hunger\n• Blame\n• Demands\n• Bishops",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why people of high status were accused in Bamberg.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Names\n• Torture\n• Rivals\n• Criticism\n• Property",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The main reason for the witch-hunts in Southern Germany c.1590 to 1630 was the fragmented nature of political power.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: small states, bishops, slow imperial courts, contrast with Bavaria\n• Against: faith, weather, war, popular belief\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a town clerk of Bamberg to a cousin in Nuremberg, 1628. \"The new house by the wall has cells for thirty, and Bible texts painted over the doors. They use the screws first, and then the ladder. After that they read a list of streets and ask who lives in each. A man who has said nothing about Long Street will have said six names by the end of it. That is how it reached the council. The last mayor is ash. The commissioners are paid for each day and dine well. Burn this.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the methods used against suspects in Bamberg and the reasons why the hunt spread to the rich. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Methods: special prison, screws, ladder, list of streets\n• Spread: forced names, no protection for council, pay\n• Origin: insider, secret letter\n• Limits: fear and anger, cannot see the bishop's reasons\n• Knowledge: Drudenhaus 1627, Junius, Haan",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "33.6": {
+  "green": [
+   {
+    "q": "Outline two methods used by Hopkins and Stearne.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Watching\n• Walking\n• Searching\n• Swimming\n• Questions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two conditions that helped the hunt of 1645 to begin.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• War\n• Puritanism\n• Prices\n• Weak courts\n• Old suspicions",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the hunt ended in 1647.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Gaule\n• Cost\n• Judges\n• Doubts\n• Illness",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people linked with the hunt of 1645 to 1647.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Hopkins\n• Stearne\n• Elizabeth Clarke\n• John Lowes\n• John Gaule\n• Earl of Warwick\n• Rebecca West",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Civil War encouraged witch-hunting.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Assizes\n• Fear\n• Division\n• Taxes\n• Local power",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why villagers supported the witch-finders.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Suspicion\n• Loss\n• Fear\n• Proof\n• Expertise",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why John Gaule opposed Hopkins.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Methods\n• Cruelty\n• Law\n• Old women\n• Authority",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why so many suspects confessed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Sleep\n• Pressure\n• Guilt\n• Confusion\n• Belief",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religious belief was the main reason for the witch hunt of 1645 to 1647.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Puritan zeal, Devil, Lowes\n• Against: war, Hopkins, economy, quarrels\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Suffolk farmer to his brother in the army, September 1645. \"Four of us sat with the widow three nights and walked her up and down so that she did not sleep. On the third night she said that a mole came to her, and that its name was Prickears. I was so tired that I would have said the same. But our child died at Easter, a week after she had cursed at my gate, and I have wanted to know why. Mr Hopkins was civil, and ate little. He had twenty shillings and his horse was fed.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the methods used by the witch-finders and the reasons why villagers helped them. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Methods: watching, walking, no sleep, imps\n• Reasons: child's death, curse, need for answers\n• Origin: took part, private\n• Limits: shows doubt but defends himself\n• Knowledge: law forbade torture, Bury trials, payments",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
+ "33.7": {
+  "green": [
+   {
+    "q": "Outline two causes of tension in Salem Village before 1692.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Parris\n• Land\n• Salem Town\n• Families\n• Church",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two features of the Salem trials.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Special court\n• Spectral evidence\n• Confessions\n• Hangings\n• Girls",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline two reasons why the Salem trials ended.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Phips\n• Mather\n• Evidence\n• Elite accused\n• Doubt",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Outline three people involved in the Salem witch trials.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Parris\n• Tituba\n• Putnam\n• Nurse\n• Burroughs\n• Corey\n• Stoughton\n• Phips",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set 20 mark questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the first accusations at Salem were believed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Doctor\n• Belief\n• Tituba\n• Parris\n• Reputation",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why war affected the people of Salem.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Refugees\n• Raids\n• Fear\n• Failure\n• Devil",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why spectral evidence was important.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Proof\n• Convictions\n• Debate\n• Mather\n• End",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   },
+   {
+    "q": "Explain why Governor Phips stopped the trials.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wife\n• Numbers\n• Ministers\n• London\n• Doubt",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 20 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religious tension was the main reason for the Salem witch trials.\" How far do you agree with this statement?",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• For: Puritans, Parris, covenant, Devil\n• Against: war, charter, families, courts\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 5 (17 to 20 marks): keeps to the exact question throughout and explores how the main issues are linked. Exact evidence supports a judgement reached by clear standards.\nLevel 4 (13 to 16): explores the main issues with good evidence and covers the whole question. The judgement is supported.\nLevel 3 (8 to 12): explains the main issues with mostly accurate evidence, but parts are descriptive or the judgement is thin.\nLevel 2 (4 to 7): some points about the question, with limited evidence and a judgement that is only stated.\nLevel 1 (1 to 3): a few general or simple points.\nAll 20 marks are for AO1."
+   },
+   {
+    "q": "Source 1: From a letter by a Boston merchant who attended a hearing at Salem, June 1692. \"When the old woman turned her head the girls cried that their own necks were broken. When she bit her lip they showed the marks of teeth. The judge asked her why she hurt these children, and not if she did. She is a member of the church, and deaf, and I do not think that she heard one question in three. A farmer beside me said that his niece was cured whenever her uncle threatened to beat her. He said it quietly.\"\n(Written or adapted for practice, so do not quote this as a real source.)\nAssess the value of the source for revealing the behaviour of the accusers and the way in which the court treated evidence. Explain your answer, using the source, the information given about its origin and your own knowledge about the historical context.",
+    "marks": 20,
+    "tier": "red",
+    "modelAnswer": "• Accusers: copy movements, show marks, act together\n• Court: assumes guilt, accepts what cannot be seen\n• Origin: eyewitness from outside the village\n• Limits: one hearing, already doubtful\n• Knowledge: Rebecca Nurse, spectral evidence, Stoughton",
+    "marks_scheme": "Level 5 (17 to 20 marks): draws well-reasoned conclusions about both parts of the enquiry, weighs the limits of the source in context, and separates fact from claim or opinion.\nLevel 4 (13 to 16): makes supported deductions about both parts, sets the source in context and weighs its reliability with good reasons.\nLevel 3 (8 to 12): makes some deductions about both parts, adds context and gives some reasons for its value.\nLevel 2 (4 to 7): picks out information and makes simple comments on where the source comes from.\nLevel 1 (1 to 3): copies or rewords the source.\nAll 20 marks are for AO2. Cover both parts of the enquiry in the question."
+   }
+  ]
+ },
  "30.1": {
   "green": [
    {

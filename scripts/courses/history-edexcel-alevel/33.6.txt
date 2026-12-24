@@ -1,0 +1,19 @@
+# Matthew Hopkins and the East Anglian witch craze, 1645-47
+## green
+@history-ocr-alevel/Y312.6.green 1-20
+## amber
+@history-ocr-alevel/Y312.6.amber 1-20
+## red
+@history-ocr-alevel/Y312.6.red 1-10
+## w-green
+@history-ocr-alevel/Y312.6.w-green 1-4
+## w-amber
+@history-ocr-alevel/Y312.6.w-amber 1-4
+## w-red
+@history-ocr-alevel/Y312.6.w-red 2
+V20 | the methods used by the witch-finders and the reasons why villagers helped them. ~ From a letter by a Suffolk farmer to his brother in the army, September 1645. "Four of us sat with the widow three nights and walked her up and down so that she did not sleep. On the third night she said that a mole came to her, and that its name was Prickears. I was so tired that I would have said the same. But our child died at Easter, a week after she had cursed at my gate, and I have wanted to know why. Mr Hopkins was civil, and ate little. He had twenty shillings and his horse was fed." | Methods: watching, walking, no sleep, imps; Reasons: child's death, curse, need for answers; Origin: took part, private; Limits: shows doubt but defends himself; Knowledge: law forbade torture, Bury trials, payments
+## practice
+@history-ocr-alevel/Y312.6.practice 4-20
+V20 | the effect of the Civil War on East Anglia and the state of law and order there. ~ From a petition by the people of an Essex parish, May 1645. "We have paid the weekly tax for two years, and have sent thirty men, of whom nine have come home. The Bays trade is dead. There has been no judge in this county since we can remember, and the gaol at Colchester has fever in it. We pray that the persons now held for witchcraft may be tried quickly, for they cost the parish four pence a day, and those who are to be witnesses are wanted for the hay." | Effect: tax, losses, trade slump; Law: no judges, full gaols, cost; Origin: public petition by local people; Limits: may exaggerate hardship to get help; Knowledge: Chelmsford July 1645, Earl of Warwick
+V20 | the arguments against the witch-finders and the reasons why the hunt came to an end. ~ From a sermon by a Huntingdonshire minister, 1646. "Every old woman with a wrinkled face, a hairy lip and a scolding tongue is now called a witch. Who gave these men their office? They come to a town only where they are sure of a welcome and of a fee. They keep a poor creature awake until she dreams, and then write down the dream. I believe that there are witches. I do not believe that God has made a trade of finding them." | Arguments: weak proof, profit, no lawful office, false confessions; End: clergy speak out, public doubt; Origin: preacher, public; Limits: hostile, still believes in witches; Knowledge: Gaule, Norfolk judges 1647, Hopkins's pamphlet
+V20 | the kind of people who were accused and the behaviour of the court at Bury St Edmunds. ~ From a letter by a lawyer's clerk, August 1645. "There are above a hundred in the gaol, and I saw but few men among them. Most are poor and past sixty. One is a parson, near eighty, whom his own parish has hated for years. They ran him about until he confessed to sinking a ship. The judges have ordered that no more shall be swum. Eighteen were hanged in one day, and then news came that the King's army was near, and the court went home." | Accused: old, poor, mostly women, one unpopular clergyman; Court: stops swimming, many hanged, broken off by war; Origin: legal eyewitness; Limits: numbers are guesses; Knowledge: John Lowes, Serjeant Godbolt's commission
