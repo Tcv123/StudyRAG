@@ -207,32 +207,14 @@ const EXAM_DATES = {
     { paper: 'Paper 2 — Thematic Studies', date: '2027-05-21', time: 'AM', duration: '1h 45m' },
   ],
   // AQA A-level English Literature A 7712, from AQA's June 2027 key dates.
-  'English Literature_AQA A|alevel': [
-    { paper: 'Paper 1 — Love through the Ages', date: '2027-05-13', time: 'AM', duration: '3h' },
-    { paper: 'Paper 2 — Texts in Shared Contexts', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
-  ],
   // AQA A-level English Literature B 7717, from AQA's June 2027 key dates.
   'English Literature_AQA B|alevel': [
     { paper: 'Paper 1 — Literary Genres', date: '2027-05-13', time: 'AM', duration: '2h 30m' },
     { paper: 'Paper 2 — Texts and Genres', date: '2027-05-20', time: 'AM', duration: '3h' },
   ],
   // Edexcel 9ET0, from Pearson's final June 2027 GCE timetable.
-  'English Literature_Edexcel|alevel': [
-    { paper: 'Paper 1 — Drama', date: '2027-05-13', time: 'AM', duration: '2h 15m' },
-    { paper: 'Paper 2 — Prose', date: '2027-05-20', time: 'AM', duration: '1h 15m' },
-    { paper: 'Paper 3 — Poetry', date: '2027-05-28', time: 'AM', duration: '2h 15m' },
-  ],
   // OCR H472, from OCR's final June 2027 timetable.
-  'English Literature_OCR|alevel': [
-    { paper: 'Component 01 — Drama and Poetry pre-1900', date: '2027-05-13', time: 'AM', duration: '2h 30m' },
-    { paper: 'Component 02 — Comparative and Contextual Study', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
-  ],
   // Eduqas A720, from the Eduqas June 2027 timetable.
-  'English Literature_Eduqas|alevel': [
-    { paper: 'Component 1 — Poetry', date: '2027-05-13', time: 'AM', duration: '2h' },
-    { paper: 'Component 2 — Drama', date: '2027-05-20', time: 'AM', duration: '2h' },
-    { paper: 'Component 3 — Unseen Texts', date: '2027-05-28', time: 'AM', duration: '2h' },
-  ],
   // Pearson Edexcel International GCSE Mathematics A 4MA1, from Pearson's final summer 2027 timetable. Foundation and Higher sit at the same time. A calculator is allowed in both papers.
   'Mathematics_Edexcel IGCSE|gcse': [
     { paper: 'Paper 1 (1F or 1H)', date: '2027-05-14', time: 'AM', duration: '2h' },
@@ -431,6 +413,28 @@ const EXAM_DATES = {
     { paper: 'Component 1 — Energy for Life', date: '2027-06-07', time: 'PM', duration: '2h' },
     { paper: 'Component 2 — Continuity of Life', date: '2027-06-14', time: 'AM', duration: '2h' },
     { paper: 'Component 3 — Requirements for Life', date: '2027-06-18', time: 'AM', duration: '2h' },
+  ],
+  // AQA A-level English Literature A 7712, from AQA's June 2027 key dates.
+  'English Literature_AQA A|alevel': [
+    { paper: 'Paper 1 — Love through the Ages', date: '2027-05-13', time: 'AM', duration: '3h' },
+    { paper: 'Paper 2 — Texts in Shared Contexts', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
+  ],
+  // Edexcel 9ET0, from Pearson's final June 2027 GCE timetable.
+  'English Literature_Edexcel|alevel': [
+    { paper: 'Paper 1 — Drama', date: '2027-05-13', time: 'AM', duration: '2h 15m' },
+    { paper: 'Paper 2 — Prose', date: '2027-05-20', time: 'AM', duration: '1h 15m' },
+    { paper: 'Paper 3 — Poetry', date: '2027-05-28', time: 'AM', duration: '2h 15m' },
+  ],
+  // OCR H472, from OCR's final June 2027 timetable.
+  'English Literature_OCR|alevel': [
+    { paper: 'Component 01 — Drama and Poetry pre-1900', date: '2027-05-13', time: 'AM', duration: '2h 30m' },
+    { paper: 'Component 02 — Comparative and Contextual Study', date: '2027-05-20', time: 'AM', duration: '2h 30m' },
+  ],
+  // Eduqas A720, from the Eduqas June 2027 timetable.
+  'English Literature_Eduqas|alevel': [
+    { paper: 'Component 1 — Poetry', date: '2027-05-13', time: 'AM', duration: '2h' },
+    { paper: 'Component 2 — Drama', date: '2027-05-20', time: 'AM', duration: '2h' },
+    { paper: 'Component 3 — Unseen Texts', date: '2027-05-28', time: 'AM', duration: '2h' },
   ],
   'Politics_AQA|alevel': [
     { paper: 'Paper 1 — Government and Politics of the UK', date: '2027-05-12', time: 'AM', duration: '2h' },
