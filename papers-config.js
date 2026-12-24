@@ -12248,6 +12248,9 @@ window.SUBJECTS = [
         // YYYYMMDD on a QP is the exam day; every mark scheme in a series shares
         // one publication date. 2022–2024 are all public.
         papers: [
+          {"id":"phys-edexcel-9ph0-2025-p1","year":"June 2025","paperName":"Advanced Physics I","paperCode":"9PH0/01","totalMarks":90,"durationMins":105,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-01-que-20250524.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-01-rms-20250814.pdf"},
+          {"id":"phys-edexcel-9ph0-2025-p2","year":"June 2025","paperName":"Advanced Physics II","paperCode":"9PH0/02","totalMarks":90,"durationMins":105,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-02-que-20250610.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-02-rms-20250814.pdf"},
+          {"id":"phys-edexcel-9ph0-2025-p3","year":"June 2025","paperName":"General and Practical Principles in Physics","paperCode":"9PH0/03","totalMarks":120,"durationMins":150,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-03-que-20250618.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-03-rms-20250814.pdf"},
           { id: 'phys-edexcel-9ph0-2024-p1', year: 'June 2024', paperName: 'Advanced Physics I', paperCode: '9PH0/01', totalMarks: 90, durationMins: 105,
   qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-01-que-20240525.pdf',
   msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Physics/2015/Exam-materials/9ph0-01-rms-20240815.pdf',
@@ -33431,6 +33434,10 @@ window.SUBJECTS = [
       { board: 'Edexcel A', specCode: '9EC0',
         officialPageUrl: 'https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/economics-a-2015.html',
         papers: [
+          {"id":"econ-edexcel-a-9ec0-2024-p2","year":"June 2024","paperName":"Paper 2 — The National and Global Economy","paperCode":"9EC0/02","totalMarks":100,"durationMins":120,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-02-que-20240521.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-02-rms-20240815.pdf"},
+          {"id":"econ-edexcel-a-9ec0-2025-p1","year":"June 2025","paperName":"Paper 1 — Markets and Business Behaviour","paperCode":"9EC0/01","totalMarks":100,"durationMins":120,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-01-que-20250513.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-01-rms-20250814.pdf"},
+          {"id":"econ-edexcel-a-9ec0-2025-p2","year":"June 2025","paperName":"Paper 2 — The National and Global Economy","paperCode":"9EC0/02","totalMarks":100,"durationMins":120,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-02-que-20250520.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-02-rms-20250814.pdf"},
+          {"id":"econ-edexcel-a-9ec0-2025-p3","year":"June 2025","paperName":"Paper 3 — Microeconomics and Macroeconomics","paperCode":"9EC0/03","totalMarks":100,"durationMins":120,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-03-que-20250606.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9ec0-03-rms-20250814.pdf"},
           // ── June 2023 ──────────────────────────────────────────────
           {
             id: 'econ-edexcel-a-9ec0-2023-p1',
@@ -33972,6 +33979,11 @@ window.SUBJECTS = [
       { board: 'Edexcel B', specCode: '9EB0',
         officialPageUrl: 'https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/economics-b-2015.html',
         papers: [
+          {"id":"econ-edexcel-b-9eb0-2024-p1","year":"June 2024","paperName":"Paper 1 — Markets and how they Work","paperCode":"9EB0/01","totalMarks":100,"durationMins":120,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-01-que-20240516.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-01-rms-20240815.pdf"},
+          {"id":"econ-edexcel-b-9eb0-2024-p3","year":"June 2024","paperName":"Paper 3 — The Economic Environment and Business","paperCode":"9EB0/03","totalMarks":100,"durationMins":120,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-03-que-20240608.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-03-rms-20240815.pdf"},
+          {"id":"econ-edexcel-b-9eb0-2025-p1","year":"June 2025","paperName":"Paper 1 — Markets and how they Work","paperCode":"9EB0/01","totalMarks":100,"durationMins":120,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-01-que-20250513.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-01-rms-20250814.pdf"},
+          {"id":"econ-edexcel-b-9eb0-2025-p2","year":"June 2025","paperName":"Paper 2 — Competing in the Global Economy","paperCode":"9EB0/02","totalMarks":100,"durationMins":120,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-02-que-20250520.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-02-rms-20250814.pdf"},
+          {"id":"econ-edexcel-b-9eb0-2025-p3","year":"June 2025","paperName":"Paper 3 — The Economic Environment and Business","paperCode":"9EB0/03","totalMarks":100,"durationMins":120,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-03-que-20250606.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Economics/2015/Exam-materials/9eb0-03-rms-20250814.pdf"},
           // ── June 2023 ──────────────────────────────────────────────────
           {
             id: 'econ-edexcel-b-9eb0-2023-p1',
@@ -35238,6 +35250,12 @@ window.SUBJECTS = [
       { board: 'Edexcel (Pearson)', specCode: '9GE0',
         officialPageUrl: 'https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/geography-2016.html',
         papers: [
+          {"id":"edexcel-geog-9ge0-01-2024","year":"June 2024","paperName":"Paper 1: Dynamic Landscapes","paperCode":"9GE0/01","totalMarks":105,"durationMins":135,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-01-que-20240517.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-01-rms-20240815.pdf"},
+          {"id":"edexcel-geog-9ge0-02-2024","year":"June 2024","paperName":"Paper 2: Dynamic Places","paperCode":"9GE0/02","totalMarks":105,"durationMins":135,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-02-que-20240604.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-02-rms-20240815.pdf"},
+          {"id":"edexcel-geog-9ge0-03-2024","year":"June 2024","paperName":"Paper 3: Geographical Debates","paperCode":"9GE0/03","totalMarks":70,"durationMins":135,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-03-que-20240611.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-03-rms-20240815.pdf"},
+          {"id":"edexcel-geog-9ge0-01-2025","year":"June 2025","paperName":"Paper 1: Dynamic Landscapes","paperCode":"9GE0/01","totalMarks":105,"durationMins":135,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-01-que-20250514.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-01-rms-20250814.pdf"},
+          {"id":"edexcel-geog-9ge0-02-2025","year":"June 2025","paperName":"Paper 2: Dynamic Places","paperCode":"9GE0/02","totalMarks":105,"durationMins":135,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-02-que-20250523.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-02-rms-20250814.pdf"},
+          {"id":"edexcel-geog-9ge0-03-2025","year":"June 2025","paperName":"Paper 3: Geographical Debates","paperCode":"9GE0/03","totalMarks":70,"durationMins":135,"printOnly":true,"verified":"2026-12-24","qpUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-03-que-20250607.pdf","msUrl":"https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-03-rms-20250814.pdf"},
           {
             id: 'edexcel-geog-9ge0-01-2023', year: 2023, paperName: 'Paper 1: Dynamic Landscapes', paperCode: '9GE0/01',
             totalMarks: 105, durationMins: 135,
@@ -35370,7 +35388,7 @@ window.SUBJECTS = [
           },
           {
             id: 'edexcel-geog-9ge0-03-2023', year: 2023, paperName: 'Paper 3: Geographical Debates', paperCode: '9GE0/03',
-            totalMarks: 70, durationMins: 105,
+            totalMarks: 70, durationMins: 135,
             qpUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-03-que-20230613.pdf',
             msUrl: 'https://qualifications.pearson.com/content/dam/pdf/A-Level/Geography/2016/Exam-materials/9ge0-03-rms-20230817.pdf',
             markSchemes: {
