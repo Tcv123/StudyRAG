@@ -1,0 +1,58 @@
+# Experiments in government, 1648-60
+## green
+@history-aqa-alevel/1D.3.green 1,2,4-12,20
+@history-edexcel-alevel/1C.3.green 6,7
+@history-edexcel-alevel/1C.2.green 13
+What was abolished along with the monarchy in 1649? | The House of Lords | The House of Commons | The law courts | The navy
+Which ruling body was set up in 1649 to govern alongside the Rump? | The Council of State | The Privy Council | The Star Chamber | The Committee of Safety
+Where did Cromwell crush a mutiny by Leveller soldiers in May 1649? | Burford | Putney | Naseby | Colchester
+Who led a royalist rising in the west in March 1655? | John Penruddock | George Monck | Edward Hyde | John Lambert
+Which Caribbean island did England take from Spain in 1655? | Jamaica | Barbados | Cuba | Hispaniola
+## amber
+@history-aqa-alevel/1D.3.amber 1-13
+@history-edexcel-alevel/1C.3.amber 13,14
+@history-edexcel-alevel/1C.2.amber 17
+What did the Rump achieve? | It beat its enemies in Ireland and Scotland and built a strong navy | It gave the vote to all men and shared out the land of the royalists | It made a lasting peace with the Dutch and ended all of the taxes | It brought back the bishops and settled the future of the Church
+What did the case of James Nayler in 1656 reveal? | Parliament was far less tolerant than Cromwell, and its powers had no clear limit | Parliament was far more tolerant than Cromwell, and it wished to protect the Quakers | The Quakers had won control of the Council, and could now decide on every sentence | The army had lost all of its interest in religion, and refused to give any opinion
+What did the "Triers" and "Ejectors" do from 1654? | They checked new ministers and removed those who were unfit | They tested new coins and removed those that were too light | They judged royalist rebels and sent them away to Jamaica | They trained new soldiers and removed those who were too old
+Why did the restored Rump fail in 1659? | It quarrelled with the army, which closed it by force in October | It offered the crown to Lambert, and Monck declared war on Spain | It voted to end itself, and no other body could be found to rule | It asked the king to return, and the City of London then rebelled
+## red
+@history-aqa-alevel/1D.3.red 1,2,4,6,8,10
+@history-edexcel-alevel/1C.2.red 7
+Which group held real power in the years 1649 to 1660? | The army, although it never found a way to rule with wide consent | The Levellers, although they allowed the generals to give the orders | The Lords, although they met in secret after they had been abolished | The bishops, although they had to pretend that they were Independents
+How far was there a social revolution in these years? | Land and power stayed mainly with the propertied, in spite of radical ideas | Land was shared out equally, and the gentry had lost all of their local power | The poor took over the towns, and nobles were no longer allowed to own land | Women were given the vote, and all titles and private property were abolished
+Why did the republic never win wide support? | It rested on an army and high taxes, and broke with customs people valued | It rested on free elections, and people disliked having to vote every year | It had no army, and it could not protect the people from foreign invasion | It had kept the king's old ministers, who were hated in all of the counties
+## w-green
+O4 | reasons why Cromwell closed the Rump. | Slow reform; Elections; Army's anger; Corruption claims
+O4 | successes of the republic abroad. | Dunbar and Worcester; Dutch war; Jamaica; Dunkirk
+O4 | radical groups of the period. | Diggers; Ranters; Quakers; Fifth Monarchists
+O6 | forms of government tried between 1649 and 1660. | Rump and Council; Barebones; Protectorate; Major-Generals; Humble Petition; Restored Rump; Convention
+## w-amber
+P10 | Explain why the rule of the Major-Generals was so short. | Tax; Low birth; Alehouses; Local pride; Parliament refused money
+P10 | Explain why Cromwell refused the crown. | Army; God's judgement; Republican friends; Kept power anyway
+P10 | Explain why radical groups frightened people of property. | Common land; Tithes; Quakers; Women preachers; Rumours
+P10 | Explain why the monarchy was restored in 1660. | Oliver's death; Richard; Army splits; Monck; Breda
+## w-red
+E25 | The republic failed because it depended on the army. | For: Rump, Major-Generals, 1659, taxes; Against: Cromwell's death, religion, lack of legal basis; Judgement: the army made the republic and kept it alive, but its presence stopped anyone from accepting it as normal
+V30 | Oliver Cromwell as Lord Protector. ~ From a speech by Cromwell to Parliament, 1657 (adapted). "I have not desired this place. I am ready to serve not as a king but as a constable, a good constable set to keep the peace of the parish." ~ From a pamphlet by a former Leveller, 1657 (adapted). "To your Highness justly belongs the honour of dying for the people, and it cannot choose but be an unspeakable consolation to you to consider with how much benefit to the world you are like to leave it." ~ From a report by the ambassador of Venice, 1655 (adapted). "The people are nauseated by the present government, but they have no weapons and may not meet. He is feared more than he is loved." | A: public self-portrait; sincere in part; explains refusal of title; B: bitter mockery that calls for his murder; shows betrayal felt by radicals; C: outsider, no need to flatter; hears mainly critics; Judge each
+## practice
+O4 | aims of the Barebones Parliament. | Godly reform; Law reform; Tithes; Marriage law
+O4 | features of the Instrument of Government. | Lord Protector; Council; Parliament every three years; Freedom for most Protestants
+O4 | reasons why Cromwell went to Ireland. | Royalists; Revenge for 1641; Pay for investors; Security
+O4 | actions of George Monck in 1660. | Marched south; Brought back excluded members; Free elections; Contact with the king
+O6 | problems that Cromwell faced as Protector. | Parliaments; Army; Money; Royalists; Radicals; Succession
+O6 | religious policies between 1649 and 1658. | No compulsory church; Triers; Toleration; Jews; Nayler; Blasphemy Act
+O6 | events between September 1658 and May 1660. | Oliver dies; Richard falls; Rump back; Lambert; Monck; Convention; Breda; Return
+P10 | Explain why the Barebones Parliament failed. | Radicals; Tithes; Inexperience; Moderates resigned
+P10 | Explain why Cromwell quarrelled with his Parliaments. | Constitution; Army size; Toleration; Money
+P10 | Explain why Richard Cromwell lost power so quickly. | No army support; Debts; Parliament; Generals
+P10 | Explain why the conquest of Ireland was so bitter. | Drogheda; Memories of 1641; Land; Hunger; Religion
+E25 | Cromwell was a military dictator. | For: army, Major-Generals, closures; Against: Parliaments, refused crown, toleration; Judgement
+E25 | The Rump was a more successful government than the Protectorate. | Rump: conquest, navy; Protectorate: stability, toleration; Judgement
+E25 | Religious toleration was the greatest achievement of the years 1649 to 1660. | For: sects, Jews; Against: limits, Catholics, Nayler; navy and union; Judgement
+E25 | Radical groups had little effect on England in the years 1649 to 1660. | For: Diggers crushed, few Ranters; Against: Quakers, fear shaped politics; Judgement
+E25 | The Restoration was the work of George Monck. | For: army, elections; Against: collapse of republic, Hyde and Breda, public mood; Judgement
+E25 | The English Revolution achieved nothing lasting. | For: king, Lords and bishops back; Against: laws of 1641, dissent, limits on kings; Judgement
+E25 | Oliver Cromwell failed to achieve his aims in the years 1653 to 1658. | Aims: settlement, godly reform, toleration; For: no lasting system; Against: peace, toleration, respect abroad; Judgement
+V30 | radical ideas in the years 1649 to 1650. ~ From a Digger pamphlet, 1649 (adapted). "In the beginning of time, the great Creator, Reason, made the Earth to be a common treasury. Not one word was spoken that one branch of mankind should rule over another." ~ From a letter by a Surrey landowner to the Council of State, 1649 (adapted). "They invite all to come in and help them, and promise them meat, drink and clothes. It is feared they have some design in hand." ~ From the notes of an officer who was sent to see the Diggers, April 1649. "I found twenty poor men and some beans. Their leader kept his hat on before the general. I do not think that the kingdom will fall to them." | A: direct statement of belief; shows how far ideas could go; tiny group; B: shows alarm of property owners; second-hand; C: calm outsider; best on scale; may miss the power of the idea; Judge each
+V30 | the return of the king in 1660. ~ From the Declaration of Breda, April 1660 (adapted). "We do declare a liberty to tender consciences, and that no man shall be disquieted for differences of opinion in matter of religion which do not disturb the peace of the kingdom." ~ From the diary of a royalist gentleman, 29 May 1660 (adapted). "The ways strewed with flowers, the bells ringing, the streets hung with tapestry, fountains running with wine. I stood in the Strand and beheld it, and blessed God." ~ From a letter by a former soldier in the New Model Army, June 1660. "They drank his health in the same inn where they drank ours. I have put my red coat at the bottom of the chest, and I say nothing." | A: skilful promise meant to win over all sides; many hopes were later broken; B: eyewitness and joyful; royalist and in London; C: private; shows defeat, caution, and doubt about how deep loyalty went; Judge each
