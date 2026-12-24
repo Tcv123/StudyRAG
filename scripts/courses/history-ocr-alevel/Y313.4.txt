@@ -1,0 +1,52 @@
+# France as an international power 1610-1715
+## green
+@history-aqa-alevel/2F.1.green 9,10,12
+@history-aqa-alevel/2F.3.green 2,3,5,8,13,15,16,18
+@history-aqa-alevel/2F.5.green 3,12
+@history-aqa-alevel/2F.6.green 2,8,9,10,12,14,15
+## amber
+@history-aqa-alevel/2F.1.amber 14,15,16,20
+@history-aqa-alevel/2F.3.amber 1,2,7,11,14,16
+@history-aqa-alevel/2F.5.amber 1,2,11,18
+@history-aqa-alevel/2F.6.amber 2,5,12,13,15
+Why did Richelieu bring France openly into the Thirty Years War in 1635? | Sweden's defeat at Nördlingen left the Habsburgs close to victory in Germany | Sweden's victory at Nördlingen left the Habsburgs with no army in Germany | The Emperor had asked for French help against the Dutch and the Swedes | The Pope had offered him Spain in return for an attack on the Swedes
+## red
+@history-aqa-alevel/2F.1.red 8
+@history-aqa-alevel/2F.3.red 4,7
+@history-aqa-alevel/2F.5.red 4
+@history-aqa-alevel/2F.6.red 3,4
+When was France strongest in Europe between 1610 and 1715? | About 1678 to 1684, when it had won land and its enemies were tired and divided | About 1610 to 1624, when it had the largest navy and most of the Rhine | About 1701 to 1709, when it had won every battle and Spain had surrendered | About 1648 to 1653, when it had no enemies and no trouble inside the kingdom
+How did the aims of French foreign policy change over the period? | From breaking Habsburg encirclement towards land, glory and a dynastic claim to Spain | From land, glory and a dynastic claim to Spain towards an alliance with the Habsburgs | From trade with the Dutch towards a religious war to restore the Pope's power in Italy | From control of the seas towards a peace in which France gave up its army and its forts
+Which treaty was the most important turning point in the rise of France? | The Pyrenees, because it marked the end of Spain as the leading power | Utrecht, because it gave France most of the Spanish lands in Italy | Alais, because it brought an end to the long war against the Emperor | Ryswick, because it gave France the whole of the Spanish Netherlands
+What price did France pay for its position as a great power? | Heavy taxes, debt and suffering at home, and the distrust of nearly every neighbour | Loss of its language and culture, and the end of its influence on every royal court | Loss of its army and navy, and the need to rely on Dutch soldiers for its defence | Heavy payments to Spain, and the loss of all the lands that Mazarin had once gained
+## w-green
+@history-aqa-alevel/2F.1.w-green 3
+O4 | French aims in Europe between 1610 and 1715. | Safe borders; Break Habsburg ring; Land; Prestige; Succession
+O4 | effects of war on France itself. | Taxes; Debt; Bigger state; Trade lost; Hunger
+O6 | wars and treaties between 1635 and 1714 and one result of each. | Westphalia; Pyrenees; Aix-la-Chapelle; Nijmegen; Ryswick; Utrecht
+## w-amber
+@history-aqa-alevel/2F.1.w-amber 3
+P10 | Explain why France felt threatened by the Habsburgs in 1610 to 1635. | Spain; Netherlands; Milan; Emperor; Spanish Road
+P10 | Explain why so many states joined together against Louis XIV after 1686. | Reunions; Huguenots; Palatinate; William III; Balance
+P10 | Explain why France was still a great power in 1715. | Population; Borders; Philip V; Army; Culture
+## w-red
+E25 | The Peace of the Pyrenees was the most important turning point in the rise of France as an international power from 1610 to 1715. | For: Spain beaten, marriage; Against: 1635, 1648, 1678, 1713; Judgement
+E25 | Louis XIV weakened the position in Europe that he had inherited from Richelieu and Mazarin. | For: coalitions, debt, 1713; Against: Franche-Comté, Strasbourg, Philip V; Judgement
+## practice
+@history-aqa-alevel/2F.1.practice 7,9,11,16
+O4 | reasons for the success of French armies between 1660 and 1684. | Size; Louvois; Vauban; Generals; Divided enemies
+O4 | lands gained by France between 1648 and 1697. | Alsace; Roussillon and Artois; Lille; Franche-Comté; Strasbourg
+O6 | enemies and allies of France between 1610 and 1715. | Spain; Emperor; Dutch; England; Sweden; Bavaria
+P10 | Explain why Richelieu worked with Protestant powers. | Habsburgs; Raison d'état; Sweden; Dutch; Cost
+P10 | Explain why the Dutch became France's enemy after 1668. | Triple Alliance; Trade; Spanish Netherlands; William; 1672
+P10 | Explain why England was so important in the wars after 1689. | Money; Navy; William; Marlborough; Coalition
+E25 | French success in Europe depended on the weakness of its rivals. | For: Spain, Empire and Turks; Against: army, population, ministers; Judgement
+E25 | The search for glory explains the foreign policy of France throughout the period. | For: Louis XIV; Against: security, Richelieu, succession; Judgement
+E25 | Richelieu and Mazarin were more successful in foreign policy than Louis XIV. | For: 1648, 1659; Against: gains to 1684, Spain; Judgement
+E25 | France gained little from its wars between 1610 and 1715. | For: cost, 1697; Against: borders, Bourbon Spain; Judgement
+E25 | England replaced the Habsburgs as France's main enemy during the period. | For: 1689, navy, colonies; Against: Emperor in 1701, Dutch; Judgement
+E25 | The Thirty Years War did more than any other war to change the position of France. | For: 1648, 1659; Against: Dutch War, Spanish succession; Judgement
+E25 | Good armies mattered more than good diplomacy in the rise of France. | Armies: Rocroi, Louvois; Diplomacy: Sweden, Dover, Westphalia; Judgement
+E25 | By 1715 France had ceased to be the leading power in Europe. | For: Britain, debt; Against: size, culture, borders; Judgement
+E25 | Foreign policy strengthened absolutism in France. | For: army, taxes, glory; Against: revolt, debt, criticism; Judgement
+E25 | Dynastic ambition was a stronger influence on French policy than security was. | Dynasty: 1659, 1667, 1700; Security: Habsburgs, Vauban, Reunions; Judgement

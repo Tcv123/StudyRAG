@@ -1,0 +1,58 @@
+# Religious developments in France 1610-1715
+## green
+@history-aqa-alevel/2F.1.green 19
+@history-aqa-alevel/2F.2.green 10,11,12,13,20
+@history-aqa-alevel/2F.4.green 9,10,11,12,13,14,15,16
+What title had the kings of France held since the Middle Ages? | The Most Christian King | The Defender of the Faith | The Catholic Monarch | The Apostolic Majesty
+Which Huguenot port was besieged and taken in 1627 to 1628? | La Rochelle | Bordeaux | Marseille | Saint-Malo
+Which peace of 1629 left the Huguenots their worship but took away their fortresses? | Alais | Westphalia | Nantes | Loudun
+Which priest founded the Congregation of the Mission to serve the rural poor? | Vincent de Paul | Cornelius Jansen | François Fénelon | Jacques Bossuet
+Which order supplied the confessors of Louis XIII and Louis XIV? | The Jesuits | The Franciscans | The Capuchins | The Dominicans
+With which Pope did Louis XIV have his most bitter quarrel? | Innocent XI | Urban VIII | Clement XI | Alexander VII
+## amber
+@history-aqa-alevel/2F.2.amber 15,16,17,18,19,20
+@history-aqa-alevel/2F.4.amber 13,14,15,16,17,18
+Why did Richelieu attack La Rochelle? | It was a fortified state within the state and looked to England for help | It was a rich Catholic city and had refused to accept a new bishop | It was the last town in France that was still ruled by the Spanish | It was the home of the Jansenists and had printed attacks on him
+What did the Peace of Alais show about Richelieu's religious policy? | He wanted political obedience more than forced conversion | He wanted forced conversion more than political obedience | He wanted to make the Huguenots an independent state again | He wanted to hand the control of religion to the Parlement
+Who were the dévots? | Strict Catholics who wanted reform at home and friendship with Spain | Strict Protestants who wanted reform at home and friendship with England | Royal officials who wanted to close monasteries and sell all their land | Rich merchants who wanted to end religious services in the port towns
+What did the Concordat of Bologna of 1516 still give the king in this period? | The right to choose bishops and abbots | The right to choose the next Pope | The right to change Catholic teaching | The right to close all Jesuit schools
+How did the Catholic Reformation change the French Church in this period? | New seminaries, missions and charities raised the standard of priests and parish life | New laws let priests marry and services were held in French in place of the old Latin | Monasteries were closed and their lands were given to the poor in each of the parishes | Bishops were elected by their people and had to give up their seats in the king's council
+Why did the Jesuits and the Jansenists quarrel? | Jansenists stressed God's grace and strict morals, and thought Jesuits too easy on sinners | Jesuits stressed God's grace and strict morals, and thought Jansenists too easy on sinners | Jansenists wanted a Protestant Church, and the Jesuits wished to join them but were afraid | Jesuits wanted to end confession, and the Jansenists believed that it should be held daily
+What did the Assembly of the Clergy do for the Crown? | It voted a "free gift" of money and usually supported the king's rights | It voted on all new laws and usually opposed the king's appointments | It collected the taille and handed all of the money directly to Rome | It chose the king's ministers and could dismiss them at any meeting
+How were Huguenots treated between 1661 and 1685? | Their rights were read more and more narrowly, their churches closed and converts paid | Their rights were steadily increased, new churches built and all their taxes ended | They were ignored by the government, because most of them had already left France | They were given back their fortresses, because the king needed them against Spain
+## red
+@history-aqa-alevel/2F.2.red 6,7
+@history-aqa-alevel/2F.4.red 4,6
+How consistent was royal policy towards the Huguenots from 1610 to 1715? | The aim of a single obedient faith was constant, but methods moved from limits on power to outright ban | The aim changed with each king, and the Huguenots had more rights in 1700 than they had had in 1610 | The aim was always to protect them, and it was local Catholics who forced the Crown to act in 1685 | The aim was always to destroy them at once, and Richelieu had already ended their worship in 1629
+Did religion strengthen or weaken the French state in this period? | Control of the Church strengthened it, but the hunt for unity cost skill, money and goodwill | Control of the Church weakened it, because the bishops always supported Spain against France | It strengthened it at all times, because there was no religious conflict of any kind after 1610 | It weakened it at all times, because the king had no influence over bishops, abbots or priests
+Was Gallicanism a threat to the unity of the Catholic Church? | It strained relations with Rome, but neither side wanted a real break | It led to a permanent break, and France had its own Pope after 1682 | It had no effect on Rome, because the Pope had first suggested it | It ended the power of the king, because the bishops ruled in his place
+Why did Louis XIV treat Jansenism so harshly in his last years? | He saw it as disobedience and disunity, and his Jesuit confessors encouraged him | He saw it as a danger to trade, and the merchants of Paris had encouraged him | He had been a Jansenist in his youth, and he wished to keep the fact a secret | He had been asked to by the Huguenots, and he needed their support in the war
+Which change in French religious life was the most lasting? | The Catholic revival, which trained priests and deepened parish religion | The end of Protestantism, which had no followers in France by 1715 | The end of Jansenism, which was never heard of again after 1713 | The break with Rome, which left the king as the head of the Church
+How religious were the motives behind royal policy? | Faith and politics were hard to separate, because kings thought that heresy meant disorder | Faith had no place, because neither of the kings attended Mass or believed in his duty to God | Faith alone mattered, because neither of the kings gained any power from religious policies | Politics alone mattered, because the Pope had written the edicts that the kings had to sign
+## w-green
+@history-aqa-alevel/2F.2.w-green 3
+O4 | terms of the Peace of Alais. | Worship kept; Fortresses lost; No assemblies; Pardon; Obedience
+O4 | features of Gallicanism. | King's rights; Bishops' rights; Limits on Pope; Four Articles; Councils above Pope
+O6 | religious groups in France between 1610 and 1715. | Huguenots; Jansenists; Jesuits; Dévots; Quietists; Gallicans
+## w-amber
+@history-aqa-alevel/2F.2.w-amber 4
+@history-aqa-alevel/2F.4.w-amber 2,3
+P10 | Explain why Richelieu made war on the Huguenots but let them keep their faith. | Fortresses; England; Unity; War abroad; Practical aims
+## w-red
+E25 | Religious policy did more to strengthen than to weaken the French Crown between 1610 and 1715. | Strengthen: La Rochelle, bishops, unity; Weaken: Revocation, Camisards, Jansenists; Judgement
+E25 | The Revocation of the Edict of Nantes was the most important turning point in religious affairs in France from 1610 to 1715. | For: end of toleration, exiles; Against: 1629, 1682, 1713; Judgement
+## practice
+@history-aqa-alevel/2F.2.practice 4,7,9,14
+@history-aqa-alevel/2F.4.practice 3,9,10,14
+O4 | achievements of the Catholic revival in France. | Seminaries; Missions; Vincent de Paul; Daughters of Charity; Schools
+O6 | events in royal policy towards the Huguenots between 1620 and 1715. | Béarn; La Rochelle; Alais; Dragonnades; Revocation; Camisards
+P10 | Explain why the dévots opposed Richelieu. | War; Protestant allies; Taxes; Spain; Marie de' Medici
+P10 | Explain why the kings of France valued Gallicanism. | Bishops; Money; Independence; Prestige; Law
+E25 | The Crown's quarrels with the papacy were about power and not about faith. | For: régale, appointments; Against: orthodoxy, unity, 1693; Judgement
+E25 | Jansenism was a greater problem for the Crown than Protestantism was. | Jansenism: elite, parlement, 1713; Protestantism: arms to 1629, Camisards; Judgement
+E25 | Louis XIV was less successful than Richelieu in dealing with religious opposition. | Richelieu: limited aims; Louis: unity in law, exiles, revolt; Judgement
+E25 | The French kings did not deserve the title "Most Christian King". | For: Protestant and Turkish allies, Papal quarrels; Against: Revocation, personal faith, patronage; Judgement
+E25 | Religious unity had been achieved in France by 1715. | For: no legal Protestant worship; Against: secret worship, Unigenitus; Judgement
+E25 | The Church was a loyal servant of the Crown from 1610 to 1715. | For: gifts, bishops, preaching; Against: Retz, Jansenists, Papal loyalty; Judgement
+E25 | Religious change had little effect on ordinary people. | For: old customs, few Huguenots; Against: missions, schools, dragonnades; Judgement
+E25 | The Huguenots were never a real threat to the French state after 1629. | For: loyal in Fronde, no forts; Against: Camisards, links abroad; Judgement

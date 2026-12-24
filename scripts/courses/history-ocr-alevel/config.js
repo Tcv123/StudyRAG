@@ -111,6 +111,7 @@ module.exports = {
     ...list('Y221', 'Germany', ['The Weimar Republic, 1919–33', 'The Nazi Dictatorship, 1933–39', 'War and Defeat, 1939–49', 'Divided Germany, 1949–63']),
     ...list('Y223', 'Cold War in Europe', ['Origins to 1945', 'Development, 1946–55', 'The Cold War, 1956–84', 'The End, 1984–95']),
     ...list('Y306', 'Tudor Rebellions', ['Causes', 'Frequency and Nature', 'Impact on Government', 'Maintaining Stability', 'Depth Study: Pilgrimage of Grace', 'Depth Study: Western Rebellion', 'Depth Study: Tyrone’s Rebellion']),
+    ...list('Y313', 'The Ascendancy of France', ['Absolute Monarchy and Ministers', 'Religion', 'Society and Opposition', 'France as an International Power', 'Depth Study: Richelieu, Court and Nobility', 'Depth Study: The Fronde', 'Depth Study: Versailles and Image-Making']),
     ...list('Y317', 'China and its Rulers', ['Government and Rulers', 'The Economy', 'Society', 'China and the Wider World', 'Depth Study: First Opium War', 'Depth Study: Boxer Uprising', 'Depth Study: Cultural Revolution']),
     ...list('Y318', 'Russia and its Rulers', ['The Nature of Government', 'Economy and Society', 'War and Revolution', 'Empire and Nationalities', 'Depth Study: Alexander II', 'Depth Study: Provisional Government', 'Depth Study: Khrushchev']),
     ...list('Y319', 'Civil Rights in the USA', ['African Americans', 'Trade Unions and Workers', 'Native Americans', 'Women', 'Depth Study: Gilded Age', 'Depth Study: New Deal', 'Depth Study: Black Power']),

@@ -8740,6 +8740,552 @@ const HISTORY_OCR_ALEVEL_WRITTEN = {
    }
   ]
  },
+ "Y313.1": {
+  "green": [
+   {
+    "q": "Outline three ways in which royal power was increased between 1661 and 1685.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• No chief minister\n• Councils\n• Intendants\n• Parlement\n• Police\n• Versailles\n• Church\n• Arts",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two powers claimed by an absolute king.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Make law\n• Raise taxes\n• Make war\n• Choose ministers\n• Final judge",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two limits on royal power in the provinces.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Local estates\n• Parlements\n• Privilege\n• Distance\n• Venal office-holders",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three ministers who strengthened the French Crown and one contribution of each.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Richelieu\n• Mazarin\n• Colbert\n• Le Tellier\n• Louvois\n• Séguier",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Louis XIV decided to rule without a chief minister.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Frondes\n• Mazarin\n• Glory\n• Fouquet\n• Divine right",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Colbert's policies had limited success.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Privilege\n• Tolls\n• Investors\n• Dutch",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the intendants were important to the growth of royal power.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Removable\n• Taxes\n• Reports\n• Withdrawn 1648\n• Return",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Crown sold so many offices.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• Quick money\n• Paulette\n• Loyalty\n• Debt",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Richelieu did more than any other minister to strengthen the French monarchy between 1610 and 1715.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: nobles, intendants, Huguenots\n• Against: Mazarin, Colbert, Louvois\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The power of the French Crown was more limited than it appeared throughout the period from 1610 to 1715.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: privilege, parlements, distance, debt\n• Against: intendants, army, no Estates General\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y313.2": {
+  "green": [
+   {
+    "q": "Outline two methods used against the Huguenots before 1685.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Money for converts\n• Churches closed\n• Jobs barred\n• Dragonnades",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two terms of the Peace of Alais.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Worship kept\n• Fortresses lost\n• No assemblies\n• Pardon\n• Obedience",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of Gallicanism.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• King's rights\n• Bishops' rights\n• Limits on Pope\n• Four Articles\n• Councils above Pope",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three religious groups in France between 1610 and 1715.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Huguenots\n• Jansenists\n• Jesuits\n• Dévots\n• Quietists\n• Gallicans",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Louis XIV revoked the Edict of Nantes.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Unity\n• Glory\n• Pope\n• Advisers\n• False reports",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Jansenism continued to trouble Louis XIV.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Port-Royal\n• Quesnel\n• Parlement\n• Gallicans\n• Conscience",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Camisard revolt was hard to put down.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hills\n• Support\n• Faith\n• War abroad\n• Brutality",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Richelieu made war on the Huguenots but let them keep their faith.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fortresses\n• England\n• Unity\n• War abroad\n• Practical aims",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Religious policy did more to strengthen than to weaken the French Crown between 1610 and 1715.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Strengthen: La Rochelle, bishops, unity\n• Weaken: Revocation, Camisards, Jansenists\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The Revocation of the Edict of Nantes was the most important turning point in religious affairs in France from 1610 to 1715.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: end of toleration, exiles\n• Against: 1629, 1682, 1713\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y313.3": {
+  "green": [
+   {
+    "q": "Outline two causes of popular discontent in the years 1685 to 1715.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taxes\n• Bread\n• Recruitment\n• Religion\n• Tax farmers",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two noble plots against Richelieu.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Chalais\n• Day of Dupes\n• Montmorency\n• Soissons\n• Cinq Mars",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two burdens on the peasants.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taille\n• Gabelle\n• Tithe\n• Dues\n• Soldiers\n• Corvée",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three groups in French society and the position of each.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Princes\n• Sword nobles\n• Robe nobles\n• Clergy\n• Bourgeoisie\n• Peasants",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why there were so many popular revolts in the 1630s and 1640s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War taxes\n• Harvests\n• Collectors\n• Local elites\n• Weak control",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why noble revolts became rarer after 1653.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fronde's failure\n• Army\n• Court\n• Rewards\n• Louis's authority",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the bourgeoisie bought offices rather than building businesses.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Status\n• Privilege\n• Safety\n• Land\n• Nobility",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the peasants bore the greatest burden of taxation.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Privilege\n• Taille\n• Collectors\n• Indirect taxes\n• Little voice",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Noble opposition was a more serious threat to the French Crown than popular revolt in the period from 1610 to 1715.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• Noble: 1630, 1632, Fronde\n• Popular: 1639, 1675, 1702\n• Links\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"The condition of the French peasantry grew steadily worse between 1610 and 1715.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: taxes, famine, war\n• Against: 1660s–70s, regional variety, recovery\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y313.4": {
+  "green": [
+   {
+    "q": "Outline two French gains from the treaties of 1648 and 1659.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Alsace\n• Metz, Toul, Verdun\n• Artois\n• Roussillon\n• Marriage",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two French aims in Europe between 1610 and 1715.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Safe borders\n• Break Habsburg ring\n• Land\n• Prestige\n• Succession",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two effects of war on France itself.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Taxes\n• Debt\n• Bigger state\n• Trade lost\n• Hunger",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three wars and treaties between 1635 and 1714 and one result of each.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Westphalia\n• Pyrenees\n• Aix-la-Chapelle\n• Nijmegen\n• Ryswick\n• Utrecht",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Peace of the Pyrenees was a success for France.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Land\n• Marriage\n• Spain weaker\n• Prestige",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why France felt threatened by the Habsburgs in 1610 to 1635.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Spain\n• Netherlands\n• Milan\n• Emperor\n• Spanish Road",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why so many states joined together against Louis XIV after 1686.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Reunions\n• Huguenots\n• Palatinate\n• William III\n• Balance",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why France was still a great power in 1715.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Population\n• Borders\n• Philip V\n• Army\n• Culture",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Peace of the Pyrenees was the most important turning point in the rise of France as an international power from 1610 to 1715.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Spain beaten, marriage\n• Against: 1635, 1648, 1678, 1713\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   },
+   {
+    "q": "\"Louis XIV weakened the position in Europe that he had inherited from Richelieu and Mazarin.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: coalitions, debt, 1713\n• Against: Franche-Comté, Strasbourg, Philip V\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question across the whole period. It compares different parts of the period throughout, with accurate detail, and reaches a fully supported judgement.\nLevel 5 (17 to 20): covers most of the period and makes several developed comparisons. The judgement is supported.\nLevel 4 (13 to 16): covers a good part of the period. Some points are compared, and there is a fair judgement.\nLevel 3 (9 to 12): uses examples from different times, but mostly one after another with little comparison.\nLevel 2 (5 to 8): narrow coverage or mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nAll 25 marks are for AO1. Compare across the period: do not work through it one ruler or decade at a time."
+   }
+  ]
+ },
+ "Y313.5": {
+  "green": [
+   {
+    "q": "Outline two plots or revolts against Richelieu.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Chalais, 1626\n• Day of Dupes, 1630\n• Montmorency, 1632\n• Soissons, 1641\n• Cinq Mars, 1642",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two measures taken by Richelieu to control the nobility.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Duelling edict\n• Castles\n• Governors changed\n• Special courts\n• Clients",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two members of the court who opposed Richelieu.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Marie\n• Gaston\n• Marillac\n• Anne of Austria\n• Cinq Mars",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages in Richelieu's career from 1616 to 1642.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Secretary under Concini\n• Exile\n• Council, 1624\n• Day of Dupes\n• War, 1635\n• Death",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Richelieu survived the crisis of November 1630.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• King\n• Versailles\n• Mantua\n• Marie's temper\n• Marillac's policy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the great nobles plotted against Richelieu.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shut out\n• Pride\n• War\n• Governorships\n• Gaston",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Louis XIII continued to support Richelieu.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shared aims\n• Work\n• Respect\n• Success\n• No replacement",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Richelieu acted against duelling.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Lives\n• Law\n• Obedience\n• Church\n• Example of Bouteville",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The king reigned and the Cardinal ruled. Louis was a sickly, silent man who loved hunting, hated business and was happiest shoeing horses or making jam. Richelieu gave him a policy, a purpose and at last a reputation. Ministers, generals and bishops owed their places to the Cardinal and reported to him. The king might grumble, and in 1630 he let his mother shout for an hour, but he had no other plan and no other man. When the two of them travelled south in 1642, both dying, it was before the Cardinal's barge that towns pulled down their walls.\nPassage B: Richelieu himself said that the few square feet of the king's study gave him more trouble than all the battlefields of Europe. It was not modesty. He knew that he could be dismissed in a sentence. He sent Louis long papers that set out the choices and left the last line for the royal hand. He supplied him with friends and then watched them with fear. Louis had killed for his authority at the age of fifteen, and he had not done so in order to give it away. He chose Richelieu because the Cardinal wanted what he wanted himself, and he kept him for the same reason.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of Richelieu's relationship with Louis XIII",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: Richelieu dominant\n• Support: clients, policy, 1642\n• Passage B: king in charge\n• Support: 1617, 1630, papers\n• Partnership\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"Richelieu was successful in his dealings with the French nobility between 1624 and 1642.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: plots beaten, examples, clients\n• Against: repeated plots, resentment, Fronde\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y313.6": {
+  "green": [
+   {
+    "q": "Outline two results of the Frondes.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Crown stronger\n• Louis distrusts nobles\n• Damage\n• Parlement limited",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three groups that opposed the Crown between 1643 and 1653 and their aims.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Judges\n• Princes\n• Paris crowds\n• Retz\n• Peasants\n• Bordeaux\n• Tax\n• Power",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two leaders of the Fronde.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Broussel\n• Condé\n• Conti\n• Retz\n• Gaston\n• Beaufort",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three stages of the Fronde from 1648 to 1653.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Chamber of Saint-Louis\n• Barricades\n• Rueil\n• Arrest of princes\n• Exile\n• Saint-Antoine\n• Return",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Parlement of Paris opposed the Crown in 1648.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Taxes\n• Offices\n• Paulette\n• Intendants\n• Minority",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Frondes failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Divisions\n• Mazarin\n• Turenne\n• Spain\n• Majority of king",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why royal finance helped to cause the Fronde.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• War\n• New taxes\n• Paulette\n• Tax farmers\n• Bankruptcy",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the Fronde of the Princes became a civil war.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Arrests\n• Clients\n• Provinces\n• Spain\n• Ambition",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: The explosion of 1648 was prepared by the two cardinals. For a generation the Crown had made war on credit. It sold offices until they lost their value, sent intendants to do the work of men who had paid for their places, and pledged taxes for years ahead to financiers whom everybody loathed. The judges did not wake up one morning with a wish to rebel. They were pushed. Had Mazarin been a Frenchman, a duke and an angel, he would still have faced the same bill and the same angry creditors.\nPassage B: France had borne heavier taxes under Richelieu and had not broken. What had changed was the hand upon the reins. A child was on the throne, his mother was a Spaniard and her minister was an Italian who made promises to everyone and kept few of them. In August 1648, with the bells still ringing for the victory at Lens, he chose to arrest the most popular old man in Paris in broad daylight. Better judgement would have bought off the judges one by one, as he learned to do later.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the causes of the Fronde",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: long-term, war finance\n• Support: paulette, intendants, bankruptcy\n• Passage B: minority and Mazarin's errors\n• Support: Broussel, foreign regent\n• Links\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The Fronde failed mainly because its leaders were divided.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: judges and princes, Condé and Retz\n• Against: Mazarin, king's majority, Turenne, fear of disorder\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
+ "Y313.7": {
+  "green": [
+   {
+    "q": "Outline two artists and designers who worked at Versailles.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Le Vau\n• Hardouin-Mansart\n• Le Nôtre\n• Le Brun\n• Lully",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two features of court ritual.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Lever\n• Coucher\n• Seating\n• Hunting\n• Public meals\n• Chapel",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline two ways of spreading the king's image outside the court.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Medals\n• Statues\n• Engravings\n• Gazette\n• Sermons",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set longer questions."
+   },
+   {
+    "q": "Outline three features of the palace and gardens and what each one was meant to show.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Hall of Mirrors\n• Apollo fountain\n• Bedchamber\n• Chapel\n• Avenues\n• Statues",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set longer questions."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Versailles was important to Louis XIV.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Image\n• Nobles\n• Away from Paris\n• Art\n• Foreigners",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Louis XIV moved the court and government to Versailles.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fronde\n• Paris\n• Control\n• Space\n• Glory",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why the arts were important to Louis XIV.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Image\n• Academies\n• Rivalry\n• Trade\n• Memory",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   },
+   {
+    "q": "Explain why Versailles was copied by other rulers.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Prestige\n• Style\n• Court control\n• Rivalry\n• French taste",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set longer questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "Passage A: At Versailles Louis XIV won the war that his ministers had begun. The grandsons of men who had led armies against the Crown now competed to hold his candlestick. They ruined themselves in lace and gaming, and then they begged for a pension. While they waited in the corridors, intendants ruled the provinces where their fathers had been little kings. The palace cost less than a single campaign and it did what no campaign could have done. It made disobedience unfashionable.\nPassage B: The nobles of France were not caught in a trap baited with chandeliers. There were perhaps two hundred thousand of them, and only a few thousand ever had a room, or half a room, at Versailles. Most of those came for a season and went home. The great families who did attend did very well out of it, for they gathered governorships, regiments and bishoprics and passed them on to their clients. The king needed them as much as they needed him. The palace was less a prison than a market.\n(The passages were written for this question.)\nEvaluate the interpretations in both of the passages and explain which you think is more convincing as an explanation of the political importance of Versailles",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• Passage A: control of nobility\n• Support: ritual, pensions, no revolts\n• Passage B: mutual benefit\n• Support: numbers, patronage, clients\n• Judgement",
+    "marks_scheme": "Level 6 (26 to 30 marks): judges both interpretations in depth with exact knowledge and awareness of the wider debate, and explains convincingly which is stronger.\nLevel 5 (21 to 25): judges both interpretations with good knowledge and reaches a supported choice.\nLevel 4 (16 to 20): judges both with generally relevant knowledge and makes a fair choice.\nLevel 3 (11 to 15): explains the interpretations with some knowledge, but the judgement is thin.\nLevel 2 (6 to 10): mostly describes the passages, or tests one only by using the other.\nLevel 1 (1 to 5): copies or rewords parts of the passages.\nAll 30 marks are for AO3. Judge the argument, not who might have written it."
+   },
+   {
+    "q": "\"The main purpose of Versailles was to increase the international prestige of Louis XIV.\" How far do you agree?",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: ambassadors, mirrors, Genoa\n• Against: nobles, government, personal taste, escape from Paris\n• Weigh the debate\n• Judgement",
+    "marks_scheme": "Level 6 (21 to 25 marks): answers the exact question throughout, with detailed and accurate evidence. Analysis leads to a fully supported judgement.\nLevel 5 (17 to 20): keeps to the question, with accurate evidence and good analysis. The judgement is supported.\nLevel 4 (13 to 16): mostly answers the question. Evidence is relevant and there is some analysis and a fair judgement.\nLevel 3 (9 to 12): partly answers the question, with some evidence and simple explanation.\nLevel 2 (5 to 8): limited focus. Mostly description, with a judgement that is not explained.\nLevel 1 (1 to 4): a few general points about the topic.\nThis is planning practice. The real paper examines this depth study with two passages."
+   }
+  ]
+ },
  "Y317.1": {
   "green": [
    {
