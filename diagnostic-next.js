@@ -15,6 +15,16 @@
 (function (root) {
   'use strict';
 
+  /**
+   * Question text on its way into the page. The banks use <em>, <strong>,
+   * <sub>, <sup> and <br> for formatting; any other "<" is part of the
+   * question (−5 < x < −2, a BNF rule <digit>), and left alone the browser
+   * reads it as a tag and hides everything after it.
+   */
+  root.qText = function (text) {
+    return String(text ?? '').replace(/<(?!\/?(?:em|strong|sub|sup|br)\s*\/?>)/gi, '&lt;');
+  };
+
   const STOP = new Set(('a an the of to in on for and or is are was were be been being by with as at from that this these those it its '
     + 'which what when where who why how does do did not no than then there their they them can could will would should may might must has have had '
     + 'if into over under between about each both more most less least one two following best describes statement correct true false called '

@@ -325,7 +325,7 @@ function renderQuestion() {
     </div>
     <div class="q-card">
       <div class="q-header">${typeBadge}${marks}</div>
-      <div class="q-text">${q.q}</div>
+      <div class="q-text">${qText(q.q)}</div>
       ${q.type === 'written' ? renderWritten(q) : renderMCQ(q)}
     </div>`;
   if (q.type === 'written' && q.diagram) { setTimeout(initCanvas, 50); }
@@ -334,7 +334,7 @@ function renderQuestion() {
 function renderMCQ(q) {
   return `
     <div class="options" id="options">
-      ${q.options.map((opt, i) => `<button class="option-btn" id="opt${i}" onclick="selectOption(${i})" data-idx="${i}"><span class="option-letter">${LETTERS[i]}</span><span>${opt}</span></button>`).join('')}
+      ${q.options.map((opt, i) => `<button class="option-btn" id="opt${i}" onclick="selectOption(${i})" data-idx="${i}"><span class="option-letter">${LETTERS[i]}</span><span>${qText(opt)}</span></button>`).join('')}
     </div>
     <div class="feedback-bar" id="feedbackBar"></div>
     <button class="btn-confirm" id="btnConfirm" onclick="confirmMCQ()">Confirm Answer</button>
@@ -378,8 +378,8 @@ function renderWritten(q) {
     <div id="modelAnswerWrap" style="display:none">
       <div class="model-answer-wrap">
         <div class="model-answer-label">📋 Model Answer</div>
-        <div class="model-answer-text">${q.modelAnswer}</div>
-        ${q.marks_scheme ? `<div class="marks-scheme-label">✅ Mark Scheme</div><div class="marks-scheme-text">${q.marks_scheme}</div>` : ''}
+        <div class="model-answer-text">${qText(q.modelAnswer)}</div>
+        ${q.marks_scheme ? `<div class="marks-scheme-label">✅ Mark Scheme</div><div class="marks-scheme-text">${qText(q.marks_scheme)}</div>` : ''}
       </div>
       <div class="self-mark-row">
         <button class="self-mark-btn full" onclick="selfMark('full')">✓ Full marks</button>
@@ -410,7 +410,7 @@ function confirmMCQ() {
   const fb = document.getElementById('feedbackBar');
   fb.classList.add('show');
   if (correct) { fb.classList.add('correct-fb'); fb.textContent = '✓ Correct!'; }
-  else { fb.classList.add('wrong-fb'); fb.innerHTML = `✗ Incorrect — correct answer: <strong>${q.options[q.answer]}</strong>${q.explanation ? `<div style="margin-top:8px;font-size:13px;line-height:1.6;opacity:0.95;border-top:1px solid rgba(255,255,255,0.2);padding-top:8px"><strong>Working:</strong> ${q.explanation}</div>` : ""}`; }
+  else { fb.classList.add('wrong-fb'); fb.innerHTML = `✗ Incorrect — correct answer: <strong>${qText(q.options[q.answer])}</strong>${q.explanation ? `<div style="margin-top:8px;font-size:13px;line-height:1.6;opacity:0.95;border-top:1px solid rgba(255,255,255,0.2);padding-top:8px"><strong>Working:</strong> ${qText(q.explanation)}</div>` : ""}`; }
   results.push({ type: 'mcq', tier: q.tier, pts: correct ? W[q.tier] : 0, correct });
   if (!correct) window.DIAG_NEXT?.wrongAnswer(q);
   document.getElementById('btnNext').classList.add('show');

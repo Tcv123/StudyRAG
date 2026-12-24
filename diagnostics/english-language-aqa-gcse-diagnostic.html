@@ -645,13 +645,13 @@ function buildPips() {
 // Reading passages sit in front of the question in the same string. Show them
 // as body text, with the question itself in bold underneath.
 function questionHtml(text) {
-  if (!/^(Passage|Source A)\b/.test(text)) return `<div class="q-text">${text}</div>`;
+  if (!/^(Passage|Source A)\b/.test(text)) return `<div class="q-text">${qText(text)}</div>`;
   const cut = text.lastIndexOf('\n\n');
   const passages = text.slice(0, cut).split('\n\n').map(p => {
     const nl = p.indexOf('\n');
-    return `<div class="q-passage"><div class="q-passage-label">${p.slice(0, nl)}</div>${p.slice(nl + 1)}</div>`;
+    return `<div class="q-passage"><div class="q-passage-label">${qText(p.slice(0, nl))}</div>${qText(p.slice(nl + 1))}</div>`;
   }).join('');
-  return `${passages}<div class="q-text">${text.slice(cut + 2)}</div>`;
+  return `${passages}<div class="q-text">${qText(text.slice(cut + 2))}</div>`;
 }
 
 function renderQuestion() {
@@ -693,7 +693,7 @@ function renderMCQ(q) {
       ${q.options.map((opt, i) => `
         <button class="option-btn" id="opt${i}" onclick="selectOption(${i})" data-idx="${i}">
           <span class="option-letter">${LETTERS[i]}</span>
-          <span>${opt}</span>
+          <span>${qText(opt)}</span>
         </button>
       `).join('')}
     </div>
@@ -716,7 +716,7 @@ function renderWritten(q) {
     <div id="modelAnswerWrap" style="display:none">
       <div class="model-answer-wrap">
         <div class="model-answer-label">📋 Model Answer</div>
-        <div class="model-answer-text">${q.modelAnswer}</div>
+        <div class="model-answer-text">${qText(q.modelAnswer)}</div>
       </div>
       <div class="self-mark-row">
         <button class="self-mark-btn full"    onclick="selfMark('full')">✓ Full marks</button>
@@ -771,7 +771,7 @@ function confirmMCQ() {
     fb.textContent = '✓ Correct!';
   } else {
     fb.classList.add('wrong-fb');
-    fb.innerHTML = `✗ Incorrect — correct answer: <strong>${q.options[q.answer]}</strong>${q.explanation ? `<div style="margin-top:8px;font-size:13px;line-height:1.6;opacity:0.95;border-top:1px solid rgba(255,255,255,0.2);padding-top:8px"><strong>Working:</strong> ${q.explanation}</div>` : ""}`;
+    fb.innerHTML = `✗ Incorrect — correct answer: <strong>${qText(q.options[q.answer])}</strong>${q.explanation ? `<div style="margin-top:8px;font-size:13px;line-height:1.6;opacity:0.95;border-top:1px solid rgba(255,255,255,0.2);padding-top:8px"><strong>Working:</strong> ${qText(q.explanation)}</div>` : ""}`;
   }
 
   // Record

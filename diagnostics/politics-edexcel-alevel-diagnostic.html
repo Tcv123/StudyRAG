@@ -655,7 +655,7 @@ function renderQuestion() {
         ${typeBadge}
         ${marks}
       </div>
-      <div class="q-text">${q.q}</div>
+      <div class="q-text">${qText(q.q)}</div>
       ${q.type === 'written' ? renderWritten(q) : renderMCQ(q)}
     </div>
   `;
@@ -668,7 +668,7 @@ function renderMCQ(q) {
       ${q.options.map((opt, i) => `
         <button class="option-btn" id="opt${i}" onclick="selectOption(${i})" data-idx="${i}">
           <span class="option-letter">${LETTERS[i]}</span>
-          <span>${opt}</span>
+          <span>${qText(opt)}</span>
         </button>
       `).join('')}
     </div>
@@ -691,7 +691,7 @@ function renderWritten(q) {
     <div id="modelAnswerWrap" style="display:none">
       <div class="model-answer-wrap">
         <div class="model-answer-label">📋 Model Answer</div>
-        <div class="model-answer-text">${q.modelAnswer}</div>
+        <div class="model-answer-text">${qText(q.modelAnswer)}</div>
       </div>
       <div class="self-mark-row">
         <button class="self-mark-btn full"    onclick="selfMark('full')">✓ Full marks</button>
@@ -746,7 +746,7 @@ function confirmMCQ() {
     fb.textContent = '✓ Correct!';
   } else {
     fb.classList.add('wrong-fb');
-    fb.innerHTML = `✗ Incorrect — correct answer: <strong>${q.options[q.answer]}</strong>${q.explanation ? `<div style="margin-top:8px;font-size:13px;line-height:1.6;opacity:0.95;border-top:1px solid rgba(255,255,255,0.2);padding-top:8px"><strong>Working:</strong> ${q.explanation}</div>` : ""}`;
+    fb.innerHTML = `✗ Incorrect — correct answer: <strong>${qText(q.options[q.answer])}</strong>${q.explanation ? `<div style="margin-top:8px;font-size:13px;line-height:1.6;opacity:0.95;border-top:1px solid rgba(255,255,255,0.2);padding-top:8px"><strong>Working:</strong> ${qText(q.explanation)}</div>` : ""}`;
   }
 
   // Record
