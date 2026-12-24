@@ -4604,7 +4604,7 @@
       emoji: '📜',
       page: 'diagnostics/history-ocr-alevel-diagnostic.html',
       examinedTotal: 18,
-      /* One unit from each of three groups, so 18 of these 216 topics are examined.
+      /* One unit from each of three groups, so 18 of these 223 topics are examined.
          Y106 and Y107 share the EQ enquiry, so a Unit 1 choice names what it hides.
          OCR has more units than these; they are added when their content is built. */
       optionGroups: [
@@ -4613,16 +4613,17 @@
           label: 'Unit 1: British period study and enquiry',
           prompt: 'Which British unit are you taking?',
           choices: [
-            { value: 'Y103', label: 'Y103 England 1199–1272', hides: ['Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y105', label: 'Y105 England 1445–1509: Lancastrians, Yorkists and Henry VII', hides: ['Y103.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y106', label: 'Y106 England 1485–1558: the Early Tudors', hides: ['Y103.', 'Y105.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
-            { value: 'Y107', label: 'Y107 England 1547–1603: the Later Tudors', hides: ['Y103.', 'Y105.', 'Y106.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
-            { value: 'Y108', label: 'Y108 The Early Stuarts and the Origins of the Civil War 1603–1660', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y109', label: 'Y109 The Making of Georgian Britain 1678–c.1760', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y110', label: 'Y110 From Pitt to Peel 1783–1853', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y111', label: 'Y111 Liberals, Conservatives and the Rise of Labour 1846–1918', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y112.', 'Y113.', 'EQ.'] },
-            { value: 'Y112', label: 'Y112 Britain 1900–1951', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y113.', 'EQ.'] },
-            { value: 'Y113', label: 'Y113 Britain 1930–1997', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'EQ.'] },
+            { value: 'Y103', label: 'Y103 England 1199–1272', hides: ['Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y104', label: 'Y104 England 1377–1455', hides: ['Y103.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y105', label: 'Y105 England 1445–1509: Lancastrians, Yorkists and Henry VII', hides: ['Y103.', 'Y104.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y106', label: 'Y106 England 1485–1558: the Early Tudors', hides: ['Y103.', 'Y104.', 'Y105.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
+            { value: 'Y107', label: 'Y107 England 1547–1603: the Later Tudors', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.'] },
+            { value: 'Y108', label: 'Y108 The Early Stuarts and the Origins of the Civil War 1603–1660', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y109', label: 'Y109 The Making of Georgian Britain 1678–c.1760', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y110.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y110', label: 'Y110 From Pitt to Peel 1783–1853', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y111.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y111', label: 'Y111 Liberals, Conservatives and the Rise of Labour 1846–1918', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y112.', 'Y113.', 'EQ.'] },
+            { value: 'Y112', label: 'Y112 Britain 1900–1951', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y113.', 'EQ.'] },
+            { value: 'Y113', label: 'Y113 Britain 1930–1997', hides: ['Y103.', 'Y104.', 'Y105.', 'Y106.', 'Y107.', 'Y108.', 'Y109.', 'Y110.', 'Y111.', 'Y112.', 'EQ.'] },
           ],
         },
         {
@@ -4677,6 +4678,13 @@
         { id: 'Y103.5', name: 'England 1199–1272: Henry III’s Rule, 1232–58', sub: 'Favourites, money, Sicily' },
         { id: 'Y103.6', name: 'England 1199–1272: Reform and Crisis, 1258–63', sub: 'The Provisions of Oxford, Treaty of Paris' },
         { id: 'Y103.7', name: 'England 1199–1272: Simon de Montfort and Recovery, 1263–72', sub: 'Lewes, Evesham, Kenilworth, Marlborough' },
+        { id: 'Y104.1', name: 'England 1377–1455: Richard II’s minority and the Peasants’ Revolt, 1377–81', sub: 'The young king, the poll taxes and the great revolt of 1381' },
+        { id: 'Y104.2', name: 'England 1377–1455: Richard II, his favourites and the Lords Appellant, 1381–88', sub: 'Favourites, failure abroad and the Merciless Parliament' },
+        { id: 'Y104.3', name: 'England 1377–1455: Richard II’s personal rule and fall, 1389–99', sub: 'Revenge, tyranny and the loss of the crown' },
+        { id: 'Y104.4', name: 'England 1377–1455: Henry IV, 1399–1413', sub: 'A usurper against Glyndŵr, the Percies and Parliament' },
+        { id: 'Y104.5', name: 'England 1377–1455: Henry V, 1413–22', sub: 'Unity at home, Agincourt and the Treaty of Troyes' },
+        { id: 'Y104.6', name: 'England 1377–1455: The English war with France, 1422–53', sub: 'Bedford, Joan of Arc and the loss of France' },
+        { id: 'Y104.7', name: 'England 1377–1455: Henry VI: from minority to the brink of civil war, 1422–55', sub: 'The council, Suffolk, York and St Albans' },
         { id: 'Y105.1', name: 'England 1445–1509: The Outbreak of the Wars of the Roses', sub: 'Enquiry: Henry VI, Suffolk, Cade, 1453' },
         { id: 'Y105.2', name: 'England 1445–1509: The Early Actions of Richard, Duke of York', sub: 'Enquiry: Dartford, Somerset, Protector' },
         { id: 'Y105.3', name: 'England 1445–1509: War and the Defeat of York, 1455–61', sub: 'Enquiry: Loveday, Accord, Towton' },
