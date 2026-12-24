@@ -4880,7 +4880,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 124 topics are examined.
+      /* One option from each of three papers, so 16 of these 131 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -4926,6 +4926,7 @@
           prompt: 'Which Paper 3 option are you taking?',
           choices: [
             { value: '31', label: '31 Rebellion and Disorder under the Tudors 1485–1603', prefix: '31.' },
+            { value: '34.2', label: '34.2 Poverty, Public Health and the State in Britain c1780–1939', prefix: '34.2.' },
             { value: '35.1', label: '35.1 Britain: Losing and Gaining an Empire 1763–1914', prefix: '35.1.' },
             { value: '36.1', label: '36.1 Protest, Agitation and Parliamentary Reform in Britain c1780–1928', prefix: '36.1.' },
             { value: '39.1', label: '39.1 Civil Rights and Race Relations in the USA 1850–2009', prefix: '39.1.' },
@@ -5036,6 +5037,13 @@
         { id: '31.5', name: 'Tudor Rebellion: Kett’s Rebellion, 1549', sub: 'Enclosure, Norwich, Dussindale' },
         { id: '31.6', name: 'Tudor Rebellion: The Northern Earls, 1569–70', sub: 'Mary Stuart and the North' },
         { id: '31.7', name: 'Tudor Rebellion: Tyrone’s Rebellion, 1594–1603', sub: 'Tyrone, the Nine Years’ War, Ireland' },
+        { id: '34.2.1', name: 'Poverty and Health: The Impetus for Public Health', sub: 'Towns, cholera, reports, technology and attitudes' },
+        { id: '34.2.2', name: 'Poverty and Health: Changes in Public Health', sub: 'Vaccination, sewers, housing, children and the Acts' },
+        { id: '34.2.3', name: 'Poverty and Health: Paupers and Pauperism, 1780–1832', sub: 'Speenhamland, Gilbert’s Act, Malthus and Swing' },
+        { id: '34.2.4', name: 'Poverty and Health: The Poor Law Amendment Act, 1832–47', sub: 'The workhouse, opposition in the North and Andover' },
+        { id: '34.2.5', name: 'Poverty and Health: Less Eligibility Reinforced, 1847–80', sub: 'Charity, self-help and the crusade against outdoor relief' },
+        { id: '34.2.6', name: 'Poverty and Health: Paupers and Pauperism, 1880–1914', sub: 'Booth, Rowntree, the Royal Commission and the Liberal reforms' },
+        { id: '34.2.7', name: 'Poverty and Health: Depression and the Dole, 1920–39', sub: 'The means test, Jarrow, hunger marches and the 1934 Act' },
         { id: '35.1.1', name: 'Gaining an Empire: The Changing Nature of Trade', sub: 'The slave trade, free trade, China and Suez' },
         { id: '35.1.2', name: 'Gaining an Empire: The Changing Royal Navy', sub: 'Ships, sailors, bases and the jobs of the navy' },
         { id: '35.1.3', name: 'Gaining an Empire: Loss of the American Colonies, 1770–83', sub: 'The Tea Party, Saratoga, Yorktown and the peace' },
