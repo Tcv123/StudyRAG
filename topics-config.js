@@ -4934,7 +4934,7 @@
       emoji: '📜',
       page: 'diagnostics/history-edexcel-alevel-diagnostic.html',
       examinedTotal: 16,
-      /* One option from each of three papers, so 16 of these 166 topics are examined.
+      /* One option from each of three papers, so 16 of these 173 topics are examined.
          Pearson links the papers: 1A goes with 2A, 1B goes with 2B, 1C with 2C, 1D with 2D, 1E with 2E, 1F with 2F, 1G with 2G and 1H with 2H.
          Pearson has more options than these; they are added when their content is built. */
       optionGroups: [
@@ -4985,6 +4985,7 @@
             { value: '34.1', label: '34.1 Industrialisation and Social Change in Britain, 1759–1928', prefix: '34.1.' },
             { value: '34.2', label: '34.2 Poverty, Public Health and the State in Britain c1780–1939', prefix: '34.2.' },
             { value: '35.1', label: '35.1 Britain: Losing and Gaining an Empire 1763–1914', prefix: '35.1.' },
+            { value: '35.2', label: '35.2 The British Experience of Warfare, c1790–1918', prefix: '35.2.' },
             { value: '36.1', label: '36.1 Protest, Agitation and Parliamentary Reform in Britain c1780–1928', prefix: '36.1.' },
             { value: '37.2', label: '37.2 Germany, 1871–1990: United, Divided and Reunited', prefix: '37.2.' },
             { value: '38.1', label: '38.1 The Making of Modern Russia, 1855–1991', prefix: '38.1.' },
@@ -5131,6 +5132,13 @@
         { id: '35.1.5', name: 'Gaining an Empire: Canada and the Durham Report, 1837–40', sub: 'The rebellions of 1837, Durham and the Act of Union' },
         { id: '35.1.6', name: 'Gaining an Empire: Learning to Rule India, 1829–58', sub: 'Sati, thuggee, Dalhousie and the rising of 1857' },
         { id: '35.1.7', name: 'Gaining an Empire: The Nile Valley, 1882–98', sub: 'Arabi, Baring, Gordon, Kitchener and Omdurman' },
+        { id: '35.2.1', name: 'The British at War: Organising the Military', sub: 'Purchase, the press gang, Cardwell, Haldane and conscription' },
+        { id: '35.2.2', name: 'The British at War: Weapons, Money and the People', sub: 'Carronades to tanks, war finance and the home front' },
+        { id: '35.2.3', name: 'The British at War: Britain and the French Wars, 1793–1815', sub: 'Nelson, Wellington, the Peninsular War and the economy' },
+        { id: '35.2.4', name: 'The British at War: The Crimean War, 1854–56', sub: 'Raglan, Nightingale, Seacole, Russell and Fenton' },
+        { id: '35.2.5', name: 'The British at War: The Second Boer War, 1899–1902', sub: 'The sieges, Black Week, Kitchener, the camps and opinion' },
+        { id: '35.2.6', name: 'The British at War: Trench Warfare, 1914–18', sub: 'The Somme, Passchendaele, artillery and the Hundred Days' },
+        { id: '35.2.7', name: 'The British at War: The War in the Air, 1914–18', sub: 'The RFC, Zeppelins, Gothas and the birth of the RAF' },
         { id: '36.1.1', name: 'Protest and Reform: Reform of Parliament', sub: 'The vote, the seats and cleaner elections, 1780s to 1928' },
         { id: '36.1.2', name: 'Protest and Reform: Changing Influences on Parliament', sub: 'Crown, aristocracy, parties and the rise of Labour' },
         { id: '36.1.3', name: 'Protest and Reform: Radical Reformers, c1790–1819', sub: 'The London Corresponding Society to Peterloo' },
