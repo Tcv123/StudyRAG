@@ -8583,6 +8583,474 @@ const HISTORY_AQA_ALEVEL_WRITTEN = {
     "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
    }
   ]
+ },
+ "2T.1": {
+  "green": [
+   {
+    "q": "Outline two features of the USSR at Stalin's death.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Terror\n• Gulag\n• Heavy industry\n• Weak farming\n• Cult\n• Central control",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two Khrushchev's reforms of the economy.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Virgin Lands\n• Regional councils\n• Housing\n• Seven-Year Plan\n• Maize",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two events in foreign policy under Khrushchev.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Visit to USA\n• Berlin Wall\n• Cuba\n• Split with China",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three stages by which Khrushchev became the main leader.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• First Secretary, 1953\n• Fall of Beria\n• Malenkov out, 1955\n• Secret Speech\n• Anti-Party Group\n• Head of government, 1958",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Khrushchev attacked Stalin in 1956.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rivals\n• Belief\n• Party's safety\n• Release of prisoners\n• Control of change",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Khrushchev's farming policies disappointed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poor soil\n• Maize\n• Machines\n• Haste\n• Weather",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why peaceful coexistence did not end tension with the West.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Berlin\n• Hungary\n• U-2\n• Cuba\n• Arms race",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why leading communists removed Khrushchev in 1964.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Party split\n• Harvests\n• Cuba\n• Style\n• Threat to jobs",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"De-Stalinisation brought real change to the Soviet Union in the years 1953 to 1964.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: terror ended, Gulag, housing, culture\n• Against: one party, censorship, plan\n• Judgement: it changed how people lived under the system, but not the system itself",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From Khrushchev's speech to the Twentieth Party Congress, February 1956 (adapted). \"It is foreign to the spirit of Marxism to elevate one person, to change him into a superman possessing powers like those of a god.\"\nSource B: From the notes of a delegate who was in the hall, written many years later. \"Nobody spoke. A man near me held his head. We went down the stairs without looking at each other, because we had all clapped for the dead man.\"\nSource C: From a report by party officials in Georgia, March 1956 (adapted). \"Students have gathered at the monument with flowers and portraits of Stalin. They call the speech an insult to the nation.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Secret Speech of 1956..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: decisive evidence of aims\n• Blames one man to protect the party\n• Silent on his own part\n• B: vivid\n• Written late, so memory may be shaped\n• Shows shock and guilt\n• C: official and private\n• Shows opposition from admirers of Stalin\n• One republic\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.2": {
+  "green": [
+   {
+    "q": "Outline two signs of corruption in the Brezhnev years.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Black market\n• Bribes\n• Cotton scandal\n• Special shops\n• Family favours",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two causes of slow economic growth.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Central plan\n• Defence costs\n• Poor technology\n• Alcohol\n• Weak farming",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two methods used against dissidents.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Trials\n• Exile\n• Mental hospitals\n• Loss of work\n• Loss of citizenship",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three events in relations with the West between 1964 and 1985.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Prague\n• SALT 1\n• Helsinki\n• SS-20s\n• Afghanistan\n• Olympic boycott\n• SDI",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Kosygin's economic reforms failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Party opposition\n• Prague\n• Prices fixed\n• Ministries\n• Brezhnev",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Brezhnev stayed in power for so long.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Stable posts\n• Patronage\n• Oil\n• No terror\n• Rivals removed",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the USSR invaded Afghanistan in 1979.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Friendly regime in danger\n• Brezhnev Doctrine\n• Islam\n• Few advisers",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Andropov and Chernenko achieved so little.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Illness\n• Short time\n• Old guard\n• Limited ideas",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The Soviet Union was in serious decline by 1985.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: growth, farms, health, Afghanistan, old leaders\n• Against: superpower, order, few protests, oil\n• Judgement: it was in decline, but still stable enough that nobody expected it to collapse",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From Brezhnev's report to the party congress, 1976 (adapted). \"We have created a new society, the like of which mankind has never known. It is a society with a crisis-free, steadily growing economy.\"\nSource B: From a letter by three scientists, Sakharov among them, to the Soviet leaders, 1970 (adapted). \"The source of our difficulties does not lie in the socialist system, but in those features which run contrary to it. Unless we make reforms, we shall fall behind and become a second-rate power.\"\nSource C: From the diary of a Leningrad nurse, March 1978. \"Two hours for sausage, but there were oranges. Mother has her flat and her pension. The clinic roof leaks. Nobody complains except in the kitchen.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Soviet Union under Brezhnev..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: official self-praise\n• Shows how the leaders wished to be seen\n• B: brave, loyal and expert\n• Early warning\n• Tiny group\n• C: private and balanced\n• Shows shortages with security\n• One city\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.3": {
+  "green": [
+   {
+    "q": "Outline two aims of Gorbachev when he took power.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Speed up growth\n• Cut arms costs\n• Renew the party\n• Fight corruption\n• Keep socialism",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two results of the August coup of 1991.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Yeltsin stronger\n• Party banned\n• Republics leave\n• Gorbachev weak",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two problems in Russia under Yeltsin.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Inflation\n• Crime\n• Chechnya\n• Unpaid wages\n• Oligarchs\n• Health",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three steps towards the end of the USSR between 1988 and 1991.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Party conference\n• Elections, 1989\n• Lithuania\n• Article 6\n• Yeltsin elected\n• Coup\n• Belovezha",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Gorbachev introduced glasnost.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Support for reform\n• Corruption\n• Chernobyl\n• Trust\n• Critics in the party",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why nationalism grew in the Soviet republics after 1985.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Glasnost\n• 1939 pact\n• Economy\n• Eastern Europe\n• Weak centre",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the coup of August 1991 failed.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Poor planning\n• Yeltsin\n• Crowds\n• Army divided\n• World opinion",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why economic reform was so painful in the 1990s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Shock\n• Savings lost\n• Closed factories\n• Corruption\n• Weak law",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Gorbachev was responsible for the collapse of the Soviet Union.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: glasnost, half reforms, no force\n• Against: economy, nationalism, Yeltsin, coup\n• Judgement: the problems were old, but his choices decided when and how it ended",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From Gorbachev's resignation speech on television, 25 December 1991 (adapted). \"The old system fell apart even before the new system began to work. Society has acquired freedom. This has been the most important achievement, even though we have not yet learned how to use it.\"\nSource B: From the appeal of the coup leaders, 19 August 1991 (adapted). \"Our Motherland is in mortal danger. The policy of reform has reached a dead end. The country has become ungovernable.\"\nSource C: From the letter of a teacher in Kyiv to her cousin, 2 December 1991. \"I voted yes. I was thinking of my grandfather and the famine, and also of the empty shops. Even your uncle voted yes, and he is Russian.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the end of the Soviet Union..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: dignified self-defence\n• Accurate on half-built reform\n• Plays down errors\n• B: plotters' excuse, yet the crisis was real\n• C: private\n• Joins history and economics\n• One voice, but over 90 per cent voted the same way\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.4": {
+  "green": [
+   {
+    "q": "Outline two methods of control used in the satellite states.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Secret police\n• Censorship\n• Youth groups\n• Party cards\n• Show trials",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two demands made by Hungarians in October 1956.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Nagy\n• Soviet troops out\n• Free elections\n• Free speech",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reforms of the Prague Spring.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• No censorship\n• Federal state\n• Travel\n• Economic freedom",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three crises in the Soviet bloc between 1953 and 1968.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• East Berlin\n• Poznań\n• Polish October\n• Hungary\n• Berlin Wall\n• Prague",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why East German workers rose in June 1953.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Higher work targets\n• Food\n• Stalin's death\n• Ulbricht\n• Refugees",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Poland avoided invasion in 1956.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Gomulka's promise\n• Army\n• Church\n• Hungary in crisis",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Soviet leaders feared the Prague Spring.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Free press\n• Example\n• Border with West\n• Party control\n• Ulbricht and Gomulka",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the communist regimes put pressure on the churches.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Rival belief\n• Youth\n• Links with Rome\n• Property",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"Soviet control of its satellites depended on force alone in the years 1953 to 1968.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: 1953, 1956, 1968, Wall\n• Against: local parties, better living standards, fear of Germany, habit\n• Judgement: force was the last word, but on most days control rested on local people who had something to lose",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a radio appeal by the Hungarian government, 4 November 1956 (adapted). \"Today at daybreak Soviet troops attacked our capital with the clear intention of overthrowing the lawful Hungarian government. Our troops are in combat.\"\nSource B: From a Soviet newspaper, November 1956. \"Fascist gangs, paid in dollars, hanged honest workers in the streets. At the request of the Hungarian people, the Soviet Army has put out the fire.\"\nSource C: From a letter by a student who had reached Austria, December 1956. \"We were not for the landlords. We wanted our own factories and our own newspapers. In my group there was a tram driver and a girl of sixteen, and she threw better than he did.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Hungarian Rising of 1956..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: urgent and official\n• True on the attack\n• Hoped for Western help\n• B: propaganda with one true detail, as some secret policemen were killed\n• Shows the official excuse\n• C: refugee free to speak\n• Valuable on aims and on who fought\n• Small group\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.5": {
+  "green": [
+   {
+    "q": "Outline two features of life in Hungary under Kádár.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• More goods\n• Small private plots\n• Travel\n• Milder censorship\n• One party",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons for the growth of opposition in Poland.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Prices\n• Church\n• KOR\n• Debt\n• Pope",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two methods used to enforce normalisation.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Purge of party\n• Loss of jobs\n• Police\n• Censorship\n• Soviet troops",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three stages in the Polish crisis between 1970 and 1980.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Gdańsk shootings\n• Gierek\n• Loans\n• Radom, 1976\n• KOR\n• Pope\n• Strikes\n• Agreement",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why the Polish government agreed to Solidarity in August 1980.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Size of strikes\n• Economy\n• Discipline\n• Fear of blood\n• Church",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Charter 77 had only limited support in Czechoslovakia.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Fear\n• Punishment\n• Living standards\n• Few workers\n• Press silence",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the East German regime seemed secure in the 1970s.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Wall\n• Stasi\n• Welfare\n• Recognition\n• West German money",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the satellites borrowed so much from the West.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Goods\n• Machines\n• Cheap loans\n• Détente\n• Avoid reform",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The communist regimes of central Europe were more secure in 1980 than they had been in 1968.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: GDR, Hungary, Czechoslovakia quiet, Helsinki borders\n• Against: Poland, debt, Charter 77, Pope\n• Judgement: they looked more secure, but Poland showed that the calm was borrowed, like the money that paid for it",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the demands of the strikers at Gdańsk, August 1980 (adapted). \"Acceptance of free trade unions independent of the Communist Party. A guarantee of the right to strike. An improvement in the supply of food for the home market.\"\nSource B: From a statement by the Soviet news agency, September 1980 (adapted). \"Enemies of socialist Poland are at work, above all from abroad, in an attempt to push the country from the socialist path.\"\nSource C: From the memories of a crane driver, recorded in 1990. \"The gate was covered with flowers and a picture of the Pope. I was there for the meat. By the third night I was there for all of it.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the birth of Solidarity..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: original demands\n• Shows mixture of politics and food\n• Careful to avoid attack on Soviet alliance\n• B: outside pressure and fear\n• Denies real causes\n• C: vivid\n• Shows how aims grew\n• Memory shaped by later victory\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.6": {
+  "green": [
+   {
+    "q": "Outline two effects of martial law in Poland.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Arrests\n• Union banned\n• Deaths\n• Sanctions\n• Underground press",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two reasons why the East German regime collapsed.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Border\n• Marches\n• Gorbachev\n• Debt\n• Old leaders",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline two problems faced by the new democracies.",
+    "marks": 4,
+    "tier": "green",
+    "modelAnswer": "• Unemployment\n• Inflation\n• Crime\n• Old secret police\n• Pollution",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 4. This is a recall check: the real papers set essays."
+   },
+   {
+    "q": "Outline three countries that ended communist rule in 1989 and how each did so.",
+    "marks": 6,
+    "tier": "green",
+    "modelAnswer": "• Poland\n• Hungary\n• GDR\n• Czechoslovakia\n• Bulgaria\n• Romania",
+    "marks_scheme": "1 mark for identifying each one and 1 more for exact detail. Total 6. This is a recall check: the real papers set essays."
+   }
+  ],
+  "amber": [
+   {
+    "q": "Explain why Poland's leaders agreed to talk to Solidarity in 1989.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Strikes\n• Debt\n• Gorbachev\n• Church\n• Hope to share blame",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Berlin Wall opened on 9 November 1989.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Hungary\n• Leipzig\n• New travel rules\n• Press mistake\n• Guards without orders",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the change of power in Romania was violent.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Ceausescu's personal rule\n• Securitate\n• No opposition\n• Army",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the new governments wanted to join NATO and the European Union.",
+    "marks": 10,
+    "tier": "amber",
+    "modelAnswer": "• Security\n• Trade\n• Fear of Russia\n• Return to Europe",
+    "marks_scheme": "Level 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   }
+  ],
+  "red": [
+   {
+    "q": "\"The communist regimes of Eastern Europe collapsed in 1989 because the Soviet Union would no longer defend them.\" Assess the validity of this view.",
+    "marks": 25,
+    "tier": "red",
+    "modelAnswer": "• For: Sinatra Doctrine, no troops\n• Against: debt, Solidarity, marches, Hungary's reformers\n• Judgement: Soviet restraint opened the door, but people and their problems pushed the regimes through it",
+    "marks_scheme": "Level 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From words attributed to Gorbachev in East Berlin, October 1989 (adapted). \"Life punishes those who come too late.\"\nSource B: From a Stasi report on the Leipzig march of 9 October 1989 (adapted). \"About 70,000 persons took part. The shouts included, We are the people, and, No violence. The measures that had been prepared were not carried out.\"\nSource C: From the diary of a nurse in East Berlin, 9 November 1989. \"I had a night shift. At one o'clock half of the staff were gone, and a patient in slippers asked me the way to the West.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the events of 1989 in East Germany..",
+    "marks": 30,
+    "tier": "red",
+    "modelAnswer": "• A: famous but reworded by others\n• Shows pressure from Moscow\n• B: secret and exact\n• Shows fear and the choice not to shoot\n• C: immediate and personal\n• Shows surprise and joy\n• One hospital\n• Judge each",
+    "marks_scheme": "Level 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
  }
 };
 

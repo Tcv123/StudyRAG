@@ -1,0 +1,52 @@
+# The Gorbachev revolution and after, 1985-2000
+## green
+@history-edexcel-alevel/1E.5.green 1-3,5-8,10-18,20
+Who became acting President of Russia on 31 December 1999? | Vladimir Putin | Boris Yeltsin | Gennady Zyuganov | Yegor Gaidar
+Which region tried to break away from Russia and was invaded in December 1994? | Chechnya | Siberia | Crimea | Georgia
+What did Yeltsin order tanks to fire on in October 1993? | The parliament building | The Kremlin | The KGB headquarters | The Winter Palace
+## amber
+@history-edexcel-alevel/1E.5.amber 1-3,5-8,10-12,14,16-18,20
+What was "shock therapy" in 1992? | Prices were freed at once, and savings were wiped out by inflation | Prices were fixed for ten years, and all private shops were closed | The army was put in charge of hospitals, and doctors were dismissed | All of the state farms were given to the workers without any payment
+Who were the "oligarchs"? | Businessmen who bought state industries very cheaply and gained great power | Army officers who had tried to remove Gorbachev in August 1991 and failed | Communist members of parliament who had opposed every reform since 1985 | Leaders of the republics who had signed the new Union Treaty with Gorbachev
+How did Yeltsin win the election of 1996? | With help from rich businessmen and the television channels they owned | With help from the Communists, who had agreed not to put up a candidate | With help from the army, which closed the polling stations in the cities | With help from Gorbachev, who had given him his own large number of votes
+What happened to the Russian economy in August 1998? | The rouble collapsed, and the government could not pay its debts | The rouble doubled in value, and the government cut every tax | Oil prices rose sharply, and unemployment fell to almost nothing | State planning was restored, and all of the banks were closed
+Why was Putin popular when he became President in 2000? | He seemed young, firm and able to restore order after years of chaos | He had led the crowds against the coup of 1991 and saved Gorbachev | He had promised to bring back the USSR and the Communist Party's rule | He had ended the war in Chechnya by giving the region its independence
+## red
+@history-edexcel-alevel/1E.5.red 1,2,5-8,10
+How far had Russia become a democracy by 2000? | It had elections and a free press, but power lay with the President and the very rich | It had become a full democracy, and the President had to obey parliament in all things | It had returned to one-party rule, and elections had been banned since the year 1993 | It had become a monarchy, and the President had been chosen for the rest of his life
+How should Yeltsin's record be judged? | He helped to end communism, but left a weak state and great poverty | He saved communism, and left a strong state and widespread wealth | He opposed reform, and left the economy exactly as he had found it | He avoided conflict, and left office with the respect of most Russians
+What did Chernobyl show about the Soviet system? | Secrecy could cost lives, and this strengthened the case for openness | Secrecy could save lives, and this strengthened the case for censorship | Local officials were honest, and Moscow was the first to know the facts | Soviet science was the best in the world, and needed no reform at all
+## w-green
+O4 | aims of Gorbachev when he took power. | Speed up growth; Cut arms costs; Renew the party; Fight corruption; Keep socialism
+O4 | results of the August coup of 1991. | Yeltsin stronger; Party banned; Republics leave; Gorbachev weak
+O4 | problems in Russia under Yeltsin. | Inflation; Crime; Chechnya; Unpaid wages; Oligarchs; Health
+O6 | steps towards the end of the USSR between 1988 and 1991. | Party conference; Elections, 1989; Lithuania; Article 6; Yeltsin elected; Coup; Belovezha
+## w-amber
+P10 | Explain why Gorbachev introduced glasnost. | Support for reform; Corruption; Chernobyl; Trust; Critics in the party
+P10 | Explain why nationalism grew in the Soviet republics after 1985. | Glasnost; 1939 pact; Economy; Eastern Europe; Weak centre
+P10 | Explain why the coup of August 1991 failed. | Poor planning; Yeltsin; Crowds; Army divided; World opinion
+P10 | Explain why economic reform was so painful in the 1990s. | Shock; Savings lost; Closed factories; Corruption; Weak law
+## w-red
+E25 | Gorbachev was responsible for the collapse of the Soviet Union. | For: glasnost, half reforms, no force; Against: economy, nationalism, Yeltsin, coup; Judgement: the problems were old, but his choices decided when and how it ended
+V30 | the end of the Soviet Union. ~ From Gorbachev's resignation speech on television, 25 December 1991 (adapted). "The old system fell apart even before the new system began to work. Society has acquired freedom. This has been the most important achievement, even though we have not yet learned how to use it." ~ From the appeal of the coup leaders, 19 August 1991 (adapted). "Our Motherland is in mortal danger. The policy of reform has reached a dead end. The country has become ungovernable." ~ From the letter of a teacher in Kyiv to her cousin, 2 December 1991. "I voted yes. I was thinking of my grandfather and the famine, and also of the empty shops. Even your uncle voted yes, and he is Russian." | A: dignified self-defence; accurate on half-built reform; plays down errors; B: plotters' excuse, yet the crisis was real; C: private; joins history and economics; one voice, but over 90 per cent voted the same way; Judge each
+## practice
+O4 | reforms made under perestroika. | Enterprise law; Co-operatives; Joint ventures; Quality control
+O4 | results of the elections of 1989. | Real choice; Sakharov; Yeltsin; Televised debates; Officials beaten
+O4 | agreements made with the West between 1985 and 1991. | INF Treaty; Withdrawal from Afghanistan; Malta; START
+O4 | opponents that Gorbachev faced by 1990. | Hardliners; Yeltsin; Nationalists; Striking miners
+O6 | effects of glasnost. | Stalin's crimes; Chernobyl; Press; National groups; Party doubted; Environment
+O6 | events in Russia between 1992 and 2000. | Shock therapy; Clash of 1993; Constitution; Chechnya; Election of 1996; Crisis of 1998; Putin
+O6 | people who shaped the years 1985 to 2000. | Gorbachev; Yeltsin; Ligachev; Shevardnadze; Gaidar; Putin
+P10 | Explain why the anti-alcohol campaign harmed the state. | Lost tax; Home brewing; Anger; Sugar shortage
+P10 | Explain why the Soviet Union withdrew from Afghanistan. | Deaths; Cost; New thinking; No victory; Image
+P10 | Explain why Yeltsin clashed with parliament in 1993. | Economic pain; Who rules?; Old deputies; Constitution
+P10 | Explain why the Communist Party lost its grip on power by 1990. | Elections; Glasnost; Article 6; Splits; Republics
+E25 | Economic failure was the main reason for the collapse of the USSR. | For: shortages, oil, debts; Against: nationalism, politics, Yeltsin; Judgement
+E25 | Nationalism destroyed the Soviet Union. | For: Baltic states, Ukraine; Against: Russia's own role, weak centre; Judgement
+E25 | Glasnost did more damage to the Soviet system than perestroika. | Glasnost: legitimacy; Perestroika: shortages; Judgement
+E25 | Yeltsin did more harm than good to Russia. | For: poverty, Chechnya, oligarchs; Against: end of party rule, free press, elections; Judgement
+E25 | Gorbachev was more successful abroad than at home. | Abroad: INF, Europe; Home: economy, union; Judgement
+E25 | The August coup made the end of the USSR certain. | For: republics, party banned; Against: already failing, Union Treaty; Judgement
+E25 | Russia in 2000 had little to show for fifteen years of reform. | For: poverty, crime; Against: freedom, property, peace with West; Judgement
+V30 | perestroika and daily life. ~ From a book by Gorbachev, 1987 (adapted). "Perestroika is an urgent necessity. We want more socialism and, therefore, more democracy." ~ From a letter to a Soviet magazine, 1989. "In the war I had bread on a card. Now I am a pensioner and I have soap on a card. Kindly tell me what is being rebuilt." ~ From a speech by a miner on strike in Siberia, July 1989. "We came up from the shift, and there was no soap to wash with. That is how it began. Now we have eleven pages of demands." | A: shows hopes at the high point; written partly for Western readers; B: ordinary and angry; printed thanks to glasnost; C: shows how shortage became politics; workers against a workers' state; Judge each
+V30 | Russia in the 1990s. ~ From Yeltsin's farewell speech, 31 December 1999 (adapted). "I want to ask your forgiveness, because many of our hopes have not come true. What we thought would be easy turned out to be painfully difficult." ~ From a report by a foreign bank, 1997. "Privatisation is a remarkable success. Investors can be confident that the worst is over." ~ From the notebook of a doctor in a town in the Urals, winter 1998. "Paid this month in frying pans. Heart patients are getting younger. The men come in on Fridays, and by Monday some have died." | A: unusually frank, but a planned exit; admits failure without detail; B: interested in selling confidence; proved wrong in 1998; C: close detail of collapse in health; one town; fits national figures for falling life expectancy; Judge each

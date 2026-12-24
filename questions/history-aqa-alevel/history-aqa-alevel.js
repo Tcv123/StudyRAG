@@ -55993,6 +55993,3060 @@ const HISTORY_AQA_ALEVEL_QUESTIONS = {
     "answer": 0
    }
   ]
+ },
+ "2T.1": {
+  "name": "Crisis of Communism: De-Stalinisation, 1953–64",
+  "green": [
+   {
+    "q": "What was the Doctors' Plot of 1953?",
+    "options": [
+     "A plan by doctors to take Stalin to hospital",
+     "A real attempt to poison the Politburo",
+     "A false claim that doctors planned to kill leaders",
+     "A strike by doctors over low pay"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "When did Stalin die?",
+    "options": [
+     "May 1945",
+     "March 1953",
+     "January 1949",
+     "October 1956"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who gave the \"Secret Speech\" in 1956?",
+    "options": [
+     "Khrushchev",
+     "Malenkov",
+     "Beria",
+     "Bulganin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"de-Stalinisation\" mean?",
+    "options": [
+     "Moving Stalin's old officials to better posts",
+     "Building new statues of Stalin in each city",
+     "Making all children study Stalin's writings",
+     "Moving away from Stalin's methods and cult"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was arrested in June 1953 and later shot?",
+    "options": [
+     "Molotov",
+     "Malenkov",
+     "Beria",
+     "Zhukov"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Virgin Lands scheme?",
+    "options": [
+     "Giving farms in Ukraine back to the former owners",
+     "Ploughing unused land in Kazakhstan and Siberia",
+     "Planting forests along the borders of the USSR",
+     "Building new cities in the far north"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which crop was Khrushchev famous for promoting?",
+    "options": [
+     "Maize",
+     "Rice",
+     "Cotton",
+     "Barley"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became the first person in space in 1961?",
+    "options": [
+     "Neil Armstrong",
+     "Alexei Leonov",
+     "John Glenn",
+     "Yuri Gagarin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Thaw\"?",
+    "options": [
+     "The end of winter in the siege of Leningrad",
+     "A peace treaty with Germany signed in 1955",
+     "A time of looser cultural control after 1953",
+     "The melting of ice that opened new sea routes"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who took over as party leader when Khrushchev fell?",
+    "options": [
+     "Kosygin",
+     "Brezhnev",
+     "Suslov",
+     "Andropov"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year did Khrushchev fall from power?",
+    "options": [
+     "1964",
+     "1956",
+     "1961",
+     "1968"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which writer published \"One Day in the Life of Ivan Denisovich\"?",
+    "options": [
+     "Pasternak",
+     "Sholokhov",
+     "Akhmatova",
+     "Solzhenitsyn"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year was the Berlin Wall built?",
+    "options": [
+     "1948",
+     "1956",
+     "1961",
+     "1968"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Khrushchev demand in his Berlin Ultimatum of 1958?",
+    "options": [
+     "That East Germany join NATO",
+     "That Western troops leave Berlin",
+     "That Berlin become the capital of the USSR",
+     "That the USA remove its missiles from Italy"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Sputnik?",
+    "options": [
+     "The first satellite in space",
+     "A Soviet spy plane",
+     "A type of nuclear submarine",
+     "A US space programme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which body was the real centre of power in the USSR, renamed the Presidium in 1952?",
+    "options": [
+     "The Supreme Soviet",
+     "The Council of Ministers",
+     "The Red Army",
+     "The Politburo"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was head of the government after Stalin's death but lost the post in 1955?",
+    "options": [
+     "Vyacheslav Molotov",
+     "Lavrenti Beria",
+     "Georgy Malenkov",
+     "Nikolai Bulganin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the name of the system of labour camps?",
+    "options": [
+     "The Cheka",
+     "The Gulag",
+     "The Kolkhoz",
+     "The Comintern"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which communist country broke with the USSR by the early 1960s?",
+    "options": [
+     "China",
+     "Poland",
+     "Cuba",
+     "Bulgaria"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which island did the USSR place missiles in 1962?",
+    "options": [
+     "Cyprus",
+     "Taiwan",
+     "Jamaica",
+     "Cuba"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did the other leaders turn on Beria in 1953?",
+    "options": [
+     "They wanted him to lead the party in place of Stalin",
+     "They were angry that he had freed no prisoners at all",
+     "They feared that he would use the police to take power",
+     "They believed that he had started the war with Finland"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Khrushchev defeat Malenkov by 1955?",
+    "options": [
+     "He had him shot after a secret trial by the army",
+     "He used his control of the party to win support",
+     "He won a free election held across the USSR",
+     "He sent him to the USA as the new ambassador"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Secret Speech criticise?",
+    "options": [
+     "Stalin's cult and his crimes against the party",
+     "Lenin's decision to bring in the New Economic Policy",
+     "The way in which the war was won in 1945",
+     "Collectivisation and the Five-Year Plans as a whole"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the effect of the Secret Speech in Eastern Europe?",
+    "options": [
+     "It ended Soviet control over East Germany at once",
+     "It led all of the parties to support Khrushchev",
+     "It had no effect, as it was never heard of there",
+     "It helped to set off unrest in Poland and Hungary"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Anti-Party Group\" of 1957?",
+    "options": [
+     "Writers who wanted to end one-party rule",
+     "Generals who wanted a new war with the West",
+     "Senior leaders who tried to remove Khrushchev",
+     "Workers who went on strike in Novocherkassk"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the Virgin Lands scheme fade after early success?",
+    "options": [
+     "Peasants refused to leave the cities to work there",
+     "Soil erosion and poor planning cut the harvests",
+     "The land was given back to private owners in 1956",
+     "The USA stopped the sale of grain to the USSR"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What changed in housing under Khrushchev?",
+    "options": [
+     "Millions of small, cheap flats were built",
+     "Private builders took over from the state",
+     "All flats were sold to the people in them",
+     "House building stopped to pay for the space race"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What happened at Novocherkassk in 1962?",
+    "options": [
+     "Farmers took over the collective farms by force",
+     "Students began the first legal opposition party",
+     "Sailors mutinied and sank their own ship",
+     "Troops shot workers who protested over prices"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Khrushchev treat the Church?",
+    "options": [
+     "He gave it the right to run schools once more",
+     "He left it alone, as Stalin had done in the war",
+     "He closed thousands of churches in a new campaign",
+     "He made the Patriarch a member of the government"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the Gulag cut back after 1953?",
+    "options": [
+     "All prisoners had served their full terms",
+     "Risings and poor output made it a burden",
+     "The USA had made this a condition of trade",
+     "The camps had been destroyed in the war"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did splitting the party into farming and industrial sections in 1962 do?",
+    "options": [
+     "It angered the officials who had backed him",
+     "It doubled the output of the collective farms",
+     "It ended the power of the local secretaries",
+     "It won him new friends in the Politburo"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was Khrushchev removed in October 1964?",
+    "options": [
+     "He was too ill to work and had asked to be allowed to retire",
+     "He had lost a war with China over the border in Siberia",
+     "He had planned to end one-party rule and hold free elections",
+     "Colleagues blamed him for failed schemes and rash behaviour"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was \"peaceful coexistence\"?",
+    "options": [
+     "The idea that the two systems would join into one",
+     "The idea that China and the USSR should share power",
+     "The idea that the two systems could compete without war",
+     "The idea that all nuclear weapons should be destroyed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Khrushchev issue his Berlin Ultimatum in November 1958?",
+    "options": [
+     "He wanted to unite Germany under a freely elected government",
+     "He wanted to stop people leaving and to push the West out",
+     "He wanted to swap West Berlin for land in Poland",
+     "He wanted to test a new missile near the border"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Kennedy accept the Berlin Wall?",
+    "options": [
+     "It lowered the risk of war over the city",
+     "He had asked Khrushchev to build it for him",
+     "It cut off West Berlin from its supplies",
+     "He believed that it would fall within a year"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did Khrushchev set up regional economic councils in 1957?",
+    "options": [
+     "To give control of industry to the army during the war with Hungary",
+     "To let foreign companies invest in the richest parts of the country",
+     "To return the economy to the methods of the first Five-Year Plan",
+     "To move decisions closer to the factories and weaken Moscow's ministries"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the aim of the Seven-Year Plan of 1959?",
+    "options": [
+     "More private farms and fewer tractors",
+     "An end to all spending on space and arms",
+     "More consumer goods, chemicals and housing",
+     "The closing of old mines and steelworks"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did relations between the USSR and China break down?",
+    "options": [
+     "China admired the attack on Stalin and thought that Khrushchev was too hard on the West",
+     "China disliked the attack on Stalin and thought that Khrushchev was weak towards the West",
+     "China wished to join NATO and thought that Khrushchev would try to prevent it by force",
+     "China had given up communism and thought that Khrushchev should do the same in Russia"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Cuban crisis damage Khrushchev at home?",
+    "options": [
+     "He seemed to have taken a reckless risk and then backed down",
+     "He seemed to have won a victory and then given it to China",
+     "He had kept the crisis secret, even from the American leaders",
+     "He had refused to talk to Kennedy, and a war had then begun"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the \"Thaw\" affect writers?",
+    "options": [
+     "All censorship was ended, and writers could attack the party as they liked",
+     "Every writer was put in a camp, and no new books came out for ten years",
+     "Writers could travel freely, but nothing by them could be printed at home",
+     "Some truths about the past could be printed, but limits stayed in place"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Which best describes Stalin's legacy in 1953?",
+    "options": [
+     "A weak state that had lost its place in the world",
+     "A democracy with a strong consumer economy",
+     "A superpower built at a terrible human cost",
+     "A poor farming country with little industry"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best describes de-Stalinisation?",
+    "options": [
+     "A full break that ended the leading role of the Communist Party",
+     "A real change in methods inside an unchanged one-party system",
+     "A change of words alone, as mass terror went on as before",
+     "A return to Lenin's NEP, with private farms and factories"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which is the best evidence of real change after 1953?",
+    "options": [
+     "Leaders who lost power were dismissed and not shot",
+     "The party still controlled all of the newspapers",
+     "Troops were used against workers in 1962",
+     "Boris Pasternak could not collect his Nobel Prize"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which is the best judgement on Khrushchev's farming policy?",
+    "options": [
+     "It failed from the start, as output fell in every year after 1953",
+     "It solved the food problem, so the USSR became a major exporter",
+     "It made no difference, as he left farming to local officials",
+     "Output rose at first, but the USSR still had to buy grain abroad"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Secret Speech attack Stalin but not the system?",
+    "options": [
+     "Khrushchev did not know about collectivisation or famine",
+     "Stalin's supporters had written the speech for him",
+     "Khrushchev and others had shared in it and relied on it",
+     "The system had already been abolished before 1956"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Khrushchev's own style help to cause his fall?",
+    "options": [
+     "He refused to make any decision without a vote by the people",
+     "He made changes quickly without the support of his colleagues",
+     "He stayed out of public view, so that he had no supporters",
+     "He relied on terror, so that his colleagues feared for their lives"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which statement about living standards by 1964 is best supported?",
+    "options": [
+     "Better than in 1953, but well below the promises made",
+     "Worse than in 1953, as housing and wages had both fallen",
+     "Equal to those of the USA, as Khrushchev had promised",
+     "Unchanged since 1953, as all money had gone on arms"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Was Khrushchev a sincere reformer?",
+    "options": [
+     "He believed in capitalism, and he used reform to prepare the end of the party's rule",
+     "He had no beliefs of any kind, and each reform had been forced on him by the army",
+     "He wanted to restore Stalin's methods, and he used reform to hide this from the West",
+     "He believed in a fairer communism, but also used reform as a weapon against rivals"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How successful was Khrushchev's foreign policy?",
+    "options": [
+     "It ended the Cold War, but it left the Soviet Union without any nuclear weapons",
+     "It failed in every way, as no Soviet leader had been willing to visit the West",
+     "It raised Soviet prestige in space, but Berlin, Cuba and China showed its limits",
+     "It united the communist world, but it lost the support of the countries of Europe"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best explains why Khrushchev won the struggle for power?",
+    "options": [
+     "He had been named as heir in Stalin's will and in the constitution",
+     "He controlled party posts and was underestimated by his rivals",
+     "He led the secret police and arrested all of the other leaders",
+     "He was elected by the people in the first free vote since 1917"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2T.2": {
+  "name": "Crisis of Communism: Years of Stagnation, 1964–85",
+  "green": [
+   {
+    "q": "Who took over as party leader when Khrushchev fell?",
+    "options": [
+     "Kosygin",
+     "Suslov",
+     "Andropov",
+     "Brezhnev"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the nomenklatura?",
+    "options": [
+     "A secret prison for officials who had broken party rules",
+     "A newspaper that printed the decisions of the government",
+     "A list of important posts filled with the party's approval",
+     "A group of nobles who had advised the last three Tsars"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led the USSR from 1982 to 1984, after running the KGB?",
+    "options": [
+     "Konstantin Chernenko",
+     "Yuri Andropov",
+     "Alexei Kosygin",
+     "Mikhail Suslov"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which old and sick leader ruled the USSR from 1984 to March 1985?",
+    "options": [
+     "Konstantin Chernenko",
+     "Yuri Andropov",
+     "Nikita Khrushchev",
+     "Georgy Malenkov"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"stagnation\" mean when it describes the Brezhnev years?",
+    "options": [
+     "A time of sudden reform",
+     "A return to mass terror",
+     "A period of civil war",
+     "A lack of growth or change"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who tried in 1965 to give factory managers more freedom and to measure profit?",
+    "options": [
+     "Yuri Andropov",
+     "Georgy Malenkov",
+     "Alexei Kosygin",
+     "Trofim Lysenko"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which export brought the USSR large sums of money in the 1970s?",
+    "options": [
+     "Grain",
+     "Oil",
+     "Cars",
+     "Cotton shirts"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the USSR have to buy abroad from the 1970s?",
+    "options": [
+     "Grain",
+     "Oil",
+     "Coal",
+     "Tanks"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does détente mean?",
+    "options": [
+     "A naval attack",
+     "A secret alliance",
+     "A race to build weapons",
+     "A relaxing of tension"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year were the Helsinki Accords signed?",
+    "options": [
+     "1968",
+     "1980",
+     "1975",
+     "1989"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which country did the USSR invade in December 1979?",
+    "options": [
+     "Poland",
+     "Afghanistan",
+     "Iran",
+     "Hungary"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Ronald Reagan call the USSR in 1983?",
+    "options": [
+     "An \"evil empire\"",
+     "A \"sleeping giant\"",
+     "A \"paper tiger\"",
+     "An \"honest partner\""
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the nickname of the Strategic Defense Initiative (SDI)?",
+    "options": [
+     "Moon Shot",
+     "Iron Curtain",
+     "Sky Shield",
+     "Star Wars"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who followed Brezhnev as Soviet leader in 1982?",
+    "options": [
+     "Mikhail Gorbachev",
+     "Konstantin Chernenko",
+     "Yuri Andropov",
+     "Alexei Kosygin"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Soviet scientist became a leading campaigner for human rights?",
+    "options": [
+     "Trofim Lysenko",
+     "Andrei Sakharov",
+     "Yuri Gagarin",
+     "Igor Kurchatov"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which writer was thrown out of the USSR in 1974?",
+    "options": [
+     "Alexander Solzhenitsyn",
+     "Boris Pasternak",
+     "Maxim Gorky",
+     "Mikhail Sholokhov"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was \"samizdat\"?",
+    "options": [
+     "A shop where party leaders could buy goods from abroad",
+     "A type of private farm that had been allowed since 1965",
+     "A police unit that listened to phone calls from the West",
+     "Banned writing copied by hand or typewriter and passed around"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became head of the KGB in 1967?",
+    "options": [
+     "Alexei Kosygin",
+     "Mikhail Suslov",
+     "Yuri Andropov",
+     "Andrei Gromyko"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What were dissidents?",
+    "options": [
+     "People who had been sent to work on new land",
+     "People who openly disagreed with the system",
+     "People who held leading posts in the party",
+     "People who had come from other communist countries"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was the Soviet foreign minister from 1957 to 1985?",
+    "options": [
+     "Andrei Gromyko",
+     "Vyacheslav Molotov",
+     "Eduard Shevardnadze",
+     "Leonid Brezhnev"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was \"stability of cadres\" under Brezhnev?",
+    "options": [
+     "Officials had to change their jobs every three years",
+     "Officials were chosen each year by a vote of the workers",
+     "Officials were tested each year on Marxist ideas",
+     "Officials could keep their posts for life if they were loyal"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was a result of \"stability of cadres\"?",
+    "options": [
+     "A young leadership full of new ideas",
+     "A wave of show trials of party leaders",
+     "An ageing leadership and more corruption",
+     "A great cut in the number of officials"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was the leadership shared after Khrushchev fell in 1964?",
+    "options": [
+     "Brezhnev led the army and Beria led the police",
+     "Brezhnev led the party and Kosygin led the government",
+     "Kosygin led the party and Andropov led the army",
+     "Khrushchev kept the government and Malenkov the party"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Constitution of 1977 say about the Communist Party?",
+    "options": [
+     "It was the \"leading and guiding force\" of society",
+     "It could be voted out at the next free election",
+     "It had to share its power with the trade unions",
+     "It would be closed when communism was reached"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Andropov try to do in 1982 to 1984?",
+    "options": [
+     "Bring in free elections and allow other parties to form",
+     "Return all collective farms to private owners",
+     "End the war in Afghanistan and leave Eastern Europe",
+     "Fight corruption, drunkenness and poor discipline at work"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the average age of the Politburo by the early 1980s?",
+    "options": [
+     "About 40",
+     "About 50",
+     "About 70",
+     "About 30"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What limited Kosygin's reforms after 1965?",
+    "options": [
+     "Workers refused higher wages, and strikes closed most of the factories",
+     "Officials resisted them, and unrest in 1968 made leaders fear change",
+     "The army took over his ministry and ended all of the new factories",
+     "They worked so well that there was no need to continue with them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did military spending affect the Soviet economy by the 1980s?",
+    "options": [
+     "It used up perhaps 15 per cent or more of output and the best engineers",
+     "It created most of the consumer goods that people wanted to buy",
+     "It was so small that the army could not control Eastern Europe",
+     "It fell each year, which left more money for farms and housing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did farming stay weak under Brezhnev in spite of heavy spending?",
+    "options": [
+     "Too little land and too few workers in the villages",
+     "A ban on the use of tractors and chemical fertiliser",
+     "The return of all farms to private owners after 1965",
+     "Poor roads, waste and few rewards for collective farm workers"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What part did private plots play in the 1970s?",
+    "options": [
+     "They were about half of the land but gave almost no food to the towns",
+     "They had been banned since 1930 and gave no food of any kind",
+     "They were about 3 per cent of the land but gave about a quarter of farm output",
+     "They were owned by foreign companies and grew only cotton"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What happened to economic growth between the 1950s and the early 1980s?",
+    "options": [
+     "It rose from about 2 per cent a year to more than 10 per cent",
+     "It slowed from about 6 per cent a year to 2 per cent or less",
+     "It stayed at about 6 per cent a year in each of the three decades",
+     "It fell at once in 1953 and never recovered under Khrushchev"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Soviet Union gain at Helsinki in 1975?",
+    "options": [
+     "Acceptance of the borders of Europe drawn after 1945",
+     "A promise that NATO would be closed within ten years",
+     "The right to keep all of its missiles in Cuba",
+     "A large loan from the United States to buy grain"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did dissidents in Eastern Europe use the Helsinki Accords?",
+    "options": [
+     "They used them to win seats in the Soviet parliament",
+     "They used them to move freely to live in the West",
+     "They asked NATO to send troops to protect them",
+     "They set up groups to check if rights were being respected"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the USSR invade Afghanistan?",
+    "options": [
+     "To reach the oil fields of the Middle East quickly",
+     "To answer an attack on Soviet land by Pakistan",
+     "To save a weak communist government on its border",
+     "To stop a Chinese army that had crossed the border"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was the war in Afghanistan so hard for the USSR?",
+    "options": [
+     "The Afghan army was larger and better trained than its own",
+     "Fighters knew the mountains and had weapons from the USA",
+     "NATO troops had landed in the country to help the rebels",
+     "Soviet troops were not allowed to use their aircraft"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did SDI worry Soviet leaders?",
+    "options": [
+     "It could upset the nuclear balance and cost too much to match",
+     "It had already destroyed several Soviet satellites in space",
+     "It broke a treaty that had banned all work in space",
+     "It would allow China to attack without any warning"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What problems did the USSR have by 1982?",
+    "options": [
+     "Civil war, a lack of oil and a communist revolt",
+     "A growing population and too many consumer goods",
+     "An invasion by China and the loss of East Germany",
+     "A slow economy, old leaders and a costly war"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did the KGB deal with dissidents?",
+    "options": [
+     "By mass shootings, after public trials in each of the main cities",
+     "By offering them posts in the party in return for their silence",
+     "By sacking, exile, prison, or putting them in mental hospitals",
+     "By sending every one of them to live in the United States"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did people speak of a \"little deal\" under Brezhnev?",
+    "options": [
+     "The state gave free elections, and people had to work longer hours in return",
+     "The state gave steady jobs and overlooked small crimes, and people kept quiet",
+     "The state gave land to all families, and people had to join the army in return",
+     "The state gave high wages, and people had to inform the police about their friends"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did national feeling grow in some republics?",
+    "options": [
+     "People resented Russian officials, language policies and control from Moscow",
+     "People resented the freedom that Moscow had given them to run their own affairs",
+     "People wished to be ruled by Russians, but Moscow had refused to send any",
+     "People had been promised independence by Brezhnev, and he then changed his mind"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "Which best compares power under Stalin and under Brezhnev?",
+    "options": [
+     "Stalin shared power with the Politburo; Brezhnev ruled wholly alone",
+     "Both of them faced free elections for the post of leader of the party",
+     "Brezhnev used mass terror more often than Stalin had used it",
+     "Stalin ruled over the party through fear; Brezhnev ruled with its consent"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which best explains why the one-party state lasted so long?",
+    "options": [
+     "It allowed people to choose another party when they were unhappy",
+     "It never changed its leaders or any of its policies after 1917",
+     "It joined control of jobs and news with force and some real benefits",
+     "It was supported throughout by the armies of foreign powers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did government change between 1953 and 1985?",
+    "options": [
+     "The party lost its monopoly, but the use of mass terror returned",
+     "Mass terror ended, but the party kept its monopoly of power",
+     "Everything changed, as the republics became independent states",
+     "Nothing changed, as millions were still sent to the Gulag each year"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best explains the slowdown after 1964?",
+    "options": [
+     "The planned system was good at building heavy industry but poor at using new ideas",
+     "The country had run out of coal, oil, iron and people by the middle of the 1960s",
+     "The leaders had given up planning and left everything to the free market",
+     "Workers had gone on strike in every large city for most of the 1970s"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did oil affect the need for reform in the 1970s?",
+    "options": [
+     "High oil prices forced leaders to bring in a market economy",
+     "Low oil prices ruined the economy as early as the year 1970",
+     "Oil had no effect, as it was sold only inside the USSR",
+     "High oil prices hid problems and let leaders put off change"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How far was Afghanistan the cause of the \"Second Cold War\"?",
+    "options": [
+     "It was the only cause, as relations had been excellent before",
+     "It had no effect, as the USA had approved of the invasion",
+     "It confirmed a decline in trust that had begun years before",
+     "It mattered less than the fall of Saigon four years earlier"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best describes Soviet foreign policy under Brezhnev?",
+    "options": [
+     "Giving up influence abroad in order to raise living standards",
+     "Seeking equal status with the USA while helping allies abroad",
+     "Preparing for a sudden attack on the United States in 1980",
+     "Following China's lead in all matters to do with the Third World"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which was the more serious Soviet problem by 1985?",
+    "options": [
+     "An economy that could not pay for both arms and better lives",
+     "A lack of soldiers, as the birth rate had fallen to zero",
+     "A shortage of oil, as its fields had been lost to Iran",
+     "A war with China that had spread across Siberia"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Is \"stagnation\" a fair word for the years 1964 to 1985?",
+    "options": [
+     "Growth sped up every year, but most people lived far worse than under Stalin",
+     "Nothing changed at all, as there were no new policies and no new products",
+     "Only culture stood still, as the economy had grown faster than in the West",
+     "Growth slowed badly after the early 1970s, but most people lived better than before"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why were the dissidents important although they were so few?",
+    "options": [
+     "They controlled most of the newspapers, and so everybody knew their views",
+     "They had the support of the army, and they could have seized power at any time",
+     "They exposed the gap between Soviet promises and reality, at home and abroad",
+     "They persuaded Brezhnev to hold free elections and to end the rule of the party"
+    ],
+    "answer": 2
+   }
+  ]
+ },
+ "2T.3": {
+  "name": "Crisis of Communism: The Gorbachev Revolution, 1985–2000",
+  "green": [
+   {
+    "q": "Who became leader of the USSR in 1985?",
+    "options": [
+     "Mikhail Gorbachev",
+     "Leonid Brezhnev",
+     "Yuri Andropov",
+     "Boris Yeltsin"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does \"glasnost\" mean?",
+    "options": [
+     "Restructuring",
+     "Victory",
+     "Defence",
+     "Openness"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What does \"perestroika\" mean?",
+    "options": [
+     "Openness",
+     "Peace",
+     "Restructuring",
+     "Loyalty"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did the Soviet Union come to an end?",
+    "options": [
+     "1989",
+     "1991",
+     "1985",
+     "1993"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became the most powerful politician in Russia after the coup of 1991?",
+    "options": [
+     "Boris Yeltsin",
+     "Erich Honecker",
+     "Lech Walesa",
+     "Leonid Brezhnev"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which nuclear accident in April 1986 shook the USSR?",
+    "options": [
+     "Three Mile Island",
+     "Windscale",
+     "Fukushima",
+     "Chernobyl"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When did the last Soviet troops leave Afghanistan?",
+    "options": [
+     "December 1979",
+     "March 1985",
+     "February 1989",
+     "August 1991"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Baltic state declared independence first, in March 1990?",
+    "options": [
+     "Latvia",
+     "Lithuania",
+     "Estonia",
+     "Finland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What happened in Moscow in August 1991?",
+    "options": [
+     "Hard-line communists tried and failed to take power",
+     "Gorbachev won the first free election for President",
+     "Soviet tanks crushed a rising by students and workers",
+     "The Berlin Wall was formally taken down by both sides"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "On which date did Gorbachev resign as Soviet President?",
+    "options": [
+     "9 November 1989",
+     "19 August 1991",
+     "3 October 1990",
+     "25 December 1991"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the policy of \"uskoreniye\", announced in 1985?",
+    "options": [
+     "Ending the use of nuclear power",
+     "Giving land back to the peasants",
+     "Speeding up economic growth",
+     "Closing the Communist Party"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Gorbachev's campaign of 1985 try to cut?",
+    "options": [
+     "The number of schools",
+     "The drinking of alcohol",
+     "The size of families",
+     "The use of cars"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was democratisation?",
+    "options": [
+     "Letting voters choose between candidates",
+     "Giving the army control of elections",
+     "Making the party the only legal group",
+     "Moving the capital from Moscow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the new parliament elected in March 1989 called?",
+    "options": [
+     "The Constituent Assembly",
+     "The State Duma",
+     "The Council of Ministers",
+     "The Congress of People's Deputies"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What did Article 6 of the constitution protect until March 1990?",
+    "options": [
+     "The right of republics to have their own army",
+     "The freedom of the press and the Church",
+     "The Communist Party's monopoly of power",
+     "The private ownership of factories"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "To which post was Yeltsin elected by popular vote in June 1991?",
+    "options": [
+     "President of the USSR",
+     "President of Russia",
+     "General Secretary of the Party",
+     "Mayor of Leningrad"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which law of 1988 let people set up small private businesses?",
+    "options": [
+     "The Law on Cooperatives",
+     "The Law of Spikelets",
+     "The Decree on Land",
+     "The Law on the Press"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who became acting President of Russia on 31 December 1999?",
+    "options": [
+     "Boris Yeltsin",
+     "Gennady Zyuganov",
+     "Yegor Gaidar",
+     "Vladimir Putin"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which region tried to break away from Russia and was invaded in December 1994?",
+    "options": [
+     "Siberia",
+     "Crimea",
+     "Chechnya",
+     "Georgia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Yeltsin order tanks to fire on in October 1993?",
+    "options": [
+     "The Kremlin",
+     "The parliament building",
+     "The KGB headquarters",
+     "The Winter Palace"
+    ],
+    "answer": 1
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why did Gorbachev want better relations with the West?",
+    "options": [
+     "The USSR could not afford the arms race and reform together",
+     "The USSR had been defeated in a war with NATO in Europe",
+     "He wanted to join NATO and end the communist system",
+     "He had been ordered to by the older leaders of the party"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did glasnost weaken communist rule?",
+    "options": [
+     "People were given shares in the largest state factories",
+     "People were made to attend more party meetings each week",
+     "People lost the right to read any newspapers from abroad",
+     "People could speak about past crimes and present failures"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did perestroika fail to improve the economy?",
+    "options": [
+     "It returned all farms and factories to state control at once",
+     "It was stopped by the USA through a ban on all trade",
+     "It broke up the old system without building a working market",
+     "It made goods so cheap that shops could not stay open"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the republics of the USSR want independence?",
+    "options": [
+     "A wish to return to the policies of Stalin and Brezhnev",
+     "National feeling, economic failure and freedom to speak",
+     "An order from the United Nations to leave the USSR",
+     "A plan by the USA to buy land from each of them"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the failed coup of August 1991 do?",
+    "options": [
+     "It destroyed the authority of the party and of Gorbachev",
+     "It restored the power of the party for several more years",
+     "It led to a war between Russia and the United States",
+     "It made Gorbachev more popular than he had ever been"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What role did Yeltsin play in August 1991?",
+    "options": [
+     "He planned the coup and led the tanks into Moscow",
+     "He fled to the USA and asked for help from Bush",
+     "He defended Gorbachev's plan for a stronger party",
+     "He led resistance to the coup from outside the parliament"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What replaced the USSR in December 1991?",
+    "options": [
+     "The Russian Empire",
+     "The European Union",
+     "The Commonwealth of Independent States",
+     "The Warsaw Pact"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did the campaign against alcohol cause economic problems?",
+    "options": [
+     "Factories closed because their workers had gone home to brew beer",
+     "The state lost a large part of its tax income, and home brewing spread",
+     "Farmers stopped growing grain, and the whole country went hungry",
+     "Foreign companies refused to trade with a country that banned wine"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the Law on State Enterprise of 1987 disappoint?",
+    "options": [
+     "Managers gained some freedom, but prices and supplies were still controlled",
+     "Managers were given full control and moved their factories out of the USSR",
+     "Workers voted to close most factories as soon as the law had been passed",
+     "It applied only to farms and did nothing at all for industry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the \"500 Days\" plan of 1990?",
+    "options": [
+     "A plan to bring the army home from Eastern Europe within 500 days",
+     "A plan to build 500 new towns in Siberia for people without homes",
+     "A plan to return to the methods of the first Five-Year Plan",
+     "A plan for a quick move to a market economy, which Gorbachev dropped"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did conflict break out between Armenia and Azerbaijan from 1988?",
+    "options": [
+     "Both wanted to control the port of Vladivostok",
+     "Both wished to join NATO before the other did",
+     "Both claimed the region of Nagorno-Karabakh",
+     "Both wanted to have the capital of the USSR"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the new Union Treaty of 1991 meant to do?",
+    "options": [
+     "Join the USSR and Eastern Europe in a single state",
+     "Give the republics far more power in a looser union",
+     "Take away all the powers of the parliaments of the republics",
+     "Bring the Baltic states back under the control of the army"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the leaders of the August coup act when they did?",
+    "options": [
+     "The new Union Treaty was about to be signed",
+     "Gorbachev had just died while on holiday in Crimea",
+     "Yeltsin had asked the army to take over the government",
+     "The United States had started to invade the Baltic states"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was decided at Belovezha in December 1991?",
+    "options": [
+     "The leaders of all fifteen republics voted to keep the USSR as it was",
+     "Gorbachev and Yeltsin agreed to share the post of President",
+     "The army agreed to return power to the Communist Party",
+     "The leaders of Russia, Ukraine and Belarus declared the USSR at an end"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Yeltsin able to challenge Gorbachev?",
+    "options": [
+     "He controlled the KGB and had secret files on all members of the Politburo",
+     "He had the support of the hard-line communists who opposed all reform",
+     "He had been chosen by the voters, and Gorbachev had never faced them",
+     "He had been named as the next leader by Andropov before his death"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was \"shock therapy\" in 1992?",
+    "options": [
+     "Prices were fixed for ten years, and all private shops were closed",
+     "Prices were freed at once, and savings were wiped out by inflation",
+     "The army was put in charge of hospitals, and doctors were dismissed",
+     "All of the state farms were given to the workers without any payment"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who were the \"oligarchs\"?",
+    "options": [
+     "Businessmen who bought state industries very cheaply and gained great power",
+     "Army officers who had tried to remove Gorbachev in August 1991 and failed",
+     "Communist members of parliament who had opposed every reform since 1985",
+     "Leaders of the republics who had signed the new Union Treaty with Gorbachev"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Yeltsin win the election of 1996?",
+    "options": [
+     "With help from the Communists, who had agreed not to put up a candidate",
+     "With help from the army, which closed the polling stations in the cities",
+     "With help from Gorbachev, who had given him his own large number of votes",
+     "With help from rich businessmen and the television channels they owned"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What happened to the Russian economy in August 1998?",
+    "options": [
+     "The rouble doubled in value, and the government cut every tax",
+     "Oil prices rose sharply, and unemployment fell to almost nothing",
+     "The rouble collapsed, and the government could not pay its debts",
+     "State planning was restored, and all of the banks were closed"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why was Putin popular when he became President in 2000?",
+    "options": [
+     "He had led the crowds against the coup of 1991 and saved Gorbachev",
+     "He seemed young, firm and able to restore order after years of chaos",
+     "He had promised to bring back the USSR and the Communist Party's rule",
+     "He had ended the war in Chechnya by giving the region its independence"
+    ],
+    "answer": 1
+   }
+  ],
+  "red": [
+   {
+    "q": "Why did reform in the USSR lead to its collapse?",
+    "options": [
+     "It weakened the party and fear, which had held the state together",
+     "It made the economy grow so fast that prices could not keep up",
+     "It gave too much power to the army, which then took control",
+     "It led to an attack by NATO on the Soviet Union's borders"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How far did Gorbachev achieve his aims?",
+    "options": [
+     "He achieved all of them, as the USSR became richer and stronger",
+     "He achieved none, as relations with the West became worse",
+     "He wanted to break up the USSR, and he succeeded in it",
+     "He ended the Cold War but lost the reformed USSR he wanted"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What is the strongest argument that economic weakness was the main cause?",
+    "options": [
+     "The economy had collapsed in 1964 and had never produced any goods since then",
+     "The economy was growing faster than that of the USA until the coup of 1991",
+     "Slow growth and arms costs made reform necessary and left no margin for error",
+     "The republics had been richer than Russia and were angry at having to buy oil"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What is the strongest argument that Gorbachev was responsible?",
+    "options": [
+     "He had wished from the start to end communism and to break up the country",
+     "The system was weak but stable in 1985, and his reforms broke its supports",
+     "He refused to make any changes at all, so people rose up to remove him",
+     "He ordered the army to destroy the Communist Party in August 1991"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What is the strongest argument for the importance of nationalism?",
+    "options": [
+     "The USSR ended when republics, above all Russia and Ukraine, chose to leave",
+     "The USSR ended when it lost a war against the armies of its own republics",
+     "The USSR ended because Russians had been a small minority of its people",
+     "The USSR ended because all republics had been promised independence in 1945"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Yeltsin help to bring about the end of the USSR?",
+    "options": [
+     "He led the hard-line coup of August 1991 and had Gorbachev put on trial for treason",
+     "He persuaded the Baltic states to stay, which made the other republics leave",
+     "He asked the United Nations to divide the USSR into fifteen equal parts",
+     "He built up Russia's own power against the centre and signed the deal of December 1991"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Two historians disagree about whether the USSR was \"doomed\" by 1985. What is the key point to test?",
+    "options": [
+     "Whether it had won or lost the Second World War more than forty years before",
+     "Whether Gorbachev was liked more in the West than he was at home in Russia",
+     "Whether its problems made collapse certain, or only made change necessary",
+     "Whether the word \"doomed\" was used by people who lived at that time"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far had Russia become a democracy by 2000?",
+    "options": [
+     "It had become a full democracy, and the President had to obey parliament in all things",
+     "It had elections and a free press, but power lay with the President and the very rich",
+     "It had returned to one-party rule, and elections had been banned since the year 1993",
+     "It had become a monarchy, and the President had been chosen for the rest of his life"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should Yeltsin's record be judged?",
+    "options": [
+     "He helped to end communism, but left a weak state and great poverty",
+     "He saved communism, and left a strong state and widespread wealth",
+     "He opposed reform, and left the economy exactly as he had found it",
+     "He avoided conflict, and left office with the respect of most Russians"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did Chernobyl show about the Soviet system?",
+    "options": [
+     "Secrecy could save lives, and this strengthened the case for censorship",
+     "Local officials were honest, and Moscow was the first to know the facts",
+     "Soviet science was the best in the world, and needed no reform at all",
+     "Secrecy could cost lives, and this strengthened the case for openness"
+    ],
+    "answer": 3
+   }
+  ]
+ },
+ "2T.4": {
+  "name": "Crisis of Communism: Soviet Satellites, 1953–68",
+  "green": [
+   {
+    "q": "What was a satellite state?",
+    "options": [
+     "A country with a space programme",
+     "A country under Soviet influence",
+     "A member of NATO in Europe",
+     "An island used as a US base"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was Comecon, set up in 1949?",
+    "options": [
+     "An economic group for the Soviet bloc",
+     "A military alliance led by the USA",
+     "A spy network in Western Europe",
+     "A United Nations aid programme"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Warsaw Pact?",
+    "options": [
+     "A peace treaty between Poland and West Germany",
+     "A trade agreement between the USSR and the USA",
+     "A promise to remove all weapons from Germany",
+     "A military alliance of the USSR and its satellites"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "In which year was the Hungarian Uprising?",
+    "options": [
+     "1953",
+     "1961",
+     "1956",
+     "1968"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was the reforming leader of Hungary in 1956?",
+    "options": [
+     "János Kádár",
+     "Imre Nagy",
+     "Alexander Dubcek",
+     "Tito"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which year was the Berlin Wall built?",
+    "options": [
+     "1961",
+     "1948",
+     "1956",
+     "1968"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which leader of East Germany asked for the Berlin border to be closed?",
+    "options": [
+     "Erich Honecker",
+     "Konrad Adenauer",
+     "Egon Krenz",
+     "Walter Ulbricht"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who became leader of Czechoslovakia in January 1968?",
+    "options": [
+     "Imre Nagy",
+     "János Kádár",
+     "Alexander Dubcek",
+     "Walter Ulbricht"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the Prague Spring?",
+    "options": [
+     "A music festival in Prague held each year",
+     "A time of reforms in Czechoslovakia in 1968",
+     "A Soviet attack on Prague in spring 1948",
+     "A treaty signed in Prague by NATO members"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Dubcek call his reforms?",
+    "options": [
+     "Socialism with a human face",
+     "Peaceful coexistence",
+     "The Great Leap Forward",
+     "Mutually assured destruction"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When did Warsaw Pact troops invade Czechoslovakia?",
+    "options": [
+     "November 1956",
+     "August 1961",
+     "May 1972",
+     "August 1968"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Brezhnev Doctrine?",
+    "options": [
+     "The USSR would leave Europe if the USA left first",
+     "The USSR would share its weapons with every country in Asia",
+     "The USSR would act if communism was in danger in any satellite",
+     "The USSR would never again use tanks against its allies"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which Polish leader kept his post in 1956 by promising to stay loyal to Moscow?",
+    "options": [
+     "Nagy",
+     "Gomulka",
+     "Dubcek",
+     "Jaruzelski"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who was put in charge of Hungary after the rising of 1956?",
+    "options": [
+     "János Kádár",
+     "Imre Nagy",
+     "Mátyás Rákosi",
+     "Lech Walesa"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Stasi?",
+    "options": [
+     "The state airline of Czechoslovakia",
+     "The youth movement of Hungary",
+     "The trade union council of Poland",
+     "The secret police of East Germany"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which hard-line leader ruled Hungary until 1956?",
+    "options": [
+     "Imre Nagy",
+     "János Kádár",
+     "Mátyás Rákosi",
+     "Antonín Novotný"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which Polish city did workers rise in June 1956?",
+    "options": [
+     "Gdańsk",
+     "Poznań",
+     "Kraków",
+     "Lublin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Polish cardinal was held under arrest from 1953 to 1956?",
+    "options": [
+     "Stefan Wyszyński",
+     "Karol Wojtyła",
+     "József Mindszenty",
+     "Josef Beran"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which hard-line leader did Dubcek replace in 1968?",
+    "options": [
+     "Klement Gottwald",
+     "Gustáv Husák",
+     "Walter Ulbricht",
+     "Antonín Novotný"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which student set fire to himself in Prague in January 1969?",
+    "options": [
+     "Václav Havel",
+     "Milan Kundera",
+     "Jan Palach",
+     "Imre Nagy"
+    ],
+    "answer": 2
+   }
+  ],
+  "amber": [
+   {
+    "q": "How did the Soviet Union take control in Eastern Europe?",
+    "options": [
+     "Communists won free elections in every country with large majorities",
+     "Communists joined coalitions and then removed their rivals step by step",
+     "The Red Army removed all governments on one day in the spring of 1945",
+     "The United Nations gave it the right to rule for a period of ten years"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How were Stalin's trials of communist leaders in Eastern Europe used after 1948?",
+    "options": [
+     "To remove anyone who might follow Tito's example",
+     "To punish officers who had fought for the Germans",
+     "To please voters before free elections were held",
+     "To show the West that the Red Army would leave"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the East German rising of June 1953 show?",
+    "options": [
+     "The West was ready to fight for the people of the East",
+     "Workers in the East were better paid than in the West",
+     "Stalin had been planning to give up East Germany",
+     "Soviet control rested on force and not on support"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Hungary rise up in October 1956?",
+    "options": [
+     "Anger at the Marshall Plan and US control of trade",
+     "A wish to join in a war against Austria and Germany",
+     "Secret Speech hopes, hatred of Rákosi and Soviet control",
+     "Protest at a plan to give land back to the nobles"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which step by Nagy was too much for Khrushchev?",
+    "options": [
+     "His plan to share out more food",
+     "His plan to leave the Warsaw Pact",
+     "His promise to raise workers' pay",
+     "His visit to the leaders of Poland"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the West not help Hungary?",
+    "options": [
+     "It would have risked nuclear war, and Suez had divided it",
+     "It had promised Nagy that it would remain neutral",
+     "It had no news of the rising until a year later",
+     "It supported the Soviet action to restore order"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did so many East Germans leave through Berlin?",
+    "options": [
+     "The East German state paid them to go",
+     "The West had promised each of them a house",
+     "The railways ran only through West Berlin",
+     "The border inside the city was still open"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the USSR invade Czechoslovakia in August 1968?",
+    "options": [
+     "It feared that West Germany was about to take over its land",
+     "It had been asked to do so by most of the Czechoslovak people",
+     "It feared that reform would spread and weaken the Warsaw Pact",
+     "It wanted to bring back Dubcek after his fall from power"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How was the Prague Spring different from Hungary in 1956?",
+    "options": [
+     "Dubcek planned to bring back capitalism at once",
+     "Dubcek did not plan to leave the Warsaw Pact",
+     "The reforms had been ordered by the Soviet leaders",
+     "There was no Soviet military action to end it"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Brezhnev Doctrine claim?",
+    "options": [
+     "The USSR could act in any socialist state where communism was in danger",
+     "The USSR would never again send its troops outside its own borders",
+     "Each socialist state could choose its own way without interference",
+     "The USA should have no influence in any part of Western Europe"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the West react to the invasion of Czechoslovakia?",
+    "options": [
+     "It sent weapons, and détente was given up for ten years",
+     "It broke off all links with every Warsaw Pact country",
+     "It took no notice, as it had agreed to the invasion",
+     "It protested, but détente was only delayed for a time"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Khrushchev let Gomulka stay in Poland in October 1956?",
+    "options": [
+     "He had asked the USA to send troops to help him",
+     "He agreed to return land to East Germany",
+     "He promised to keep Poland in the Warsaw Pact",
+     "He had won a free election against the communists"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did \"Sovietisation\" mean for the satellite states?",
+    "options": [
+     "Joining the USSR as new republics with seats in the Supreme Soviet",
+     "Copying the Soviet model of one party, central planning and secret police",
+     "Teaching Soviet citizens to speak the languages of Eastern Europe",
+     "Allowing each country to choose its own form of socialism freely"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How did the regimes use young people's movements?",
+    "options": [
+     "To teach loyalty and to replace the influence of churches and families",
+     "To choose the members of parliament and to run the elections each year",
+     "To train spies who would then be sent to live in the United States",
+     "To give children a chance to learn about life in the capitalist countries"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did workers in the satellites suffer from Soviet-style planning?",
+    "options": [
+     "Light industry came first, so there was no work for skilled men",
+     "Farming came first, so all the factories had been closed by 1953",
+     "Trade with the West came first, so wages were paid in dollars",
+     "Heavy industry came first, so food, homes and goods were scarce"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was the Church a problem for the regime in Poland?",
+    "options": [
+     "Most people were Protestant, and the Church was run from West Berlin",
+     "The Church had its own army, and it controlled much of the farmland",
+     "Most people were Catholic, and the Church gave them another loyalty",
+     "The Church supported the party, and this made it unpopular with workers"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did conditions in Hungary improve after the early 1960s?",
+    "options": [
+     "Kádár left the Warsaw Pact and brought in large loans from the United States",
+     "Kádár eased controls and raised living standards, as long as nobody challenged the party",
+     "Nagy returned to power and brought back several parties and a free press",
+     "The Soviet army went home, and its bases were turned into factories and flats"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was the Action Programme of April 1968?",
+    "options": [
+     "A plan for free speech, less central control and rights for Slovaks",
+     "A plan for leaving the Warsaw Pact and joining NATO within a year",
+     "A plan for collecting all of the farms and closing the churches",
+     "A plan for the arrest of the reformers and the return of Novotný"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did the \"Two Thousand Words\" of June 1968 call for?",
+    "options": [
+     "A return to the methods of the 1950s, which pleased Moscow",
+     "War with East Germany, which divided the Czech people",
+     "Independence for Slovakia, which surprised the reformers",
+     "Faster reform from below, which alarmed Moscow"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did collectivisation go much further in some satellites than in others?",
+    "options": [
+     "Polish leaders had no farmland, while others had more than they needed",
+     "Moscow had banned collective farms in Czechoslovakia and in East Germany",
+     "Polish leaders gave way to the peasants, while others pressed on by force",
+     "Hungarian peasants had asked for collective farms before the war began"
+    ],
+    "answer": 2
+   }
+  ],
+  "red": [
+   {
+    "q": "How should the changes in Soviet policy after Stalin's death be judged?",
+    "options": [
+     "A full surrender to the West on all of the main questions",
+     "A real wish for less tension, but no change in basic aims",
+     "A trick with no practical results of any kind before 1956",
+     "A move towards war, as the new leaders were more extreme"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which best explains why Stalin could control Eastern Europe so quickly?",
+    "options": [
+     "The Red Army was there, and local communists ran the police",
+     "Every country had voted for communism in a free election",
+     "The Western powers had agreed to send weapons to the police",
+     "The people of each country had asked to join the USSR"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Hungary in 1956 show about containment?",
+    "options": [
+     "The USA was ready to use force to free the Soviet satellites",
+     "The USSR would allow states to leave the Pact if they asked",
+     "The USSR had lost interest in the lands to its west",
+     "The USA accepted Soviet control in Eastern Europe in practice"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Was the Berlin Wall a Soviet success?",
+    "options": [
+     "It won the USSR control over the whole of the city",
+     "It was a complete failure, as it was soon opened",
+     "It saved East Germany but was a propaganda defeat",
+     "It was a propaganda victory but ruined East Germany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best explains why Hungary was invaded in 1956 but Poland was not?",
+    "options": [
+     "Hungary had asked for NATO troops, and they had arrived",
+     "Hungary tried to leave the Warsaw Pact, while Poland did not",
+     "Poland was ruled by a king whom the USSR did not dare to attack",
+     "Poland had more tanks than the USSR could defeat at that time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did Hungary in 1956 and Czechoslovakia in 1968 have in common?",
+    "options": [
+     "Moscow used force when it feared that it would lose control",
+     "The West sent weapons but was too late to change the result",
+     "The reformers wanted to bring back the kings of the 1930s",
+     "The local armies fought for several months against the USSR"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best describes the effect of the Berlin Wall on the Cold War in Europe?",
+    "options": [
+     "It led at once to a war between East and West Germany",
+     "It ended the interest of both superpowers in the city",
+     "It caused the USA to take its troops out of West Germany",
+     "It was cruel, but it made the centre of Europe more stable"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the Eastern bloc last until the 1980s in spite of so much unrest?",
+    "options": [
+     "Its people were free to leave, so those who stayed were content",
+     "The USA had agreed by treaty to pay for its food and its fuel",
+     "Force, better living standards and western caution held it together",
+     "Every state had its own nuclear weapons to protect its borders"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How far did people in the satellite states accept communist rule?",
+    "options": [
+     "All supported it, and the risings were planned entirely by the West",
+     "Many adapted to it, but the risings show how little it was loved",
+     "None obeyed it, and there was open fighting in every year after 1948",
+     "Most joined the party, and the risings were quarrels between its members"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the risings of 1953 to 1968 all fail?",
+    "options": [
+     "The USSR was ready to use force, and the West was not",
+     "The people had no real complaints, and most stayed at home",
+     "The USSR gave way each time, and the leaders then resigned",
+     "The West sent troops each time, but they always came too late"
+    ],
+    "answer": 0
+   }
+  ]
+ },
+ "2T.5": {
+  "name": "Crisis of Communism: ‘Real Existing Socialism’, 1968–80",
+  "green": [
+   {
+    "q": "In which year were the Helsinki Accords signed?",
+    "options": [
+     "1968",
+     "1980",
+     "1975",
+     "1989"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Solidarity?",
+    "options": [
+     "A Soviet spy network",
+     "A trade union in Poland",
+     "A space mission",
+     "A US peace group"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who became Pope in 1978 and encouraged Poles to be brave?",
+    "options": [
+     "John Paul II",
+     "Paul VI",
+     "Pius XII",
+     "Benedict XVI"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who led the Polish union Solidarity?",
+    "options": [
+     "Wojciech Jaruzelski",
+     "Edward Gierek",
+     "Vaclav Havel",
+     "Lech Walesa"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who was put in charge of Czechoslovakia in 1969 after Dubcek?",
+    "options": [
+     "Václav Havel",
+     "Antonín Novotny",
+     "Gustáv Husák",
+     "János Kádár"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who led East Germany from 1971 to 1989?",
+    "options": [
+     "Walter Ulbricht",
+     "Erich Honecker",
+     "Egon Krenz",
+     "Willi Stoph"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who led Poland from 1970 to 1980?",
+    "options": [
+     "Edward Gierek",
+     "Władysław Gomulka",
+     "Wojciech Jaruzelski",
+     "Bolesław Bierut"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was Charter 77?",
+    "options": [
+     "A trade treaty between Poland and West Germany",
+     "A plan for five more years of heavy industry",
+     "A list of banned books drawn up by the censors",
+     "A call for the Czechoslovak state to respect human rights"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which playwright was a founder of Charter 77?",
+    "options": [
+     "Jan Palach",
+     "Lech Wałęsa",
+     "Václav Havel",
+     "Milan Kundera"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was KOR, set up in Poland in 1976?",
+    "options": [
+     "A secret police unit that watched the universities",
+     "A committee to defend workers who had been punished",
+     "A Soviet company that sold oil to Eastern Europe",
+     "A radio station that was run by the Catholic Church"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What was \"normalisation\" in Czechoslovakia after 1969?",
+    "options": [
+     "The removal of reformers and the return of strict party control",
+     "The return of free elections and of a free and lively press",
+     "The opening of the border with Austria and West Germany",
+     "The division of the country into two independent states"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the New Economic Mechanism of 1968?",
+    "options": [
+     "A Polish law that brought back collective farms",
+     "A Soviet plan to share oil among its satellites",
+     "An East German scheme to build the Berlin Wall",
+     "A Hungarian reform that gave firms more freedom"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What nickname was given to Kádár's more relaxed system?",
+    "options": [
+     "Red capitalism",
+     "Socialism in one country",
+     "Goulash communism",
+     "War communism"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which Polish city did the strikes of August 1980 centre on the Lenin Shipyard?",
+    "options": [
+     "Warsaw",
+     "Gdańsk",
+     "Poznań",
+     "Szczecin"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What sparked the Polish strikes of the summer of 1980?",
+    "options": [
+     "A rise in the price of meat",
+     "A ban on the Catholic Mass",
+     "A cut in the length of holidays",
+     "A plan to call up more soldiers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which treaty of 1972 improved links between the two German states?",
+    "options": [
+     "The Treaty of Rome",
+     "The Warsaw Pact",
+     "The Helsinki Accords",
+     "The Basic Treaty"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which rock group's arrest helped to bring about Charter 77?",
+    "options": [
+     "The Beatles",
+     "The Scorpions",
+     "The Plastic People of the Universe",
+     "The Rolling Stones"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which singer lost his East German citizenship in 1976?",
+    "options": [
+     "Václav Havel",
+     "Wolf Biermann",
+     "Karel Gott",
+     "Udo Lindenberg"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In which month and year did Pope John Paul II first return to Poland as Pope?",
+    "options": [
+     "June 1979",
+     "October 1978",
+     "August 1980",
+     "December 1981"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many demands did the strikers at Gdańsk make in August 1980?",
+    "options": [
+     "5",
+     "95",
+     "50",
+     "21"
+    ],
+    "answer": 3
+   }
+  ],
+  "amber": [
+   {
+    "q": "What was Brandt's Ostpolitik?",
+    "options": [
+     "East Germany's policy of closing its border to the West",
+     "France's policy of leaving the command of NATO",
+     "West Germany's policy of better links with the East",
+     "Poland's policy of asking for land from Germany"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Ostpolitik help détente?",
+    "options": [
+     "It united Germany and so ended the dispute over Berlin",
+     "It settled borders and lowered tension in Germany",
+     "It moved all US missiles from West Germany to Turkey",
+     "It brought East Germany into the European Community"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the West gain at Helsinki?",
+    "options": [
+     "A Soviet promise to respect human rights",
+     "The end of Soviet control in Eastern Europe",
+     "The removal of the Berlin Wall by 1980",
+     "A ban on Soviet missiles that could reach it"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did dissidents in Eastern Europe use the Helsinki Accords?",
+    "options": [
+     "They used them to win seats in the Soviet parliament",
+     "They used them to move freely to live in the West",
+     "They asked NATO to send troops to protect them",
+     "They set up groups to check if rights were being respected"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Solidarity a threat to communist rule?",
+    "options": [
+     "It was a small group that used bombs and murder",
+     "It was a political party paid for by the Soviet Union",
+     "It was a mass workers' movement outside party control",
+     "It was a church group that wanted war with Russia"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did the phrase \"real existing socialism\" claim?",
+    "options": [
+     "That a better and freer form of socialism was about to arrive",
+     "That the system in place was the only real form of socialism",
+     "That socialism had failed and had to be replaced by the market",
+     "That each country should be free to find its own way to socialism"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Gomulka fall in December 1970?",
+    "options": [
+     "Troops shot workers who were protesting about higher food prices",
+     "Students had stormed the parliament and burned the party's files",
+     "The Pope had called on Catholics to vote for another party",
+     "Moscow had accused him of planning to leave the Warsaw Pact"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did Gierek try to improve life in Poland?",
+    "options": [
+     "He sold the state farms and used the money to cut all taxes",
+     "He ended trade with the USSR and joined the European Community",
+     "He closed the coal mines and moved the workers into tourism",
+     "He borrowed heavily from the West to buy machines and goods"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Gierek's plan fail?",
+    "options": [
+     "Western banks had refused to lend, and no factory was built",
+     "Workers had been paid so much that nobody would do any work",
+     "Debts grew, world prices rose and Polish goods sold badly",
+     "The USSR had taken all of the new machines for its own use"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was Honecker's \"unity of economic and social policy\"?",
+    "options": [
+     "A single price for all goods in both East and West Germany",
+     "Better housing, wages and childcare in return for loyalty",
+     "Lower wages and longer hours in order to pay for weapons",
+     "A merger of the party with the churches and trade unions"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was Western television so important in East Germany?",
+    "options": [
+     "Most people could watch it, and compare their lives with those in the West",
+     "Most people were banned from seeing it, and they never knew what it showed",
+     "It was made in East Berlin, and it told Western viewers about life there",
+     "It was the only channel that the party used for its speeches and its news"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the party punish people who signed Charter 77?",
+    "options": [
+     "They were praised in public, and then asked to join the government",
+     "They were shot after secret trials, and their families were deported",
+     "They were all sent to the USSR, and they were never allowed back",
+     "They lost jobs, their children lost places, and some were put in prison"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did the regime in East Germany reach an agreement with the Protestant Church in 1978?",
+    "options": [
+     "It hoped to make every citizen attend a service at least once a week",
+     "It wished to close all of the churches without any protest from abroad",
+     "It hoped to keep the Church quiet by giving it a small space of its own",
+     "It wished to use the Church's money to pay for the Berlin Wall"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the effect of the Pope's visit to Poland in 1979?",
+    "options": [
+     "Millions fled the country, and the economy then collapsed",
+     "Millions gathered peacefully, and saw how many they were",
+     "Fighting broke out in Warsaw, and Soviet troops were sent in",
+     "Few people came, as the party had banned all public meetings"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What did the Gdańsk Agreement of August 1980 allow?",
+    "options": [
+     "Free trade unions and the right to strike",
+     "Free elections and a new constitution",
+     "The return of land to the old nobility",
+     "The removal of all Soviet troops from Poland"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why did workers and intellectuals work together in Poland by 1980?",
+    "options": [
+     "The party had ordered them to share offices, and each side had to report on the other",
+     "Workers had been given places at university, and there were no longer any differences",
+     "Intellectuals had been sent to work in the mines, and they had taken over the unions",
+     "KOR had helped workers after 1976, and each side had learned to trust the other"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Hungarian elections attract attention in the 1970s and early 1980s?",
+    "options": [
+     "All seats were won by parties that wanted to leave the Warsaw Pact",
+     "Nobody was allowed to vote, except for the oldest members of the party",
+     "A few seats had more than one candidate, though all had to accept the system",
+     "Western governments counted the votes and announced the final results"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did life under \"normalisation\" seem empty to many Czechs and Slovaks?",
+    "options": [
+     "People were forced to attend party meetings on every day of the week",
+     "People were expected to be silent in public and to turn to private life",
+     "People were sent to other countries and had to learn a new language",
+     "People were given no work and so had nothing to do with their time"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the USSR not invade Poland in 1980?",
+    "options": [
+     "It feared strong resistance and a huge cost, and hoped the Poles would act",
+     "It had promised the Pope in writing that it would never use its army again",
+     "It had already lost control of its army, which was still in Czechoslovakia",
+     "It agreed with the aims of Solidarity and wished to copy them at home"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How did the oil crisis of 1973 harm the satellites?",
+    "options": [
+     "The USSR stopped selling oil, and all of their factories closed",
+     "The West gave them free oil, and they came to depend on it",
+     "They sold oil to the Arab states, and had none left for winter",
+     "The USSR slowly raised its oil prices, and Western loans cost more"
+    ],
+    "answer": 3
+   }
+  ],
+  "red": [
+   {
+    "q": "Was the Helsinki agreement a victory for the USSR?",
+    "options": [
+     "It was a total victory, as the West had asked for nothing at all",
+     "It was a total defeat, as it had to give up Eastern Europe",
+     "At first it seemed so, but the human rights terms later harmed it",
+     "It made no difference, as neither side ever published the terms"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How stable was the Soviet bloc in the 1970s?",
+    "options": [
+     "Stable in every way, with growing wealth and real support in all countries",
+     "Stable on the surface, but dependent on loans, force and low expectations",
+     "Unstable everywhere, with armed risings in each of the satellites each year",
+     "Unstable only in the USSR, while the satellites were loyal and prosperous"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country's regime faced the most serious opposition by 1980?",
+    "options": [
+     "Poland, where workers, the Church and intellectuals had joined together",
+     "East Germany, where a free trade union had ten million members",
+     "Hungary, where Charter 77 had the support of most of the army",
+     "Czechoslovakia, where the Pope had led strikes in the shipyards"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How important was the Helsinki agreement for Eastern Europe?",
+    "options": [
+     "It gave large armies the right to enter any country in the bloc",
+     "It ended censorship at once in every country that had signed it",
+     "It had no effect, as its text was kept secret in Eastern Europe",
+     "It gave small groups a legal argument and an audience in the West"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Did better living standards make people loyal?",
+    "options": [
+     "They made people devoted, and no one wished for any further change",
+     "They had no effect, as goods were given only to members of the party",
+     "They bought quiet for a time, but created hopes that could not be met",
+     "They made people angry, as they had preferred the simple life of before"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Hungary take a different road from Czechoslovakia after 1968?",
+    "options": [
+     "Kádár had broken with Moscow and had asked the West for help against the USSR",
+     "Kádár had shown his loyalty and changed the economy without touching party control",
+     "Husák had wanted far greater reforms, but the Czech people had voted against them",
+     "Husák had been elected freely, and he had promised not to copy any other country"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What does the case of Charter 77 show about repression?",
+    "options": [
+     "A regime that feared a few hundred signatures was not as strong as it looked",
+     "A regime that ignored a few hundred signatures was sure of its popularity",
+     "A regime that shot all who signed had returned to the methods of Stalin",
+     "A regime that agreed with the signatures was ready to give up its power"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How significant was the election of a Polish Pope?",
+    "options": [
+     "It gave Poles a new government, and a leader whom Moscow had helped to choose",
+     "It turned Poles against the Church, which now seemed too close to the Italians",
+     "It made little difference, as few Poles still thought of themselves as Catholic",
+     "It gave Poles pride and courage, and a leader whom the party could not control"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was Solidarity a turning point?",
+    "options": [
+     "For the first time workers in a communist country had dared to go on strike",
+     "It was the first time that the West had sent weapons to a rising in the bloc",
+     "For the first time a ruling communist party had to accept a free mass movement",
+     "It was the first time that a communist party had won a completely free election"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which is the best comparison between 1968 and 1980?",
+    "options": [
+     "Prague was a strike by workers, and Gdańsk was a set of reforms by leaders of the party",
+     "Prague was reform from above by the party, and Gdańsk was pressure from below by workers",
+     "Both were led by the Church, which had called for people to use force against the state",
+     "Both ended within a week, after Soviet tanks had entered the two capital cities"
+    ],
+    "answer": 1
+   }
+  ]
+ },
+ "2T.6": {
+  "name": "Crisis of Communism: Collapse of the Soviet Empire, 1980–2000",
+  "green": [
+   {
+    "q": "When was the Berlin Wall opened?",
+    "options": [
+     "August 1961",
+     "December 1991",
+     "March 1985",
+     "November 1989"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "When was the Warsaw Pact ended?",
+    "options": [
+     "1975",
+     "1985",
+     "1991",
+     "1968"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "In which year did Germany become one country again?",
+    "options": [
+     "1961",
+     "1990",
+     "1975",
+     "1995"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which playwright became President of Czechoslovakia in 1989?",
+    "options": [
+     "Vaclav Havel",
+     "Lech Walesa",
+     "Alexander Dubcek",
+     "Milos Jakes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Romanian leader was shot in December 1989?",
+    "options": [
+     "Todor Zhivkov",
+     "Janos Kadar",
+     "Erich Honecker",
+     "Nicolae Ceausescu"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the \"Sinatra Doctrine\"?",
+    "options": [
+     "Sending Soviet troops to protect all communist states",
+     "A US plan to pay for free elections in Eastern Europe",
+     "Letting Eastern European states go their own way",
+     "A promise to keep the Berlin Wall for a hundred years"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Into which two states did Czechoslovakia split in January 1993?",
+    "options": [
+     "Bohemia and Hungary",
+     "The Czech Republic and Slovakia",
+     "Moravia and Slovenia",
+     "Prague and Bratislava"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which Polish general declared martial law in December 1981?",
+    "options": [
+     "Wojciech Jaruzelski",
+     "Edward Gierek",
+     "Lech Wałęsa",
+     "Nicolae Ceausescu"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which Polish priest was murdered by secret policemen in 1984?",
+    "options": [
+     "Karol Wojtyła",
+     "Stefan Wyszyński",
+     "László Tőkés",
+     "Jerzy Popiełuszko"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What were the Round Table talks of 1989?",
+    "options": [
+     "Talks between Gorbachev and Reagan at Malta",
+     "Talks between the two German states in Berlin",
+     "Talks between the Polish government and Solidarity",
+     "Talks between Czechs and Slovaks about a new border"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who became Poland's first non-communist Prime Minister in August 1989?",
+    "options": [
+     "Lech Wałęsa",
+     "Tadeusz Mazowiecki",
+     "Leszek Balcerowicz",
+     "Adam Michnik"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which country opened its border with Austria in 1989?",
+    "options": [
+     "Hungary",
+     "Poland",
+     "Bulgaria",
+     "Romania"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which East German city did huge Monday marches take place?",
+    "options": [
+     "Rostock",
+     "Potsdam",
+     "Weimar",
+     "Leipzig"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Who replaced Honecker as leader of East Germany in October 1989?",
+    "options": [
+     "Helmut Kohl",
+     "Hans Modrow",
+     "Egon Krenz",
+     "Walter Ulbricht"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What was the peaceful change in Czechoslovakia in 1989 called?",
+    "options": [
+     "The Orange Revolution",
+     "The Velvet Revolution",
+     "The Prague Spring",
+     "The Singing Revolution"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who ruled Bulgaria from 1954 to 1989?",
+    "options": [
+     "Todor Zhivkov",
+     "Nicolae Ceausescu",
+     "Ion Iliescu",
+     "Gustáv Husák"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In which Romanian city did the revolution begin?",
+    "options": [
+     "Bucharest",
+     "Cluj",
+     "Brașov",
+     "Timișoara"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the Romanian secret police called?",
+    "options": [
+     "The Stasi",
+     "The KGB",
+     "The Securitate",
+     "The AVH"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Who was re-elected as leader of Romania in 1990 after serving under communism?",
+    "options": [
+     "Petre Roman",
+     "Ion Iliescu",
+     "László Tőkés",
+     "Todor Zhivkov"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Which three former Warsaw Pact states joined NATO in 1999?",
+    "options": [
+     "Poland, Hungary and the Czech Republic",
+     "Romania, Bulgaria and Slovakia",
+     "Estonia, Latvia and Lithuania",
+     "Ukraine, Belarus and Moldova"
+    ],
+    "answer": 0
+   }
+  ],
+  "amber": [
+   {
+    "q": "Why was Poland the first country to change in 1989?",
+    "options": [
+     "Soviet troops had removed its leader from power by force",
+     "It had never been fully under the control of communists",
+     "The Pope had been elected as its head of state that year",
+     "Solidarity was strong, and the government agreed to talk"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What was the result of the Polish election of June 1989?",
+    "options": [
+     "The communists won a clear majority of all of the seats",
+     "No one voted, as the election had been boycotted by all",
+     "Solidarity won almost all of the seats it could stand for",
+     "Solidarity lost and its leaders went back to prison"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "How did Hungary help to bring down the Berlin Wall?",
+    "options": [
+     "It sent its army to Berlin to protect the protesters there",
+     "It opened its border with Austria, so East Germans could leave",
+     "It refused to sell food to East Germany for several months",
+     "It invited Honecker to live in Budapest after his fall"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did East Germany's leaders not use force in October 1989?",
+    "options": [
+     "They had no Soviet support, and the crowds were very large",
+     "They had been told by the West that they would be paid",
+     "They had already given up power to a new government",
+     "They thought that the protests would stop in the winter"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was change in Romania different from other countries?",
+    "options": [
+     "It was peaceful, and the leader stayed in power",
+     "It was led by the army of the Soviet Union",
+     "It took place ten years later than elsewhere",
+     "It was violent, and the leader was executed"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Gorbachev accept a united Germany in NATO?",
+    "options": [
+     "He had always supported the growth of the NATO alliance",
+     "He had been promised that Germany would have no army",
+     "He needed West German money and could not stop it",
+     "He had been given control of Poland in return for it"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "What did Kohl do in November 1989, soon after the Wall opened?",
+    "options": [
+     "He closed the border to stop people moving west",
+     "He set out a ten-point plan for German unity",
+     "He asked Gorbachev to send troops to Berlin",
+     "He resigned so that a joint government could form"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What were the \"Two Plus Four\" talks of 1990?",
+    "options": [
+     "Talks between the two Germanies and the four wartime Allies",
+     "Talks between two superpowers and four new Baltic states",
+     "Talks between the leaders of six new Yugoslav republics",
+     "Talks between two trade unions and four Polish parties"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How was Solidarity dealt with in December 1981?",
+    "options": [
+     "Soviet tanks occupied the Polish capital",
+     "It was voted out in a free election",
+     "Its leaders were sent to live in the West",
+     "General Jaruzelski declared martial law"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How did Solidarity survive after December 1981?",
+    "options": [
+     "It moved to Moscow and was given protection by Gorbachev",
+     "It joined the government and changed the system from inside",
+     "It worked in secret with help from the Church and the West",
+     "It formed an army and fought the police in the countryside"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did Jaruzelski's government fail to solve Poland's problems?",
+    "options": [
+     "People supported it, but the Church had refused to help it",
+     "People did not trust it, debts rose and prices kept going up",
+     "It cut all prices, and the shops then ran out of money",
+     "It left the Warsaw Pact, and trade with the USSR stopped"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why was the reburial of Imre Nagy in June 1989 important?",
+    "options": [
+     "It showed that the official story about 1956 was now rejected",
+     "It showed that Kádár had returned to power with Soviet help",
+     "It led to fighting, and Soviet tanks entered the city again",
+     "It marked the start of a new campaign against the Church"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What part did Protestant churches play in East Germany in the 1980s?",
+    "options": [
+     "They supported the building of new missile bases",
+     "They ran the Stasi's schools for young officers",
+     "They called on people to leave for West Germany",
+     "They sheltered peace and environmental groups"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "What made Ceausescu's rule in Romania so hated?",
+    "options": [
+     "Taxes were raised to pay for the return of the king and his large family",
+     "Factories were sold to West Germans, and their workers were sent abroad",
+     "Food and heating were cut to pay foreign debts, and police were everywhere",
+     "Churches were given all the land, and farmers had to pay rent to priests"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did many ethnic Turks leave Bulgaria in 1989?",
+    "options": [
+     "Turkey had promised each one of them a farm and a pension for life",
+     "Zhivkov's regime had forced them to give up their names and customs",
+     "The Bulgarian army had lost a war with Turkey in the previous year",
+     "The European Community had offered them passports and work in Germany"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did Czechoslovakia split on 1 January 1993?",
+    "options": [
+     "Czech and Slovak leaders disagreed on the speed of reform and on power",
+     "Czech and Slovak voters had both demanded it in a national referendum",
+     "Soviet troops had refused to leave until the country had been divided",
+     "War had broken out between the two halves over the city of Bratislava"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What was the Balcerowicz Plan of January 1990?",
+    "options": [
+     "A slow return to central planning in Hungary",
+     "A treaty that joined the two German economies",
+     "A scheme to pay off all of Romania's debts",
+     "A rapid move to a market economy in Poland"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why was life hard for many people after 1989?",
+    "options": [
+     "Wages were cut by law, and all foreign goods were banned",
+     "Food was rationed again, and the borders were closed",
+     "Factories closed, unemployment appeared and prices rose",
+     "Schools were shut, and children had to work in the mines"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Why did former communists win elections in Poland and Hungary in the mid-1990s?",
+    "options": [
+     "Voters wanted the Soviet army back, and the parties had promised to invite it",
+     "Voters were tired of hardship, and the parties had changed their policies",
+     "The new constitutions had banned all parties that had fought against communism",
+     "The Church had told all Catholics to vote for the return of the one-party state"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did East Germans find unification so difficult?",
+    "options": [
+     "Many lost their jobs and felt that the West had taken over",
+     "Many lost their right to vote and were not allowed to travel",
+     "Many had to learn a new language and change their religion",
+     "Many were sent to rebuild factories in Poland and Russia"
+    ],
+    "answer": 0
+   }
+  ],
+  "red": [
+   {
+    "q": "How important were ordinary people in 1989?",
+    "options": [
+     "Of no importance, as all changes were agreed at summits",
+     "More important than in 1956, as they had an army of their own",
+     "Vital, as they defeated the Red Army in several countries",
+     "Vital, as mass protest used the space that Gorbachev had opened"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Why did Czechoslovakia divide peacefully while Yugoslavia did not?",
+    "options": [
+     "Its peoples had been ruled by one king who told them to part",
+     "It had no army, so neither side was able to begin a war",
+     "Its peoples lived in mostly separate areas with few disputed lands",
+     "It was watched by a large NATO force that kept the two apart"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Which best explains the speed of German unification?",
+    "options": [
+     "The four Allies had planned it in detail for more than ten years",
+     "The GDR was collapsing, and Kohl used the chance while it lasted",
+     "The people of the West had voted for it in a special election",
+     "Gorbachev had ordered the leaders of the GDR to join the West"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Why did the events of 1989 in Eastern Europe matter inside the USSR?",
+    "options": [
+     "They showed that Moscow would not use force to save communist rule",
+     "They led the Red Army to take control of the Soviet government",
+     "They made the economy stronger, as trade with the West doubled",
+     "They proved that communist parties could easily win free elections"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Which best explains why change came to so many countries at once in 1989?",
+    "options": [
+     "NATO had sent troops into each country, and the regimes had fled at once",
+     "Each party had held a free vote in the same week and had lost it heavily",
+     "The Pope had called for a general strike, and all of the countries joined it",
+     "Gorbachev would not use force, and each success encouraged the next country"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "How much did opposition groups matter before 1989?",
+    "options": [
+     "Greatly in Romania and Bulgaria, but not at all in Poland, Hungary or Czechoslovakia",
+     "Not at all in any country, as all of the leaders in 1989 were sent from the West",
+     "Greatly in Poland, much less elsewhere, but they supplied leaders when the time came",
+     "Equally in all countries, as each had a free trade union with ten million members"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Was Romania's revolution really a revolution?",
+    "options": [
+     "The dictator stayed, but he agreed to hold free elections and to share power",
+     "The dictator fell, but many of the men who took over were from the old regime",
+     "The king returned, and all of the laws made since the war were ended at once",
+     "The army lost, and the country was ruled by the United Nations until the year 2000"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How successful had the move to democracy been by 2000?",
+    "options": [
+     "Strong in Poland, Hungary and the Czech Republic, weaker in Romania and Bulgaria",
+     "Strong in Romania and Bulgaria, weaker in Poland, Hungary and the Czech Republic",
+     "Complete in every country, with no difference in wealth or in the rule of law",
+     "A failure in every country, with communist parties back in sole control by 1995"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why was violence avoided in most countries in 1989?",
+    "options": [
+     "Leaders had no police or soldiers, and crowds had taken all of the weapons",
+     "Leaders had already fled abroad, and crowds had nobody left to argue with",
+     "Leaders had been promised that the USSR would send its troops if they waited",
+     "Leaders had lost confidence, and crowds and opposition stayed disciplined"
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Which is the best judgement on economic change in the 1990s?",
+    "options": [
+     "Painless throughout, and all of the countries were as rich as Germany by 1995",
+     "A complete failure, and all of the countries had returned to planning by 1995",
+     "Painful at first, but most central European economies were growing again by 2000",
+     "Of little importance, since most trade was still with the USSR in the year 2000"
+    ],
+    "answer": 2
+   }
+  ]
  }
 };
 

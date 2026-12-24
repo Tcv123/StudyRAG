@@ -1,0 +1,60 @@
+# Soviet satellites, 1953-68
+## green
+@history-ocr-alevel/Y223.2.green 8,9,14
+@history-ocr-alevel/Y223.3.green 1-3,6-11,18,19
+What was the Stasi? | The secret police of East Germany | The state airline of Czechoslovakia | The youth movement of Hungary | The trade union council of Poland
+Which hard-line leader ruled Hungary until 1956? | Mátyás Rákosi | Imre Nagy | János Kádár | Antonín Novotný
+In which Polish city did workers rise in June 1956? | Poznań | Gdańsk | Kraków | Lublin
+Which Polish cardinal was held under arrest from 1953 to 1956? | Stefan Wyszyński | Karol Wojtyła | József Mindszenty | Josef Beran
+Which hard-line leader did Dubcek replace in 1968? | Antonín Novotný | Klement Gottwald | Gustáv Husák | Walter Ulbricht
+Which student set fire to himself in Prague in January 1969? | Jan Palach | Václav Havel | Milan Kundera | Imre Nagy
+## amber
+@history-ocr-alevel/Y223.2.amber 1,18,20
+@history-ocr-alevel/Y223.3.amber 1-3,5,7-10,20
+What did "Sovietisation" mean for the satellite states? | Copying the Soviet model of one party, central planning and secret police | Joining the USSR as new republics with seats in the Supreme Soviet | Teaching Soviet citizens to speak the languages of Eastern Europe | Allowing each country to choose its own form of socialism freely
+How did the regimes use young people's movements? | To teach loyalty and to replace the influence of churches and families | To choose the members of parliament and to run the elections each year | To train spies who would then be sent to live in the United States | To give children a chance to learn about life in the capitalist countries
+How did workers in the satellites suffer from Soviet-style planning? | Heavy industry came first, so food, homes and goods were scarce | Light industry came first, so there was no work for skilled men | Farming came first, so all the factories had been closed by 1953 | Trade with the West came first, so wages were paid in dollars
+Why was the Church a problem for the regime in Poland? | Most people were Catholic, and the Church gave them another loyalty | Most people were Protestant, and the Church was run from West Berlin | The Church had its own army, and it controlled much of the farmland | The Church supported the party, and this made it unpopular with workers
+Why did conditions in Hungary improve after the early 1960s? | Kádár eased controls and raised living standards, as long as nobody challenged the party | Kádár left the Warsaw Pact and brought in large loans from the United States | Nagy returned to power and brought back several parties and a free press | The Soviet army went home, and its bases were turned into factories and flats
+What was the Action Programme of April 1968? | A plan for free speech, less central control and rights for Slovaks | A plan for leaving the Warsaw Pact and joining NATO within a year | A plan for collecting all of the farms and closing the churches | A plan for the arrest of the reformers and the return of Novotný
+What did the "Two Thousand Words" of June 1968 call for? | Faster reform from below, which alarmed Moscow | A return to the methods of the 1950s, which pleased Moscow | War with East Germany, which divided the Czech people | Independence for Slovakia, which surprised the reformers
+Why did collectivisation go much further in some satellites than in others? | Polish leaders gave way to the peasants, while others pressed on by force | Polish leaders had no farmland, while others had more than they needed | Moscow had banned collective farms in Czechoslovakia and in East Germany | Hungarian peasants had asked for collective farms before the war began
+## red
+@history-ocr-alevel/Y223.2.red 8,9
+@history-ocr-alevel/Y223.3.red 1,2,7-10
+How far did people in the satellite states accept communist rule? | Many adapted to it, but the risings show how little it was loved | All supported it, and the risings were planned entirely by the West | None obeyed it, and there was open fighting in every year after 1948 | Most joined the party, and the risings were quarrels between its members
+Why did the risings of 1953 to 1968 all fail? | The USSR was ready to use force, and the West was not | The people had no real complaints, and most stayed at home | The USSR gave way each time, and the leaders then resigned | The West sent troops each time, but they always came too late
+## w-green
+O4 | methods of control used in the satellite states. | Secret police; Censorship; Youth groups; Party cards; Show trials
+O4 | demands made by Hungarians in October 1956. | Nagy; Soviet troops out; Free elections; Free speech
+O4 | reforms of the Prague Spring. | No censorship; Federal state; Travel; Economic freedom
+O6 | crises in the Soviet bloc between 1953 and 1968. | East Berlin; Poznań; Polish October; Hungary; Berlin Wall; Prague
+## w-amber
+P10 | Explain why East German workers rose in June 1953. | Higher work targets; Food; Stalin's death; Ulbricht; Refugees
+P10 | Explain why Poland avoided invasion in 1956. | Gomulka's promise; Army; Church; Hungary in crisis
+P10 | Explain why Soviet leaders feared the Prague Spring. | Free press; Example; Border with West; Party control; Ulbricht and Gomulka
+P10 | Explain why the communist regimes put pressure on the churches. | Rival belief; Youth; Links with Rome; Property
+## w-red
+E25 | Soviet control of its satellites depended on force alone in the years 1953 to 1968. | For: 1953, 1956, 1968, Wall; Against: local parties, better living standards, fear of Germany, habit; Judgement: force was the last word, but on most days control rested on local people who had something to lose
+V30 | the Hungarian Rising of 1956. ~ From a radio appeal by the Hungarian government, 4 November 1956 (adapted). "Today at daybreak Soviet troops attacked our capital with the clear intention of overthrowing the lawful Hungarian government. Our troops are in combat." ~ From a Soviet newspaper, November 1956. "Fascist gangs, paid in dollars, hanged honest workers in the streets. At the request of the Hungarian people, the Soviet Army has put out the fire." ~ From a letter by a student who had reached Austria, December 1956. "We were not for the landlords. We wanted our own factories and our own newspapers. In my group there was a tram driver and a girl of sixteen, and she threw better than he did." | A: urgent and official; true on the attack; hoped for Western help; B: propaganda with one true detail, as some secret policemen were killed; shows the official excuse; C: refugee free to speak; valuable on aims and on who fought; small group; Judge each
+## practice
+O4 | effects of central planning in the satellite states. | Heavy industry; Shortages; Collective farms; Pollution; Jobs
+O4 | reasons why East Germans fled to the West before 1961. | Wages; Freedom; Farms; Easy border in Berlin
+O4 | results of the Hungarian Rising. | Deaths; Nagy shot; Refugees; Kádár; Bloc held
+O4 | gains made by Poles in October 1956. | Farms broken up; Cardinal freed; Some free speech; Soviet marshal sent home
+O6 | leaders of the satellite states between 1953 and 1968. | Ulbricht; Bierut; Gomulka; Rákosi; Nagy; Kádár; Novotný; Dubcek
+O6 | ways in which daily life was controlled. | School lessons; Youth groups; Housing; Travel bans; Radio jamming; Informers
+O6 | features of education and culture under communism. | Russian lessons; Marxism; Free schools; Sport; Socialist realism; Censorship
+P10 | Explain why the death of Stalin led to unrest in the satellites. | Hopes; New course; Divided leaders; Secret Speech
+P10 | Explain why Nagy's decision to leave the Warsaw Pact was so dangerous. | Security; Example; Loss of buffer; China's advice
+P10 | Explain why the West did nothing to help the risings. | Nuclear war; Suez; Vietnam; Accepted division
+P10 | Explain why the Berlin Wall helped the East German regime to survive. | Stopped flight; Workers; Planning; People had to adapt
+E25 | The Hungarian Rising was the most serious challenge to Soviet control in the years 1953 to 1968. | For: fighting, left Pact; Against: Prague's ideas, Berlin's refugees; Judgement
+E25 | Economic problems were the main cause of unrest in the satellite states in the years 1953 to 1968. | For: 1953, Poznań; Against: nation, freedom, Church; Judgement
+E25 | The invasion of Czechoslovakia was a success for the Soviet Union. | For: control, no war; Against: lost belief, communists abroad, Romania; Judgement
+E25 | Living conditions in the satellites improved little in the years 1953 to 1968. | For: shortages, homes; Against: Hungary, schools, health; Judgement
+E25 | Khrushchev's Secret Speech was the main cause of the events of 1956 in Poland and Hungary. | For: timing, hopes; Against: older anger, economy, Rákosi; Judgement
+E25 | The leaders of the satellite states were only puppets of Moscow. | For: chosen by USSR; Against: Gomulka, Ulbricht, Kádár, Dubcek; Judgement
+E25 | Repression in the satellite states was as harsh in 1968 as it had been in 1953. | For: Stasi, invasion; Against: fewer deaths, Hungary eased; Judgement
+V30 | the Prague Spring. ~ From the Action Programme, April 1968 (adapted). "The party cannot enforce its authority. It must win it again and again by its deeds." ~ From a letter by five Warsaw Pact parties to Prague, July 1968 (adapted). "We cannot agree to have hostile forces push your country from the road of socialism. This is no longer your affair alone." ~ From a sign painted on a wall in Prague, August 1968. "Ivan, go home! Natasha has found another man." | A: official and hopeful; shows aim to reform and not end socialism; B: threat dressed as friendship; states the later Brezhnev Doctrine; C: anonymous wit; shows peaceful resistance and unity; tells nothing of aims; Judge each
+V30 | life in East Germany before 1961. ~ From an East German school song, 1950s. "The party gave us everything: the sun, the wind, and our daily bread." ~ From questions put to refugees in West Berlin, 1960. "Why did you leave? Farm taken, 41. Son refused a university place because father is a pastor, 17. Wages, 63." ~ From a report by a Stasi informer, 1959. "The dentist listens to Western radio. He says that he is only checking the weather. He has sold his piano." | A: propaganda for children; shows cult of the party; unreliable on belief; B: useful numbers on motives; West Germans asked the questions; C: secret, so no need to impress the public; shows depth of watching and hint of flight; Judge each

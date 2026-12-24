@@ -1,0 +1,73 @@
+# The collapse of the Soviet empire, 1980-2000
+## green
+@history-ocr-alevel/Y223.4.green 4,6,7,11-13,16
+Which Polish general declared martial law in December 1981? | Wojciech Jaruzelski | Edward Gierek | Lech Wałęsa | Nicolae Ceausescu
+Which Polish priest was murdered by secret policemen in 1984? | Jerzy Popiełuszko | Karol Wojtyła | Stefan Wyszyński | László Tőkés
+What were the Round Table talks of 1989? | Talks between the Polish government and Solidarity | Talks between Gorbachev and Reagan at Malta | Talks between the two German states in Berlin | Talks between Czechs and Slovaks about a new border
+Who became Poland's first non-communist Prime Minister in August 1989? | Tadeusz Mazowiecki | Lech Wałęsa | Leszek Balcerowicz | Adam Michnik
+Which country opened its border with Austria in 1989? | Hungary | Poland | Bulgaria | Romania
+In which East German city did huge Monday marches take place? | Leipzig | Rostock | Potsdam | Weimar
+Who replaced Honecker as leader of East Germany in October 1989? | Egon Krenz | Helmut Kohl | Hans Modrow | Walter Ulbricht
+What was the peaceful change in Czechoslovakia in 1989 called? | The Velvet Revolution | The Orange Revolution | The Prague Spring | The Singing Revolution
+Who ruled Bulgaria from 1954 to 1989? | Todor Zhivkov | Nicolae Ceausescu | Ion Iliescu | Gustáv Husák
+In which Romanian city did the revolution begin? | Timișoara | Bucharest | Cluj | Brașov
+What was the Romanian secret police called? | The Securitate | The Stasi | The KGB | The AVH
+Who was re-elected as leader of Romania in 1990 after serving under communism? | Ion Iliescu | Petre Roman | László Tőkés | Todor Zhivkov
+Which three former Warsaw Pact states joined NATO in 1999? | Poland, Hungary and the Czech Republic | Romania, Bulgaria and Slovakia | Estonia, Latvia and Lithuania | Ukraine, Belarus and Moldova
+## amber
+@history-ocr-alevel/Y223.4.amber 6-11,15,16
+@history-ocr-alevel/Y223.3.amber 18
+How did Solidarity survive after December 1981? | It worked in secret with help from the Church and the West | It moved to Moscow and was given protection by Gorbachev | It joined the government and changed the system from inside | It formed an army and fought the police in the countryside
+Why did Jaruzelski's government fail to solve Poland's problems? | People did not trust it, debts rose and prices kept going up | People supported it, but the Church had refused to help it | It cut all prices, and the shops then ran out of money | It left the Warsaw Pact, and trade with the USSR stopped
+Why was the reburial of Imre Nagy in June 1989 important? | It showed that the official story about 1956 was now rejected | It showed that Kádár had returned to power with Soviet help | It led to fighting, and Soviet tanks entered the city again | It marked the start of a new campaign against the Church
+What part did Protestant churches play in East Germany in the 1980s? | They sheltered peace and environmental groups | They supported the building of new missile bases | They ran the Stasi's schools for young officers | They called on people to leave for West Germany
+What made Ceausescu's rule in Romania so hated? | Food and heating were cut to pay foreign debts, and police were everywhere | Taxes were raised to pay for the return of the king and his large family | Factories were sold to West Germans, and their workers were sent abroad | Churches were given all the land, and farmers had to pay rent to priests
+Why did many ethnic Turks leave Bulgaria in 1989? | Zhivkov's regime had forced them to give up their names and customs | Turkey had promised each one of them a farm and a pension for life | The Bulgarian army had lost a war with Turkey in the previous year | The European Community had offered them passports and work in Germany
+Why did Czechoslovakia split on 1 January 1993? | Czech and Slovak leaders disagreed on the speed of reform and on power | Czech and Slovak voters had both demanded it in a national referendum | Soviet troops had refused to leave until the country had been divided | War had broken out between the two halves over the city of Bratislava
+What was the Balcerowicz Plan of January 1990? | A rapid move to a market economy in Poland | A slow return to central planning in Hungary | A treaty that joined the two German economies | A scheme to pay off all of Romania's debts
+Why was life hard for many people after 1989? | Factories closed, unemployment appeared and prices rose | Wages were cut by law, and all foreign goods were banned | Food was rationed again, and the borders were closed | Schools were shut, and children had to work in the mines
+Why did former communists win elections in Poland and Hungary in the mid-1990s? | Voters were tired of hardship, and the parties had changed their policies | Voters wanted the Soviet army back, and the parties had promised to invite it | The new constitutions had banned all parties that had fought against communism | The Church had told all Catholics to vote for the return of the one-party state
+Why did East Germans find unification so difficult? | Many lost their jobs and felt that the West had taken over | Many lost their right to vote and were not allowed to travel | Many had to learn a new language and change their religion | Many were sent to rebuild factories in Poland and Russia
+## red
+@history-ocr-alevel/Y223.4.red 3,7,9
+@history-edexcel-alevel/1E.5.red 9
+Which best explains why change came to so many countries at once in 1989? | Gorbachev would not use force, and each success encouraged the next country | NATO had sent troops into each country, and the regimes had fled at once | Each party had held a free vote in the same week and had lost it heavily | The Pope had called for a general strike, and all of the countries joined it
+How much did opposition groups matter before 1989? | Greatly in Poland, much less elsewhere, but they supplied leaders when the time came | Greatly in Romania and Bulgaria, but not at all in Poland, Hungary or Czechoslovakia | Not at all in any country, as all of the leaders in 1989 were sent from the West | Equally in all countries, as each had a free trade union with ten million members
+Was Romania's revolution really a revolution? | The dictator fell, but many of the men who took over were from the old regime | The dictator stayed, but he agreed to hold free elections and to share power | The king returned, and all of the laws made since the war were ended at once | The army lost, and the country was ruled by the United Nations until the year 2000
+How successful had the move to democracy been by 2000? | Strong in Poland, Hungary and the Czech Republic, weaker in Romania and Bulgaria | Strong in Romania and Bulgaria, weaker in Poland, Hungary and the Czech Republic | Complete in every country, with no difference in wealth or in the rule of law | A failure in every country, with communist parties back in sole control by 1995
+Why was violence avoided in most countries in 1989? | Leaders had lost confidence, and crowds and opposition stayed disciplined | Leaders had no police or soldiers, and crowds had taken all of the weapons | Leaders had already fled abroad, and crowds had nobody left to argue with | Leaders had been promised that the USSR would send its troops if they waited
+Which is the best judgement on economic change in the 1990s? | Painful at first, but most central European economies were growing again by 2000 | Painless throughout, and all of the countries were as rich as Germany by 1995 | A complete failure, and all of the countries had returned to planning by 1995 | Of little importance, since most trade was still with the USSR in the year 2000
+## w-green
+O4 | effects of martial law in Poland. | Arrests; Union banned; Deaths; Sanctions; Underground press
+O4 | reasons why the East German regime collapsed. | Border; Marches; Gorbachev; Debt; Old leaders
+O4 | problems faced by the new democracies. | Unemployment; Inflation; Crime; Old secret police; Pollution
+O6 | countries that ended communist rule in 1989 and how each did so. | Poland; Hungary; GDR; Czechoslovakia; Bulgaria; Romania
+## w-amber
+P10 | Explain why Poland's leaders agreed to talk to Solidarity in 1989. | Strikes; Debt; Gorbachev; Church; Hope to share blame
+P10 | Explain why the Berlin Wall opened on 9 November 1989. | Hungary; Leipzig; New travel rules; Press mistake; Guards without orders
+P10 | Explain why the change of power in Romania was violent. | Ceausescu's personal rule; Securitate; No opposition; Army
+P10 | Explain why the new governments wanted to join NATO and the European Union. | Security; Trade; Fear of Russia; Return to Europe
+## w-red
+E25 | The communist regimes of Eastern Europe collapsed in 1989 because the Soviet Union would no longer defend them. | For: Sinatra Doctrine, no troops; Against: debt, Solidarity, marches, Hungary's reformers; Judgement: Soviet restraint opened the door, but people and their problems pushed the regimes through it
+V30 | the events of 1989 in East Germany. ~ From words attributed to Gorbachev in East Berlin, October 1989 (adapted). "Life punishes those who come too late." ~ From a Stasi report on the Leipzig march of 9 October 1989 (adapted). "About 70,000 persons took part. The shouts included, We are the people, and, No violence. The measures that had been prepared were not carried out." ~ From the diary of a nurse in East Berlin, 9 November 1989. "I had a night shift. At one o'clock half of the staff were gone, and a patient in slippers asked me the way to the West." | A: famous but reworded by others; shows pressure from Moscow; B: secret and exact; shows fear and the choice not to shoot; C: immediate and personal; shows surprise and joy; one hospital; Judge each
+## practice
+O4 | reforms in Hungary before 1989. | Private firms; Candidates in 1985; Kádár removed; Other parties allowed
+O4 | features of the Velvet Revolution. | Student march; Civic Forum; General strike; Havel elected
+O4 | steps from the opening of the Wall to German unity. | Kohl's plan; March elections; One currency; Two Plus Four; 3 October 1990
+O4 | groups that opposed the regime in East Germany in the 1980s. | Churches; Peace groups; Environmental groups; People asking to leave
+O6 | leaders who fell or resigned in 1989. | Honecker; Krenz; Husák; Zhivkov; Ceausescu; Jakeš
+O6 | changes in central and eastern Europe between 1990 and 2000. | Privatisation; New constitutions; Velvet Divorce; NATO; Unemployment; Foreign firms
+O6 | reasons why the regimes had lost support by 1989. | Debt; Shortages; Pollution; Lies; Travel; Old leaders
+P10 | Explain why Hungary's communists chose reform. | Debt; Younger leaders; 1956; Gorbachev; Hope to win votes
+P10 | Explain why Civic Forum came to power so quickly. | Havel; Strike; Party in panic; No Soviet help
+P10 | Explain why the end of communism in Bulgaria was led by the party itself. | Zhivkov's age; Turks; Gorbachev; Weak opposition
+P10 | Explain why the "Velvet Divorce" was peaceful. | Clear border; Few mixed areas; Leaders agreed; No army dispute
+E25 | Solidarity was the most important reason for the fall of communism in Eastern Europe. | For: first, example, 1989; Against: Gorbachev, economy, other countries; Judgement
+E25 | Economic problems made the collapse of the Soviet empire certain. | For: debt, shortages; Against: choice, Gorbachev, crowds; Judgement
+E25 | The revolutions of 1989 were made by ordinary people. | For: Leipzig, Prague; Against: party reformers, Moscow; Judgement
+E25 | Romania was different from every other state in the bloc. | For: violence, personal rule; Against: poverty, Bulgaria's elite, timing; Judgement
+E25 | The new states had overcome the legacy of communism by 2000. | For: NATO, growth, elections; Against: corruption, inequality, Romania; Judgement
+E25 | The unification of Germany was a triumph for Kohl. | For: speed, treaties; Against: Gorbachev, crowds, cost; Judgement
+E25 | Hungary did more than Poland to bring down the Soviet empire. | Hungary: border; Poland: first free vote, example; Judgement
+V30 | Poland in the 1980s. ~ From General Jaruzelski's broadcast, 13 December 1981 (adapted). "Our country stands at the edge of an abyss. We are not aiming at a military takeover." ~ From an underground leaflet, 1982. "They have the tanks. We have the time. Switch off the news at half past seven and take your dog for a walk." ~ From a report by an American official, June 1989 (adapted). "The voters crossed out the names of the government's men with pleasure. Solidarity's leaders look more frightened by the victory than the party does by its defeat." | A: public excuse; danger of Soviet action is still debated; hides plans made earlier; B: shows quiet resistance and humour; cannot show numbers; C: private and well placed; useful on mood after the vote; Judge each
+V30 | life after communism. ~ From a speech by President Havel, 1 January 1990 (adapted). "For forty years you heard on this day how our country flourished. I assume you did not elect me so that I, too, should lie to you. Our country is not flourishing." ~ From a survey of workers in a Polish steel town, 1993. "Are you better off than in 1988? Yes, 24. No, 61. Would you go back? No, 58." ~ From an advertisement in a Budapest newspaper, 1992. "English in three months! German in four! Russian teachers wanted for retraining." | A: honest and moral; high hopes at the start; B: shows both hardship and support for freedom; one town; C: small but telling sign of a turn to the West; shows losers as well; Judge each

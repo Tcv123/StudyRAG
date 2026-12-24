@@ -13753,6 +13753,756 @@ const HISTORY_AQA_ALEVEL_PRACTICE = {
     "markScheme": "A: public promise\nShows caution\nB: private\nShows spin and control\nC: shows real spending gains\nOne school\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
    }
   ]
+ },
+ "2T.1": {
+  "name": "Crisis of Communism: De-Stalinisation, 1953–64",
+  "questions": [
+   {
+    "q": "Outline two rivals for power after Stalin died.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Malenkov\nBeria\nMolotov\nKhrushchev\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two improvements in Soviet living standards by 1964.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Flats\nPensions\nShorter hours\nConsumer goods\nWages for the low paid\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two Soviet successes in space.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Sputnik\nLaika\nGagarin\nTereshkova\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two groups that disliked Khrushchev's changes.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Party officials\nArmy leaders\nStalinists\nChurch\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three effects of the Secret Speech.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Releases\nHungary\nPoland\nChina\nShock\nHopes of writers\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three changes in government and party between 1953 and 1964.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Collective rule\nPolice under party\nRegional councils\nLimits on terms\nParty split in 1962\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three sources of tension with the West between 1953 and 1964.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Hungary\nBerlin\nU-2\nArms race\nCuba\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Beria was removed so quickly in 1953.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Police power\nFear\nPlans for Germany\nArmy support\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Berlin Wall was built.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Refugees\nSkilled workers\nUlbricht\nPrestige\nAvoid war\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Thaw was limited.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Party control\nFear after Hungary\nPasternak\nKhrushchev's taste\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why housing was such an important reform.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Overcrowding\nWar damage\nPrivate family life\nPopularity\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Khrushchev was removed mainly because of his failures in foreign policy.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Cuba, Berlin, China\nAgainst: farming, party split, style\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Khrushchev's economic policies were a failure.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: farms, councils, prices\nAgainst: housing, growth, space\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Khrushchev was more interested in power than in reform.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: timing, rivals\nAgainst: releases, housing, risk taken\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Soviet Union was a stronger country in 1964 than in 1953.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: space, arms, living standards\nAgainst: China, farms, dissent\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Secret Speech was a serious mistake.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Hungary, China, doubt\nAgainst: end of terror, renewed belief\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The nature of Soviet government did not change in the years 1953 to 1964.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: one party, police, plan\nAgainst: no mass terror, collective leadership\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Stalin's legacy was the greatest problem that Khrushchev faced.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: farms, fear, camps\nAgainst: rivals, Cold War, own errors\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From an article in a Soviet newspaper, October 1956. \"The golden ocean has no shore. Heroes of the steppe have given the Motherland more than half of its bread!\"\nSource B: From the letter of a young volunteer in Kazakhstan to his parents, 1955. \"We live in tents and it is snowing. There are forty tractors and one mechanic. Still, we sang until midnight, and I would not come home.\"\nSource C: From a private report by a farm scientist, 1960. \"The soil is thin, and the wind is taking it. Without rest and fertiliser these fields will fail within a few years.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Virgin Lands scheme..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: propaganda, but 1956 was a real success\nB: honest and enthusiastic\nShows poor planning\nC: expert and private\nProved right by 1963\nWritten to persuade\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From the speech made against him by a leading colleague, October 1964 (adapted). \"You have treated us with contempt. You have thrown away the rule of collective leadership and decided everything in haste.\"\nSource B: From a statement in the official press, 14 October 1964 (adapted). \"The Central Committee has granted the request of Comrade Khrushchev to be released from his duties because of his advanced age and state of health.\"\nSource C: From words that Khrushchev is said to have spoken to a friend that evening (adapted). \"Could anyone have dreamed of telling Stalin that he no longer suited us? The fear has gone, and we can talk as equals. That is my contribution.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the fall of Khrushchev in 1964..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: plotters' case\nShows real anger over style\nHides ambition\nB: false, and shows how the state dealt with news\nC: reported words, perhaps polished\nBut they point to a real change since 1953\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.2": {
+  "name": "Crisis of Communism: Years of Stagnation, 1964–85",
+  "questions": [
+   {
+    "q": "Outline two privileges of the nomenklatura.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Special shops\nCountry houses\nCars\nTravel\nSchool places\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two achievements of the Brezhnev years.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Equal arms with USA\nHousing\nSteady wages\nOlympics\nPensions\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two effects of the war in Afghanistan on the USSR.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nCost\nEnd of détente\nDrugs\nMuslim anger\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two terms of the Helsinki Final Act that concerned the USSR.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Borders\nTrade\nHuman rights\nContacts\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leading figures in Soviet politics between 1964 and 1985.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Brezhnev\nKosygin\nPodgorny\nSuslov\nGromyko\nAndropov\nChernenko\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three groups that opposed or criticised the regime.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Writers\nScientists\nJews refused exit\nBaltic Catholics\nUkrainians\nHelsinki groups\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three problems of daily life in the 1970s and early 1980s.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Queues\nPoor quality\nAlcohol\nHousing lists\nHealth\nCorruption\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the Brezhnev regime chose détente.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Cost\nTechnology\nGrain\nChina\nRecognition\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Soviet farming remained so weak.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Low incentives\nWaste\nRoads\nWeather\nCentral orders\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the leaders ended Khrushchev's reforms after 1964.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Officials' anger\nStability\nParty unity\nHaste\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Helsinki agreement encouraged dissidents.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Signed promise\nPublished\nHelsinki groups\nWestern press\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Brezhnev's rule was a time of stability and not of stagnation.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: order, living standards, prestige\nAgainst: growth, corruption, old leaders\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Defence spending was the main cause of the economic problems of the USSR in the years 1964 to 1985.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: perhaps 15 per cent or more of output\nAgainst: plan, farms, technology\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Dissidents were no danger to the Soviet regime.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: few, KGB\nAgainst: world opinion, ideas for later\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Détente was of more benefit to the Soviet Union than to the West.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: borders, grain, equality\nAgainst: Helsinki rights, cost\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Living standards improved for most Soviet citizens in the years 1964 to 1985.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: televisions, flats, wages\nAgainst: queues, health, late decline\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Corruption was the most serious weakness of the Soviet system by 1985.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Uzbek cotton, bribes\nAgainst: growth, arms, farming\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The invasion of Afghanistan was the greatest mistake made by the Soviet leaders in the years 1964 to 1985.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: cost, détente\nAgainst: failure to reform, SS-20s\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a report by Andropov to the party leaders, 1970s (adapted). \"Preventive talks have been held with thousands of persons. In most cases these have been enough to stop harmful acts.\"\nSource B: From an underground bulletin on arrests, 1972 (adapted). \"The doctors asked him why he thought that he could change society. When he answered, they wrote down: delusions of reform.\"\nSource C: From an article in a Soviet newspaper, 1974. \"The people have thrown this traitor out like rotten meat. Workers at our plant ask only why it was not done sooner.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the treatment of dissidents..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: secret and factual in tone\nShows warnings used more than arrests\nWants to look effective\nB: careful record made at great risk\nOne-sided but often accurate\nC: campaign against Solzhenitsyn\nFalse voice of the people\nShows method\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a secret report by economists in Siberia, 1983 (adapted). \"The system of central management was created five decades ago. It is no longer able to ensure the full and effective use of the working power of society.\"\nSource B: From a factory wall newspaper, 1981. \"Plan fulfilled 103 per cent! Let us greet the congress with new victories of labour!\"\nSource C: From a joke noted by a foreign student in Moscow, 1982. \"We pretend to work, and they pretend to pay us.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Soviet economy by the early 1980s..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: expert and not meant for the public\nLeaked to the West\nShows reformers inside the system\nB: routine propaganda\nFalse figures\nValue is in the ritual\nC: anonymous and exaggerated\nBut shows cynicism that no official source admits\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.3": {
+  "name": "Crisis of Communism: The Gorbachev Revolution, 1985–2000",
+  "questions": [
+   {
+    "q": "Outline two reforms made under perestroika.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Enterprise law\nCo-operatives\nJoint ventures\nQuality control\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the elections of 1989.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Real choice\nSakharov\nYeltsin\nTelevised debates\nOfficials beaten\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two agreements made with the West between 1985 and 1991.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "INF Treaty\nWithdrawal from Afghanistan\nMalta\nSTART\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two opponents that Gorbachev faced by 1990.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Hardliners\nYeltsin\nNationalists\nStriking miners\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three effects of glasnost.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Stalin's crimes\nChernobyl\nPress\nNational groups\nParty doubted\nEnvironment\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three events in Russia between 1992 and 2000.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Shock therapy\nClash of 1993\nConstitution\nChechnya\nElection of 1996\nCrisis of 1998\nPutin\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three people who shaped the years 1985 to 2000.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Gorbachev\nYeltsin\nLigachev\nShevardnadze\nGaidar\nPutin\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the anti-alcohol campaign harmed the state.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Lost tax\nHome brewing\nAnger\nSugar shortage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Soviet Union withdrew from Afghanistan.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Deaths\nCost\nNew thinking\nNo victory\nImage\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Yeltsin clashed with parliament in 1993.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Economic pain\nWho rules?\nOld deputies\nConstitution\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Communist Party lost its grip on power by 1990.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Elections\nGlasnost\nArticle 6\nSplits\nRepublics\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Economic failure was the main reason for the collapse of the USSR.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: shortages, oil, debts\nAgainst: nationalism, politics, Yeltsin\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Nationalism destroyed the Soviet Union.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Baltic states, Ukraine\nAgainst: Russia's own role, weak centre\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Glasnost did more damage to the Soviet system than perestroika.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Glasnost: legitimacy\nPerestroika: shortages\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Yeltsin did more harm than good to Russia.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: poverty, Chechnya, oligarchs\nAgainst: end of party rule, free press, elections\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Gorbachev was more successful abroad than at home.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Abroad: INF, Europe\nHome: economy, union\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The August coup made the end of the USSR certain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: republics, party banned\nAgainst: already failing, Union Treaty\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Russia in 2000 had little to show for fifteen years of reform.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: poverty, crime\nAgainst: freedom, property, peace with West\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From a book by Gorbachev, 1987 (adapted). \"Perestroika is an urgent necessity. We want more socialism and, therefore, more democracy.\"\nSource B: From a letter to a Soviet magazine, 1989. \"In the war I had bread on a card. Now I am a pensioner and I have soap on a card. Kindly tell me what is being rebuilt.\"\nSource C: From a speech by a miner on strike in Siberia, July 1989. \"We came up from the shift, and there was no soap to wash with. That is how it began. Now we have eleven pages of demands.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying perestroika and daily life..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: shows hopes at the high point\nWritten partly for Western readers\nB: ordinary and angry\nPrinted thanks to glasnost\nC: shows how shortage became politics\nWorkers against a workers' state\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From Yeltsin's farewell speech, 31 December 1999 (adapted). \"I want to ask your forgiveness, because many of our hopes have not come true. What we thought would be easy turned out to be painfully difficult.\"\nSource B: From a report by a foreign bank, 1997. \"Privatisation is a remarkable success. Investors can be confident that the worst is over.\"\nSource C: From the notebook of a doctor in a town in the Urals, winter 1998. \"Paid this month in frying pans. Heart patients are getting younger. The men come in on Fridays, and by Monday some have died.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Russia in the 1990s..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: unusually frank, but a planned exit\nAdmits failure without detail\nB: interested in selling confidence\nProved wrong in 1998\nC: close detail of collapse in health\nOne town\nFits national figures for falling life expectancy\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.4": {
+  "name": "Crisis of Communism: Soviet Satellites, 1953–68",
+  "questions": [
+   {
+    "q": "Outline two effects of central planning in the satellite states.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Heavy industry\nShortages\nCollective farms\nPollution\nJobs\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two reasons why East Germans fled to the West before 1961.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Wages\nFreedom\nFarms\nEasy border in Berlin\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the Hungarian Rising.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Deaths\nNagy shot\nRefugees\nKádár\nBloc held\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two gains made by Poles in October 1956.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Farms broken up\nCardinal freed\nSome free speech\nSoviet marshal sent home\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leaders of the satellite states between 1953 and 1968.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Ulbricht\nBierut\nGomulka\nRákosi\nNagy\nKádár\nNovotný\nDubcek\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which daily life was controlled.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "School lessons\nYouth groups\nHousing\nTravel bans\nRadio jamming\nInformers\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three features of education and culture under communism.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Russian lessons\nMarxism\nFree schools\nSport\nSocialist realism\nCensorship\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why the death of Stalin led to unrest in the satellites.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Hopes\nNew course\nDivided leaders\nSecret Speech\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Nagy's decision to leave the Warsaw Pact was so dangerous.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Security\nExample\nLoss of buffer\nChina's advice\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the West did nothing to help the risings.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Nuclear war\nSuez\nVietnam\nAccepted division\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Berlin Wall helped the East German regime to survive.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Stopped flight\nWorkers\nPlanning\nPeople had to adapt\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"The Hungarian Rising was the most serious challenge to Soviet control in the years 1953 to 1968.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: fighting, left Pact\nAgainst: Prague's ideas, Berlin's refugees\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Economic problems were the main cause of unrest in the satellite states in the years 1953 to 1968.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: 1953, Poznań\nAgainst: nation, freedom, Church\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The invasion of Czechoslovakia was a success for the Soviet Union.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: control, no war\nAgainst: lost belief, communists abroad, Romania\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Living conditions in the satellites improved little in the years 1953 to 1968.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: shortages, homes\nAgainst: Hungary, schools, health\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Khrushchev's Secret Speech was the main cause of the events of 1956 in Poland and Hungary.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: timing, hopes\nAgainst: older anger, economy, Rákosi\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The leaders of the satellite states were only puppets of Moscow.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: chosen by USSR\nAgainst: Gomulka, Ulbricht, Kádár, Dubcek\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Repression in the satellite states was as harsh in 1968 as it had been in 1953.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Stasi, invasion\nAgainst: fewer deaths, Hungary eased\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From the Action Programme, April 1968 (adapted). \"The party cannot enforce its authority. It must win it again and again by its deeds.\"\nSource B: From a letter by five Warsaw Pact parties to Prague, July 1968 (adapted). \"We cannot agree to have hostile forces push your country from the road of socialism. This is no longer your affair alone.\"\nSource C: From a sign painted on a wall in Prague, August 1968. \"Ivan, go home! Natasha has found another man.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying the Prague Spring..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: official and hopeful\nShows aim to reform and not end socialism\nB: threat dressed as friendship\nStates the later Brezhnev Doctrine\nC: anonymous wit\nShows peaceful resistance and unity\nTells nothing of aims\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From an East German school song, 1950s. \"The party gave us everything: the sun, the wind, and our daily bread.\"\nSource B: From questions put to refugees in West Berlin, 1960. \"Why did you leave? Farm taken, 41. Son refused a university place because father is a pastor, 17. Wages, 63.\"\nSource C: From a report by a Stasi informer, 1959. \"The dentist listens to Western radio. He says that he is only checking the weather. He has sold his piano.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying life in East Germany before 1961..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: propaganda for children\nShows cult of the party\nUnreliable on belief\nB: useful numbers on motives\nWest Germans asked the questions\nC: secret, so no need to impress the public\nShows depth of watching and hint of flight\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.5": {
+  "name": "Crisis of Communism: ‘Real Existing Socialism’, 1968–80",
+  "questions": [
+   {
+    "q": "Outline two features of daily life in East Germany in the 1970s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Cheap rent\nChildcare\nStasi\nWestern television\nQueues for cars\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two results of the Basic Treaty of 1972.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Recognition\nUN seats\nVisits\nLoans\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two ways in which people escaped into private life.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Country cottages\nAllotments\nJokes\nWestern music\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two actions of the Polish Church before 1980.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Masses\nYouth groups\nSupport for prisoners\nPope's visit\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three forms of opposition in the bloc between 1968 and 1980.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Strikes\nCharter\nChurch groups\nRock music\nIllegal books\nExile\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leaders of the bloc between 1968 and 1980 and their policies.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Husák\nKádár\nGomulka\nGierek\nUlbricht\nHonecker\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three ways in which Western influence reached the satellites.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Television\nRadio Free Europe\nJeans and music\nVisitors\nLoans\nHelsinki\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Hungary was allowed to make economic reforms.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Loyalty\nNo political change\n1956\nResults\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the Helsinki agreement worried some communist leaders.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Rights\nPublished text\nGroups\nWestern pressure\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Ulbricht was replaced by Honecker in 1971.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Brezhnev\nRelations with West Germany\nEconomy\nAge\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the visit of the Pope to Poland was so important.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Crowds\nOrder without party\nPride\nWords on freedom\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Economic failure was the main threat to the communist regimes in the years 1968 to 1980.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: debt, prices\nAgainst: Church, rights, nation\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Dissidents in central Europe achieved nothing in the years 1968 to 1980.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: few, punished\nAgainst: KOR, contacts, ideas\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Hungary was the most successful of the satellite states in the years 1968 to 1980.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: goods, calm\nAgainst: debt, limits, GDR's industry\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Catholic Church was the most important force for change in Poland in the years 1968 to 1980.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Pope, shelter\nAgainst: workers, KOR, prices\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Contact with the West weakened the communist regimes in the years 1968 to 1980.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: television, Helsinki\nAgainst: loans and recognition helped them\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The Prague Spring had no lasting effects.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: normalisation\nAgainst: lost belief, Charter, fear of reform\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The 1970s were years of real improvement for people in the satellite states.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: homes, goods, travel\nAgainst: debt, police, shortages by 1980\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From an open letter by Václav Havel to Husák, 1975 (adapted). \"Our people are quiet. But is it the quiet of agreement? They are driven by fear, and each has something to lose.\"\nSource B: From a speech by Husák, 1971 (adapted). \"The party has renewed its unity. Order and calm have returned, and our working people can look to the future with certainty.\"\nSource C: From the notebook of a former history teacher, 1973. \"I now wash windows. So does the man who used to teach philosophy. We are the best-read window cleaners in Europe.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying normalisation in Czechoslovakia..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: brave public analysis\nDissident view but close to daily life\nB: official success\nOrder was real, consent was not\nC: private humour\nShows scale of dismissals\nOne man\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by Honecker, 1971 (adapted). \"The main task is to raise further the material and cultural living standard of the people.\"\nSource B: From a Stasi order on new methods, 1976 (adapted). \"Proven forms of action are the systematic damaging of public reputation and the organising of failures at work, in order to destroy a person's self-confidence.\"\nSource C: From a letter by a Leipzig mother to her sister in Cologne, 1977. \"The flat is warm and costs next to nothing. The children are happy at the nursery. We got your coffee. Please say nothing about Peter's application in your next letter.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying East Germany in the 1970s..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public promise, partly kept\nB: secret, so highly revealing\nShows quiet repression\nC: private but knows that letters are opened\nShows both comfort and fear\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
+ },
+ "2T.6": {
+  "name": "Crisis of Communism: Collapse of the Soviet Empire, 1980–2000",
+  "questions": [
+   {
+    "q": "Outline two reforms in Hungary before 1989.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Private firms\nCandidates in 1985\nKádár removed\nOther parties allowed\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two features of the Velvet Revolution.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Student march\nCivic Forum\nGeneral strike\nHavel elected\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two steps from the opening of the Wall to German unity.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Kohl's plan\nMarch elections\nOne currency\nTwo Plus Four\n3 October 1990\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline two groups that opposed the regime in East Germany in the 1980s.",
+    "marks": 4,
+    "command": "Outline",
+    "markScheme": "Churches\nPeace groups\nEnvironmental groups\nPeople asking to leave\nTotal 4\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three leaders who fell or resigned in 1989.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Honecker\nKrenz\nHusák\nZhivkov\nCeausescu\nJakeš\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three changes in central and eastern Europe between 1990 and 2000.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Privatisation\nNew constitutions\nVelvet Divorce\nNATO\nUnemployment\nForeign firms\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Outline three reasons why the regimes had lost support by 1989.",
+    "marks": 6,
+    "command": "Outline",
+    "markScheme": "Debt\nShortages\nPollution\nLies\nTravel\nOld leaders\nTotal 6\nThis is a recall check: the real papers set essays"
+   },
+   {
+    "q": "Explain why Hungary's communists chose reform.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Debt\nYounger leaders\n1956\nGorbachev\nHope to win votes\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why Civic Forum came to power so quickly.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Havel\nStrike\nParty in panic\nNo Soviet help\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the end of communism in Bulgaria was led by the party itself.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Zhivkov's age\nTurks\nGorbachev\nWeak opposition\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "Explain why the \"Velvet Divorce\" was peaceful.",
+    "marks": 10,
+    "command": "Explain",
+    "markScheme": "Clear border\nFew mixed areas\nLeaders agreed\nNo army dispute\n\nLevel 3 (8 to 10 marks): two or more reasons, each explained with exact evidence, and linked or weighed against each other.\nLevel 2 (4 to 7): reasons with some detail, but the explanation is thin or uneven.\nLevel 1 (1 to 3): general points or a description of events.\nThis is paragraph practice: the real papers set 25 and 30 mark questions."
+   },
+   {
+    "q": "\"Solidarity was the most important reason for the fall of communism in Eastern Europe.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: first, example, 1989\nAgainst: Gorbachev, economy, other countries\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Economic problems made the collapse of the Soviet empire certain.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: debt, shortages\nAgainst: choice, Gorbachev, crowds\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The revolutions of 1989 were made by ordinary people.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: Leipzig, Prague\nAgainst: party reformers, Moscow\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Romania was different from every other state in the bloc.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: violence, personal rule\nAgainst: poverty, Bulgaria's elite, timing\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The new states had overcome the legacy of communism by 2000.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: NATO, growth, elections\nAgainst: corruption, inequality, Romania\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"The unification of Germany was a triumph for Kohl.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "For: speed, treaties\nAgainst: Gorbachev, crowds, cost\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "\"Hungary did more than Poland to bring down the Soviet empire.\" Assess the validity of this view.",
+    "marks": 25,
+    "command": "Assess the validity",
+    "markScheme": "Hungary: border\nPoland: first free vote, example\nJudgement\n\nLevel 5 (21 to 25 marks): a sharp, balanced argument from start to finish, with exact and well-chosen evidence. The judgement is fully supported.\nLevel 4 (16 to 20): a clear, balanced answer with a good range of accurate evidence. The judgement has some support.\nLevel 3 (11 to 15): understands the question and has relevant evidence, but is partly descriptive or one-sided.\nLevel 2 (6 to 10): mostly description, or claims with little evidence. Only partly about the question.\nLevel 1 (1 to 5): a few general or inaccurate points.\nAll 25 marks are for AO1: knowledge used to argue and judge."
+   },
+   {
+    "q": "Source A: From General Jaruzelski's broadcast, 13 December 1981 (adapted). \"Our country stands at the edge of an abyss. We are not aiming at a military takeover.\"\nSource B: From an underground leaflet, 1982. \"They have the tanks. We have the time. Switch off the news at half past seven and take your dog for a walk.\"\nSource C: From a report by an American official, June 1989 (adapted). \"The voters crossed out the names of the government's men with pleasure. Solidarity's leaders look more frightened by the victory than the party does by its defeat.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying Poland in the 1980s..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: public excuse\nDanger of Soviet action is still debated\nHides plans made earlier\nB: shows quiet resistance and humour\nCannot show numbers\nC: private and well placed\nUseful on mood after the vote\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   },
+   {
+    "q": "Source A: From a speech by President Havel, 1 January 1990 (adapted). \"For forty years you heard on this day how our country flourished. I assume you did not elect me so that I, too, should lie to you. Our country is not flourishing.\"\nSource B: From a survey of workers in a Polish steel town, 1993. \"Are you better off than in 1988? Yes, 24. No, 61. Would you go back? No, 58.\"\nSource C: From an advertisement in a Budapest newspaper, 1992. \"English in three months! German in four! Russian teachers wanted for retraining.\"\n(Written or adapted for practice, so do not quote these as real sources.)\nWith reference to these sources and your understanding of the historical context, assess the value of these three sources to an historian studying life after communism..",
+    "marks": 30,
+    "command": "Assess the value of the sources",
+    "markScheme": "A: honest and moral\nHigh hopes at the start\nB: shows both hardship and support for freedom\nOne town\nC: small but telling sign of a turn to the West\nShows losers as well\nJudge each\n\nLevel 5 (25 to 30 marks): weighs provenance, tone and content of all three sources with exact knowledge, and judges the value of each.\nLevel 4 (19 to 24): covers provenance and content of all three with good knowledge, and judges their value.\nLevel 3 (13 to 18): covers all three, but provenance or knowledge is thin, or the judgements are uneven.\nLevel 2 (7 to 12): comments on one or two sources, or stays general.\nLevel 1 (1 to 6): describes or copies the sources.\nAll 30 marks are for AO2. Judge the value of each source in turn. There is no need to compare them."
+   }
+  ]
  }
 };
 
