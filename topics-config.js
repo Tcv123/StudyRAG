@@ -4358,7 +4358,7 @@
       emoji: '📜',
       page: 'diagnostics/history-aqa-alevel-diagnostic.html',
       examinedTotal: 10,
-      /* One breadth study and one depth study, so 10 of these 90 topics are examined.
+      /* One breadth study and one depth study, so 10 of these 94 topics are examined.
          AQA has more options than these; they are added when their content is built. */
       optionGroups: [
         {
@@ -4370,6 +4370,7 @@
             { value: '1D', label: '1D Stuart Britain, 1603–1702', prefix: '1D.' },
             { value: '1F', label: '1F Industrialisation and the People: Britain, c1783–1885', prefix: '1F.' },
             { value: '1H', label: '1H Tsarist and Communist Russia, 1855–1964', prefix: '1H.' },
+            { value: '1J', label: '1J The British Empire, c1857–1967', prefix: '1J.' },
             { value: '1K', label: '1K The Making of a Superpower: USA, 1865–1975', prefix: '1K.' },
             { value: '1L', label: '1L The Quest for Political Stability: Germany, 1871–1991', prefix: '1L.' },
           ],
@@ -4410,6 +4411,10 @@
         { id: '1H.2', name: 'Tsarist and Communist Russia: Collapse of Autocracy, 1894–1917', sub: 'Nicholas II, 1905, Dumas, the First World War' },
         { id: '1H.3', name: 'Tsarist and Communist Russia: Communist Dictatorship, 1917–41', sub: 'Lenin, Stalin, collectivisation, terror' },
         { id: '1H.4', name: 'Tsarist and Communist Russia: Stalinism and Reaction, 1941–64', sub: 'War, high Stalinism, Khrushchev' },
+        { id: '1J.1', name: 'British Empire: The Development of Imperialism, 1857–90', sub: 'Mutiny, Suez, scramble for Africa' },
+        { id: '1J.2', name: 'British Empire: Imperial Consolidation, 1890–1914', sub: 'Chamberlain, Boer War, Curzon, critics' },
+        { id: '1J.3', name: 'British Empire: Imperialism Challenged, 1914–47', sub: 'Mandates, Dominions, Gandhi, Singapore' },
+        { id: '1J.4', name: 'British Empire: The Winds of Change, 1947–67', sub: 'Malaya, Mau Mau, Suez, Rhodesia' },
         { id: '1K.1', name: 'USA: The Gilded Age, 1865–90', sub: 'Reconstruction, big business, the West' },
         { id: '1K.2', name: 'USA: Populism, Progressivism and Imperialism, 1890–1920', sub: 'Bryan, Roosevelt, Wilson, empire, war' },
         { id: '1K.3', name: 'USA: Crisis of Identity, 1920–45', sub: 'Boom, Depression, New Deal, isolation, war' },

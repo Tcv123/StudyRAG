@@ -307,6 +307,7 @@ const EXAM_DATES = {
     { paper: 'Paper 3 — Themes in Breadth with Aspects in Depth', date: '2027-06-14', time: 'AM', duration: '2h 15m' },
   ],
   // AQA 7042, from AQA's key-dates page for the May/June 2027 series.
+  // AQA 7042, from AQA's key-dates page for the May/June 2027 series.
   'History_AQA|alevel': [
     { paper: 'Component 1 — Breadth Study', date: '2027-05-19', time: 'PM', duration: '2h 30m' },
     { paper: 'Component 2 — Depth Study', date: '2027-05-26', time: 'AM', duration: '2h 30m' },
